@@ -4,7 +4,6 @@
 Yönetmelikleri madde/fıkra/bent yapısına ayrıştırır ve atıfları çıkarır.
 """
 
-import os
 import re
 import json
 from pathlib import Path
@@ -155,9 +154,9 @@ def parse_file(filepath):
         r'(?:[IVX]+\.\s+[A-ZÇĞİÖŞÜ][A-ZÇĞİÖŞÜa-zçğışöü\s]+))\s*$'
     )
     # Madde kalıbı (büyük/küçük harf, tire veya em-dash)
-    madde_re = re.compile(r'^(?:MADDE|Madde)\s+(\d+)\s*[-–—]\s*(.*)')
+    madde_re = re.compile(r'^(?:MADDE|Madde)\s*(\d+)\s*[-–—]\s*(.*)')
     # Geçici madde kalıbı
-    gecici_re = re.compile(r'^GEÇİCİ MADDE\s+(\d+)\s*[-–—]\s*(.*)')
+    gecici_re = re.compile(r'^GEÇİCİ MADDE\s*(\d+)\s*[-–—]\s*(.*)')
     # Fıkra kalıbı
     fikra_re = re.compile(r'^\((\d+)\)\s+(.*)')
     # Bent kalıbı
@@ -168,7 +167,6 @@ def parse_file(filepath):
     mevcut_madde = None
     mevcut_fikra = None
     baslik_bekle = False  # Bölüm başlığından sonra alt başlık bekliyoruz
-    madde_baslik_bekle = False  # Madde satırından önce gelen başlık
 
     # Başlık (yönetmelik adı) için tarama
     title_lines = []
@@ -182,7 +180,7 @@ def parse_file(filepath):
             title_lines.append(stripped)
         if len(title_lines) >= 5:
             break
-    meta["baslik"] = " ".join(l for l in title_lines if l and "YÖNETMELİĞİ" in l or "KARARI" in l or "YÖNETMELİK" in l)
+    meta["baslik"] = " ".join(ln for ln in title_lines if ln and "YÖNETMELİĞİ" in ln or "KARARI" in ln or "YÖNETMELİK" in ln)
     if not meta["baslik"]:
         meta["baslik"] = " ".join(title_lines[:3])
 
@@ -405,7 +403,8 @@ def main():
 
         except Exception as e:
             print(f"    ✗ HATA: {e}")
-            import traceback; traceback.print_exc()
+            import traceback
+            traceback.print_exc()
 
     # Özet index kaydet
     index_path = Path("parsed/index.json")
@@ -450,11 +449,11 @@ def main():
         encoding="utf-8"
     )
 
-    print(f"\n=== TAMAMLANDI ===")
+    print("\n=== TAMAMLANDI ===")
     print(f"Toplam işlenen: {len(ozet)} yönetmelik")
     print(f"Toplam atıf   : {len(global_atiflar)}")
     print(f"Benzersiz CR  : {len(cr_map)}")
-    print(f"\nDosyalar:")
+    print("\nDosyalar:")
     print(f"  parsed/         → {len(ozet)} adet yapılandırılmış JSON")
     print(f"  atiflar/        → {len(ozet)} adet atıf dosyası + global indeks + CR haritası")
 

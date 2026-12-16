@@ -4,7 +4,6 @@ Dış Kanun Parser
 İTÜ yönetmeliklerinde atıf yapılan kanunları madde/fıkra/bent yapısına ayrıştırır.
 """
 
-import os
 import re
 import json
 from pathlib import Path
@@ -128,8 +127,8 @@ def parse_file(filepath):
         r'(?:BİRİNCİ|İKİNCİ|ÜÇÜNCÜ|DÖRDÜNCÜ|BEŞİNCİ|ALTINCI|YEDİNCİ|SEKİZİNCİ|DOKUZUNCU|ONUNCU)\s+KISIM|'
         r'(?:[IVX]+\.\s+[A-ZÇĞİÖŞÜ][A-ZÇĞİÖŞÜa-zçğışöü\s]+))\s*$'
     )
-    madde_re = re.compile(r'^(?:MADDE|Madde)\s+(\d+)\s*[-–—]\s*(.*)')
-    gecici_re = re.compile(r'^(?:GEÇİCİ MADDE|Geçici Madde)\s+(\d+)\s*[-–—]\s*(.*)')
+    madde_re = re.compile(r'^(?:MADDE|Madde)\s*(\d+)\s*[-–—]\s*(.*)')
+    gecici_re = re.compile(r'^(?:GEÇİCİ MADDE|Geçici Madde)\s*(\d+)\s*[-–—]\s*(.*)')
     fikra_re = re.compile(r'^\((\d+)\)\s+(.*)')
     bent_re = re.compile(r'^([a-zçğışöü])\)\s+(.*)')
 
