@@ -1,4 +1,4 @@
-"""Dense retrieval + cross-ref expansion + Cohere reranking."""
+"""Dense retrieval + cross-ref expansion + reranking."""
 from __future__ import annotations
 
 import json
