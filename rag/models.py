@@ -1,5 +1,5 @@
 """Veri modelleri."""
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from typing import Optional
 
 
@@ -11,8 +11,8 @@ class Atif:
 
 @dataclass
 class Chunk:
-    id:       str           # "{mevzuatNo}_madde_{maddeNo}"
-    content:  str           # embed edilen metin
+    id:       str           # "{mevzuatNo}_madde_{no}" | "{mevzuatNo}_gecici_{no}" (+ "__pN" devam parçaları)
+    content:  str           # LLM'e verilen ve embed edilen metin
     metadata: dict          # Qdrant payload
 
     @property
@@ -24,7 +24,7 @@ class Chunk:
 class RetrievedChunk:
     chunk:    Chunk
     score:    float
-    source:   str           # "vector" | "keyword" | "ref_expansion"
+    source:   str           # "dense" | "ref_expansion"
 
 
 @dataclass
@@ -34,11 +34,5 @@ class RAGResult:
     query:    str
 
     def sources(self) -> list[str]:
-        seen = set()
-        out  = []
-        for rc in self.chunks:
-            label = f"{rc.chunk.metadata['baslik']} Madde {rc.chunk.metadata['maddeNo']}"
-            if label not in seen:
-                seen.add(label)
-                out.append(label)
-        return out
+        from .context import source_label, unique_sources
+        return [source_label(rc) for rc in unique_sources(self.chunks)]

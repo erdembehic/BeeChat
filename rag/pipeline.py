@@ -1,73 +1,56 @@
 """End-to-end RAG pipeline."""
-from .config import Config, cfg as default_cfg
-from .retriever import Retriever
-from .models import RAGResult, RetrievedChunk
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+
+from qdrant_client.models import FieldCondition, Filter, MatchValue
+
 from . import llm
+from .config import Config, cfg as default_cfg
+from .context import build_user_message
+from .models import RAGResult, RetrievedChunk
+from .retriever import Retriever
 
 
-def _build_context(chunks: list[RetrievedChunk]) -> str:
-    parts = []
-    for rc in chunks:
-        m      = rc.chunk.metadata
-        header = f"[{m['baslik']} — Madde {m['maddeNo']}]"
-        if rc.source == "ref_expansion":
-            header += " (çapraz referans)"
-        parts.append(f"{header}\n{rc.chunk.content}")
-    return "\n\n---\n\n".join(parts)
+@dataclass
+class Prepared:
+    system: str
+    user: str
+    chunks: list[RetrievedChunk]
+    meta: dict = field(default_factory=dict)
 
 
 class RAGPipeline:
-    def __init__(self, cfg: Config = default_cfg):
+    def __init__(self, cfg: Config = default_cfg, retriever: Retriever | None = None):
         self.cfg = cfg
-        self.retriever = Retriever(cfg)
+        self.retriever = retriever or Retriever(cfg)
 
-    def query(self, soru: str, stream: bool = False) -> RAGResult:
-        chunks = self.retriever.retrieve(soru)
-        if not chunks:
+    def prepare(self, soru: str, qfilter: Filter | None = None) -> Prepared:
+        chunks = self.retriever.retrieve(soru, qfilter)
+        return Prepared(self.cfg.system_prompt, build_user_message(soru, chunks), chunks)
+
+    def query(self, soru: str, stream: bool = False, qfilter: Filter | None = None) -> RAGResult:
+        prep = self.prepare(soru, qfilter)
+        if not prep.chunks:
             return RAGResult(answer="İlgili mevzuat bulunamadı.", chunks=[], query=soru)
-
-        context  = _build_context(chunks)
-        user_msg = f"Kaynaklar:\n{context}\n\nSoru: {soru}"
 
         if stream:
             parts = []
-            for text, kind in llm.stream(self.cfg.system_prompt, user_msg,
-                                         self.cfg.claude_model, self.cfg.max_tokens):
+            for text, kind in llm.stream(prep.system, prep.user):
                 if kind == "text":
                     print(text, end="", flush=True)
                     parts.append(text)
             print()
             answer = "".join(parts)
         else:
-            answer = llm.complete(self.cfg.system_prompt, user_msg,
-                                  self.cfg.claude_model, self.cfg.max_tokens).text
+            answer = llm.complete(prep.system, prep.user).text
+        return RAGResult(answer=answer, chunks=prep.chunks, query=soru)
 
-        return RAGResult(answer=answer, chunks=chunks, query=soru)
-
-    def query_with_filter(
-        self,
-        soru: str,
-        sadece_yonetmelik: bool = False,
-        mevzuat_no: str | None = None,
-    ) -> RAGResult:
-        from qdrant_client.models import Filter, FieldCondition, MatchValue
+    def query_with_filter(self, soru: str, sadece_yonetmelik: bool = False,
+                          mevzuat_no: str | None = None) -> RAGResult:
         conditions = []
         if sadece_yonetmelik:
             conditions.append(FieldCondition(key="tur", match=MatchValue(value="yonetmelik")))
         if mevzuat_no:
-            conditions.append(FieldCondition(key="mevzuatNo", match=MatchValue(value=mevzuat_no)))
-
-        if conditions:
-            qfilter = Filter(must=conditions)
-            _orig   = self.retriever.dense_search
-
-            def filtered(query, limit=None, **_):
-                return _orig(query, limit=limit, qfilter=qfilter)
-
-            self.retriever.dense_search = filtered
-            result = self.query(soru)
-            self.retriever.dense_search = _orig
-        else:
-            result = self.query(soru)
-
-        return result
+            conditions.append(FieldCondition(key="mevzuatNo", match=MatchValue(value=str(mevzuat_no))))
+        return self.query(soru, qfilter=Filter(must=conditions) if conditions else None)

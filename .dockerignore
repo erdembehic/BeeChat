@@ -1,9 +1,9 @@
-.git
-__pycache__
+*
+!requirements.txt
+!rag/
+!api/
+!parsed/
+!parsed_external/
+!atiflar/
+**/__pycache__
 *.pyc
-*.pyo
-.env
-.env.*
-qdrant_storage
-mevzuat/
-node_modules

@@ -1,42 +1,78 @@
+# Kurulum: cp .env.example .env  →  değerleri doldur  →  docker compose up -d
+# İlk indeks:  docker compose run --rm api python -m rag.run_index
+# HTTPS (alan adı ile):  WEBUI_BIND=127.0.0.1 ve  docker compose --profile https up -d
 services:
 
-  # ── BeeChat RAG API ────────────────────────────────────────────────────── #
+  qdrant:
+    image: qdrant/qdrant:v1.12.4
+    restart: unless-stopped
+    environment:
+      QDRANT__SERVICE__API_KEY: ${QDRANT_API_KEY:?QDRANT_API_KEY gerekli}
+    volumes:
+      - qdrant_data:/qdrant/storage
+    # Dışarıya port açılmaz; yalnızca compose ağından erişilir.
+
   api:
     build: .
-    command: uvicorn api.main:app --host 0.0.0.0 --port 8000 --reload
-    ports:
-      - "8000:8000"
-    env_file: .env
-    volumes:
-      - ./parsed:/app/parsed:ro
-      - ./parsed_external:/app/parsed_external:ro
-      - ./atiflar:/app/atiflar:ro
     restart: unless-stopped
-    healthcheck:
-      test: ["CMD", "curl", "-f", "http://localhost:8000/v1/models"]
-      interval: 30s
-      timeout: 10s
-      retries: 3
-
-  # ── Open WebUI ─────────────────────────────────────────────────────────── #
-  webui:
-    image: ghcr.io/open-webui/open-webui:main
-    ports:
-      - "3000:8080"
+    env_file: .env
     environment:
-      # BeeChat API'yi OpenAI-compatible backend olarak göster
-      - OPENAI_API_BASE_URL=http://api:8000/v1
-      - OPENAI_API_KEY=dummy          # Open WebUI key zorunlu tutuyor, değer önemli değil
-      - WEBUI_AUTH=false              # Auth kapalı (herkese açık)
-      - WEBUI_NAME=BeeChat — İTÜ Mevzuat Asistanı
-      - DEFAULT_MODELS=beechat
-      - ENABLE_OLLAMA_API=false       # Ollama yok, sadece OpenAI-compatible
+      QDRANT_URL: http://qdrant:6333
+      API_KEYS: ${BEECHAT_API_KEY:?BEECHAT_API_KEY gerekli}
+    depends_on:
+      - qdrant
+    mem_limit: 1g
+    # Dışarıya port açılmaz; yalnızca Open WebUI erişir.
+
+  webui:
+    image: ghcr.io/open-webui/open-webui:${WEBUI_TAG:-main}
+    restart: unless-stopped
+    ports:
+      - "${WEBUI_BIND:-0.0.0.0}:${WEBUI_PORT:-3000}:8080"
+    environment:
+      OPENAI_API_BASE_URL: http://api:8000/v1
+      OPENAI_API_KEY: ${BEECHAT_API_KEY:?BEECHAT_API_KEY gerekli}
+      WEBUI_SECRET_KEY: ${WEBUI_SECRET_KEY:?WEBUI_SECRET_KEY gerekli}
+      WEBUI_NAME: "BeeChat — İTÜ Mevzuat Asistanı"
+      DEFAULT_MODELS: beechat
+      ENABLE_OLLAMA_API: "false"
+      ENABLE_OPENAI_API: "true"
+      # Hesaplı kullanım: kullanıcı başına hız sınırı için kimlik API'ye iletilir.
+      WEBUI_AUTH: "true"
+      ENABLE_SIGNUP: "true"
+      DEFAULT_USER_ROLE: user
+      ENABLE_FORWARD_USER_INFO_HEADERS: "true"
+      # Otomatik arka plan istekleri (başlık, etiket, öneri) API kotasını ve guard'ı boşa harcar.
+      ENABLE_TITLE_GENERATION: "false"
+      ENABLE_TAGS_GENERATION: "false"
+      ENABLE_FOLLOW_UP_GENERATION: "false"
+      ENABLE_AUTOCOMPLETE_GENERATION: "false"
+      ENABLE_RETRIEVAL_QUERY_GENERATION: "false"
+      ENABLE_SEARCH_QUERY_GENERATION: "false"
+      ENABLE_COMMUNITY_SHARING: "false"
+      ENABLE_DIRECT_CONNECTIONS: "false"
     volumes:
       - webui_data:/app/backend/data
     depends_on:
       api:
         condition: service_healthy
+
+  caddy:
+    image: caddy:2
+    profiles: ["https"]
     restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      DOMAIN: ${DOMAIN:?DOMAIN gerekli}
+    command: caddy reverse-proxy --from ${DOMAIN} --to webui:8080
+    volumes:
+      - caddy_data:/data
+    depends_on:
+      - webui
 
 volumes:
+  qdrant_data:
   webui_data:
+  caddy_data:

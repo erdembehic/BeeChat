@@ -6,3 +6,6 @@ __pycache__/
 *.pyo
 qdrant_storage/
 .chainlit/
+reports/
+.pytest_cache/
+.ruff_cache/

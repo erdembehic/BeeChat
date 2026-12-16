@@ -1,4 +1,60 @@
-# İstanbul Teknik Üniversitesi Yönetmelikleri
+# BeeChat — İTÜ Mevzuat Asistanı
+
+İTÜ yönetmelikleri ve atıf yapılan kanunlar üzerinde çapraz referanslı RAG. Tüm model çağrıları (sohbet,
+embedding, rerank) tek bir NVIDIA NIM anahtarıyla yapılır; vektör veritabanı Qdrant'tır.
+
+```
+Open WebUI ──► API (FastAPI) ──► guard ──► Qdrant (hibrit erişim + atıf genişletme)
+ hesap/oturum   anahtar, hız sınırı         NVIDIA: embedding → rerank → LLM
+```
+
+## Kurulum (Docker, ~100 kullanıcı)
+
+```bash
+cp .env.example .env     # NVIDIA_API_KEY gir; diğer üç gizli anahtarı `openssl rand -hex 32` ile üret
+docker compose up -d qdrant
+docker compose run --rm api python -m rag.run_index    # bir kez; ~10 bin madde
+docker compose up -d                                   # Open WebUI → http://localhost:3000
+```
+
+Alan adıyla HTTPS: `.env` içine `DOMAIN=...` ve `WEBUI_BIND=127.0.0.1` yazıp `docker compose --profile https up -d`.
+Öneri: 2 vCPU / 4 GB RAM (Open WebUI en büyük pay; API ~300 MB, Qdrant ~500 MB) — ölçülmemiş tahmin.
+
+## Yerel geliştirme
+
+```bash
+pip install -r requirements-dev.txt
+docker run -d -p 6333:6333 qdrant/qdrant
+export NVIDIA_API_KEY=nvapi-... QDRANT_URL=http://localhost:6333 ALLOW_NO_AUTH=1
+python -m rag.run_index && python -m rag.run_query "Doktora azami öğrenim süresi nedir?"
+uvicorn api.main:app --port 8000          # API
+pip install -r requirements-chainlit.txt && chainlit run app.py   # isteğe bağlı geliştirme arayüzü (auth yok)
+pytest && ruff check .
+```
+
+## Güvenlik ve konu dışı koruması
+
+- API `API_KEYS` olmadan açılmaz; Open WebUI ile yalnızca compose ağında konuşur, dışarıya port açılmaz.
+- Kullanıcı başına dakika/gün sınırı (`X-OpenWebUI-User-Id`), global eşzamanlılık sınırı ve sınırlı kuyruk;
+  NVIDIA'ya giden toplam istek `NVIDIA_RPM` ile sınırlanır.
+- Mesaj sırası: kural kapısı (boş/uzun/injection/selamlama) → önbellek → LLM sınıflandırıcı
+  (mevzuat / konu dışı / manipülasyon) → erişim → alaka eşiği → üretim. Konu dışı isteklerde sabit yanıt döner,
+  yanıt üretilmez. Kaynaklar `<kaynak>` etiketleriyle veri olarak verilir.
+- İçerik günlüğe yazılmaz; yalnızca kullanıcı özeti (hash), mod, sonuç ve süre.
+- Eşik ayarı: `python tools/calibrate_guard.py` çıktısındaki `RELEVANCE_MIN` değerini `.env`'e yazın.
+
+## Veri kontrolü
+
+```bash
+python tools/check_data.py                       # LLM'siz: ID, boyut, sızıntı, atıf çözümü, madde boşlukları
+python tools/validate_llm.py --list-models       # NVIDIA'daki Qwen modelleri
+python tools/validate_llm.py --model <id> --dry-run   # token ve süre tahmini
+python tools/validate_llm.py --model <id>        # madde bazlı atomik denetim → reports/llm_validation.jsonl
+```
+
+---
+
+## Veri kaynağı: İTÜ yönetmelikleri
 
 Kaynak: [mevzuat.gov.tr](https://www.mevzuat.gov.tr)
 İndirme tarihi: 23.09.2026
@@ -8,37 +64,57 @@ Toplam: 57 yönetmelik
 
 | No | Ad | RG Tarihi |
 |----|-----|-----------|
-| 45139 | İSTANBUL TEKNİK ÜNİVERSİTESİ MADEN OPTİMİZASYON VE PLANLAMA UYGULAMA VE ARAŞTIR | 12.05.2026 |
-| 42634 | İSTANBUL TEKNİK ÜNİVERSİTESİ ÖN LİSANS/LİSANS İNGİLİZCE HAZIRLIK PROGRAMI EĞİTİ | 05.10.2025 |
-| 42633 | İSTANBUL TEKNİK ÜNİVERSİTESİ ÇİFT DİPLOMAYA YÖNELİK ULUSLARARASI ORTAK LİSANS İ | 05.10.2025 |
+| 45139 | İSTANBUL TEKNİK ÜNİVERSİTESİ MADEN OPTİMİZASYON VE PLANLAMA
+ UYGULAMA VE ARAŞTIR | 12.05.2026 |
+| 42634 | İSTANBUL TEKNİK ÜNİVERSİTESİ ÖN LİSANS/LİSANS İNGİLİZCE
+ HAZIRLIK PROGRAMI EĞİTİ | 05.10.2025 |
+| 42633 | İSTANBUL TEKNİK ÜNİVERSİTESİ ÇİFT DİPLOMAYA YÖNELİK
+ ULUSLARARASI ORTAK LİSANS İ | 05.10.2025 |
 | 42512 | İSTANBUL TEKNİK ÜNİVERSİTESİ UZAY DESTEK SİSTEMLERİ UYGULAMA VE ARAŞTIRMA MERKEZ | 29.07.2025 |
 | 42444 | İSTANBUL TEKNİK ÜNİVERSİTESİ YAZ ÖĞRETİMİ YÖNETMELİĞİ | 14.06.2025 |
-| 41257 | İSTANBUL TEKNİK ÜNİVERSİTESİ BTS DİJİTAL İKİZ UYGULAMA VE ARAŞTIRMA MERKEZİ YÖN | 19.01.2025 |
+| 41257 | İSTANBUL TEKNİK ÜNİVERSİTESİ BTS DİJİTAL İKİZ UYGULAMA VE
+ ARAŞTIRMA MERKEZİ YÖN | 19.01.2025 |
 | 40646 | İSTANBUL TEKNİK ÜNİVERSİTESİ TÜRKİYE İŞ BANKASI MARMARA AKTİF FAY TEHLİKE VE RİS | 21.01.2024 |
 | 40469 | İSTANBUL TEKNİK ÜNİVERSİTESİ SİBER GÜVENLİK MESLEK YÜKSEKOKULU ÖN LİSANS EĞİTİM  | 04.12.2023 |
 | 39797 | İSTANBUL TEKNİK ÜNİVERSİTESİ İTÜ-TUSAŞ HAVA ARAÇLARI MÜKEMMELİYET UYGULAMA VE AR | 30.10.2022 |
-| 39371 | İSTANBUL TEKNİK ÜNİVERSİTESİ MEKATRONİK UYGULAMA VE ARAŞTIRMA MERKEZİ YÖNETMELİ | 12.02.2022 |
-| 39066 | İSTANBUL TEKNİK ÜNİVERSİTESİ TÜRKÇE ÖĞRETİMİ UYGULAMA VE ARAŞTIRMA MERKEZİ YÖNE | 26.11.2021 |
-| 39026 | İSTANBUL TEKNİK ÜNİVERSİTESİ İLERİ ARAÇ TEKNOLOJİLERİ UYGULAMA VE ARAŞTIRMA MER | 29.10.2021 |
+| 39371 | İSTANBUL TEKNİK ÜNİVERSİTESİ MEKATRONİK UYGULAMA
+ VE ARAŞTIRMA MERKEZİ YÖNETMELİ | 12.02.2022 |
+| 39066 | İSTANBUL TEKNİK ÜNİVERSİTESİ TÜRKÇE ÖĞRETİMİ UYGULAMA
+ VE ARAŞTIRMA MERKEZİ YÖNE | 26.11.2021 |
+| 39026 | İSTANBUL TEKNİK ÜNİVERSİTESİ İLERİ ARAÇ TEKNOLOJİLERİ
+ UYGULAMA VE ARAŞTIRMA MER | 29.10.2021 |
 | 38936 | İSTANBUL TEKNİK ÜNİVERSİTESİ DÖNER SERMAYE İŞLETMESİ YÖNETMELİĞİ | 17.09.2021 |
-| 38771 | İSTANBUL TEKNİK ÜNİVERSİTESİ DENİZCİLİK EĞİTİMİ UYGULAMA VE ARAŞTIRMA MERKEZİ Y | 04.07.2021 |
-| 38426 | İSTANBUL TEKNİK ÜNİVERSİTESİ DEMİRYOLU ULAŞIMI EMNİYETİ VE GÜVENLİĞİ UYGULAMA V | 22.03.2021 |
-| 34882 | İSTANBUL TEKNİK ÜNİVERSİTESİ SİBER GÜVENLİK, KUANTUM HESAPLAMA VE VERİ BİLİMİ U | 26.09.2020 |
-| 34310 | İSTANBUL TEKNİK ÜNİVERSİTESİ DENİZCİLİK TEÇHİZATI TEST UYGULAMA VE ARAŞTIRMA ME | 26.02.2020 |
-| 34036 | İSTANBUL TEKNİK ÜNİVERSİTESİ HAVACILIK ENSTİTÜSÜ YÖNETMELİĞİ | 16.12.2019 |
-| 33855 | İSTANBUL TEKNİK ÜNİVERSİTESİ KRİTİK VE FONKSİYONEL MALZEME TEKNOLOJİLERİ UYGULA | 08.10.2019 |
-| 33825 | İSTANBUL TEKNİK ÜNİVERSİTESİ TIBBİ CİHAZLAR UYGULAMA VE ARAŞTIRMA MERKEZİ YÖNET | 29.09.2019 |
-| 31538 | İSTANBUL TEKNİK ÜNİVERSİTESİ NANOTEKNOLOJİ UYGULAMA VE ARAŞTIRMA MERKEZİ (ITUna | 22.05.2019 |
+| 38771 | İSTANBUL TEKNİK ÜNİVERSİTESİ DENİZCİLİK EĞİTİMİ
+ UYGULAMA VE ARAŞTIRMA MERKEZİ Y | 04.07.2021 |
+| 38426 | İSTANBUL TEKNİK ÜNİVERSİTESİ DEMİRYOLU ULAŞIMI EMNİYETİ VE
+ GÜVENLİĞİ UYGULAMA V | 22.03.2021 |
+| 34882 | İSTANBUL TEKNİK ÜNİVERSİTESİ SİBER GÜVENLİK, KUANTUM
+ HESAPLAMA VE VERİ BİLİMİ U | 26.09.2020 |
+| 34310 | İSTANBUL TEKNİK ÜNİVERSİTESİ DENİZCİLİK TEÇHİZATI TEST
+ UYGULAMA VE ARAŞTIRMA ME | 26.02.2020 |
+| 34036 | İSTANBUL TEKNİK ÜNİVERSİTESİ HAVACILIK
+ ENSTİTÜSÜ YÖNETMELİĞİ | 16.12.2019 |
+| 33855 | İSTANBUL TEKNİK ÜNİVERSİTESİ KRİTİK VE FONKSİYONEL
+ MALZEME TEKNOLOJİLERİ UYGULA | 08.10.2019 |
+| 33825 | İSTANBUL TEKNİK ÜNİVERSİTESİ TIBBİ CİHAZLAR UYGULAMA
+ VE ARAŞTIRMA MERKEZİ YÖNET | 29.09.2019 |
+| 31538 | İSTANBUL TEKNİK ÜNİVERSİTESİ NANOTEKNOLOJİ UYGULAMA
+ VE ARAŞTIRMA MERKEZİ (ITUna | 22.05.2019 |
 | 31520 | İSTANBUL TEKNİK ÜNİVERSİTESİ İKLİM DEĞİŞİKLİĞİ UYGULAMA VE ARAŞTIRMA MERKEZİ YÖN | 17.05.2019 |
-| 31444 | İSTANBUL TEKNİK ÜNİVERSİTESİ SOSYAL İNOVASYON UYGULAMA VE ARAŞTIRMA MERKEZİ YÖN | 21.04.2019 |
-| 31281 | İSTANBUL TEKNİK ÜNİVERSİTESİ TÜRK BOĞAZLARI DENİZCİLİK UYGULAMA VE ARAŞTIRMA ME | 25.02.2019 |
+| 31444 | İSTANBUL TEKNİK ÜNİVERSİTESİ SOSYAL İNOVASYON
+ UYGULAMA VE ARAŞTIRMA MERKEZİ YÖN | 21.04.2019 |
+| 31281 | İSTANBUL TEKNİK ÜNİVERSİTESİ TÜRK BOĞAZLARI DENİZCİLİK
+ UYGULAMA VE ARAŞTIRMA ME | 25.02.2019 |
 | 29023 | İSTANBUL TEKNİK ÜNİVERSİTESİ YAPAY ZEKA VE VERİ BİLİMİ UYGULAMA VEARAŞTIRMA MERK | 02.12.2018 |
 | 28941 | İSTANBUL TEKNİK ÜNİVERSİTESİ DOĞU AKDENİZOŞİNOGRAFİ VE LİMNOLOJİ UYGULAMA VE ARA | 06.11.2018 |
 | 24531 | İSTANBUL TEKNİK ÜNİVERSİTESİ İSTANBUL REGÜLASYON UYGULAMA VE ARAŞTIRMA MERKEZİ Y | 24.04.2018 |
-| 24445 | İSTANBUL TEKNİK ÜNİVERSİTESİ ÇİFT DİPLOMAYA YÖNELİK ULUSLARARASI ORTAK LİSANS P | 07.03.2018 |
+| 24445 | İSTANBUL TEKNİK ÜNİVERSİTESİ ÇİFT DİPLOMAYA YÖNELİK
+ ULUSLARARASI ORTAK LİSANS P | 07.03.2018 |
 | 23852 | İSTANBUL TEKNİK ÜNİVERSİTESİ HAVACILIK VE UZAY TEKNOLOJİLERİ UYGULAMA VE ARAŞTIR | 15.08.2017 |
-| 23368 | İSTANBUL TEKNİK ÜNİVERSİTESİ LİSANSÜSTÜ EĞİTİM VE ÖĞRETİM YÖNETMELİĞİ | 25.02.2017 |
-| 22644 | İSTANBUL TEKNİK ÜNİVERSİTESİ LİSANS EĞİTİM VE ÖĞRETİM YÖNETMELİĞİ | 11.07.2016 |
+| 23368 | İSTANBUL TEKNİK ÜNİVERSİTESİ LİSANSÜSTÜ EĞİTİM VE
+ ÖĞRETİM YÖNETMELİĞİ | 25.02.2017 |
+| 22644 | İSTANBUL TEKNİK ÜNİVERSİTESİ LİSANS
+ EĞİTİM VE ÖĞRETİM YÖNETMELİĞİ | 11.07.2016 |
 | 20458 | İSTANBUL TEKNİK ÜNİVERSİTESİ KUTUP ARAŞTIRMALARI UYGULAMA VE ARAŞTIRMA MERKEZİ Y | 17.01.2015 |
 | 19711 | İSTANBUL TEKNİK ÜNİVERSİTESİ PROF. DR. DİNCER TOPACIK ULUSAL MEMBRAN TEKNOLOJİLE | 26.05.2014 |
 | 19141 | İSTANBUL TEKNİK ÜNİVERSİTESİ GİRİŞİMCİLİK,İNOVASYON VE YÖNETİM UYGULAMA VE ARAŞT | 19.12.2013 |
@@ -63,5 +139,8 @@ Toplam: 57 yönetmelik
 | 10338 | İSTANBUL TEKNİK ÜNİVERSİTESİ AVRASYA YERBİLİMLERİ ENSTİTÜSÜ YÖNETMELİĞİ | 01.02.1997 |
 | 10339 | İSTANBUL TEKNİK ÜNİVERSİTESİ SÜREKLİ EĞİTİM MERKEZİ (SEM) YÖNETMELİĞİ | 04.02.1996 |
 | 10075 | İSTANBUL TEKNİK ÜNİVERSİTESİ AYDINLATMA TÜRK MİLLİ KOMİTESİ YÖNETMELİĞİ | 31.10.1995 |
-| 7164 | İSTANBUL TEKNİK ÜNİVERSİTESİ DİPLOMA, DİPLOMA DEFTERİ, MEZUNİYET BELGESİ İLE D | 03.09.1993 |
-| 7162 | İSTANBUL TEKNİK ÜNİVERSİTESİ İSTANBUL ARAŞTIRMA MERKEZİ YÖNETMELİĞİ | 29.07.1992 |
+| 7164 | İSTANBUL TEKNİK ÜNİVERSİTESİ
+ DİPLOMA, DİPLOMA DEFTERİ, MEZUNİYET BELGESİ İLE
+ D | 03.09.1993 |
+| 7162 | İSTANBUL TEKNİK ÜNİVERSİTESİ
+ İSTANBUL ARAŞTIRMA MERKEZİ YÖNETMELİĞİ | 29.07.1992 |

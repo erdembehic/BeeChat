@@ -1,0 +1,5 @@
+extend-exclude = ["external", "mevzuat", "parsed", "parsed_external", "atiflar"]
+
+[lint]
+select = ["E", "F"]
+ignore = ["E501"]
