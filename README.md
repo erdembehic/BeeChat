@@ -8,6 +8,31 @@ Open WebUI ──► API (FastAPI) ──► guard ──► Qdrant (hibrit eri�
  hesap/oturum   anahtar, hız sınırı         NVIDIA: embedding → rerank → LLM
 ```
 
+## Hızlı başlangıç (tek komut, Docker gerekmez)
+
+```bash
+pip install -r requirements.txt
+cp .env.example .env          # yalnızca NVIDIA_API_KEY satırını doldurun (build.nvidia.com, ücretsiz)
+python start.py               # indeksi kurar (ilk sefer birkaç dk) ve http://127.0.0.1:8000 adresini açar
+```
+
+- Anahtarsız deneme: `python start.py --demo` (embedding/rerank/LLM yerine basit yerel taklitler; yalnızca
+  arayüz ve akışı göstermek için, yanıt kalitesi gerçek sistemi yansıtmaz).
+- Aynı ağdaki cihazlardan erişim (ör. sunumda telefonlar): `HOST=0.0.0.0 python start.py`.
+- Web arayüzü: soru / durum analizi modu, akışlı yanıt, mevzuat.gov.tr bağlantılı kaynaklar, uyarı metni.
+  Anahtarsız `/ui/chat` ucu IP başına hız sınırlıdır; vekil arkasında `TRUST_PROXY=1` verin.
+- Vektörler `./qdrant_data` klasöründe dosya olarak tutulur (`QDRANT_PATH`); Qdrant sunucusu gerekmez.
+
+## Doğruluk ölçümü
+
+```bash
+python tools/eval_retrieval.py -v            # gerçek sistem: 29 altın soru (eval/gold.jsonl)
+python tools/eval_retrieval.py --offline     # anahtarsız taban çizgi
+```
+
+Çevrimdışı taban çizgi (yerine konan basit modellerle, 29 soru): doğru madde ilk 6 kaynakta %72,
+ilk sırada %35. NVIDIA modelleriyle ölçüm henüz yapılmadı.
+
 ## Kurulum (Docker, ~100 kullanıcı)
 
 ```bash

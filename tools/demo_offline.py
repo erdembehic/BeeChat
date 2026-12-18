@@ -61,13 +61,13 @@ def vec(text: str, idf) -> list[float]:
     return [x / norm for x in v]
 
 
-def setup() -> None:
-    """Gerçek veriyi bellek içi Qdrant'a indeksler ve NVIDIA çağrılarının yerine yerel taklitleri koyar."""
+def offline_retriever(top_k: int = 5) -> Retriever:
+    """Gerçek veriyi bellek içi Qdrant'a indeksler; embedding ve rerank yerine yerel taklitler."""
     t0 = time.time()
     chunks = load_all_chunks(cfg)
     idf, _ = build(chunks)
     client = QdrantClient(":memory:")
-    dcfg = Config(collection_name="demo", retrieve_top_k=20, rerank_top_k=5)
+    dcfg = Config(collection_name="demo", retrieve_top_k=20, rerank_top_k=top_k)
     indexer.DIM = DIM
     indexer.embed_documents = lambda texts: [vec(t, idf) for t in texts]
     retr_mod.embed_queries = lambda texts: [vec(t, idf) for t in texts]
@@ -82,8 +82,14 @@ def setup() -> None:
     indexer._ensure_collection(client, dcfg, recreate=False)
     indexer.index_chunks(client, dcfg, chunks)
     print(f"\nHazır: {len(chunks)} madde indekslendi ({time.time() - t0:.0f} sn)\n")
+    return Retriever(dcfg, client)
 
-    rag = RAGPipeline(dcfg, Retriever(dcfg, client))
+
+def setup() -> None:
+    """Demo: çevrimdışı retriever + API'deki NVIDIA çağrılarının yerine yerel taklitler."""
+    retriever = offline_retriever()
+    dcfg = retriever.cfg
+    rag = RAGPipeline(dcfg, retriever)
     main.get_rag = lambda: rag
     analiz = DurumAnalizoru(dcfg, rag.retriever)
     main.get_analiz = lambda: analiz
