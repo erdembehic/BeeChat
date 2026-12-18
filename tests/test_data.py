@@ -42,3 +42,11 @@ def test_refs_only_on_first_part_and_deduplicated():
             assert c.metadata["atiflar_list"] == []
         keys = [(a["no"], a["madde"]) for a in c.metadata["atiflar_list"]]
         assert len(keys) == len(set(keys))
+
+
+def test_regulation_titles_are_full_unique_and_itu_only():
+    titles = {c.metadata["mevzuatNo"]: c.metadata["baslik"] for c in CHUNKS if c.metadata["tur"] == "yonetmelik"}
+    assert all(t.startswith("İSTANBUL TEKNİK ÜNİVERSİTESİ") for t in titles.values())
+    assert len(set(titles.values())) == len(titles)
+    assert titles["22644"] == "İSTANBUL TEKNİK ÜNİVERSİTESİ LİSANS EĞİTİM VE ÖĞRETİM YÖNETMELİĞİ"
+    assert "31538" not in titles  # Ankara Müzik ve Güzel Sanatlar Üniversitesi yönetmeliği

@@ -89,6 +89,8 @@ def load_chunks(parsed_dir: Path, tur: str) -> list[Chunk]:
         meta_base = data["meta"]
         law = str(meta_base["mevzuatNo"])
         title = meta_base["baslik"]
+        if tur == "yonetmelik" and not title.startswith("İSTANBUL TEKNİK ÜNİVERSİTESİ"):
+            continue  # İTÜ dışı kurumların yönetmelikleri (ör. 31538) asistanın kapsamı dışındadır
         used: dict[str, int] = {}
 
         for bolum in data["bolumler"]:

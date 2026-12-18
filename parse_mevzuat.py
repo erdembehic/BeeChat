@@ -139,6 +139,23 @@ def atif_cikart(metin, kaynak_madde_no=None):
 
     return atiflar
 
+def extract_title(lines):
+    """İlk '=====' ayracından sonraki, satırlara bölünmüş belge başlığını birleştirir."""
+    sep = next((i for i, ln in enumerate(lines) if ln.startswith("=====")), None)
+    if sep is None:
+        return ""
+    parts = []
+    for raw in lines[sep + 1: sep + 12]:
+        if "\xa0" in raw and not raw.replace("\xa0", "").strip():
+            break  # başlık bloğunu bitiren NBSP'li satır
+        text = raw.strip()
+        if re.match(r"^(BİRİNCİ|İKİNCİ|BÖLÜM|MADDE|Madde|Amaç|GENEL)\b", text):
+            break
+        if text:
+            parts.append(text)
+    return " ".join(parts)
+
+
 def parse_file(filepath):
     """Tek bir yönetmelik dosyasını ayrıştır."""
     text = filepath.read_text(encoding="utf-8")
@@ -183,6 +200,9 @@ def parse_file(filepath):
     meta["baslik"] = " ".join(ln for ln in title_lines if ln and "YÖNETMELİĞİ" in ln or "KARARI" in ln or "YÖNETMELİK" in ln)
     if not meta["baslik"]:
         meta["baslik"] = " ".join(title_lines[:3])
+    full_title = extract_title(lines)
+    if "YÖNETMELİ" in full_title.upper():
+        meta["baslik"] = full_title
 
     pending_baslik = []  # Madde başlığı olabilecek satırlar
 
