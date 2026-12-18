@@ -12,6 +12,7 @@ COPY --chown=app:app api ./api
 COPY --chown=app:app parsed ./parsed
 COPY --chown=app:app parsed_external ./parsed_external
 COPY --chown=app:app atiflar ./atiflar
+COPY --chown=app:app web ./web
 
 USER app
 EXPOSE 8000

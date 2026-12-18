@@ -5,7 +5,8 @@ Yerine konanlar (yalnızca bu demoda): embedding → kelime kökü + IDF vektör
 LLM → en alakalı maddeden alıntı, LLM sınıflandırıcı → kapalı (alaka eşiği devrede).
 Gerçek NVIDIA modelleriyle sonuçlar daha iyi olur.
 
-  python tools/demo_offline.py
+  python tools/demo_offline.py            # senaryoları terminalde çalıştırır
+  python tools/demo_offline.py --serve    # web arayüzünü http://127.0.0.1:8000 adresinde açar
 """
 import hashlib
 import math
@@ -16,18 +17,19 @@ import time
 from collections import Counter
 from pathlib import Path
 
-os.environ.update(API_KEYS="demo", NVIDIA_RPM="0", RATE_PER_MIN="12", RATE_PER_DAY="1000", LOG_LEVEL="ERROR")
+os.environ.update(API_KEYS="demo", WEB_UI="1", NVIDIA_RPM="0", RATE_PER_MIN="12", RATE_PER_DAY="1000", LOG_LEVEL="ERROR")
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from fastapi.testclient import TestClient  # noqa: E402
 from qdrant_client import QdrantClient  # noqa: E402
 
 from api import main  # noqa: E402
-from rag import guard, indexer, retriever as retr_mod  # noqa: E402
+from rag import guard, indexer, retriever as retr_mod, situation  # noqa: E402
 from rag.chunker import load_all_chunks  # noqa: E402
 from rag.config import Config, cfg  # noqa: E402
 from rag.pipeline import RAGPipeline  # noqa: E402
 from rag.retriever import Retriever  # noqa: E402
+from rag.situation import DurumAnalizoru  # noqa: E402
 
 DIM = 1024
 STOP = {"ve", "ile", "bir", "bu", "için", "olan", "veya", "gibi", "nasıl", "nedir", "kaç", "ne", "mi", "mı",
@@ -59,7 +61,8 @@ def vec(text: str, idf) -> list[float]:
     return [x / norm for x in v]
 
 
-def main_demo() -> None:
+def setup() -> None:
+    """Gerçek veriyi bellek içi Qdrant'a indeksler ve NVIDIA çağrılarının yerine yerel taklitleri koyar."""
     t0 = time.time()
     chunks = load_all_chunks(cfg)
     idf, _ = build(chunks)
@@ -82,6 +85,9 @@ def main_demo() -> None:
 
     rag = RAGPipeline(dcfg, Retriever(dcfg, client))
     main.get_rag = lambda: rag
+    analiz = DurumAnalizoru(dcfg, rag.retriever)
+    main.get_analiz = lambda: analiz
+    situation.llm.complete = lambda *a, **kw: llm_resp("{}")
     main.guard.classify_query = lambda q: guard.Verdict(True, "ok", None, q)
     guard.RELEVANCE_MIN = 0.55
 
@@ -92,6 +98,15 @@ def main_demo() -> None:
             yield f"**{m.group(1)} — {m.group(2)}**\n> {m.group(3).strip()[:420]}…", "text"
 
     main.llm.stream = fake_llm
+
+
+def llm_resp(text: str):
+    from rag.llm import LLMResponse
+    return LLMResponse(text=text, thinking="")
+
+
+def main_demo() -> None:
+    setup()
 
     def ask(c, q, user="ayse", show_sources=True):
         r = c.post("/v1/chat/completions", headers={"Authorization": "Bearer demo", "X-OpenWebUI-User-Id": user},
@@ -128,5 +143,13 @@ def main_demo() -> None:
     print()
 
 
+def serve() -> None:
+    import uvicorn
+    setup()
+    host, port = os.environ.get("HOST", "127.0.0.1"), int(os.environ.get("PORT", "8000"))
+    print(f"Web arayüzü: http://{'127.0.0.1' if host == '0.0.0.0' else host}:{port}  (Ctrl+C ile durdurun)")
+    uvicorn.run(main.app, host=host, port=port, log_level="warning")
+
+
 if __name__ == "__main__":
-    main_demo()
+    serve() if "--serve" in sys.argv else main_demo()

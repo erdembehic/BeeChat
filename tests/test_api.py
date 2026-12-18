@@ -15,7 +15,8 @@ BODY = {"model": "beechat", "messages": [{"role": "user", "content": "Azami öğ
 
 
 def _chunk():
-    meta = {"mevzuatNo": "22644", "baslik": "İTÜ Lisans Yönetmeliği", "maddeNo": 5, "maddeEtiket": "Madde 5"}
+    meta = {"mevzuatNo": "22644", "baslik": "İTÜ Lisans Yönetmeliği", "maddeNo": 5, "maddeEtiket": "Madde 5",
+            "kaynak": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=22644&MevzuatTur=8&MevzuatTertip=5"}
     return RetrievedChunk(Chunk("22644_madde_5", "Azami süre yedi yıldır.", meta), 3.0, "dense")
 
 
@@ -167,3 +168,71 @@ def test_full_queue_rejects_immediately_without_blocking(monkeypatch):
     t0 = time.monotonic()
     assert main._acquire_slot() is False
     assert time.monotonic() - t0 < 0.5
+
+
+# ── Yerleşik web arayüzü ─────────────────────────────────────────────────────
+
+def _events(r):
+    return [json.loads(line[6:]) for line in r.text.split("\n\n") if line.startswith("data: ")]
+
+
+def web(c, text, **headers):
+    return c.post("/ui/chat", json={"messages": [{"role": "user", "content": text}]}, headers=headers)
+
+
+def test_web_ui_off_by_default(env):
+    c, _ = env
+    assert c.get("/").status_code == 404
+    assert web(c, "Azami öğrenim süresi nedir?").status_code == 404
+
+
+def test_web_ui_streams_answer_and_linked_sources(env, monkeypatch):
+    c, calls = env
+    monkeypatch.setattr(main, "WEB_UI", True)
+    page = c.get("/")
+    assert page.status_code == 200 and "BeeChat" in page.text
+    assert "frame-ancestors 'none'" in page.headers["content-security-policy"]
+
+    ev = _events(web(c, "Azami öğrenim süresi nedir?"))
+    assert "".join(e.get("t", "") for e in ev) == "Azami süre yedi yıldır."  # düşünce metni sızmaz
+    done = ev[-1]
+    assert done["done"] and done["outcome"] == "ok"
+    assert done["sources"] == [{"belge": "İTÜ Lisans Yönetmeliği", "madde": "Madde 5",
+                                "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=22644&MevzuatTur=8&MevzuatTertip=5"}]
+    # önbellekten gelen yanıt da kaynaklarını taşır
+    again = _events(web(c, "azami  öğrenim süresi nedir?"))
+    assert again[-1]["outcome"] == "cache" and again[-1]["sources"] == done["sources"]
+    assert calls["llm"] == 1
+
+
+def test_web_ui_blocks_off_topic(env, monkeypatch):
+    c, calls = env
+    monkeypatch.setattr(main, "WEB_UI", True)
+    ev = _events(web(c, "Bana kek tarifi ver"))
+    assert ev[-1]["outcome"].startswith("blocked") and ev[-1]["sources"] == []
+    assert calls["llm"] == 0
+
+
+def test_web_ui_rate_limit_per_ip(env, monkeypatch):
+    c, _ = env
+    monkeypatch.setattr(main, "WEB_UI", True)
+    monkeypatch.setattr(main, "TRUST_PROXY", True)
+    monkeypatch.setattr(main, "_per_min", SlidingWindowLimiter(2, 60))
+    a = {"X-Forwarded-For": "1.1.1.1"}
+    assert [web(c, "Merhaba", **a).status_code for _ in range(3)] == [200, 200, 429]
+    assert web(c, "Merhaba", **{"X-Forwarded-For": "2.2.2.2"}).status_code == 200
+    # istemcinin uydurduğu soldaki adres dikkate alınmaz; vekilin eklediği en sağdaki kullanılır
+    assert web(c, "Merhaba", **{"X-Forwarded-For": "9.9.9.9, 1.1.1.1"}).status_code == 429
+
+
+def test_openai_endpoint_closed_when_only_web_ui(env, monkeypatch):
+    c, _ = env
+    monkeypatch.setattr(main, "API_KEYS", [])
+    monkeypatch.setattr(main, "ALLOW_NO_AUTH", False)
+    assert ask(c, "Azami öğrenim süresi nedir?").status_code == 401
+
+
+def test_footer_has_links(env):
+    c, _ = env
+    text = ask(c, "Azami öğrenim süresi nedir?").json()["choices"][0]["message"]["content"]
+    assert "[İTÜ Lisans Yönetmeliği — Madde 5](https://www.mevzuat.gov.tr/" in text

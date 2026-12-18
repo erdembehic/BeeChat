@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BeeChat · İTÜ Mevzuat Asistanı</title>
+<meta name="description" content="İTÜ yönetmelikleri ve ilgili kanunlar üzerinde kaynak gösteren soru-cevap asistanı.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3l11 6.5v13L16 29 5 22.5v-13z' fill='%23d9a400'/%3E%3C/svg%3E">
+<style>
+:root {
+  --bg: #f6f7f9; --panel: #ffffff; --ink: #17202b; --muted: #5d6877; --line: #e2e6ec;
+  --accent: #0b4f8a; --accent-ink: #ffffff; --accent-soft: #e8f0f8; --honey: #c99700;
+  --user: #0b4f8a; --user-ink: #ffffff; --warn-bg: #fff8e6; --warn-line: #f0d690; --err: #b42318;
+  --radius: 14px; --shadow: 0 1px 2px rgba(16,24,40,.06), 0 1px 3px rgba(16,24,40,.08);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f141a; --panel: #161d26; --ink: #e7ecf2; --muted: #9aa6b5; --line: #263140;
+    --accent: #5aa3e6; --accent-ink: #08121c; --accent-soft: #1b2a3a; --honey: #e3b62f;
+    --user: #2b5f8f; --user-ink: #f2f6fb; --warn-bg: #2a2412; --warn-line: #5a4a1a; --err: #f97066;
+    --shadow: none;
+  }
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  display: flex; flex-direction: column;
+}
+header {
+  background: var(--panel); border-bottom: 1px solid var(--line);
+  padding: 12px 16px; display: flex; align-items: center; gap: 12px;
+}
+.logo { width: 34px; height: 34px; flex: none; }
+.brand h1 { font-size: 17px; margin: 0; line-height: 1.2; }
+.brand p { margin: 0; font-size: 13px; color: var(--muted); }
+.modes { margin-left: auto; display: flex; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 3px; }
+.modes button {
+  border: 0; background: transparent; color: var(--muted); font: inherit; font-size: 14px;
+  padding: 6px 12px; border-radius: 7px; cursor: pointer; white-space: nowrap;
+}
+.modes button[aria-pressed="true"] { background: var(--panel); color: var(--ink); box-shadow: var(--shadow); font-weight: 600; }
+main { flex: 1; overflow-y: auto; }
+.wrap { max-width: 820px; margin: 0 auto; padding: 20px 16px 8px; }
+.intro { text-align: center; padding: 28px 0 8px; }
+.intro h2 { margin: 0 0 6px; font-size: 22px; }
+.intro p { margin: 0 auto; color: var(--muted); max-width: 560px; }
+.stats { display: flex; justify-content: center; gap: 22px; flex-wrap: wrap; margin: 18px 0 6px; }
+.stat b { display: block; font-size: 20px; color: var(--accent); }
+.stat span { font-size: 13px; color: var(--muted); }
+.examples { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 10px; margin: 18px 0 4px; }
+.examples button {
+  text-align: left; background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
+  padding: 11px 13px; font: inherit; font-size: 14px; color: var(--ink); cursor: pointer;
+}
+.examples button:hover { border-color: var(--accent); }
+.examples small { display: block; color: var(--muted); font-size: 12px; margin-bottom: 2px; }
+.msg { display: flex; margin: 14px 0; }
+.msg.user { justify-content: flex-end; }
+.bubble { max-width: 100%; border-radius: var(--radius); padding: 12px 15px; overflow-wrap: anywhere; }
+.user .bubble { background: var(--user); color: var(--user-ink); max-width: 85%; white-space: pre-wrap; }
+.bot .bubble { background: var(--panel); border: 1px solid var(--line); box-shadow: var(--shadow); width: 100%; }
+.tag { display: inline-block; font-size: 12px; font-weight: 600; color: var(--honey); margin-bottom: 4px; }
+.answer p { margin: 0 0 10px; } .answer p:last-child { margin-bottom: 0; }
+.answer ul, .answer ol { margin: 0 0 10px; padding-left: 22px; }
+.answer h3, .answer h4 { margin: 12px 0 6px; font-size: 16px; }
+.answer blockquote { margin: 0 0 10px; padding: 4px 12px; border-left: 3px solid var(--line); color: var(--muted); }
+.answer code { background: var(--bg); padding: 1px 5px; border-radius: 5px; font-size: 14px; }
+.sources { margin-top: 12px; border-top: 1px solid var(--line); padding-top: 10px; }
+.sources h4 { margin: 0 0 8px; font-size: 13px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+.src { display: flex; gap: 10px; align-items: baseline; padding: 7px 10px; border-radius: 9px; background: var(--accent-soft); margin-bottom: 6px; font-size: 14px; }
+.src .n { flex: none; font-weight: 700; color: var(--accent); }
+.src a { color: var(--accent); text-decoration: none; } .src a:hover { text-decoration: underline; }
+.src .m { color: var(--muted); white-space: nowrap; }
+.typing { display: inline-flex; gap: 4px; padding: 4px 0; }
+.typing i { width: 7px; height: 7px; border-radius: 50%; background: var(--muted); animation: b 1s infinite ease-in-out; }
+.typing i:nth-child(2) { animation-delay: .15s; } .typing i:nth-child(3) { animation-delay: .3s; }
+@keyframes b { 0%, 80%, 100% { opacity: .25; } 40% { opacity: 1; } }
+.error { color: var(--err); }
+footer { background: var(--panel); border-top: 1px solid var(--line); }
+form { max-width: 820px; margin: 0 auto; padding: 12px 16px 6px; display: flex; gap: 10px; align-items: flex-end; }
+textarea {
+  flex: 1; resize: none; min-height: 48px; max-height: 180px; font: inherit; color: var(--ink);
+  background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px;
+}
+textarea:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+.send { border: 0; background: var(--accent); color: var(--accent-ink); font: inherit; font-weight: 600; border-radius: 12px; padding: 0 18px; height: 48px; cursor: pointer; }
+.send:disabled { opacity: .5; cursor: default; }
+.note { max-width: 820px; margin: 0 auto; padding: 0 16px 10px; font-size: 12px; color: var(--muted); display: flex; justify-content: space-between; gap: 10px; }
+.note button { border: 0; background: none; color: var(--accent); font: inherit; cursor: pointer; padding: 0; white-space: nowrap; }
+.disclaimer { background: var(--warn-bg); border: 1px solid var(--warn-line); border-radius: 10px; padding: 9px 12px; font-size: 13px; margin-top: 16px; }
+@media (max-width: 560px) {
+  header { flex-wrap: wrap; }
+  .modes { margin-left: 0; width: 100%; } .modes button { flex: 1; }
+  .brand p { display: none; }
+}
+</style>
+</head>
+<body>
+<header>
+  <svg class="logo" viewBox="0 0 32 32" aria-hidden="true">
+    <path d="M16 2.5l11.5 6.75v13.5L16 29.5 4.5 22.75V9.25z" fill="var(--honey)"/>
+    <path d="M11 13h10M11 16.5h10M11 20h6" stroke="#1b1300" stroke-width="2" stroke-linecap="round"/>
+  </svg>
+  <div class="brand">
+    <h1>BeeChat</h1>
+    <p>İTÜ mevzuatı üzerinde kaynak gösteren asistan</p>
+  </div>
+  <div class="modes" role="group" aria-label="Mod">
+    <button type="button" data-mode="soru" aria-pressed="true">Soru sor</button>
+    <button type="button" data-mode="analiz" aria-pressed="false">Durum analizi</button>
+  </div>
+</header>
+
+<main id="scroll">
+  <div class="wrap" id="chat">
+    <section class="intro" id="intro">
+      <h2 id="intro-title">Yönetmeliklere dair sorunu yaz</h2>
+      <p id="intro-text">Yanıtlar yalnızca İTÜ yönetmelikleri ve bunların atıf yaptığı kanunlardan üretilir; her yanıtın altında dayandığı maddeler bağlantılarıyla listelenir.</p>
+      <div class="stats">
+        <div class="stat"><b>56</b><span>İTÜ yönetmeliği</span></div>
+        <div class="stat"><b>47</b><span>atıf yapılan kanun / KHK</span></div>
+        <div class="stat"><b>10.600+</b><span>madde, çapraz atıflı</span></div>
+      </div>
+      <div class="examples" id="examples"></div>
+      <div class="disclaimer">BeeChat bilgilendirme amaçlıdır, resmî görüş veya hukuki danışmanlık değildir. Kesin işlem için ilgili birime ve mevzuatın güncel metnine başvurun.</div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <form id="form" autocomplete="off">
+    <textarea id="input" rows="1" maxlength="1500" placeholder="Sorunu yaz…" aria-label="Mesaj"></textarea>
+    <button class="send" id="send" type="submit">Gönder</button>
+  </form>
+  <div class="note">
+    <span>Kişisel bilgilerinizi (T.C. kimlik no, öğrenci no vb.) yazmayın. Konuşmalar saklanmaz.</span>
+    <button type="button" id="reset">Yeni sohbet</button>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const EXAMPLES = {
+    soru: [
+      ["Lisans", "Lisans öğrencisi için azami öğrenim süresi nedir?"],
+      ["Sınavlar", "Mazeret sınavına kimler girebilir?"],
+      ["Disiplin", "Disiplin cezası alan öğrencinin kaydı silinir mi?"],
+      ["Lisansüstü", "Yüksek lisans tez savunmasında jüri nasıl oluşur?"],
+    ],
+    analiz: [
+      ["Durum", "3. sınıftayım, GNO'm 1,85 ve iki dersten FF aldım. Sınamalı duruma düşer miyim, ne yapmalıyım?"],
+      ["Durum", "Yüksek lisanstayım, 4. yarıyılı bitirdim ama tez önerim henüz kabul edilmedi. Süre aşımı olur mu?"],
+      ["Durum", "Sağlık raporum nedeniyle final sınavına giremedim. Haklarım nelerdir?"],
+    ],
+  };
+  const INTRO = {
+    soru: ["Yönetmeliklere dair sorunu yaz", "Yanıtlar yalnızca İTÜ yönetmelikleri ve bunların atıf yaptığı kanunlardan üretilir; her yanıtın altında dayandığı maddeler bağlantılarıyla listelenir."],
+    analiz: ["Durumunu anlat, ilgili maddeleri bulalım", "Sınıfını, not ortalamanı, dönemini ve yaşadığın sorunu yaz. BeeChat durumunla ilgili maddeleri bulur, sonuçları ve atman gereken adımları maddelere dayanarak açıklar."],
+  };
+  const $ = (id) => document.getElementById(id);
+  const chat = $("chat"), input = $("input"), send = $("send"), scroller = $("scroll");
+  let mode = "soru", busy = false, history = [];
+
+  function renderExamples() {
+    const box = $("examples");
+    box.textContent = "";
+    for (const [label, text] of EXAMPLES[mode]) {
+      const b = document.createElement("button");
+      b.type = "button";
+      const s = document.createElement("small"); s.textContent = label;
+      b.append(s, document.createTextNode(text));
+      b.onclick = () => ask(text);
+      box.append(b);
+    }
+    $("intro-title").textContent = INTRO[mode][0];
+    $("intro-text").textContent = INTRO[mode][1];
+    input.placeholder = mode === "soru" ? "Sorunu yaz…" : "Durumunu anlat: sınıf, GNO, dönem, sorun…";
+  }
+
+  for (const b of document.querySelectorAll(".modes button")) {
+    b.onclick = () => {
+      mode = b.dataset.mode;
+      for (const o of document.querySelectorAll(".modes button")) o.setAttribute("aria-pressed", String(o === b));
+      history = [];
+      renderExamples();
+      input.focus();
+    };
+  }
+
+  // Güvenli, küçük markdown: önce HTML kaçışı, sonra kalın/italik/kod, liste, başlık, alıntı, paragraf.
+  const esc = (s) => s.replace(/[&<>"']/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+  function inline(s) {
+    return esc(s)
+      .replace(/`([^`]+)`/g, "<code>$1</code>")
+      .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+      .replace(/(^|[\s(])\*([^*\s][^*]*)\*/g, "$1<em>$2</em>");
+  }
+  function md(text) {
+    const out = []; let list = null, para = [];
+    const flushPara = () => { if (para.length) { out.push("<p>" + para.map(inline).join("<br>") + "</p>"); para = []; } };
+    const flushList = () => { if (list) { out.push(`<${list.tag}>` + list.items.map((i) => "<li>" + inline(i) + "</li>").join("") + `</${list.tag}>`); list = null; } };
+    for (const raw of text.split("\n")) {
+      const line = raw.trimEnd();
+      let m;
+      if (!line.trim()) { flushPara(); flushList(); continue; }
+      if (/^-{3,}$/.test(line.trim())) { flushPara(); flushList(); continue; }
+      if ((m = line.match(/^#{1,4}\s+(.*)/))) { flushPara(); flushList(); out.push("<h4>" + inline(m[1]) + "</h4>"); continue; }
+      if ((m = line.match(/^>\s?(.*)/))) { flushPara(); flushList(); out.push("<blockquote>" + inline(m[1]) + "</blockquote>"); continue; }
+      if ((m = line.match(/^\s*[-*•]\s+(.*)/))) { flushPara(); if (!list || list.tag !== "ul") { flushList(); list = {tag: "ul", items: []}; } list.items.push(m[1]); continue; }
+      if ((m = line.match(/^\s*\d+[.)]\s+(.*)/))) { flushPara(); if (!list || list.tag !== "ol") { flushList(); list = {tag: "ol", items: []}; } list.items.push(m[1]); continue; }
+      flushList(); para.push(line);
+    }
+    flushPara(); flushList();
+    return out.join("");
+  }
+
+  function addUser(text) {
+    $("intro")?.remove();
+    const row = document.createElement("div"); row.className = "msg user";
+    const b = document.createElement("div"); b.className = "bubble"; b.textContent = text;
+    row.append(b); chat.append(row);
+  }
+  function addBot() {
+    const row = document.createElement("div"); row.className = "msg bot";
+    const b = document.createElement("div"); b.className = "bubble";
+    if (mode === "analiz") { const t = document.createElement("div"); t.className = "tag"; t.textContent = "Durum analizi"; b.append(t); }
+    const ans = document.createElement("div"); ans.className = "answer";
+    ans.innerHTML = '<span class="typing"><i></i><i></i><i></i></span>';
+    b.append(ans); row.append(b); chat.append(row);
+    return {bubble: b, ans};
+  }
+  function renderSources(bubble, sources) {
+    if (!sources || !sources.length) return;
+    const box = document.createElement("div"); box.className = "sources";
+    const h = document.createElement("h4"); h.textContent = "Dayanılan maddeler"; box.append(h);
+    sources.forEach((s, i) => {
+      const row = document.createElement("div"); row.className = "src";
+      const n = document.createElement("span"); n.className = "n"; n.textContent = i + 1;
+      const name = document.createElement(s.url ? "a" : "span");
+      if (s.url) { name.href = s.url; name.target = "_blank"; name.rel = "noopener noreferrer"; }
+      name.textContent = s.belge;
+      const m = document.createElement("span"); m.className = "m"; m.textContent = "· " + s.madde;
+      const wrap = document.createElement("span"); wrap.append(name, " ", m);
+      row.append(n, wrap); box.append(row);
+    });
+    bubble.append(box);
+  }
+  const stick = () => { scroller.scrollTop = scroller.scrollHeight; };
+
+  async function ask(text) {
+    text = text.trim();
+    if (!text || busy) return;
+    busy = true; send.disabled = true; input.value = ""; autosize();
+    addUser(text);
+    const {bubble, ans} = addBot(); stick();
+    const messages = [...history.slice(-2).map((c) => ({role: "user", content: c})), {role: "user", content: text}];
+    let acc = "";
+    try {
+      const res = await fetch("/ui/chat", {
+        method: "POST", headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({model: mode === "analiz" ? "beechat-analiz" : "beechat", messages, stream: true}),
+      });
+      if (!res.ok) {
+        let msg = "İstek işlenemedi (" + res.status + ").";
+        try { msg = (await res.json()).error.message; } catch {}
+        throw new Error(msg);
+      }
+      const reader = res.body.getReader(), dec = new TextDecoder();
+      let buf = "";
+      for (;;) {
+        const {value, done} = await reader.read();
+        if (done) break;
+        buf += dec.decode(value, {stream: true});
+        let i;
+        while ((i = buf.indexOf("\n\n")) >= 0) {
+          const ev = buf.slice(0, i); buf = buf.slice(i + 2);
+          if (!ev.startsWith("data: ")) continue;
+          const data = JSON.parse(ev.slice(6));
+          if (data.t) { acc += data.t; ans.innerHTML = md(acc); stick(); }
+          if (data.done) {
+            renderSources(bubble, data.sources);
+            if (data.outcome === "ok" || data.outcome === "cache") history.push(text);
+          }
+        }
+      }
+      if (!acc) ans.innerHTML = md("Yanıt alınamadı. Lütfen tekrar deneyin.");
+    } catch (e) {
+      ans.innerHTML = '<span class="error">' + esc(e.message || "Bağlantı hatası.") + "</span>";
+    } finally {
+      busy = false; send.disabled = false; input.focus(); stick();
+    }
+  }
+
+  function autosize() { input.style.height = "auto"; input.style.height = Math.min(input.scrollHeight, 180) + "px"; }
+  input.addEventListener("input", autosize);
+  input.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); ask(input.value); }
+  });
+  $("form").addEventListener("submit", (e) => { e.preventDefault(); ask(input.value); });
+  $("reset").onclick = () => { location.reload(); };
+  renderExamples();
+})();
+</script>
+</body>
+</html>

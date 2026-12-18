@@ -126,6 +126,7 @@ def load_chunks(parsed_dir: Path, tur: str) -> list[Chunk]:
                         metadata={
                             "mevzuatNo":    law,
                             "baslik":       title,
+                            "kaynak":       meta_base.get("kaynak", ""),
                             "tur":          tur,
                             "maddeNo":      madde["no"],
                             "maddeEtiket":  etiket,

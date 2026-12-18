@@ -79,3 +79,26 @@ def test_retrieve_multi_merges_queries(retr):
 def test_reindexing_is_idempotent(retr):
     indexer.index_chunks(retr.client, retr.cfg, CHUNKS)
     assert retr.client.count("test").count == len(CHUNKS)
+
+
+def test_index_resume_only_adds_missing():
+    from qdrant_client import QdrantClient
+
+    from rag import indexer
+    from rag.config import Config
+    from rag.models import Chunk
+
+    c = QdrantClient(":memory:")
+    cfg = Config(collection_name="resume")
+    chunks = [Chunk(f"1_madde_{i}", f"metin {i}", {"mevzuatNo": "1", "tur": "kanun"}) for i in range(5)]
+    orig_dim, orig_embed = indexer.DIM, indexer.embed_documents
+    try:
+        indexer.DIM = 4
+        indexer.embed_documents = lambda texts: [[1.0, 0.0, 0.0, 0.0] for _ in texts]
+        indexer._ensure_collection(c, cfg, recreate=False)
+        indexer.index_chunks(c, cfg, chunks[:2])
+        assert [x.id for x in indexer._missing(c, cfg, chunks)] == [f"1_madde_{i}" for i in (2, 3, 4)]
+        indexer.index_chunks(c, cfg, indexer._missing(c, cfg, chunks))
+        assert indexer._missing(c, cfg, chunks) == []
+    finally:
+        indexer.DIM, indexer.embed_documents = orig_dim, orig_embed

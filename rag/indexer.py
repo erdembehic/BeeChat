@@ -55,6 +55,26 @@ def index_chunks(client: QdrantClient, cfg: Config, chunks: list[Chunk]) -> None
         client.upsert(collection_name=cfg.collection_name, points=points)
 
 
+def _missing(client: QdrantClient, cfg: Config, chunks: list[Chunk]) -> list[Chunk]:
+    """Koleksiyonda henüz olmayan chunk'lar (yarıda kalan indekslemeyi sürdürmek için)."""
+    out: list[Chunk] = []
+    for i in range(0, len(chunks), 256):
+        batch = chunks[i : i + 256]
+        have = {str(r.id) for r in client.retrieve(cfg.collection_name, [point_id(c.id) for c in batch],
+                                                   with_payload=False, with_vectors=False)}
+        out += [c for c in batch if point_id(c.id) not in have]
+    return out
+
+
+def index_status(cfg: Config = default_cfg, client: QdrantClient | None = None) -> tuple[int, int]:
+    """(indeksteki eksik chunk sayısı, toplam chunk sayısı)."""
+    client = client or get_client(cfg)
+    chunks = load_all_chunks(cfg)
+    if cfg.collection_name not in {c.name for c in client.get_collections().collections}:
+        return len(chunks), len(chunks)
+    return len(_missing(client, cfg, chunks)), len(chunks)
+
+
 def build_index(cfg: Config = default_cfg, recreate: bool = False,
                 client: QdrantClient | None = None) -> None:
     client = client or get_client(cfg)
@@ -62,13 +82,15 @@ def build_index(cfg: Config = default_cfg, recreate: bool = False,
     chunks = load_all_chunks(cfg)
     ids = [c.id for c in chunks]
     assert len(ids) == len(set(ids)), "Chunk ID'leri benzersiz olmalı"
-    index_chunks(client, cfg, chunks)
+    todo = chunks if recreate else _missing(client, cfg, chunks)
+    if len(todo) < len(chunks):
+        print(f"{len(chunks) - len(todo)} chunk zaten indekste; {len(todo)} chunk eklenecek.")
+    index_chunks(client, cfg, todo)
     client.update_collection(
         collection_name=cfg.collection_name,
         optimizers_config=OptimizersConfigDiff(indexing_threshold=20_000),
     )
-    print(f"\n✓ {len(chunks)} chunk indekslendi.")
-
+    print(f"\n✓ {len(chunks)} chunk indekste.")
 
 if __name__ == "__main__":
     build_index()

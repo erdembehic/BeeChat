@@ -14,17 +14,18 @@ import threading
 import time
 import uuid
 from contextlib import asynccontextmanager
+from pathlib import Path
 from typing import Iterator
 
 import anyio.to_thread
 from fastapi import Depends, FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import JSONResponse, StreamingResponse
+from fastapi.responses import FileResponse, JSONResponse, StreamingResponse
 from pydantic import BaseModel, Field, field_validator
 
 from rag import guard, llm
 from rag.cache import TTLCache
-from rag.context import sources_footer
+from rag.context import footer_from_items, source_items
 from rag.pipeline import Prepared, RAGPipeline
 from rag.ratelimit import GateTimeout, SlidingWindowLimiter
 from rag.situation import DurumAnalizoru
@@ -48,6 +49,11 @@ MAX_QUEUE = _int("MAX_QUEUE", MAX_CONCURRENT * 3)
 QUEUE_TIMEOUT = float(os.environ.get("QUEUE_TIMEOUT", "25"))
 THREADS = _int("API_THREADS", 64)
 MAX_BODY_BYTES = _int("MAX_BODY_BYTES", 64 * 1024)
+# Yerleşik web arayüzü: "/" sayfası ve anahtarsız /ui/chat ucu (IP başına hız sınırlı).
+WEB_UI = os.environ.get("WEB_UI") == "1"
+# Ters vekil (Caddy/nginx) arkasında gerçek istemci IP'si X-Forwarded-For'dan okunur.
+TRUST_PROXY = os.environ.get("TRUST_PROXY") == "1"
+WEB_DIR = Path(__file__).resolve().parent.parent / "web"
 
 MODELS = ("beechat", "beechat-analiz")
 REPLY_BUSY = "Sistem şu anda çok yoğun. Lütfen birkaç saniye sonra tekrar deneyin."
@@ -84,8 +90,9 @@ def get_analiz() -> DurumAnalizoru:
 
 @asynccontextmanager
 async def lifespan(_: FastAPI):
-    if not API_KEYS and not ALLOW_NO_AUTH:
-        raise RuntimeError("API_KEYS tanımlı değil. Geliştirme için ALLOW_NO_AUTH=1 kullanın.")
+    if not API_KEYS and not ALLOW_NO_AUTH and not WEB_UI:
+        raise RuntimeError("API_KEYS tanımlı değil. Yalnızca web arayüzü için WEB_UI=1, "
+                           "geliştirme için ALLOW_NO_AUTH=1 kullanın.")
     anyio.to_thread.current_default_thread_limiter().total_tokens = THREADS
     yield
 
@@ -118,6 +125,8 @@ def _err(message: str, kind: str) -> dict:
 def require_auth(request: Request) -> None:
     if not API_KEYS and ALLOW_NO_AUTH:
         return
+    if not API_KEYS:  # yalnızca WEB_UI açık: OpenAI uyumlu uç kapalı kalır
+        raise HTTPException(401, "API anahtarı tanımlı değil.", headers={"WWW-Authenticate": "Bearer"})
     header = request.headers.get("authorization", "")
     token = header[7:].strip() if header.lower().startswith("bearer ") else ""
     ok = False
@@ -131,7 +140,15 @@ def client_id(request: Request) -> str:
     """Open WebUI ENABLE_FORWARD_USER_INFO_HEADERS ile kullanıcı kimliğini iletir;
     API yalnızca anahtarı doğrulanmış çağrıları kabul ettiği için bu başlığa güvenilir."""
     uid = request.headers.get("x-openwebui-user-id")
-    return f"u:{uid}" if uid else f"ip:{request.client.host if request.client else '?'}"
+    return f"u:{uid}" if uid else client_ip(request)
+
+
+def client_ip(request: Request) -> str:
+    if TRUST_PROXY:
+        fwd = request.headers.get("x-forwarded-for", "")
+        if fwd:
+            return "ip:" + fwd.split(",")[-1].strip()  # en sağdaki: vekilimizin gördüğü adres
+    return f"ip:{request.client.host if request.client else '?'}"
 
 
 # ── İstek şeması (OpenAI) ────────────────────────────────────────────────── #
@@ -179,7 +196,8 @@ def _acquire_slot() -> bool:
 
 
 def _generate(rid: str, analiz: bool, current: str, previous: str | None, info: dict) -> Iterator[str]:
-    """Metin parçaları üretir. info["outcome"] günlük için doldurulur."""
+    """Yanıt metnini parça parça üretir. info["outcome"] günlük için, info["sources"] ise
+    gösterilecek kaynaklar için doldurulur (metne eklenmez; biçimi çağıran uç seçer)."""
     try:
         verdict = guard.screen(current, previous)
         if not verdict.allowed:
@@ -191,7 +209,8 @@ def _generate(rid: str, analiz: bool, current: str, previous: str | None, info: 
         cached = _answers.get(key)
         if cached:
             info["outcome"] = "cache"
-            yield cached
+            info["sources"] = cached["sources"]
+            yield cached["text"]
             return
 
         if not _acquire_slot():
@@ -221,10 +240,8 @@ def _generate(rid: str, analiz: bool, current: str, previous: str | None, info: 
                 info["outcome"] = "empty_answer"
                 yield REPLY_EMPTY_ANSWER
                 return
-            footer = sources_footer(prep.chunks)
-            if footer:
-                yield footer
-            _answers.set(key, "".join(parts) + footer)
+            info["sources"] = source_items(prep.chunks)
+            _answers.set(key, {"text": "".join(parts), "sources": info["sources"]})
             info["outcome"] = "ok"
         finally:
             _slots.release()
@@ -259,6 +276,13 @@ def _chunk(rid: str, model: str, content: str | None = None, finish: str | None 
     return f"data: {json.dumps(data, ensure_ascii=False)}\n\n"
 
 
+def _with_footer(gen: Iterator[str], info: dict) -> Iterator[str]:
+    yield from gen
+    footer = footer_from_items(info.get("sources") or [])
+    if footer:
+        yield footer
+
+
 def _sse(rid: str, model: str, gen: Iterator[str]) -> Iterator[str]:
     yield _chunk(rid, model, role=True)
     for text in gen:
@@ -281,27 +305,39 @@ def list_models():
             "data": [{"id": m, "object": "model", "created": now, "owned_by": "itu"} for m in MODELS]}
 
 
-@app.post("/v1/chat/completions", dependencies=[Depends(require_auth)])
-def chat(req: ChatRequest, request: Request):
-    uid = client_id(request)
+def _rate_limited(uid: str) -> JSONResponse | None:
     retry = _per_min.hit(uid) or _per_day.hit(uid)
-    if retry:
-        return JSONResponse(
-            _err("Çok fazla istek gönderdiniz. Lütfen biraz bekleyip tekrar deneyin.", "rate_limit_error"),
-            status_code=429, headers={"Retry-After": str(int(retry) + 1)},
-        )
+    if not retry:
+        return None
+    return JSONResponse(
+        _err("Çok fazla istek gönderdiniz. Lütfen biraz bekleyip tekrar deneyin.", "rate_limit_error"),
+        status_code=429, headers={"Retry-After": str(int(retry) + 1)},
+    )
 
+
+def _parse(req: ChatRequest) -> tuple[bool, str, str | None]:
     users = [m.content.strip() for m in req.messages if m.role == "user" and m.content.strip()]
     current = users[-1] if users else ""
     previous = users[-2][:500] if len(users) > 1 else None
     analiz = req.model == "beechat-analiz"
     if current.lower().startswith("durum:"):
         analiz, current = True, current[6:].strip()
+    return analiz, current, previous
+
+
+@app.post("/v1/chat/completions", dependencies=[Depends(require_auth)])
+def chat(req: ChatRequest, request: Request):
+    uid = client_id(request)
+    limited = _rate_limited(uid)
+    if limited:
+        return limited
+    analiz, current, previous = _parse(req)
 
     rid = f"chatcmpl-{uuid.uuid4().hex[:12]}"
     model = "beechat-analiz" if analiz else "beechat"
     info: dict = {}
-    gen = _logged(rid, uid, analiz, len(current), _generate(rid, analiz, current, previous, info), info)
+    gen = _with_footer(_logged(rid, uid, analiz, len(current),
+                               _generate(rid, analiz, current, previous, info), info), info)
     headers = {"X-Request-ID": rid}
 
     if req.stream:
@@ -314,3 +350,43 @@ def chat(req: ChatRequest, request: Request):
                      "finish_reason": "stop"}],
         "usage": {"prompt_tokens": 0, "completion_tokens": 0, "total_tokens": 0},
     }, headers=headers)
+
+
+# ── Yerleşik web arayüzü (WEB_UI=1) ──────────────────────────────────────── #
+
+def _ui_events(rid: str, gen: Iterator[str], info: dict) -> Iterator[str]:
+    """Sayfa için sade SSE: {"t": metin} parçaları, sonda {"sources": [...], "outcome": ...}."""
+    for text in gen:
+        yield f"data: {json.dumps({'t': text}, ensure_ascii=False)}\n\n"
+    done = {"done": True, "id": rid, "sources": info.get("sources") or [], "outcome": info.get("outcome")}
+    yield f"data: {json.dumps(done, ensure_ascii=False)}\n\n"
+
+
+@app.get("/", include_in_schema=False)
+async def web_index():
+    if not WEB_UI:
+        raise HTTPException(404)
+    return FileResponse(WEB_DIR / "index.html", headers={
+        "Cache-Control": "no-cache",
+        "Content-Security-Policy": "default-src 'self'; style-src 'self' 'unsafe-inline'; "
+                                   "script-src 'self' 'unsafe-inline'; img-src 'self' data:; "
+                                   "frame-ancestors 'none'",
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "no-referrer",
+    })
+
+
+@app.post("/ui/chat", include_in_schema=False)
+def web_chat(req: ChatRequest, request: Request):
+    if not WEB_UI:
+        raise HTTPException(404)
+    ip = client_ip(request)
+    limited = _rate_limited(ip)
+    if limited:
+        return limited
+    analiz, current, previous = _parse(req)
+    rid = f"web-{uuid.uuid4().hex[:12]}"
+    info: dict = {}
+    gen = _logged(rid, ip, analiz, len(current), _generate(rid, analiz, current, previous, info), info)
+    return StreamingResponse(_ui_events(rid, gen, info), media_type="text/event-stream",
+                             headers={"X-Request-ID": rid, "Cache-Control": "no-cache"})

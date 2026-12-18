@@ -50,3 +50,9 @@ def test_regulation_titles_are_full_unique_and_itu_only():
     assert len(set(titles.values())) == len(titles)
     assert titles["22644"] == "İSTANBUL TEKNİK ÜNİVERSİTESİ LİSANS EĞİTİM VE ÖĞRETİM YÖNETMELİĞİ"
     assert "31538" not in titles  # Ankara Müzik ve Güzel Sanatlar Üniversitesi yönetmeliği
+
+
+def test_every_chunk_links_to_official_text():
+    for c in CHUNKS:
+        assert c.metadata["kaynak"].startswith("https://www.mevzuat.gov.tr/mevzuat?MevzuatNo="), c.id
+        assert f"MevzuatNo={c.metadata['mevzuatNo']}&" in c.metadata["kaynak"], c.id
