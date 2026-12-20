@@ -6,6 +6,7 @@ Düşünme (reasoning) çıktıları ("text" yerine "thinking" türüyle) ayrı�
 """
 from __future__ import annotations
 
+import json
 import os
 import re
 from dataclasses import dataclass
@@ -17,6 +18,13 @@ from .config import cfg
 
 def resolve_model(model: str | None = None) -> str:
     return model or os.environ.get("LLM_MODEL") or cfg.llm_model
+
+
+def _extra_body() -> dict | None:
+    """LLM_EXTRA_BODY: modele özel ek alanlar (JSON), ör. düşünmeyi kapatmak için
+    {"chat_template_kwargs": {"enable_thinking": false}} — desteklenip desteklenmediği modele bağlıdır."""
+    raw = os.environ.get("LLM_EXTRA_BODY", "").strip()
+    return json.loads(raw) if raw else None
 
 
 @dataclass
@@ -96,6 +104,7 @@ def stream(
         max_tokens=max_tokens or cfg.max_tokens,
         temperature=temperature,
         stream=True,
+        extra_body=_extra_body(),
     )
     splitter = ThinkSplitter()
     try:
@@ -127,6 +136,7 @@ def complete(
         messages=_messages(system, user),
         max_tokens=max_tokens or cfg.max_tokens,
         temperature=temperature,
+        extra_body=_extra_body(),
     )
     msg = resp.choices[0].message
     result = split_thinking(msg.content or "")

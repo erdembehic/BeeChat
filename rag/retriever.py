@@ -99,12 +99,19 @@ class Retriever:
                       top_k: int | None = None) -> list[RetrievedChunk]:
         if not candidates:
             return candidates
-        ranked = rerank(query, [rc.chunk.content for rc in candidates],
-                        top_n=top_k or self.cfg.rerank_top_k)
+        top_n = top_k or self.cfg.rerank_top_k
+        ranked = rerank(query, [rc.chunk.content for rc in candidates], top_n=len(candidates))
+        if ranked and all(score is None for _, score in ranked):
+            # Rerank yok: en iyi vektör sonuçları + çapraz atıfla gelen maddeler (yoksa hiç sığmazlar)
+            dense = sorted((rc for rc in candidates if rc.source == "dense"), key=lambda r: -r.score)
+            refs = [rc for rc in candidates if rc.source == "ref_expansion"]
+            return dense[:top_n] + refs[: self.cfg.refs_without_rerank]
+        ranked = ranked[:top_n]
         result = []
         for idx, score in ranked:
             rc = candidates[idx]
-            rc.score = score
+            if score is not None:  # rerank kapalıysa vektör benzerliği skoru kalır
+                rc.score = score
             result.append(rc)
         return result
 

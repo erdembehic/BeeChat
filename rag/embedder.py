@@ -1,28 +1,65 @@
-"""NVIDIA NIM dense embedding."""
+"""NVIDIA NIM dense embedding.
+
+Vektör boyutu modelden otomatik öğrenilir (EMBED_DIM verilirse `dimensions` olarak istenir).
+Model `input_type` (query/passage) desteklemiyorsa bir kez denenip bu alan bırakılır.
+"""
 from __future__ import annotations
 
+import logging
 import os
+import threading
 import time
+
+import openai
 
 from . import nvidia
 from .cache import TTLCache
+from .config import embed_model
 
-MODEL = os.environ.get("EMBED_MODEL") or "nvidia/llama-3.2-nv-embedqa-1b-v2"
-DIM = int(os.environ.get("EMBED_DIM", "1024"))
+log = logging.getLogger(__name__)
+
+MODEL = embed_model()
+_FIXED_DIM = int(os.environ["EMBED_DIM"]) if os.environ.get("EMBED_DIM") else None
 BATCH = 64
 
 _query_cache = TTLCache(maxsize=2048, ttl=24 * 3600)
+_state = {"extra": True, "dim": _FIXED_DIM}
+_lock = threading.Lock()
+
+
+def _request(texts: list[str], kind: str, extra: bool):
+    body: dict = {}
+    if extra:
+        body = {"input_type": kind, "truncate": "END"}
+        if _FIXED_DIM:
+            body["dimensions"] = _FIXED_DIM
+    nvidia.gate.acquire(nvidia.GATE_TIMEOUT)
+    return nvidia.embed_client().embeddings.create(
+        input=texts, model=MODEL, encoding_format="float", extra_body=body or None,
+    )
 
 
 def _embed(texts: list[str], kind: str) -> list[list[float]]:
-    extra: dict = {"input_type": kind, "truncate": "END"}
-    if "llama-3.2" in MODEL:
-        extra["dimensions"] = DIM
-    nvidia.gate.acquire(nvidia.GATE_TIMEOUT)
-    resp = nvidia.embed_client().embeddings.create(
-        input=texts, model=MODEL, encoding_format="float", extra_body=extra,
-    )
-    return [d.embedding for d in resp.data]
+    try:
+        resp = _request(texts, kind, _state["extra"])
+    except (openai.BadRequestError, openai.UnprocessableEntityError) as e:
+        if not _state["extra"]:
+            raise
+        log.warning("%s ek parametreleri (input_type/truncate) kabul etmedi, onlarsız denenecek: %s", MODEL, e)
+        _state["extra"] = False
+        resp = _request(texts, kind, False)
+    vecs = [d.embedding for d in resp.data]
+    if vecs and _state["dim"] is None:
+        _state["dim"] = len(vecs[0])
+    return vecs
+
+
+def dim() -> int:
+    """Embedding boyutu; bilinmiyorsa tek bir deneme isteğiyle öğrenilir."""
+    with _lock:
+        if _state["dim"] is None:
+            _embed(["boyut"], "query")
+        return _state["dim"]  # type: ignore[return-value]
 
 
 def embed_documents(texts: list[str]) -> list[list[float]]:

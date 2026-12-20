@@ -1,11 +1,16 @@
 # BeeChat — İTÜ Mevzuat Asistanı
 
 İTÜ yönetmelikleri ve atıf yapılan kanunlar üzerinde çapraz referanslı RAG. Tüm model çağrıları (sohbet,
-embedding, rerank) tek bir NVIDIA NIM anahtarıyla yapılır; vektör veritabanı Qdrant'tır.
+embedding, konu sınıflandırma) tek bir NVIDIA NIM anahtarıyla yapılır; vektör veritabanı Qdrant'tır.
+
+Modeller (varsayılan): sohbet `qwen/qwen4-35b-a3b`, embedding `nvidia/nemotron-3.5-embed-1b`, konu
+sınıflandırıcı `google/gemma-3-12b-it`. NVIDIA katalogu sık değiştiği için `python -m rag.doctor` her
+modeli gerçek bir istekle yoklar; `start.py` bunu her açılışta yapar ve çalışmayanın yerine adaylardan
+çalışanı seçer. NVIDIA'nın rerank uç noktası 05.2026'da kapandı; rerank şu an kapalıdır.
 
 ```
 Open WebUI ──► API (FastAPI) ──► guard ──► Qdrant (hibrit erişim + atıf genişletme)
- hesap/oturum   anahtar, hız sınırı         NVIDIA: embedding → rerank → LLM
+ hesap/oturum   anahtar, hız sınırı         NVIDIA: embedding → LLM          
 ```
 
 ## Hızlı başlangıç (tek komut, Docker gerekmez)

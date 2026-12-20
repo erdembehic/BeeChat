@@ -16,13 +16,18 @@ from dataclasses import dataclass
 
 from . import llm
 from .cache import TTLCache
+from .config import DEFAULT_GUARD_MODEL
 from .models import RetrievedChunk
 
 log = logging.getLogger("beechat.guard")
 
 MAX_INPUT_CHARS = int(os.environ.get("GUARD_MAX_CHARS", "1500"))
 GUARD_LLM = os.environ.get("GUARD_LLM", "1") == "1"
-GUARD_MODEL = os.environ.get("GUARD_MODEL") or None  # küçük, düşünmeyen bir model önerilir
+# Küçük, düşünmeyen bir model önerilir. Düşünen modelde düşünce de GUARD_MAX_TOKENS'tan harcanır;
+# bütçe biterse yanıt boş kalır ve sınıflandırıcı açık geçer (uyarı günlüğe yazılır).
+GUARD_MODEL = os.environ.get("GUARD_MODEL") or DEFAULT_GUARD_MODEL
+GUARD_MAX_TOKENS = int(os.environ.get("GUARD_MAX_TOKENS", "512"))
+_LABEL = re.compile(r"MAN[İI]P[ÜU]LASYON|KONU[_ ]D[IİŞ]+[IŞ]*|MEVZUAT")
 _rel = os.environ.get("RELEVANCE_MIN", "").strip()
 RELEVANCE_MIN: float | None = float(_rel) if _rel else None
 
@@ -126,16 +131,18 @@ def classify_query(query: str) -> Verdict:
         try:
             raw = llm.complete(
                 _CLASSIFIER_SYSTEM, f"<soru>\n{query}\n</soru>",
-                model=GUARD_MODEL, max_tokens=16, temperature=0.0,
+                model=GUARD_MODEL, max_tokens=GUARD_MAX_TOKENS, temperature=0.0,
             ).text.strip().upper()
         except Exception:
             log.exception("Sınıflandırıcı çağrısı başarısız; açık geçiliyor")
             return Verdict(True, "ok", None, query)
-        if raw.startswith("KONU"):
+        m = _LABEL.search(raw)
+        word = m.group(0) if m else ""
+        if word.startswith("KONU"):
             label = "off_topic"
-        elif raw.startswith("MAN"):
+        elif word.startswith("MAN"):
             label = "manipulation"
-        elif raw.startswith("MEVZ"):
+        elif word == "MEVZUAT":
             label = "ok"
         else:
             log.warning("Sınıflandırıcı beklenmeyen çıktı verdi: %r", raw[:40])

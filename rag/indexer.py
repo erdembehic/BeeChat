@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import warnings
 
 from qdrant_client import QdrantClient
 from qdrant_client.models import (
@@ -11,12 +12,18 @@ from tqdm import tqdm
 
 from .chunker import load_all_chunks
 from .config import Config, cfg as default_cfg
-from .embedder import DIM, MODEL, embed_documents
+from . import embedder
+from .embedder import MODEL, embed_documents
 from .ids import point_id
 from .models import Chunk
 from .store import get_client
 
 BATCH = 64
+DIM: int | None = None  # testler/demolar için sabit boyut; None ise modelden öğrenilir
+
+
+def _dim() -> int:
+    return DIM or embedder.dim()
 
 
 def _ensure_collection(client: QdrantClient, cfg: Config, recreate: bool) -> None:
@@ -27,19 +34,21 @@ def _ensure_collection(client: QdrantClient, cfg: Config, recreate: bool) -> Non
         exists = False
     if exists:
         size = client.get_collection(name).config.params.vectors.size
-        if size != DIM:
+        if size != _dim():
             raise RuntimeError(
-                f"'{name}' koleksiyonu {size} boyutlu, embedding {DIM} boyutlu ({MODEL}). "
+                f"'{name}' koleksiyonu {size} boyutlu, embedding {_dim()} boyutlu ({MODEL}). "
                 "Yeniden kurmak için: python -m rag.run_index --recreate"
             )
         return
     client.create_collection(
         collection_name=name,
-        vectors_config=VectorParams(size=DIM, distance=Distance.COSINE),
+        vectors_config=VectorParams(size=_dim(), distance=Distance.COSINE),
         optimizers_config=OptimizersConfigDiff(indexing_threshold=0),
     )
-    for field in ("mevzuatNo", "tur"):
-        client.create_payload_index(name, field_name=field, field_schema=PayloadSchemaType.KEYWORD)
+    with warnings.catch_warnings():  # dosya modunda (QDRANT_PATH) indeks etkisizdir; uyarıyı gizle
+        warnings.simplefilter("ignore", UserWarning)
+        for field in ("mevzuatNo", "tur"):
+            client.create_payload_index(name, field_name=field, field_schema=PayloadSchemaType.KEYWORD)
 
 
 def index_chunks(client: QdrantClient, cfg: Config, chunks: list[Chunk]) -> None:

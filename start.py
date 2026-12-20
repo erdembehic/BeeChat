@@ -67,6 +67,15 @@ def main() -> None:
     os.environ.setdefault("WEB_UI", "1")
     os.environ.setdefault("NVIDIA_RPM", "40")
 
+    if os.environ.get("SKIP_DOCTOR") != "1":
+        from rag import doctor
+        chosen = doctor.run()
+        if chosen is None:
+            sys.exit("\nNVIDIA modellerine erişilemedi; yukarıdaki satırları kontrol edin. "
+                     "(Anahtarsız deneme: python start.py --demo)")
+        os.environ.update(chosen)
+        print()
+
     if subprocess.call([sys.executable, "-m", "rag.run_index", "--check"]) != 0:
         print("İndeks kuruluyor (ilk seferde birkaç dakika sürer; yarıda kalırsa kaldığı yerden devam eder)…")
         if subprocess.call([sys.executable, "-m", "rag.run_index"]) != 0:
