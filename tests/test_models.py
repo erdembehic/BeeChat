@@ -31,6 +31,7 @@ def fake_embed(monkeypatch):
         fake = FakeEmbeddings(reject_extra)
         monkeypatch.setattr(embedder.nvidia, "embed_client", lambda: SimpleNamespace(embeddings=fake))
         monkeypatch.setattr(embedder, "_state", {"extra": True, "dim": None})
+        monkeypatch.setattr(embedder, "LOCAL", False)
         monkeypatch.setattr(embedder.nvidia.gate, "acquire", lambda timeout: None)
         return fake
     return make
@@ -51,6 +52,10 @@ def test_input_type_falls_back_once(fake_embed):
 
 def test_collection_name_follows_embedding_model(monkeypatch):
     monkeypatch.delenv("COLLECTION_NAME", raising=False)
+    monkeypatch.delenv("LOCAL_EMBED_MODEL", raising=False)
+    monkeypatch.delenv("EMBED_PROVIDER", raising=False)
+    assert config.Config().collection_name == "mevzuat__intfloat_multilingual_e5_base"
+    monkeypatch.setenv("EMBED_PROVIDER", "nvidia")
     monkeypatch.setenv("EMBED_MODEL", "nvidia/nemotron-3.5-embed-1b")
     assert config.Config().collection_name == "mevzuat__nvidia_nemotron_3_5_embed_1b"
     monkeypatch.setenv("EMBED_MODEL", "snowflake/arctic-embed-l")
@@ -72,6 +77,7 @@ def test_rerank_disabled_keeps_vector_scores(monkeypatch):
 
 def test_rerank_gone_endpoint_disables_itself(monkeypatch):
     monkeypatch.setattr(reranker_api, "DISABLED", False)
+    monkeypatch.setattr(reranker_api, "PROVIDER", "http")
     monkeypatch.setattr(reranker_api, "URL", "https://example.invalid/rerank")
     monkeypatch.setattr(reranker_api.nvidia, "nvidia_key", lambda: "k")
     monkeypatch.setattr(reranker_api.nvidia.gate, "acquire", lambda timeout: None)

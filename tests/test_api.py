@@ -33,11 +33,12 @@ def env(monkeypatch):
 
     def fake_stream(system, user, **kw):
         calls["llm"] += 1
+        calls["user_llm"] = kw.get("user_llm")
         yield "Azami süre ", "text"
         yield "düşünce", "thinking"
         yield "yedi yıldır.", "text"
 
-    def fake_classify(q):
+    def fake_classify(q, user_llm=None):
         calls["classify"] += 1
         if "kek" in q.lower():
             return guard.Verdict(False, "off_topic", guard.REPLY_OFF_TOPIC, q)
@@ -50,6 +51,8 @@ def env(monkeypatch):
     monkeypatch.setattr(main, "_answers", TTLCache(16, 60))
     monkeypatch.setattr(main, "_per_min", SlidingWindowLimiter(1000, 60))
     monkeypatch.setattr(main, "_per_day", SlidingWindowLimiter(1000, 60))
+    monkeypatch.setattr(main, "_free_day", SlidingWindowLimiter(1000, 60))
+    monkeypatch.setattr(main, "free_available", lambda: True)
     with TestClient(main.app) as c:
         yield c, calls
 
@@ -236,3 +239,77 @@ def test_footer_has_links(env):
     c, _ = env
     text = ask(c, "Azami öğrenim süresi nedir?").json()["choices"][0]["message"]["content"]
     assert "[İTÜ Lisans Yönetmeliği — Madde 5](https://www.mevzuat.gov.tr/" in text
+
+
+# ── Kullanıcının kendi model sağlayıcısı ve ücretsiz kota ────────────────────
+
+BYOK = {"X-LLM-Base-URL": "https://integrate.api.nvidia.com/v1", "X-LLM-Key": "nvapi-kullanici-anahtari",
+        "X-LLM-Model": "qwen/qwen4-35b-a3b"}
+
+
+def test_byok_routes_to_user_endpoint_and_skips_shared_cache(env, monkeypatch):
+    c, calls = env
+    monkeypatch.setattr(main, "WEB_UI", True)
+    ev = _events(web(c, "Azami öğrenim süresi nedir?", **BYOK))
+    assert ev[-1]["outcome"] == "ok"
+    u = calls["user_llm"]
+    assert (u.base_url, u.api_key, u.model) == ("https://integrate.api.nvidia.com/v1",
+                                                "nvapi-kullanici-anahtari", "qwen/qwen4-35b-a3b")
+    assert "nvapi-kullanici" not in repr(u)
+    # kullanıcı modelinin yanıtı paylaşılan önbelleğe girmez: ücretsiz kullanıcı için model yeniden çağrılır
+    assert _events(web(c, "Azami öğrenim süresi nedir?"))[-1]["outcome"] == "ok"
+    assert calls["llm"] == 2 and calls["user_llm"] is None
+
+
+@pytest.mark.parametrize("override,msg", [
+    ({"X-LLM-Base-URL": "http://integrate.api.nvidia.com/v1"}, "https"),
+    ({"X-LLM-Base-URL": "https://169.254.169.254/latest"}, "izin verilmiyor"),
+    ({"X-LLM-Base-URL": "https://qdrant:6333/"}, "https://alan-adi"),
+    ({"X-LLM-Base-URL": "https://evil.com@api.openai.com/v1"}, "https://alan-adi"),
+    ({"X-LLM-Base-URL": "https://api.openai.com.evil.com/v1"}, "izin verilmiyor"),
+    ({"X-LLM-Model": "model; rm -rf"}, "Model adı"),
+    ({"X-LLM-Key": "kisa"}, "Anahtar"),
+    ({"X-LLM-Key": "uzun ama bosluklu anahtar"}, "Anahtar"),
+    ({"X-LLM-Key": ""}, "üçü de"),
+])
+def test_byok_rejects_unsafe_endpoints(env, monkeypatch, override, msg):
+    c, calls = env
+    monkeypatch.setattr(main, "WEB_UI", True)
+    r = web(c, "Azami öğrenim süresi nedir?", **{**BYOK, **override})
+    assert r.status_code == 400 and msg in r.json()["error"]["message"]
+    assert calls["llm"] == 0
+
+
+def test_free_quota_then_byok_still_works(env, monkeypatch):
+    c, _ = env
+    monkeypatch.setattr(main, "WEB_UI", True)
+    monkeypatch.setattr(main, "_free_day", SlidingWindowLimiter(2, 86400))
+    codes = [web(c, f"Azami süre nedir {i}?").status_code for i in range(3)]
+    assert codes == [200, 200, 429]
+    assert web(c, "Azami süre nedir 9?", **BYOK).status_code == 200
+
+
+def test_free_mode_off_requires_user_key(env, monkeypatch):
+    c, _ = env
+    monkeypatch.setattr(main, "WEB_UI", True)
+    monkeypatch.setattr(main, "free_available", lambda: False)
+    assert web(c, "Azami öğrenim süresi nedir?").status_code == 402
+    assert web(c, "Azami öğrenim süresi nedir?", **BYOK).status_code == 200
+    cfg = c.get("/ui/config").json()
+    assert cfg["free"] is False and "api.openai.com" in cfg["hosts"]
+
+
+def test_user_key_rejected_gives_clear_message(env, monkeypatch):
+    import httpx
+    import openai
+    c, _ = env
+    monkeypatch.setattr(main, "WEB_UI", True)
+
+    def bad(*a, **kw):
+        raise openai.AuthenticationError("bad", response=httpx.Response(401, request=httpx.Request("POST", "https://x")),
+                                         body=None)
+        yield  # pragma: no cover
+
+    monkeypatch.setattr(main.llm, "stream", bad)
+    ev = _events(web(c, "Azami öğrenim süresi nedir?", **BYOK))
+    assert ev[-1]["outcome"] == "user_llm_error" and "anahtar geçersiz" in ev[0]["t"]

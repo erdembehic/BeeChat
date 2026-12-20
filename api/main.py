@@ -10,14 +10,17 @@ import hmac
 import json
 import logging
 import os
+import re
 import threading
 import time
 import uuid
 from contextlib import asynccontextmanager
 from pathlib import Path
+from urllib.parse import urlsplit
 from typing import Iterator
 
 import anyio.to_thread
+import openai
 from fastapi import Depends, FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, JSONResponse, StreamingResponse
@@ -55,13 +58,29 @@ WEB_UI = os.environ.get("WEB_UI") == "1"
 TRUST_PROXY = os.environ.get("TRUST_PROXY") == "1"
 WEB_DIR = Path(__file__).resolve().parent.parent / "web"
 
+# ── Ücretsiz mod / kullanıcının kendi anahtarı (web arayüzü) ──
+# Ücretsiz mod sunucunun NVIDIA anahtarıyla çalışır; günlük kotası daha düşüktür. FREE_MODE=0 kapatır.
+FREE_MODE = os.environ.get("FREE_MODE", "1") == "1"
+FREE_RATE_PER_DAY = _int("FREE_RATE_PER_DAY", 30)
+# Kullanıcı yalnızca bu sağlayıcılara yönlendirebilir (HTTPS). İç ağa istek atılmasını (SSRF) önler.
+USER_LLM_HOSTS = [h.strip().lower() for h in os.environ.get(
+    "USER_LLM_HOSTS",
+    "integrate.api.nvidia.com,api.openai.com,openrouter.ai,api.groq.com,api.together.xyz,"
+    "api.mistral.ai,api.deepseek.com,generativelanguage.googleapis.com,api.fireworks.ai",
+).split(",") if h.strip()]
+_MODEL_RE = re.compile(r"^[A-Za-z0-9._:/@-]{1,120}$")
+_KEY_RE = re.compile(r"^[\x21-\x7e]{8,400}$")
+
 MODELS = ("beechat", "beechat-analiz")
 REPLY_BUSY = "Sistem şu anda çok yoğun. Lütfen birkaç saniye sonra tekrar deneyin."
 REPLY_ERROR = "Beklenmeyen bir hata oluştu. Lütfen tekrar deneyin. (Hata kodu: {rid})"
 REPLY_EMPTY_ANSWER = "Yanıt üretilemedi. Lütfen sorunuzu yeniden yazın."
+REPLY_USER_KEY = ("Model sağlayıcınız isteği reddetti ({why}). Ayarlardan adres, anahtar ve model adını "
+                  "kontrol edin.")
 
 _per_min = SlidingWindowLimiter(RATE_PER_MIN, 60)
 _per_day = SlidingWindowLimiter(RATE_PER_DAY, 86400)
+_free_day = SlidingWindowLimiter(FREE_RATE_PER_DAY, 86400)
 _slots = threading.BoundedSemaphore(MAX_CONCURRENT)
 _waiting = 0
 _waiting_lock = threading.Lock()
@@ -88,12 +107,27 @@ def get_analiz() -> DurumAnalizoru:
         return _analiz
 
 
+def _warmup() -> None:
+    """Yerel modelleri arka planda belleğe yükler; ilk kullanıcı beklemesin."""
+    from rag import embedder, reranker_api
+    try:
+        if embedder.LOCAL:
+            embedder.embed_query("ısınma")
+        if reranker_api.PROVIDER == "local" and not reranker_api.DISABLED:
+            reranker_api.rerank("ısınma", ["ısınma"], 1)
+        log.info("Yerel modeller hazır")
+    except Exception:
+        log.exception("Yerel model ısınması başarısız")
+
+
 @asynccontextmanager
 async def lifespan(_: FastAPI):
     if not API_KEYS and not ALLOW_NO_AUTH and not WEB_UI:
         raise RuntimeError("API_KEYS tanımlı değil. Yalnızca web arayüzü için WEB_UI=1, "
                            "geliştirme için ALLOW_NO_AUTH=1 kullanın.")
     anyio.to_thread.current_default_thread_limiter().total_tokens = THREADS
+    if os.environ.get("LOCAL_WARMUP", "1") == "1":
+        threading.Thread(target=_warmup, daemon=True).start()
     yield
 
 
@@ -195,7 +229,8 @@ def _acquire_slot() -> bool:
             _waiting -= 1
 
 
-def _generate(rid: str, analiz: bool, current: str, previous: str | None, info: dict) -> Iterator[str]:
+def _generate(rid: str, analiz: bool, current: str, previous: str | None, info: dict,
+              user_llm: llm.UserLLM | None = None) -> Iterator[str]:
     """Yanıt metnini parça parça üretir. info["outcome"] günlük için, info["sources"] ise
     gösterilecek kaynaklar için doldurulur (metne eklenmez; biçimi çağıran uç seçer)."""
     try:
@@ -218,13 +253,13 @@ def _generate(rid: str, analiz: bool, current: str, previous: str | None, info: 
             yield REPLY_BUSY
             return
         try:
-            verdict = guard.classify_query(verdict.query)
+            verdict = guard.classify_query(verdict.query, user_llm)
             if not verdict.allowed:
                 info["outcome"] = f"blocked:{verdict.category}"
                 yield verdict.reply or guard.REPLY_BLOCKED
                 return
 
-            prep: Prepared = (get_analiz().prepare(current) if analiz
+            prep: Prepared = (get_analiz().prepare(current, user_llm) if analiz
                               else get_rag().prepare(verdict.query))
             if not guard.relevance_ok(prep.chunks):
                 info["outcome"] = "no_source"
@@ -232,7 +267,7 @@ def _generate(rid: str, analiz: bool, current: str, previous: str | None, info: 
                 return
 
             parts: list[str] = []
-            for token, kind in llm.stream(prep.system, prep.user):
+            for token, kind in llm.stream(prep.system, prep.user, user_llm=user_llm):
                 if kind == "text":
                     parts.append(token)
                     yield token
@@ -241,13 +276,26 @@ def _generate(rid: str, analiz: bool, current: str, previous: str | None, info: 
                 yield REPLY_EMPTY_ANSWER
                 return
             info["sources"] = source_items(prep.chunks)
-            _answers.set(key, {"text": "".join(parts), "sources": info["sources"]})
+            if user_llm is None:  # kullanıcı modelinin yanıtı paylaşılan önbelleğe yazılmaz
+                _answers.set(key, {"text": "".join(parts), "sources": info["sources"]})
             info["outcome"] = "ok"
         finally:
             _slots.release()
     except GateTimeout:
         info["outcome"] = "busy"
         yield REPLY_BUSY
+    except (openai.AuthenticationError, openai.PermissionDeniedError, openai.NotFoundError,
+            openai.BadRequestError, openai.RateLimitError) as e:
+        if user_llm is None:
+            info["outcome"] = "error"
+            log.exception("rid=%s istek işlenirken hata", rid)
+            yield REPLY_ERROR.format(rid=rid)
+            return
+        info["outcome"] = "user_llm_error"
+        why = {401: "anahtar geçersiz", 403: "yetki yok", 404: "model bulunamadı",
+               429: "sağlayıcı hız sınırı"}.get(getattr(e, "status_code", 0), "geçersiz istek")
+        log.warning("rid=%s kullanıcı LLM hatası: HTTP %s", rid, getattr(e, "status_code", "?"))
+        yield REPLY_USER_KEY.format(why=why)
     except Exception:
         info["outcome"] = "error"
         log.exception("rid=%s istek işlenirken hata", rid)
@@ -259,8 +307,9 @@ def _logged(rid: str, uid: str, analiz: bool, qlen: int, gen: Iterator[str], inf
     try:
         yield from gen
     finally:
-        log.info("rid=%s user=%s mode=%s outcome=%s qlen=%d ms=%d", rid,
+        log.info("rid=%s user=%s mode=%s llm=%s outcome=%s qlen=%d ms=%d", rid,
                  hashlib.sha1(uid.encode()).hexdigest()[:8], "analiz" if analiz else "soru",
+                 "kullanici" if info.get("byok") else "sunucu",
                  info.get("outcome", "aborted"), qlen, (time.monotonic() - t0) * 1000)
 
 
@@ -354,6 +403,56 @@ def chat(req: ChatRequest, request: Request):
 
 # ── Yerleşik web arayüzü (WEB_UI=1) ──────────────────────────────────────── #
 
+def free_available() -> bool:
+    return FREE_MODE and bool(os.environ.get("NVIDIA_API_KEY") or os.environ.get("LLM_API_KEY")
+                              or os.environ.get("LLM_BASE_URL"))
+
+
+def _rate_limited_free(ip: str) -> JSONResponse | None:
+    retry = _free_day.hit(ip)
+    if not retry:
+        return None
+    return JSONResponse(
+        _err(f"Ücretsiz günlük soru hakkınız ({FREE_RATE_PER_DAY}) doldu. Yarın tekrar deneyebilir ya da "
+             "ayarlardan kendi model sağlayıcınızın anahtarını girebilirsiniz.", "rate_limit_error"),
+        status_code=429, headers={"Retry-After": str(int(retry) + 1)},
+    )
+
+
+def user_llm_from_headers(request: Request) -> llm.UserLLM | None:
+    """X-LLM-Base-URL / X-LLM-Key / X-LLM-Model başlıklarından kullanıcı uç noktası; yoksa None.
+    Yalnızca izinli sağlayıcılara HTTPS ile gidilir; anahtar saklanmaz ve günlüğe yazılmaz."""
+    base = request.headers.get("x-llm-base-url", "").strip()
+    key = request.headers.get("x-llm-key", "").strip()
+    model = request.headers.get("x-llm-model", "").strip()
+    if not (base or key or model):
+        return None
+    if not (base and key and model):
+        raise ValueError("Kendi sağlayıcınızı kullanmak için adres, anahtar ve model adının üçü de gerekli.")
+    try:
+        u = urlsplit(base)
+        port = u.port
+    except ValueError:
+        raise ValueError("Sağlayıcı adresi geçersiz.") from None
+    host = (u.hostname or "").lower()
+    if u.scheme != "https" or u.username or u.password or port not in (None, 443) or u.query or u.fragment:
+        raise ValueError("Sağlayıcı adresi https://alan-adi/yol biçiminde olmalı.")
+    if host not in USER_LLM_HOSTS:
+        raise ValueError("Bu sağlayıcıya izin verilmiyor. İzinli olanlar: " + ", ".join(USER_LLM_HOSTS))
+    if not _KEY_RE.match(key):
+        raise ValueError("Anahtar biçimi geçersiz.")
+    if not _MODEL_RE.match(model):
+        raise ValueError("Model adı geçersiz.")
+    return llm.UserLLM(f"https://{host}{u.path.rstrip('/')}", key, model)
+
+
+@app.get("/ui/config", include_in_schema=False)
+async def web_config():
+    if not WEB_UI:
+        raise HTTPException(404)
+    return {"free": free_available(), "free_per_day": FREE_RATE_PER_DAY, "hosts": USER_LLM_HOSTS}
+
+
 def _ui_events(rid: str, gen: Iterator[str], info: dict) -> Iterator[str]:
     """Sayfa için sade SSE: {"t": metin} parçaları, sonda {"sources": [...], "outcome": ...}."""
     for text in gen:
@@ -381,12 +480,20 @@ def web_chat(req: ChatRequest, request: Request):
     if not WEB_UI:
         raise HTTPException(404)
     ip = client_ip(request)
-    limited = _rate_limited(ip)
+    try:
+        user_llm = user_llm_from_headers(request)
+    except ValueError as e:
+        return JSONResponse(_err(str(e), "invalid_request_error"), status_code=400)
+    if user_llm is None and not free_available():
+        return JSONResponse(_err("Bu sunucuda ücretsiz kullanım kapalı. Ayarlardan kendi model "
+                                 "sağlayıcınızın adresini ve anahtarını girin.", "auth_required"), status_code=402)
+    limited = _rate_limited(ip) or (None if user_llm else _rate_limited_free(ip))
     if limited:
         return limited
     analiz, current, previous = _parse(req)
     rid = f"web-{uuid.uuid4().hex[:12]}"
-    info: dict = {}
-    gen = _logged(rid, ip, analiz, len(current), _generate(rid, analiz, current, previous, info), info)
+    info: dict = {"byok": user_llm is not None}
+    gen = _logged(rid, ip, analiz, len(current),
+                  _generate(rid, analiz, current, previous, info, user_llm), info)
     return StreamingResponse(_ui_events(rid, gen, info), media_type="text/event-stream",
                              headers={"X-Request-ID": rid, "Cache-Control": "no-cache"})

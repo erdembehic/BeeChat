@@ -152,11 +152,11 @@ class DurumAnalizoru:
         self.retriever = retriever or Retriever(cfg)
 
     # 1. Fact extraction — bozuk JSON analizi düşürmez, boş fakt ile devam eder
-    def _fact_extraction(self, metin: str) -> OgrenciFaktleri:
+    def _fact_extraction(self, metin: str, user_llm=None) -> OgrenciFaktleri:
         try:
-            raw = llm.complete(
+            raw = llm.complete(  # düşünen modellerde düşünce de bu bütçeden harcanır
                 "", _FACT_EXTRACTION_PROMPT.format(metin=metin),
-                max_tokens=512, temperature=0.0,
+                max_tokens=2048, temperature=0.0, user_llm=user_llm,
             ).text
         except Exception:
             raw = ""
@@ -229,8 +229,8 @@ class DurumAnalizoru:
             kaynaklar=build_context(kaynaklar),
         )
 
-    def prepare(self, durum: str) -> Prepared:
-        faktler = self._fact_extraction(durum)
+    def prepare(self, durum: str, user_llm=None) -> Prepared:
+        faktler = self._fact_extraction(durum, user_llm)
         queries = self._queries_from_facts(faktler)
         kaynaklar = self._multi_retrieve(queries, durum)
         return Prepared(

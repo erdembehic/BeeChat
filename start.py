@@ -36,7 +36,7 @@ def load_env(path: Path) -> None:
 
 def check_deps() -> None:
     try:
-        import fastapi, openai, qdrant_client, uvicorn  # noqa: F401, E401
+        import fastapi, openai, qdrant_client, sentence_transformers, uvicorn  # noqa: F401, E401
     except ImportError:
         print("Bağımlılıklar kuruluyor (bir kez)…")
         subprocess.check_call([sys.executable, "-m", "pip", "install", "-q", "-r", str(ROOT / "requirements.txt")])
@@ -56,18 +56,16 @@ def main() -> None:
         return
 
     load_env(ROOT / ".env")
-    if not (os.environ.get("NVIDIA_API_KEY") or os.environ.get("LLM_API_KEY")):
-        print("NVIDIA_API_KEY bulunamadı.\n"
-              "  1) https://build.nvidia.com adresinden ücretsiz bir anahtar alın.\n"
-              "  2) .env.example dosyasını .env olarak kopyalayıp NVIDIA_API_KEY=... satırını doldurun.\n"
-              "Anahtarsız denemek için:  python start.py --demo")
-        sys.exit(1)
-
+    has_key = bool(os.environ.get("NVIDIA_API_KEY") or os.environ.get("LLM_API_KEY"))
     os.environ.setdefault("QDRANT_PATH", str(ROOT / "qdrant_data"))
     os.environ.setdefault("WEB_UI", "1")
     os.environ.setdefault("NVIDIA_RPM", "40")
 
-    if os.environ.get("SKIP_DOCTOR") != "1":
+    if not has_key:
+        print("NVIDIA_API_KEY yok: ücretsiz mod kapalı, kullanıcılar sayfadaki Ayarlar'dan kendi model\n"
+              "sağlayıcılarının anahtarını girer. Arama ve kaynak bulma yine yerelde çalışır.\n"
+              "Ücretsiz modu açmak için .env içine NVIDIA_API_KEY=... yazın (build.nvidia.com).\n")
+    elif os.environ.get("SKIP_DOCTOR") != "1":
         from rag import doctor
         chosen = doctor.run()
         if chosen is None:

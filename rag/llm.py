@@ -9,15 +9,45 @@ from __future__ import annotations
 import json
 import os
 import re
+from contextlib import contextmanager
 from dataclasses import dataclass
 from typing import Iterator
+
+from openai import OpenAI
 
 from . import nvidia
 from .config import cfg
 
 
-def resolve_model(model: str | None = None) -> str:
+@dataclass(frozen=True)
+class UserLLM:
+    """Kullanıcının kendi getirdiği OpenAI uyumlu uç nokta. Anahtar yalnızca bu istek boyunca bellekte durur."""
+    base_url: str
+    api_key: str
+    model: str
+
+    def __repr__(self) -> str:  # anahtar asla günlüğe/hata mesajına düşmesin
+        return f"UserLLM(base_url={self.base_url!r}, model={self.model!r})"
+
+
+def resolve_model(model: str | None = None, user: UserLLM | None = None) -> str:
+    if user:
+        return user.model
     return model or os.environ.get("LLM_MODEL") or cfg.llm_model
+
+
+@contextmanager
+def _client(user: UserLLM | None):
+    """Sunucu anahtarı: paylaşılan istemci + NVIDIA kapısı. Kullanıcı anahtarı: istek başına istemci, kapı yok."""
+    if user is None:
+        nvidia.gate.acquire(nvidia.GATE_TIMEOUT)
+        yield nvidia.llm_client()
+        return
+    client = OpenAI(base_url=user.base_url, api_key=user.api_key, timeout=60.0, max_retries=1)
+    try:
+        yield client
+    finally:
+        client.close()
 
 
 def _extra_body() -> dict | None:
@@ -95,31 +125,32 @@ def stream(
     model: str | None = None,
     max_tokens: int | None = None,
     temperature: float = 0.2,
+    user_llm: UserLLM | None = None,
 ) -> Iterator[tuple[str, str]]:
     """(token, tür) çiftleri üretir; tür "text" veya "thinking"."""
-    nvidia.gate.acquire(nvidia.GATE_TIMEOUT)
-    resp = nvidia.llm_client().chat.completions.create(
-        model=resolve_model(model),
-        messages=_messages(system, user),
-        max_tokens=max_tokens or cfg.max_tokens,
-        temperature=temperature,
-        stream=True,
-        extra_body=_extra_body(),
-    )
-    splitter = ThinkSplitter()
-    try:
-        for chunk in resp:
-            if not chunk.choices:
-                continue
-            delta = chunk.choices[0].delta
-            reasoning = getattr(delta, "reasoning_content", None)
-            if reasoning:
-                yield reasoning, "thinking"
-            if delta.content:
-                yield from splitter.feed(delta.content)
-        yield from splitter.flush()
-    finally:
-        resp.close()
+    with _client(user_llm) as client:
+        resp = client.chat.completions.create(
+            model=resolve_model(model, user_llm),
+            messages=_messages(system, user),
+            max_tokens=max_tokens or cfg.max_tokens,
+            temperature=temperature,
+            stream=True,
+            extra_body=_extra_body(),
+        )
+        splitter = ThinkSplitter()
+        try:
+            for chunk in resp:
+                if not chunk.choices:
+                    continue
+                delta = chunk.choices[0].delta
+                reasoning = getattr(delta, "reasoning_content", None) or getattr(delta, "reasoning", None)
+                if reasoning:
+                    yield reasoning, "thinking"
+                if delta.content:
+                    yield from splitter.feed(delta.content)
+            yield from splitter.flush()
+        finally:
+            resp.close()
 
 
 def complete(
@@ -129,15 +160,16 @@ def complete(
     model: str | None = None,
     max_tokens: int | None = None,
     temperature: float = 0.2,
+    user_llm: UserLLM | None = None,
 ) -> LLMResponse:
-    nvidia.gate.acquire(nvidia.GATE_TIMEOUT)
-    resp = nvidia.llm_client().chat.completions.create(
-        model=resolve_model(model),
-        messages=_messages(system, user),
-        max_tokens=max_tokens or cfg.max_tokens,
-        temperature=temperature,
-        extra_body=_extra_body(),
-    )
+    with _client(user_llm) as client:
+        resp = client.chat.completions.create(
+            model=resolve_model(model, user_llm),
+            messages=_messages(system, user),
+            max_tokens=max_tokens or cfg.max_tokens,
+            temperature=temperature,
+            extra_body=_extra_body(),
+        )
     msg = resp.choices[0].message
     result = split_thinking(msg.content or "")
     reasoning = getattr(msg, "reasoning_content", None)

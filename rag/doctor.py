@@ -16,7 +16,7 @@ from dataclasses import dataclass, field
 import openai
 
 from . import nvidia
-from .config import DEFAULT_EMBED_MODEL, DEFAULT_GUARD_MODEL, DEFAULT_LLM_MODEL
+from .config import DEFAULT_EMBED_MODEL, DEFAULT_GUARD_MODEL, DEFAULT_LLM_MODEL, embed_model, embed_provider
 
 EMBED_CANDIDATES = [DEFAULT_EMBED_MODEL, "nvidia/llama-3.2-nv-embedqa-1b-v1",
                     "nvidia/nv-embedqa-mistral-7b-v2", "snowflake/arctic-embed-l"]
@@ -110,10 +110,20 @@ def run() -> dict[str, str] | None:
     """Yoklar, raporlar; çalışan seçimleri ortam değişkenleri olarak döndürür (başarısızsa None)."""
     from .guard import _CLASSIFIER_SYSTEM, GUARD_MAX_TOKENS
 
-    print("NVIDIA modelleri yoklanıyor…")
+    from . import reranker_api
+    local_embed = embed_provider() == "local"
+    print("Modeller yoklanıyor…")
+    if local_embed:
+        print(f"  ✓ embedding  {embed_model():<44} yerel (sunucu içinde, API'siz)")
+    if reranker_api.PROVIDER == "local":
+        from .local_models import rerank_model_name
+        print(f"  ✓ rerank     {rerank_model_name():<44} yerel (sunucu içinde, API'siz)")
+    else:
+        print(f"  - rerank     {reranker_api.PROVIDER}")
     try:
         nvidia.nvidia_key()
-        emb = _pick("embedding", os.environ.get("EMBED_MODEL"), EMBED_CANDIDATES, probe_embed)
+        emb = (Probe(embed_model(), True) if local_embed else
+               _pick("embedding", os.environ.get("EMBED_MODEL"), EMBED_CANDIDATES, probe_embed))
         gen = _pick("sohbet", os.environ.get("LLM_MODEL"), LLM_CANDIDATES, lambda m: probe_chat(
             m, "Kısa yanıt ver.", "Türkiye'nin başkenti neresidir? Tek kelimeyle yanıtla.",
             int(os.environ.get("LLM_MAX_TOKENS", "4096")), expect="ANKARA"))
@@ -123,9 +133,7 @@ def run() -> dict[str, str] | None:
     except (AuthError, EnvironmentError) as e:
         print(f"  ✗ {e}")
         return None
-    print("  - rerank     NVIDIA katalogunda rerank modeli yok; vektör benzerliği sırası kullanılır")
-
-    if all("HTTP 403" in n for n in _NOTES):
+    if _NOTES and all("HTTP 403" in n for n in _NOTES):
         print("\nTüm modeller 403 döndü: anahtar geçersiz, süresi dolmuş veya yanlış kopyalanmış olabilir. "
               "build.nvidia.com üzerinden yeni bir anahtar alıp .env dosyasına yazın.")
         return None
@@ -133,7 +141,7 @@ def run() -> dict[str, str] | None:
         print("\nÇalışan bir " + ("embedding" if not emb else "sohbet") + " modeli bulunamadı. "
               "Katalogu kontrol edin: https://integrate.api.nvidia.com/v1/models")
         return None
-    env = {"EMBED_MODEL": emb.model, "LLM_MODEL": gen.model}
+    env = {"LLM_MODEL": gen.model} if local_embed else {"EMBED_MODEL": emb.model, "LLM_MODEL": gen.model}
     if grd:
         env["GUARD_MODEL"] = grd.model
     else:

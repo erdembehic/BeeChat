@@ -79,7 +79,7 @@ main { flex: 1; overflow-y: auto; }
 @keyframes b { 0%, 80%, 100% { opacity: .25; } 40% { opacity: 1; } }
 .error { color: var(--err); }
 footer { background: var(--panel); border-top: 1px solid var(--line); }
-form { max-width: 820px; margin: 0 auto; padding: 12px 16px 6px; display: flex; gap: 10px; align-items: flex-end; }
+#form { max-width: 820px; margin: 0 auto; padding: 12px 16px 6px; display: flex; gap: 10px; align-items: flex-end; }
 textarea {
   flex: 1; resize: none; min-height: 48px; max-height: 180px; font: inherit; color: var(--ink);
   background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px;
@@ -90,9 +90,32 @@ textarea:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
 .note { max-width: 820px; margin: 0 auto; padding: 0 16px 10px; font-size: 12px; color: var(--muted); display: flex; justify-content: space-between; gap: 10px; }
 .note button { border: 0; background: none; color: var(--accent); font: inherit; cursor: pointer; padding: 0; white-space: nowrap; }
 .disclaimer { background: var(--warn-bg); border: 1px solid var(--warn-line); border-radius: 10px; padding: 9px 12px; font-size: 13px; margin-top: 16px; }
+.gear { border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 10px; height: 38px; padding: 0 12px; font: inherit; font-size: 14px; cursor: pointer; white-space: nowrap; }
+.gear .dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--honey); margin-right: 6px; vertical-align: 1px; }
+.gear .dot.byok { background: #1f9d55; }
+dialog { border: 1px solid var(--line); border-radius: 16px; padding: 0; width: min(520px, calc(100vw - 32px)); background: var(--panel); color: var(--ink); box-shadow: 0 20px 50px rgba(0,0,0,.25); }
+dialog::backdrop { background: rgba(10,15,25,.45); }
+.dlg { padding: 20px; display: block; }
+.dlg h3 { margin: 0 0 4px; font-size: 18px; }
+.dlg p.sub { margin: 0 0 14px; color: var(--muted); font-size: 14px; }
+.opt { display: flex; gap: 10px; align-items: flex-start; border: 1px solid var(--line); border-radius: 12px; padding: 11px 12px; margin-bottom: 8px; cursor: pointer; }
+.opt input { margin-top: 4px; }
+.opt b { display: block; font-size: 15px; } .opt span { color: var(--muted); font-size: 13px; }
+.opt.disabled { opacity: .5; cursor: default; }
+.fields { display: grid; gap: 10px; margin: 12px 0 4px; }
+.fields label { font-size: 13px; color: var(--muted); display: grid; gap: 4px; }
+.fields input, .fields select { font: inherit; font-size: 14px; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 9px; padding: 9px 10px; width: 100%; }
+.fields label.check { display: flex; gap: 8px; align-items: center; }
+.fields label.check input { width: auto; margin: 0; }
+.dlg .safe { font-size: 12px; color: var(--muted); background: var(--accent-soft); border-radius: 9px; padding: 8px 10px; margin-top: 10px; }
+.dlg .row { display: flex; justify-content: flex-end; gap: 8px; margin-top: 16px; }
+.dlg .row button { font: inherit; border-radius: 10px; padding: 9px 16px; cursor: pointer; border: 1px solid var(--line); background: var(--panel); color: var(--ink); }
+.dlg .row .primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); font-weight: 600; }
+.dlg .err { color: var(--err); font-size: 13px; min-height: 1em; margin-top: 6px; }
 @media (max-width: 560px) {
   header { flex-wrap: wrap; }
-  .modes { margin-left: 0; width: 100%; } .modes button { flex: 1; }
+  .modes { margin-left: 0; width: 100%; order: 3; } .modes button { flex: 1; }
+  .gear { margin-left: auto; }
   .brand p { display: none; }
 }
 </style>
@@ -107,6 +130,7 @@ textarea:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
     <h1>BeeChat</h1>
     <p>İTÜ mevzuatı üzerinde kaynak gösteren asistan</p>
   </div>
+  <button type="button" class="gear" id="gear" aria-haspopup="dialog"><span class="dot" id="gear-dot"></span><span id="gear-label">Ücretsiz</span></button>
   <div class="modes" role="group" aria-label="Mod">
     <button type="button" data-mode="soru" aria-pressed="true">Soru sor</button>
     <button type="button" data-mode="analiz" aria-pressed="false">Durum analizi</button>
@@ -140,6 +164,25 @@ textarea:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
   </div>
 </footer>
 
+<dialog id="settings" aria-labelledby="set-title">
+  <form method="dialog" class="dlg" id="set-form">
+    <h3 id="set-title">Model ayarları</h3>
+    <p class="sub">Yanıtları üreten dil modelini seçin. Arama ve kaynak bulma her zaman bu sunucuda yapılır.</p>
+    <label class="opt" id="opt-free"><input type="radio" name="llm" value="free"><div><b>Ücretsiz</b><span id="free-text">Sunucunun modeli, günlük sınırlı soru hakkı.</span></div></label>
+    <label class="opt"><input type="radio" name="llm" value="byok"><div><b>Kendi sağlayıcım</b><span>Kendi API anahtarınızla sınırsız kullanım (sağlayıcınızın ücretlendirmesi geçerlidir).</span></div></label>
+    <div class="fields" id="byok-fields">
+      <label>Sağlayıcı<select id="provider"></select></label>
+      <label>Adres<input id="base" type="url" inputmode="url" placeholder="https://…/v1" autocomplete="off"></label>
+      <label>API anahtarı<input id="key" type="password" autocomplete="off" spellcheck="false"></label>
+      <label>Model<input id="model" type="text" autocomplete="off" spellcheck="false" placeholder="ör. qwen/qwen4-35b-a3b"></label>
+      <label class="check"><input type="checkbox" id="remember"> Bu cihazda hatırla (kapalıysa sekme kapanınca silinir)</label>
+    </div>
+    <div class="safe">Anahtarınız yalnızca bu tarayıcıda tutulur ve her soruda doğrudan sağlayıcınıza iletilmek üzere sunucudan geçer; sunucuda saklanmaz ve kaydedilmez. Konu dışı ve kötüye kullanım korumaları her iki modda da geçerlidir.</div>
+    <div class="err" id="set-err"></div>
+    <div class="row"><button value="cancel" type="submit" formnovalidate>Vazgeç</button><button class="primary" id="set-save" type="button">Kaydet</button></div>
+  </form>
+</dialog>
+
 <script>
 (() => {
   const EXAMPLES = {
@@ -162,6 +205,86 @@ textarea:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
   const $ = (id) => document.getElementById(id);
   const chat = $("chat"), input = $("input"), send = $("send"), scroller = $("scroll");
   let mode = "soru", busy = false, history = [];
+
+  // ── Model ayarları: ücretsiz mod veya kullanıcının kendi sağlayıcısı ──
+  const PROVIDERS = [
+    ["NVIDIA (build.nvidia.com)", "https://integrate.api.nvidia.com/v1", "qwen/qwen4-35b-a3b"],
+    ["OpenRouter", "https://openrouter.ai/api/v1", ""],
+    ["OpenAI", "https://api.openai.com/v1", ""],
+    ["Groq", "https://api.groq.com/openai/v1", ""],
+    ["Together", "https://api.together.xyz/v1", ""],
+    ["Mistral", "https://api.mistral.ai/v1", ""],
+    ["DeepSeek", "https://api.deepseek.com/v1", "deepseek-chat"],
+    ["Google Gemini", "https://generativelanguage.googleapis.com/v1beta/openai", ""],
+    ["Fireworks", "https://api.fireworks.ai/inference/v1", ""],
+  ];
+  const STORE_KEY = "beechat.llm";
+  let server = {free: true, free_per_day: 30, hosts: []};
+  let llmCfg = null;  // {base, key, model} veya null (ücretsiz)
+  const store = {
+    load() {
+      for (const s of [sessionStorage, localStorage]) {
+        try { const v = JSON.parse(s.getItem(STORE_KEY) || "null"); if (v && v.base && v.key && v.model) return v; } catch {}
+      }
+      return null;
+    },
+    save(v, remember) {
+      for (const s of [sessionStorage, localStorage]) { try { s.removeItem(STORE_KEY); } catch {} }
+      if (!v) return;
+      try { (remember ? localStorage : sessionStorage).setItem(STORE_KEY, JSON.stringify(v)); } catch {}
+    },
+  };
+  function updateGear() {
+    $("gear-label").textContent = llmCfg ? "Kendi modelim" : (server.free ? "Ücretsiz" : "Model seç");
+    $("gear-dot").classList.toggle("byok", !!llmCfg);
+  }
+  function openSettings(reason) {
+    const sel = $("provider");
+    if (!sel.options.length) {
+      PROVIDERS.forEach(([n, u], i) => {
+        const host = new URL(u).hostname;
+        if (server.hosts.length && !server.hosts.includes(host)) return;
+        sel.add(new Option(n, String(i)));
+      });
+      sel.onchange = () => { const p = PROVIDERS[+sel.value]; $("base").value = p[1]; if (p[2]) $("model").value = p[2]; };
+    }
+    const v = llmCfg || store.load();
+    $("free-text").textContent = server.free
+      ? `Sunucunun modeli, günde ${server.free_per_day} soru hakkı.` : "Bu sunucuda ücretsiz kullanım kapalı.";
+    $("opt-free").classList.toggle("disabled", !server.free);
+    $("opt-free").querySelector("input").disabled = !server.free;
+    const byok = !!llmCfg || !server.free;
+    document.querySelector(`input[name=llm][value=${byok ? "byok" : "free"}]`).checked = true;
+    if (v) { $("base").value = v.base; $("key").value = v.key; $("model").value = v.model; }
+    else { sel.value = "0"; sel.onchange(); }
+    $("remember").checked = (() => { try { return !!localStorage.getItem(STORE_KEY); } catch { return false; } })();
+    $("set-err").textContent = reason || "";
+    toggleFields();
+    $("settings").showModal();
+  }
+  function toggleFields() {
+    const byok = document.querySelector("input[name=llm]:checked")?.value === "byok";
+    $("byok-fields").style.display = byok ? "grid" : "none";
+  }
+  for (const r of document.querySelectorAll("input[name=llm]")) r.onchange = toggleFields;
+  $("gear").onclick = () => openSettings();
+  $("set-save").onclick = () => {
+    const byok = document.querySelector("input[name=llm]:checked")?.value === "byok";
+    if (!byok) { llmCfg = null; store.save(null); $("settings").close(); updateGear(); return; }
+    const v = {base: $("base").value.trim().replace(/\/+$/, ""), key: $("key").value.trim(), model: $("model").value.trim()};
+    let host = "";
+    try { const u = new URL(v.base); host = u.protocol === "https:" ? u.hostname : ""; } catch {}
+    if (!host) { $("set-err").textContent = "Adres https:// ile başlamalı."; return; }
+    if (server.hosts.length && !server.hosts.includes(host)) { $("set-err").textContent = "Bu sağlayıcıya izin verilmiyor."; return; }
+    if (!v.key || !v.model) { $("set-err").textContent = "Anahtar ve model adı gerekli."; return; }
+    llmCfg = v; store.save(v, $("remember").checked); $("settings").close(); updateGear();
+  };
+  fetch("/ui/config").then((r) => r.ok ? r.json() : null).then((c) => {
+    if (c) server = c;
+    llmCfg = store.load();
+    updateGear();
+    if (!server.free && !llmCfg) openSettings("Başlamak için kendi model sağlayıcınızı girin.");
+  }).catch(() => {});
 
   function renderExamples() {
     const box = $("examples");
@@ -259,12 +382,15 @@ textarea:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
     let acc = "";
     try {
       const res = await fetch("/ui/chat", {
-        method: "POST", headers: {"Content-Type": "application/json"},
+        method: "POST",
+        headers: Object.assign({"Content-Type": "application/json"}, llmCfg
+          ? {"X-LLM-Base-URL": llmCfg.base, "X-LLM-Key": llmCfg.key, "X-LLM-Model": llmCfg.model} : {}),
         body: JSON.stringify({model: mode === "analiz" ? "beechat-analiz" : "beechat", messages, stream: true}),
       });
       if (!res.ok) {
         let msg = "İstek işlenemedi (" + res.status + ").";
         try { msg = (await res.json()).error.message; } catch {}
+        if (res.status === 402) openSettings(msg);
         throw new Error(msg);
       }
       const reader = res.body.getReader(), dec = new TextDecoder();

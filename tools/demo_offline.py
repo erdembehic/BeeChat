@@ -91,6 +91,7 @@ def setup() -> None:
     dcfg = retriever.cfg
     rag = RAGPipeline(dcfg, retriever)
     main.get_rag = lambda: rag
+    main.free_available = lambda: True
     analiz = DurumAnalizoru(dcfg, rag.retriever)
     main.get_analiz = lambda: analiz
     situation.llm.complete = lambda *a, **kw: llm_resp("{}")

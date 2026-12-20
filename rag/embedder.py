@@ -14,11 +14,12 @@ import openai
 
 from . import nvidia
 from .cache import TTLCache
-from .config import embed_model
+from .config import embed_model, embed_provider
 
 log = logging.getLogger(__name__)
 
 MODEL = embed_model()
+LOCAL = embed_provider() == "local"
 _FIXED_DIM = int(os.environ["EMBED_DIM"]) if os.environ.get("EMBED_DIM") else None
 BATCH = 64
 
@@ -40,6 +41,9 @@ def _request(texts: list[str], kind: str, extra: bool):
 
 
 def _embed(texts: list[str], kind: str) -> list[list[float]]:
+    if LOCAL:
+        from . import local_models
+        return local_models.embed(texts, kind)
     try:
         resp = _request(texts, kind, _state["extra"])
     except (openai.BadRequestError, openai.UnprocessableEntityError) as e:
@@ -57,6 +61,9 @@ def _embed(texts: list[str], kind: str) -> list[list[float]]:
 def dim() -> int:
     """Embedding boyutu; bilinmiyorsa tek bir deneme isteğiyle öğrenilir."""
     with _lock:
+        if _state["dim"] is None and LOCAL:
+            from . import local_models
+            _state["dim"] = local_models.dim()
         if _state["dim"] is None:
             _embed(["boyut"], "query")
         return _state["dim"]  # type: ignore[return-value]

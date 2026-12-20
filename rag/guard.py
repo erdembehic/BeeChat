@@ -121,17 +121,18 @@ def screen(current: str, previous: str | None = None) -> Verdict:
     return Verdict(True, "ok", None, build_query(text, previous))
 
 
-def classify_query(query: str) -> Verdict:
+def classify_query(query: str, user_llm=None) -> Verdict:
     """LLM ile niyet sınıflandırması. Hata durumunda açık geçer; alaka eşiği ve prompt devam eder."""
     if not GUARD_LLM:
         return Verdict(True, "ok", None, query)
-    key = _tr_lower(query)
+    # Kullanıcının kendi modelinin kararları ayrı tutulur: paylaşılan önbelleği zehirleyemez.
+    key = ("u:" if user_llm else "s:") + _tr_lower(query)
     label = _classify_cache.get(key)
     if label is None:
         try:
             raw = llm.complete(
                 _CLASSIFIER_SYSTEM, f"<soru>\n{query}\n</soru>",
-                model=GUARD_MODEL, max_tokens=GUARD_MAX_TOKENS, temperature=0.0,
+                model=GUARD_MODEL, max_tokens=GUARD_MAX_TOKENS, temperature=0.0, user_llm=user_llm,
             ).text.strip().upper()
         except Exception:
             log.exception("Sınıflandırıcı çağrısı başarısız; açık geçiliyor")

@@ -10,7 +10,15 @@ DEFAULT_LLM_MODEL = "qwen/qwen4-35b-a3b"
 DEFAULT_GUARD_MODEL = "google/gemma-3-12b-it"
 
 
+def embed_provider() -> str:
+    """local (varsayılan): sunucu içinde sentence-transformers. nvidia: NVIDIA NIM API."""
+    return (os.environ.get("EMBED_PROVIDER") or "local").lower()
+
+
 def embed_model() -> str:
+    if embed_provider() == "local":
+        from .local_models import embed_model_name
+        return embed_model_name()
     return os.environ.get("EMBED_MODEL") or DEFAULT_EMBED_MODEL
 
 
