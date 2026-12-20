@@ -60,7 +60,7 @@ def _get_reranker():
             from sentence_transformers import CrossEncoder
             _threads()
             _reranker = CrossEncoder(rerank_model_name(), device="cpu",
-                                     max_length=int(os.environ.get("LOCAL_RERANK_MAX_LEN", "512")))
+                                     max_length=int(os.environ.get("LOCAL_RERANK_MAX_LEN", "256")))
         return _reranker
 
 

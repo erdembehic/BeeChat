@@ -17,6 +17,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -31,10 +32,13 @@ def evaluate(retriever, gold: list[dict], verbose: bool = False) -> dict:
     n = len(gold)
     k_cand = retriever.cfg.retrieve_top_k
     tot = {"aday": 0, "h1": 0, "h3": 0, "hN": 0, "mrr": 0.0}
+    times: list[float] = []
     for item in gold:
         expect = set(item["expect"])
         cands = [parent(rc.chunk.id) for rc in retriever.dense_search(item["q"])]
+        t0 = time.monotonic()
         final = [parent(rc.chunk.id) for rc in retriever.retrieve(item["q"])]
+        times.append(time.monotonic() - t0)
         rank = next((i for i, cid in enumerate(final, 1) if cid in expect), None)
         tot["aday"] += bool(expect & set(cands))
         tot["h1"] += rank == 1
@@ -47,6 +51,7 @@ def evaluate(retriever, gold: list[dict], verbose: bool = False) -> dict:
     res = {
         f"aday@{k_cand}": tot["aday"] / n, "isabet@1": tot["h1"] / n, "isabet@3": tot["h3"] / n,
         f"isabet@{retriever.cfg.rerank_top_k}": tot["hN"] / n, "MRR": tot["mrr"] / n, "soru": n,
+        "süre_p50": sorted(times)[n // 2], "süre_max": max(times),
     }
     return res
 
@@ -68,9 +73,19 @@ def main() -> None:
         retriever = Retriever()
 
     res = evaluate(retriever, gold, args.verbose)
-    print("\n" + ("Çevrimdışı taban çizgi" if args.offline else "Gerçek sistem (NVIDIA)") + f" — {res.pop('soru')} soru")
+    if args.offline:
+        label = "Çevrimdışı taban çizgi (yerine konan modeller)"
+    else:
+        from rag import embedder, reranker_api
+        rr = reranker_api.PROVIDER if reranker_api.DISABLED or reranker_api.PROVIDER != "local" else \
+            __import__("rag.local_models", fromlist=["x"]).rerank_model_name()
+        label = f"embedding={embedder.MODEL} | rerank={'kapalı' if reranker_api.DISABLED else rr}"
+    print(f"\n{label} — {res.pop('soru')} soru")
     for k, v in res.items():
-        print(f"  {k:<10} {v:6.1%}" if k != "MRR" else f"  {k:<10} {v:6.3f}")
+        if k.startswith("süre"):
+            print(f"  {k:<10} {v:6.2f} sn")
+        else:
+            print(f"  {k:<10} {v:6.1%}" if k != "MRR" else f"  {k:<10} {v:6.3f}")
 
 
 if __name__ == "__main__":

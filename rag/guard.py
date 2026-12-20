@@ -23,6 +23,10 @@ log = logging.getLogger("beechat.guard")
 
 MAX_INPUT_CHARS = int(os.environ.get("GUARD_MAX_CHARS", "1500"))
 GUARD_LLM = os.environ.get("GUARD_LLM", "1") == "1"
+# Yerel konu sınıflandırıcısı (rag/topic.py). Açıkken LLM sınıflandırıcısı yalnızca kararsız durumda
+# çağrılır; GUARD_LLM_ALWAYS=1 her mesajda çağırır.
+GUARD_TOPIC = os.environ.get("GUARD_TOPIC", "1") == "1"
+GUARD_LLM_ALWAYS = os.environ.get("GUARD_LLM_ALWAYS") == "1"
 # Küçük, düşünmeyen bir model önerilir. Düşünen modelde düşünce de GUARD_MAX_TOKENS'tan harcanır;
 # bütçe biterse yanıt boş kalır ve sınıflandırıcı açık geçer (uyarı günlüğe yazılır).
 GUARD_MODEL = os.environ.get("GUARD_MODEL") or DEFAULT_GUARD_MODEL
@@ -122,7 +126,24 @@ def screen(current: str, previous: str | None = None) -> Verdict:
 
 
 def classify_query(query: str, user_llm=None) -> Verdict:
-    """LLM ile niyet sınıflandırması. Hata durumunda açık geçer; alaka eşiği ve prompt devam eder."""
+    """Önce yerel konu sınıflandırıcısı (ücretsiz); kararsız kalırsa LLM sınıflandırıcısı.
+    Hata durumunda açık geçer; sertleştirilmiş sistem talimatı konu dışı isteği yine reddeder."""
+    if GUARD_TOPIC:
+        from . import topic
+        try:
+            s = topic.score(query)
+        except Exception:
+            log.exception("Yerel konu sınıflandırıcısı çalışmadı; LLM'e bırakılıyor")
+        else:
+            if s < topic.TOPIC_MIN - topic.TOPIC_MARGIN:
+                return Verdict(False, "off_topic", REPLY_OFF_TOPIC, query)
+            if s > topic.TOPIC_MIN + topic.TOPIC_MARGIN and not GUARD_LLM_ALWAYS:
+                return Verdict(True, "ok", None, query)
+    return _classify_llm(query, user_llm)
+
+
+def _classify_llm(query: str, user_llm=None) -> Verdict:
+    """LLM ile niyet sınıflandırması."""
     if not GUARD_LLM:
         return Verdict(True, "ok", None, query)
     # Kullanıcının kendi modelinin kararları ayrı tutulur: paylaşılan önbelleği zehirleyemez.

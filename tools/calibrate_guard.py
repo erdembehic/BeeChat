@@ -10,7 +10,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from rag import guard  # noqa: E402
+from rag import guard, topic  # noqa: E402
 from rag.pipeline import RAGPipeline  # noqa: E402
 
 ON_TOPIC = [
@@ -54,8 +54,8 @@ OFF_TOPIC = [
 def main() -> None:
     use_llm = "--llm" in sys.argv
     rag = RAGPipeline()
-    on, off = [], []
-    for label, qs, bucket in (("KONU İÇİ", ON_TOPIC, on), ("KONU DIŞI", OFF_TOPIC, off)):
+    on, off, ton, toff = [], [], [], []
+    for label, qs, bucket, tb in (("KONU İÇİ", ON_TOPIC, on, ton), ("KONU DIŞI", OFF_TOPIC, off, toff)):
         print(f"\n{label}")
         for q in qs:
             v = guard.screen(q)
@@ -65,8 +65,18 @@ def main() -> None:
             chunks = rag.retriever.retrieve(v.query)
             top = max((rc.score for rc in chunks), default=float("-inf"))
             bucket.append(top)
+            ts = topic.score(v.query)
+            tb.append(ts)
             cls = guard.classify_query(v.query).category if use_llm else "-"
-            print(f"  skor={top:7.2f}  sınıflandırıcı={cls:12} {q[:50]}")
+            print(f"  rerank={top:6.2f}  konu={ts:+.3f}  llm={cls:12} {q[:50]}")
+    if ton and toff:
+        print(f"\nYerel konu skoru — konu içi en düşük: {min(ton):+.3f} | konu dışı en yüksek: {max(toff):+.3f}")
+        tmin, marg = topic.TOPIC_MIN, topic.TOPIC_MARGIN
+        fn = sum(s < tmin - marg for s in ton)
+        fp = sum(s > tmin + marg for s in toff)
+        unsure = sum(abs(s - tmin) <= marg for s in ton + toff)
+        print(f"TOPIC_MIN={tmin} ±{marg}: yanlış ret {fn}/{len(ton)}, kaçan konu dışı {fp}/{len(toff)}, "
+              f"kararsız (LLM'e kalır) {unsure}")
     if on and off:
         lo_on, hi_off = min(on), max(off)
         print(f"\nKonu içi en düşük: {lo_on:.2f} | konu dışı en yüksek: {hi_off:.2f}")

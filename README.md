@@ -1,42 +1,67 @@
 # BeeChat — İTÜ Mevzuat Asistanı
 
-İTÜ yönetmelikleri ve atıf yapılan kanunlar üzerinde çapraz referanslı RAG. Tüm model çağrıları (sohbet,
-embedding, konu sınıflandırma) tek bir NVIDIA NIM anahtarıyla yapılır; vektör veritabanı Qdrant'tır.
+İTÜ yönetmelikleri ve atıf yapılan kanunlar üzerinde çapraz referanslı RAG.
 
-Modeller (varsayılan): sohbet `qwen/qwen4-35b-a3b`, embedding `nvidia/nemotron-3.5-embed-1b`, konu
-sınıflandırıcı `google/gemma-3-12b-it`. NVIDIA katalogu sık değiştiği için `python -m rag.doctor` her
-modeli gerçek bir istekle yoklar; `start.py` bunu her açılışta yapar ve çalışmayanın yerine adaylardan
-çalışanı seçer. NVIDIA'nın rerank uç noktası 05.2026'da kapandı; rerank şu an kapalıdır.
+**Ne nerede çalışır**
+
+| Parça | Nerede | Model |
+|---|---|---|
+| Embedding (maddeler bir kez, sorular her seferinde) | sunucu içinde, CPU, API'siz | `intfloat/multilingual-e5-base` |
+| Rerank | sunucu içinde, CPU, API'siz | `cross-encoder/mmarco-mMiniLMv2-L12-H384-v1` |
+| Konu dışı koruması (1. katman) | sunucu içinde, embedding benzerliği | `rag/topic.py` |
+| Vektör veritabanı | `./qdrant_data` (dosya) veya Qdrant sunucusu | — |
+| Yanıt üreten LLM | **ücretsiz mod:** sunucunun NVIDIA anahtarı · **kendi sağlayıcım:** kullanıcının anahtarı | varsayılan `qwen/qwen4-35b-a3b` |
 
 ```
-Open WebUI ──► API (FastAPI) ──► guard ──► Qdrant (hibrit erişim + atıf genişletme)
- hesap/oturum   anahtar, hız sınırı         NVIDIA: embedding → LLM          
+tarayıcı ─► API ─► kural kapısı ─► yerel konu sınıflandırıcısı ─(kararsızsa)─► LLM sınıflandırıcı
+                                        │
+                                        └─► yerel embedding ─► Qdrant (+ çapraz atıf) ─► yerel rerank ─► LLM
 ```
+
+Mevzuat değişince yalnızca indeks yeniden kurulur (`python -m rag.run_index --recreate`).
 
 ## Hızlı başlangıç (tek komut, Docker gerekmez)
 
 ```bash
-pip install -r requirements.txt
-cp .env.example .env          # yalnızca NVIDIA_API_KEY satırını doldurun (build.nvidia.com, ücretsiz)
-python start.py               # indeksi kurar (ilk sefer birkaç dk) ve http://127.0.0.1:8000 adresini açar
+pip install -r requirements.txt     # torch'un CPU sürümü dahil (~1 GB disk)
+python start.py                     # ilk seferde modelleri indirir ve indeksi kurar, sonra tarayıcıyı açar
 ```
 
-- Anahtarsız deneme: `python start.py --demo` (embedding/rerank/LLM yerine basit yerel taklitler; yalnızca
-  arayüz ve akışı göstermek için, yanıt kalitesi gerçek sistemi yansıtmaz).
-- Aynı ağdaki cihazlardan erişim (ör. sunumda telefonlar): `HOST=0.0.0.0 python start.py`.
-- Web arayüzü: soru / durum analizi modu, akışlı yanıt, mevzuat.gov.tr bağlantılı kaynaklar, uyarı metni.
-  Anahtarsız `/ui/chat` ucu IP başına hız sınırlıdır; vekil arkasında `TRUST_PROXY=1` verin.
-- Vektörler `./qdrant_data` klasöründe dosya olarak tutulur (`QDRANT_PATH`); Qdrant sunucusu gerekmez.
+- **İlk indeks kurulumu tek seferliktir:** 4 çekirdekli CPU'da ~22 dk. Kurulmuş `qdrant_data/` klasörü
+  (~100 MB) başka makinelere kopyalanabilir; aynı modelle kurulduğu sürece yeniden kurmaya gerek yoktur.
+- `.env` içinde `NVIDIA_API_KEY` varsa **ücretsiz mod** açılır (IP başına günde `FREE_RATE_PER_DAY`=30 soru).
+  Yoksa kullanıcılar sayfadaki **Ayarlar**'dan kendi sağlayıcılarının adresini, anahtarını ve modelini girer.
+- Anahtarsız deneme: `python start.py --demo` (arayüzü göstermek için basit taklit modeller).
+- Aynı ağdaki cihazlardan erişim: `HOST=0.0.0.0 python start.py`.
 
-## Doğruluk ölçümü
+## Kullanıcının kendi model sağlayıcısı
+
+- Anahtar yalnızca tarayıcıda tutulur (varsayılan: sekme kapanınca silinir); her istekte sunucudan geçip
+  sağlayıcıya iletilir, sunucuda saklanmaz ve günlüğe yazılmaz.
+- Sunucu yalnızca `USER_LLM_HOSTS` listesindeki sağlayıcılara HTTPS ile bağlanır (iç ağa istek atılamaz).
+- Kullanıcı modelinin yanıtları ve sınıflandırma kararları paylaşılan önbelleğe yazılmaz.
+- Koruma katmanları ve hız sınırları her iki modda da geçerlidir.
+
+## Doğruluk ve kalibrasyon (ölçülmüş)
 
 ```bash
-python tools/eval_retrieval.py -v            # gerçek sistem: 29 altın soru (eval/gold.jsonl)
-python tools/eval_retrieval.py --offline     # anahtarsız taban çizgi
+python tools/eval_retrieval.py -v      # getirme doğruluğu: 29 altın soru (eval/gold.jsonl)
+python tools/calibrate_guard.py        # konu içi/dışı ayrımı: 16 konu içi + 16 konu dışı soru
 ```
 
-Çevrimdışı taban çizgi (yerine konan basit modellerle, 29 soru): doğru madde ilk 6 kaynakta %72,
-ilk sırada %35. NVIDIA modelleriyle ölçüm henüz yapılmadı.
+Getirme (yerel modeller, 4 CPU, 29 soru):
+
+| Ayar | İlk sırada doğru | İlk 3 | İlk 6 | MRR | süre (p50) |
+|---|---|---|---|---|---|
+| e5-base + mMiniLM, 20 aday, 512 token | %52 | %86 | %90 | 0,68 | 2,05 sn |
+| + program önceliği (`PROGRAM_PENALTY`=3) | %76 | %86 | %90 | 0,82 | 2,11 sn |
+| **+ 12 aday, 256 token (varsayılan)** | **%86** | **%90** | **%90** | **0,88** | **0,68 sn** |
+
+Konu sınıflandırıcısı (örnek cümlelerden bağımsız 30 soru): yanlış ret 0/16, kaçan konu dışı 0/14,
+3 kararsız (LLM'e kalır). Reranker skoru tek başına ayıramıyor (günlük dille yazılmış öğrenci soruları
+kek tarifinden düşük puan alıyor), bu yüzden alaka eşiği (`RELEVANCE_MIN`) varsayılan olarak kapalıdır.
+
+Uyarı: Soru setleri küçük ve ayarlar aynı sorularla seçildi; daha geniş, bağımsız bir setle doğrulanmalı.
 
 ## Kurulum (Docker, ~100 kullanıcı)
 
@@ -48,14 +73,17 @@ docker compose up -d                                   # Open WebUI → http://l
 ```
 
 Alan adıyla HTTPS: `.env` içine `DOMAIN=...` ve `WEBUI_BIND=127.0.0.1` yazıp `docker compose --profile https up -d`.
-Öneri: 2 vCPU / 4 GB RAM (Open WebUI en büyük pay; API ~300 MB, Qdrant ~500 MB) — ölçülmemiş tahmin.
+Öneri: 4 vCPU / 6 GB RAM. API yerel modellerle ~1,6 GB bellek kullanır (ölçülmedi, model boyutlarından
+tahmin). Bir sorgunun yerel kısmı (koruma + embedding + rerank) 4 CPU'da ~0,7 sn sürer ve CPU'yu meşgul
+eder; dakikada ~60 yeni soru üst sınırdır (önbellekten dönenler hariç). Daha fazlası için GPU'lu sunucu
+veya ayrı bir embedding/rerank servisi (ör. Hugging Face TEI) gerekir.
 
 ## Yerel geliştirme
 
 ```bash
 pip install -r requirements-dev.txt
 docker run -d -p 6333:6333 qdrant/qdrant
-export NVIDIA_API_KEY=nvapi-... QDRANT_URL=http://localhost:6333 ALLOW_NO_AUTH=1
+export QDRANT_URL=http://localhost:6333 ALLOW_NO_AUTH=1   # NVIDIA_API_KEY yalnızca LLM için
 python -m rag.run_index && python -m rag.run_query "Doktora azami öğrenim süresi nedir?"
 uvicorn api.main:app --port 8000          # API
 pip install -r requirements-chainlit.txt && chainlit run app.py   # isteğe bağlı geliştirme arayüzü (auth yok)
@@ -67,11 +95,14 @@ pytest && ruff check .
 - API `API_KEYS` olmadan açılmaz; Open WebUI ile yalnızca compose ağında konuşur, dışarıya port açılmaz.
 - Kullanıcı başına dakika/gün sınırı (`X-OpenWebUI-User-Id`), global eşzamanlılık sınırı ve sınırlı kuyruk;
   NVIDIA'ya giden toplam istek `NVIDIA_RPM` ile sınırlanır.
-- Mesaj sırası: kural kapısı (boş/uzun/injection/selamlama) → önbellek → LLM sınıflandırıcı
-  (mevzuat / konu dışı / manipülasyon) → erişim → alaka eşiği → üretim. Konu dışı isteklerde sabit yanıt döner,
+- Mesaj sırası: kural kapısı (boş/uzun/injection/selamlama) → önbellek → yerel konu sınıflandırıcısı
+  (açıkça konu dışıysa engeller, açıkça konu içiyse geçirir) → kararsızsa LLM sınıflandırıcı
+  (mevzuat / konu dışı / manipülasyon) → erişim → üretim. Konu dışı isteklerde sabit yanıt döner,
   yanıt üretilmez. Kaynaklar `<kaynak>` etiketleriyle veri olarak verilir.
+- Ücretsiz modda IP başına günlük kota; kendi sağlayıcısını kullananlar için yalnızca dakika/gün sınırı.
 - İçerik günlüğe yazılmaz; yalnızca kullanıcı özeti (hash), mod, sonuç ve süre.
-- Eşik ayarı: `python tools/calibrate_guard.py` çıktısındaki `RELEVANCE_MIN` değerini `.env`'e yazın.
+- Konu sınıflandırıcısının örnekleri `rag/topic.py` içindedir; eşik `TOPIC_MIN` / `TOPIC_MARGIN`.
+  Değişiklikten sonra `python tools/calibrate_guard.py` ile yanlış ret / kaçan konu dışı sayısını kontrol edin.
 
 ## Veri kontrolü
 

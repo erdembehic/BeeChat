@@ -6,7 +6,7 @@ import json
 from qdrant_client import QdrantClient
 from qdrant_client.models import FieldCondition, Filter, MatchValue
 
-from .config import Config, cfg as default_cfg
+from .config import PROGRAM_DOCS, Config, cfg as default_cfg
 from .embedder import embed_queries
 from .ids import point_id
 from .models import Chunk, RetrievedChunk
@@ -106,7 +106,7 @@ class Retriever:
             dense = sorted((rc for rc in candidates if rc.source == "dense"), key=lambda r: -r.score)
             refs = [rc for rc in candidates if rc.source == "ref_expansion"]
             return dense[:top_n] + refs[: self.cfg.refs_without_rerank]
-        ranked = ranked[:top_n]
+        ranked = self._program_prior(query, candidates, ranked)[:top_n]
         result = []
         for idx, score in ranked:
             rc = candidates[idx]
@@ -114,6 +114,21 @@ class Retriever:
                 rc.score = score
             result.append(rc)
         return result
+
+    def _program_prior(self, query: str, candidates: list[RetrievedChunk],
+                       ranked: list[tuple[int, float]]) -> list[tuple[int, float]]:
+        """Sorunun anmadığı program yönetmeliklerini sıralamada geriye iter (bkz. config.PROGRAM_DOCS).
+        Döndürülen skorlar ham rerank skorlarıdır; ceza yalnızca sırayı etkiler (alaka eşiği bozulmaz)."""
+        pen = self.cfg.program_penalty
+        if not pen:
+            return ranked
+        q = query.replace("İ", "i").replace("I", "ı").lower()
+
+        def adjusted(item: tuple[int, float]) -> float:
+            kws = PROGRAM_DOCS.get(str(candidates[item[0]].chunk.metadata.get("mevzuatNo", "")))
+            return item[1] - pen if kws and not any(k in q for k in kws) else item[1]
+
+        return sorted(ranked, key=adjusted, reverse=True)
 
     # ── Ana metotlar ──────────────────────────────────────────────────── #
 

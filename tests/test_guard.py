@@ -85,3 +85,46 @@ def test_relevance_gate(monkeypatch):
     monkeypatch.setattr(guard, "RELEVANCE_MIN", 0.0)
     assert guard.relevance_ok([_rc(-3), _rc(1.2)])
     assert not guard.relevance_ok([_rc(-3), _rc(-0.5)])
+
+
+# ── Yerel konu sınıflandırıcısı + LLM yedeği ─────────────────────────────────
+
+@pytest.fixture()
+def topic_env(monkeypatch):
+    from rag import topic
+    calls = {"llm": 0}
+
+    def fake_llm(q, user_llm=None):
+        calls["llm"] += 1
+        return guard.Verdict(True, "ok", None, q)
+
+    monkeypatch.setattr(guard, "GUARD_TOPIC", True)
+    monkeypatch.setattr(guard, "GUARD_LLM_ALWAYS", False)
+    monkeypatch.setattr(guard, "_classify_llm", fake_llm)
+    monkeypatch.setattr(topic, "TOPIC_MIN", 0.0)
+    monkeypatch.setattr(topic, "TOPIC_MARGIN", 0.02)
+    return topic, calls
+
+
+@pytest.mark.parametrize("score,allowed,llm_calls", [
+    (0.06, True, 0),     # açıkça konu içi: LLM'e gidilmez (maliyet yok)
+    (-0.05, False, 0),   # açıkça konu dışı: LLM'e gidilmeden engellenir
+    (0.01, True, 1),     # kararsız: LLM sınıflandırıcısı karar verir
+])
+def test_local_topic_decides_or_defers(topic_env, monkeypatch, score, allowed, llm_calls):
+    topic, calls = topic_env
+    monkeypatch.setattr(topic, "score", lambda q: score)
+    v = guard.classify_query("soru")
+    assert v.allowed is allowed and calls["llm"] == llm_calls
+    if not allowed:
+        assert v.reply == guard.REPLY_OFF_TOPIC
+
+
+def test_local_topic_failure_falls_back_to_llm(topic_env, monkeypatch):
+    topic, calls = topic_env
+
+    def boom(q):
+        raise RuntimeError("model yok")
+
+    monkeypatch.setattr(topic, "score", boom)
+    assert guard.classify_query("soru").allowed and calls["llm"] == 1

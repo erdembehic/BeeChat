@@ -5,6 +5,7 @@ yerel sunum ve küçük kurulumlar için). Aksi halde QDRANT_URL'deki sunucuya b
 """
 from __future__ import annotations
 
+import atexit
 import os
 import threading
 
@@ -23,6 +24,7 @@ def get_client(cfg: Config = default_cfg) -> QdrantClient:
             path = os.environ.get("QDRANT_PATH")
             if path:
                 _client = QdrantClient(path=path)
+                atexit.register(_client.close)  # kapanışta dosya kilidini temiz bırak
             else:
                 url = os.environ.get("QDRANT_URL", f"http://{cfg.qdrant_host}:{cfg.qdrant_port}")
                 _client = QdrantClient(url=url, api_key=os.environ.get("QDRANT_API_KEY"), timeout=30)
