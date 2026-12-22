@@ -1,9 +1,12 @@
 """LLM bağlamı: kaynakları veri olarak etiketler (prompt injection'a karşı sınırlı)."""
 from __future__ import annotations
 
+import re
+
 from .models import RetrievedChunk
 
 MAX_CONTEXT_CHARS = 18000
+_CITE = re.compile(r"\[(\d{1,2}(?:\s*[,;]\s*\d{1,2})*)\]")
 
 
 def _etiket(meta: dict) -> str:
@@ -26,6 +29,11 @@ def unique_sources(chunks: list[RetrievedChunk]) -> list[RetrievedChunk]:
     return out
 
 
+def _numbers(chunks: list[RetrievedChunk]) -> dict[str, int]:
+    """Madde → kaynak numarası. Aynı maddenin parçaları aynı numarayı taşır."""
+    return {source_label(rc): i for i, rc in enumerate(unique_sources(chunks), 1)}
+
+
 def _escape(text: str) -> str:
     return text.replace("</kaynak", "‹/kaynak").replace("</soru", "‹/soru")
 
@@ -33,12 +41,13 @@ def _escape(text: str) -> str:
 def build_context(chunks: list[RetrievedChunk], max_chars: int = MAX_CONTEXT_CHARS) -> str:
     parts: list[str] = []
     total = 0
-    for i, rc in enumerate(chunks, 1):
+    nos = _numbers(chunks)
+    for rc in chunks:
         m = rc.chunk.metadata
         xref = ' atif="çapraz referans"' if rc.source == "ref_expansion" else ""
         belge = m["baslik"].replace('"', "'")
         block = (
-            f'<kaynak no="{i}" belge="{belge}" madde="{_etiket(m)}"{xref}>\n'
+            f'<kaynak no="{nos[source_label(rc)]}" belge="{belge}" madde="{_etiket(m)}"{xref}>\n'
             f"{_escape(rc.chunk.content)}\n</kaynak>"
         )
         if parts and total + len(block) > max_chars:
@@ -57,16 +66,26 @@ def _url(meta: dict) -> str:
     return url if url.startswith("https://www.mevzuat.gov.tr/") else ""
 
 
-def source_items(chunks: list[RetrievedChunk], limit: int = 6) -> list[dict]:
-    """Kullanıcıya gösterilecek kaynaklar: yalnızca doğrudan bulunan maddeler (çapraz atıflar bağlamdır)."""
+def _cited(text: str) -> set[int]:
+    """Yanıttaki [1], [2, 3] biçimli atıf numaraları."""
+    return {int(n) for grp in _CITE.findall(text) for n in re.findall(r"\d+", grp)}
+
+
+def source_items(chunks: list[RetrievedChunk], limit: int = 6, answer: str = "") -> list[dict]:
+    """Kullanıcıya gösterilecek kaynaklar; "no" bağlamdaki (ve yanıttaki) numarayla aynıdır.
+    Yanıt numarayla atıf yapıyorsa yalnızca o maddeler, yapmıyorsa doğrudan bulunan ilk `limit` madde."""
+    nos = _numbers(chunks)
+    unique = unique_sources(chunks)
+    cited = _cited(answer)
+    picked = [rc for rc in unique if nos[source_label(rc)] in cited]
+    is_cited = bool(picked)
+    if not picked:
+        picked = [rc for rc in unique if rc.source == "dense"][:limit]
     out = []
-    for rc in unique_sources(chunks):
-        if rc.source != "dense":
-            continue
+    for rc in picked:
         m = rc.chunk.metadata
-        out.append({"belge": m["baslik"], "madde": _etiket(m), "url": _url(m)})
-        if len(out) == limit:
-            break
+        out.append({"no": nos[source_label(rc)], "belge": m["baslik"], "madde": _etiket(m), "url": _url(m),
+                    "atif": is_cited})
     return out
 
 
@@ -76,7 +95,8 @@ def footer_from_items(items: list[dict]) -> str:
     lines = []
     for it in items:
         label = f"{it['belge']} — {it['madde']}"
-        lines.append(f"- [{label}]({it['url']})" if it.get("url") else f"- {label}")
+        link = f"[{label}]({it['url']})" if it.get("url") else label
+        lines.append(f"- **{it['no']}.** {link}")
     return "\n\n---\n**Kaynaklar:**\n" + "\n".join(lines)
 
 

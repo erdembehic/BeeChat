@@ -287,7 +287,7 @@ def _generate(rid: str, analiz: bool, current: str, previous: str | None, info: 
                 info["outcome"] = "empty_answer"
                 yield REPLY_EMPTY_ANSWER
                 return
-            info["sources"] = source_items(prep.chunks)
+            info["sources"] = source_items(prep.chunks, answer="".join(parts))
             if user_llm is None:  # kullanıcı modelinin yanıtı paylaşılan önbelleğe yazılmaz
                 _answers.set(key, {"text": "".join(parts), "sources": info["sources"]})
             info["outcome"] = "ok"

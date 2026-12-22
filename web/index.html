@@ -359,10 +359,10 @@ dialog::backdrop { background: rgba(10,15,25,.45); }
   function renderSources(bubble, sources) {
     if (!sources || !sources.length) return;
     const box = document.createElement("div"); box.className = "sources";
-    const h = document.createElement("h4"); h.textContent = "Dayanılan maddeler"; box.append(h);
-    sources.forEach((s, i) => {
+    const h = document.createElement("h4"); h.textContent = sources[0].atif ? "Dayanılan maddeler" : "İlgili maddeler"; box.append(h);
+    sources.forEach((s) => {
       const row = document.createElement("div"); row.className = "src";
-      const n = document.createElement("span"); n.className = "n"; n.textContent = i + 1;
+      const n = document.createElement("span"); n.className = "n"; n.textContent = s.no;
       const name = document.createElement(s.url ? "a" : "span");
       if (s.url) { name.href = s.url; name.target = "_blank"; name.rel = "noopener noreferrer"; }
       name.textContent = s.belge;
