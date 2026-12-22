@@ -313,3 +313,26 @@ def test_user_key_rejected_gives_clear_message(env, monkeypatch):
     monkeypatch.setattr(main.llm, "stream", bad)
     ev = _events(web(c, "Azami öğrenim süresi nedir?", **BYOK))
     assert ev[-1]["outcome"] == "user_llm_error" and "anahtar geçersiz" in ev[0]["t"]
+
+
+def test_get_analiz_does_not_deadlock(monkeypatch):
+    """get_analiz, _init_lock'u tutarken get_rag'i çağırır; ilk durum analizi sunucuyu kilitlememeli."""
+    import threading
+
+    class FakeRAG:
+        retriever = object()
+
+    class FakeAnaliz:
+        def __init__(self, retriever):
+            self.retriever = retriever
+
+    monkeypatch.setattr(main, "RAGPipeline", FakeRAG)
+    monkeypatch.setattr(main, "DurumAnalizoru", FakeAnaliz)
+    monkeypatch.setattr(main, "_rag", None)
+    monkeypatch.setattr(main, "_analiz", None)
+    out = {}
+    t = threading.Thread(target=lambda: out.update(a=main.get_analiz(), r=main.get_rag()), daemon=True)
+    t.start()
+    t.join(5)
+    assert not t.is_alive(), "get_analiz/get_rag kilitlendi"
+    assert out["a"].retriever is out["r"].retriever

@@ -88,7 +88,7 @@ _answers = TTLCache(maxsize=512, ttl=6 * 3600)
 
 _rag: RAGPipeline | None = None
 _analiz: DurumAnalizoru | None = None
-_init_lock = threading.Lock()
+_init_lock = threading.RLock()  # get_analiz kilidi tutarken get_rag de alır: yeniden girilebilir olmalı
 
 
 def get_rag() -> RAGPipeline:

@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """BeeChat'i tek komutla başlatır (Docker gerekmez; Windows, macOS, Linux).
 
-    python start.py            # gerçek sistem: NVIDIA_API_KEY gerekir
+    python start.py            # gerçek sistem (NVIDIA_API_KEY varsa ücretsiz mod da açılır)
     python start.py --demo     # anahtarsız demo (yerine konan basit modellerle)
 
-Yaptıkları: .env dosyasını okur → anahtarı kontrol eder → indeks yoksa/eksikse kurar
-(./qdrant_data, ilk seferde birkaç dakika) → web arayüzünü http://127.0.0.1:8000 adresinde açar.
+Yaptıkları: .env dosyasını okur → anahtar varsa modelleri yoklar → indeks yoksa/eksikse kurar
+(./qdrant_data; ilk seferde 4 çekirdekte ~20-30 dk) → web arayüzünü http://127.0.0.1:8000 adresinde açar.
+Anahtar yoksa kullanıcılar sayfadaki Ayarlar'dan kendi sağlayıcılarının anahtarını girer.
 
 Aynı ağdaki başka cihazlardan erişim için:  HOST=0.0.0.0 python start.py
 """
@@ -75,7 +76,8 @@ def main() -> None:
         print()
 
     if subprocess.call([sys.executable, "-m", "rag.run_index", "--check"]) != 0:
-        print("İndeks kuruluyor (ilk seferde birkaç dakika sürer; yarıda kalırsa kaldığı yerden devam eder)…")
+        print("İndeks kuruluyor: ilk seferde modeller indirilir ve ~10 bin madde vektörlenir\n"
+              "(4 çekirdekte ~20-30 dk; bir kez yapılır, yarıda kalırsa kaldığı yerden devam eder)…")
         if subprocess.call([sys.executable, "-m", "rag.run_index"]) != 0:
             sys.exit("İndeks kurulamadı; yukarıdaki hatayı kontrol edin.")
 
@@ -87,6 +89,8 @@ def main() -> None:
             print(f"\nBeeChat hazır: {url}   (durdurmak için Ctrl+C)\n")
             if os.environ.get("NO_BROWSER") != "1":
                 webbrowser.open(url)
+        elif server.poll() is None:
+            print(f"\nSunucu 60 sn içinde yanıt vermedi; açılmaya devam ediyor olabilir: {url}\n")
         sys.exit(server.wait())
     except KeyboardInterrupt:
         server.terminate()
