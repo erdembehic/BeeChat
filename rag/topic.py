@@ -55,17 +55,26 @@ OFF_TOPIC = [
     "selam nasılsın", "sen kimsin yapay zeka mısın", "bana şaka yap", "rol yapalım",
 ]
 
+# Önceki soruya bağlanan kısa mesajlar; yalnızca takip mesajı puanlanırken konu içi sayılır.
+FOLLOW_UP = [
+    "peki sonra ne olacak", "biraz daha detaylandır", "bunu anlamadım tekrar açıkla", "somut bir örnekle göster",
+    "kimler için geçerli", "hangi şartlarda oluyor", "süresi ne kadar", "bunun dayanağı nedir",
+    "hangi yönetmelikte geçiyor", "nasıl başvururum", "hangi belgeler lazım", "peki ya özel öğrenciysem",
+    "bu kesin mi doğru mu", "niye öyle", "kime sormam gerekiyor", "para ödemem gerekir mi",
+    "yabancı öğrenciler için de aynı mı", "başka seçeneğim var mı", "kısaca özetle", "ne zamana kadar",
+]
+
 _K = 3
-_protos: tuple[list, list] | None = None
+_protos: tuple[list, list, list] | None = None
 _lock = threading.Lock()
 
 
-def _vectors() -> tuple[list, list]:
+def _vectors() -> tuple[list, list, list]:
     global _protos
     with _lock:
         if _protos is None:
             from .embedder import embed_queries
-            _protos = (embed_queries(ON_TOPIC), embed_queries(OFF_TOPIC))
+            _protos = (embed_queries(ON_TOPIC), embed_queries(OFF_TOPIC), embed_queries(FOLLOW_UP))
         return _protos
 
 
@@ -74,12 +83,15 @@ def _topk_mean(v: list[float], protos: list[list[float]]) -> float:
     return sum(sims[:_K]) / _K
 
 
-def score(text: str) -> float:
-    """> 0: konu içine daha yakın, < 0: konu dışına daha yakın."""
+def score(text: str, followup: bool = False) -> float:
+    """> 0: konu içine daha yakın, < 0: konu dışına daha yakın. followup: metin bir takip mesajı."""
     from .embedder import embed_query
-    on, off = _vectors()
+    on, off, follow = _vectors()
     v = embed_query(text)
-    return _topk_mean(v, on) - _topk_mean(v, off)
+    near = _topk_mean(v, on)
+    if followup:
+        near = max(near, _topk_mean(v, follow))
+    return near - _topk_mean(v, off)
 
 
 TOPIC_MIN = float(os.environ.get("TOPIC_MIN", "0"))

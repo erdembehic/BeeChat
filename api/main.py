@@ -47,10 +47,10 @@ ALLOW_NO_AUTH = os.environ.get("ALLOW_NO_AUTH") == "1"
 CORS_ORIGINS = [o.strip() for o in os.environ.get("CORS_ORIGINS", "").split(",") if o.strip()]
 RATE_PER_MIN = _int("RATE_PER_MIN", 10)
 RATE_PER_DAY = _int("RATE_PER_DAY", 150)
-MAX_CONCURRENT = _int("MAX_CONCURRENT", 8)
+MAX_CONCURRENT = _int("MAX_CONCURRENT", 24)
 MAX_QUEUE = _int("MAX_QUEUE", MAX_CONCURRENT * 3)
 QUEUE_TIMEOUT = float(os.environ.get("QUEUE_TIMEOUT", "25"))
-THREADS = _int("API_THREADS", 64)
+THREADS = _int("API_THREADS", 128)
 MAX_BODY_BYTES = _int("MAX_BODY_BYTES", 64 * 1024)
 # Yerleşik web arayüzü: "/" sayfası ve anahtarsız /ui/chat ucu (IP başına hız sınırlı).
 WEB_UI = os.environ.get("WEB_UI") == "1"
@@ -88,6 +88,7 @@ _answers = TTLCache(maxsize=512, ttl=6 * 3600)
 
 _rag: RAGPipeline | None = None
 _analiz: DurumAnalizoru | None = None
+_ready = threading.Event()  # yerel modeller ve indeks bellekte: /healthz "ready"
 _init_lock = threading.RLock()  # get_analiz kilidi tutarken get_rag de alır: yeniden girilebilir olmalı
 
 
@@ -109,15 +110,20 @@ def get_analiz() -> DurumAnalizoru:
 
 def _warmup() -> None:
     """Yerel modelleri arka planda belleğe yükler; ilk kullanıcı beklemesin."""
-    from rag import embedder, reranker_api
+    from rag import embedder, reranker_api, topic
     try:
         if embedder.LOCAL:
             embedder.embed_query("ısınma")
         if reranker_api.PROVIDER == "local" and not reranker_api.DISABLED:
             reranker_api.rerank("ısınma", ["ısınma"], 1)
+        if guard.GUARD_TOPIC:
+            topic.score("azami öğrenim süresi")
+        get_rag().retriever.retrieve("azami öğrenim süresi")  # indeks de belleğe alınsın
         log.info("Yerel modeller hazır")
     except Exception:
         log.exception("Yerel model ısınması başarısız")
+    finally:
+        _ready.set()
 
 
 @asynccontextmanager
@@ -128,6 +134,8 @@ async def lifespan(_: FastAPI):
     anyio.to_thread.current_default_thread_limiter().total_tokens = THREADS
     if os.environ.get("LOCAL_WARMUP", "1") == "1":
         threading.Thread(target=_warmup, daemon=True).start()
+    else:
+        _ready.set()
     yield
 
 
@@ -253,7 +261,7 @@ def _generate(rid: str, analiz: bool, current: str, previous: str | None, info: 
             yield REPLY_BUSY
             return
         try:
-            verdict = guard.classify_query(verdict.query, user_llm)
+            verdict = guard.classify_query(verdict.query, user_llm, verdict.followup)
             if not verdict.allowed:
                 info["outcome"] = f"blocked:{verdict.category}"
                 yield verdict.reply or guard.REPLY_BLOCKED
@@ -267,10 +275,14 @@ def _generate(rid: str, analiz: bool, current: str, previous: str | None, info: 
                 return
 
             parts: list[str] = []
+            last_beat = 0.0
             for token, kind in llm.stream(prep.system, prep.user, user_llm=user_llm):
                 if kind == "text":
                     parts.append(token)
                     yield token
+                elif not parts and time.monotonic() - last_beat > 2:
+                    last_beat = time.monotonic()
+                    yield ""  # model düşünüyor: bağlantıyı canlı tutar, arayüz durumu gösterir
             if not "".join(parts).strip():
                 info["outcome"] = "empty_answer"
                 yield REPLY_EMPTY_ANSWER
@@ -344,7 +356,7 @@ def _sse(rid: str, model: str, gen: Iterator[str]) -> Iterator[str]:
 
 @app.get("/healthz")
 async def healthz():  # olay döngüsünde çalışır; iş parçacığı havuzu dolu olsa da yanıt verir
-    return {"ok": True}
+    return {"ok": True, "ready": _ready.is_set()}
 
 
 @app.get("/v1/models", dependencies=[Depends(require_auth)])
@@ -454,8 +466,11 @@ async def web_config():
 
 
 def _ui_events(rid: str, gen: Iterator[str], info: dict) -> Iterator[str]:
-    """Sayfa için sade SSE: {"t": metin} parçaları, sonda {"sources": [...], "outcome": ...}."""
+    """Sayfa için sade SSE: {"t": metin} parçaları, model düşünürken {"thinking": true}, sonda {"sources": [...], "outcome": ...}."""
     for text in gen:
+        if not text:
+            yield 'data: {"thinking": true}\n\n'
+            continue
         yield f"data: {json.dumps({'t': text}, ensure_ascii=False)}\n\n"
     done = {"done": True, "id": rid, "sources": info.get("sources") or [], "outcome": info.get("outcome")}
     yield f"data: {json.dumps(done, ensure_ascii=False)}\n\n"

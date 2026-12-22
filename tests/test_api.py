@@ -38,7 +38,7 @@ def env(monkeypatch):
         yield "düşünce", "thinking"
         yield "yedi yıldır.", "text"
 
-    def fake_classify(q, user_llm=None):
+    def fake_classify(q, user_llm=None, followup=""):
         calls["classify"] += 1
         if "kek" in q.lower():
             return guard.Verdict(False, "off_topic", guard.REPLY_OFF_TOPIC, q)
@@ -336,3 +336,16 @@ def test_get_analiz_does_not_deadlock(monkeypatch):
     t.join(5)
     assert not t.is_alive(), "get_analiz/get_rag kilitlendi"
     assert out["a"].retriever is out["r"].retriever
+
+
+def test_thinking_keeps_connection_alive_without_leaking(env, monkeypatch):
+    c, _ = env
+
+    def slow(system, user, **kw):
+        yield "gizli düşünce", "thinking"
+        yield "Yanıt.", "text"
+
+    monkeypatch.setattr(main.llm, "stream", slow)
+    monkeypatch.setattr(main, "WEB_UI", True)
+    body = c.post("/ui/chat", json=BODY).text
+    assert '{"thinking": true}' in body and "gizli" not in body and "Yanıt." in body

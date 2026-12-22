@@ -73,6 +73,7 @@ main { flex: 1; overflow-y: auto; }
 .src .n { flex: none; font-weight: 700; color: var(--accent); }
 .src a { color: var(--accent); text-decoration: none; } .src a:hover { text-decoration: underline; }
 .src .m { color: var(--muted); white-space: nowrap; }
+.status { color: var(--muted); font-size: .9em; margin-left: 6px; }
 .typing { display: inline-flex; gap: 4px; padding: 4px 0; }
 .typing i { width: 7px; height: 7px; border-radius: 50%; background: var(--muted); animation: b 1s infinite ease-in-out; }
 .typing i:nth-child(2) { animation-delay: .15s; } .typing i:nth-child(3) { animation-delay: .3s; }
@@ -287,6 +288,8 @@ dialog::backdrop { background: rgba(10,15,25,.45); }
   }).catch(() => {});
 
   function renderExamples() {
+    input.placeholder = mode === "soru" ? "Sorunu yaz…" : "Durumunu anlat: sınıf, GNO, dönem, sorun…";
+    if (!$("intro")) return;  // sohbet başladıysa tanıtım ve örnekler kaldırılmıştır
     const box = $("examples");
     box.textContent = "";
     for (const [label, text] of EXAMPLES[mode]) {
@@ -299,7 +302,6 @@ dialog::backdrop { background: rgba(10,15,25,.45); }
     }
     $("intro-title").textContent = INTRO[mode][0];
     $("intro-text").textContent = INTRO[mode][1];
-    input.placeholder = mode === "soru" ? "Sorunu yaz…" : "Durumunu anlat: sınıf, GNO, dönem, sorun…";
   }
 
   for (const b of document.querySelectorAll(".modes button")) {
@@ -350,7 +352,7 @@ dialog::backdrop { background: rgba(10,15,25,.45); }
     const b = document.createElement("div"); b.className = "bubble";
     if (mode === "analiz") { const t = document.createElement("div"); t.className = "tag"; t.textContent = "Durum analizi"; b.append(t); }
     const ans = document.createElement("div"); ans.className = "answer";
-    ans.innerHTML = '<span class="typing"><i></i><i></i><i></i></span>';
+    ans.innerHTML = '<span class="typing"><i></i><i></i><i></i></span> <span class="status">İlgili maddeler aranıyor…</span>';
     b.append(ans); row.append(b); chat.append(row);
     return {bubble: b, ans};
   }
@@ -404,6 +406,7 @@ dialog::backdrop { background: rgba(10,15,25,.45); }
           const ev = buf.slice(0, i); buf = buf.slice(i + 2);
           if (!ev.startsWith("data: ")) continue;
           const data = JSON.parse(ev.slice(6));
+          if (data.thinking && !acc) { const st = ans.querySelector(".status"); if (st) st.textContent = "Maddeler bulundu, yanıt hazırlanıyor…"; }
           if (data.t) { acc += data.t; ans.innerHTML = md(acc); stick(); }
           if (data.done) {
             renderSources(bubble, data.sources);

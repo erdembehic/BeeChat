@@ -22,12 +22,17 @@ Mevzuat değişince yalnızca indeks yeniden kurulur (`python -m rag.run_index -
 
 ## Hızlı başlangıç (tek komut, Docker gerekmez)
 
+Python 3.11+ gerekir. **Windows:** `BeeChat.bat` dosyasına çift tıklayın · **macOS/Linux:** `./beechat.sh`.
+İkisi de sanal ortamı kurar ve uygulamayı açar. Elle:
+
 ```bash
 pip install -r requirements.txt     # torch'un CPU sürümü dahil (~1 GB disk)
 python start.py                     # ilk seferde modelleri indirir ve indeksi kurar, sonra tarayıcıyı açar
 ```
 
-- **İlk indeks kurulumu tek seferliktir:** 4 çekirdekli CPU'da ~22 dk. Kurulmuş `qdrant_data/` klasörü
+Sunum paketi (kod + kurulu indeks, tek zip): `python tools/package.py` → `dist/`.
+
+- **İlk indeks kurulumu tek seferliktir:** 4 çekirdekli CPU'da ~20-30 dk. Kurulmuş `qdrant_data/` klasörü
   (~100 MB) başka makinelere kopyalanabilir; aynı modelle kurulduğu sürece yeniden kurmaya gerek yoktur.
 - `.env` içinde `NVIDIA_API_KEY` varsa **ücretsiz mod** açılır (IP başına günde `FREE_RATE_PER_DAY`=30 soru).
   Yoksa kullanıcılar sayfadaki **Ayarlar**'dan kendi sağlayıcılarının adresini, anahtarını ve modelini girer.
@@ -60,6 +65,8 @@ Getirme (yerel modeller, 4 CPU, 29 soru):
 Konu sınıflandırıcısı (örnek cümlelerden bağımsız 30 soru): yanlış ret 0/16, kaçan konu dışı 0/14,
 3 kararsız (LLM'e kalır). Reranker skoru tek başına ayıramıyor (günlük dille yazılmış öğrenci soruları
 kek tarifinden düşük puan alıyor), bu yüzden alaka eşiği (`RELEVANCE_MIN`) varsayılan olarak kapalıdır.
+Takip mesajları (önceki soru konu içiyken 28 + 28 kısa mesaj): yanlış ret 0/28, kaçan 0/28, 20'si LLM'siz
+engellendi, kalanı LLM sınıflandırıcısına kaldı.
 
 Uyarı: Soru setleri küçük ve ayarlar aynı sorularla seçildi; daha geniş, bağımsız bir setle doğrulanmalı.
 
@@ -73,9 +80,8 @@ docker compose up -d                                   # Open WebUI → http://l
 ```
 
 Alan adıyla HTTPS: `.env` içine `DOMAIN=...` ve `WEBUI_BIND=127.0.0.1` yazıp `docker compose --profile https up -d`.
-Öneri: 4 vCPU / 6 GB RAM. API yerel modellerle ~1,6 GB bellek kullanır (ölçülmedi, model boyutlarından
-tahmin). Bir sorgunun yerel kısmı (koruma + embedding + rerank) 4 CPU'da ~0,7 sn sürer ve CPU'yu meşgul
-eder; dakikada ~60 yeni soru üst sınırdır (önbellekten dönenler hariç). Daha fazlası için GPU'lu sunucu
+Öneri: 4 vCPU / 8 GB RAM. API yük altında ~4 GB bellek kullanır (dosya modunda ölçüldü). Bir sorgunun yerel kısmı (koruma + embedding + rerank) 4 CPU'da ~0,7 sn sürer ve CPU'yu meşgul
+eder; dakikada ~55 yeni soru üst sınırdır (100 eşzamanlı istekle, sahte LLM'le ölçüldü; fazlası "yoğun" yanıtı alır) (önbellekten dönenler hariç). Daha fazlası için GPU'lu sunucu
 veya ayrı bir embedding/rerank servisi (ör. Hugging Face TEI) gerekir.
 
 ## Yerel geliştirme

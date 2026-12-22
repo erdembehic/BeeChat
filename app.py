@@ -52,7 +52,7 @@ async def main(message: cl.Message):
     previous = cl.user_session.get("previous")
     verdict = guard.screen(soru, previous)
     if verdict.allowed:
-        verdict = await cl.make_async(guard.classify_query)(verdict.query)
+        verdict = await cl.make_async(guard.classify_query)(verdict.query, None, verdict.followup)
     if not verdict.allowed:
         await cl.Message(content=verdict.reply, author="BeeChat").send()
         return

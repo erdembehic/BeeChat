@@ -21,7 +21,7 @@ services:
       API_KEYS: ${BEECHAT_API_KEY:?BEECHAT_API_KEY gerekli}
     depends_on:
       - qdrant
-    mem_limit: 3g   # yerel embedding + rerank modelleri ~1,6 GB
+    mem_limit: 5g   # yük altında ölçülen: ~4 GB (dosya modundaki indeks dahil)
     # Dışarıya port açılmaz; yalnızca Open WebUI erişir.
 
   webui:

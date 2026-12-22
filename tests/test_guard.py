@@ -1,5 +1,7 @@
 import pytest
 
+from rag.llm import LLMResponse
+
 from rag import guard
 from rag.models import Chunk, RetrievedChunk
 
@@ -94,7 +96,7 @@ def topic_env(monkeypatch):
     from rag import topic
     calls = {"llm": 0}
 
-    def fake_llm(q, user_llm=None):
+    def fake_llm(q, user_llm=None, followup=""):
         calls["llm"] += 1
         return guard.Verdict(True, "ok", None, q)
 
@@ -113,7 +115,7 @@ def topic_env(monkeypatch):
 ])
 def test_local_topic_decides_or_defers(topic_env, monkeypatch, score, allowed, llm_calls):
     topic, calls = topic_env
-    monkeypatch.setattr(topic, "score", lambda q: score)
+    monkeypatch.setattr(topic, "score", lambda q, followup=False: score)
     v = guard.classify_query("soru")
     assert v.allowed is allowed and calls["llm"] == llm_calls
     if not allowed:
@@ -123,8 +125,39 @@ def test_local_topic_decides_or_defers(topic_env, monkeypatch, score, allowed, l
 def test_local_topic_failure_falls_back_to_llm(topic_env, monkeypatch):
     topic, calls = topic_env
 
-    def boom(q):
+    def boom(q, followup=False):
         raise RuntimeError("model yok")
 
     monkeypatch.setattr(topic, "score", boom)
     assert guard.classify_query("soru").allowed and calls["llm"] == 1
+
+
+def test_off_topic_after_on_topic_question_is_blocked(topic_env, monkeypatch):
+    """Kısa mesaja önceki soru eklenir; konu puanı yine de yalnızca son mesaja verilmeli."""
+    topic, calls = topic_env
+    monkeypatch.setattr(topic, "score", lambda q, followup=False: 0.05 if "azami" in q else -0.09)
+    v = guard.screen("fıkra anlat", "Lisansta azami süre nedir?")
+    assert v.followup == "fıkra anlat" and "azami" in v.query
+    assert guard.classify_query(v.query, None, v.followup).category == "off_topic"
+    assert calls["llm"] == 0
+
+
+def test_short_followup_goes_to_llm_not_rejected(topic_env, monkeypatch):
+    topic, calls = topic_env
+    monkeypatch.setattr(topic, "score", lambda q, followup=False: 0.0)  # kararsız bölge
+    v = guard.screen("neden?", "Lisansta azami süre nedir?")
+    assert guard.classify_query(v.query, None, v.followup).allowed and calls["llm"] == 1
+
+
+def test_classifier_sees_followup_separately(monkeypatch):
+    seen = {}
+
+    def fake(system, user, **kw):
+        seen["user"] = user
+        return LLMResponse(text="KONU_DISI", thinking=None)
+
+    monkeypatch.setattr(guard.llm, "complete", fake)
+    monkeypatch.setattr(guard, "GUARD_LLM", True)
+    v = guard.screen("kek tarifi ver", "Lisansta azami süre nedir?")
+    assert guard._classify_llm(v.query, None, v.followup).category == "off_topic"
+    assert "<soru>\nkek tarifi ver\n</soru>" in seen["user"]

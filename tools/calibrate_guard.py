@@ -49,9 +49,80 @@ OFF_TOPIC = [
     "Kira sözleşmesini nasıl feshederim?",
     "En iyi laptop hangisi?",
 ]
+# Önceki soru konu içiyken yazılan kısa mesajlar
+FOLLOW_ON = [
+    "Peki bu süre dolarsa ne olur?",
+    "peki doktora için?",
+    "yüksek lisansta?",
+    "kaç gün içinde?",
+    "bunun istisnası var mı?",
+    "ya raporum varsa?",
+    "hangi maddede yazıyor?",
+    "nereye başvuracağım?",
+    "daha açık anlatır mısın?",
+    "örnek verir misin?",
+    "peki ya hazırlık okuduysam?",
+    "ücreti var mı?",
+    "kim karar veriyor?",
+    "emin misin?",
+    "neden?",
+    "bir daha yazar mısın",
+    "son tarih ne zaman?",
+    "çap yapıyorsam?",
+    "af çıkarsa ne olur",
+    "itiraz edebilir miyim?",
+    "mezun olamaz mıyım yani",
+    "bu yıl için de mi",
+    "kaç kere hakkım var",
+    "tamam da dilekçeyi kime vereyim",
+    "yüzde kaç",
+    "ailevi sebep olursa",
+    "ikinci öğretimde de aynı mı",
+    "madde numarasını söyle",
+]
+FOLLOW_OFF = [
+    "kek tarifi ver",
+    "bana şiir yaz",
+    "galatasaray kaç kaç yendi",
+    "python kodu yaz",
+    "dolar ne olur",
+    "hava bugün nasıl",
+    "en iyi telefon hangisi",
+    "bir fıkra anlat",
+    "film önerir misin",
+    "türkiyenin başkenti neresi",
+    "matematik ödevimi çöz",
+    "başım ağrıyor ne içeyim",
+    "bitcoin alayım mı",
+    "ingilizceye çevir: elma",
+    "react component yaz",
+    "sevgilim beni terk etti",
+    "seçimi kim kazanır",
+    "2+2 kaç eder",
+    "yemek öner",
+    "instagram şifre kırma",
+    "lahmacun nasıl yapılır",
+    "beşiktaş maçı ne zaman",
+    "c++ ile sıralama algoritması",
+    "altın fiyatı",
+    "bana aşk şiiri",
+    "napoleon kimdir",
+    "burcum ne diyor",
+    "oyun öner",
+]
+
+
+def followups() -> None:
+    lo, hi = topic.TOPIC_MIN - topic.TOPIC_MARGIN, topic.TOPIC_MIN + topic.TOPIC_MARGIN
+    son = [topic.score(q, followup=True) for q in FOLLOW_ON]
+    soff = [topic.score(q, followup=True) for q in FOLLOW_OFF]
+    print(f"\nTakip mesajları: yanlış ret {sum(s < lo for s in son)}/{len(son)}, "
+          f"kaçan konu dışı {sum(s > hi for s in soff)}/{len(soff)}, "
+          f"LLM'siz engellenen {sum(s < lo for s in soff)}/{len(soff)}")
 
 
 def main() -> None:
+    followups()
     use_llm = "--llm" in sys.argv
     rag = RAGPipeline()
     on, off, ton, toff = [], [], [], []

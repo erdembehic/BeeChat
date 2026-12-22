@@ -54,6 +54,7 @@ PROGRAM_DOCS: dict[str, tuple[str, ...]] = {
     "15846": ("önlisans", "ön lisans", "meslek yüksekokul", "myo"),
     "40469": ("siber", "meslek yüksekokul", "myo", "önlisans", "ön lisans"),
     "15900": ("konservatuar", "musiki", "müzik"),
+    "8036": ("konservatuar", "musiki", "müzik", "lise"),
     "17218": ("denizcilik", "gemi", "deniz"),
     "24445": ("ortak lisans", "çift diploma", "uluslararası ortak", "suny"),
     "42633": ("hazırlık", "çift diploma", "ortak lisans"),

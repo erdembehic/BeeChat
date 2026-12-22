@@ -95,7 +95,7 @@ def setup() -> None:
     analiz = DurumAnalizoru(dcfg, rag.retriever)
     main.get_analiz = lambda: analiz
     situation.llm.complete = lambda *a, **kw: llm_resp("{}")
-    main.guard.classify_query = lambda q: guard.Verdict(True, "ok", None, q)
+    main.guard.classify_query = lambda q, *_: guard.Verdict(True, "ok", None, q)
     guard.RELEVANCE_MIN = 0.55
 
     def fake_llm(system, user, **kw):

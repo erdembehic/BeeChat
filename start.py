@@ -90,23 +90,27 @@ def main() -> None:
             if os.environ.get("NO_BROWSER") != "1":
                 webbrowser.open(url)
         elif server.poll() is None:
-            print(f"\nSunucu 60 sn içinde yanıt vermedi; açılmaya devam ediyor olabilir: {url}\n")
+            print(f"\nSunucu 3 dk içinde yanıt vermedi; açılmaya devam ediyor olabilir: {url}\n")
         sys.exit(server.wait())
     except KeyboardInterrupt:
         server.terminate()
         server.wait()
 
 
-def wait_ready(url: str, proc: subprocess.Popen, timeout: float = 60) -> bool:
+def wait_ready(url: str, proc: subprocess.Popen, timeout: float = 180) -> bool:
+    """Sunucu açılıp modeller ve indeks belleğe yüklenene kadar bekler (ilk soru yavaş olmasın)."""
+    import json
     import time
     import urllib.request
     end = time.monotonic() + timeout
     while time.monotonic() < end and proc.poll() is None:
         try:
-            with urllib.request.urlopen(url + "/healthz", timeout=2):
-                return True
+            with urllib.request.urlopen(url + "/healthz", timeout=2) as r:
+                if json.load(r).get("ready", True):
+                    return True
         except OSError:
-            time.sleep(0.5)
+            pass
+        time.sleep(0.5)
     return False
 
 

@@ -64,6 +64,7 @@ class Verdict:
     category: str          # ok | empty | too_long | greeting | manipulation | off_topic
     reply: str | None = None
     query: str = ""        # erişim ve sınıflandırma için kullanılacak (bağlam eklenmiş) metin
+    followup: str = ""     # query'ye önceki soru eklendiyse kullanıcının yalnızca son mesajı
 
 
 def _tr_lower(s: str) -> str:
@@ -122,16 +123,21 @@ def screen(current: str, previous: str | None = None) -> Verdict:
         return Verdict(False, "manipulation", REPLY_BLOCKED)
     if _GREETING.match(low):
         return Verdict(False, "greeting", REPLY_GREETING)
-    return Verdict(True, "ok", None, build_query(text, previous))
+    query = build_query(text, previous)
+    return Verdict(True, "ok", None, query, text if query != text else "")
 
 
-def classify_query(query: str, user_llm=None) -> Verdict:
+def classify_query(query: str, user_llm=None, followup: str = "") -> Verdict:
     """Önce yerel konu sınıflandırıcısı (ücretsiz); kararsız kalırsa LLM sınıflandırıcısı.
-    Hata durumunda açık geçer; sertleştirilmiş sistem talimatı konu dışı isteği yine reddeder."""
+    Hata durumunda açık geçer; sertleştirilmiş sistem talimatı konu dışı isteği yine reddeder.
+
+    Takip mesajında (followup) puan yalnızca son mesaja verilir: önceki soru da katılsaydı "kek tarifi
+    ver" gibi bir mesaj konu içi görünürdü. "neden?" gibi kısa takipler topic.FOLLOW_UP örnekleriyle
+    tanınır; kararsız kalanlara LLM karar verir."""
     if GUARD_TOPIC:
         from . import topic
         try:
-            s = topic.score(query)
+            s = topic.score(followup or query, followup=bool(followup))
         except Exception:
             log.exception("Yerel konu sınıflandırıcısı çalışmadı; LLM'e bırakılıyor")
         else:
@@ -139,20 +145,26 @@ def classify_query(query: str, user_llm=None) -> Verdict:
                 return Verdict(False, "off_topic", REPLY_OFF_TOPIC, query)
             if s > topic.TOPIC_MIN + topic.TOPIC_MARGIN and not GUARD_LLM_ALWAYS:
                 return Verdict(True, "ok", None, query)
-    return _classify_llm(query, user_llm)
+    return _classify_llm(query, user_llm, followup)
 
 
-def _classify_llm(query: str, user_llm=None) -> Verdict:
+def _classify_llm(query: str, user_llm=None, followup: str = "") -> Verdict:
     """LLM ile niyet sınıflandırması."""
     if not GUARD_LLM:
         return Verdict(True, "ok", None, query)
     # Kullanıcının kendi modelinin kararları ayrı tutulur: paylaşılan önbelleği zehirleyemez.
     key = ("u:" if user_llm else "s:") + _tr_lower(query)
+    message = f"<soru>\n{query}\n</soru>"
+    if followup:
+        before = query[: -len(followup)].strip()
+        message = (f"<onceki_soru>\n{before}\n</onceki_soru>\n<soru>\n{followup}\n</soru>\n"
+                   "Yalnızca <soru> içindeki son mesajı sınıflandır; <onceki_soru> sadece bağlamdır. Son mesaj "
+                   "önceki sorunun devamıysa MEVZUAT, yeni ve ilgisiz bir istekse KONU_DISI yaz.")
     label = _classify_cache.get(key)
     if label is None:
         try:
             raw = llm.complete(
-                _CLASSIFIER_SYSTEM, f"<soru>\n{query}\n</soru>",
+                _CLASSIFIER_SYSTEM, message,
                 model=GUARD_MODEL, max_tokens=GUARD_MAX_TOKENS, temperature=0.0, user_llm=user_llm,
             ).text.strip().upper()
         except Exception:
@@ -179,7 +191,7 @@ def _classify_llm(query: str, user_llm=None) -> Verdict:
 
 def check(current: str, previous: str | None = None) -> Verdict:
     v = screen(current, previous)
-    return classify_query(v.query) if v.allowed else v
+    return classify_query(v.query, followup=v.followup) if v.allowed else v
 
 
 def relevance_ok(chunks: list[RetrievedChunk]) -> bool:
