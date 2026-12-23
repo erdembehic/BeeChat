@@ -10,6 +10,7 @@ import json
 import logging
 import os
 import re
+import time
 from contextlib import contextmanager
 from dataclasses import dataclass
 from typing import Iterator
@@ -101,9 +102,8 @@ class LLMResponse:
 class ThinkSplitter:
     """Akan metinden <think> bloklarını ayırır; yarım kalan etiketleri bekletir."""
 
-    OPEN, CLOSE = "<think>", "</think>"
-
-    def __init__(self) -> None:
+    def __init__(self, tag: str = "think") -> None:
+        self.OPEN, self.CLOSE = f"<{tag}>", f"</{tag}>"
         self.buf = ""
         self.in_think = False
 
@@ -138,7 +138,7 @@ class ThinkSplitter:
         return [(rest, self._kind())] if rest else []
 
 
-_THINK_RE = re.compile(r"<think>(.*?)</think>", re.DOTALL)
+_THINK_RE = re.compile(r"<(?:think|notlar)>(.*?)</(?:think|notlar)>", re.DOTALL)
 
 
 def split_thinking(raw: str) -> LLMResponse:
@@ -180,7 +180,13 @@ def stream(
 
 def _stream_once(model: str, system: str, user: str, max_tokens: int | None, temperature: float,
                  user_llm: UserLLM | None) -> Iterator[tuple[str, str]]:
+    t0, marks = time.monotonic(), {}  # hangi aşamanın beklettiği günlükten görülsün
+
+    def mark(name: str) -> None:
+        marks.setdefault(name, round(time.monotonic() - t0, 1))
+
     with _client(user_llm) as client:
+        mark("sıra")
         resp = client.chat.completions.create(
             model=model,
             messages=_messages(system, user),
@@ -189,19 +195,41 @@ def _stream_once(model: str, system: str, user: str, max_tokens: int | None, tem
             stream=True,
             extra_body=_extra_body(model, user_llm),
         )
-        splitter = ThinkSplitter()
+        splitter, notes = ThinkSplitter(), ThinkSplitter("notlar")  # notlar: bkz. context.NOTES
+        written, answered = "", False
+        mark("bağlantı")
         try:
             for chunk in resp:
                 if not chunk.choices:
                     continue
+                mark("ilk_veri")
                 delta = chunk.choices[0].delta
                 reasoning = getattr(delta, "reasoning_content", None) or getattr(delta, "reasoning", None)
                 if reasoning:
                     yield reasoning, "thinking"
                 if delta.content:
-                    yield from splitter.feed(_FOREIGN.sub("", delta.content))
-            yield from splitter.flush()
+                    for part, kind in splitter.feed(_FOREIGN.sub("", delta.content)):
+                        for token, k in notes.feed(part) if kind == "text" else [(part, kind)]:
+                            if k == "text" and not answered:
+                                token = token.lstrip()  # notlardan sonraki boş satırlar
+                                if not token:
+                                    continue
+                                answered = True
+                                mark("ilk_metin")
+                            elif k == "thinking" and kind == "text":
+                                written += token
+                            yield token, k
+            for part, kind in splitter.flush():
+                yield from notes.feed(part) if kind == "text" else [(part, kind)]
+            for token, k in notes.flush():
+                written += token if k == "thinking" else ""
+                answered = answered or k == "text"
+                yield token, k
+            if written and not answered:  # not bloğu kapanmadı: boş yanıt yerine yazılanı göster
+                yield written, "text"
         finally:
+            mark("son")
+            log.info("llm süre (sn): %s", " ".join(f"{k}={v}" for k, v in marks.items()))
             resp.close()
 
 

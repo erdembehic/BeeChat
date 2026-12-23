@@ -16,8 +16,8 @@ import time
 import uuid
 from contextlib import asynccontextmanager
 from pathlib import Path
-from urllib.parse import urlsplit
 from typing import Iterator
+from urllib.parse import urlsplit
 
 import anyio.to_thread
 import openai
@@ -28,6 +28,7 @@ from pydantic import BaseModel, Field, field_validator
 
 from rag import guard, llm
 from rag.cache import TTLCache
+from rag.citations import fix_stream
 from rag.context import footer_from_items, source_items
 from rag.pipeline import Prepared, RAGPipeline
 from rag.ratelimit import GateTimeout, SlidingWindowLimiter
@@ -276,7 +277,7 @@ def _generate(rid: str, analiz: bool, current: str, previous: str | None, info: 
 
             parts: list[str] = []
             last_beat = 0.0
-            for token, kind in llm.stream(prep.system, prep.user, user_llm=user_llm):
+            for token, kind in fix_stream(llm.stream(prep.system, prep.user, user_llm=user_llm), prep.chunks):
                 if kind == "text":
                     parts.append(token)
                     yield token

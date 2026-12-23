@@ -84,3 +84,9 @@ def test_penalty_items_carry_their_penalty():
         "2) (İptal alt bent: x)", "5) Kopya çekmek → Bir yarıyıl uzaklaştırma (c-5)",
         "  ç) İki yarıyıl uzaklaştırma: Eylemler şunlardır:", "4) Tehditle kopya çekmek → İki yarıyıl uzaklaştırma (ç-4)",
         "  d) Başka metin.", "1) Madde"]
+
+
+def test_a_word_shared_with_a_law_name_does_not_name_the_law():
+    c = Chunk("t", "x", {"mevzuatNo": "5237", "tur": "kanun", "baslik": "Türk Ceza Kanunu"})
+    assert Retriever._other_law("afiş assam ceza alır mıyım", c)
+    assert not Retriever._other_law("ceza kanununda hırsızlık", c)

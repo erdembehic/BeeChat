@@ -10,13 +10,14 @@ from dataclasses import dataclass, field
 from typing import Optional
 
 from . import llm
-from .config import Config, cfg as default_cfg
+from .citations import fix_stream, fix_text
+from .config import Config
+from .config import cfg as default_cfg
 from .context import REMINDER, build_context
 from .hints import build_hints
 from .models import RetrievedChunk
 from .pipeline import Prepared
 from .retriever import Retriever
-
 
 # ── Veri modelleri ────────────────────────────────────────────────────────── #
 
@@ -95,14 +96,16 @@ _ANALYSIS_USER = """\
 
 ---
 
-En fazla 200 kelimeyle, yalnızca şu başlıklar altında yaz. Bir hükmü aktarırken maddenin sözlerine sadık kal: \
+En fazla 240 kelimeyle, yalnızca şu başlıklar altında yaz. Bir hükmü aktarırken maddenin sözlerine sadık kal: \
 maddede yazmayan bir yasak, sınır, istisna, belge veya tarih çıkarımı yapma. Emin olmadığın noktayı yazma:
 
 ### Sonuç
 (Sorunun doğrudan yanıtı, 2-3 cümle; dayandığı maddeyle)
 
 ### Haklarınız ve yapmanız gerekenler
-(Bu duruma uyan haklar, başvuru yeri ve süreleri; en fazla 4 kısa madde, her biri dayandığı maddeyle)
+(Bu duruma uyan haklar, başvuru yeri ve süreleri; en fazla 7 kısa madde, her biri dayandığı maddeyle. Süreç aşamalıysa \
+ilgili maddenin bütün bentlerini sonuna kadar izle, son aşamadaki hak dahil her aşamayı koşuluyla sırayla yaz; olumsuz \
+sonuçları burada değil Dikkat'te yaz)
 
 ### Dikkat
 (Kaynaklarda açıkça yazan olumsuz sonuçlar; en fazla 2 kısa madde)"""
@@ -222,7 +225,7 @@ class DurumAnalizoru:
             ham_giris=durum.replace("</durum", "‹/durum"),
             faktler=self._faktler_str(faktler),
             kaynaklar=build_context(kaynaklar),
-        ) + f"\n\n{REMINDER}{build_hints(durum, kaynaklar)}"
+        ) + f"{build_hints(durum, kaynaklar, whole=True)}\n\n{REMINDER}"
 
     def prepare(self, durum: str, user_llm=None) -> Prepared:
         faktler = self._fact_extraction(durum, user_llm)
@@ -242,14 +245,14 @@ class DurumAnalizoru:
 
         if stream:
             parts = []
-            for text, kind in llm.stream(prep.system, prep.user):
+            for text, kind in fix_stream(llm.stream(prep.system, prep.user), prep.chunks):
                 if kind == "text":
                     print(text, end="", flush=True)
                     parts.append(text)
             print()
             ham_analiz = "".join(parts)
         else:
-            ham_analiz = llm.complete(prep.system, prep.user).text
+            ham_analiz = fix_text(llm.complete(prep.system, prep.user).text, prep.chunks)
 
         def _bolum(baslik: str) -> str:
             marker = f"### {baslik}"

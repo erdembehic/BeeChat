@@ -4,16 +4,18 @@ Arama küçük parçalarda yapılır (embedding ve reranker uzun maddeyi keserdi
 parçanın ait olduğu maddenin bütünü verilir."""
 from __future__ import annotations
 
-import re
 import json
+import re
 import threading
+from collections import Counter
 
 from qdrant_client import QdrantClient
 from qdrant_client.models import FieldCondition, Filter, MatchValue
 
 from . import jargon
 from .chunker import search_text
-from .config import PROGRAM_DOCS, Config, cfg as default_cfg
+from .config import PROGRAM_DOCS, Config
+from .config import cfg as default_cfg
 from .embedder import embed_queries
 from .ids import point_id
 from .lexical import BM25, stems
@@ -24,8 +26,8 @@ from .store import get_client
 CORE_LAW = "2547"  # Yükseköğretim Kanunu: öğrenciyi doğrudan ilgilendiren tek kanun
 _RRF_K = 20
 _AMNESTY = re.compile(r"geçici|(?<!\w)af(?!\w)|(?<!\w)aff[ıe]")
-_STAFF_ARTICLE = "2547_madde_53"  # personel disiplini; öğrencininki Madde 54'tedir
-_STAFF = re.compile(r"personel|öğretim (üye|elem|gör)|araştırma gör|memur|akademisyen|rektör|dekan|(?<!\d)53(?!\d)")
+_STAFF = re.compile(r"personel|öğretim (üye|elem|gör)|araştırma gör|memur|akademisyen|rektör|dekan|madde \d")
+_STAFF_TEXT = re.compile(r"personel|öğretim eleman|öğretim üye|memur|aylık|kademe|kamu görevi")
 _RRF_PENALTY = 0.012   # aday seçiminde: anılmayan program/kanun ve geçici maddeler
 _GECICI_PENALTY = 1.0  # rerank skoru biriminde
 _RRF_MIX = 50.0        # rerank skoruna eklenen ilk aşama payı
@@ -46,6 +48,8 @@ def _join(chunks: list[Chunk]) -> str:
 
 
 class Retriever:
+    _staff_articles: set[str] = set()
+
     def __init__(self, cfg: Config = default_cfg, client: QdrantClient | None = None):
         self.cfg = cfg
         self.client = client or get_client(cfg)
@@ -132,15 +136,21 @@ class Retriever:
         with self._lex_lock:
             if self._lex is None:
                 ids, texts, offset = [], [], None
+                staff: Counter[str] = Counter()
                 while True:
                     points, offset = self.client.scroll(
                         self.cfg.collection_name, limit=2000, offset=offset, with_vectors=False,
-                        with_payload=["chunk_id", "raw_text", "aramaBasligi"])
+                        with_payload=["chunk_id", "raw_text", "aramaBasligi", "tur", "parent_id"])
                     for p in points:
                         ids.append(p.payload["chunk_id"])
                         texts.append(search_text(p.payload.get("raw_text", ""), p.payload))
+                        if p.payload.get("tur") == "kanun":
+                            low = _low(p.payload.get("raw_text", ""))
+                            staff[p.payload.get("parent_id") or ids[-1]] += (len(_STAFF_TEXT.findall(low))
+                                                                            - 3 * low.count("öğrenci"))
                     if offset is None:
                         break
+                self._staff_articles = {pid for pid, n in staff.items() if n > 1}
                 self._lex = BM25(texts), ids
             return self._lex
 
@@ -185,6 +195,8 @@ class Retriever:
         if m.get("tur") != "kanun" or no == CORE_LAW or no in q:
             return False
         name = set(stems(m.get("baslik", ""))) - {"kanun", "hakkı", "ile", "ve", "bazı", "dair", "türk"}
+        if len(name) < 2 and "kanun" not in q and "yasa" not in q:
+            return True  # "ceza alır mıyım" sorusu Türk Ceza Kanununu anmış sayılmaz
         return not name or len(name & set(stems(q))) < max(1, (len(name) + 1) // 2)
 
     @staticmethod
@@ -192,9 +204,12 @@ class Retriever:
         """Geçici madde (çoğu süresi dolmuş öğrenci affı): yalnızca af ya da geçici madde sorulursa."""
         return bool(chunk.metadata.get("gecici")) and not _AMNESTY.search(q)
 
-    @staticmethod
-    def _staff_only(q: str, chunk: Chunk) -> bool:
-        return (chunk.metadata.get("parent_id", chunk.id) == _STAFF_ARTICLE) and not _STAFF.search(q)
+    def _staff_only(self, q: str, chunk: Chunk) -> bool:
+        """Bütünü öğrenciden değil personelden söz eden kanun maddesi mi? (Metinden sayılır, bkz. _lexical)"""
+        return chunk.metadata.get("parent_id", chunk.id) in self._staff_articles and not _STAFF.search(q)
+
+    def _unfit(self, q: str, chunk: Chunk) -> bool:
+        return self._expired(q, chunk) or self._staff_only(q, chunk)
 
     def _penalty(self, q: str, chunk: Chunk) -> float:
         return (self.cfg.program_penalty * self._off_program(q, chunk)
@@ -228,18 +243,18 @@ class Retriever:
         main: dict[str, RetrievedChunk] = {}
         refs: dict[str, RetrievedChunk] = {}
         q = _low(query)
+        order = [x for x in order if not self._unfit(q, x[0].chunk)] or order
         for i, (rc, _) in enumerate(order):
-            if self._staff_only(q, rc.chunk) and len(order) > 1:
-                continue
-            if i and main and rc.source != "ref_expansion" and (self._other_law(q, rc.chunk)
-                                                                or self._expired(q, rc.chunk)):
+            if i and main and rc.source != "ref_expansion" and self._other_law(q, rc.chunk):
                 continue  # Avukatlık Kanunu vb.: yalnızca adı anılırsa, atıfla geldiyse ya da en iyi sonuçsa girer
             pid = rc.chunk.metadata.get("parent_id", rc.chunk.id)
             if rc.source == "ref_expansion":
                 refs.setdefault(pid, rc)
             elif len(main) < top_n:
                 main.setdefault(pid, rc)
-        return list(main.values()) + [rc for pid, rc in refs.items() if pid not in main][:n_refs]
+        # Herkese uygulanan genel kanun en iyi sonuç olsa da öğrenciye özgü hükümlerin arkasında durur
+        hits = sorted(main.values(), key=lambda rc: self._other_law(q, rc.chunk))
+        return hits + [rc for pid, rc in refs.items() if pid not in main][:n_refs]
 
     # ── Maddeyi tamamlama ─────────────────────────────────────────────── #
 

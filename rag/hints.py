@@ -1,102 +1,86 @@
-"""Soruya özel ipuçları: uzun kaynakta kolay kaçan hükümler LLM'e sorunun hemen yanında yeniden verilir.
+"""Soruyla en ilgili hükümler, dokümandaki sözleriyle, sorunun hemen yanında yeniden verilir.
 
-1. Ceza listesi gibi "fiil → sonuç" bentlerinden soruyla eşleşenler (koddan bulunur, modele bırakılmaz).
-2. Öğrenci diliyle sorulan terimlerin anlamı.
-3. Dili çok dolambaçlı maddelerin sade özeti. Özetler elle yazılmıştır: madde değişirse güncellenmelidir
-   (tests/test_hints.py maddedeki dayanak cümlelerin hâlâ yerinde olduğunu denetler)."""
+Uzun maddelerde model ortadaki bir süreyi ya da istisnayı atlayabiliyor. Bulunan maddeler cümle ve bentlere
+ayrılır; kelime araması (BM25) ve reranker soruya göre seçer, seçilenler aynen alıntılanır. Burada mevzuat bilgisi
+YOKTUR: hangi hükmün gösterileceğini yalnızca doküman ve soru belirler; mevzuat güncellenince kod değişmez."""
 from __future__ import annotations
 
 import re
 
+from . import jargon
+from .config import PROGRAM_DOCS
 from .context import label_items
-from .lexical import stems
+from .lexical import BM25
 from .models import RetrievedChunk
+from .reranker_api import rerank
 
-_MAX_ITEMS = 5
-_GENERIC = set(stems("ceza cezası cezam ne nedir olur öğrenci yükseköğretim kurum kurumu kurumunda okul yapmak yaparsam "
-                     "yapar etmek etmem kullanmak için veya ile bir disiplin sınav sınavda sınavlarda çekmek çekmenin"))
-
-_ACTS = [
-    (re.compile(r"hakaret|küfür|küfret|sövd"), "şeref ve haysiyetini zedeleyen"),
-    (re.compile(r"(?<!\w)(vurdu|vurur|vurma|döv|yumruk|kavga|tokat)"), "fiili saldırı"),
-]
-
-_TERMS = [
-    (re.compile(r"üst(ten| sınıf\w*| yarıyıl\w*| dönem\w*) .*ders|ders\w* üstten"),
-     "\"Üstten ders almak\", kendi yarıyılından ileri bir yarıyılın dersini almaktır (yaz öğretimi ya da başka "
-     "üniversiteden ders değildir). Lisansta dayanağı Madde 15'tir: ön koşulsuz veya ön koşulu sağlanmış dersler, "
-     "çakışmamak ve Madde 17'deki kredi sınırlarına uymak şartıyla alınabilir. İlk yarıyılda ise birinci yarıyıl "
-     "derslerini almak zorunludur."),
-    (re.compile(r"final\w* (\w+ ){0,2}(gir|git|katıl|kaçır)"),
-     "Finale girmemek VF notu değildir (VF, dönem içi koşulunu sağlamayanlara verilir ve finale girmeyi engeller). "
-     "Geçerli mazereti olan 5 iş günü içinde fakülteye başvurup mazeret sınavına girebilir (Madde 24). Mazeretsiz "
-     "girmemenin sonucu kaynaklarda açıkça yazmıyorsa yazmadığını söyle."),
-    (re.compile(r"harç|harc"),
-     "\"Harç\", mevzuattaki öğrenci katkı payı veya öğrenim ücretidir. Yanıta doğrudan sonuçla başla."),
-]
-
-# (madde kimliği, soru kalıbı, özet)
-_NOTES = [
-    ("22644_madde_17", re.compile(r"çekil|ders\w* (bırak|değiştir|sil)|ekle.?(bırak|sil)|withdraw"),
-     "Lisans Yönetmeliği Madde 17'deki süre ve sınırların hepsini yaz: ders değiştirme ilk 1 hafta içinde (danışman "
-     "onayıyla); dersten çekilme ilk 2 hafta içinde; birinci yarıyılda çekilme yok, sonra yarıyılda en fazla 1 ders, "
-     "lisans boyunca en fazla 7 ders."),
-    ("22644_madde_21", re.compile(r"gözetim|sınama|gno|ortalama\w*|atıl"),
-     "Lisans Yönetmeliği Madde 21 (gözetim listesi; 1-2. sınıfta 1,80, 3. sınıfta 1,90, 4. sınıfta 2,00 altı): kredi "
-     "yükü en fazla 18 olur. Daha önce başarısız olunan, şartlı geçilen veya ön şartı sağlanan dersler, hangi yarıyılın "
-     "dersi olduğuna bakılmadan alınabilir; ön şart aranmaya devam eder. Ortalama sınırın üstüne çıkınca normal "
-     "statüye dönülür. Düşük ortalama tek başına ilişik kesme nedeni olarak yazılmamıştır."),
-    ("22644_madde_33", re.compile(r"(harç|harc|katkı pay|öğrenim ücret)(?!.*(kaç lira|kaç tl|ne kadar))"),
-     "Katkı payı/öğrenim ücreti ödenmezse üç sonucu da yaz: (1) o dönem kayıt yapılmaz veya yenilenmez, öğrencilik "
-     "haklarından yararlanılamaz (Madde 5); (2) azami süre içinde yalnızca bu nedenle ilişik kesilmez (Madde 33); "
-     "(3) ama dört yıl üst üste ödenmez ve kayıt yenilenmezse Senato kararı ve Yükseköğretim Kurulu onayıyla ilişik "
-     "kesilebilir (Madde 33)."),
-    ("22644_madde_23", re.compile(r"devam(?!\w* ed)|yoklama|(ders|lab|atölye)\w* (\w+ ){0,3}g[ie][tl]"),
-     "Lisans Yönetmeliği Madde 23'te iki ayrı devam oranı vardır: dersler ve laboratuvar/atölye gibi uygulamalar. "
-     "İkisini de yaz."),
-    ("2547_madde_54", re.compile(r"disiplin|ceza|kopya|intihal|hakaret|kavga|vurdu|itiraz|soruşturma"),
-     "Öğrenci disiplin cezasına itiraz, 15 gün içinde üniversite yönetim kuruluna yapılır (Yükseköğretim Kanunu, "
-     "Madde 54). İtiraz yolu kullanılmadan doğrudan idari yargıya da gidilebilir."),
-    ("22644_madde_14", re.compile(r"azami.*(aş|geç|sonra|sonu|mezun ol)|süre\w* (dol|bit|aş)|yıl\w* dol|7 yıl|yedi yıl|ek sınav|ek süre|uzat"),
-     """Lisans Yönetmeliği Madde 14'ün özeti (azami süresi dolan son sınıf öğrencisi). Yanıtta dördünü de yaz: iki \
-ek sınav, 3 veya 4 yarıyıl ek süre, tek ders kalırsa sınırsız sınav, sonunda ilişik kesme:
-  * Kayıt hemen silinmez; başarısız dersler için iki ek sınav hakkı vardır (ilk iki yarıyıl sonu sınav döneminde).
-  * İki ek sınavdan sonra 2-5 başarısız ders kalırsa 3 yarıyıl ek süre verilir. Bu sayıya hiç alınmamış dersler de \
-dâhildir.
-  * Ek sınavlara girmeden başarısız ders sayısı en fazla 5 ise 4 yarıyıl ek süre verilir (2547 Madde 44).
-  * Tek ders kalırsa sınırsız sınav hakkı vardır (Tasarım Projesi hariç).
-  * Ek süre sonunda da mezun olamayanın ilişiği kesilir.
-  * Hiç alınmamış dersler: yönetmelik ek sınav hakkı vermez, 2547 Madde 44 (30/7/2026 değişikliği) verir. Öğrencinin \
-hiç almadığı dersi varsa bu farkı açıkça yaz ve Öğrenci İşlerine sormasını söyle."""),
-]
+_ARTICLES = 3    # hükümleri incelenen madde sayısı
+_POOL = 40       # reranker'a giden en çok hüküm
+_TOP = 6         # reranker'ın seçtiği en çok hüküm
+_TOP_WORDS = 4   # soruyla ortak ayırt edici kelimeye göre seçilen en çok hüküm
+_MARGIN = 4.0    # en iyi hükümden bu kadar düşük puanlılar gösterilmez
+_NOTE = re.compile(r"\((?:Değişik|Ek|Mülga|İptal|Yeniden)[^()]*(?:\([^()]*\)[^()]*)*\)\s*")
+_SENT = re.compile(r"(?<=[^\d\s.][.;])\s+(?=[A-ZÇĞİÖŞÜ(])")
+_ITEM = re.compile(r"^\s*(?:[a-zçğıöşü]{1,2}|\d{1,2})\)\s")
+_LINKED = re.compile(r"^(Ancak|Bu |Bunlar|Aksi|Şu kadar|Ayrıca)")  # öncekini sınırlayan ya da sürdüren cümle
 
 
-def _low(s: str) -> str:
-    return s.replace("İ", "i").replace("I", "ı").lower()
+def clauses(text: str) -> dict[str, int]:
+    """{hüküm: satır no}. Madde cümle ve bentlere ayrılır; bent, bağlı olduğu "… şunlardır:" cümlesiyle birlikte verilir."""
+    out: dict[str, int] = {}
+    stem = ""
+    for n, line in enumerate( label_items(text).split("\n")):
+        line = _NOTE.sub("", line).strip()
+        item = bool(_ITEM.match(line))
+        for i, s in enumerate(x.strip() for x in _SENT.split(line)):
+            if len(s) < 12 or (s.endswith((":", ";")) and not item):  # başlık ya da liste girişi: bentleriyle birlikte gelir
+                continue
+            out.setdefault(f"{stem} {s}" if item and i == 0 and stem and " → " not in s else s, n)
+        if not item and len(line) >= 12:
+            stem = _SENT.split(line)[-1].strip() if line.endswith((":", ";")) else ""
+    return out
 
 
-def matching_items(question: str, chunks: list[RetrievedChunk]) -> list[str]:
-    """Sorudaki en ayırt edici kelimeyi içeren "fiil → sonuç" bentleri."""
-    items = [line.strip() for rc in chunks for line in label_items(rc.chunk.content).split("\n") if " → " in line]
-    q = _low(question)
-    for pat, official in _ACTS:  # günlük fiil yerine kanundaki karşılığı aranır
-        if pat.search(q):
-            return [re.sub(r"^\d+\) ", "", i) for i in dict.fromkeys(items) if official in _low(i)][:_MAX_ITEMS]
-    words = set(stems(question)) - _GENERIC
-    hits: dict[str, list[str]] = {}
-    for item in dict.fromkeys(items):
-        for w in words & set(stems(item.split(" → ")[0])):
-            hits.setdefault(w, []).append(re.sub(r"^\d+\) ", "", item))
-    best = min(hits.values(), key=len, default=[])
-    return best if len(best) <= _MAX_ITEMS else []
+def _other_program(q: str, rc: RetrievedChunk) -> bool:
+    kws = PROGRAM_DOCS.get(str(rc.chunk.metadata.get("mevzuatNo", "")))
+    return bool(kws) and not any(k in q for k in kws)
 
 
-def build_hints(question: str, chunks: list[RetrievedChunk]) -> str:
-    q, out = _low(question), []
-    if items := matching_items(question, chunks):
-        out.append("Kaynaklarda soruyla eşleşen bentler; soruyla ilgili olanların hepsini cezasıyla ayrı satırda yaz:\n"
-                   + "\n".join(f"  * {i}" for i in items))
-    out += [note for pat, note in _TERMS if pat.search(q)]
-    ids = {rc.chunk.metadata.get("parent_id", rc.chunk.id) for rc in chunks}
-    out += [note for mid, pat, note in _NOTES if mid in ids and pat.search(q)]
-    return "".join(f"\n- {o}" for o in out)
+def relevant_clauses(question: str, chunks: list[RetrievedChunk], whole: bool = False) -> list[tuple[int, str]]:
+    """[(kaynak no, hüküm)]: soruyla en ilgili hükümler, belgedeki sırayla. whole: en ilgili maddede seçilen
+    bendin tamamı verilir (aşamalı süreçlerde sonraki aşama aynı bendin devam cümlesindedir)."""
+    q = question.replace("İ", "i").replace("I", "ı").lower()
+    use = [(no, rc) for no, rc in enumerate(chunks, 1)
+           if no == 1 or not (_other_program(q, rc) or rc.chunk.metadata.get("gecici"))][:_ARTICLES]
+    parts = [(no, c, line) for no, rc in use for c, line in clauses(rc.chunk.content).items()]
+    pool = [(no, c) for no, c, _ in parts]
+    if not pool:
+        return []
+    expanded, bm25 = jargon.expand(question)[:400], BM25([c for _, c in pool])
+    words = bm25.scores(question)
+    wide = words + bm25.scores(expanded)
+    short = sorted(sorted(range(len(pool)), key=lambda i: -wide[i])[:_POOL])
+    ranked = rerank(expanded, [pool[i][1][:400] for i in short], top_n=len(short))
+    if not ranked or ranked[0][1] is None:  # reranker yok: ipucu verilmez, tam maddeler zaten bağlamda
+        return []
+    keep = {short[i] for i, s in ranked[:_TOP] if s >= ranked[0][1] - _MARGIN}
+    keep |= {i for i in sorted(range(len(pool)), key=lambda i: -words[i])[:_TOP_WORDS] if words[i] >= max(words) / 2 > 0}
+    for i in sorted(keep):  # "Ancak …" gibi istisna cümlesi, sınırladığı cümleden ayrılmaz
+        if i + 1 < len(pool) and pool[i + 1][0] == pool[i][0] and _LINKED.match(pool[i + 1][1]):
+            keep.add(i + 1)
+        if i and pool[i - 1][0] == pool[i][0] and _LINKED.match(pool[i][1]):
+            keep.add(i - 1)
+    if whole:
+        best = pool[short[ranked[0][0]]][0]
+        lines = {parts[i][2] for i in keep if pool[i][0] == best}
+        keep |= {i for i, (no, _, line) in enumerate(parts) if no == best and line in lines}
+    return [pool[i] for i in sorted(keep)]
+
+
+def build_hints(question: str, chunks: list[RetrievedChunk], whole: bool = False) -> str:
+    found = relevant_clauses(question, chunks, whole)
+    if not found:
+        return ""
+    return ("\n\nKaynaklarda soruya en yakın hükümler (aynen alıntı; başındaki sayı kaynak no'sudur). Soruyla ilgili "
+            "olanlardaki her süreyi, sayıyı, koşulu ve istisnayı yanıta al, ilgisiz olanları geç:\n"
+            + "\n".join(f"- [{no}] {c}" for no, c in found))

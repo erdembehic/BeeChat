@@ -85,12 +85,25 @@ REMINDER = """Yanıtlarken:
 - Soruda program adı geçmiyorsa yalnızca lisans yönetmeliğindeki (yoksa genel hükümdeki) kuralı yaz; diğer programların \
 sayılarını yazma.
 - Olumlu ve olumsuz fiilleri karıştırma (ödemek / ödememek, girmek / girmemek).
-- Aynı fiil veya durum bir maddenin birden çok bendinde farklı sonuca bağlanmışsa hepsini yaz."""
+- Aynı fiil veya durum bir maddenin birden çok bendinde farklı sonuca bağlanmışsa hepsini yaz; süreç aşamalıysa bütün \
+aşamaları koşullarıyla yaz.
+- "Hayır", "olmaz" demeden önce aynı maddenin devamına bak. Madde hem genel bir sınır koyup hem de daha fazlasını isteyenler \
+için şart arıyorsa, şartı sağlayan sınırı aşabilir: yanıt "hayır" değil, "şu şartı sağlarsanız evet"tir. Böyle \
+durumda söze evet/hayır ile değil, şartın kendisiyle başla.
+- Bir hükmü yalnızca kendi koşulu için kullan. "A'yı sağlamayan X olur" hükmü, B'yi yapmayanın X olacağı anlamına gelmez. \
+Sorulan durumun sonucu yazmıyorsa "kaynaklarda açıkça yazmıyor" de, sonra en yakın ilgili hakkı anlat.
+- Sorulan şart, sınav veya hak kaynaklarda hiç geçmiyorsa "yoktur" deme; "kaynaklarda bu konuda bilgi yok" de."""
+
+
+NOTES = """Önce <notlar> ve </notlar> arasında, en fazla 70 kelimeyle kendine not al (öğrenci görmez): soruya uygulanan \
+hükümler ve [no]'ları; sınırı aşmaya izin veren şart veya istisnalar; sorulan durumun sonucu kaynakta açıkça yazıyor mu, \
+yoksa benzer görünen hüküm başka bir koşul için mi. Evet/hayır sorusuysa kararını yaz: evet, hayır, "şu şartla evet" \
+ya da "yazmıyor" (şartı sağlayana izin varsa hayır değil, şartla evettir). Sonra </notlar> yazıp bu karara uygun yanıtı ver."""
 
 
 def build_user_message(soru: str, chunks: list[RetrievedChunk]) -> str:
     from .hints import build_hints
-    return f"<kaynaklar>\n{build_context(chunks)}\n</kaynaklar>\n\n<soru>\n{_escape(soru)}\n</soru>\n\n{REMINDER}{build_hints(soru, chunks)}"
+    return f"<kaynaklar>\n{build_context(chunks)}\n</kaynaklar>\n\n<soru>\n{_escape(soru)}\n</soru>{build_hints(soru, chunks)}\n\n{REMINDER}\n\n{NOTES}"
 
 
 def _url(meta: dict) -> str:

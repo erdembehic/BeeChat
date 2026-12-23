@@ -1,8 +1,8 @@
 import pytest
 
+from rag.cache import TTLCache
 from rag.llm import ThinkSplitter, split_thinking
 from rag.ratelimit import GateTimeout, RateGate, SlidingWindowLimiter
-from rag.cache import TTLCache
 
 
 def _run(parts):
@@ -52,3 +52,23 @@ def test_ttl_cache_expires_and_evicts():
     short = TTLCache(maxsize=2, ttl=-1)
     short.set("x", 1)
     assert short.get("x") is None
+
+
+def test_private_notes_are_not_shown(monkeypatch):
+    from types import SimpleNamespace as NS
+
+    from rag import llm
+
+    def run(*tokens):
+        class Resp(list):
+            def close(self): pass
+        chunks = Resp(NS(choices=[NS(delta=NS(content=t))]) for t in tokens)
+        api = NS(chat=NS(completions=NS(create=lambda **k: chunks)))
+        client = type("C", (), {"__enter__": lambda s: api, "__exit__": lambda s, *a: None})()
+        monkeypatch.setattr(llm, "_client", lambda u: client)
+        return "".join(t for t, k in llm._stream_once("m", "", "", None, 0.0, None) if k == "text")
+
+    assert run("<not", "lar>Madde 5 [1]</no", "tlar>\n", "\nEvet, ", "alabilirsiniz.") == "Evet, alabilirsiniz."
+    assert run("Doğrudan ", "yanıt.") == "Doğrudan yanıt."
+    assert run("<notlar>yarım kaldı") == "yarım kaldı"
+    assert llm.split_thinking("<notlar>x</notlar>\nEvet").text == "Evet"

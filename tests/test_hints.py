@@ -1,8 +1,8 @@
-import json
-from pathlib import Path
+import pytest
 
-from rag.hints import build_hints, matching_items
+from rag import hints
 from rag.models import Chunk, RetrievedChunk
+from rag.retriever import Retriever
 
 LIST = """  a) Kınama: Eylemler şunlardır:
 5) Sınavlarda kopyaya teşebbüs etmek,
@@ -14,56 +14,53 @@ LIST = """  a) Kınama: Eylemler şunlardır:
 4) Sınavlarda tehditle kopya çekmek veya başkasının yerine sınava girmek."""
 
 
-def _rc(cid, text="x"):
-    return RetrievedChunk(Chunk(cid, text, {"mevzuatNo": "1"}), 1.0, "dense")
+def _rc(cid, text="x", **meta):
+    return RetrievedChunk(Chunk(cid, text, {"mevzuatNo": "1", **meta}), 1.0, "dense")
 
 
-def test_all_grades_of_an_offence_are_listed():
-    for q in ("Sınavda kopya çekmenin cezası nedir?", "kopya çekerken yakalandım napcam"):
-        assert len(matching_items(q, [_rc("a", LIST)])) == 3
-    assert matching_items("İntihal yaparsam cezası ne?", [_rc("a", LIST)]) == [
-        "Seminer ve tezlerinde intihal yapmak → Bir yarıyıl uzaklaştırma (c-6)"]
-    assert matching_items("Kaydımı dondurabilir miyim?", [_rc("a", LIST)]) == []
+@pytest.fixture
+def words_only(monkeypatch):
+    """Reranker yalnızca ilk hükmü seçer; gerisi kelimelere kalır."""
+    monkeypatch.setattr(hints, "rerank", lambda q, docs, top_n: [(i, 0.0 if not i else -9.0) for i in range(len(docs))])
 
 
-def test_notes_only_for_matching_question_and_article():
-    m14 = [_rc("22644_madde_14")]
-    assert "3 yarıyıl" in build_hints("7 yılım doldu, 4 dersim kaldı", m14)
-    assert build_hints("Devam zorunluluğu yüzde kaç?", m14) == ""
-    assert build_hints("7 yılım doldu", [_rc("1_madde_1")]) == ""
-    assert build_hints("Lisansta azami öğrenim süresi kaç yıl?", m14) == ""
-    assert "3 yarıyıl" in build_hints("Azami süre dolunca mezun olamazsam ne olur?", m14)
-    assert "Madde 15" in build_hints("Üstten ders alabilir miyim?", [])
+def test_clauses_split_sentences_and_keep_item_context():
+    got = list(hints.clauses("(Değişik:RG-1/1/2020-1) Sınır %70 olarak uygulanır. Ancak en fazla 2.25 kredi alınabilir.\n"
+                        "Aşağıdaki öğrenciler listeye alınır:\n  a) Ortalaması 1.80 altında olanlar,\n"
+                        "Listeye alınanlar 18 kredi alabilir."))
+    assert got == ["Sınır %70 olarak uygulanır.", "Ancak en fazla 2.25 kredi alınabilir.",
+                   "Aşağıdaki öğrenciler listeye alınır: a) Ortalaması 1.80 altında olanlar,",
+                   "Listeye alınanlar 18 kredi alabilir."]
 
 
-def test_notes_still_match_the_regulation_text():
-    """Mevzuat güncellenip bu cümleler değişirse rag/hints.py özetleri de gözden geçirilmeli."""
-    itu = json.dumps(json.loads(Path("parsed/22644.json").read_text(encoding="utf-8")), ensure_ascii=False)
-    kanun = json.dumps(json.loads(Path("parsed_external/2547.json").read_text(encoding="utf-8")), ensure_ascii=False)
-    assert "ört yıl üst üste" in itu
-    assert "iki hafta içerisinde kayıt yaptırdığı bir dersten tümüyle çekilebilir" in itu
-    assert "bir yarıyılda en fazla bir ders, lisans öğretimi süresi içerisinde en fazla yedi dersten" in itu
-    assert "ön şartlarını sağladıkları dersleri yarıyıl gözetmeksizin alabilirler" in itu
-    for s in ("en fazla beş veya en az iki derse indirenlere üç yarıyıl", "sınırsız sınav hakkından yararlanır",
-              "ön koşulsuz veya ön koşulunu sağladıkları dersleri çakışmamak",
-              "hiç alınmamış veya alınıp da bir kez sınava girme hakkı elde edilememiş dersler için ek sınav hakları kullanılamaz"):
-        assert s in itu
-    for s in ("ek sınavları almadan beş derse kadar başarısız olan öğrencilere dört yarıyıl", "başarısız oldukları veya alamadıkları",
-              "on beş gün içinde üniversite yönetim kuruluna itiraz edilebilir"):
-        assert s in kanun
+def test_every_grade_of_an_offence_is_quoted(words_only):
+    text = hints.build_hints("Sınavda kopya çekmenin cezası nedir?", [_rc("a", LIST)])
+    assert all(x in text for x in ("(a-5)", "(c-5)", "(ç-4)"))
 
 
-def test_everyday_acts_map_to_the_legal_wording():
-    text = ("  b) Bir aya kadar uzaklaştırma: Eylemler şunlardır:\n5) Personelin şeref ve haysiyetini zedeleyen eylemlerde bulunmak,\n"
-            "  c) Bir yarıyıl uzaklaştırma: Eylemler şunlardır:\n2) Personele veya öğrencilere fiili saldırıda bulunmak,")
-    assert "b-5" in matching_items("Hocaya hakaret ettim cezası ne?", [_rc("a", text)])[0]
-    assert "c-2" in matching_items("Arkadaşıma vurdum", [_rc("a", text)])[0]
+def test_quotes_are_verbatim_and_exceptions_stay_attached(words_only):
+    body = "Ücret ödenmezse kayıt yenilenmez. Ancak dört yıl ödenmezse ilişik kesilebilir. Kütüphane her gün açıktır."
+    got = [c for _, c in hints.relevant_clauses("Ücret ödenmezse ne olur?", [_rc("a", body)])]
+    assert got[:2] == ["Ücret ödenmezse kayıt yenilenmez.", "Ancak dört yıl ödenmezse ilişik kesilebilir."]
+    assert all(c in body for c in got)
 
 
-def test_final_note_and_staff_article():
-    from rag.retriever import Retriever
-    assert "mazeret sınavına" in build_hints("Final sınavına girmezsem ne olur?", [])
-    assert build_hints("Final sınavı ne zaman?", []) == ""
-    c = Chunk("2547_madde_53", "x", {"mevzuatNo": "2547"})
-    assert Retriever._staff_only("disiplin cezasına itiraz", c)
-    assert not Retriever._staff_only("öğretim üyesine verilen ceza", c) and not Retriever._staff_only("madde 53 ne diyor", c)
+def test_analysis_quotes_the_whole_item(words_only):
+    body = "a) Kaydı dolana ek sınav verilir. Tek derse indiren sınırsız girer.\nb) Kütüphane her gün açıktır."
+    q = "Kaydı dolana ek sınav verilir mi?"
+    assert not any("sınırsız" in c for _, c in hints.relevant_clauses(q, [_rc("a", body)])[:1])
+    assert "sınırsız girer" in hints.build_hints(q, [_rc("a", body)], whole=True)
+
+
+def test_no_reranker_means_no_hints(monkeypatch):
+    monkeypatch.setattr(hints, "rerank", lambda q, docs, top_n: [(i, None) for i in range(len(docs))])
+    assert hints.build_hints("Ücret?", [_rc("a", "Ücret her dönem başında ödenir.")]) == ""
+
+
+def test_staff_articles_are_dropped_unless_asked():
+    r = Retriever.__new__(Retriever)
+    r._staff_articles = {"m"}
+    part = _rc("m__p1", parent_id="m").chunk
+    assert r._staff_only("disiplin cezasına itiraz", part)
+    assert not r._staff_only("öğretim üyesine verilen ceza", part)
+    assert not r._staff_only("disiplin cezasına itiraz", _rc("n").chunk)

@@ -7,7 +7,8 @@ import chainlit as cl
 from chainlit.input_widget import Select
 
 from rag import guard, llm
-from rag.context import sources_footer, unique_sources, source_label
+from rag.citations import fix_stream
+from rag.context import source_label, sources_footer, unique_sources
 from rag.pipeline import RAGPipeline
 from rag.situation import DurumAnalizoru
 
@@ -73,7 +74,7 @@ async def main(message: cl.Message):
     msg = cl.Message(content="", author="BeeChat")
     await msg.send()
     thinking = ""
-    stream = llm.stream(prep.system, prep.user)
+    stream = fix_stream(llm.stream(prep.system, prep.user), prep.chunks)
     while True:
         item = await cl.make_async(next)(stream, None)
         if item is None:

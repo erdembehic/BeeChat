@@ -6,7 +6,9 @@ from dataclasses import dataclass, field
 from qdrant_client.models import FieldCondition, Filter, MatchValue
 
 from . import llm
-from .config import Config, cfg as default_cfg
+from .citations import fix_stream, fix_text
+from .config import Config
+from .config import cfg as default_cfg
 from .context import build_user_message
 from .models import RAGResult, RetrievedChunk
 from .retriever import Retriever
@@ -36,14 +38,14 @@ class RAGPipeline:
 
         if stream:
             parts = []
-            for text, kind in llm.stream(prep.system, prep.user):
+            for text, kind in fix_stream(llm.stream(prep.system, prep.user), prep.chunks):
                 if kind == "text":
                     print(text, end="", flush=True)
                     parts.append(text)
             print()
             answer = "".join(parts)
         else:
-            answer = llm.complete(prep.system, prep.user).text
+            answer = fix_text(llm.complete(prep.system, prep.user).text, prep.chunks)
         return RAGResult(answer=answer, chunks=prep.chunks, query=soru)
 
     def query_with_filter(self, soru: str, sadece_yonetmelik: bool = False,
