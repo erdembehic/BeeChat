@@ -11,7 +11,8 @@ from typing import Optional
 
 from . import llm
 from .config import Config, cfg as default_cfg
-from .context import build_context
+from .context import REMINDER, build_context
+from .hints import build_hints
 from .models import RetrievedChunk
 from .pipeline import Prepared
 from .retriever import Retriever
@@ -221,7 +222,7 @@ class DurumAnalizoru:
             ham_giris=durum.replace("</durum", "‹/durum"),
             faktler=self._faktler_str(faktler),
             kaynaklar=build_context(kaynaklar),
-        )
+        ) + f"\n\n{REMINDER}{build_hints(durum, kaynaklar)}"
 
     def prepare(self, durum: str, user_llm=None) -> Prepared:
         faktler = self._fact_extraction(durum, user_llm)

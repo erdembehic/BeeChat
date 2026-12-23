@@ -80,7 +80,7 @@ def build_context(chunks: list[RetrievedChunk], max_chars: int = MAX_CONTEXT_CHA
 
 
 # Uzun kaynaktan sonra gelen hatırlatmaya model, sistem mesajındaki aynı kuraldan çok daha iyi uyuyor.
-_REMINDER = """Yanıtlarken:
+REMINDER = """Yanıtlarken:
 - Soruyu bir öğrenci soruyor. Personele, memura veya başka mesleklere ait hüküm ve süreleri yazma.
 - Soruda program adı geçmiyorsa yalnızca lisans yönetmeliğindeki (yoksa genel hükümdeki) kuralı yaz; diğer programların \
 sayılarını yazma.
@@ -89,7 +89,8 @@ sayılarını yazma.
 
 
 def build_user_message(soru: str, chunks: list[RetrievedChunk]) -> str:
-    return f"<kaynaklar>\n{build_context(chunks)}\n</kaynaklar>\n\n<soru>\n{_escape(soru)}\n</soru>\n\n{_REMINDER}"
+    from .hints import build_hints
+    return f"<kaynaklar>\n{build_context(chunks)}\n</kaynaklar>\n\n<soru>\n{_escape(soru)}\n</soru>\n\n{REMINDER}{build_hints(soru, chunks)}"
 
 
 def _url(meta: dict) -> str:

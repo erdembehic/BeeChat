@@ -12,4 +12,7 @@
 {"q": "Okulu dondurup çalışmak istiyorum", "expect": ["22644_madde_32"]}
 {"q": "Notum yanlış girilmiş ne yapayım?", "expect": ["22644_madde_28"]}
 {"q": "Başka üniversiteye Erasmus ile gitmek istiyorum", "expect": ["22644_madde_34"]}
-{"q": "Üstten ders alabilir miyim?", "expect": ["22644_madde_17"]}
+{"q": "Üstten ders alabilir miyim?", "expect": ["22644_madde_15"]}
+{"q": "Hocaya hakaret ettim cezası ne?", "expect": ["2547_madde_54"]}
+{"q": "Arkadaşıma vurdum ne ceza alırım?", "expect": ["2547_madde_54"]}
+{"q": "Laboratuvara kaç hafta gitmeyebilirim?", "expect": ["22644_madde_23"]}

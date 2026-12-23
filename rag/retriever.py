@@ -24,6 +24,8 @@ from .store import get_client
 CORE_LAW = "2547"  # Yükseköğretim Kanunu: öğrenciyi doğrudan ilgilendiren tek kanun
 _RRF_K = 20
 _AMNESTY = re.compile(r"geçici|(?<!\w)af(?!\w)|(?<!\w)aff[ıe]")
+_STAFF_ARTICLE = "2547_madde_53"  # personel disiplini; öğrencininki Madde 54'tedir
+_STAFF = re.compile(r"personel|öğretim (üye|elem|gör)|araştırma gör|memur|akademisyen|rektör|dekan|(?<!\d)53(?!\d)")
 _RRF_PENALTY = 0.012   # aday seçiminde: anılmayan program/kanun ve geçici maddeler
 _GECICI_PENALTY = 1.0  # rerank skoru biriminde
 _RRF_MIX = 50.0        # rerank skoruna eklenen ilk aşama payı
@@ -190,6 +192,10 @@ class Retriever:
         """Geçici madde (çoğu süresi dolmuş öğrenci affı): yalnızca af ya da geçici madde sorulursa."""
         return bool(chunk.metadata.get("gecici")) and not _AMNESTY.search(q)
 
+    @staticmethod
+    def _staff_only(q: str, chunk: Chunk) -> bool:
+        return (chunk.metadata.get("parent_id", chunk.id) == _STAFF_ARTICLE) and not _STAFF.search(q)
+
     def _penalty(self, q: str, chunk: Chunk) -> float:
         return (self.cfg.program_penalty * self._off_program(q, chunk)
                 + self.cfg.other_law_penalty * self._other_law(q, chunk)
@@ -223,6 +229,8 @@ class Retriever:
         refs: dict[str, RetrievedChunk] = {}
         q = _low(query)
         for i, (rc, _) in enumerate(order):
+            if self._staff_only(q, rc.chunk) and len(order) > 1:
+                continue
             if i and main and rc.source != "ref_expansion" and (self._other_law(q, rc.chunk)
                                                                 or self._expired(q, rc.chunk)):
                 continue  # Avukatlık Kanunu vb.: yalnızca adı anılırsa, atıfla geldiyse ya da en iyi sonuçsa girer
