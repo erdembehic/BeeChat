@@ -39,6 +39,7 @@ def test_notes_still_match_the_regulation_text():
     itu = json.dumps(json.loads(Path("parsed/22644.json").read_text(encoding="utf-8")), ensure_ascii=False)
     kanun = json.dumps(json.loads(Path("parsed_external/2547.json").read_text(encoding="utf-8")), ensure_ascii=False)
     assert "ört yıl üst üste" in itu
+    assert "ön şartlarını sağladıkları dersleri yarıyıl gözetmeksizin alabilirler" in itu
     for s in ("en fazla beş veya en az iki derse indirenlere üç yarıyıl", "sınırsız sınav hakkından yararlanır",
               "ön koşulsuz veya ön koşulunu sağladıkları dersleri çakışmamak",
               "hiç alınmamış veya alınıp da bir kez sınava girme hakkı elde edilememiş dersler için ek sınav hakları kullanılamaz"):

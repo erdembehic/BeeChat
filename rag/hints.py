@@ -37,6 +37,11 @@ _TERMS = [
 
 # (madde kimliği, soru kalıbı, özet)
 _NOTES = [
+    ("22644_madde_21", re.compile(r"gözetim|sınama|gno|ortalama\w*|atıl"),
+     "Lisans Yönetmeliği Madde 21 (gözetim listesi; 1-2. sınıfta 1,80, 3. sınıfta 1,90, 4. sınıfta 2,00 altı): kredi "
+     "yükü en fazla 18 olur. Daha önce başarısız olunan, şartlı geçilen veya ön şartı sağlanan dersler, hangi yarıyılın "
+     "dersi olduğuna bakılmadan alınabilir; ön şart aranmaya devam eder. Ortalama sınırın üstüne çıkınca normal "
+     "statüye dönülür. Düşük ortalama tek başına ilişik kesme nedeni olarak yazılmamıştır."),
     ("22644_madde_33", re.compile(r"(harç|harc|katkı pay|öğrenim ücret)(?!.*(kaç lira|kaç tl|ne kadar))"),
      "Katkı payı/öğrenim ücreti ödenmezse üç sonucu da yaz: (1) o dönem kayıt yapılmaz veya yenilenmez, öğrencilik "
      "haklarından yararlanılamaz (Madde 5); (2) azami süre içinde yalnızca bu nedenle ilişik kesilmez (Madde 33); "
