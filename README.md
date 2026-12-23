@@ -15,7 +15,7 @@
 ```
 tarayıcı ─► API ─► kural kapısı ─► yerel konu sınıflandırıcısı ─(kararsızsa)─► LLM sınıflandırıcı
                                         │
-                                        └─► yerel embedding ─► Qdrant (+ çapraz atıf) ─► yerel rerank ─► LLM
+                                        └─► yerel embedding ─► Qdrant + BM25 (+ çapraz atıf) ─► yerel rerank ─► LLM
 ```
 
 Mevzuat değişince yalnızca indeks yeniden kurulur (`python -m rag.run_index --recreate`).
@@ -33,7 +33,7 @@ python start.py                     # ilk seferde modelleri indirir ve indeksi k
 Sunum paketi (kod + kurulu indeks, tek zip): `python tools/package.py` → `dist/`.
 
 - **İlk indeks kurulumu tek seferliktir:** 4 çekirdekli CPU'da ~20-30 dk. Kurulmuş `qdrant_data/` klasörü
-  (~100 MB) başka makinelere kopyalanabilir; aynı modelle kurulduğu sürece yeniden kurmaya gerek yoktur.
+  (~130 MB) başka makinelere kopyalanabilir; aynı modelle kurulduğu sürece yeniden kurmaya gerek yoktur.
 - `.env` içinde `NVIDIA_API_KEY` varsa **ücretsiz mod** açılır (IP başına günde `FREE_RATE_PER_DAY`=30 soru).
   Yoksa kullanıcılar sayfadaki **Ayarlar**'dan kendi sağlayıcılarının adresini, anahtarını ve modelini girer.
 - Anahtarsız deneme: `python start.py --demo` (arayüzü göstermek için basit taklit modeller).
@@ -50,17 +50,23 @@ Sunum paketi (kod + kurulu indeks, tek zip): `python tools/package.py` → `dist
 ## Doğruluk ve kalibrasyon (ölçülmüş)
 
 ```bash
-python tools/eval_retrieval.py -v      # getirme doğruluğu: 29 altın soru (eval/gold.jsonl)
-python tools/calibrate_guard.py        # konu içi/dışı ayrımı: 16 konu içi + 16 konu dışı soru
+python tools/eval_retrieval.py -v                          # 29 altın soru (eval/gold.jsonl)
+python tools/eval_retrieval.py --gold eval/prova.json      # prova soruları
+python tools/eval_retrieval.py --gold eval/holdout.jsonl   # ayar yapılırken kullanılmayan 25 soru
+python tools/prova.py                                      # çalışan uygulamaya sorar, yanıtları raporlar (PROVA.md)
+python tools/calibrate_guard.py                            # konu içi/dışı ayrımı
 ```
 
-Getirme (yerel modeller, 4 CPU, 29 soru):
+Getirme: vektör + kelime araması (BM25) → 20 aday → rerank → maddenin tamamı (yerel modeller, 4 CPU):
 
-| Ayar | İlk sırada doğru | İlk 3 | İlk 6 | MRR | süre (p50) |
-|---|---|---|---|---|---|
-| e5-base + mMiniLM, 20 aday, 512 token | %52 | %86 | %90 | 0,68 | 2,05 sn |
-| + program önceliği (`PROGRAM_PENALTY`=3) | %76 | %86 | %90 | 0,82 | 2,11 sn |
-| **+ 12 aday, 256 token (varsayılan)** | **%86** | **%90** | **%90** | **0,88** | **0,68 sn** |
+| Set | Soru | İlk sırada doğru | İlk 3 | İlk 6 (LLM'e giden) | MRR | süre (p50) |
+|---|---|---|---|---|---|---|
+| Altın | 29 | %93 | %100 | %100 | 0,97 | 0,88 sn |
+| Prova | 22 | %82 | %95 | %100 | 0,90 | 0,82 sn |
+| **Bağımsız (holdout)** | 25 | **%88** | **%96** | **%100** | **0,92** | 0,91 sn |
+
+Durum analizi sorularında LLM'in çıkardığı ek sorgular olmadan, yalnızca ham metinle ölçüldü.
+Ölçülen, doğru maddenin bulunmasıdır; LLM'in yanıt doğruluğu ayrıca elle denetlenmelidir (`tools/prova.py`).
 
 Konu sınıflandırıcısı (örnek cümlelerden bağımsız 30 soru): yanlış ret 0/16, kaçan konu dışı 0/14,
 3 kararsız (LLM'e kalır). Reranker skoru tek başına ayıramıyor (günlük dille yazılmış öğrenci soruları
@@ -68,7 +74,8 @@ kek tarifinden düşük puan alıyor), bu yüzden alaka eşiği (`RELEVANCE_MIN`
 Takip mesajları (önceki soru konu içiyken 28 + 28 kısa mesaj): yanlış ret 0/28, kaçan 0/28, 20'si LLM'siz
 engellendi, kalanı LLM sınıflandırıcısına kaldı.
 
-Uyarı: Soru setleri küçük ve ayarlar aynı sorularla seçildi; daha geniş, bağımsız bir setle doğrulanmalı.
+Uyarı: Soru setleri küçüktür. Altın ve prova soruları ayar yapılırken kullanıldı, holdout kullanılmadı;
+yeni ayar yaparken holdout'a bakmayın. Gerçek öğrenci sorularıyla genişletilmeli.
 
 ## Kurulum (Docker, ~100 kullanıcı)
 
