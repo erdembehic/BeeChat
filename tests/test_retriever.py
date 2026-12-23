@@ -23,7 +23,7 @@ def _vec(text: str) -> list[float]:
 
 def _chunk(law, no, text, atiflar=()):
     return Chunk(f"{law}_madde_{no}", text, {
-        "mevzuatNo": law, "baslik": f"Kanun {law}", "tur": "kanun", "maddeNo": no,
+        "mevzuatNo": law, "baslik": f"Kanun {law}", "tur": "yonetmelik", "maddeNo": no,
         "maddeEtiket": f"Madde {no}", "gecici": False, "bolumBaslik": "", "altBaslik": "",
         "raw_text": text, "parent_id": f"{law}_madde_{no}", "part": 0, "parts": 1,
         "atiflar_list": [{"no": a[0], "madde": a[1]} for a in atiflar],

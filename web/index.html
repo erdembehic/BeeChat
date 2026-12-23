@@ -175,7 +175,7 @@ dialog::backdrop { background: rgba(10,15,25,.45); }
       <label>Sağlayıcı<select id="provider"></select></label>
       <label>Adres<input id="base" type="url" inputmode="url" placeholder="https://…/v1" autocomplete="off"></label>
       <label>API anahtarı<input id="key" type="password" autocomplete="off" spellcheck="false"></label>
-      <label>Model<input id="model" type="text" autocomplete="off" spellcheck="false" placeholder="ör. qwen/qwen4-35b-a3b"></label>
+      <label>Model<input id="model" type="text" autocomplete="off" spellcheck="false" placeholder="ör. nvidia/nemotron-3.5-super-vl-120b-a12b"></label>
       <label class="check"><input type="checkbox" id="remember"> Bu cihazda hatırla (kapalıysa sekme kapanınca silinir)</label>
     </div>
     <div class="safe">Anahtarınız yalnızca bu tarayıcıda tutulur ve her soruda doğrudan sağlayıcınıza iletilmek üzere sunucudan geçer; sunucuda saklanmaz ve kaydedilmez. Konu dışı ve kötüye kullanım korumaları her iki modda da geçerlidir.</div>
@@ -209,7 +209,7 @@ dialog::backdrop { background: rgba(10,15,25,.45); }
 
   // ── Model ayarları: ücretsiz mod veya kullanıcının kendi sağlayıcısı ──
   const PROVIDERS = [
-    ["NVIDIA (build.nvidia.com)", "https://integrate.api.nvidia.com/v1", "qwen/qwen4-35b-a3b"],
+    ["NVIDIA (build.nvidia.com)", "https://integrate.api.nvidia.com/v1", "nvidia/nemotron-3.5-super-vl-120b-a12b"],
     ["OpenRouter", "https://openrouter.ai/api/v1", ""],
     ["OpenAI", "https://api.openai.com/v1", ""],
     ["Groq", "https://api.groq.com/openai/v1", ""],

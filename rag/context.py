@@ -38,6 +38,26 @@ def _escape(text: str) -> str:
     return text.replace("</kaynak", "‹/kaynak").replace("</soru", "‹/soru")
 
 
+_HEAD = re.compile(r"^\s*([a-zçğıöşü])\) ([^:\n]{3,160}):.*şunlardır:\s*$")
+_ITEM = re.compile(r"^\s*(\d+)\) (?!\(İptal)(.+?)[,.]?\s*$")
+_BENT = re.compile(r"^\s*[a-zçğıöşü]\) ")
+
+
+def label_items(text: str) -> str:
+    """"c) Bir yarıyıl uzaklaştırma: … şunlardır: 1) … 5) Kopya çekmek" listelerinde her fiilin yanına sonucunu
+    yazar. Model uzun ceza listesinde fiili başlığıyla eşleştiremiyor (yanlış bent, "hüküm yok" yanıtı)."""
+    out, harf, head = [], "", ""
+    for line in text.split("\n"):
+        if m := _HEAD.match(line):
+            harf, head = m[1], m[2]
+        elif _BENT.match(line):
+            head = ""
+        elif head and (m := _ITEM.match(line)):
+            line = f"{m[1]}) {m[2]} → {head} ({harf}-{m[1]})"
+        out.append(line)
+    return "\n".join(out)
+
+
 def build_context(chunks: list[RetrievedChunk], max_chars: int = MAX_CONTEXT_CHARS) -> str:
     parts: list[str] = []
     total = 0
@@ -50,7 +70,7 @@ def build_context(chunks: list[RetrievedChunk], max_chars: int = MAX_CONTEXT_CHA
         konu = f' baslik="{konu}"' if konu else ""
         block = (
             f'<kaynak no="{nos[source_label(rc)]}" belge="{belge}" madde="{_etiket(m)}"{konu}{xref}>\n'
-            f"{_escape(rc.chunk.content)}\n</kaynak>"
+            f"{_escape(label_items(rc.chunk.content))}\n</kaynak>"
         )
         if parts and total + len(block) > max_chars:
             break
@@ -59,8 +79,17 @@ def build_context(chunks: list[RetrievedChunk], max_chars: int = MAX_CONTEXT_CHA
     return "\n\n".join(parts)
 
 
+# Uzun kaynaktan sonra gelen hatırlatmaya model, sistem mesajındaki aynı kuraldan çok daha iyi uyuyor.
+_REMINDER = """Yanıtlarken:
+- Soruyu bir öğrenci soruyor. Personele, memura veya başka mesleklere ait hüküm ve süreleri yazma.
+- Soruda program adı geçmiyorsa yalnızca lisans yönetmeliğindeki (yoksa genel hükümdeki) kuralı yaz; diğer programların \
+sayılarını yazma.
+- Olumlu ve olumsuz fiilleri karıştırma (ödemek / ödememek, girmek / girmemek).
+- Aynı fiil veya durum bir maddenin birden çok bendinde farklı sonuca bağlanmışsa hepsini yaz."""
+
+
 def build_user_message(soru: str, chunks: list[RetrievedChunk]) -> str:
-    return f"<kaynaklar>\n{build_context(chunks)}\n</kaynaklar>\n\n<soru>\n{_escape(soru)}\n</soru>"
+    return f"<kaynaklar>\n{build_context(chunks)}\n</kaynaklar>\n\n<soru>\n{_escape(soru)}\n</soru>\n\n{_REMINDER}"
 
 
 def _url(meta: dict) -> str:

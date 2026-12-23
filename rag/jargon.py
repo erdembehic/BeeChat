@@ -12,7 +12,7 @@ _TERMS: list[tuple[str, str]] = [
     (r"(harç|harc)", "öğrenci katkı payı öğrenim ücreti"),
     (r"(dondur|donduru)", "izin hakların saklı tutulması yarıyıl izin"),
     (r"(gno|agno|not ortalama|ortalama)", "ağırlıklı genel not ortalaması"),
-    (r"(mezun|mezuniyet)", "öğretimi bitirme diploma"),
+    (r"(mezun|mezuniyet)", "öğretimi bitirme diploma mezuniyet için en az genel not ortalaması"),
     (r"(atıl(ır|dı|ma|aca)|okuldan at)", "ilişik kesme ilişiği kesilir"),
     (r"kayd\w* sil", "ilişik kesme ilişiği kesilir"),
     (r"(çap|çift ana ?dal)\b", "çift anadal programı"),
@@ -21,12 +21,16 @@ _TERMS: list[tuple[str, str]] = [
     (r"(erasmus|exchange|değişim)", "öğrenci değişim programı yurt dışı"),
     (r"(master|yükseklisans)", "yüksek lisans"),
     (r"(asker)", "askere alınma izin"),
-    (r"(devamsızlık|yoklama)", "derslere devam zorunluluğu"),
+    (r"(devamsızlı|yoklama|ders\w* (devam et|git|gir|katıl)m)",
+     "derslere devam zorunluluğu yarıyıl içi başarı koşulu VF"),
+    (r"(final|sınav)\w* (gir|git|katıl)(e|a)?m[ei]", "sınava giremeyen mazeret sınavı"),
     (r"(sınama|gözetim)", "gözetim listesi"),
     (r"(kopya)", "disiplin cezası kopya çekmek"),
     (r"(dersi? bırak|ders\w* çekil|withdraw)", "dersten çekilme"),
     (r"(transkript)", "öğrenim belgesi"),
-    (r"(alttan|üstten)", "başarısız ders tekrar"),
+    (r"alttan", "başarısız ders tekrar"),
+    (r"üstten", "üst yarıyıl dersleri en fazla kredi yükü"),
+    (r"not\w* (yanlış|hatalı|eksik|düşük)", "ders notuna itiraz başarı durumu listesi"),
 ]
 _COMPILED = [(re.compile(r"(?<!\w)" + p), t) for p, t in _TERMS]
 

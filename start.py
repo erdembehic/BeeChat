@@ -13,6 +13,8 @@ Aynı ağdaki başka cihazlardan erişim için:  HOST=0.0.0.0 python start.py
 from __future__ import annotations
 
 import os
+import signal
+import socket
 import subprocess
 import sys
 import webbrowser
@@ -57,6 +59,10 @@ def main() -> None:
         return
 
     load_env(ROOT / ".env")
+    port = os.environ.get("PORT", port)
+    if port_in_use(host, port):  # yoksa "hazır" denir ama eski ayarlarla çalışan eski sunucu yanıt verir
+        sys.exit(f"{port} numaralı kapı kullanımda: BeeChat zaten açık olabilir. Önce onu kapatın "
+                 "ya da .env dosyasına başka bir kapı yazın (ör. PORT=8001).")
     has_key = bool(os.environ.get("NVIDIA_API_KEY") or os.environ.get("LLM_API_KEY"))
     os.environ.setdefault("QDRANT_PATH", str(ROOT / "qdrant_data"))
     os.environ.setdefault("WEB_UI", "1")
@@ -84,6 +90,7 @@ def main() -> None:
     url = f"http://{'127.0.0.1' if host == '0.0.0.0' else host}:{port}"
     server = subprocess.Popen([sys.executable, "-m", "uvicorn", "api.main:app",
                                "--host", host, "--port", port, "--workers", "1"])
+    signal.signal(signal.SIGTERM, lambda *_: sys.exit(0))  # aşağıdaki finally sunucuyu da kapatır
     try:
         if wait_ready(url, server):
             print(f"\nBeeChat hazır: {url}   (durdurmak için Ctrl+C)\n")
@@ -93,8 +100,17 @@ def main() -> None:
             print(f"\nSunucu 3 dk içinde yanıt vermedi; açılmaya devam ediyor olabilir: {url}\n")
         sys.exit(server.wait())
     except KeyboardInterrupt:
-        server.terminate()
-        server.wait()
+        pass
+    finally:
+        if server.poll() is None:
+            server.terminate()
+            server.wait()
+
+
+def port_in_use(host: str, port: str) -> bool:
+    with socket.socket() as sock:
+        sock.settimeout(1)
+        return sock.connect_ex(("127.0.0.1" if host == "0.0.0.0" else host, int(port))) == 0
 
 
 def wait_ready(url: str, proc: subprocess.Popen, timeout: float = 180) -> bool:

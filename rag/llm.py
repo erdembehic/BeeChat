@@ -7,16 +7,21 @@ Düşünme (reasoning) çıktıları ("text" yerine "thinking" türüyle) ayrı�
 from __future__ import annotations
 
 import json
+import logging
 import os
 import re
 from contextlib import contextmanager
 from dataclasses import dataclass
 from typing import Iterator
 
+import httpx
+import openai
 from openai import OpenAI
 
 from . import nvidia
-from .config import cfg
+from .config import FALLBACK_LLM_MODEL, cfg
+
+log = logging.getLogger(__name__)
 
 
 @dataclass(frozen=True)
@@ -41,7 +46,7 @@ def _client(user: UserLLM | None):
     """Sunucu anahtarı: paylaşılan istemci + NVIDIA kapısı. Kullanıcı anahtarı: istek başına istemci, kapı yok."""
     if user is None:
         nvidia.gate.acquire(nvidia.GATE_TIMEOUT)
-        yield nvidia.llm_client()
+        yield nvidia.llm_client().with_options(timeout=httpx.Timeout(60, connect=10, read=READ_TIMEOUT), max_retries=1)
         return
     client = OpenAI(base_url=user.base_url, api_key=user.api_key, timeout=60.0, max_retries=1)
     try:
@@ -50,11 +55,41 @@ def _client(user: UserLLM | None):
         client.close()
 
 
-def _extra_body() -> dict | None:
-    """LLM_EXTRA_BODY: modele özel ek alanlar (JSON), ör. düşünmeyi kapatmak için
-    {"chat_template_kwargs": {"enable_thinking": false}} — desteklenip desteklenmediği modele bağlıdır."""
+# NVIDIA'da düşünmesi kapatılabilen modeller. Kapalıyken yanıt saniyeler içinde başlar.
+_NO_THINK = ("nvidia/nemotron-3", "qwen/qwen4")
+# Sunucu bu süre boyunca hiç veri göndermezse bağlantı bırakılır (varsa yedek modele geçilir).
+READ_TIMEOUT = float(os.environ.get("LLM_READ_TIMEOUT", "25"))
+
+
+# Çok dilli modeller Türkçe metnin arasına nadiren başka alfabeden bir kelime sızdırıyor (ör. Devanagari).
+_FOREIGN = re.compile("[\u0400-\u1cff\u2e80-\ud7ff\uf900-\ufaff]")
+
+
+def _extra_body(model: str, user: UserLLM | None) -> dict | None:
+    """LLM_EXTRA_BODY (JSON) verilirse o; yoksa NVIDIA'daki düşünen modellerde düşünmeyi kapatır."""
     raw = os.environ.get("LLM_EXTRA_BODY", "").strip()
-    return json.loads(raw) if raw else None
+    if raw:
+        return json.loads(raw)
+    base = user.base_url if user else nvidia.llm_base_url()
+    if "integrate.api.nvidia.com" in base and model.startswith(_NO_THINK):
+        return {"chat_template_kwargs": {"enable_thinking": False}}
+    return None
+
+
+def _attempts(model: str | None, user: UserLLM | None) -> list[str]:
+    """Sırayla denenecek modeller. Yedek yalnızca sunucunun kendi NVIDIA anahtarıyla kullanılır."""
+    first = resolve_model(model, user)
+    fallback = os.environ.get("LLM_FALLBACK", FALLBACK_LLM_MODEL)
+    if user or not fallback or fallback == first or "integrate.api.nvidia.com" not in nvidia.llm_base_url():
+        return [first]
+    return [first, fallback]
+
+
+def _can_fall_back(e: Exception) -> bool:
+    """Kopan bağlantı, zaman aşımı, yoğunluk veya kaldırılmış model. Anahtar hatasında yedek işe yaramaz."""
+    return (isinstance(e, (openai.APIConnectionError, httpx.TransportError, openai.InternalServerError,
+                           openai.RateLimitError, openai.NotFoundError))
+            or getattr(e, "status_code", None) == 410)
 
 
 @dataclass
@@ -124,18 +159,35 @@ def stream(
     *,
     model: str | None = None,
     max_tokens: int | None = None,
-    temperature: float = 0.2,
+    temperature: float = 0.0,
     user_llm: UserLLM | None = None,
 ) -> Iterator[tuple[str, str]]:
-    """(token, tür) çiftleri üretir; tür "text" veya "thinking"."""
+    """(token, tür) çiftleri üretir; tür "text" veya "thinking". Henüz metin gelmeden hata olursa yedek
+    modele geçer; metin başladıysa geçmez (kullanıcı iki yanıtın karışımını görmesin)."""
+    models = _attempts(model, user_llm)
+    for i, name in enumerate(models):
+        started = False
+        try:
+            for token, kind in _stream_once(name, system, user, max_tokens, temperature, user_llm):
+                started = started or kind == "text"
+                yield token, kind
+            return
+        except Exception as e:
+            if started or i + 1 == len(models) or not _can_fall_back(e):
+                raise
+            log.warning("%s yanıt vermedi (%s); yedek model: %s", name, type(e).__name__, models[i + 1])
+
+
+def _stream_once(model: str, system: str, user: str, max_tokens: int | None, temperature: float,
+                 user_llm: UserLLM | None) -> Iterator[tuple[str, str]]:
     with _client(user_llm) as client:
         resp = client.chat.completions.create(
-            model=resolve_model(model, user_llm),
+            model=model,
             messages=_messages(system, user),
             max_tokens=max_tokens or cfg.max_tokens,
             temperature=temperature,
             stream=True,
-            extra_body=_extra_body(),
+            extra_body=_extra_body(model, user_llm),
         )
         splitter = ThinkSplitter()
         try:
@@ -147,7 +199,7 @@ def stream(
                 if reasoning:
                     yield reasoning, "thinking"
                 if delta.content:
-                    yield from splitter.feed(delta.content)
+                    yield from splitter.feed(_FOREIGN.sub("", delta.content))
             yield from splitter.flush()
         finally:
             resp.close()
@@ -159,16 +211,17 @@ def complete(
     *,
     model: str | None = None,
     max_tokens: int | None = None,
-    temperature: float = 0.2,
+    temperature: float = 0.0,
     user_llm: UserLLM | None = None,
 ) -> LLMResponse:
+    name = resolve_model(model, user_llm)
     with _client(user_llm) as client:
         resp = client.chat.completions.create(
-            model=resolve_model(model, user_llm),
+            model=name,
             messages=_messages(system, user),
             max_tokens=max_tokens or cfg.max_tokens,
             temperature=temperature,
-            extra_body=_extra_body(),
+            extra_body=_extra_body(name, user_llm),
         )
     msg = resp.choices[0].message
     result = split_thinking(msg.content or "")

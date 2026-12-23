@@ -4,6 +4,7 @@ Arama küçük parçalarda yapılır (embedding ve reranker uzun maddeyi keserdi
 parçanın ait olduğu maddenin bütünü verilir."""
 from __future__ import annotations
 
+import re
 import json
 import threading
 
@@ -22,6 +23,7 @@ from .store import get_client
 
 CORE_LAW = "2547"  # Yükseköğretim Kanunu: öğrenciyi doğrudan ilgilendiren tek kanun
 _RRF_K = 20
+_AMNESTY = re.compile(r"geçici|(?<!\w)af(?!\w)|(?<!\w)aff[ıe]")
 _RRF_PENALTY = 0.012   # aday seçiminde: anılmayan program/kanun ve geçici maddeler
 _GECICI_PENALTY = 1.0  # rerank skoru biriminde
 _RRF_MIX = 50.0        # rerank skoruna eklenen ilk aşama payı
@@ -183,6 +185,11 @@ class Retriever:
         name = set(stems(m.get("baslik", ""))) - {"kanun", "hakkı", "ile", "ve", "bazı", "dair", "türk"}
         return not name or len(name & set(stems(q))) < max(1, (len(name) + 1) // 2)
 
+    @staticmethod
+    def _expired(q: str, chunk: Chunk) -> bool:
+        """Geçici madde (çoğu süresi dolmuş öğrenci affı): yalnızca af ya da geçici madde sorulursa."""
+        return bool(chunk.metadata.get("gecici")) and not _AMNESTY.search(q)
+
     def _penalty(self, q: str, chunk: Chunk) -> float:
         return (self.cfg.program_penalty * self._off_program(q, chunk)
                 + self.cfg.other_law_penalty * self._other_law(q, chunk)
@@ -214,7 +221,11 @@ class Retriever:
             n_refs = self.cfg.ref_slots
         main: dict[str, RetrievedChunk] = {}
         refs: dict[str, RetrievedChunk] = {}
-        for rc, _ in order:
+        q = _low(query)
+        for i, (rc, _) in enumerate(order):
+            if i and main and rc.source != "ref_expansion" and (self._other_law(q, rc.chunk)
+                                                                or self._expired(q, rc.chunk)):
+                continue  # Avukatlık Kanunu vb.: yalnızca adı anılırsa, atıfla geldiyse ya da en iyi sonuçsa girer
             pid = rc.chunk.metadata.get("parent_id", rc.chunk.id)
             if rc.source == "ref_expansion":
                 refs.setdefault(pid, rc)

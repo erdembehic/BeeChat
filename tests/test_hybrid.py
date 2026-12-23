@@ -50,3 +50,37 @@ def test_other_laws_are_penalised_unless_named():
     assert not Retriever._other_law("medeni kanuna göre ayrılık", tmk)
     assert not Retriever._other_law("4721 sayılı kanun", tmk)
     assert not Retriever._other_law("kaydım silinir mi", law("2547", "Yükseköğretim Kanunu"))
+
+
+def test_unrelated_laws_are_dropped_but_references_stay(monkeypatch):
+    from rag import retriever as mod
+    from rag.config import Config
+    from rag.models import RetrievedChunk
+
+    def rc(cid, no, tur, source="dense"):
+        return RetrievedChunk(Chunk(cid, "x", {"mevzuatNo": no, "baslik": "Avukatlık Kanunu", "tur": tur}), 1.0, source)
+
+    r = mod.Retriever.__new__(mod.Retriever)
+    r.cfg = Config()
+    cands = [rc("a", "22644", "yonetmelik"), rc("b", "1136", "kanun"), rc("c", "1136", "kanun", "ref_expansion")]
+    monkeypatch.setattr(mod, "rerank", lambda q, d, top_n: [(i, 5.0) for i in range(len(d))])
+    assert [x.chunk.id for x in r.rerank_chunks("itiraz süresi", cands)] == ["a", "c"]
+    assert len(r.rerank_chunks("avukatlık kanunu itiraz", cands)) == 3
+
+
+def test_expired_provisional_articles_need_an_amnesty_question():
+    c = Chunk("g", "x", {"mevzuatNo": "2547", "tur": "kanun", "gecici": True})
+    assert Retriever._expired("devamsızlıktan kalırsam ne olur", c)
+    assert not Retriever._expired("öğrenci affı var mı", c) and not Retriever._expired("af çıkar mı", c)
+    assert "VF" in jargon.expand("Derse devam etmezsem ne olur?")
+
+
+def test_penalty_items_carry_their_penalty():
+    from rag.context import label_items
+    text = ("  c) Bir yarıyıl uzaklaştırma: Öğrenciye bildirilir. Eylemler şunlardır:\n1) İşgal,\n2) (İptal alt bent: x)\n"
+            "5) Kopya çekmek,\n  ç) İki yarıyıl uzaklaştırma: Eylemler şunlardır:\n4) Tehditle kopya çekmek.\n  d) Başka metin.\n1) Madde")
+    assert label_items(text).split("\n") == [
+        "  c) Bir yarıyıl uzaklaştırma: Öğrenciye bildirilir. Eylemler şunlardır:", "1) İşgal → Bir yarıyıl uzaklaştırma (c-1)",
+        "2) (İptal alt bent: x)", "5) Kopya çekmek → Bir yarıyıl uzaklaştırma (c-5)",
+        "  ç) İki yarıyıl uzaklaştırma: Eylemler şunlardır:", "4) Tehditle kopya çekmek → İki yarıyıl uzaklaştırma (ç-4)",
+        "  d) Başka metin.", "1) Madde"]

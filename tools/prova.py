@@ -143,8 +143,9 @@ def main() -> None:
                          f"**Beklenen:** {s['beklenen']}", "", f"**Kontrol:** {notu}", "",
                          f"**Süre:** ilk metin {y['ilk']:.1f} sn, toplam {y['sure']:.1f} sn", "",
                          f"**Kaynaklar:** {kaynak}", "", "**Yanıt:**", "", y["yanit"].strip(), ""]
-    ozet = f"✓ {sayac['✓']}   ? {sayac['?']}   ✗ {sayac['✗']}"
-    Path(a.cikti).write_text("\n".join(["# Prova raporu", "", ozet, "", *satirlar]), encoding="utf-8")
+            # her sorudan sonra yazılır: prova yarıda kesilirse alınan yanıtlar kaybolmaz
+            ozet = f"✓ {sayac['✓']}   ? {sayac['?']}   ✗ {sayac['✗']}"
+            Path(a.cikti).write_text("\n".join(["# Prova raporu", "", ozet, "", *satirlar]), encoding="utf-8")
     print(f"\n{ozet}\nRapor: {Path(a.cikti).resolve()}")
 
 

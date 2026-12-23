@@ -16,12 +16,12 @@ from dataclasses import dataclass, field
 import openai
 
 from . import nvidia
-from .config import DEFAULT_EMBED_MODEL, DEFAULT_GUARD_MODEL, DEFAULT_LLM_MODEL, embed_model, embed_provider
+from .config import DEFAULT_EMBED_MODEL, DEFAULT_GUARD_MODEL, DEFAULT_LLM_MODEL, FALLBACK_LLM_MODEL, embed_model, embed_provider
 
 EMBED_CANDIDATES = [DEFAULT_EMBED_MODEL, "nvidia/llama-3.2-nv-embedqa-1b-v1",
                     "nvidia/nv-embedqa-mistral-7b-v2", "snowflake/arctic-embed-l"]
-LLM_CANDIDATES = [DEFAULT_LLM_MODEL, "nvidia/nemotron-3.5-lightning-30b-a3b", "google/gemma-3-12b-it"]
-GUARD_CANDIDATES = [DEFAULT_GUARD_MODEL, "google/gemma-3-4b-it"]
+LLM_CANDIDATES = [DEFAULT_LLM_MODEL, FALLBACK_LLM_MODEL, "qwen/qwen4-35b-a3b"]
+GUARD_CANDIDATES = [DEFAULT_GUARD_MODEL]
 _NOTES: list[str] = []
 
 
@@ -149,7 +149,7 @@ def run() -> dict[str, str] | None:
         env["GUARD_LLM"] = "0"
     if gen.info.get("thinking"):
         print("  ! Sohbet modeli düşünerek yanıtlıyor: ilk kelime gecikebilir. Daha hızlı yanıt için\n"
-              "    .env içine düşünmeyen bir model yazın (ör. LLM_MODEL=google/gemma-3-12b-it).")
+              "    .env içine düşünmeyen bir model yazın (ör. LLM_MODEL=nvidia/nemotron-3.5-super-vl-120b-a12b).")
     return env
 
 

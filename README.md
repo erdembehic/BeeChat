@@ -10,7 +10,7 @@
 | Rerank | sunucu içinde, CPU, API'siz | `cross-encoder/mmarco-mMiniLMv2-L12-H384-v1` |
 | Konu dışı koruması (1. katman) | sunucu içinde, embedding benzerliği | `rag/topic.py` |
 | Vektör veritabanı | `./qdrant_data` (dosya) veya Qdrant sunucusu | — |
-| Yanıt üreten LLM | **ücretsiz mod:** sunucunun NVIDIA anahtarı · **kendi sağlayıcım:** kullanıcının anahtarı | varsayılan `qwen/qwen4-35b-a3b` |
+| Yanıt üreten LLM | **ücretsiz mod:** sunucunun NVIDIA anahtarı · **kendi sağlayıcım:** kullanıcının anahtarı | varsayılan `nvidia/nemotron-3.5-super-vl-120b-a12b`, yedek `nvidia/nemotron-3-ultra-550b-a55b` |
 
 ```
 tarayıcı ─► API ─► kural kapısı ─► yerel konu sınıflandırıcısı ─(kararsızsa)─► LLM sınıflandırıcı
