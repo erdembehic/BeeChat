@@ -2,17 +2,20 @@
 
 Model bazen maddenin içinde geçen başka bir madde numarasını yazıyor. Doğru numara kaynağın kaydında bulunduğu için
 modele bırakılmaz: [2] hangi maddeyse o yazılır. Yazılan madde bağlamdaki başka bir kaynaksa, cümleyle ortak
-kelimesi çok olan kaynak esas alınır."""
+kelimesi çok olan kaynak esas alınır. Yalnız "[2]" bırakılan yere de belge ve madde adı eklenir: okuyan, hangi hükme
+dayanıldığını her cümlede görür."""
 from __future__ import annotations
 
 import re
 from typing import Iterable, Iterator
 
-from .context import unique_sources
+from .context import _etiket, unique_sources
 from .lexical import stems
 from .models import RetrievedChunk
 
-_CITE = re.compile(r"\(([^()]*)\)(\s*)\[(\d{1,2})\]")
+_CITE = re.compile(r"\(([^()]*)\)(\s*)\[(\d{1,2})\]"
+                   r"|\[(\d{1,2})\](?:\s+Madde \d+(/[a-zçğıöşü]\b|, [a-zçğıöşü] bend\w*)?)?")  # ikinci seçenek: yalın "[2]"
+_TAIL = 24  # "[2] Madde 14, b bendi" biçimi için numaradan sonra beklenen karakter
 _MADDE = re.compile(r"\b([Mm])adde (\d+)(?!\d)")
 _NAMED = re.compile(r"[^,()\d]*(?:Yönetmeli|Kanun|Yönerge|Esas)[^,()\d]*,\s*((?:Geçici |Ek )?[Mm]adde \d.*)$", re.S)
 _HOLD = 260  # atıf bundan uzunsa beklemeden gösterilir
@@ -31,9 +34,20 @@ class CitationFixer:
     def __init__(self, chunks: list[RetrievedChunk]) -> None:
         self.src = {no: (str(rc.chunk.metadata.get("maddeNo", "")), rc) for no, rc in enumerate(unique_sources(chunks), 1)
                     if str(rc.chunk.metadata.get("maddeNo", "")).isdigit() and not rc.chunk.metadata.get("gecici")}
+        self.name = {no: f"{short_title(rc.chunk.metadata.get('baslik', ''))}, {_etiket(rc.chunk.metadata)}"
+                     for no, rc in enumerate(unique_sources(chunks), 1)}
         self.buf = self.said = ""
 
+    def _bare(self, m: re.Match, before: str) -> str:
+        line = before.rsplit("\n", 1)[-1]
+        since = re.split(r"\]", line)[-1]  # önceki atıftan bu yana yazılan
+        if int(m[4]) not in self.name or _MADDE.search(since) or ("]" in line and len(since.strip(" ,;ve")) < 3):
+            return m[0]
+        return f"({self.name[int(m[4])]}{m[5] or ''}) [{m[4]}]"
+
     def _fix(self, m: re.Match, before: str) -> str:
+        if m[4]:
+            return self._bare(m, before)
         inside, gap, no = m[1], m[2], int(m[3])
         if no in self.src and (cut := _NAMED.match(inside)):  # belge adı da kaynak kaydından yazılır
             inside = f"{short_title(self.src[no][1].chunk.metadata.get('baslik', ''))}, {cut[1]}"
@@ -54,6 +68,10 @@ class CitationFixer:
         i = self.buf.rfind("(")
         if i >= 0 and len(self.buf) - i < _HOLD and not re.match(r"\([^()]*\)(\s*[^\s\[]|\s*\[[^\]]*\])", self.buf[i:]):
             return self._emit(i)  # atıf henüz tamamlanmadı
+        j = self.buf.rfind("[")
+        if j >= 0 and len(self.buf) - j < _TAIL + 4 and "\n" not in self.buf[j:]:
+            opened = re.search(r"\([^()]*\)\s*$", self.buf[:j])
+            return self._emit(opened.start() if opened else j)
         return self._emit(len(self.buf))
 
     def flush(self) -> str:
@@ -61,8 +79,13 @@ class CitationFixer:
 
     def _emit(self, end: int) -> str:
         part, self.buf = self.buf[:end], self.buf[end:]
-        out = _CITE.sub(lambda m: self._fix(m, self.said + part[: m.start()]), part)
-        self.said = (self.said + out)[-600:]
+        out, at = "", 0
+        for m in _CITE.finditer(part):
+            out += part[at: m.start()]
+            out += self._fix(m, self.said + out)  # önceki atıflar düzeltilmiş hâliyle görülür
+            at = m.end()
+        out += part[at:]
+        self.said = (self.said + out)[-2000:]
         return out
 
 

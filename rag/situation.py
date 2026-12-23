@@ -13,7 +13,7 @@ from . import llm
 from .citations import fix_stream, fix_text
 from .config import Config
 from .config import cfg as default_cfg
-from .context import ANALYSIS_NOTES, REMINDER, build_context
+from .context import REMINDER, build_context
 from .hints import build_hints
 from .models import RetrievedChunk
 from .pipeline import Prepared
@@ -100,10 +100,11 @@ En fazla 240 kelimeyle, yalnızca şu başlıklar altında yaz. Bir hükmü akta
 maddede yazmayan bir yasak, sınır, istisna, belge veya tarih çıkarımı yapma. Emin olmadığın noktayı yazma:
 
 ### Sonuç
-(Sorunun doğrudan yanıtı, 2-3 cümle; dayandığı maddeyle)
+(Önce öğrencinin verdiği ortalama, sınıf, yarıyıl ve krediyi kaynaklardaki eşiklerle karşılaştır; girdiği durumun kuralı \
+genel kuralın önüne geçer. Sonra sorunun doğrudan yanıtı, 2-3 cümle; dayandığı maddeyle)
 
 ### Haklarınız ve yapmanız gerekenler
-(Bu duruma uyan haklar, başvuru yeri ve süreleri; en fazla 7 kısa madde, her biri dayandığı maddeyle. Süreç aşamalıysa \
+(Bu duruma uyan haklar, başvuru yeri ve süreleri; en fazla 8 kısa madde, her biri dayandığı maddeyle. Süreç aşamalıysa \
 ilgili maddenin bütün bentlerini sonuna kadar izle, son aşamadaki hak dahil her aşamayı koşuluyla sırayla yaz; olumsuz \
 sonuçları burada değil Dikkat'te yaz)
 
@@ -225,7 +226,7 @@ class DurumAnalizoru:
             ham_giris=durum.replace("</durum", "‹/durum"),
             faktler=self._faktler_str(faktler),
             kaynaklar=build_context(kaynaklar),
-        ) + f"{build_hints(durum, kaynaklar, whole=True)}\n\n{REMINDER}\n\n{ANALYSIS_NOTES}"
+        ) + f"{build_hints(durum, kaynaklar, whole=True)}\n\n{REMINDER}"
 
     def prepare(self, durum: str, user_llm=None) -> Prepared:
         faktler = self._fact_extraction(durum, user_llm)

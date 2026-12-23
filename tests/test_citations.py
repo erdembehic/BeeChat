@@ -25,6 +25,16 @@ def test_correct_provisional_and_ordinary_parentheses_are_untouched():
     assert fix_text("(Geçici Madde 3) [1]", [_rc("5", "x", gecici=True)]) == "(Geçici Madde 3) [1]"
 
 
+def test_a_bare_number_gets_the_document_and_article_name():
+    def f(t):
+        return fix_text(t, SRC)
+    assert f("Süre altı yarıyıldır [1].") == "Süre altı yarıyıldır (Yönetmelik, Madde 7) [1]."
+    assert f("Hak verilir. [2] Madde 14/b\n- Devam [3]") == ("Hak verilir. (Yönetmelik, Madde 14/b) [2]\n"
+                                                           "- Devam (Yönetmelik, Madde 22) [3]")
+    for t in ("Madde 7'ye göre altı yarıyıldır [1].", "Olur (Madde 7) [1][2].", "Olur (Madde 7) [1], [2]", "bilinmiyor [9]"):
+        assert f(t) == t
+
+
 def test_streaming_gives_the_same_text_and_does_not_hold_everything():
     text = "Çift anadal (ÇAP) için ortalama 2,00 (Yönetmelik, Madde 15) [2]. Sonra devam."
     out = list(fix_stream([("düşünce", "thinking"), *((c, "text") for c in text)], SRC))

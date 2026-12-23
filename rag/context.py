@@ -84,9 +84,7 @@ REMINDER = """Yanıtlarken:
 - Soruyu bir öğrenci soruyor. Personele, memura veya başka mesleklere ait hüküm ve süreleri yazma.
 - Soruda program adı geçmiyorsa yalnızca lisans yönetmeliğindeki (yoksa genel hükümdeki) kuralı yaz; diğer programların \
 sayılarını yazma.
-- Soruda bir program adı geçiyorsa (yüksek lisans, doktora, önlisans gibi) başka bir programın yönetmeliğindeki kuralı o \
-programa uygulama; o programın kuralı kaynaklarda yoksa "kaynaklarda yazmıyor" de.
-- Her paragrafın ve maddenin sonuna dayandığı hükmü "(Belge adı, Madde X) [kaynak no]" biçiminde yaz.
+- Lisans yönetmeliğindeki kuralı yüksek lisans veya doktora sorusunun yanıtı olarak verme.
 - Olumlu ve olumsuz fiilleri karıştırma (ödemek / ödememek, girmek / girmemek).
 - Aynı fiil veya durum bir maddenin birden çok bendinde farklı sonuca bağlanmışsa hepsini yaz; süreç aşamalıysa bütün \
 aşamaları koşullarıyla yaz.
@@ -99,16 +97,11 @@ sorulur: hükmün resmî ifadesi aynı şeyi anlatıyorsa hüküm uygulanır, ke
 - Sorulan şart, sınav veya hak kaynaklarda hiç geçmiyorsa "yoktur" deme; "kaynaklarda bu konuda bilgi yok" de."""
 
 
-NOTES = """Önce <notlar> ve </notlar> arasında, en fazla 70 kelimeyle kendine not al (öğrenci görmez): soruya uygulanan \
+NOTES = """Önce <notlar> ve </notlar> arasında, en fazla 70 kelimeyle kendine not al (öğrenci görmez): soruyu aynen yaz; soruya uygulanan \
 hükümler ve [no]'ları; sınırı aşmaya izin veren şart veya istisnalar; sorulan durumun sonucu kaynakta açıkça yazıyor mu, \
 yoksa benzer görünen hüküm başka bir koşul için mi. Evet/hayır sorusuysa kararını yaz: evet, hayır, "şu şartla evet" \
-ya da "yazmıyor" (şartı sağlayana izin varsa hayır değil, şartla evettir). Sonra </notlar> yazıp bu karara uygun yanıtı ver."""
-
-ANALYSIS_NOTES = """Önce <notlar> ve </notlar> arasında, en fazla 60 kelimeyle kendine not al (öğrenci görmez): öğrencinin \
-verdiği her bilgiyi (ortalama, sınıf, yarıyıl, kredi) kaynaklardaki eşiklerle karşılaştır, hangi duruma girdiğini ve \
-bunun sorduğu şeyi nasıl değiştirdiğini yaz. Sonra </notlar> yazıp analizi ver; Sonuç bölümünü genel kurala göre değil, \
-öğrencinin bu durumuna göre yaz."""
-
+ya da "yazmıyor" (şartı sağlayana izin varsa hayır değil, şartla evettir). Sonra </notlar> yazıp bu karara uygun yanıtı ver; her \
+paragrafın ve maddenin sonuna dayandığı hükmü "(Belge adı, Madde X) [no]" biçiminde ekle."""
 
 def build_user_message(soru: str, chunks: list[RetrievedChunk]) -> str:
     from .hints import build_hints
