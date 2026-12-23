@@ -73,6 +73,11 @@ main { flex: 1; overflow-y: auto; }
 .src .n { flex: none; font-weight: 700; color: var(--accent); }
 .src a { color: var(--accent); text-decoration: none; } .src a:hover { text-decoration: underline; }
 .src .m { color: var(--muted); white-space: nowrap; }
+.src > div { min-width: 0; flex: 1; }
+.src details { margin-top: 4px; }
+.src summary { cursor: pointer; color: var(--accent); font-size: 13px; width: fit-content; padding: 4px 0; }
+.src .law { margin-top: 4px; padding: 10px 12px; max-height: 320px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere;
+  background: var(--panel); border: 1px solid var(--line); border-radius: 8px; font-size: 13.5px; line-height: 1.55; }
 .status { color: var(--muted); font-size: .9em; margin-left: 6px; }
 .typing { display: inline-flex; gap: 4px; padding: 4px 0; }
 .typing i { width: 7px; height: 7px; border-radius: 50%; background: var(--muted); animation: b 1s infinite ease-in-out; }
@@ -367,7 +372,13 @@ dialog::backdrop { background: rgba(10,15,25,.45); }
       if (s.url) { name.href = s.url; name.target = "_blank"; name.rel = "noopener noreferrer"; }
       name.textContent = s.belge;
       const m = document.createElement("span"); m.className = "m"; m.textContent = "· " + s.madde;
-      const wrap = document.createElement("span"); wrap.append(name, " ", m);
+      const wrap = document.createElement("div"); wrap.append(name, " ", m);
+      if (s.metin) {
+        const d = document.createElement("details"), sum = document.createElement("summary"), law = document.createElement("div");
+        sum.textContent = "Madde metnini göster"; law.className = "law"; law.tabIndex = 0; law.textContent = s.metin;
+        d.ontoggle = () => { sum.textContent = d.open ? "Madde metnini gizle" : "Madde metnini göster"; };
+        d.append(sum, law); wrap.append(d);
+      }
       row.append(n, wrap); box.append(row);
     });
     bubble.append(box);

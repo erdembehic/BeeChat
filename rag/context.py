@@ -84,6 +84,9 @@ REMINDER = """Yanıtlarken:
 - Soruyu bir öğrenci soruyor. Personele, memura veya başka mesleklere ait hüküm ve süreleri yazma.
 - Soruda program adı geçmiyorsa yalnızca lisans yönetmeliğindeki (yoksa genel hükümdeki) kuralı yaz; diğer programların \
 sayılarını yazma.
+- Soruda bir program adı geçiyorsa (yüksek lisans, doktora, önlisans gibi) başka bir programın yönetmeliğindeki kuralı o \
+programa uygulama; o programın kuralı kaynaklarda yoksa "kaynaklarda yazmıyor" de.
+- Her paragrafın ve maddenin sonuna dayandığı hükmü "(Belge adı, Madde X) [kaynak no]" biçiminde yaz.
 - Olumlu ve olumsuz fiilleri karıştırma (ödemek / ödememek, girmek / girmemek).
 - Aynı fiil veya durum bir maddenin birden çok bendinde farklı sonuca bağlanmışsa hepsini yaz; süreç aşamalıysa bütün \
 aşamaları koşullarıyla yaz.
@@ -130,13 +133,17 @@ def source_items(chunks: list[RetrievedChunk], limit: int = 6, answer: str = "")
     cited = _cited(answer)
     picked = [rc for rc in unique if nos[source_label(rc)] in cited]
     is_cited = bool(picked)
+    texts: dict[str, str] = {}  # maddenin aynen metni: okuyan yanıtı kaynağından doğrulayabilsin
+    for rc in chunks:
+        label = source_label(rc)
+        texts[label] = "\n".join(x for x in (texts.get(label), rc.chunk.content.strip()) if x)
     if not picked:
         picked = [rc for rc in unique if rc.source == "dense"][:limit]
     out = []
     for rc in picked:
         m = rc.chunk.metadata
         out.append({"no": nos[source_label(rc)], "belge": m["baslik"], "madde": _etiket(m), "url": _url(m),
-                    "atif": is_cited})
+                    "atif": is_cited, "metin": texts[source_label(rc)]})
     return out
 
 

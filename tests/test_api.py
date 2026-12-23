@@ -200,7 +200,7 @@ def test_web_ui_streams_answer_and_linked_sources(env, monkeypatch):
     assert "".join(e.get("t", "") for e in ev) == "Azami süre yedi yıldır."  # düşünce metni sızmaz
     done = ev[-1]
     assert done["done"] and done["outcome"] == "ok"
-    assert done["sources"] == [{"no": 1, "atif": False, "belge": "İTÜ Lisans Yönetmeliği", "madde": "Madde 5",
+    assert done["sources"] == [{"no": 1, "atif": False, "belge": "İTÜ Lisans Yönetmeliği", "madde": "Madde 5", "metin": "Azami süre yedi yıldır.",
                                 "url": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=22644&MevzuatTur=8&MevzuatTertip=5"}]
     # önbellekten gelen yanıt da kaynaklarını taşır
     again = _events(web(c, "azami  öğrenim süresi nedir?"))
