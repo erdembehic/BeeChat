@@ -53,8 +53,9 @@ _NOTES = [
     ("2547_madde_54", re.compile(r"disiplin|ceza|kopya|intihal|hakaret|kavga|vurdu|itiraz|soruşturma"),
      "Öğrenci disiplin cezasına itiraz, 15 gün içinde üniversite yönetim kuruluna yapılır (Yükseköğretim Kanunu, "
      "Madde 54). İtiraz yolu kullanılmadan doğrudan idari yargıya da gidilebilir."),
-    ("22644_madde_14", re.compile(r"azami|süre\w* (dol|bit)|yıl\w* dol|7 yıl|yedi yıl|ek sınav|ek süre|uzat"),
-     """Lisans Yönetmeliği Madde 14'ün özeti (azami süresi dolan son sınıf öğrencisi):
+    ("22644_madde_14", re.compile(r"azami.*(aş|geç|sonra|sonu|mezun ol)|süre\w* (dol|bit|aş)|yıl\w* dol|7 yıl|yedi yıl|ek sınav|ek süre|uzat"),
+     """Lisans Yönetmeliği Madde 14'ün özeti (azami süresi dolan son sınıf öğrencisi). Yanıtta dördünü de yaz: iki \
+ek sınav, 3 veya 4 yarıyıl ek süre, tek ders kalırsa sınırsız sınav, sonunda ilişik kesme:
   * Kayıt hemen silinmez; başarısız dersler için iki ek sınav hakkı vardır (ilk iki yarıyıl sonu sınav döneminde).
   * İki ek sınavdan sonra 2-5 başarısız ders kalırsa 3 yarıyıl ek süre verilir. Bu sayıya hiç alınmamış dersler de \
 dâhildir.

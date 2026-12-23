@@ -31,6 +31,8 @@ def test_notes_only_for_matching_question_and_article():
     assert "3 yarıyıl" in build_hints("7 yılım doldu, 4 dersim kaldı", m14)
     assert build_hints("Devam zorunluluğu yüzde kaç?", m14) == ""
     assert build_hints("7 yılım doldu", [_rc("1_madde_1")]) == ""
+    assert build_hints("Lisansta azami öğrenim süresi kaç yıl?", m14) == ""
+    assert "3 yarıyıl" in build_hints("Azami süre dolunca mezun olamazsam ne olur?", m14)
     assert "Madde 15" in build_hints("Üstten ders alabilir miyim?", [])
 
 
