@@ -37,6 +37,11 @@ _TERMS = [
 
 # (madde kimliği, soru kalıbı, özet)
 _NOTES = [
+    ("22644_madde_33", re.compile(r"(harç|harc|katkı pay|öğrenim ücret)(?!.*(kaç lira|kaç tl|ne kadar))"),
+     "Katkı payı/öğrenim ücreti ödenmezse üç sonucu da yaz: (1) o dönem kayıt yapılmaz veya yenilenmez, öğrencilik "
+     "haklarından yararlanılamaz (Madde 5); (2) azami süre içinde yalnızca bu nedenle ilişik kesilmez (Madde 33); "
+     "(3) ama dört yıl üst üste ödenmez ve kayıt yenilenmezse Senato kararı ve Yükseköğretim Kurulu onayıyla ilişik "
+     "kesilebilir (Madde 33)."),
     ("22644_madde_23", re.compile(r"devam(?!\w* ed)|yoklama|(ders|lab|atölye)\w* (\w+ ){0,3}g[ie][tl]"),
      "Lisans Yönetmeliği Madde 23'te iki ayrı devam oranı vardır: dersler ve laboratuvar/atölye gibi uygulamalar. "
      "İkisini de yaz."),
