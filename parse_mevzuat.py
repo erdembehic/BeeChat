@@ -327,7 +327,9 @@ def parse_file(filepath):
 
         # Devam satırı — mevcut fıkraya ekle
         if mevcut_fikra:
-            mevcut_fikra["metin"] += " " + temizle(stripped)
+            # Satır sırası korunur: bentten sonra gelen "1) ..." alt bentleri o bende aittir.
+            hedef = mevcut_fikra["bentler"][-1] if mevcut_fikra["bentler"] else mevcut_fikra
+            hedef["metin"] += "\n" + temizle(stripped)
             if mevcut_madde and "_ham" in mevcut_madde:
                 mevcut_madde["_ham"] += " " + stripped
             continue

@@ -56,3 +56,24 @@ def test_every_chunk_links_to_official_text():
     for c in CHUNKS:
         assert c.metadata["kaynak"].startswith("https://www.mevzuat.gov.tr/mevzuat?MevzuatNo="), c.id
         assert f"MevzuatNo={c.metadata['mevzuatNo']}&" in c.metadata["kaynak"], c.id
+
+
+def _article(base):
+    return "\n".join(c.content for c in CHUNKS if c.metadata["parent_id"] == base)
+
+
+def test_offences_stay_under_their_penalty():
+    # 2547 md.54: alt bentler kendi cezasının altında kalmalı, yoksa eylem yanlış cezayla eşleşir
+    t = _article("2547_madde_54")
+    order = ["a) Kınama:", "Sınavlarda kopyaya teşebbüs etmek", "b) Yükseköğretim kurumundan bir haftadan bir aya",
+             "c) Yükseköğretim kurumundan bir yarıyıl", "ç) Yükseköğretim kurumundan iki yarıyıl"]
+    pos = [t.index(x) for x in order]
+    assert pos == sorted(pos)
+    cheat = t.index("Sınavlarda kopya çekmek")
+    assert pos[3] < cheat < pos[4]
+
+
+def test_heading_belongs_to_the_following_article():
+    assert BY_ID["22644_madde_14"].metadata["maddeBaslik"] == "Öğretim süresi ve şekli"
+    assert "Öğretim süresi ve şekli" not in _article("22644_madde_13")
+    assert BY_ID["22644_madde_14"].metadata["aramaBasligi"].startswith("İTÜ Lisans Eğitim")

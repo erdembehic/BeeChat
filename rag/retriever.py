@@ -1,23 +1,52 @@
-"""Dense retrieval + çapraz referans genişletme + reranking."""
+"""Karma arama (vektör + kelime) → çapraz atıflar → rerank → maddenin tamamı.
+
+Arama küçük parçalarda yapılır (embedding ve reranker uzun maddeyi keserdi), LLM'e ise bulunan
+parçanın ait olduğu maddenin bütünü verilir."""
 from __future__ import annotations
 
 import json
+import threading
 
 from qdrant_client import QdrantClient
 from qdrant_client.models import FieldCondition, Filter, MatchValue
 
+from . import jargon
+from .chunker import search_text
 from .config import PROGRAM_DOCS, Config, cfg as default_cfg
 from .embedder import embed_queries
 from .ids import point_id
+from .lexical import BM25, stems
 from .models import Chunk, RetrievedChunk
 from .reranker_api import rerank
 from .store import get_client
+
+CORE_LAW = "2547"  # Yükseköğretim Kanunu: öğrenciyi doğrudan ilgilendiren tek kanun
+_RRF_K = 20
+_RRF_PENALTY = 0.012   # aday seçiminde: anılmayan program/kanun ve geçici maddeler
+_GECICI_PENALTY = 1.0  # rerank skoru biriminde
+_RRF_MIX = 50.0        # rerank skoruna eklenen ilk aşama payı
+
+
+def _low(text: str) -> str:
+    return text.replace("İ", "i").replace("I", "ı").lower()
+
+
+def _join(chunks: list[Chunk]) -> str:
+    out = []
+    for c in chunks:
+        text = c.content
+        if c.metadata.get("part") and text.startswith("["):
+            text = text.split("\n", 1)[-1]  # "[Madde 14 devamı]" satırı
+        out.append(text)
+    return "\n".join(out)
 
 
 class Retriever:
     def __init__(self, cfg: Config = default_cfg, client: QdrantClient | None = None):
         self.cfg = cfg
         self.client = client or get_client(cfg)
+        self._lex: tuple[BM25, list[str]] | None = None
+        self._lex_lock = threading.Lock()
 
     @staticmethod
     def _to_chunk(payload: dict, score: float, source: str) -> RetrievedChunk:
@@ -93,65 +122,170 @@ class Retriever:
                 out.append(rc)
         return out
 
+    # ── Kelime araması ve birleştirme ─────────────────────────────────── #
+
+    def _lexical(self) -> tuple[BM25, list[str]]:
+        with self._lex_lock:
+            if self._lex is None:
+                ids, texts, offset = [], [], None
+                while True:
+                    points, offset = self.client.scroll(
+                        self.cfg.collection_name, limit=2000, offset=offset, with_vectors=False,
+                        with_payload=["chunk_id", "raw_text", "aramaBasligi"])
+                    for p in points:
+                        ids.append(p.payload["chunk_id"])
+                        texts.append(search_text(p.payload.get("raw_text", ""), p.payload))
+                    if offset is None:
+                        break
+                self._lex = BM25(texts), ids
+            return self._lex
+
+    def _fetch(self, ids: list[str], source: str = "dense") -> dict[str, RetrievedChunk]:
+        if not ids:
+            return {}
+        records = self.client.retrieve(self.cfg.collection_name, ids=[point_id(c) for c in ids], with_payload=True)
+        return {r.payload["chunk_id"]: self._to_chunk(r.payload, 0.0, source) for r in records if r.payload}
+
+    def _hybrid(self, text: str, vec: list[float], limit: int,
+                qfilter: Filter | None = None) -> list[tuple[RetrievedChunk, float]]:
+        """Vektör ve kelime sıralarını birleştirir (reciprocal rank fusion). [(parça, puan)]"""
+        found = {rc.chunk.id: rc for rc in self._search(vec, self.cfg.pool, qfilter)}
+        points = {cid: 1 / (_RRF_K + i) for i, cid in enumerate(found)}
+        if qfilter is None:
+            bm25, ids = self._lexical()
+            scores = bm25.scores(text)
+            top = [int(i) for i in scores.argsort()[::-1][: self.cfg.pool] if scores[i] > 0]
+            for rank, i in enumerate(top):
+                points[ids[i]] = points.get(ids[i], 0.0) + 1 / (_RRF_K + rank)
+            found.update(self._fetch([ids[i] for i in top if ids[i] not in found]))
+        q = _low(text)
+        ranked = [(found[cid], p - _RRF_PENALTY * (self._off_program(q, found[cid].chunk)
+                                                   + self._other_law(q, found[cid].chunk)
+                                                   + bool(found[cid].chunk.metadata.get("gecici"))))
+                  for cid, p in points.items() if cid in found]
+        return sorted(ranked, key=lambda x: -x[1])[:limit]
+
+    # ── Sıralama cezaları ─────────────────────────────────────────────── #
+
+    @staticmethod
+    def _off_program(q: str, chunk: Chunk) -> bool:
+        """Sorunun anmadığı bir programa ait yönetmelik mi? (bkz. config.PROGRAM_DOCS)"""
+        kws = PROGRAM_DOCS.get(str(chunk.metadata.get("mevzuatNo", "")))
+        return bool(kws) and not any(k in q for k in kws)
+
+    @staticmethod
+    def _other_law(q: str, chunk: Chunk) -> bool:
+        """2547 dışında, sorunun adıyla ya da numarasıyla anmadığı bir kanun mu? (Medeni Kanun, TTK …)"""
+        m = chunk.metadata
+        no = str(m.get("mevzuatNo", ""))
+        if m.get("tur") != "kanun" or no == CORE_LAW or no in q:
+            return False
+        name = set(stems(m.get("baslik", ""))) - {"kanun", "hakkı", "ile", "ve", "bazı", "dair", "türk"}
+        return not name or len(name & set(stems(q))) < max(1, (len(name) + 1) // 2)
+
+    def _penalty(self, q: str, chunk: Chunk) -> float:
+        return (self.cfg.program_penalty * self._off_program(q, chunk)
+                + self.cfg.other_law_penalty * self._other_law(q, chunk)
+                + _GECICI_PENALTY * bool(chunk.metadata.get("gecici")))
+
     # ── Rerank ────────────────────────────────────────────────────────── #
 
-    def rerank_chunks(self, query: str, candidates: list[RetrievedChunk],
-                      top_k: int | None = None) -> list[RetrievedChunk]:
+    def rerank_chunks(self, query: str, candidates: list[RetrievedChunk], top_k: int | None = None,
+                      prior: dict[str, float] | None = None) -> list[RetrievedChunk]:
+        """En iyi `top_k` madde (madde başına en iyi parça) + en fazla `ref_slots` çapraz atıf maddesi.
+        Skorlar ham rerank skorudur; cezalar yalnızca sırayı etkiler (RELEVANCE_MIN bozulmaz)."""
         if not candidates:
             return candidates
         top_n = top_k or self.cfg.rerank_top_k
-        ranked = rerank(query, [rc.chunk.content for rc in candidates], top_n=len(candidates))
-        if ranked and all(score is None for _, score in ranked):
-            # Rerank yok: en iyi vektör sonuçları + çapraz atıfla gelen maddeler (yoksa hiç sığmazlar)
-            dense = sorted((rc for rc in candidates if rc.source == "dense"), key=lambda r: -r.score)
-            refs = [rc for rc in candidates if rc.source == "ref_expansion"]
-            return dense[:top_n] + refs[: self.cfg.refs_without_rerank]
-        ranked = self._program_prior(query, candidates, ranked)[:top_n]
-        result = []
-        for idx, score in ranked:
-            rc = candidates[idx]
-            if score is not None:  # rerank kapalıysa vektör benzerliği skoru kalır
+        ranked = rerank(query, [search_text(rc.chunk.content, rc.chunk.metadata) for rc in candidates],
+                        top_n=len(candidates))
+        if ranked and all(score is None for _, score in ranked):  # rerank yok: ilk aşamanın sırası kalır
+            order = [(rc, 0.0) for rc in candidates]
+            n_refs = self.cfg.refs_without_rerank
+        else:
+            q = _low(query)
+            order = []
+            for idx, score in ranked:
+                rc = candidates[idx]
                 rc.score = score
-            result.append(rc)
-        return result
+                order.append((rc, score - self._penalty(q, rc.chunk)
+                              + _RRF_MIX * (prior or {}).get(rc.chunk.id, 0.0)))
+            order.sort(key=lambda x: -x[1])
+            n_refs = self.cfg.ref_slots
+        main: dict[str, RetrievedChunk] = {}
+        refs: dict[str, RetrievedChunk] = {}
+        for rc, _ in order:
+            pid = rc.chunk.metadata.get("parent_id", rc.chunk.id)
+            if rc.source == "ref_expansion":
+                refs.setdefault(pid, rc)
+            elif len(main) < top_n:
+                main.setdefault(pid, rc)
+        return list(main.values()) + [rc for pid, rc in refs.items() if pid not in main][:n_refs]
 
-    def _program_prior(self, query: str, candidates: list[RetrievedChunk],
-                       ranked: list[tuple[int, float]]) -> list[tuple[int, float]]:
-        """Sorunun anmadığı program yönetmeliklerini sıralamada geriye iter (bkz. config.PROGRAM_DOCS).
-        Döndürülen skorlar ham rerank skorlarıdır; ceza yalnızca sırayı etkiler (alaka eşiği bozulmaz)."""
-        pen = self.cfg.program_penalty
-        if not pen:
-            return ranked
-        q = query.replace("İ", "i").replace("I", "ı").lower()
+    # ── Maddeyi tamamlama ─────────────────────────────────────────────── #
 
-        def adjusted(item: tuple[int, float]) -> float:
-            kws = PROGRAM_DOCS.get(str(candidates[item[0]].chunk.metadata.get("mevzuatNo", "")))
-            return item[1] - pen if kws and not any(k in q for k in kws) else item[1]
-
-        return sorted(ranked, key=adjusted, reverse=True)
+    def _whole_articles(self, hits: list[RetrievedChunk]) -> list[RetrievedChunk]:
+        """Bulunan parçaları maddenin tamamına genişletir. Madde `article_chars` sınırından uzunsa
+        bulunan parçadan başlayıp önce sonrasını, sonra öncesini ekleyerek sınıra kadar alır."""
+        ids = []
+        for rc in hits:
+            m = rc.chunk.metadata
+            pid = m.get("parent_id", rc.chunk.id)
+            ids += [pid if i == 0 else f"{pid}__p{i}" for i in range(int(m.get("parts", 1)))]
+        parts = self._fetch(ids) if len(ids) > len(hits) else {}
+        for rc in hits:
+            m = rc.chunk.metadata
+            n = int(m.get("parts", 1))
+            if n == 1:
+                continue
+            pid, lo = m.get("parent_id", rc.chunk.id), int(m.get("part", 0))
+            hi, size = lo, len(rc.chunk.content)
+            got = {lo: rc.chunk}
+            grew = True
+            while grew:
+                grew = False
+                for i in (hi + 1, lo - 1):
+                    other = parts.get(pid if i == 0 else f"{pid}__p{i}") if 0 <= i < n else None
+                    if other and size + len(other.chunk.content) <= self.cfg.article_chars:
+                        got[i] = other.chunk
+                        size += len(other.chunk.content)
+                        lo, hi, grew = min(lo, i), max(hi, i), True
+            text = _join([got[i] for i in sorted(got)])
+            text = ("[…]\n" if lo else "") + text + ("\n[…]" if hi < n - 1 else "")
+            rc.chunk = Chunk(id=pid, content=text, metadata={**m, "raw_text": text, "part": 0})
+        return hits
 
     # ── Ana metotlar ──────────────────────────────────────────────────── #
 
-    def retrieve(self, query: str, qfilter: Filter | None = None) -> list[RetrievedChunk]:
-        vec = embed_queries([query])[0]
-        candidates = self._search(vec, self.cfg.retrieve_top_k, qfilter)
+    def _finish(self, query: str, vec: list[float], scored: list[tuple[RetrievedChunk, float]],
+                top_k: int | None = None) -> list[RetrievedChunk]:
+        candidates = [rc for rc, _ in scored]
         if self.cfg.expand_refs:
             candidates = self.expand_refs(candidates, vec)
-        return self.rerank_chunks(query, candidates)
+        prior = {rc.chunk.id: s for rc, s in scored}
+        return self._whole_articles(self.rerank_chunks(query, candidates, top_k, prior))
+
+    def candidates(self, query: str) -> list[str]:
+        """Rerank'e giden aday parçaların ID'leri (değerlendirme aracı için)."""
+        text = jargon.expand(query)
+        return [rc.chunk.id for rc, _ in self._hybrid(text, embed_queries([text])[0], self.cfg.retrieve_top_k)]
+
+    def retrieve(self, query: str, qfilter: Filter | None = None) -> list[RetrievedChunk]:
+        text = jargon.expand(query)
+        vec = embed_queries([text])[0]
+        return self._finish(text, vec, self._hybrid(text, vec, self.cfg.retrieve_top_k, qfilter))
 
     def retrieve_multi(self, queries: list[str], final_query: str,
                        top_k: int = 10) -> list[RetrievedChunk]:
         """Birden çok sorguyu tek embedding isteği ve tek rerank ile birleştirir."""
-        vecs = embed_queries(queries + [final_query])
+        texts = [jargon.expand(q) for q in dict.fromkeys([*queries, final_query])]
+        final = jargon.expand(final_query)
+        vecs = embed_queries(texts)
         per_query = max(self.cfg.retrieve_top_k // 2, 5)
-        merged: dict[str, RetrievedChunk] = {}
-        for vec in vecs[:-1]:
-            for rc in self._search(vec, per_query):
-                best = merged.get(rc.chunk.id)
-                if best is None or rc.score > best.score:
-                    merged[rc.chunk.id] = rc
-        candidates = sorted(merged.values(), key=lambda r: r.score, reverse=True)
-        candidates = candidates[: self.cfg.retrieve_top_k * 2]
-        if self.cfg.expand_refs:
-            candidates = self.expand_refs(candidates, vecs[-1])
-        return self.rerank_chunks(final_query, candidates, top_k=top_k)
+        best: dict[str, tuple[RetrievedChunk, float]] = {}
+        for text, vec in zip(texts, vecs):
+            for rc, s in self._hybrid(text, vec, per_query):
+                if rc.chunk.id not in best or s > best[rc.chunk.id][1]:
+                    best[rc.chunk.id] = (rc, s)
+        scored = sorted(best.values(), key=lambda x: -x[1])[: self.cfg.retrieve_top_k * 2]
+        return self._finish(final, vecs[texts.index(final)], scored, top_k)

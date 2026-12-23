@@ -5,7 +5,7 @@ import re
 
 from .models import RetrievedChunk
 
-MAX_CONTEXT_CHARS = 18000
+MAX_CONTEXT_CHARS = 24000
 _CITE = re.compile(r"\[(\d{1,2}(?:\s*[,;]\s*\d{1,2})*)\]")
 
 
@@ -46,8 +46,10 @@ def build_context(chunks: list[RetrievedChunk], max_chars: int = MAX_CONTEXT_CHA
         m = rc.chunk.metadata
         xref = ' atif="çapraz referans"' if rc.source == "ref_expansion" else ""
         belge = m["baslik"].replace('"', "'")
+        konu = (m.get("maddeBaslik") or "").replace('"', "'")
+        konu = f' baslik="{konu}"' if konu else ""
         block = (
-            f'<kaynak no="{nos[source_label(rc)]}" belge="{belge}" madde="{_etiket(m)}"{xref}>\n'
+            f'<kaynak no="{nos[source_label(rc)]}" belge="{belge}" madde="{_etiket(m)}"{konu}{xref}>\n'
             f"{_escape(rc.chunk.content)}\n</kaynak>"
         )
         if parts and total + len(block) > max_chars:

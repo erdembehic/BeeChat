@@ -10,7 +10,7 @@ from qdrant_client.models import (
 )
 from tqdm import tqdm
 
-from .chunker import load_all_chunks
+from .chunker import load_all_chunks, search_text
 from .config import Config, cfg as default_cfg
 from . import embedder
 from .embedder import MODEL, embed_documents
@@ -52,9 +52,10 @@ def _ensure_collection(client: QdrantClient, cfg: Config, recreate: bool) -> Non
 
 
 def index_chunks(client: QdrantClient, cfg: Config, chunks: list[Chunk]) -> None:
+    chunks = sorted(chunks, key=lambda c: len(c.content))  # benzer uzunluklar bir arada: daha az dolgu, daha hızlı
     for i in tqdm(range(0, len(chunks), BATCH), desc="İndeksleniyor"):
         batch = chunks[i : i + BATCH]
-        vecs = embed_documents([c.content for c in batch])
+        vecs = embed_documents([search_text(c.content, c.metadata) for c in batch])
         points = []
         for chunk, vec in zip(batch, vecs):
             payload = {k: v for k, v in chunk.metadata.items() if k != "atiflar_list"}

@@ -54,25 +54,25 @@ def test_collection_name_follows_embedding_model(monkeypatch):
     monkeypatch.delenv("COLLECTION_NAME", raising=False)
     monkeypatch.delenv("LOCAL_EMBED_MODEL", raising=False)
     monkeypatch.delenv("EMBED_PROVIDER", raising=False)
-    assert config.Config().collection_name == "mevzuat__intfloat_multilingual_e5_base"
+    assert config.Config().collection_name == "mevzuat_v2__intfloat_multilingual_e5_base"
     monkeypatch.setenv("EMBED_PROVIDER", "nvidia")
     monkeypatch.setenv("EMBED_MODEL", "nvidia/nemotron-3.5-embed-1b")
-    assert config.Config().collection_name == "mevzuat__nvidia_nemotron_3_5_embed_1b"
+    assert config.Config().collection_name == "mevzuat_v2__nvidia_nemotron_3_5_embed_1b"
     monkeypatch.setenv("EMBED_MODEL", "snowflake/arctic-embed-l")
-    assert config.Config().collection_name == "mevzuat__snowflake_arctic_embed_l"
+    assert config.Config().collection_name == "mevzuat_v2__snowflake_arctic_embed_l"
 
 
-def test_rerank_disabled_keeps_vector_scores(monkeypatch):
+def test_rerank_disabled_keeps_first_stage_order(monkeypatch):
     monkeypatch.setattr(reranker_api, "DISABLED", True)
     from rag import retriever as retr_mod
     monkeypatch.setattr(retr_mod, "rerank", reranker_api.rerank)
-    cands = [RetrievedChunk(Chunk(f"1_madde_{i}", "x", {}), s, "dense") for i, s in enumerate([0.6, 0.8, 0.4])]
+    cands = [RetrievedChunk(Chunk(f"1_madde_{i}", "x", {}), s, "dense") for i, s in enumerate([0.8, 0.6, 0.4])]
     cands += [RetrievedChunk(Chunk(f"2547_madde_{i}", "x", {}), 0.0, "ref_expansion") for i in range(5)]
     out = Retriever.__new__(Retriever)
     out.cfg = config.Config(rerank_top_k=2, refs_without_rerank=2)
     res = out.rerank_chunks("soru", cands)
     assert [(r.chunk.id, r.score) for r in res] == [
-        ("1_madde_1", 0.8), ("1_madde_0", 0.6), ("2547_madde_0", 0.0), ("2547_madde_1", 0.0)]
+        ("1_madde_0", 0.8), ("1_madde_1", 0.6), ("2547_madde_0", 0.0), ("2547_madde_1", 0.0)]
 
 
 def test_rerank_gone_endpoint_disables_itself(monkeypatch):

@@ -8,7 +8,8 @@ from pathlib import Path
 
 from .models import Chunk
 
-MAX_CHARS = int(os.environ.get("CHUNK_MAX_CHARS", "3000"))
+# Embedding 512, reranker 256 token görür: parça bu sınırların içinde kalmalı. LLM'e maddenin tamamı gider.
+MAX_CHARS = int(os.environ.get("CHUNK_MAX_CHARS", "1000"))
 MAX_REFS_PER_CHUNK = 30
 
 # Bazı ilk maddelerin başlığına belge üst bilgisi sızmıştır.
@@ -60,8 +61,36 @@ def _units(madde: dict, title: str) -> list[str]:
             lines.append(f"  {bent['harf']}) {_clean(bent.get('metin', ''), title)}")
         block = "\n".join(line for line in lines if line.strip())
         if block:
-            units.append(block)
+            units += block.split("\n")
     return units
+
+
+_ENDS = (".", ";", ":", ",", ")", "”", '"')
+
+
+def _pop_next_heading(units: list[str]) -> str:
+    """Kaynakta madde başlığı, maddeden önceki satırdadır ve ayrıştırmada önceki maddenin son satırı
+    olarak kalır. Noktalamasız kısa son satır başlıktır: çıkarılıp sonraki maddeye verilir."""
+    if len(units) > 1:
+        last = units[-1].strip()
+        if len(last) <= 90 and len(last.split()) <= 12 and last[:1].isupper() and not last.endswith(_ENDS):
+            units.pop()
+            return last
+    return ""
+
+
+def short_title(title: str) -> str:
+    """'İSTANBUL TEKNİK ÜNİVERSİTESİ LİSANS ... YÖNETMELİĞİ' → 'İTÜ Lisans ... Yönetmeliği'"""
+    out = []
+    for w in title.replace("İSTANBUL TEKNİK ÜNİVERSİTESİ", "İTÜ").split():
+        out.append(w if w == "İTÜ" else w[:1] + w[1:].replace("I", "ı").replace("İ", "i").lower())
+    return " ".join(out)
+
+
+def search_text(content: str, metadata: dict) -> str:
+    """Aranan (embed edilen, kelime indeksine giren, rerank edilen) metin: belge, madde ve başlık + içerik."""
+    head = metadata.get("aramaBasligi")
+    return f"{head}\n{content}" if head else content
 
 
 def _pack(units: list[str], limit: int) -> list[str]:
@@ -92,10 +121,13 @@ def load_chunks(parsed_dir: Path, tur: str) -> list[Chunk]:
         if tur == "yonetmelik" and not title.startswith("İSTANBUL TEKNİK ÜNİVERSİTESİ"):
             continue  # İTÜ dışı kurumların yönetmelikleri (ör. 31538) asistanın kapsamı dışındadır
         used: dict[str, int] = {}
+        heading = ""
 
         for bolum in data["bolumler"]:
             for madde in bolum["maddeler"]:
-                parts = _pack(_units(madde, title), MAX_CHARS)
+                units = _units(madde, title)
+                own_heading, heading = heading, _pop_next_heading(units)
+                parts = _pack(units, MAX_CHARS)
                 if not parts:
                     continue
                 if len(parts) == 1 and _is_mulga(parts[0]):
@@ -117,6 +149,7 @@ def load_chunks(parsed_dir: Path, tur: str) -> list[Chunk]:
                 atiflar = list(refs.values())[:MAX_REFS_PER_CHUNK]
                 etiket = f"Geçici Madde {madde['no']}" if gecici else f"Madde {madde['no']}"
 
+                arama = f"{short_title(title)}, {etiket}" + (f" – {own_heading}" if own_heading else "")
                 for i, text in enumerate(parts):
                     if i:
                         text = f"[{etiket} devamı]\n{text}"
@@ -133,6 +166,8 @@ def load_chunks(parsed_dir: Path, tur: str) -> list[Chunk]:
                             "gecici":       gecici,
                             "bolumBaslik":  bolum["baslik"],
                             "altBaslik":    bolum.get("altBaslik", ""),
+                            "maddeBaslik":  own_heading,
+                            "aramaBasligi": arama,
                             "raw_text":     text,
                             "parent_id":    base_id,
                             "part":         i,

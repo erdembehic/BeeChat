@@ -2,14 +2,16 @@
 """Getirme (retrieval) doğruluğunu altın soru setiyle ölçer: eval/gold.jsonl.
 
 Her soru için beklenen madde(ler) bilinir; sistemin bu maddeyi bulup bulmadığına bakılır.
-  - aday@K   : vektör aramasının ilk K adayında doğru madde var mı (rerank öncesi)
+  - aday@K   : karma aramanın (vektör + kelime) ilk K adayında doğru madde var mı (rerank öncesi)
   - isabet@1 : rerank sonrası en üstteki kaynak doğru mu
   - isabet@3 : ilk 3 kaynak içinde doğru madde var mı
   - isabet@N : LLM'e giden tüm kaynaklar (rerank_top_k) içinde var mı
   - MRR      : doğru maddenin sırasının tersi (ortalama)
 
-  python tools/eval_retrieval.py              # gerçek sistem (NVIDIA embedding + rerank, kurulu indeks)
+  python tools/eval_retrieval.py              # gerçek sistem (kurulu indeks)
   python tools/eval_retrieval.py --offline    # anahtarsız taban çizgi (basit yerel taklitlerle)
+  python tools/eval_retrieval.py --gold eval/holdout.jsonl   # ayar yapılırken kullanılmayan sorular
+  python tools/eval_retrieval.py --gold eval/prova.json      # prova seti (LLM'siz)
   python tools/eval_retrieval.py -v           # yanlış bulunan soruları ayrıntılı göster
 """
 from __future__ import annotations
@@ -28,6 +30,14 @@ def parent(chunk_id: str) -> str:
     return chunk_id.split("__p")[0]
 
 
+def load_gold(path: Path) -> list[dict]:
+    text = path.read_text(encoding="utf-8")
+    if path.suffix == ".json":  # prova seti
+        return [{"q": s["soru"], "expect": s["madde"], "analiz": s.get("analiz")}
+                for s in json.loads(text) if s["madde"] and not s.get("once")]
+    return [json.loads(line) for line in text.splitlines() if line.strip()]
+
+
 def evaluate(retriever, gold: list[dict], verbose: bool = False) -> dict:
     n = len(gold)
     k_cand = retriever.cfg.retrieve_top_k
@@ -35,9 +45,11 @@ def evaluate(retriever, gold: list[dict], verbose: bool = False) -> dict:
     times: list[float] = []
     for item in gold:
         expect = set(item["expect"])
-        cands = [parent(rc.chunk.id) for rc in retriever.dense_search(item["q"])]
+        cands = [parent(cid) for cid in retriever.candidates(item["q"])]
         t0 = time.monotonic()
-        final = [parent(rc.chunk.id) for rc in retriever.retrieve(item["q"])]
+        # Durum analizinde sorguları LLM çıkarır; burada yalnızca ham metinle, yani en kötü durumla ölçülür
+        hits = retriever.retrieve_multi([item["q"]], item["q"]) if item.get("analiz") else retriever.retrieve(item["q"])
+        final = [parent(rc.chunk.id) for rc in hits]
         times.append(time.monotonic() - t0)
         rank = next((i for i, cid in enumerate(final, 1) if cid in expect), None)
         tot["aday"] += bool(expect & set(cands))
@@ -63,7 +75,7 @@ def main() -> None:
     ap.add_argument("-v", "--verbose", action="store_true")
     args = ap.parse_args()
 
-    gold = [json.loads(line) for line in Path(args.gold).read_text(encoding="utf-8").splitlines() if line.strip()]
+    gold = load_gold(Path(args.gold))
     if args.offline:
         sys.path.insert(0, str(ROOT / "tools"))
         import demo_offline

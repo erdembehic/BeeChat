@@ -22,11 +22,14 @@ def embed_model() -> str:
     return os.environ.get("EMBED_MODEL") or DEFAULT_EMBED_MODEL
 
 
+INDEX_VERSION = 2  # parçalama/arama metni değişince artırılır: eski indeks yanlışlıkla kullanılmaz
+
+
 def _default_collection() -> str:
     """Koleksiyon adı embedding modelini içerir: model değişince eski vektörlerle karışmaz."""
     if os.environ.get("COLLECTION_NAME"):
         return os.environ["COLLECTION_NAME"]
-    return "mevzuat__" + "".join(ch if ch.isalnum() else "_" for ch in embed_model().lower())
+    return f"mevzuat_v{INDEX_VERSION}__" + "".join(ch if ch.isalnum() else "_" for ch in embed_model().lower())
 
 SYSTEM_PROMPT = """\
 Sen BeeChat'sin: İstanbul Teknik Üniversitesi (İTÜ) mevzuat asistanı.
@@ -77,13 +80,17 @@ class Config:
     collection_name: str = field(default_factory=_default_collection)
 
     # Retrieval
-    retrieve_top_k: int  = int(os.environ.get("RETRIEVE_TOP_K", "12"))
+    retrieve_top_k: int  = int(os.environ.get("RETRIEVE_TOP_K", "20"))  # rerank'e giden aday sayısı
     rerank_top_k:   int  = 6
     expand_refs:    bool = True
-    max_ref_fetch:  int  = 12   # tek sorguda en fazla kaç belirli atıf maddesi çekilir
-    max_ref_laws:   int  = 3    # madde numarası olmayan atıflarda en fazla kaç kanunda arama yapılır
+    ref_slots:      int  = 2    # en iyi sonuçlara eklenecek en fazla çapraz atıf maddesi
+    max_ref_fetch:  int  = 6    # tek sorguda en fazla kaç belirli atıf maddesi çekilir
+    max_ref_laws:   int  = 2    # madde numarası olmayan atıflarda en fazla kaç kanunda arama yapılır
     ref_law_hits:   int  = 2    # her atıf yapılan kanundan alınacak en alakalı madde sayısı
     refs_without_rerank: int = 3  # rerank kapalıyken bağlama eklenecek en fazla atıf maddesi
+    pool:           int  = 60   # vektör ve kelime aramasının her birinden alınan sonuç
+    other_law_penalty: float = float(os.environ.get("OTHER_LAW_PENALTY", "3.0"))  # 2547 dışındaki kanunlar
+    article_chars:  int  = 3500  # LLM'e giden madde metninin üst sınırı
     program_penalty: float = float(os.environ.get("PROGRAM_PENALTY", "3.0"))  # rerank skoru biriminde
 
     # LLM (LLM_MODEL ortam değişkeni önceliklidir)
