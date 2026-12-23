@@ -1,3 +1,5 @@
+import threading
+
 import httpx
 import openai
 import pytest
@@ -58,3 +60,30 @@ def test_thinking_is_disabled_only_on_nvidia(monkeypatch):
 
 def test_foreign_script_is_removed_but_turkish_stays():
     assert llm._FOREIGN.sub("", "kayıt करवाएं 时间 ĞÜŞİÖÇ ğüşıöç “%70” → ≥ 1,90 é") == "kayıt   ĞÜŞİÖÇ ğüşıöç “%70” → ≥ 1,90 é"
+
+
+def _slow_first(monkeypatch, opened_first):
+    release, calls = threading.Event(), []
+
+    def once(model, *a):
+        calls.append(model)
+        if len(calls) == 1:
+            if opened_first:
+                a[-1].set()
+            release.wait(0.5)
+            yield "geç", "text"
+        else:
+            yield "hızlı", "text"
+    monkeypatch.setattr(llm, "_stream_once", once)
+    monkeypatch.setattr(llm, "HEDGE_AFTER", 0.05)
+    out = [t for t, _ in llm._hedged("m", "s", "u", None, 0.0, None)]
+    release.set()
+    return calls, out
+
+
+def test_a_silent_server_gets_a_second_request_and_answers_are_not_mixed(monkeypatch):
+    assert _slow_first(monkeypatch, True) == (["m", "m"], ["hızlı"])
+
+
+def test_no_second_request_while_waiting_for_the_rate_gate(monkeypatch):
+    assert _slow_first(monkeypatch, False) == (["m"], ["geç"])

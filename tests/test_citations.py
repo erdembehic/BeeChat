@@ -30,3 +30,8 @@ def test_streaming_gives_the_same_text_and_does_not_hold_everything():
     out = list(fix_stream([("düşünce", "thinking"), *((c, "text") for c in text)], SRC))
     assert out[0] == ("düşünce", "thinking") and len(out) > 30
     assert "".join(t for t, k in out if k == "text") == text.replace("Madde 15", "Madde 14")
+
+
+def test_document_name_comes_from_the_source_record():
+    src = [_rc("4", "Kaybolan diploma", baslik="İSTANBUL TEKNİK ÜNİVERSİTESİ DİPLOMA YÖNETMELİĞİ")]
+    assert fix_text("Alınır (Lisans Yönetmeliği, Madde 4) [1].", src) == "Alınır (Diploma Yönetmeliği, Madde 4) [1]."

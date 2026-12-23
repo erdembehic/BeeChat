@@ -91,7 +91,8 @@ aşamaları koşullarıyla yaz.
 için şart arıyorsa, şartı sağlayan sınırı aşabilir: yanıt "hayır" değil, "şu şartı sağlarsanız evet"tir. Böyle \
 durumda söze evet/hayır ile değil, şartın kendisiyle başla.
 - Bir hükmü yalnızca kendi koşulu için kullan. "A'yı sağlamayan X olur" hükmü, B'yi yapmayanın X olacağı anlamına gelmez. \
-Sorulan durumun sonucu yazmıyorsa "kaynaklarda açıkça yazmıyor" de, sonra en yakın ilgili hakkı anlat.
+Ama soru günlük dille \
+sorulur: hükmün resmî ifadesi aynı şeyi anlatıyorsa hüküm uygulanır, kelimenin aynen geçmesi gerekmez. Sorulan durumun sonucu yazmıyorsa "kaynaklarda açıkça yazmıyor" de, sonra en yakın ilgili hakkı anlat.
 - Sorulan şart, sınav veya hak kaynaklarda hiç geçmiyorsa "yoktur" deme; "kaynaklarda bu konuda bilgi yok" de."""
 
 
@@ -99,6 +100,11 @@ NOTES = """Önce <notlar> ve </notlar> arasında, en fazla 70 kelimeyle kendine 
 hükümler ve [no]'ları; sınırı aşmaya izin veren şart veya istisnalar; sorulan durumun sonucu kaynakta açıkça yazıyor mu, \
 yoksa benzer görünen hüküm başka bir koşul için mi. Evet/hayır sorusuysa kararını yaz: evet, hayır, "şu şartla evet" \
 ya da "yazmıyor" (şartı sağlayana izin varsa hayır değil, şartla evettir). Sonra </notlar> yazıp bu karara uygun yanıtı ver."""
+
+ANALYSIS_NOTES = """Önce <notlar> ve </notlar> arasında, en fazla 60 kelimeyle kendine not al (öğrenci görmez): öğrencinin \
+verdiği her bilgiyi (ortalama, sınıf, yarıyıl, kredi) kaynaklardaki eşiklerle karşılaştır, hangi duruma girdiğini ve \
+bunun sorduğu şeyi nasıl değiştirdiğini yaz. Sonra </notlar> yazıp analizi ver; Sonuç bölümünü genel kurala göre değil, \
+öğrencinin bu durumuna göre yaz."""
 
 
 def build_user_message(soru: str, chunks: list[RetrievedChunk]) -> str:

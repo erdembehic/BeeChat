@@ -9,7 +9,9 @@ from __future__ import annotations
 import json
 import logging
 import os
+import queue
 import re
+import threading
 import time
 from contextlib import contextmanager
 from dataclasses import dataclass
@@ -60,6 +62,7 @@ def _client(user: UserLLM | None):
 _NO_THINK = ("nvidia/nemotron-3", "qwen/qwen4")
 # Sunucu bu süre boyunca hiç veri göndermezse bağlantı bırakılır (varsa yedek modele geçilir).
 READ_TIMEOUT = float(os.environ.get("LLM_READ_TIMEOUT", "25"))
+HEDGE_AFTER = float(os.environ.get("LLM_HEDGE_AFTER", "6"))  # bkz. _hedged
 
 
 # Çok dilli modeller Türkçe metnin arasına nadiren başka alfabeden bir kelime sızdırıyor (ör. Devanagari).
@@ -165,10 +168,11 @@ def stream(
     """(token, tür) çiftleri üretir; tür "text" veya "thinking". Henüz metin gelmeden hata olursa yedek
     modele geçer; metin başladıysa geçmez (kullanıcı iki yanıtın karışımını görmesin)."""
     models = _attempts(model, user_llm)
+    once = _stream_once if user_llm else _hedged  # kullanıcının anahtarından ikinci istek harcanmaz
     for i, name in enumerate(models):
         started = False
         try:
-            for token, kind in _stream_once(name, system, user, max_tokens, temperature, user_llm):
+            for token, kind in once(name, system, user, max_tokens, temperature, user_llm):
                 started = started or kind == "text"
                 yield token, kind
             return
@@ -178,8 +182,64 @@ def stream(
             log.warning("%s yanıt vermedi (%s); yedek model: %s", name, type(e).__name__, models[i + 1])
 
 
+def _hedged(model: str, *args) -> Iterator[tuple[str, str]]:
+    """NVIDIA bazen bağlantıyı hemen kabul edip ilk veriyi 30+ sn sonra gönderiyor; arada boş sinyal yolladığı için
+    okuma zaman aşımı da çalışmıyor. HEDGE_AFTER sn içinde veri gelmezse ikinci istek açılır, önce gelen kullanılır."""
+    q: queue.Queue = queue.Queue()
+    stops: list[threading.Event] = []
+    opened = threading.Event()
+
+    def start() -> None:
+        no, stop = len(stops), threading.Event()
+        stops.append(stop)
+
+        def run() -> None:
+            gen = _stream_once(model, *args, opened)
+            try:
+                for item in gen:
+                    if stop.is_set():
+                        break
+                    q.put((no, item, None))
+                q.put((no, None, None))
+            except Exception as e:
+                q.put((no, None, e))
+            finally:
+                gen.close()
+        threading.Thread(target=run, daemon=True, name=f"llm-{no}").start()
+
+    start()
+    winner, failed = None, 0
+    try:
+        while True:
+            try:
+                no, item, err = q.get(timeout=HEDGE_AFTER if len(stops) == 1 and winner is None else None)
+            except queue.Empty:
+                if opened.is_set():  # hız sınırı sırasında bekleniyorsa ikinci istek yükü artırırdı
+                    log.warning("%s %.0f sn'dir veri göndermedi; ikinci istek açılıyor", model, HEDGE_AFTER)
+                    start()
+                continue
+            if winner is None and err is not None and failed + 1 < len(stops):
+                failed += 1  # diğer istek hâlâ yanıt verebilir
+                continue
+            if winner is None:
+                winner = no
+                for i, stop in enumerate(stops):
+                    if i != no:
+                        stop.set()
+            if no != winner:
+                continue
+            if err is not None:
+                raise err
+            if item is None:
+                return
+            yield item
+    finally:
+        for stop in stops:
+            stop.set()
+
+
 def _stream_once(model: str, system: str, user: str, max_tokens: int | None, temperature: float,
-                 user_llm: UserLLM | None) -> Iterator[tuple[str, str]]:
+                 user_llm: UserLLM | None, opened: threading.Event | None = None) -> Iterator[tuple[str, str]]:
     t0, marks = time.monotonic(), {}  # hangi aşamanın beklettiği günlükten görülsün
 
     def mark(name: str) -> None:
@@ -187,6 +247,8 @@ def _stream_once(model: str, system: str, user: str, max_tokens: int | None, tem
 
     with _client(user_llm) as client:
         mark("sıra")
+        if opened:
+            opened.set()
         resp = client.chat.completions.create(
             model=model,
             messages=_messages(system, user),
