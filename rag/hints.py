@@ -37,6 +37,10 @@ _TERMS = [
 
 # (madde kimliği, soru kalıbı, özet)
 _NOTES = [
+    ("22644_madde_17", re.compile(r"çekil|ders\w* (bırak|değiştir|sil)|ekle.?(bırak|sil)|withdraw"),
+     "Lisans Yönetmeliği Madde 17'deki süre ve sınırların hepsini yaz: ders değiştirme ilk 1 hafta içinde (danışman "
+     "onayıyla); dersten çekilme ilk 2 hafta içinde; birinci yarıyılda çekilme yok, sonra yarıyılda en fazla 1 ders, "
+     "lisans boyunca en fazla 7 ders."),
     ("22644_madde_21", re.compile(r"gözetim|sınama|gno|ortalama\w*|atıl"),
      "Lisans Yönetmeliği Madde 21 (gözetim listesi; 1-2. sınıfta 1,80, 3. sınıfta 1,90, 4. sınıfta 2,00 altı): kredi "
      "yükü en fazla 18 olur. Daha önce başarısız olunan, şartlı geçilen veya ön şartı sağlanan dersler, hangi yarıyılın "
