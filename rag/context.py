@@ -5,7 +5,7 @@ import re
 
 from .models import RetrievedChunk
 
-MAX_CONTEXT_CHARS = 24000
+MAX_CONTEXT_CHARS = 32000
 _CITE = re.compile(r"\[(\d{1,2}(?:\s*[,;]\s*\d{1,2})*)\]")
 
 

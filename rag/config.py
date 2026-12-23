@@ -90,7 +90,7 @@ class Config:
     refs_without_rerank: int = 3  # rerank kapalıyken bağlama eklenecek en fazla atıf maddesi
     pool:           int  = 60   # vektör ve kelime aramasının her birinden alınan sonuç
     other_law_penalty: float = float(os.environ.get("OTHER_LAW_PENALTY", "3.0"))  # 2547 dışındaki kanunlar
-    article_chars:  int  = 3500  # LLM'e giden madde metninin üst sınırı
+    article_chars:  int  = 6000  # LLM'e giden madde metninin üst sınırı
     program_penalty: float = float(os.environ.get("PROGRAM_PENALTY", "3.0"))  # rerank skoru biriminde
 
     # LLM (LLM_MODEL ortam değişkeni önceliklidir)
