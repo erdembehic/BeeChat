@@ -964,13 +964,20 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İTÜ İngilizce Hazırlık Programı",
+  "genel": false,
+  "grup": "ön lisans/lisans İngilizce hazırlık programı",
   "anahtar": [
-   "İngilizce hazırlık programı",
-   "ITÜ Yabancı Diller Yüksekokulu",
-   "yeterlik sınavı",
+   "ön lisans",
+   "hazırlık",
+   "yabancı diller yüksekokulu",
    "düzey belirleme sınavı",
-   "ön lisans/lisans hazırlık"
+   "yeterlik sınavı",
+   "yarıyıl",
+   "akademik takvim",
+   "eğitim-öğretim yılı",
+   "kayıt yenileme",
+   "disiplin",
+   "yürürlük"
   ]
  }
 }

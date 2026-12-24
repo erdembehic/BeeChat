@@ -696,13 +696,18 @@
  },
  "baglar": [],
  "profil": {
+  "genel": false,
   "grup": "MEMTEK Uygulama ve Araştırma Merkezi",
   "anahtar": [
-   "MEMTEK Yönetmeliği",
-   "MEMTEK Merkez Yönetim Kurulu",
-   "MEMTEK Merkez Danışma Kurulu",
-   "MEMTEK Merkez Müdürü",
-   "Ulusal Membran Teknolojileri Uygulama ve Araştırma Merkezi"
+   "memtek",
+   "membran",
+   "merkez müdürü",
+   "yönetim kurulu",
+   "danışma kurulu",
+   "çalışma birimi",
+   "faaliyet alanı",
+   "araştırma",
+   "danışmanlık"
   ]
  }
 }

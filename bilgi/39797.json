@@ -316,6 +316,114 @@
     }
    ]
   },
+  "39797_madde_8": {
+   "hash": "bd4062234990",
+   "etiket": "Madde 8",
+   "baslik": "Müdür",
+   "kurallar": [
+    {
+     "kime": "Üniversitenin kadrolu ve tam zamanlı öğretim üyeleri",
+     "kosul": "Merkezin amaçları ve faaliyet alanları ile ilgili konularda araştırma yapanlar",
+     "sonuc": "Rektör tarafından üç yıl için Müdür olarak görevlendirilir",
+     "istisna": "",
+     "alinti": "Müdür, Merkezin amaçları ve faaliyet alanları ile ilgili konularda araştırmalar yapan Üniversitenin kadrolu ve tam zamanlı öğretim üyeleri arasından Rektör tarafından üç yıl için görevlendirilir."
+    },
+    {
+     "kime": "Süresi biten Müdür",
+     "kosul": "",
+     "sonuc": "Aynı usulle tekrar görevlendirilebilir",
+     "istisna": "",
+     "alinti": "Süresi biten Müdür aynı usulle tekrar görevlendirilebilir."
+    },
+    {
+     "kime": "Süresi tamamlanmadan ayrılan veya görevden alınan Müdür",
+     "kosul": "",
+     "sonuc": "Kalan süreyi tamamlamak üzere aynı usulle yeni Müdür görevlendirilir",
+     "istisna": "",
+     "alinti": "Süresi tamamlanmadan ayrılan veya görevden alınan Müdürün yerine kalan süreyi tamamlamak üzere aynı usulle yeni Müdür görevlendirilir."
+    },
+    {
+     "kime": "Aynı öğretim üyesi",
+     "kosul": "",
+     "sonuc": "Arka arkaya iki dönemden fazla Müdür olarak görevlendirilemez",
+     "istisna": "",
+     "alinti": "Aynı öğretim üyesi arka arkaya iki dönemden fazla Müdür olarak görevlendirilemez."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "Altı aydan fazla görevinin başında bulunamaması halinde",
+     "sonuc": "Görevi kendiliğinden sona erer",
+     "istisna": "",
+     "alinti": "Müdürün altı aydan fazla görevinin başında bulunamaması halinde görevi kendiliğinden sona erer."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Merkezin amaçları doğrultusundaki çalışmaların düzenli bir şekilde yürütülmesinden ve geliştirilmesinden Rektöre karşı sorumludur",
+     "istisna": "",
+     "alinti": "Müdür, Merkezin amaçları doğrultusundaki çalışmaların düzenli bir şekilde yürütülmesinden ve geliştirilmesinden Rektöre karşı sorumludur."
+    },
+    {
+     "kime": "Merkezde görevli öğretim üyeleri veya görevliler",
+     "kosul": "Müdürün önerisi üzerine",
+     "sonuc": "Rektör tarafından üç yıl süre ile müdür yardımcısı olarak görevlendirilir",
+     "istisna": "",
+     "alinti": "Merkezde görevli öğretim üyeleri veya görevlileri arasından iki kişi Müdürün önerisi üzerine Rektör tarafından üç yıl süre ile müdür yardımcısı olarak görevlendirilir."
+    },
+    {
+     "kime": "Müdür yardımcıları",
+     "kosul": "",
+     "sonuc": "Müdürün kendilerine vereceği görevleri yapar",
+     "istisna": "",
+     "alinti": "Müdür yardımcıları, Müdürün kendilerine vereceği görevleri yapar."
+    },
+    {
+     "kime": "Müdür yardımcılarından biri",
+     "kosul": "Müdürün görevi başında bulunmaması durumunda",
+     "sonuc": "Vekâlet eder",
+     "istisna": "",
+     "alinti": "Müdürün görevi başında bulunmaması durumunda kendisine müdür yardımcılarından biri vekâlet eder."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Merkez müdürü kim olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Müdür ne kadar süre görev yapar?",
+     "kural": 1
+    },
+    {
+     "soru": "Müdür süresi bitince tekrar müdür olabilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Bir öğretim üyesi kaç kez müdür olabilir?",
+     "kural": 4
+    },
+    {
+     "soru": "Müdür uzun süre gelmezse ne olur?",
+     "kural": 5
+    },
+    {
+     "soru": "Müdür kimden sorumludur?",
+     "kural": 6
+    },
+    {
+     "soru": "Müdür yardımcısı kimler olur?",
+     "kural": 7
+    },
+    {
+     "soru": "Müdür yardımcısı ne iş yapar?",
+     "kural": 8
+    },
+    {
+     "soru": "Müdür yoksa kim yerini alır?",
+     "kural": 9
+    }
+   ]
+  },
   "39797_madde_9": {
    "hash": "a67365cd1b09",
    "etiket": "Madde 9",
@@ -768,13 +876,17 @@
  },
  "baglar": [],
  "profil": {
+  "genel": false,
   "grup": "İTÜ-TUSAŞ Hava Araçları Mükemmeliyet Uygulama ve Araştırma Merkezi",
   "anahtar": [
-   "İTÜ-TUSAŞ Hava Araçları Mükemmeliyet Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "İTÜ-TUSAŞ Hava Araçları Mükemmeliyet UAM Yönetmeliği",
-   "Merkez Yönetim Kurulu",
-   "Merkez Danışma Kurulu",
-   "Merkez Müdürü"
+   "havacılık",
+   "tusaş",
+   "ar-ge",
+   "yönetim kurulu",
+   "danışma kurulu",
+   "staj",
+   "araştırma projesi",
+   "çalışma grubu"
   ]
  }
 }

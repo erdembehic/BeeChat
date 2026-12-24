@@ -648,13 +648,17 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İTÜ Uydu Haberleşme ve Uzaktan Algılama UAM",
+  "genel": false,
+  "grup": "uydu haberleşme ve uzaktan algılama uygulama ve araştırma merkezi",
   "anahtar": [
-   "İTÜ Uydu Haberleşme ve Uzaktan Algılama UAM Yönetmeliği",
-   "Uydu Haberleşme ve Uzaktan Algılama UAM Yönetmeliği",
-   "Merkez Yönetim Kurulu",
-   "Merkez Danışma Kurulu",
-   "Merkez Müdürü"
+   "uydu",
+   "uzaktan algılama",
+   "yönetim kurulu",
+   "danışma kurulu",
+   "alt çalışma birimi",
+   "araştırma",
+   "proje",
+   "demirbaş"
   ]
  }
 }

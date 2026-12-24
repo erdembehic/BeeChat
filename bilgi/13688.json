@@ -665,13 +665,14 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İTÜ Bilim-Toplum Uygulama ve Araştırma Merkezi",
+  "genel": false,
+  "grup": "bilim-toplum uygulama ve araştırma merkezi",
   "anahtar": [
-   "Bilim-Toplum Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "Merkez Danışma Kurulu",
-   "Merkez Yönetim Kurulu",
-   "Merkez Müdürü",
-   "ITÜ Bilim-Toplum Merkezi"
+   "bilim-toplum",
+   "yönetim kurulu",
+   "danışma kurulu",
+   "çalışma birimi",
+   "faaliyet alanı"
   ]
  }
 }

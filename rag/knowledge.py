@@ -8,7 +8,7 @@ from __future__ import annotations
 import json
 import os
 import re
-from collections import defaultdict
+from collections import Counter, defaultdict
 from dataclasses import dataclass, field
 from functools import lru_cache
 from pathlib import Path
@@ -99,7 +99,7 @@ def _has(words: list[str], key: tuple[str, ...]) -> bool:
     return any(all(_starts(words[i + j], key[j]) for j in range(n)) for i in range(len(words) - n + 1))
 
 
-def _programs(docs: dict[str, dict]) -> dict[str, list[tuple[str, ...]]]:
+def derive_scope(docs: dict[str, dict]) -> dict[str, list[tuple[str, ...]]]:
     """Genel lisans öğrencisine uygulanmayan her belge için, soruda geçince o belgeyi andıran kelimeler: belge adının
     ve kapsamının ayırt edici kelimeleri + öğrenci sorularında yalnızca o belgede yoğunlaşan kelimeler + önerilen
     kelimeler. Genel belgelerde de geçen kelime ayırt edici sayılmaz."""
@@ -108,11 +108,14 @@ def _programs(docs: dict[str, dict]) -> dict[str, list[tuple[str, ...]]]:
     if not general:
         return {}
     asked = {no: " ".join(q["soru"] for a in d["maddeler"].values() for q in a["sorular"]) for no, d in docs.items()}
-    usual = [_words(" ".join([*(r["alinti"] for r in a["kurallar"]), *(q["soru"] for q in a["sorular"])]))
-             for no in general for a in docs[no]["maddeler"].values()]
+    texts = {no: [_words(" ".join([*(r["alinti"] for r in a["kurallar"]), *(q["soru"] for q in a["sorular"])]))
+                  for a in d["maddeler"].values()] for no, d in profiled.items()}
+    usual = [t for no in general for t in texts[no]]
 
-    def seen(key: tuple[str, ...]) -> int:
-        return sum(_has(t, key) for t in usual)
+    def typical(no: str, key: tuple[str, ...], least: float) -> bool:
+        """Kelime bu belgenin maddelerinde, genel belgelerdekinden en az `least` kat sık mı geçiyor?"""
+        common = sum(_has(t, key) for t in usual) / len(usual)
+        return common == 0 or sum(_has(t, key) for t in texts[no]) / max(1, len(texts[no])) >= least * common
 
     plain = set(stems(" ".join(docs[no]["baslik"] for no in general))) | set(stems(" ".join(GENERIC)))
     out = {}
@@ -122,10 +125,12 @@ def _programs(docs: dict[str, dict]) -> dict[str, list[tuple[str, ...]]]:
         keys = set()
         for text in (d["baslik"], d["profil"]["grup"]):
             w = ["lisansüst" if x.startswith("lisansüst") else x[:5] for x in _words(text) if len(x) > 1]
-            keys |= {(x,) for x in w if x not in plain and len(x) > 3 and seen((x,)) <= 5}
-            keys |= {(a, b) for a, b in zip(w, w[1:]) if len(a) > 1 and not {a, b} & plain and seen((a, b)) <= 1}
-        keys |= {(w,) for w in distinctive(asked[no], {k: v for k, v in asked.items() if k != no}) if seen((w,)) <= 1}
-        keys |= {k for x in d["profil"]["anahtar"] if (k := tuple(stems(" ".join(_words(x))))) and not seen(k)}
+            keys |= {(x,) for x in w if x not in plain and len(x) > 3 and typical(no, (x,), 2)}
+        keys |= {(w,) for w in distinctive(asked[no], {k: v for k, v in asked.items() if k != no}) if typical(no, (w,), 4)}
+        keys |= {k for x in d["profil"]["anahtar"] if (k := tuple(w[:6] for w in _words(x))) and typical(no, k, 4)}
+        # Birden çok öbeğin ortak kelimesi tek başına da ayırt edicidir: "tez danışmanı", "tez jürisi" → "tez"
+        heads = Counter(w for k in keys if len(k) > 1 for w in set(k))
+        keys |= {(w,) for w, n in heads.items() if n > 1 and w not in plain and typical(no, (w,), 4)}
         out[no] = sorted(k for k in keys if not any((x,) in keys for x in k if len(k) > 1))
     return out
 
@@ -154,7 +159,9 @@ def load(path: Path = DIR) -> Knowledge:
     arts: dict[str, dict[str, int]] = defaultdict(lambda: defaultdict(int))
     by_no = {f.stem: json.loads(f.read_text(encoding="utf-8")) for f in sorted(path.glob("[0-9]*.json"))}
     docs = list(by_no.values())
-    k.programs = _programs(by_no)
+    scope = path / "kapsam.json"  # üretimde hesaplanır (derive_scope)
+    if scope.exists():
+        k.programs = {no: [tuple(x.split()) for x in v] for no, v in json.loads(scope.read_text(encoding="utf-8")).items()}
     k.glossary = _glossary(path / "sozluk.json", by_no)
     for d in docs:
         for pid, a in d["maddeler"].items():

@@ -1030,13 +1030,16 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "Yapay Zeka ve Veri Bilimi Uygulama ve Araştırma Merkezi",
+  "genel": false,
+  "grup": "yapay zeka ve veri bilimi uygulama ve araştırma merkezi",
   "anahtar": [
-   "Yapay Zeka ve Veri Bilimi Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "ITÜ Yapay Zeka ve Veri Bilimi Merkezi Yönetmeliği",
-   "Merkez Yönetim Kurulu",
-   "Merkez Danışma Kurulu",
-   "Merkez Müdürü"
+   "yapay zeka",
+   "veri bilimi",
+   "yönetim kurulu",
+   "danışma kurulu",
+   "araştırma",
+   "işbirliği",
+   "proje"
   ]
  }
 }

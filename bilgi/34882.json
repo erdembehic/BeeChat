@@ -889,13 +889,19 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "Siber Güvenlik, Kuantum Hesaplama ve Veri Bilimi Uygulama ve Araştırma Merkezi",
+  "genel": false,
+  "grup": "siber güvenlik, kuantum hesaplama ve veri bilimi araştırma merkezi",
   "anahtar": [
-   "Siber Güvenlik Kuantum Hesaplama ve Veri Bilimi Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "ITÜ Siber Güvenlik Kuantum Hesaplama ve Veri Bilimi Merkezi Yönetmeliği",
-   "Merkez Yönetim Kurulu",
-   "Merkez Danışma Kurulu",
-   "Merkez Müdürü"
+   "siber güvenlik",
+   "kuantum hesaplama",
+   "veri bilimi",
+   "araştırma merkezi",
+   "yönetim kurulu",
+   "danışma kurulu",
+   "personel",
+   "ekipman",
+   "proje",
+   "donanım"
   ]
  }
 }

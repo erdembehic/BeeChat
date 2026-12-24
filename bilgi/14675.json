@@ -793,13 +793,18 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İTÜ Konut Araştırma Uygulama ve Araştırma Merkezi",
+  "genel": false,
+  "grup": "konut araştırma uygulama ve araştırma merkezi",
   "anahtar": [
-   "İTÜ Konut Araştırma Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "Konut Araştırma Merkezi Yönetmeliği",
-   "Merkez Yönetim Kurulu",
-   "Merkez Danışma Kurulu",
-   "Merkez Müdürü"
+   "konut",
+   "araştırma merkezi",
+   "yönetim kurulu",
+   "danışma kurulu",
+   "çalışma birimi",
+   "laboratuvar",
+   "atölye",
+   "senato",
+   "rektör"
   ]
  }
 }

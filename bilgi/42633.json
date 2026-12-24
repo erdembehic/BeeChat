@@ -749,11 +749,18 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İTÜ Çift Diplomaya Yönelik Uluslararası Ortak Lisans Programı İngilizce Hazırlık Programı",
+  "genel": false,
+  "grup": "çift diplomaya yönelik uluslararası ortak lisans programı (UOLP) İngilizce hazırlık programı",
   "anahtar": [
-   "ITÜ çift diplomaya yönelik uluslararası ortak lisans programı İngilizce hazırlık programı",
-   "ITÜ UOLP İngilizce hazırlık programı",
-   "Yabancı Diller Yüksekokulu İngilizce hazırlık programı yönetmeliği"
+   "uolp",
+   "çift diploma",
+   "ortak lisans",
+   "yabancı diller yüksekokulu",
+   "düzey belirleme sınavı",
+   "yeterlik",
+   "devam zorunluluğu",
+   "kayıt yenileme",
+   "disiplin"
   ]
  }
 }

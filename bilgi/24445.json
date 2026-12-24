@@ -1412,12 +1412,22 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İstanbul Teknik Üniversitesi çift diplomaya yönelik uluslararası ortak lisans programı öğrencileri",
+  "genel": false,
+  "grup": "uluslararası ortak lisans programları",
   "anahtar": [
-   "ITU çift diplomaya yönelik uluslararası ortak lisans programları",
-   "ITU uluslararası ortak lisans programı eğitim ve öğretim yönetmeliği",
-   "ITU çift diploma lisans programı",
-   "ITU uluslararası ortak lisans programı yönetmeliği"
+   "çift diploma",
+   "ortak lisans",
+   "yurt dışı",
+   "protokol",
+   "öğretim dili",
+   "vize",
+   "akademik başarısızlık",
+   "not ortalaması",
+   "gözetim",
+   "diploma",
+   "yatay geçiş",
+   "yan dal",
+   "disiplin"
   ]
  }
 }

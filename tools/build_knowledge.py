@@ -26,6 +26,7 @@ from rag import llm, nvidia  # noqa: E402
 from rag.chunker import load_all_chunks, short_title  # noqa: E402
 from rag.config import DEFAULT_LLM_MODEL, cfg  # noqa: E402
 from rag.embedder import embed_documents  # noqa: E402
+from rag.knowledge import derive_scope  # noqa: E402
 from rag.links import Evidence, internal_refs  # noqa: E402
 from rag.retriever import CORE_LAW, _join  # noqa: E402
 
@@ -194,6 +195,9 @@ def main() -> int:
             for d in todo:
                 if d != CORE_LAW and "genel" not in data[d].get("profil", {}):
                     ex.submit(guarded, f"{d} profil", lambda d=d: profile(d))
+        docs_all = {f.stem: json.loads(f.read_text(encoding="utf-8")) for f in OUT.glob("[0-9]*.json")}
+        scope = {no: [" ".join(k) for k in v] for no, v in sorted(derive_scope(docs_all).items())}
+        (OUT / "kapsam.json").write_text(json.dumps(scope, ensure_ascii=False, indent=1), encoding="utf-8")
     if args.asama == "profil":
         print(f"BİTTİ hata {len(failed)}: {failed[:20]}")
         return 1 if failed else 0
@@ -226,7 +230,7 @@ def main() -> int:
         return f"{short_title(data[d]['baslik'])[:60]} {label}"
 
     rules = [(f"{p}#{i}", r, name(d, a["etiket"]), d, p, bool(a["sorular"]))
-             for d in data for p, a in data[d]["maddeler"].items() for i, r in enumerate(a["kurallar"], 1)]
+             for d in data if for_students(d) for p, a in data[d]["maddeler"].items() if a["sorular"] for i, r in enumerate(a["kurallar"], 1)]
     vecs = np.asarray(embed_documents([f"{r['kosul']} {r['sonuc']} {r['istisna']}"[:500] for _, r, *_ in rules]), dtype=np.float32)
     doc_of, art_of = np.array([x[3] for x in rules]), np.array([x[4] for x in rules])
     useful = np.array([x[5] for x in rules])

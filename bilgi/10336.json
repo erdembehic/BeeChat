@@ -543,13 +543,16 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İTÜ Denizcilik Fakültesi Lisans Öğrencileri",
+  "genel": false,
+  "grup": "İTÜ Denizcilik Fakültesi lisans öğrencileri",
   "anahtar": [
-   "Denizcilik Fakültesi Lisans İngilizce Geliştirme Eğitim ve Öğretim Yönetmeliği",
-   "İngilizce yeterlik sınavı",
-   "İngilizce geliştirme öğretimi",
-   "İngilizce dil yeterliliği",
-   "Temel Bilimler Bölümü"
+   "denizcilik",
+   "yeterlik sınavı",
+   "öğretim dönemleri",
+   "devam durumu",
+   "başarı durumu",
+   "öğrenci hakları",
+   "yürürlük"
   ]
  }
 }

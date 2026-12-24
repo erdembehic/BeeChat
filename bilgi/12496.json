@@ -499,13 +499,15 @@
  },
  "baglar": [],
  "profil": {
+  "genel": false,
   "grup": "İTÜ Afet Yönetim Araştırma ve Uygulama Merkezi",
   "anahtar": [
-   "İTÜ Afet Yönetim Araştırma ve Uygulama Merkezi Yönetmeliği",
-   "ITU AFYAM Yönetmeliği",
-   "Merkez Yönetim Kurulu",
-   "Merkez Danışma Kurulu",
-   "Merkez Müdürü"
+   "afet yönetim",
+   "yönetim kurulu",
+   "danışma kurulu",
+   "faaliyet alanları",
+   "organ",
+   "görev"
   ]
  }
 }

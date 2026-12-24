@@ -961,12 +961,20 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İTÜ Demiryolu Ulaşımı Emniyeti ve Güvenliği Uygulama ve Araştırma Merkezi",
+  "genel": false,
+  "grup": "demiryolu ulaşımı emniyeti ve güvenliği uygulama ve araştırma merkezi",
   "anahtar": [
-   "Demiryolu Ulaşımı Emniyeti ve Güvenliği Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "Merkez Yönetim Kurulu",
-   "Merkez Danışma Kurulu",
-   "Merkez Müdürü"
+   "demiryolu",
+   "ulaşım",
+   "emniyet",
+   "güvenlik",
+   "uygulama",
+   "araştırma",
+   "merkezi",
+   "yönetim kurulu",
+   "danışma kurulu",
+   "proje",
+   "senaryo"
   ]
  }
 }

@@ -641,13 +641,15 @@
  },
  "baglar": [],
  "profil": {
+  "genel": false,
   "grup": "İTÜ Mardin Uygulama ve Araştırma Merkezi",
   "anahtar": [
-   "İTÜ Mardin Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "Mardin UAM Yönetmeliği",
-   "Merkez Danışma Kurulu",
-   "Merkez Yönetim Kurulu",
-   "Merkez Müdürü"
+   "mardin",
+   "yönetim kurulu",
+   "danışma kurulu",
+   "faaliyet raporu",
+   "kadro",
+   "personel"
   ]
  }
 }

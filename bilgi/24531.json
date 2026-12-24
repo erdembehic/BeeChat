@@ -668,13 +668,19 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İstanbul Teknik Üniversitesi İstanbul Regülasyon Uygulama ve Araştırma Merkezi",
+  "genel": false,
+  "grup": "İstanbul Regülasyon Uygulama ve Araştırma Merkezi",
   "anahtar": [
-   "İstanbul Regülasyon Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "İTÜ Regülasyon Merkezi Yönetmeliği",
-   "Merkez Danışma Kurulu",
-   "Merkez Yönetim Kurulu",
-   "Merkez Müdürü"
+   "regülasyon",
+   "araştırma merkezi",
+   "merkez müdürü",
+   "yönetim kurulu",
+   "danışma kurulu",
+   "rektor",
+   "senato",
+   "rapor",
+   "personel seçimi",
+   "üyelik süresi"
   ]
  }
 }

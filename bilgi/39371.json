@@ -741,12 +741,15 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İTÜ Mekatronik Uygulama ve Araştırma Merkezi",
+  "genel": false,
+  "grup": "Mekatronik Uygulama ve Araştırma Merkezi",
   "anahtar": [
-   "İTÜ Mekatronik Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "Mekatronik Merkezi Yönetim Kurulu",
-   "Mekatronik Merkezi Danışma Kurulu",
-   "Mekatronik Merkezi Müdürü"
+   "mekatronik",
+   "yönetim kurulu",
+   "danışma kurulu",
+   "araştırma",
+   "proje",
+   "rapor"
   ]
  }
 }

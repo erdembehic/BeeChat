@@ -1029,13 +1029,16 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İstanbul Teknik Üniversitesi Tarım ve Çevre Bilişimi Uygulama ve Araştırma Merkezi",
+  "genel": false,
+  "grup": "tarbil",
   "anahtar": [
-   "Tarım ve Çevre Bilişimi Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "TARBİL Yönetmeliği",
-   "Merkez Yönetim Kurulu",
-   "Merkez Danışma Kurulu",
-   "Merkez Müdürü"
+   "tarbil",
+   "yönetim kurulu",
+   "danışma kurulu",
+   "uygulama birimi",
+   "saha çalışması",
+   "araştırma verisi",
+   "işbirliği"
   ]
  }
 }

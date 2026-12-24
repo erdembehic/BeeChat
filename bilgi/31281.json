@@ -927,15 +927,19 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İTÜ Türk Boğazları Denizcilik Uygulama ve Araştırma Merkezi",
+  "genel": false,
+  "grup": "İTÜBOA",
   "anahtar": [
-   "İTÜBOA",
-   "Türk Boğazları Denizcilik Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "İTÜ Türk Boğazları Denizcilik Merkezi",
-   "Merkez Yönetim Kurulu",
-   "Merkez Danışma Kurulu",
-   "İTÜBOA Müdürü",
-   "İTÜBOA Müdür Yardımcısı"
+   "itüboa",
+   "yönetim kurulu",
+   "danışma kurulu",
+   "çalışma grubu",
+   "rapor",
+   "araştırma",
+   "sertifika",
+   "bütçe",
+   "proje",
+   "birim"
   ]
  }
 }

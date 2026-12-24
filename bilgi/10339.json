@@ -599,13 +599,17 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İstanbul Teknik Üniversitesi Sürekli Eğitim Merkezi (SEM)",
+  "genel": false,
+  "grup": "sürekli eğitim merkezi",
   "anahtar": [
-   "İstanbul Teknik Üniversitesi Sürekli Eğitim Merkezi",
-   "ITÜ SEM Yönetmelik",
-   "SEM Kurulu",
-   "SEM Başkanı",
-   "SEM Koordinasyon Grupları"
+   "sem",
+   "sürekli eğitim",
+   "kurs",
+   "seminer",
+   "konferans",
+   "koordinasyon grubu",
+   "kurulu",
+   "başkan"
   ]
  }
 }

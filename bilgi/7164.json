@@ -263,14 +263,19 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İstanbul Teknik Üniversitesi mezunları",
+  "genel": true,
+  "grup": "tüm ünite ve tüm düzey",
   "anahtar": [
-   "diploma duplikatası",
-   "diploma ikinci nüsha",
+   "diploma",
+   "mezuniyet belgesi",
+   "ön lisans",
+   "yüksek lisans",
+   "doktora",
+   "sanatta yeterlilik",
+   "duplikata",
    "kayıp diploma",
-   "kayıp sertifika",
-   "diploma düzenleme",
-   "ITÜ diploma yönetmelik"
+   "yemin metni",
+   "mirasçı"
   ]
  }
 }

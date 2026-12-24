@@ -733,11 +733,18 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "Bilişim Enstitüsü",
+  "genel": false,
+  "grup": "Bilişim Enstitüsü lisansüstü",
   "anahtar": [
-   "İstanbul Teknik Üniversitesi Bilişim Enstitüsü Yönetmelik",
-   "Bilişim Enstitüsü Yönetmelik",
-   "ITU Bilişim Enstitüsü"
+   "bilişim",
+   "enstitüsü",
+   "yüksek lisans",
+   "doktora",
+   "enstitü müdürü",
+   "enstitü kurulu",
+   "yönetim kurulu",
+   "mali hususlar",
+   "yürürlük"
   ]
  }
 }

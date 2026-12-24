@@ -5090,13 +5090,18 @@
  ],
  "bag_hash": "",
  "profil": {
-  "grup": "İstanbul Teknik Üniversitesi lisans öğrencileri (Denizcilik Fakültesi ve Türk Musikisi Devlet Konservatuvarı hariç)",
+  "genel": true,
+  "grup": "lisans öğrencileri (Denizcilik ve Konservatuvar hariç)",
   "anahtar": [
-   "İTÜ Lisans Eğitim ve Öğretim Yönetmeliği",
-   "İTÜ Lisans Yönetmeliği",
-   "Lisans Eğitim ve Öğretim Yönetmeliği",
-   "İTÜ Lisans Yönetmelik",
-   "Lisans Yönetmelik"
+   "kayıt",
+   "danışman",
+   "diploma",
+   "ön koşul",
+   "yarıyıl",
+   "kredi",
+   "mezuniyet",
+   "yaz öğretimi",
+   "çift anadal"
   ]
  }
 }

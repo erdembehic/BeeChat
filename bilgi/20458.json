@@ -864,11 +864,15 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İstanbul Teknik Üniversitesi Kutup Araştırmaları Uygulama ve Araştırma Merkezi",
+  "genel": false,
+  "grup": "İTÜ Kutup Araştırmaları Uygulama ve Araştırma Merkezi",
   "anahtar": [
-   "İTÜ Kutup Araştırmaları Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "Kutup Araştırmaları Merkezi Yönetmeliği",
-   "ITÜ Kutup Merkezi Yönetmeliği"
+   "kutup",
+   "yönetim kurulu",
+   "danışma kurulu",
+   "alt çalışma birimi",
+   "ekipman",
+   "araştırma"
   ]
  }
 }

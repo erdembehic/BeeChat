@@ -664,12 +664,19 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "Aydınlatma Türk Milli Komitesi üyeleri",
+  "genel": false,
+  "grup": "Aydınlatma Türk Milli Komitesi",
   "anahtar": [
-   "Aydınlatma Türk Milli Komitesi Yönetmeliği",
-   "ITÜ Aydınlatma Türk Milli Komitesi",
-   "Milli Komite üyelik şartları",
-   "Aydınlatma bilim ve uygulamaları"
+   "aydınlatma",
+   "milli komite",
+   "uluslararası",
+   "akademik",
+   "teknoloji",
+   "üye",
+   "genel kurul",
+   "yönetim kurulu",
+   "bütçe",
+   "fesih"
   ]
  }
 }

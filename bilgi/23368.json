@@ -3596,12 +3596,24 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İTÜ lisansüstü öğrencileri",
+  "genel": false,
+  "grup": "enstitülerde lisansüstü programlar",
   "anahtar": [
-   "İTÜ Lisansüstü Eğitim ve Öğretim Yönetmeliği",
-   "İTÜ lisansüstü yönetmelik",
-   "İTÜ yüksek lisans ve doktora yönetmelik",
-   "İTÜ lisansüstü sınav ve eğitim yönetmelik"
+   "yüksek lisans",
+   "doktora",
+   "sanatta yeterlik",
+   "tezli",
+   "tezsiz",
+   "tez danışmanı",
+   "tez jürisi",
+   "yeterlik sınavı",
+   "özel öğrenci",
+   "yabancı uyruklu",
+   "yönlendirme",
+   "kredi",
+   "izin",
+   "ders sınavları",
+   "öğretim dili"
   ]
  }
 }

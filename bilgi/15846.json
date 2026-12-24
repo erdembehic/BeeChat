@@ -2488,12 +2488,22 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İstanbul Teknik Üniversitesi Meslek Yüksekokulu Önlisans Öğrencileri",
+  "genel": false,
+  "grup": "önlisans meslek yüksekokulu",
   "anahtar": [
-   "İTÜ Önlisans Eğitim ve Öğretim Yönetmeliği",
-   "İTÜ Meslek Yüksekokulu Önlisans Yönetmeliği",
-   "Meslek Yüksekokulu Önlisans Eğitim Öğretim Yönetmeliği",
-   "İTÜ MYO Önlisans Yönetmeliği"
+   "meslek yüksekokulu",
+   "önlisans",
+   "yarıyıl",
+   "kayıt yenileme",
+   "danışman",
+   "diploma",
+   "yatay geçiş",
+   "yaz öğretimi",
+   "vize",
+   "final",
+   "mazeret",
+   "itiraz",
+   "disiplin"
   ]
  }
 }

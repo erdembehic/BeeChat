@@ -936,11 +936,17 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İTÜ İleri Araç Teknolojileri Uygulama ve Araştırma Merkezi",
+  "genel": false,
+  "grup": "İleri Araç Teknolojileri Uygulama ve Araştırma Merkezi",
   "anahtar": [
-   "İTÜ İleri Araç Teknolojileri Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "İleri Araç Teknolojileri UAM Yönetmeliği",
-   "İTÜ İleri Araç Teknolojileri Merkezi Yönetmeliği"
+   "ileri araç teknolojileri",
+   "araştırma merkezi",
+   "uygulama merkezi",
+   "yönetim kurulu",
+   "danışma kurulu",
+   "faaliyet alanı",
+   "çalışma şekli",
+   "yönetim organı"
   ]
  }
 }

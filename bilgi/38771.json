@@ -774,13 +774,18 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İTÜ Denizcilik Eğitimi Uygulama ve Araştırma Merkezi",
+  "genel": false,
+  "grup": "denizcilik eğitimi uygulama ve araştırma merkezi",
   "anahtar": [
-   "Denizcilik Eğitimi Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "Denizcilik Eğitimi Uygulama ve Araştırma Merkezi Yönetmelik",
-   "Denizcilik Eğitimi Uygulama ve Araştırma Merkezi Yönetmelik",
-   "Denizcilik Eğitimi Uygulama ve Araştırma Merkezi Yönetmelik",
-   "Denizcilik Eğitimi Uygulama ve Araştırma Merkezi Yönetmelik"
+   "denizcilik",
+   "gemi adamları",
+   "sertifika",
+   "yönetim kurulu",
+   "danışma kurulu",
+   "ekipman",
+   "demirbaş",
+   "işbirliği",
+   "rapor"
   ]
  }
 }

@@ -724,13 +724,20 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İTÜ Kritik ve Fonksiyonel Malzeme Teknolojileri Uygulama ve Araştırma Merkezi",
+  "genel": false,
+  "grup": "kritik ve fonksiyonel malzeme teknolojileri uygulama ve araştırma merkezi",
   "anahtar": [
-   "Kritik ve Fonksiyonel Malzeme Teknolojileri UAM",
-   "İTÜ Kritik ve Fonksiyonel Malzeme Teknolojileri UAM Yönetmeliği",
-   "Merkez Yönetim Kurulu",
-   "Merkez Danışma Kurulu",
-   "Merkez Müdürü"
+   "kritik malzeme",
+   "fonksiyonel malzeme",
+   "araştırma merkezi",
+   "uygulama merkezi",
+   "yönetim kurulu",
+   "danışma kurulu",
+   "alt çalışma birimi",
+   "laboratuvar",
+   "atölye",
+   "birim yürütücüsü",
+   "faaliyet raporu"
   ]
  }
 }

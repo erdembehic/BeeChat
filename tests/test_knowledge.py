@@ -143,6 +143,8 @@ def test_glossary_and_scope_come_from_the_documents(tmp_path):
     (tmp_path / "sozluk.json").write_text(json.dumps([
         {"ogrenci": "final", "terim": "yarıyıl sonu sınavı", "oy": 3}, {"ogrenci": "harç", "terim": "katkı payı", "oy": 2},
         {"ogrenci": "gider", "terim": "tekrar al", "oy": 1}]), encoding="utf-8")
+    scope = {no: [" ".join(x) for x in v] for no, v in knowledge.derive_scope(files).items()}
+    (tmp_path / "kapsam.json").write_text(json.dumps(scope), encoding="utf-8")
     k = knowledge.load(tmp_path)
     assert k.expand("Finale girmedim, harcımı ödedim") == "Finale girmedim, harcımı ödedim (yarıyıl sonu sınavı, katkı payı)"
     assert k.expand("okula gider") == "okula gider"  # tek oylu öneri kullanılmaz

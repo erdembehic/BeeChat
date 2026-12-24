@@ -656,13 +656,18 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "Ulusal Yüksek Başarımlı Hesaplama Uygulama ve Araştırma Merkezi",
+  "genel": false,
+  "grup": "Ulusal Yüksek Başarımlı Hesaplama Uygulama ve Araştırma Merkezi (UYBHM)",
   "anahtar": [
-   "Ulusal Yüksek Başarımlı Hesaplama Uygulama ve Araştırma Merkezi",
-   "UYBHM",
-   "Merkez Yönetim Kurulu",
-   "Merkez Danışma Kurulu",
-   "Merkez Müdürü"
+   "uybhm",
+   "merkez müdürü",
+   "yönetim kurulu",
+   "danışma kurulu",
+   "çalışma birimi",
+   "araştırma",
+   "laboratuvar",
+   "atölye",
+   "kadro"
   ]
  }
 }

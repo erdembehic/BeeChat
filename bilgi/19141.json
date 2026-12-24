@@ -761,14 +761,19 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İTÜ Girişimcilik, İnovasyon ve Yönetim Uygulama ve Araştırma Merkezi",
+  "genel": false,
+  "grup": "girişimcilik, inovasyon ve yönetim uygulama ve araştırma merkezi",
   "anahtar": [
-   "İTÜ Girişimcilik İnovasyon ve Yönetim Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "ARI-GİNOVA Yönetmeliği",
-   "Merkez Kurulu",
-   "Danışma Kurulu",
-   "Yönetim Kurulu",
-   "Merkez Müdürü"
+   "ginoova",
+   "merkez kurulu",
+   "yönetim kurulu",
+   "danışma kurulu",
+   "araştırma birimi",
+   "eğitim birimi",
+   "proje",
+   "inovasyon",
+   "girişimcilik",
+   "seminer"
   ]
  }
 }

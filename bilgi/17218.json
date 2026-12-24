@@ -436,11 +436,18 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İTÜ Denizcilik Fakültesi Lisans Öğrencileri",
+  "genel": false,
+  "grup": "denizcilik fakültesi lisans",
   "anahtar": [
-   "Denizcilik Fakültesi Lisans Eğitim ve Öğretim Yönetmeliği",
-   "ITÜ Denizcilik Fakültesi Lisans Yönetmeliği",
-   "Denizcilik Fakültesi Lisans Programı Yönetmeliği"
+   "denizcilik",
+   "fakültesi",
+   "yatay geçiş",
+   "dikey geçiş",
+   "uygulamalı eğitim",
+   "disiplin",
+   "staj",
+   "uniforma",
+   "2547"
   ]
  }
 }

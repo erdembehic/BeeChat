@@ -765,13 +765,15 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İTÜ Ulusal Coğrafi Bilgi Teknolojileri İnovasyon Uygulama ve Araştırma Merkezi",
+  "genel": false,
+  "grup": "ulusal coğrafi bilgi teknolojileri inovasyon uygulama ve araştırma merkezi",
   "anahtar": [
-   "Ulusal Coğrafi Bilgi Teknolojileri İnovasyon Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "ITÜ Coğrafi Bilgi Teknolojileri Merkezi Yönetmeliği",
-   "Merkez Yönetim Kurulu",
-   "Merkez Danışma Kurulu",
-   "Merkez Müdürü"
+   "merkez müdürü",
+   "merkez yönetim kurulu",
+   "merkez danışma kurulu",
+   "alt çalışma birimi",
+   "ekipman",
+   "demirbaş"
   ]
  }
 }

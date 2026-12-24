@@ -805,15 +805,14 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İTÜ Doğu Akdeniz Oşinografi ve Limnoloji Uygulama ve Araştırma Merkezi",
+  "genel": false,
+  "grup": "EMCOL",
   "anahtar": [
-   "EMCOL",
-   "Doğu Akdeniz Oşinografi ve Limnoloji Uygulama ve Araştırma Merkezi",
-   "Merkez Yönetim Kurulu",
-   "Merkez Danışma Kurulu",
-   "Merkez Müdürü",
-   "Merkez Müdür Yardımcısı",
-   "ITÜ EMCOL Yönetmeliği"
+   "emcol",
+   "yönetim kurulu",
+   "danışma kurulu",
+   "birim",
+   "demirbaş"
   ]
  }
 }

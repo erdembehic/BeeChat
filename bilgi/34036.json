@@ -873,11 +873,17 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İstanbul Teknik Üniversitesi Havacılık Enstitüsü",
+  "genel": false,
+  "grup": "havacılık enstitüsü lisansüstü",
   "anahtar": [
-   "İstanbul Teknik Üniversitesi Havacılık Enstitüsü Yönetmeliği",
-   "Havacılık Enstitüsü Yönetmeliği",
-   "ITÜ Havacılık Enstitüsü Yönetmeliği"
+   "havacılık",
+   "lisansüstü",
+   "doktora",
+   "yüksek lisans",
+   "araştırma",
+   "laboratuvar",
+   "danışmanlık",
+   "proje"
   ]
  }
 }

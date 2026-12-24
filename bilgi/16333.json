@@ -902,11 +902,16 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İTÜ Elektronik Tasarım ve Metroloji UAM",
+  "genel": false,
+  "grup": "elektronik tasarım ve metroloji uygulama ve araştırma merkezi",
   "anahtar": [
-   "Elektronik Tasarım ve Metroloji UAM Yönetmeliği",
-   "İTÜ Elektronik Tasarım ve Metroloji Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "Elektronik Tasarım ve Metroloji Merkezi Yönetmeliği"
+   "elektronik tasarım",
+   "metroloji",
+   "yönetim kurulu",
+   "danışma kurulu",
+   "proje grubu",
+   "ekipman",
+   "demirbaş"
   ]
  }
 }

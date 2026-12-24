@@ -202,7 +202,7 @@ def parse_profile(raw: str) -> dict:
     return {"genel": bool(d.get("genel")), "grup": str(d.get("grup", "")), "anahtar": keys}
 
 
-def distinctive(own: str, others: dict[str, str], min_count: int = 5, share: float = 0.7) -> list[str]:
+def distinctive(own: str, others: dict[str, str], min_count: int = 5, share: float = 0.6) -> list[str]:
     """Öğrenci sorularında bu belgede yoğunlaşan kelime kökleri: başka belgelerin sorularında neredeyse geçmeyenler."""
     mine = Counter(w for w in re.findall(r"[a-zçğıöşü]{3,}", norm(own)))
     rest = [norm(t) for t in others.values()]

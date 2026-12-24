@@ -979,15 +979,17 @@
  },
  "baglar": [],
  "profil": {
+  "genel": false,
   "grup": "DETAM",
   "anahtar": [
-   "DETAM Yönetmeliği",
-   "Denizcilik Teçhizatı Test Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "ITÜ DETAM Yönetmeliği",
-   "DETAM Müdürü",
-   "DETAM Yönetim Kurulu",
-   "DETAM Akademik Danışma Kurulu",
-   "DETAM Sektörel Danışma Kurulu"
+   "detam",
+   "yönetim kurulu",
+   "danışma kurulu",
+   "birim",
+   "çalışma grubu",
+   "ekipman",
+   "araştırma",
+   "test"
   ]
  }
 }

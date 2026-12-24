@@ -1629,11 +1629,16 @@
  ],
  "bag_hash": "",
  "profil": {
-  "grup": "İstanbul Teknik Üniversitesi yaz öğretimi",
+  "genel": true,
+  "grup": "tüm lisans ve önlisans öğrencileri",
   "anahtar": [
-   "İTÜ Yaz Öğretimi Yönetmeliği",
-   "yaz öğretimi usul ve esasları",
-   "İstanbul Teknik Üniversitesi yaz dönemi"
+   "yaz",
+   "yüksekokul",
+   "meslek yüksekokulu",
+   "konservatuar",
+   "kayıt",
+   "değerlendirme",
+   "ücret"
   ]
  }
 }

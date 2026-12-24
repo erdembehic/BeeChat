@@ -1012,13 +1012,19 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İstanbul Teknik Üniversitesi Tıbbi Cihazlar Uygulama ve Araştırma Merkezi",
+  "genel": false,
+  "grup": "tibbi cihazlar uygulama ve araştırma merkezi",
   "anahtar": [
-   "İTÜ Tıbbi Cihazlar Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "Tıbbi Cihazlar Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "Merkez Yönetim Kurulu",
-   "Merkez Danışma Kurulu",
-   "Merkez Müdürü"
+   "tibbi cihazlar",
+   "yönetim kurulu",
+   "danışma kurulu",
+   "uygulama birimleri",
+   "bütçe",
+   "proje",
+   "akademik personel",
+   "idari personel",
+   "iş birliği",
+   "yayın"
   ]
  }
 }

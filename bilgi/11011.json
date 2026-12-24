@@ -483,13 +483,14 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İTÜ Malzemelerin Dinamik Davranışı UAM",
+  "genel": false,
+  "grup": "malzemelerin dinamik davranışı uygulama ve araştırma merkezi",
   "anahtar": [
-   "İTÜ Malzemelerin Dinamik Davranışı UAM Yönetmeliği",
-   "Emin Turan Onat Malzemelerin Dinamik Davranışı UAM",
-   "Merkez Yönetim Kurulu",
-   "Merkez Müdürü",
-   "Merkez Danışma Kurulu"
+   "malzemenin dinamik davranışı",
+   "araştırma merkezi",
+   "merkez müdürü",
+   "merkez yönetim kurulu",
+   "merkez danışma kurulu"
   ]
  }
 }

@@ -812,11 +812,16 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İTÜ Türk Musikisi Devlet Konservatuarı Lisans Öğrencileri",
+  "genel": false,
+  "grup": "İTÜ Türk Musikisi Devlet Konservatuarı lisans programları",
   "anahtar": [
-   "Türk Musikisi Devlet Konservatuarı Lisans Eğitim ve Öğretim Yönetmeliği",
-   "ITÜ Türk Musikisi Konservatuarı Lisans Yönetmeliği",
-   "Konservatuar Lisans Eğitim Öğretim Yönetmeliği"
+   "konservatuar",
+   "türk müziği",
+   "jüri",
+   "çalgi",
+   "diploma",
+   "ön şart",
+   "itiraz"
   ]
  }
 }

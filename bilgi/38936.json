@@ -376,11 +376,14 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İTÜ Döner Sermaye İşletmesi",
+  "genel": false,
+  "grup": "döner sermaye işletmesi",
   "anahtar": [
-   "İTÜ Döner Sermaye İşletmesi Yönetmeliği",
-   "İTÜ Döner Sermaye İşletmesi",
-   "Döner Sermaye İşletmesi Yönetmeliği"
+   "döner sermaye",
+   "yürütme kurulu",
+   "harcama yetkilisi",
+   "sermaye limiti",
+   "yönetim organları"
   ]
  }
 }

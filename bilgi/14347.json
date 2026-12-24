@@ -763,13 +763,17 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İTÜ Deprem Mühendisliği ve Afet Yönetimi Enstitüsü",
+  "genel": false,
+  "grup": "deprem mühendisliği ve afet yönetimi enstitüsü",
   "anahtar": [
-   "İTÜ Deprem Mühendisliği ve Afet Yönetimi Enstitüsü Yönetmeliği",
-   "Deprem Mühendisliği ve Afet Yönetimi Enstitüsü Yönetmeliği",
-   "Enstitü Kurulu",
-   "Enstitü Müdürü",
-   "Enstitü Yönetim Kurulu"
+   "yüksek lisans",
+   "doktora",
+   "enstitü kurulu",
+   "yönetim kurulu",
+   "araştırma",
+   "danışmanlık",
+   "bütçe",
+   "yayın"
   ]
  }
 }

@@ -736,14 +736,16 @@
  },
  "baglar": [],
  "profil": {
-  "grup": "İTÜ Havacılık ve Uzay Teknolojileri Uygulama ve Araştırma Merkezi",
+  "genel": false,
+  "grup": "havacılık ve uzay teknolojileri uygulama ve araştırma merkezi",
   "anahtar": [
-   "İTÜ Havacılık ve Uzay Teknolojileri Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "Havacılık ve Uzay Teknolojileri Uygulama ve Araştırma Merkezi Yönetmeliği",
-   "Merkez Yönetim Kurulu",
-   "Merkez Danışma Kurulu",
-   "Merkez Müdürü",
-   "Uçak ve Uzay Bilimleri Fakültesi Dekanı"
+   "havacılık",
+   "uzay",
+   "yönetim kurulu",
+   "danışma kurulu",
+   "alt çalışma birimi",
+   "ekipman",
+   "demirbaş"
   ]
  }
 }
