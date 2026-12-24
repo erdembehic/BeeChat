@@ -35,6 +35,18 @@ def _numbers(chunks: list[RetrievedChunk]) -> dict[str, int]:
     return {source_label(rc): i for i, rc in enumerate(unique_sources(chunks), 1)}
 
 
+# Durum analizi: önce öğrencinin girdiği durum, sonra karar; sonucun ilk cümlesi kararla çelişmesin
+ANALYSIS_NOTES = """Önce <notlar> ve </notlar> arasında, en fazla 90 kelimeyle kendine not al (öğrenci görmez): öğrencinin verdiği her \
+sayıyı ve sınıfı, kaynaklarda bunlara bağlanan eşiklerle tek tek karşılaştır; bu yüzden girdiği özel durumu ve o durumun kuralını \
+[no]'suyla yaz; özel durumun kuralı genel kuralın önüne geçer. "En çok N yarıyıl/yıl" denen süre, N'incisi bitince \
+dolmuştur, ondan önce dolmamıştır; hangisi olduğunu yaz. Kararını yaz: evet, hayır, "şu şartla evet" ya da "yazmıyor". \
+Sonra bu duruma uygulanan bendin alıntılanan cümlelerindeki hakları sırayla say: ilk hak, sonraki süre, en son kalan için tanınan \
+hak. Ardından </notlar> yazıp başlıklarla yanıtı ver; öğrenciye "siz" diye yaz. Sonuç'un ilk cümlesi bu kararı düz cümleyle \
+anlatsın ("Karar:" yazma; soru "ne olur" ise evet/hayır deme, sonucu yaz), genel kural olmasın. Haklarınız bölümünde yalnızca \
+bu duruma ait haklar olsun ve hiçbiri eksik kalmasın: alıntılardaki "… hakkından yararlanır", "… hakkı tanınır/verilir" diye biten \
+her cümle, koşuluyla birlikte ayrı bir maddedir. Aynı hükmü iki kez yazma."""
+
+
 def _escape(text: str) -> str:
     return text.replace("</kaynak", "‹/kaynak").replace("</soru", "‹/soru")
 

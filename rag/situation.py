@@ -13,7 +13,7 @@ from . import llm
 from .citations import fix_stream, fix_text
 from .config import Config
 from .config import cfg as default_cfg
-from .context import REMINDER, build_context
+from .context import ANALYSIS_NOTES, REMINDER, build_context
 from .hints import build_hints
 from .models import RetrievedChunk
 from .pipeline import Prepared
@@ -226,7 +226,7 @@ class DurumAnalizoru:
             ham_giris=durum.replace("</durum", "‹/durum"),
             faktler=self._faktler_str(faktler),
             kaynaklar=build_context(kaynaklar),
-        ) + f"{build_hints(durum, kaynaklar, whole=True)}\n\n{REMINDER}"
+        ) + f"{build_hints(durum, kaynaklar, whole=True)}\n\n{REMINDER}\n\n{ANALYSIS_NOTES}"
 
     def prepare(self, durum: str, user_llm=None) -> Prepared:
         faktler = self._fact_extraction(durum, user_llm)

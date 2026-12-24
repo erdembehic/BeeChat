@@ -64,3 +64,17 @@ def test_staff_articles_are_dropped_unless_asked():
     assert r._staff_only("disiplin cezasına itiraz", part)
     assert not r._staff_only("öğretim üyesine verilen ceza", part)
     assert not r._staff_only("disiplin cezasına itiraz", _rc("n").chunk)
+
+
+def test_grade_is_compared_with_limits_read_from_the_articles():
+    text = ("Ağırlıklı genel not ortalaması 1.80'in altında olanlar listeye alınır.\n"
+            "Ortalaması 1.90'ın altında olan üçüncü sınıf öğrencileri de alınır.\nMezuniyet için 2,00 ortalama gerekir.\n"
+            "4.11.1981 tarihli Kanunun 2.50 sayılı eki uygulanır.")
+    out = hints.compare_grades("3. sınıftayım, ortalamam 1,95. 20 kredi alabilir miyim?", [_rc("1_madde_1", text)])
+    assert "ALTINDA: 2,00." in out and "üstünde): 1,80; 1,90." in out and "2,50" not in out
+    assert "üstünde): 1,80; 1,90; 2,00." in hints.compare_grades("Ortalamam 2.00", [_rc("1_madde_1", text)])
+
+
+@pytest.mark.parametrize("q", ["Ortalamam düşük", "Ortalamam 1,95 idi, 2,10 oldu", "Dersim 2,50 kredi", "4.11.1981 ortalama"])
+def test_no_comparison_without_a_single_grade(q):
+    assert hints.compare_grades(q, [_rc("1_madde_1", "Mezuniyet için 2,00 ortalama gerekir.")]) == ""

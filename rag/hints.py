@@ -30,7 +30,7 @@ def clauses(text: str) -> dict[str, int]:
     """{hüküm: satır no}. Madde cümle ve bentlere ayrılır; bent, bağlı olduğu "… şunlardır:" cümlesiyle birlikte verilir."""
     out: dict[str, int] = {}
     stem = ""
-    for n, line in enumerate( label_items(text).split("\n")):
+    for n, line in enumerate(label_items(text).split("\n")):
         line = _NOTE.sub("", line).strip()
         item = bool(_ITEM.match(line))
         for i, s in enumerate(x.strip() for x in _SENT.split(line)):
@@ -107,10 +107,34 @@ def relevant_clauses(question: str, chunks: list[RetrievedChunk], whole: bool = 
     return [pool[i] for i in sorted(keep)]
 
 
+_GRADE = re.compile(r"(?<![\d.,])[0-4][.,]\d{1,2}(?![\d]|[.,]\d)")
+_ABOUT_GRADE = re.compile(r"ortalama|\ba?gno\b", re.IGNORECASE)
+
+
+def compare_grades(question: str, chunks: list[RetrievedChunk]) -> str:
+    """Sorudaki not ortalamasının, bulunan maddelerdeki eşiklere göre yeri. Dil modelleri 1,95 ile 1,90'ı
+    karıştırabiliyor; eşikler maddelerden okunur, karşılaştırma burada yapılır."""
+    given = {float(x.replace(",", ".")) for x in _GRADE.findall(question)}
+    if len(given) != 1 or not _ABOUT_GRADE.search(question):
+        return ""
+    q, value = question.replace("İ", "i").replace("I", "ı").lower(), given.pop()
+    limits = sorted({float(x.replace(",", ".")) for rc in chunks if not _other_program(q, rc)
+                     for c in clauses(rc.chunk.content) if _ABOUT_GRADE.search(c) for x in _GRADE.findall(c)})
+    if not limits:
+        return ""
+
+    def show(xs: list[float]) -> str:
+        return "; ".join(f"{x:.2f}".replace(".", ",") for x in xs) or "yok"
+    return (f"\n\nOrtalama karşılaştırması (hesaplandı, kesindir; buna uy): {show([value])} ortalama şu eşiklerin ALTINDA: "
+            f"{show([x for x in limits if value < x])}. Şu eşiklerin ALTINDA DEĞİL (eşit ya da üstünde): "
+            f"{show([x for x in limits if value >= x])}.")
+
+
 def build_hints(question: str, chunks: list[RetrievedChunk], whole: bool = False) -> str:
     found = relevant_clauses(question, chunks, whole)
+    grades = compare_grades(question, chunks)
     if not found:
-        return ""
+        return grades
     return ("\n\nKaynaklarda soruya en yakın hükümler (aynen alıntı; başındaki sayı kaynak no'sudur). Soruyla ilgili "
             "olanlardaki her süreyi, sayıyı, koşulu ve istisnayı yanıta al, ilgisiz olanları geç:\n"
-            + "\n".join(f"- [{no}] {c}" for no, c in found))
+            + "\n".join(f"- [{no}] {c}" for no, c in found) + grades)
