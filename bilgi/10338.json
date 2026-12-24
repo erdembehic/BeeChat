@@ -1,0 +1,716 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ AVRASYA YERBİLİMLERİ ENSTİTÜSÜ YÖNETMELİĞİ",
+ "maddeler": {
+  "10338_madde_1": {
+   "hash": "71964ad04534",
+   "etiket": "Madde 1",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Avrasya Yerbilimleri Enstitüsü",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Rektörlüğüne bağlı olarak kurulmuştur",
+     "istisna": "",
+     "alinti": "İstanbul Teknik Üniversitesi Rektörlüğüne bağlı olarak kurulan Avrasya Yerbilimleri Enstitüsü"
+    },
+    {
+     "kime": "Avrasya Yerbilimleri Enstitüsü",
+     "kosul": "",
+     "sonuc": "yer bilimleri konularında lisansüstü eğitim-öğretim, bilimsel araştırma ve uygulama yapan birimdir",
+     "istisna": "",
+     "alinti": "yer bilimleri konularında lisansüstü eğitim-öğretim, bilimsel araştırma ve uygulama yapan birimdir"
+    },
+    {
+     "kime": "Avrasya Yerbilimleri Enstitüsü",
+     "kosul": "",
+     "sonuc": "Bakanlar Kurulunun 9/5/1996 tarih ve 96/8176 sayılı kararı ile kurulmuştur",
+     "istisna": "",
+     "alinti": "Bakanlar Kurulunun 9/5/1996 tarih ve 96/8176 sayılı kararı ile İstanbul Teknik Üniversitesi Rektörlüğüne bağlı olarak kurulan Avrasya Yerbilimleri Enstitüsü"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Enstitü hangi üniversiteye bağlı?",
+     "kural": 1
+    },
+    {
+     "soru": "Enstitü ne iş yapıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Enstitü hangi kararla açıldı?",
+     "kural": 3
+    }
+   ]
+  },
+  "10338_madde_2": {
+   "hash": "df9b02a4fa3d",
+   "etiket": "Madde 2",
+   "baslik": "Enstitünün Amaç ve Görevleri",
+   "kurallar": [
+    {
+     "kime": "Enstitü",
+     "kosul": "",
+     "sonuc": "Katı Yerbilimleri, İklim ve Deniz Bilimleri, Ekoloji ve Evrim anabilim dallarında yerbilimleri ile ilgili bilimsel araştırma ve lisansüstü eğitim ve öğretimi yapmak",
+     "istisna": "",
+     "alinti": "a) Yerbilimleri ile ilgili, Katı Yerbilimleri, İklim ve Deniz Bilimleri, Ekoloji ve Evrim anabilim dallarında bilimsel araştırma ve lisansüstü eğitim ve öğretimi yapmak,"
+    },
+    {
+     "kime": "Enstitü",
+     "kosul": "",
+     "sonuc": "Yerbilimleri ile ilgili araştırma ve geliştirmelerin yapılmasını sağlamak ve ilgili yayınlar yapmak",
+     "istisna": "",
+     "alinti": "b) Yerbilimleri ile ilgili araştırma ve geliştirmelerin yapılmasını sağlamak ve ilgili yayınlar yapmak."
+    },
+    {
+     "kime": "Enstitü",
+     "kosul": "",
+     "sonuc": "İç ve dış yayınları derleyerek ulusal ve bölgesel referans kaynağı olacak bir teknik dokümantasyon merkezi kurmak",
+     "istisna": "",
+     "alinti": "iç ve dış yayınları derleyerek ulusal ve bölgesel referans kaynağı olacak bir teknik dokümantasyon merkezi kurmak,"
+    },
+    {
+     "kime": "Enstitü",
+     "kosul": "",
+     "sonuc": "Öğretimde kullanılmak üzere uygulama alanlarında geliştirilen bilgi ve edinilen tecrübeleri toplamak ve ders aracı şekline sokmak",
+     "istisna": "",
+     "alinti": "c) Öğretimde kullanılmak üzere uygulama alanlarında geliştirilen bilgi ve edinilen tecrübeleri toplamak ve ders aracı şekline sokmak,"
+    },
+    {
+     "kime": "Enstitü",
+     "kosul": "Enstitü amaçlarını gerçekleştirmek için",
+     "sonuc": "Kurs, seminer, konferans ve kongre gibi bilimsel toplantılar düzenlemek",
+     "istisna": "",
+     "alinti": "d) Enstitü amaçlarını gerçekleştirmek için kurs, seminer, konferans ve kongre gibi bilimsel toplantılar düzenlemek,"
+    },
+    {
+     "kime": "Enstitü",
+     "kosul": "",
+     "sonuc": "Üniversite ile ulusal ve uluslararası özel ve kamu kuruluşları arasında yerbilimleri konularında danışma, eğitim ve araştırma ilişkileri kurmak",
+     "istisna": "",
+     "alinti": "e) Üniversite ile ulusal ve uluslararası özel ve kamu kuruluşları arasında yerbilimleri konularında danışma, eğitim ve araştırma ilişkileri kurmak,"
+    },
+    {
+     "kime": "Enstitü",
+     "kosul": "",
+     "sonuc": "Bu kuruluşlarla işbirliği yapmak ve yerbilimleri sorunlarına çözüm getirici girişimlerde bulunmak",
+     "istisna": "",
+     "alinti": "bu kuruluşlarla işbirliği yapmak ve yerbilimleri sorunlarına çözüm getirici girişimlerde bulunmak,"
+    },
+    {
+     "kime": "Enstitü",
+     "kosul": "Araştırma ve geliştirme faaliyetlerini düzenlemek için",
+     "sonuc": "Gerekli laboratuvar ve merkezleri kurmak ve işletmek",
+     "istisna": "",
+     "alinti": "f) Araştırma ve geliştirme faaliyetlerini düzenlemek için gerekli laboratuvar ve merkezleri kurmak ve işletmek."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Enstitü hangi dallarda araştırma yapıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Lisansüstü dersler veriliyor mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Yerbilimleriyle ilgili yayınlar çıkarıyor musunuz?",
+     "kural": 2
+    },
+    {
+     "soru": "Teknik dokümantasyon merkezi ne işe yarar?",
+     "kural": 3
+    },
+    {
+     "soru": "Ders için hazırlanmış materyal nereden geliyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Konferans düzenleyebilir misiniz?",
+     "kural": 5
+    },
+    {
+     "soru": "Diğer kurumlarla işbirliği yapıyor musunuz?",
+     "kural": 6
+    },
+    {
+     "soru": "Laboratuvar kurabiliyor musunuz?",
+     "kural": 8
+    }
+   ]
+  },
+  "10338_madde_3": {
+   "hash": "6c03bd858d92",
+   "etiket": "Madde 3",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Enstitü",
+     "kosul": "amaç ve görevlerini gerçekleştirebilmek için",
+     "sonuc": "yurt içinde ve yurt dışındaki araştırma ve eğitim kurumları ile işbirliği yapabilir",
+     "istisna": "",
+     "alinti": "Enstitü amaç ve görevlerini gerçekleştirebilmek için yurt içinde ve yurt dışındaki araştırma ve eğitim kurumları ile işbirliği yapabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Enstitü, diğer okullarla işbirliği yapabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurt dışındaki kurumlarla ortak çalışma yapılabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Eğitim kurumlarıyla işbirliği yapmak için şart var mı?",
+     "kural": 1
+    }
+   ]
+  },
+  "10338_madde_4": {
+   "hash": "c66aba3e6433",
+   "etiket": "Madde 4",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "enstitü organları",
+     "kosul": "",
+     "sonuc": "enstitü müdürü, enstitü kurulu ve enstitü yönetim kurulundan oluşur",
+     "istisna": "",
+     "alinti": "Enstitü organları enstitü müdürü, enstitü kurulu ve enstitü yönetim kurulundan oluşur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Enstitüde kimler var?",
+     "kural": 1
+    },
+    {
+     "soru": "Enstitü organları nelerdir?",
+     "kural": 1
+    },
+    {
+     "soru": "Enstitü müdürü enstitü organı mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Enstitü kurulu enstitü organı mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Enstitü yönetim kurulu enstitü organı mı?",
+     "kural": 1
+    }
+   ]
+  },
+  "10338_madde_5": {
+   "hash": "b4d796666f4f",
+   "etiket": "Madde 5",
+   "baslik": "Enstitü Müdürünün Atanması ve Görevleri",
+   "kurallar": [
+    {
+     "kime": "rektör",
+     "kosul": "",
+     "sonuc": "enstitü müdürünü üç yıl için atar",
+     "istisna": "",
+     "alinti": "Enstitü müdürü, üç yıl için rektör tarafından atanır."
+    },
+    {
+     "kime": "süresi biten müdür",
+     "kosul": "",
+     "sonuc": "tekrar atanabilir",
+     "istisna": "",
+     "alinti": "Süresi biten müdür tekrar atanabilir."
+    },
+    {
+     "kime": "enstitü müdürü",
+     "kosul": "kendisine çalışmalarında yardımcı olmak üzere enstitüde görevli öğretim üyeleri arasından",
+     "sonuc": "üç yıl için en çok iki yardımcı atayabilir",
+     "istisna": "",
+     "alinti": "Enstitü müdürü kendisine çalışmalarında yardımcı olmak üzere enstitüde görevli öğretim üyeleri arasından üç yıl için en çok iki yardımcı atayabilir."
+    },
+    {
+     "kime": "yardımcılardan biri",
+     "kosul": "müdür görevi başında olmadığı zaman",
+     "sonuc": "vekalet eder",
+     "istisna": "",
+     "alinti": "Müdür görevi başında olmadığı zaman yardımcılarından biri vekalet eder."
+    },
+    {
+     "kime": "yeni bir müdür",
+     "kosul": "görevi başında altı aydan fazla bulunamayacağı durumlarda",
+     "sonuc": "atanır",
+     "istisna": "",
+     "alinti": "Görevi başında altı aydan fazla bulunamayacağı durumlarda yeni bir müdür atanır."
+    },
+    {
+     "kime": "enstitü müdürü",
+     "kosul": "",
+     "sonuc": "enstitü kurullarına başkanlık eder, enstitü kurullarının kararlarını uygular ve enstitü birimleri arasında düzenli çalışmayı sağlar",
+     "istisna": "",
+     "alinti": "Enstitü kurullarına başkanlık etmek, enstitü kurullarının kararlarını uygulamak ve enstitü birimleri arasında düzenli çalışmayı sağlamak,"
+    },
+    {
+     "kime": "enstitü müdürü",
+     "kosul": "her öğretim yılı sonunda ve istendiğinde",
+     "sonuc": "enstitünün genel durumu ve işleyişi hakkında rektöre rapor verir",
+     "istisna": "",
+     "alinti": "Her öğretim yılı sonunda ve istendiğinde, enstitünün genel durumu ve işleyişi hakkında rektöre rapor vermek,"
+    },
+    {
+     "kime": "enstitü müdürü",
+     "kosul": "enstitü yönetim kurulunun da görüşünü aldıktan sonra",
+     "sonuc": "enstitünün ödenek ve kadro ihtiyaçlarını gerekçesi ile birlikte rektörlüğe sunar",
+     "istisna": "",
+     "alinti": "Enstitünün ödenek ve kadro ihtiyaçlarını gerekçesi ile birlikte enstitü yönetim kurulunun da görüşünü aldıktan sonra rektörlüğe sunmak,"
+    },
+    {
+     "kime": "enstitü müdürü",
+     "kosul": "",
+     "sonuc": "enstitü birimleri ve her düzeydeki personeli üzerinde genel gözetim ve denetim görevini yapar",
+     "istisna": "",
+     "alinti": "d) Enstitü birimleri ve her düzeydeki personeli üzerinde genel gözetim ve denetim görevini yapmak,"
+    },
+    {
+     "kime": "enstitü müdürü",
+     "kosul": "2547 sayılı Yükseköğretim Kanunu ile kendisine verilen diğer görevler varsa",
+     "sonuc": "bunları yapar",
+     "istisna": "",
+     "alinti": "e) 2547 sayılı Yükseköğretim Kanunu ile kendisine verilen diğer görevleri yapmak."
+    },
+    {
+     "kime": "enstitü müdürü",
+     "kosul": "enstitünün ve bağlı birimlerinin öğretim kapasitesinin rasyonel bir şekilde kullanılmasında ve geliştirilmesinde, güvenlik önlemlerinin alınmasında, öğrencilere gerekli sosyal hizmetlerin sağlanmasında, eğitim-öğretim, bilimsel araştırma ve yayın faaliyetlerinin düzenli bir şekilde yürütülmesinde, bütün faaliyetlerin gözetim ve denetiminin yapılmasında, takip ve kontrol edilmesinde ve sonuçlarının alınmasında gerektiği zaman",
+     "sonuc": "rektöre karşı birinci derecede sorumludur",
+     "istisna": "",
+     "alinti": "Enstitü müdürü, enstitünün ve bağlı birimlerinin öğretim kapasitesinin rasyonel bir şekilde kullanılmasında ve geliştirilmesinde gerektiği zaman güvenlik önlemlerinin alınmasında, öğrencilere gerekli sosyal hizmetlerin sağlanmasında, eğitim-öğretim, bilimsel araştırma ve yayın faaliyetlerinin düzenli bir şekilde yürütülmesinde, bütün faaliyetlerin gözetim ve denetiminin yapılmasında takip ve kontrol edilmesinde ve sonuçlarının alınmasında rektöre karşı birinci derecede sorumludur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Müdür ne kadar süreyle görev yapıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Müdür süresi bitince tekrar müdür olabilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Müdür kaç tane yardımcı atayabilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Müdür yoksa kim müdürün yerine geçer?",
+     "kural": 4
+    },
+    {
+     "soru": "Müdür çok uzun süre yoksa ne olur?",
+     "kural": 5
+    },
+    {
+     "soru": "Müdürün raporunu kim alıyor?",
+     "kural": 7
+    },
+    {
+     "soru": "Müdür bütçe talebini kimden onaylatıyor?",
+     "kural": 8
+    },
+    {
+     "soru": "Müdür kimden sorumlu?",
+     "kural": 11
+    }
+   ]
+  },
+  "10338_madde_6": {
+   "hash": "5052461e9b1d",
+   "etiket": "Madde 6",
+   "baslik": "Enstitü Kurulunun Oluşması ve Çalışma Esasları",
+   "kurallar": [
+    {
+     "kime": "Enstitü Kurulu",
+     "kosul": "",
+     "sonuc": "Müdürün başkanlığında enstitü anabilim dalı başkanları, enstitü müdürü ve müdür yardımcılarından oluşur.",
+     "istisna": "",
+     "alinti": "Enstitü kurulu, müdürün başkanlığında enstitü anabilim dalı başkanları, enstitü müdürü ve müdür yardımcılarından oluşur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Enstitü kurulu kimlerden oluşur?",
+     "kural": 1
+    },
+    {
+     "soru": "Enstitü kurulu toplantılarının başkanlığı kimde?",
+     "kural": 1
+    },
+    {
+     "soru": "Müdür yardımcısı enstitü kurulu üyesi olur mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Anabilim dalı başkanı enstitü kurulu üyesi olur mu?",
+     "kural": 1
+    }
+   ]
+  },
+  "10338_madde_7": {
+   "hash": "bc5454700d2a",
+   "etiket": "Madde 7",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Enstitü kurulu",
+     "kosul": "",
+     "sonuc": "akademik bir organ olup aşağıdaki görevleri yapar",
+     "istisna": "",
+     "alinti": "Enstitü kurulu akademik bir organ olup aşağıdaki görevleri yapar,"
+    },
+    {
+     "kime": "Enstitü kurulu",
+     "kosul": "",
+     "sonuc": "Enstitünün eğitim-öğretim, bilimsel araştırma ve yayın faaliyetleri ve bu faaliyetlerle ilgili esasları, plan, program ve eğitim-öğretim takvimini kararlaştırmak",
+     "istisna": "",
+     "alinti": "Enstitünün eğitim-öğretim, bilimsel araştırma ve yayın faaliyetleri ve bu faaliyetlerle ilgili esasları, plan, program ve eğitim-öğretim takvimini kararlaştırmak,"
+    },
+    {
+     "kime": "Enstitü kurulu",
+     "kosul": "",
+     "sonuc": "Enstitü yönetim kuruluna üye seçmek",
+     "istisna": "",
+     "alinti": "Enstitü yönetim kuruluna üye seçmek,"
+    },
+    {
+     "kime": "Enstitü kurulu",
+     "kosul": "",
+     "sonuc": "Kanunla enstitü kuruluna verilen diğer görevleri yapmak",
+     "istisna": "",
+     "alinti": "Kanunla enstitü kuruluna verilen diğer görevleri yapmak,"
+    },
+    {
+     "kime": "Enstitü kurulu",
+     "kosul": "normal olarak her yarıyıl başında ve sonunda",
+     "sonuc": "toplanır",
+     "istisna": "",
+     "alinti": "Enstitü kurulu normal olarak her yarıyıl başında ve sonunda toplanır."
+    },
+    {
+     "kime": "Enstitü müdürü",
+     "kosul": "gerekli gördüğü hallerde",
+     "sonuc": "enstitü kurulunu toplantıya çağırabilir",
+     "istisna": "",
+     "alinti": "Enstitü müdürü gerekli gördüğü hallerde de enstitü kurulunu toplantıya çağırabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Enstitü kurulu ne iş yapıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Ders ve sınav takvimi kim tarafından belirleniyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Yönetim kurulu üyeleri kimler tarafından seçiliyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Kurul ne zaman toplanıyor?",
+     "kural": 5
+    },
+    {
+     "soru": "Kurulun acil toplantısı kim tarafından çağrılabilir?",
+     "kural": 6
+    }
+   ]
+  },
+  "10338_madde_8": {
+   "hash": "8cd16f572433",
+   "etiket": "Madde 8",
+   "baslik": "Enstitü Yönetim Kurulu",
+   "kurallar": [
+    {
+     "kime": "Enstitü yönetim kurulu",
+     "kosul": "",
+     "sonuc": "Müdürün başkanlığında, müdür yardımcıları ve müdürce gösterilecek altı aday arasından enstitü kurulu tarafından üç yıl için seçilecek üç öğretim üyesinden oluşur.",
+     "istisna": "",
+     "alinti": "Enstitü yönetim kurulu, müdürün başkanlığında, müdür yardımcıları, müdürce gösterilecek altı aday arasından enstitü kurulu tarafından üç yıl için seçilecek üç öğretim üyesinden oluşur."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Enstitü yönetim kurulu başkanlığı yapar.",
+     "istisna": "",
+     "alinti": "müdürün başkanlığında"
+    },
+    {
+     "kime": "Müdür yardımcıları",
+     "kosul": "",
+     "sonuc": "Enstitü yönetim kurulu üyesidir.",
+     "istisna": "",
+     "alinti": "müdür yardımcıları"
+    },
+    {
+     "kime": "Müdürce gösterilecek altı aday arasından enstitü kurulu tarafından seçilecek üç öğretim üyesi",
+     "kosul": "Üç yıl için seçilmelidir",
+     "sonuc": "Enstitü yönetim kurulu üyesidir.",
+     "istisna": "",
+     "alinti": "müdürce gösterilecek altı aday arasından enstitü kurulu tarafından üç yıl için seçilecek üç öğretim üyesinden oluşur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Enstitü yönetim kurulu kimlerden oluşur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönetim kurulu başkanı kim olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Müdür yardımcısı yönetim kurulu üyesi olur mu?",
+     "kural": 3
+    },
+    {
+     "soru": "Öğretim üyesi üyeler kaç yıl seçilir?",
+     "kural": 4
+    }
+   ]
+  },
+  "10338_madde_9": {
+   "hash": "5a023354c7ef",
+   "etiket": "Madde 9",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Enstitü yönetim kurulu",
+     "kosul": "idari faaliyetlerde enstitü müdürüne yardımcı olmak",
+     "sonuc": "enstitü müdürüne yardımcı bir organ olmak",
+     "istisna": "",
+     "alinti": "Enstitü yönetim kurulu, idari faaliyetlerde enstitü müdürüne yardımcı bir organ olup, aşağıdaki görevleri yapar:"
+    },
+    {
+     "kime": "Enstitü yönetim kurulu",
+     "kosul": "Enstitü kurulunun kararları ile tesbit ettiği esasların uygulanmasında",
+     "sonuc": "müdüre yardım etmek",
+     "istisna": "",
+     "alinti": "a) Enstitü kurulunun kararları ile tesbit ettiği esasların uygulanmasında müdüre yardım etmek,"
+    },
+    {
+     "kime": "Enstitü yönetim kurulu",
+     "kosul": "",
+     "sonuc": "Enstitünün eğitim-öğretim plan ve programları ile takviminin uygulanmasını sağlamak",
+     "istisna": "",
+     "alinti": "b) Enstitünün eğitim-öğretim plan ve programları ile takviminin uygulanmasını sağlamak,"
+    },
+    {
+     "kime": "Enstitü yönetim kurulu",
+     "kosul": "",
+     "sonuc": "Enstitünün yatırım, program ve bütçe tasarısını hazırlamak",
+     "istisna": "",
+     "alinti": "c) Enstitünün yatırım, program ve bütçe tasarısını hazırlamak,"
+    },
+    {
+     "kime": "Enstitü yönetim kurulu",
+     "kosul": "Müdürün enstitü yönetimiyle ilgili getireceği bütün işlerde",
+     "sonuc": "karar almak",
+     "istisna": "",
+     "alinti": "d) Müdürün enstitü yönetimiyle ilgili getireceği bütün işlerde karar almak,"
+    },
+    {
+     "kime": "Enstitü yönetim kurulu",
+     "kosul": "Öğrencilerin kabulü, ders intibakları ve çıkarılmaları ile eğitim-öğretim ve sınavlara ait işlemleri hakkında",
+     "sonuc": "karar vermek",
+     "istisna": "",
+     "alinti": "e) Öğrencilerin kabulü, ders intibakları ve çıkarılmaları ile eğitim-öğretim ve sınavlara ait işlemleri hakkında karar vermek,"
+    },
+    {
+     "kime": "Enstitü yönetim kurulu",
+     "kosul": "2547 sayılı Yükseköğretim Kanunuyla verilen",
+     "sonuc": "diğer görevleri yapmak",
+     "istisna": "",
+     "alinti": "f) 2547 sayılı Yükseköğretim Kanunuyla verilen diğer görevleri yapmak,"
+    },
+    {
+     "kime": "Enstitü yönetim kurulu",
+     "kosul": "enstitü müdürünün çağrısı üzerine",
+     "sonuc": "toplanmak",
+     "istisna": "",
+     "alinti": "Enstitü yönetim kurulu, enstitü müdürünün çağrısı üzerine toplanır."
+    },
+    {
+     "kime": "Enstitü yönetim kurulu",
+     "kosul": "gerekli gördüğü hallerde",
+     "sonuc": "geçici çalışma gruplarını, eğitim-öğretim ve araştırmada eşgüdümü sağlayacak kişileri belirlemek ve bunların görevlerini düzenlemek",
+     "istisna": "",
+     "alinti": "Yönetim kurulu gerekli gördüğü hallerde geçici çalışma gruplarını, eğitim-öğretim ve araştırmada eşgüdümü sağlayacak kişileri belirler ve bunların görevlerini düzenler."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Öğrenci kabulü kim tarafından karar verilir?",
+     "kural": 6
+    },
+    {
+     "soru": "Ders intibakları kim tarafından belirlenir?",
+     "kural": 6
+    },
+    {
+     "soru": "Öğrencinin çıkarılması kim tarafından karar verilir?",
+     "kural": 6
+    },
+    {
+     "soru": "Sınav işlemleri kim tarafından yönetilir?",
+     "kural": 6
+    },
+    {
+     "soru": "Eğitim planı kim tarafından uygulanır?",
+     "kural": 3
+    },
+    {
+     "soru": "Bütçe tasarısı kim tarafından hazırlanır?",
+     "kural": 4
+    },
+    {
+     "soru": "Yönetim kurulu ne zaman toplanır?",
+     "kural": 8
+    }
+   ]
+  },
+  "10338_madde_10": {
+   "hash": "2ca9c12ebdc1",
+   "etiket": "Madde 10",
+   "baslik": "III MALİ HUSUSLAR VE SON HÜKÜMLER",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Avrasya Yerbilimleri Enstitüsü",
+     "kosul": "Mali işlemler ve kolaylıklar bakımından",
+     "sonuc": "2547 sayılı Yükseköğretim Kanununun 56 ncı maddesindeki hükümler geçerlidir",
+     "istisna": "",
+     "alinti": "Mali işlemler ve kolaylıklar bakımından 2547 sayılı Yükseköğretim Kanununun 56 ncı maddesindeki hükümler geçerlidir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Enstitüde para işlemleri nasıl yapılıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Mali kolaylıklar için hangi kanun geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "Yükseköğretim Kanunu'nun hangi maddesi bize uygulanıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Enstitüde para işlemleri için neye bakılıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Mali işlemlerde hangi kurallar geçerli?",
+     "kural": 1
+    }
+   ]
+  },
+  "10338_madde_11": {
+   "hash": "5fc13e2c3d7a",
+   "etiket": "Madde 11",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Enstitü öğretim elemanları",
+     "kosul": "",
+     "sonuc": "İlgili mevzuat hükmü uygulanır",
+     "istisna": "",
+     "alinti": "Enstitü öğretim elemanlarına, idari personel ve öğrencilere ait hususlarda ilgili mevzuat hükmü uygulanır."
+    },
+    {
+     "kime": "idari personel",
+     "kosul": "",
+     "sonuc": "İlgili mevzuat hükmü uygulanır",
+     "istisna": "",
+     "alinti": "Enstitü öğretim elemanlarına, idari personel ve öğrencilere ait hususlarda ilgili mevzuat hükmü uygulanır."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "",
+     "sonuc": "İlgili mevzuat hükmü uygulanır",
+     "istisna": "",
+     "alinti": "Enstitü öğretim elemanlarına, idari personel ve öğrencilere ait hususlarda ilgili mevzuat hükmü uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Öğretim elemanları için hangi kurallar geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "İdari personelin işleri nasıl düzenlenir?",
+     "kural": 2
+    },
+    {
+     "soru": "Öğrenciler için hangi mevzuat uygulanır?",
+     "kural": 3
+    }
+   ]
+  },
+  "10338_madde_12": {
+   "hash": "fc96f80fb09b",
+   "etiket": "Madde 12",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "enstitü",
+     "kosul": "bütçe harcamalarında",
+     "sonuc": "ita amiri rektördür",
+     "istisna": "",
+     "alinti": "Bütçe harcamalarında enstitünün ita amiri rektördür."
+    }
+   ],
+   "sorular": []
+  },
+  "10338_madde_13": {
+   "hash": "ef8cad936420",
+   "etiket": "Madde 13",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "bu yönetmelik",
+     "kosul": "yayınlandığı tarihte",
+     "sonuc": "yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik yayınlandığı tarihte yürürlüğe girer."
+    }
+   ],
+   "sorular": []
+  },
+  "10338_madde_14": {
+   "hash": "961137624cbc",
+   "etiket": "Madde 14",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörü",
+     "kosul": "",
+     "sonuc": "Bu Yönetmelik hükümlerini yürütür",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik hükümlerini İstanbul Teknik Üniversitesi Rektörü yürütür."
+    }
+   ],
+   "sorular": []
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "grup": "Avrasya Yerbilimleri Enstitüsü",
+  "anahtar": [
+   "Avrasya Yerbilimleri Enstitüsü Yönetmeliği",
+   "Avrasya Yerbilimleri Enstitüsü organları",
+   "Avrasya Yerbilimleri Enstitüsü müdürü",
+   "Avrasya Yerbilimleri Enstitüsü kurulu",
+   "Avrasya Yerbilimleri Enstitüsü yönetim kurulu"
+  ]
+ }
+}

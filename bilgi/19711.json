@@ -1,0 +1,708 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ PROF. DR. DİNCER TOPACIK ULUSAL MEMBRAN TEKNOLOJİLERİ (MEMTEK) UYGULAMA VE ARAŞTIRMA MERKEZİ YÖNETMELİĞİ",
+ "maddeler": {
+  "19711_madde_1": {
+   "hash": "3d7c5155081f",
+   "etiket": "Madde 1",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Prof. Dr. Dincer Topacık Ulusal Membran Teknolojileri Uygulama ve Araştırma Merkezi",
+     "kosul": "",
+     "sonuc": "Amacı, faaliyet alanları, yönetim organları, yönetim organlarının görevleri ve çalışma şekli ile ilgili usul ve esaslar düzenlenir",
+     "istisna": "",
+     "alinti": "Bu Yönetmeliğin amacı; İstanbul Teknik Üniversitesine bağlı olarak kurulan, İstanbul Teknik Üniversitesi Prof. Dr. Dincer Topacık Ulusal Membran Teknolojileri Uygulama ve Araştırma Merkezinin amacına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin usul ve esasları düzenlemektir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Merkezin amacı ne?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkezin faaliyet alanları neler?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkezin yönetim organları kimler?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönetim organlarının görevleri neler?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkez nasıl çalışır?",
+     "kural": 1
+    }
+   ]
+  },
+  "19711_madde_2": {
+   "hash": "577d46c40c14",
+   "etiket": "Madde 2",
+   "baslik": "Kapsam",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Prof. Dr. Dincer Topacık Ulusal Membran Teknolojileri (MEMTEK) Uygulama ve Araştırma Merkezi",
+     "kosul": "",
+     "sonuc": "Bu Yönetmelik, merkezin amacına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin hükümleri kapsar.",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik; İstanbul Teknik Üniversitesine bağlı olarak kurulan, İstanbul Teknik Üniversitesi Prof. Dr. Dincer Topacık Ulusal Membran Teknolojileri (MEMTEK) Uygulama ve Araştırma Merkezinin amacına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin hükümleri kapsar."
+    }
+   ],
+   "sorular": []
+  },
+  "19711_madde_3": {
+   "hash": "7fe67e90fdbd",
+   "etiket": "Madde 3",
+   "baslik": "Dayanak",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Prof. Dr. Dincer Topaçık Ulusal Membran Teknolojileri (MEMTEK) Uygulama ve Araştırma Merkezi",
+     "kosul": "",
+     "sonuc": "Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanılarak hazırlanmıştır.",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanılarak hazırlanmıştır."
+    }
+   ],
+   "sorular": []
+  },
+  "19711_madde_4": {
+   "hash": "9d81145db486",
+   "etiket": "Madde 4",
+   "baslik": "Tanımlar",
+   "kurallar": [
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "Merkez (MEMTEK) ifadesi geçtiğinde",
+     "sonuc": "İstanbul Teknik Üniversitesi Prof. Dr. Dincer Topacık Ulusal Membran Teknolojileri (MEMTEK) Uygulama ve Araştırma Merkezi anılır",
+     "istisna": "",
+     "alinti": "a) Merkez (MEMTEK): İstanbul Teknik Üniversitesi Prof. Dr. Dincer Topacık Ulusal Membran Teknolojileri (MEMTEK) Uygulama ve Araştırma Merkezini,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "Merkez Danışma Kurulu ifadesi geçtiğinde",
+     "sonuc": "Merkezin Danışma Kurulu anılır",
+     "istisna": "",
+     "alinti": "b) Merkez Danışma Kurulu: Merkezin Danışma Kurulunu,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "Merkez Müdürü ifadesi geçtiğinde",
+     "sonuc": "Merkezin Müdürü anılır",
+     "istisna": "",
+     "alinti": "c) Merkez Müdürü: Merkezin Müdürünü,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "Merkez Yönetim Kurulu ifadesi geçtiğinde",
+     "sonuc": "Merkezin Yönetim Kurulu anılır",
+     "istisna": "",
+     "alinti": "ç) Merkez Yönetim Kurulu: Merkezin Yönetim Kurulunu,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "Rektör ifadesi geçtiğinde",
+     "sonuc": "İstanbul Teknik Üniversitesi Rektörü anılır",
+     "istisna": "",
+     "alinti": "d) Rektör: İstanbul Teknik Üniversitesi Rektörünü,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "Senato ifadesi geçtiğinde",
+     "sonuc": "İstanbul Teknik Üniversitesi Senatosu anılır",
+     "istisna": "",
+     "alinti": "e) Senato: İstanbul Teknik Üniversitesi Senatosunu,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "Üniversite ifadesi geçtiğinde",
+     "sonuc": "İstanbul Teknik Üniversitesi anılır",
+     "istisna": "",
+     "alinti": "f) Üniversite: İstanbul Teknik Üniversitesini,"
+    }
+   ],
+   "sorular": []
+  },
+  "19711_madde_5": {
+   "hash": "49d19a5b6380",
+   "etiket": "Madde 5",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Membran teknolojileri alanında ulusal ve uluslararası düzeyde akademik araştırmalar ve endüstriyel araştırma-geliştirme-inovasyon faaliyetlerini destekleyen teknoloji ve hizmetleri sunar",
+     "istisna": "",
+     "alinti": "Merkezin amacı; membran teknolojileri alanında ulusal ve uluslararası düzeyde akademik araştırmalar ve endüstriyel araştırma-geliştirme-inovasyon faaliyetlerini destekleyen teknoloji ve hizmetleri sunmak ve bu alanda Türkiye’de bir sinerji merkezi olmaktır."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Membran teknolojileri alanında Türkiye’de bir sinerji merkezi olur",
+     "istisna": "",
+     "alinti": "Merkezin amacı; membran teknolojileri alanında ulusal ve uluslararası düzeyde akademik araştırmalar ve endüstriyel araştırma-geliştirme-inovasyon faaliyetlerini destekleyen teknoloji ve hizmetleri sunmak ve bu alanda Türkiye’de bir sinerji merkezi olmaktır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Merkezin amacı nedir?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkez ne tür hizmetler sunar?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkez hangi alanda çalışır?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkez Türkiye'de ne olmaya çalışıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Merkez hangi tür araştırmaları destekler?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkez ne için kurulmuştur?",
+     "kural": 1
+    }
+   ]
+  },
+  "19711_madde_6": {
+   "hash": "743c32d11980",
+   "etiket": "Madde 6",
+   "baslik": "Merkezin faaliyet alanları",
+   "kurallar": [
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Polimerik, seramik ve kompozit membran üretimi ve üretilen bu membranların çeşitli ayırma sistemlerinde etkinliğini araştırır, membranların kullanılması için yenilikçi modülleri geliştirir, mevcut membranların modifikasyonlarını yapar ve yeni modül geliştirir, yenilikçi prosesler geliştirir.",
+     "istisna": "",
+     "alinti": "a) Polimerik, seramik ve kompozit membran üretimi ve üretilen bu membranların çeşitli ayırma sistemlerinde etkinliğini araştırmak, membranların kullanılması için yenilikçi modülleri geliştirmek, mevcut membranların modifikasyonlarını yapmak ve yeni modül geliştirmek, yenilikçi prosesler geliştirmek."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Ülkemiz şartlarında membranların su, atıksu, gaz arıtımı ile endüstriyel ayrıştırma işlemlerinde kullanılabilme potansiyelini belirler.",
+     "istisna": "",
+     "alinti": "b) Ülkemiz şartlarında membranların su, atıksu, gaz arıtımı ile endüstriyel ayrıştırma işlemlerinde kullanılabilme potansiyelini belirlemek."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Laboratuvar ve pilot ölçekli çalışmalar yapar.",
+     "istisna": "",
+     "alinti": "c) Laboratuvar ve pilot ölçekli çalışmalar yapmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Membran tıkanmasının azaltılması için gerekli araştırmalar yaparak yüksek performanslı membran filtreleri geliştirir.",
+     "istisna": "",
+     "alinti": "ç) Membran tıkanmasının azaltılması için gerekli araştırmalar yaparak yüksek performanslı membran filtreleri geliştirmek."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Kirlenmiş membranların kirlenme nedenlerini belirlemek (membran otopsisi) için çalışmalar yapar ve membran otopsisi için bir yöntem geliştirir.",
+     "istisna": "",
+     "alinti": "d) Kirlenmiş membranların kirlenme nedenlerini belirlemek (membran otopsisi) için çalışmalar yapmak ve membran otopsisi için bir yöntem geliştirmek."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Türkiye’deki mevcut membran kullanımı ve gelecekte nerelerde kullanılacağına ait envanter çıkarır.",
+     "istisna": "",
+     "alinti": "e) Türkiye’deki mevcut membran kullanımı ve gelecekte nerelerde kullanılacağına ait envanter çıkartmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Membran üretimi, modül yapımı ve karakterizasyonu konusunda deney sistemleri planlar, temin eder ve işletir, bu sistemleri ulusal ve uluslararası düzeyde araştırıcıların ve kurumların kullanımına sunar.",
+     "istisna": "",
+     "alinti": "f) Membran üretimi, modül yapımı ve karakterizasyonu konusunda deney sistemleri planlamak, temin etmek ve işletmek, bu sistemleri ulusal ve uluslararası düzeyde araştırıcıların ve kurumların kullanımına sunmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Benzer ulusal ve uluslararası kuruluşlarla işbirliği yapar ve gerektiğinde ortaklıklar oluştururarak, membran teknolojilerinin ulusal ve uluslararası düzeyde etkin kullanımını kolaylaştıracak servis, destek, eğitim, araştırma ve geliştirme faaliyetleri yürütür, bu amaçla gerekli altyapıları kurar.",
+     "istisna": "",
+     "alinti": "g) Benzer ulusal ve uluslararası kuruluşlarla işbirliği yapmak ve gerektiğinde ortaklıklar oluşturarak, membran teknolojilerinin ulusal ve uluslararası düzeyde etkin kullanımını kolaylaştıracak servis, destek, eğitim, araştırma ve geliştirme faaliyetleri yürütmek, bu amaçla gerekli altyapıları kurmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Türkiye ve bölgesindeki kamu ve özel kurumların membran teknolojilerini etkin kullanmalarını kolaylaştıracak faaliyetlere danışmanlık ve eğitim hizmetleri sunar.",
+     "istisna": "",
+     "alinti": "ğ) Türkiye ve bölgesindeki kamu ve özel kurumların membran teknolojilerini etkin kullanmalarını kolaylaştıracak faaliyetlere danışmanlık ve eğitim hizmetleri sunmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Türkiye’yi uluslararası kuruluşlarda, ortaklıklarda ve projelerde temsil eder, uluslararası membran teknolojileri projelerinde yer alır.",
+     "istisna": "",
+     "alinti": "h) Türkiye’yi uluslararası kuruluşlarda, ortaklıklarda ve projelerde temsil etmek, uluslararası membran teknolojileri projelerinde yer almak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Türkiye ve bölgesinde membran teknolojilerinin uygulamaları için bir sinerji merkezi görevi üstlenir.",
+     "istisna": "",
+     "alinti": "ı) Türkiye ve bölgesinde membran teknolojilerinin uygulamaları için bir sinerji merkezi görevi üstlenmek."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Membran teknolojilerinin bilimsel araştırmalarının etkin olarak yapılabilmesi için gerekli servis altyapısını oluşturur, insan gücünü yetiştirir ve bu teknolojileri kullanabilecek araştırmacı sayısını arttırmak amacı ile planlama yapar, eğitimler, seminerler, çalıştaylar, konferanslar ve paneller düzenler ve kamuoyunu bilinçlendirir.",
+     "istisna": "",
+     "alinti": "i) Membran teknolojilerinin bilimsel araştırmalarının etkin olarak yapılabilmesi için gerekli servis altyapısını oluşturmak, insan gücünü yetiştirmek ve bu teknolojileri kullanabilecek araştırmacı sayısını arttırmak amacı ile planlama yapmak, eğitimler, seminerler, çalıştaylar, konferanslar ve paneller düzenlemek ve kamuoyunu bilinçlendirmek."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Membran teknolojileri alanında akademik camiayı, kamu ve endüstriyel araştırma-geliştirme sektörünü ve kamuoyunu bilinçlendirir ve bu alanda farkındalık oluşturur.",
+     "istisna": "",
+     "alinti": "j) Membran teknolojileri alanında akademik camiayı, kamu ve endüstriyel araştırma-geliştirme sektörünü ve kamuoyunu bilinçlendirmek ve bu alanda farkındalık oluşturmak."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Merkezin ne işleri var?",
+     "kural": 1
+    },
+    {
+     "soru": "Membran filtreleri nasıl geliştiriliyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Membran otopsisi nedir?",
+     "kural": 5
+    },
+    {
+     "soru": "Membran deney sistemleri kim kullanıyor?",
+     "kural": 7
+    },
+    {
+     "soru": "Merkez hangi kurumlara danışmanlık veriyor?",
+     "kural": 9
+    },
+    {
+     "soru": "Uluslararası projelerde merkez yer alıyor mu?",
+     "kural": 10
+    },
+    {
+     "soru": "Merkez hangi eğitimleri düzenliyor?",
+     "kural": 12
+    }
+   ]
+  },
+  "19711_madde_7": {
+   "hash": "de93b6809b31",
+   "etiket": "Madde 7",
+   "baslik": "",
+   "kurallar": [],
+   "sorular": [
+    {
+     "soru": "Merkezi kimler yönetiyor?",
+     "kural": null
+    },
+    {
+     "soru": "Merkezin yönetiminde kimler yer alıyor?",
+     "kural": null
+    },
+    {
+     "soru": "Merkezin başında kimler var?",
+     "kural": null
+    }
+   ]
+  },
+  "19711_madde_8": {
+   "hash": "38662f90efe9",
+   "etiket": "Madde 8",
+   "baslik": "Merkez Müdürü ve Merkez Müdür Yardımcısı",
+   "kurallar": [
+    {
+     "kime": "Merkez Müdürü",
+     "kosul": "Rektör tarafından Üniversite öğretim üyeleri arasından görevlendirilmek",
+     "sonuc": "üç yıl için görevlendirilir",
+     "istisna": "",
+     "alinti": "Merkez Müdürü, Rektör tarafından Üniversite öğretim üyeleri arasından üç yıl için görevlendirilir."
+    },
+    {
+     "kime": "Süresi dolan Merkez Müdürü",
+     "kosul": "",
+     "sonuc": "aynı usulle yeniden görevlendirilebilir",
+     "istisna": "",
+     "alinti": "Süresi dolan Merkez Müdürü aynı usulle yeniden görevlendirilebilir."
+    },
+    {
+     "kime": "Süresini tamamlamadan ayrılan, görevden alınan veya Üniversite dışında üç aydan fazla görevlendirilen Merkez Müdürü",
+     "kosul": "",
+     "sonuc": "kalan süreyi tamamlamak üzere aynı usulle yenisi görevlendirilir",
+     "istisna": "",
+     "alinti": "Süresini tamamlamadan ayrılan, görevden alınan veya Üniversite dışında üç aydan fazla görevlendirilen Merkez Müdürünün yerine kalan süreyi tamamlamak üzere aynı usulle yenisi görevlendirilir."
+    },
+    {
+     "kime": "Merkez Müdür Yardımcısı",
+     "kosul": "Üniversite öğretim üyeleri arasından bir kişi olarak Rektör tarafından görevlendirilmek",
+     "sonuc": "üç yıl süreyle görevlendirilir",
+     "istisna": "",
+     "alinti": "Merkez Müdürüne çalışmalarında yardımcı olmak üzere, Üniversite öğretim üyeleri arasından bir kişi Merkez Müdür Yardımcısı olarak Rektör tarafından üç yıl süreyle görevlendirilir."
+    },
+    {
+     "kime": "Merkez Müdür Yardımcısı",
+     "kosul": "Merkez Müdürü görevden kısa süreli ayrılmalarında",
+     "sonuc": "vekil olarak bırakılır",
+     "istisna": "",
+     "alinti": "Merkez Müdürü görevden kısa süreli ayrılmalarında yardımcısını vekil olarak bırakır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Müdür kim tarafından seçiliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Müdürlük süresi kaç yıl?",
+     "kural": 1
+    },
+    {
+     "soru": "Süresi dolan müdür tekrar müdür olabilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Müdür görevinden önce ayrılırsa kim gelir?",
+     "kural": 3
+    },
+    {
+     "soru": "Yardımcı müdür kim tarafından atanır?",
+     "kural": 4
+    },
+    {
+     "soru": "Yardımcı müdür kaç yıl görev yapıyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Müdür kısa süreli giderse kim yerini alır?",
+     "kural": 5
+    }
+   ]
+  },
+  "19711_madde_9": {
+   "hash": "101de03854e5",
+   "etiket": "Madde 9",
+   "baslik": "Merkez Müdürünün görevleri",
+   "kurallar": [
+    {
+     "kime": "Merkez Müdürü",
+     "kosul": "",
+     "sonuc": "Merkezi temsil etmek",
+     "istisna": "",
+     "alinti": "a) Merkezi temsil etmek."
+    },
+    {
+     "kime": "Merkez Müdürü",
+     "kosul": "",
+     "sonuc": "Merkez ve bağlı birimler ile personelin düzenli çalışmasını sağlamak",
+     "istisna": "",
+     "alinti": "b) Merkez ve bağlı birimler ile personelin düzenli çalışmasını sağlamak."
+    },
+    {
+     "kime": "Merkez Müdürü",
+     "kosul": "",
+     "sonuc": "Merkez Yönetim Kurulu kararlarını uygulamak",
+     "istisna": "",
+     "alinti": "c) Merkez Yönetim Kurulu kararlarını uygulamak."
+    },
+    {
+     "kime": "Merkez Müdürü",
+     "kosul": "",
+     "sonuc": "Merkezin gelişmesi ile ilgili öncelikleri belirlemek ve bir sonraki yıla ait bütçe planlaması yapmak",
+     "istisna": "",
+     "alinti": "ç) Merkezin gelişmesi ile ilgili öncelikleri belirlemek ve bir sonraki yıla ait bütçe planlaması yapmak."
+    },
+    {
+     "kime": "Merkez Müdürü",
+     "kosul": "Her yeni yılın ilk çeyreğinde",
+     "sonuc": "Bir önceki yıla ait Merkezin çalışmalarını kapsayan bir faaliyet raporu ve bir sonraki yıla ait çalışma programı taslağı hazırlayıp Merkez Yönetim Kuruluna sunmak",
+     "istisna": "",
+     "alinti": "d) Her yeni yılın ilk çeyreğinde bir önceki yıla ait Merkezin çalışmalarını kapsayan bir faaliyet raporunu ve bir sonraki yıla ait çalışma programı taslağını hazırlayıp Merkez Yönetim Kuruluna sunmak."
+    }
+   ],
+   "sorular": []
+  },
+  "19711_madde_10": {
+   "hash": "af46a19ea6d9",
+   "etiket": "Madde 10",
+   "baslik": "Merkez Yönetim Kurulu",
+   "kurallar": [
+    {
+     "kime": "Merkez Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Merkez Müdürü, Merkez Müdür Yardımcısı ve Merkez Müdürünün önerisi ile Rektör tarafından görevlendirilen Üniversite öğretim üyeleri ve/veya istekleri halinde yurtiçi veya yurtdışı yükseköğretim kurumlarında çalışan öğretim üyeleri arasından üç yıl için seçilen üç öğretim üyesi olmak üzere toplam beş üyeden oluşur.",
+     "istisna": "",
+     "alinti": "Merkez Yönetim Kurulu; Merkez Müdürü, Merkez Müdür Yardımcısı ve Merkez Müdürünün önerisi ile Rektör tarafından görevlendirilen Üniversite öğretim üyeleri ve/veya istekleri halinde yurtiçi veya yurtdışı yükseköğretim kurumlarında çalışan öğretim üyeleri arasından üç yıl için seçilen üç öğretim üyesi olmak üzere toplam beş üyeden oluşur."
+    },
+    {
+     "kime": "Süresi biten üyeler",
+     "kosul": "",
+     "sonuc": "yeniden görevlendirilebilir.",
+     "istisna": "",
+     "alinti": "Süresi biten üyeler yeniden görevlendirilebilir."
+    },
+    {
+     "kime": "Süresi bitmeden ayrılanlar veya Üniversite dışında üç aydan daha fazla görevlendirilenler",
+     "kosul": "",
+     "sonuc": "kalan süreyi tamamlamak üzere yeni üyeler görevlendirilir.",
+     "istisna": "",
+     "alinti": "Süresi bitmeden ayrılanların veya Üniversite dışında üç aydan daha fazla görevlendirilenlerin yerine kalan süreyi tamamlamak üzere yeni üyeler görevlendirilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yönetim kurulu kimlerden oluşuyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Üye süresi dolunca tekrar seçilebilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Üye vaktinden önce ayrılırsa ne olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Üniversite dışında uzun süre görevli olan üyenin yerine kim girer?",
+     "kural": 3
+    },
+    {
+     "soru": "Yönetim kurulu kaç kişiden oluşuyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "19711_madde_11": {
+   "hash": "124e55fa3a82",
+   "etiket": "Madde 11",
+   "baslik": "Merkez Yönetim Kurulunun görevleri",
+   "kurallar": [
+    {
+     "kime": "Merkez Yönetim Kurulu",
+     "kosul": "Merkez Müdürünün başkanlığında ayda en az bir defa toplanmak",
+     "sonuc": "Merkezin etkinlikleri ve yönetimiyle ilgili konuları görüşüp karara bağlamak",
+     "istisna": "",
+     "alinti": "Merkez Müdürünün başkanlığında ayda en az bir defa toplanarak Merkezin etkinlikleri ve yönetimiyle ilgili konuları görüşüp karara bağlamak."
+    },
+    {
+     "kime": "Merkez Yönetim Kurulu",
+     "kosul": "Merkez Müdürü tarafından hazırlanan ve Merkez Yönetim Kurulunun uygun gördüğü faaliyet raporu ve çalışma programı",
+     "sonuc": "Senato'ya sunmak",
+     "istisna": "",
+     "alinti": "Merkez Müdürü tarafından hazırlanan ve Merkez Yönetim Kurulunun uygun gördüğü faaliyet raporu ve çalışma programını Senatoya sunmak."
+    },
+    {
+     "kime": "Merkez Yönetim Kurulu",
+     "kosul": "İlgili diğer mevzuat hükümleriyle verilen görevler",
+     "sonuc": "Yapmak",
+     "istisna": "",
+     "alinti": "İlgili diğer mevzuat hükümleriyle verilen görevleri yapmak."
+    },
+    {
+     "kime": "Merkez Yönetim Kurulu",
+     "kosul": "Merkez Müdürünce hazırlanan öneriler, Merkezin teknik ve idarî kadrolarının tespiti ve tayini ile ilgili konularda",
+     "sonuc": "İncelemek ve Rektöre teklif etmek",
+     "istisna": "",
+     "alinti": "Merkezin teknik ve idarî kadrolarının tespiti ve tayini ile ilgili konularda Merkez Müdürünce hazırlanan önerileri incelemek ve Rektöre teklif etmek."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yönetim kurulu ne sıklıkta toplanıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönetim kurulu toplantısında kim başkanlık yapıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönetim kurulu toplantısında ne hakkında karar alınıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Faaliyet raporu ve çalışma programı kime sunuluyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Faaliyet raporu ve çalışma programı kimin hazırladığına uygun olmalı?",
+     "kural": 2
+    },
+    {
+     "soru": "Teknik ve idari kadro tespitiyle ilgili öneriler kimin tarafından hazırlanıyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Teknik ve idari kadro tespitiyle ilgili öneriler kime teklif ediliyor?",
+     "kural": 4
+    }
+   ]
+  },
+  "19711_madde_12": {
+   "hash": "7ec035e7f959",
+   "etiket": "Madde 12",
+   "baslik": "Merkez Danışma Kurulu ve görevleri",
+   "kurallar": [
+    {
+     "kime": "Merkez Danışma Kurulu",
+     "kosul": "",
+     "sonuc": "Merkez Yönetim Kurulu tarafından önerilen ve Rektör tarafından görevlendirilen Üniversite öğretim üyelerinden ve istekleri halinde konuyla ilgili diğer üniversite, kamu ve özel sektör kurum ve kuruluş temsilcilerinden oluşur",
+     "istisna": "",
+     "alinti": "Merkez Danışma Kurulu; Merkez Yönetim Kurulu tarafından önerilen ve Rektör tarafından görevlendirilen Üniversite öğretim üyelerinden ve istekleri halinde konuyla ilgili diğer üniversite, kamu ve özel sektör kurum ve kuruluş temsilcilerinden oluşur."
+    },
+    {
+     "kime": "Merkez Danışma Kurulu",
+     "kosul": "",
+     "sonuc": "en fazla on üyeden oluşur",
+     "istisna": "",
+     "alinti": "Merkez Danışma Kurulu en fazla on üyeden oluşur."
+    },
+    {
+     "kime": "Merkez Danışma Kurulu üyeleri",
+     "kosul": "",
+     "sonuc": "görev süreleri üç yıldır",
+     "istisna": "",
+     "alinti": "Merkez Danışma Kurulu üyelerinin görev süreleri üç yıldır."
+    },
+    {
+     "kime": "Merkez Danışma Kurulu",
+     "kosul": "yılda en az iki kez toplanarak",
+     "sonuc": "Merkezin çalışma alanına giren konularda görüşlerini açıklamak, bu görüşlerin tartışılmasını sağlamak ve yeni çalışma konuları üzerinde görüş bildirmek",
+     "istisna": "",
+     "alinti": "Merkez Danışma Kurulunun görevi; yılda en az iki kez toplanarak, Merkezin çalışma alanına giren konularda görüşlerini açıklamak, bu görüşlerin tartışılmasını sağlamak ve yeni çalışma konuları üzerinde görüş bildirmektir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Danışma kurulu kimlerden oluşur?",
+     "kural": 1
+    },
+    {
+     "soru": "Danışma kurulu en fazla kaç kişiden oluşabilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Danışma kurulu üyeleri kaç yıl görevde kalır?",
+     "kural": 3
+    },
+    {
+     "soru": "Danışma kurulu yılda kaç kez toplanmalı?",
+     "kural": 4
+    },
+    {
+     "soru": "Danışma kurulu ne işe yarar?",
+     "kural": 4
+    }
+   ]
+  },
+  "19711_madde_13": {
+   "hash": "72767f73af42",
+   "etiket": "Madde 13",
+   "baslik": "Merkez çalışma ve uygulama birimleri",
+   "kurallar": [
+    {
+     "kime": "Merkez Müdürü",
+     "kosul": "Merkez çalışma ve uygulama birimleri ile laboratuvar, atölye ve benzeri alt birimlerin oluşturulması önerilmek istendiğinde",
+     "sonuc": "öneri yapar",
+     "istisna": "",
+     "alinti": "Merkez Müdürünün önerisi üzerine"
+    },
+    {
+     "kime": "Üniversite Yönetim Kurulu",
+     "kosul": "Merkez Müdürü tarafından önerilen Merkez çalışma ve uygulama birimleri ile laboratuvar, atölye ve benzeri alt birimler",
+     "sonuc": "olumlu görüş verir",
+     "istisna": "",
+     "alinti": "Üniversite Yönetim Kurulunun olumlu görüşü ile"
+    },
+    {
+     "kime": "Rektör",
+     "kosul": "Merkez Müdürü önerisi ve Üniversite Yönetim Kurulu olumlu görüşü ile",
+     "sonuc": "Merkez çalışma ve uygulama birimleri ile laboratuvar, atölye ve benzeri alt birimleri oluşturur",
+     "istisna": "",
+     "alinti": "Rektör tarafından oluşturulur"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Merkezde yeni bir laboratuvar açmak istersek kim öneri yapar?",
+     "kural": 1
+    },
+    {
+     "soru": "Yeni bir atölye kurmak için yönetim kurulu ne yapmalı?",
+     "kural": 2
+    },
+    {
+     "soru": "Sonunda yeni birim kim tarafından açılır?",
+     "kural": 3
+    }
+   ]
+  },
+  "19711_madde_14": {
+   "hash": "ff1f0ffb3d2c",
+   "etiket": "Madde 14",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "bu yönetmelik",
+     "kosul": "hüküm bulunmayan haller",
+     "sonuc": "ilişkin diğer mevzuat hükümleri uygulanır",
+     "istisna": "",
+     "alinti": "Bu Yönetmelikte hüküm bulunmayan hallerde, ilgili diğer mevzuat hükümleri uygulanır."
+    }
+   ],
+   "sorular": []
+  },
+  "19711_madde_15": {
+   "hash": "eb62a6f63b34",
+   "etiket": "Madde 15",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "yayımı tarihinde",
+     "sonuc": "yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer."
+    }
+   ],
+   "sorular": []
+  },
+  "19711_madde_16": {
+   "hash": "961137624cbc",
+   "etiket": "Madde 16",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörü",
+     "kosul": "",
+     "sonuc": "Bu Yönetmelik hükümlerini yürütür",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik hükümlerini İstanbul Teknik Üniversitesi Rektörü yürütür."
+    }
+   ],
+   "sorular": []
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "grup": "MEMTEK Uygulama ve Araştırma Merkezi",
+  "anahtar": [
+   "MEMTEK Yönetmeliği",
+   "MEMTEK Merkez Yönetim Kurulu",
+   "MEMTEK Merkez Danışma Kurulu",
+   "MEMTEK Merkez Müdürü",
+   "Ulusal Membran Teknolojileri Uygulama ve Araştırma Merkezi"
+  ]
+ }
+}

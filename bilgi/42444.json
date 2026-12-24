@@ -1,0 +1,1639 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ YAZ ÖĞRETİMİ YÖNETMELİĞİ",
+ "maddeler": {
+  "42444_madde_1": {
+   "hash": "5a3f8c064de4",
+   "etiket": "Madde 1",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi'ne bağlı bölümler, yüksekokul, meslek yüksekokulu, fakülte, konservatuar, enstitü",
+     "kosul": "yaz öğretimi yürütülmesi",
+     "sonuc": "yaz öğretimine ilişkin usul ve esasların düzenlenmesi",
+     "istisna": "",
+     "alinti": "Bu Yönetmeliğin amacı; İstanbul Teknik Üniversitesine bağlı bölümler, yüksekokul, meslek yüksekokulu, fakülte, konservatuar, enstitüde yürütülen yaz öğretimine ilişkin usul ve esasları düzenlemektir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yaz dersleri hangi birimlerde açılabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu kurallar hangi okullarda geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz öğretimi için neye göre işlem yapılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz dersleri kimler tarafından düzenlenir?",
+     "kural": 1
+    }
+   ]
+  },
+  "42444_madde_2": {
+   "hash": "1121bc7d051f",
+   "etiket": "Madde 2",
+   "baslik": "Kapsam",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi'ne bağlı bölümler, yüksekokul, meslek yüksekokulu, fakülte, konservatuar, enstitü",
+     "kosul": "yaz öğretimi yürütülmesi",
+     "sonuc": "Bu Yönetmelik'in hükümleri kapsanır",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik; İstanbul Teknik Üniversitesine bağlı bölümler, yüksekokul, meslek yüksekokulu, fakülte, konservatuar, enstitüde yürütülen yaz öğretimine ilişkin hükümleri kapsar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yaz dersleri hangi bölümlerde açılabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Yüksekokullarda yaz öğretimi var mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Meslek yüksekokulları yaz ders verebilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Fakültelerde yaz öğretimi yapılıyor mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Konservatuarlarda yaz dersleri açılabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Enstitülerde yaz öğretimi var mı?",
+     "kural": 1
+    }
+   ]
+  },
+  "42444_madde_3": {
+   "hash": "6a46f6b51cec",
+   "etiket": "Madde 3",
+   "baslik": "Dayanak",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "",
+     "sonuc": "Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 14 üncü maddesine dayanılarak hazırlanmıştır.",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik; 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 14 üncü maddesine dayanılarak hazırlanmıştır."
+    }
+   ],
+   "sorular": []
+  },
+  "42444_madde_4": {
+   "hash": "5d39024bebea",
+   "etiket": "Madde 4",
+   "baslik": "Tanımlar",
+   "kurallar": [
+    {
+     "kime": "Enstitü",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesine bağlı lisansüstü eğitim-öğretim yapan enstitüyü ifade eder.",
+     "istisna": "",
+     "alinti": "a) Enstitü: İstanbul Teknik Üniversitesine bağlı lisansüstü eğitim-öğretim yapan enstitüyü,"
+    },
+    {
+     "kime": "Fakülte",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesine bağlı fakülteleri ifade eder.",
+     "istisna": "",
+     "alinti": "b) Fakülte: İstanbul Teknik Üniversitesine bağlı fakülteleri,"
+    },
+    {
+     "kime": "İlgili yönetim kurulu",
+     "kosul": "",
+     "sonuc": "İlgili yüksekokul, meslek yüksekokulu, fakülte, konservatuar, enstitü yönetim kurulunu ifade eder.",
+     "istisna": "",
+     "alinti": "c) İlgili yönetim kurulu: İlgili yüksekokul, meslek yüksekokulu, fakülte, konservatuar, enstitü yönetim kurulunu,"
+    },
+    {
+     "kime": "Konservatuar",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesine bağlı Türk Musikisi Devlet Konservatuarını ifade eder.",
+     "istisna": "",
+     "alinti": "ç) Konservatuar: İstanbul Teknik Üniversitesine bağlı Türk Musikisi Devlet Konservatuarını,"
+    },
+    {
+     "kime": "Meslek Yüksekokulu",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Siber Güvenlik Meslek Yüksekokulunu ifade eder.",
+     "istisna": "",
+     "alinti": "d) Meslek Yüksekokulu: İstanbul Teknik Üniversitesi Siber Güvenlik Meslek Yüksekokulunu,"
+    },
+    {
+     "kime": "Öğrenci İşleri Daire Başkanlığı",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Öğrenci İşleri Daire Başkanlığını ifade eder.",
+     "istisna": "",
+     "alinti": "e) Öğrenci İşleri Daire Başkanlığı: İstanbul Teknik Üniversitesi Öğrenci İşleri Daire Başkanlığını,"
+    },
+    {
+     "kime": "Rektör",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Rektörünü ifade eder.",
+     "istisna": "",
+     "alinti": "f) Rektör: İstanbul Teknik Üniversitesi Rektörünü,"
+    },
+    {
+     "kime": "Senato",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Senatosunu ifade eder.",
+     "istisna": "",
+     "alinti": "g) Senato: İstanbul Teknik Üniversitesi Senatosunu,"
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesini ifade eder.",
+     "istisna": "",
+     "alinti": "ğ) Üniversite: İstanbul Teknik Üniversitesini,"
+    },
+    {
+     "kime": "Yüksekokul",
+     "kosul": "",
+     "sonuc": "Yabancı Diller Yüksekokulunu ifade eder.",
+     "istisna": "",
+     "alinti": "h) Yüksekokul: Yabancı Diller Yüksekokulunu,"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Enstitü ne demek?",
+     "kural": 1
+    },
+    {
+     "soru": "Fakülte kime atıfta bulunur?",
+     "kural": 2
+    },
+    {
+     "soru": "İlgili yönetim kurulu hangi birimleri kapsar?",
+     "kural": 3
+    },
+    {
+     "soru": "Konservatuar hangi üniversiteye bağlı?",
+     "kural": 4
+    },
+    {
+     "soru": "Meslek Yüksekokulu hangisidir?",
+     "kural": 5
+    },
+    {
+     "soru": "Öğrenci İşleri Daire Başkanlığı neyi ifade eder?",
+     "kural": 6
+    },
+    {
+     "soru": "Rektör kimdir?",
+     "kural": 7
+    },
+    {
+     "soru": "Senato neyi kapsar?",
+     "kural": 8
+    },
+    {
+     "soru": "Üniversite kelimesi hangi okulu gösterir?",
+     "kural": 9
+    },
+    {
+     "soru": "Yüksekokul hangi yüksekokulu ifade eder?",
+     "kural": 10
+    }
+   ]
+  },
+  "42444_madde_5": {
+   "hash": "fd8b6fbaeb14",
+   "etiket": "Madde 5",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "üniversite",
+     "kosul": "ön lisans, lisans ve lisansüstü programlarında yer alan tüm dersler",
+     "sonuc": "verilmeleri gereken güz ve bahar yarıyıllarında açılmalıdır",
+     "istisna": "",
+     "alinti": "Üniversitenin ön lisans, lisans ve lisansüstü programlarında yer alan tüm derslerin, verilmeleri gereken güz ve bahar yarıyıllarında açılması zorunludur."
+    },
+    {
+     "kime": "üniversite",
+     "kosul": "bu dersler",
+     "sonuc": "yaz öğretimi programına ertelenemez",
+     "istisna": "",
+     "alinti": "Bu derslerin açılması yaz öğretimi programına ertelenemez."
+    },
+    {
+     "kime": "üniversite",
+     "kosul": "ön lisans, lisans ve lisansüstü programlarında yer alan tüm dersler",
+     "sonuc": "verilmeleri gereken güz ve bahar yarıyıllarında açılması zorunludur",
+     "istisna": "",
+     "alinti": "Üniversitenin ön lisans, lisans ve lisansüstü programlarında yer alan tüm derslerin, verilmeleri gereken güz ve bahar yarıyıllarında açılması zorunludur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Güz ve bahar dönemlerinde verilecek dersler yaz dönemine ertelenebilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Tüm dersler ilk yarıyılında mı açılmalı?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz dersine geçirilebilecek ders var mı?",
+     "kural": 2
+    },
+    {
+     "soru": "Dersleri yaz dönemine mi bırakabiliriz?",
+     "kural": 2
+    }
+   ]
+  },
+  "42444_madde_6": {
+   "hash": "638c1681a537",
+   "etiket": "Madde 6",
+   "baslik": "Ders açılması ve süre",
+   "kurallar": [
+    {
+     "kime": "Senato",
+     "kosul": "",
+     "sonuc": "yaz öğretiminin öğrenim süresini, kayıt, öğretim ve sınav tarihlerini belirler",
+     "istisna": "",
+     "alinti": "Yaz öğretiminin öğrenim süresi, kayıt, öğretim ve sınav tarihleri Senato tarafından belirlenir."
+    },
+    {
+     "kime": "her ders",
+     "kosul": "yaz öğretiminde açılırsa",
+     "sonuc": "güz veya bahar yarıyılında yapılan toplam ders saati kadar ders yapılır",
+     "istisna": "",
+     "alinti": "Yaz öğretiminde açılan her ders için, güz veya bahar yarıyılında yapılan toplam ders saati kadar ders yapılır."
+    },
+    {
+     "kime": "Yaz Öğretimi Koordinasyon Kurulu",
+     "kosul": "her yıl Senato tarafından seçilir ve üç öğretim üyesinden oluşur",
+     "sonuc": "yaz öğretimini organize eder",
+     "istisna": "",
+     "alinti": "Yaz öğretimi, her yıl Senato tarafından seçilen ve üç öğretim üyesinden oluşan Yaz Öğretimi Koordinasyon Kurulu tarafından organize edilir."
+    },
+    {
+     "kime": "bölümler (fakülte/konservatuar/meslek yüksekokulu) ve ana bilim dalları (enstitü)",
+     "kosul": "olumlu görüşü bulunursa",
+     "sonuc": "ilişki yönetim kurulu onayıyla ders açılır ve Öğrenci İşleri Daire Başkanlığı tarafından ilan edilir",
+     "istisna": "",
+     "alinti": "Yaz öğretiminde dersler, fakültelerde/konservatuarda/meslek yüksekokulunda bölümlerin, enstitüde ana bilim dallarının olumlu görüşü üzerine ilgili yönetim kurulunun onayı ile açılır ve Öğrenci İşleri Daire Başkanlığı tarafından ilan edilir."
+    },
+    {
+     "kime": "Öğrenciler",
+     "kosul": "yaz öğretimi kayıt haftası içerisinde",
+     "sonuc": "bu derslere kaydolurlar",
+     "istisna": "",
+     "alinti": "Öğrenciler yaz öğretimi kayıt haftası içerisinde bu derslere kaydolurlar."
+    },
+    {
+     "kime": "Yaz Öğretimi Koordinasyon Kurulu",
+     "kosul": "ders kayıt tarihleri sonunda dersler kapatılırsa",
+     "sonuc": "gerekçeli raporu ile belirlenir ve kapatılan dersler Öğrenci İşleri Daire Başkanlığı tarafından ilan edilir",
+     "istisna": "",
+     "alinti": "Ders kayıt tarihleri sonunda kapatılan dersler Yaz Öğretimi Koordinasyon Kurulunun gerekçeli raporu ile belirlenir ve kapatılan dersler Öğrenci İşleri Daire Başkanlığı tarafından ilan edilir."
+    },
+    {
+     "kime": "ilişki yönetim kurulu",
+     "kosul": "yüksekokulda yapılan ingilizce hazırlık eğitiminin yaz öğretimine ilişkin koşulları belirlenirse",
+     "sonuc": "yüksekokul tarafından ilan edilir",
+     "istisna": "",
+     "alinti": "Yüksekokulda yapılan ingilizce hazırlık eğitiminin yaz öğretimine ilişkin koşulları ilgili yönetim kurulu tarafından belirlenir ve yüksekokul tarafından ilan edilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yaz dersleri ne zaman başlıyor ve bitiyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz dersine kayıt olmam için son tarih ne zaman?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınavlar hangi hafta yapılıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz dersine nasıl kayıt olabilirim?",
+     "kural": 5
+    },
+    {
+     "soru": "Kayıt süresi geçtiyse yine ders alabilir miyim?",
+     "kural": 5
+    },
+    {
+     "soru": "Ders açılmıyorsa bunu kim duyuruyor?",
+     "kural": 6
+    },
+    {
+     "soru": "Hazırlık sınıfı yaz dersine girer mi?",
+     "kural": 7
+    }
+   ]
+  },
+  "42444_madde_7": {
+   "hash": "3e6d1296ba70",
+   "etiket": "Madde 7",
+   "baslik": "Ders kaydı",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "yaz öğretiminde",
+     "sonuc": "ön koşulsuz ve ön koşulunu sağladığı dersleri alabilir",
+     "istisna": "",
+     "alinti": "Yaz öğretiminde öğrenci ön koşulsuz ve ön koşulunu sağladığı dersleri alabilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yaz öğretiminde",
+     "sonuc": "bitirme çalışması, tasarım projesi dersleri, lisansüstü tez çalışmaları ve yeterlik aşaması dersleri alınamaz",
+     "istisna": "",
+     "alinti": "Yaz öğretiminde bitirme çalışması, tasarım projesi dersleri, lisansüstü tez çalışmaları ve yeterlik aşaması dersleri alınamaz."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bir yaz öğretimi döneminde",
+     "sonuc": "Üniversite içinden ve dışından en fazla 12 kredilik ders alabilir",
+     "istisna": "",
+     "alinti": "Bir yaz öğretimi döneminde öğrenci, Üniversite içinden ve dışından en fazla 12 kredilik ders alabilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "öğrenimi boyunca",
+     "sonuc": "en fazla 9 kredilik dersi başka üniversiteden alabilir",
+     "istisna": "",
+     "alinti": "Bir öğrenci öğrenimi boyunca en fazla 9 kredilik dersi başka üniversiteden alabilir."
+    },
+    {
+     "kime": "diğer yükseköğretim kurumu",
+     "kosul": "başka üniversiteden, Üniversite yaz öğretimine kayıt yaptıran öğrencinin yaz öğretiminde alıp başardığı dersler varsa",
+     "sonuc": "dersin adını, kredisini ve başarı notunu gösteren bir belge verilir; bu belge Öğrenci İşleri Daire Başkanlığı tarafından düzenlenir ve öğrencinin kayıtlı olduğu yükseköğretim kurumuna iletilir",
+     "istisna": "",
+     "alinti": "Başka üniversitelerden, Üniversite yaz öğretimine kayıt yaptıran öğrencilere, yaz öğretiminde alıp başardıkları derslerin adını, kredisini ve başarı notunu gösteren bir belge verilir. Bu belge Öğrenci İşleri Daire Başkanlığı tarafından düzenlenir ve öğrencinin kayıtlı olduğu yükseköğretim kurumuna iletilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yaz dersine kayıt olurken şart aranır mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz döneminde bitirme projesi alabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Yazda en fazla kaç kredi ders alabilirim?",
+     "kural": 3
+    },
+    {
+     "soru": "Başka üniversiteden yaz dersine kayıt olabilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Başka üniversitedeki yaz dersimi onaylatabilir miyim?",
+     "kural": 5
+    }
+   ]
+  },
+  "42444_madde_8": {
+   "hash": "cbe1a242c30b",
+   "etiket": "Madde 8",
+   "baslik": "Başka üniversiteden ders alma",
+   "kurallar": [
+    {
+     "kime": "Üniversite öğrencileri",
+     "kosul": "Üniversite dışındaki bir üniversitede açılan yaz öğretimi dersini almak istiyorlar",
+     "sonuc": "Dili aynı veya farklı, kredisi eşit veya daha fazla, içeriği eşdeğer olmak kaydı ile bölüm kurulunun olumlu görüşü ve ilgili yönetim kurulu kararı ile alabilirler",
+     "istisna": "",
+     "alinti": "Üniversite öğrencileri, Üniversite dışındaki bir üniversitede açılan yaz öğretimi dersini, dili aynı veya farklı, kredisi eşit veya daha fazla, içeriği eşdeğer olmak kaydı ile bölüm kurulunun olumlu görüşü ve ilgili yönetim kurulu kararı ile alabilirler."
+    },
+    {
+     "kime": "Üniversite öğrencileri",
+     "kosul": "Üniversitede İngilizce olan bir ders almak istiyorlar",
+     "sonuc": "Farklı bir dilde alınamaz",
+     "istisna": "",
+     "alinti": "Üniversitede İngilizce olan bir ders farklı bir dilde alınamaz."
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Üniversite dışındaki bir üniversiteden ders alınabilmesi için; öğrencinin Üniversiteye yerleştiği yıl itibarıyla, ilgili üniversitenin programının Yükseköğretim Kurumları Sınavı yerleştirme taban puanı, Üniversitedeki programın taban puanına eşit veya daha yüksekse",
+     "sonuc": "Ders alınabilir",
+     "istisna": "",
+     "alinti": "Üniversite dışındaki bir üniversiteden ders alınabilmesi için; öğrencinin Üniversiteye yerleştiği yıl itibarıyla, ilgili üniversitenin programının Yükseköğretim Kurumları Sınavı yerleştirme taban puanının, Üniversitedeki programın taban puanına eşit veya daha yüksek olması gerekir."
+    },
+    {
+     "kime": "Dördüncü sınıf öğrencileri",
+     "kosul": "Almak istedikleri dersin ilgili yaz öğretiminde Üniversitede açılmaması durumunda",
+     "sonuc": "Yükseköğretim Kurulu tarafından belirlenen Araştırma Üniversitelerinden de ders alabilirler",
+     "istisna": "",
+     "alinti": "Dördüncü sınıf öğrencileri, almak istedikleri dersin ilgili yaz öğretiminde Üniversitede açılmaması durumunda, Yükseköğretim Kurulu tarafından belirlenen Araştırma Üniversitelerinden de ders alabilirler."
+    },
+    {
+     "kime": "Öğrenciler",
+     "kosul": "Yurt dışındaki yükseköğretim kurumlarından Üniversite ile anlaşması olanlar ile QS Dünya Üniversite Sıralamalarında Üniversiteye eşit veya yüksek olan kurumlardan ders alınmak istendiğinde",
+     "sonuc": "Ders alınabilir",
+     "istisna": "",
+     "alinti": "Yurt dışındaki yükseköğretim kurumlarından Üniversite ile anlaşması olanlar ile QS Dünya Üniversite Sıralamalarında Üniversiteye eşit veya yüksek olan kurumlardan ders alınabilir."
+    },
+    {
+     "kime": "Diğer üniversitelerden alınan dersler",
+     "kosul": "Üniversitedeki karşılığı CC’nin altında olan notlar",
+     "sonuc": "Üniversitede kabul edilmez",
+     "istisna": "",
+     "alinti": "Diğer üniversitelerden alınan derslerden Üniversitedeki karşılığı CC’nin altında olan notlar Üniversitede kabul edilmez."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Başka üniversiteden ders alabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "İngilizce dersimi başka bir dilde alabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Diğer üniversiteden ders almak için puanım yeterli mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Dördüncü sınıfım ve ders burada açılmıyorsa başka üniversiteden alabilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Yurt dışından ders alabilir miyim?",
+     "kural": 5
+    },
+    {
+     "soru": "Notum CC'nin altındaysa dersim kabul edilir mi?",
+     "kural": 6
+    }
+   ]
+  },
+  "42444_madde_9": {
+   "hash": "bef41287df33",
+   "etiket": "Madde 9",
+   "baslik": "Değerlendirme",
+   "kurallar": [
+    {
+     "kime": "Yaz öğretiminde açılan dersler",
+     "kosul": "",
+     "sonuc": "Üniversite tarafından kabul edilen ilgili usul ve esaslara göre değerlendirilir ve notlandırılır",
+     "istisna": "",
+     "alinti": "Yaz öğretiminde açılan derslerin değerlendirilmesi ve notlandırılması Üniversite tarafından kabul edilen ilgili usul ve esaslara göre yapılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yaz derslerinin notu nasıl verilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz dersleri nasıl değerlendirilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz derslerinin notunu kim belirler?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz dersleri için hangi kurallar geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz derslerinin notu nasıl hesaplanır?",
+     "kural": 1
+    }
+   ]
+  },
+  "42444_madde_10": {
+   "hash": "9b4579749fa0",
+   "etiket": "Madde 10",
+   "baslik": "Diğer hükümler",
+   "kurallar": [
+    {
+     "kime": "özel öğrenci",
+     "kosul": "ders alma ile ilgili hususlarda",
+     "sonuc": "Üniversite tarafından kabul edilen ilgili usul ve esaslar uygulanır",
+     "istisna": "",
+     "alinti": "Özel öğrenci olarak ders alma ile ilgili hususlarda Üniversite tarafından kabul edilen ilgili usul ve esaslar uygulanır."
+    },
+    {
+     "kime": "yaz öğretiminde geçen süre",
+     "kosul": "",
+     "sonuc": "eğitim-öğretim süresinden sayılmaz",
+     "istisna": "",
+     "alinti": "Yaz öğretiminde geçen süre eğitim-öğretim süresinden sayılmaz."
+    },
+    {
+     "kime": "yaz öğretiminin verildiği eğitim-öğretim yılının bahar yarıyılı sonu itibarıyla azamî süresi dolan öğrenciler",
+     "kosul": "",
+     "sonuc": "yaz öğretiminden yararlanabilirler",
+     "istisna": "",
+     "alinti": "Yaz öğretiminin verildiği eğitim-öğretim yılının bahar yarıyılı sonu itibarıyla azamî süresi dolan öğrenciler de yaz öğretiminden yararlanabilirler."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "yaz öğretimi sınav döneminde",
+     "sonuc": "ek sınav I, ek sınav II hakları kullanılamaz",
+     "istisna": "",
+     "alinti": "Yaz öğretimi sınav döneminde; ek sınav I, ek sınav II hakları kullanılamaz."
+    },
+    {
+     "kime": "sınırsız sınav hakkı kullanma durumunda olan öğrenciler",
+     "kosul": "iliğli dersin yaz öğretiminde açık olması durumunda kayıt yaptırmak koşulu ile",
+     "sonuc": "yaz öğretimi sonu sınavına girebilirler",
+     "istisna": "",
+     "alinti": "Sınırsız sınav hakkı kullanma durumunda olan öğrenciler, ilgili dersin yaz öğretiminde açık olması durumunda kayıt yaptırmak koşulu ile yaz öğretimi sonu sınavına girebilirler."
+    },
+    {
+     "kime": "yaz öğretimi sonunda mezuniyet durumuna gelen öğrenciler",
+     "kosul": "",
+     "sonuc": "diplomaları verilir",
+     "istisna": "",
+     "alinti": "Yaz öğretimi sonunda mezuniyet durumuna gelen öğrencilere diplomaları verilir."
+    },
+    {
+     "kime": "yaz öğretimi sonunda mezuniyet durumuna gelen öğrenciler",
+     "kosul": "",
+     "sonuc": "sınıf sıralaması, yaz öğretimi dönemi belirtilmek suretiyle yapılır",
+     "istisna": "",
+     "alinti": "Bu öğrencilerin sınıf sıralaması, yaz öğretimi dönemi belirtilmek suretiyle yapılır."
+    },
+    {
+     "kime": "yaz öğretiminde ders veren öğretim elemanları",
+     "kosul": "",
+     "sonuc": "2914 sayılı Yükseköğretim Personel Kanununun 11 inci maddesi hükümleri uygulanır",
+     "istisna": "",
+     "alinti": "Yaz öğretiminde ders veren öğretim elemanlarına, 2914 sayılı Yükseköğretim Personel Kanununun 11 inci maddesi hükümleri uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Özel öğrenci olarak ders alabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz dersleri normal süreyi mi uzatır?",
+     "kural": 2
+    },
+    {
+     "soru": "Süre dolmuşsa yaz dersine girebilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Yaz sınavında ek sınav hakkı kullanabilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Sınırsız sınav hakkım varsa yaz dersine kayıt olabilir miyim?",
+     "kural": 5
+    },
+    {
+     "soru": "Yaz dersinden bitirince diplomi mı verilir?",
+     "kural": 6
+    },
+    {
+     "soru": "Sınıf sıralaması nasıl yapılır?",
+     "kural": 7
+    }
+   ]
+  },
+  "42444_madde_11": {
+   "hash": "633859a0da78",
+   "etiket": "Madde 11",
+   "baslik": "Yaz öğretimi ücreti",
+   "kurallar": [
+    {
+     "kime": "Yaz Öğretimi Koordinasyon Kurulu",
+     "kosul": "",
+     "sonuc": "Yaz öğretimi ücreti önerisinde bulunur",
+     "istisna": "",
+     "alinti": "Yaz Öğretimi Koordinasyon Kurulunun önerisi üzerine ve Senato tarafından belirlenir."
+    },
+    {
+     "kime": "Senato",
+     "kosul": "",
+     "sonuc": "Yaz öğretimi ücretini belirler",
+     "istisna": "",
+     "alinti": "Yaz Öğretimi Koordinasyon Kurulunun önerisi üzerine ve Senato tarafından belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yaz dersinin ücreti kimler tarafından belirlenir?",
+     "kural": 2
+    },
+    {
+     "soru": "Yaz dersine kayıt olurken ne kadar para ödemem gerekiyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Yaz öğretimi ücreti kimin önerisiyle karar verilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz ders ücreti senato tarafından mı onaylanıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Yaz ders ücreti nasıl hesaplanıyor?",
+     "kural": 2
+    }
+   ]
+  },
+  "42444_madde_12": {
+   "hash": "2c2e69c9f5c8",
+   "etiket": "Madde 12",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Yaz Öğretimi Yönetmeliği",
+     "kosul": "Bu Yönetmelikte hüküm bulunmayan haller",
+     "sonuc": "2547 sayılı Kanun ve ilgili diğer mevzuat hükümleri uygulanır",
+     "istisna": "",
+     "alinti": "Bu Yönetmelikte hüküm bulunmayan hallerde 2547 sayılı Kanun ve ilgili diğer mevzuat hükümleri uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönetmelikte yazılamayan bir durum olursa ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönetmelikte yoksa hangi kanun geçerli olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz dersleriyle ilgili bir konu burada yoksa ne yapılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Diğer mevzuat ne zaman devreye girer?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönetmelikte eksik bir şey varsa hangi kurallar uygulanır?",
+     "kural": 1
+    }
+   ]
+  },
+  "42444_madde_13": {
+   "hash": "83700a00ffa4",
+   "etiket": "Madde 13",
+   "baslik": "Yürürlükten kaldırılan yönetmelik",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Yaz Öğretimi Yönetmeliği",
+     "kosul": "",
+     "sonuc": "yürürlükten kaldırılmıştır",
+     "istisna": "",
+     "alinti": "7/10/2000 tarihli ve 24193 sayılı Resmî Gazete’de yayımlanan İstanbul Teknik Üniversitesi Yaz Öğretimi Yönetmeliği yürürlükten kaldırılmıştır."
+    }
+   ],
+   "sorular": []
+  },
+  "42444_madde_14": {
+   "hash": "eb62a6f63b34",
+   "etiket": "Madde 14",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "yayımı tarihinde",
+     "sonuc": "yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönetmelik ne zaman geçerli olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönetmelik hangi tarihten itibaren uygulanır?",
+     "kural": 1
+    },
+    {
+     "soru": "Yayımlandığı gün mı yürürlüğe girer?",
+     "kural": 1
+    }
+   ]
+  },
+  "42444_madde_15": {
+   "hash": "961137624cbc",
+   "etiket": "Madde 15",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörü",
+     "kosul": "",
+     "sonuc": "Bu Yönetmelik hükümlerini yürütür",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik hükümlerini İstanbul Teknik Üniversitesi Rektörü yürütür."
+    }
+   ],
+   "sorular": []
+  }
+ },
+ "baglar": [
+  {
+   "a": "42444_madde_1#1",
+   "b": "42444_madde_10#4",
+   "tur": "istisna"
+  },
+  {
+   "a": "42444_madde_1#1",
+   "b": "42444_madde_2#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_1#1",
+   "b": "42444_madde_4#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_1#1",
+   "b": "42444_madde_6#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_1#1",
+   "b": "42444_madde_7#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_1#1",
+   "b": "42444_madde_7#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "42444_madde_1#1",
+   "b": "42444_madde_7#3",
+   "tur": "derece"
+  },
+  {
+   "a": "42444_madde_1#1",
+   "b": "42444_madde_8#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_1#1",
+   "b": "42444_madde_9#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_10#1",
+   "b": "42444_madde_1#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_10#1",
+   "b": "42444_madde_2#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_10#2",
+   "b": "42444_madde_6#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_10#3",
+   "b": "42444_madde_10#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_10#3",
+   "b": "42444_madde_7#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_10#3",
+   "b": "42444_madde_7#3",
+   "tur": "derece"
+  },
+  {
+   "a": "42444_madde_10#4",
+   "b": "42444_madde_7#2",
+   "tur": "derece"
+  },
+  {
+   "a": "42444_madde_10#5",
+   "b": "42444_madde_10#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_10#5",
+   "b": "42444_madde_6#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_10#5",
+   "b": "42444_madde_7#3",
+   "tur": "derece"
+  },
+  {
+   "a": "42444_madde_10#5",
+   "b": "42444_madde_8#1",
+   "tur": "istisna"
+  },
+  {
+   "a": "42444_madde_10#5",
+   "b": "42444_madde_8#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "42444_madde_10#5",
+   "b": "42444_madde_8#5",
+   "tur": "istisna"
+  },
+  {
+   "a": "42444_madde_10#5",
+   "b": "42444_madde_8#6",
+   "tur": "istisna"
+  },
+  {
+   "a": "42444_madde_10#6",
+   "b": "42444_madde_10#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_10#6",
+   "b": "42444_madde_12#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_10#7",
+   "b": "42444_madde_12#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_11#1",
+   "b": "42444_madde_1#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_11#1",
+   "b": "42444_madde_11#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_11#1",
+   "b": "42444_madde_2#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_11#1",
+   "b": "42444_madde_6#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_11#2",
+   "b": "42444_madde_6#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_11#2",
+   "b": "42444_madde_6#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_12#1",
+   "b": "42444_madde_1#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_12#1",
+   "b": "42444_madde_14#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_12#1",
+   "b": "42444_madde_2#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_14#1",
+   "b": "42444_madde_1#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_14#1",
+   "b": "42444_madde_10#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_14#1",
+   "b": "42444_madde_10#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_14#1",
+   "b": "42444_madde_10#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_14#1",
+   "b": "42444_madde_10#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_14#1",
+   "b": "42444_madde_10#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_14#1",
+   "b": "42444_madde_10#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_14#1",
+   "b": "42444_madde_10#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_14#1",
+   "b": "42444_madde_10#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_14#1",
+   "b": "42444_madde_11#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_14#1",
+   "b": "42444_madde_11#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_14#1",
+   "b": "42444_madde_2#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_14#1",
+   "b": "42444_madde_4#8",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_14#1",
+   "b": "42444_madde_4#9",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_14#1",
+   "b": "42444_madde_5#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_14#1",
+   "b": "42444_madde_5#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_14#1",
+   "b": "42444_madde_5#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_14#1",
+   "b": "42444_madde_6#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_14#1",
+   "b": "42444_madde_6#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_14#1",
+   "b": "42444_madde_6#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_14#1",
+   "b": "42444_madde_6#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_14#1",
+   "b": "42444_madde_7#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_14#1",
+   "b": "42444_madde_8#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_2#1",
+   "b": "42444_madde_10#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_2#1",
+   "b": "42444_madde_10#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "42444_madde_2#1",
+   "b": "42444_madde_10#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_2#1",
+   "b": "42444_madde_10#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_2#1",
+   "b": "42444_madde_10#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_2#1",
+   "b": "42444_madde_10#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_2#1",
+   "b": "42444_madde_11#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_2#1",
+   "b": "42444_madde_5#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "42444_madde_2#1",
+   "b": "42444_madde_5#3",
+   "tur": "paralel"
+  },
+  {
+   "a": "42444_madde_2#1",
+   "b": "42444_madde_6#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_2#1",
+   "b": "42444_madde_6#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_2#1",
+   "b": "42444_madde_6#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_2#1",
+   "b": "42444_madde_6#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_2#1",
+   "b": "42444_madde_6#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_2#1",
+   "b": "42444_madde_7#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_2#1",
+   "b": "42444_madde_7#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "42444_madde_2#1",
+   "b": "42444_madde_7#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_2#1",
+   "b": "42444_madde_8#4",
+   "tur": "istisna"
+  },
+  {
+   "a": "42444_madde_4#1",
+   "b": "42444_madde_7#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_4#10",
+   "b": "42444_madde_7#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_4#2",
+   "b": "42444_madde_7#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_4#3",
+   "b": "42444_madde_6#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_4#3",
+   "b": "42444_madde_8#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_4#4",
+   "b": "42444_madde_7#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_4#5",
+   "b": "42444_madde_7#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_4#6",
+   "b": "42444_madde_6#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_4#6",
+   "b": "42444_madde_6#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_4#7",
+   "b": "42444_madde_6#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_4#8",
+   "b": "42444_madde_6#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_4#9",
+   "b": "42444_madde_10#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_4#9",
+   "b": "42444_madde_10#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_4#9",
+   "b": "42444_madde_10#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_4#9",
+   "b": "42444_madde_10#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_4#9",
+   "b": "42444_madde_10#7",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_4#9",
+   "b": "42444_madde_8#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_4#9",
+   "b": "42444_madde_8#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_4#9",
+   "b": "42444_madde_8#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_4#9",
+   "b": "42444_madde_8#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_4#9",
+   "b": "42444_madde_9#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_5#1",
+   "b": "42444_madde_1#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_5#1",
+   "b": "42444_madde_10#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_5#1",
+   "b": "42444_madde_10#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_5#1",
+   "b": "42444_madde_10#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_5#1",
+   "b": "42444_madde_10#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_5#1",
+   "b": "42444_madde_10#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_5#1",
+   "b": "42444_madde_10#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_5#1",
+   "b": "42444_madde_2#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_5#1",
+   "b": "42444_madde_5#2",
+   "tur": "derece"
+  },
+  {
+   "a": "42444_madde_5#1",
+   "b": "42444_madde_5#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_5#1",
+   "b": "42444_madde_6#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_5#1",
+   "b": "42444_madde_6#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_5#1",
+   "b": "42444_madde_6#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_5#1",
+   "b": "42444_madde_6#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_5#1",
+   "b": "42444_madde_6#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_5#1",
+   "b": "42444_madde_7#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_5#1",
+   "b": "42444_madde_7#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "42444_madde_5#1",
+   "b": "42444_madde_7#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_5#1",
+   "b": "42444_madde_8#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_5#1",
+   "b": "42444_madde_8#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_5#1",
+   "b": "42444_madde_8#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_5#1",
+   "b": "42444_madde_8#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_5#1",
+   "b": "42444_madde_8#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_6#1",
+   "b": "42444_madde_6#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_6#1",
+   "b": "42444_madde_6#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_6#1",
+   "b": "42444_madde_6#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_6#1",
+   "b": "42444_madde_6#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_6#1",
+   "b": "42444_madde_6#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_6#1",
+   "b": "42444_madde_6#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_6#2",
+   "b": "42444_madde_5#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "42444_madde_6#2",
+   "b": "42444_madde_5#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "42444_madde_6#2",
+   "b": "42444_madde_6#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_6#2",
+   "b": "42444_madde_6#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_6#2",
+   "b": "42444_madde_6#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_6#3",
+   "b": "42444_madde_6#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_6#3",
+   "b": "42444_madde_6#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_6#3",
+   "b": "42444_madde_6#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_6#4",
+   "b": "42444_madde_6#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_6#4",
+   "b": "42444_madde_6#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_6#5",
+   "b": "42444_madde_10#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_6#5",
+   "b": "42444_madde_10#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_6#5",
+   "b": "42444_madde_6#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_6#5",
+   "b": "42444_madde_7#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_6#5",
+   "b": "42444_madde_7#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_6#6",
+   "b": "42444_madde_10#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_6#6",
+   "b": "42444_madde_6#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_7#1",
+   "b": "42444_madde_10#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_7#1",
+   "b": "42444_madde_10#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_7#1",
+   "b": "42444_madde_7#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "42444_madde_7#3",
+   "b": "42444_madde_7#4",
+   "tur": "derece"
+  },
+  {
+   "a": "42444_madde_7#4",
+   "b": "42444_madde_8#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_7#4",
+   "b": "42444_madde_8#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_7#5",
+   "b": "42444_madde_7#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_8#1",
+   "b": "42444_madde_7#3",
+   "tur": "derece"
+  },
+  {
+   "a": "42444_madde_8#1",
+   "b": "42444_madde_7#4",
+   "tur": "derece"
+  },
+  {
+   "a": "42444_madde_8#1",
+   "b": "42444_madde_8#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_8#1",
+   "b": "42444_madde_8#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_8#1",
+   "b": "42444_madde_9#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_8#2",
+   "b": "42444_madde_9#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_8#4",
+   "b": "42444_madde_7#3",
+   "tur": "derece"
+  },
+  {
+   "a": "42444_madde_8#4",
+   "b": "42444_madde_7#4",
+   "tur": "derece"
+  },
+  {
+   "a": "42444_madde_8#4",
+   "b": "42444_madde_8#1",
+   "tur": "istisna"
+  },
+  {
+   "a": "42444_madde_8#5",
+   "b": "42444_madde_7#3",
+   "tur": "derece"
+  },
+  {
+   "a": "42444_madde_8#5",
+   "b": "42444_madde_7#4",
+   "tur": "derece"
+  },
+  {
+   "a": "42444_madde_8#5",
+   "b": "42444_madde_8#1",
+   "tur": "istisna"
+  },
+  {
+   "a": "42444_madde_8#5",
+   "b": "42444_madde_9#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_8#6",
+   "b": "42444_madde_9#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_9#1",
+   "b": "42444_madde_10#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_9#1",
+   "b": "42444_madde_10#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_9#1",
+   "b": "42444_madde_10#8",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_9#1",
+   "b": "42444_madde_14#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_9#1",
+   "b": "42444_madde_2#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "42444_madde_9#1",
+   "b": "42444_madde_6#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_9#1",
+   "b": "42444_madde_6#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_9#1",
+   "b": "42444_madde_6#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_9#1",
+   "b": "42444_madde_6#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_9#1",
+   "b": "42444_madde_7#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42444_madde_9#1",
+   "b": "42444_madde_7#3",
+   "tur": "derece"
+  },
+  {
+   "a": "42444_madde_9#1",
+   "b": "42444_madde_7#4",
+   "tur": "derece"
+  }
+ ],
+ "bag_hash": "",
+ "profil": {
+  "grup": "İstanbul Teknik Üniversitesi yaz öğretimi",
+  "anahtar": [
+   "İTÜ Yaz Öğretimi Yönetmeliği",
+   "yaz öğretimi usul ve esasları",
+   "İstanbul Teknik Üniversitesi yaz dönemi"
+  ]
+ }
+}

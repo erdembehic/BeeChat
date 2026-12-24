@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import re
 
+from .knowledge import knowledge
 from .models import RetrievedChunk
 
 MAX_CONTEXT_CHARS = 32000
@@ -136,7 +137,8 @@ def source_items(chunks: list[RetrievedChunk], limit: int = 6, answer: str = "")
     for rc in picked:
         m = rc.chunk.metadata
         out.append({"no": nos[source_label(rc)], "belge": m["baslik"], "madde": _etiket(m), "url": _url(m),
-                    "atif": is_cited, "metin": texts[source_label(rc)]})
+                    "atif": is_cited, "metin": texts[source_label(rc)],
+                    "bagli": knowledge().related(m.get("parent_id", rc.chunk.id))})
     return out
 
 

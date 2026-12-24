@@ -1,0 +1,976 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ ÖN LİSANS/LİSANS İNGİLİZCE HAZIRLIK PROGRAMI EĞİTİM VE ÖĞRETİM YÖNETMELİĞİ",
+ "maddeler": {
+  "42634_madde_1": {
+   "hash": "1a17211cc46a",
+   "etiket": "Madde 1",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi ön lisans/lisans İngilizce hazırlık programı",
+     "kosul": "",
+     "sonuc": "Eğitim-öğretim esasları düzenlenir",
+     "istisna": "",
+     "alinti": "Bu Yönetmeliğin amacı, İstanbul Teknik Üniversitesi ön lisans/lisans İngilizce hazırlık programında yürütülen eğitim-öğretim esaslarını düzenlemektir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Hazırlık sınıfında dersler nasıl verilir?",
+     "kural": 1
+    },
+    {
+     "soru": "İngilizce hazırlık programında ne öğretilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Hazırlık eğitiminin kuralları kim tarafından belirlenir?",
+     "kural": 1
+    }
+   ]
+  },
+  "42634_madde_2": {
+   "hash": "1c58896794b5",
+   "etiket": "Madde 2",
+   "baslik": "Kapsam",
+   "kurallar": [
+    {
+     "kime": "Ön lisans/lisans programlarına kabul edilen öğrenciler",
+     "kosul": "",
+     "sonuc": "İngilizce hazırlık programına devam etmelidirler",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik, İstanbul Teknik Üniversitesi ön lisans/lisans programlarına kabul edilen öğrencilerin devam etmeleri gereken İngilizce hazırlık programı ile ilgili hususları ve eğitim-öğretime ilişkin hükümleri kapsar."
+    },
+    {
+     "kime": "Ön lisans/lisans programlarına kabul edilen öğrenciler",
+     "kosul": "",
+     "sonuc": "Eğitim-öğretime ilişkin hükümlere tabi tutulurlar",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik, İstanbul Teknik Üniversitesi ön lisans/lisans programlarına kabul edilen öğrencilerin devam etmeleri gereken İngilizce hazırlık programı ile ilgili hususları ve eğitim-öğretime ilişkin hükümleri kapsar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Hazırlık sınıfına gitmek zorunda mıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "İngilizce hazırlık dersleri kimler için?",
+     "kural": 1
+    },
+    {
+     "soru": "Hazırlık programında ne dersler alacağım?",
+     "kural": 2
+    },
+    {
+     "soru": "Hazırlık sınıfı kuralları bana mı uygulanır?",
+     "kural": 1
+    },
+    {
+     "soru": "Hazırlıkta dersler nasıl işliyor?",
+     "kural": 2
+    }
+   ]
+  },
+  "42634_madde_3": {
+   "hash": "719c69a13fce",
+   "etiket": "Madde 3",
+   "baslik": "Dayanak",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Ön Lisans/Lisans İngilizce Hazırlık Programı",
+     "kosul": "",
+     "sonuc": "4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 14 üncü maddesine dayanılarak hazırlanır",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 14 üncü maddesine dayanılarak hazırlanmıştır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu hazırlık programı hangi kanuna dayanıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Hangi üniversitenin hazırlık programı bu?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu yönetmelik ne zaman hazırlanmış?",
+     "kural": 1
+    }
+   ]
+  },
+  "42634_madde_4": {
+   "hash": "f59693a81c78",
+   "etiket": "Madde 4",
+   "baslik": "Tanımlar",
+   "kurallar": [
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "Akademik takvim, eğitim-öğretim yılının başlama ve bitiş tarihleri ile kayıt ve sınav tarihleri gibi önemli tarihleri içeren takvimi ifade eder.",
+     "istisna": "",
+     "alinti": "a) Akademik takvim: Eğitim-öğretim yılının başlama ve bitiş tarihleri ile kayıt ve sınav tarihleri gibi önemli tarihleri içeren takvimi,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "Düzey belirleme sınavı, öğrencinin İngilizce hazırlık programı eğitimine hangi düzeyde devam edeceğini belirleyen sınavı ifade eder.",
+     "istisna": "",
+     "alinti": "b) Düzey belirleme sınavı: Öğrencinin İngilizce hazırlık programı eğitimine hangi düzeyde devam edeceğini belirleyen sınavı,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "Eğitim-öğretim yılı, her biri en az on dört haftalık güz ve bahar yarıyıllarından oluşan akademik yılı ifade eder.",
+     "istisna": "",
+     "alinti": "c) Eğitim-öğretim yılı: Her biri en az on dört haftalık güz ve bahar yarıyıllarından oluşan akademik yılı,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "ÖSYM, Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığını ifade eder.",
+     "istisna": "",
+     "alinti": "ç) ÖSYM: Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığını,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "Senato, İstanbul Teknik Üniversitesi Senatosunu ifade eder.",
+     "istisna": "",
+     "alinti": "d) Senato: İstanbul Teknik Üniversitesi Senatosunu,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "Üniversite, İstanbul Teknik Üniversitesi'ni ifade eder.",
+     "istisna": "",
+     "alinti": "e) Üniversite: İstanbul Teknik Üniversitesini,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "Yarıyıl, bir eğitim-öğretim yılındaki güz veya bahar dönemini ifade eder.",
+     "istisna": "",
+     "alinti": "f) Yarıyıl: Bir eğitim-öğretim yılındaki güz veya bahar dönemini,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "Yeterlik sınavı, öğrencinin kayıtlı olduğu program için istenen yabancı dil yeterliğine sahip olup olmadığını ölçen sınavı ifade eder.",
+     "istisna": "",
+     "alinti": "g) Yeterlik sınavı: Öğrencinin kayıtlı olduğu program için istenen yabancı dil yeterliğine sahip olup olmadığını ölçen sınavı,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "Yüksekokul, İstanbul Teknik Üniversitesi Yabancı Diller Yüksekokulunu ifade eder.",
+     "istisna": "",
+     "alinti": "ğ) Yüksekokul: İstanbul Teknik Üniversitesi Yabancı Diller Yüksekokulunu,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "Yüksekokul Kurulu, Yabancı Diller Yüksekokulu Kurulunu ifade eder.",
+     "istisna": "",
+     "alinti": "h) Yüksekokul Kurulu: Yabancı Diller Yüksekokulu Kurulunu,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "Yüksekokul Yönetim Kurulu, Yabancı Diller Yüksekokulu Yönetim Kurulunu ifade eder.",
+     "istisna": "",
+     "alinti": "ı) Yüksekokul Yönetim Kurulu: Yabancı Diller Yüksekokulu Yönetim Kurulunu,"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Akademik takvim ne işe yarar?",
+     "kural": 1
+    },
+    {
+     "soru": "Düzey belirleme sınavı nedir?",
+     "kural": 2
+    },
+    {
+     "soru": "Eğitim-öğretim yılı ne kadar sürer?",
+     "kural": 3
+    },
+    {
+     "soru": "ÖSYM kısaltması ne anlama gelir?",
+     "kural": 4
+    },
+    {
+     "soru": "Senato kimdir?",
+     "kural": 5
+    },
+    {
+     "soru": "Yarıyıl ne demek?",
+     "kural": 7
+    },
+    {
+     "soru": "Yeterlik sınavı ne için yapılır?",
+     "kural": 8
+    }
+   ]
+  },
+  "42634_madde_5": {
+   "hash": "5b50ea9f736b",
+   "etiket": "Madde 5",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "ön lisans/lisans öğrencileri",
+     "kosul": "Senato tarafından kabul edilen herhangi bir dil sınavı belgesi ile İngilizce dil bilgilerinin yeterli olduğunu kanıtlayamayan ve eğitim-öğretim yılı başında yapılan İngilizce yeterlik sınavında başarılı olamayan",
+     "sonuc": "zorunlu İngilizce hazırlık programına alınır",
+     "istisna": "",
+     "alinti": "Üniversiteye kabul edilen ön lisans/lisans öğrencilerinden, İngilizce dil bilgilerinin yeterli olduğunu Senato tarafından kabul edilen herhangi bir dil sınavı belgesi ile kanıtlayamayan ve eğitim-öğretim yılı başında yapılan İngilizce yeterlik sınavında başarılı olamayan öğrenciler zorunlu İngilizce hazırlık programına alınır."
+    },
+    {
+     "kime": "ön lisans/lisans öğrencileri",
+     "kosul": "İngilizce dil düzeyi yeterli bulunan",
+     "sonuc": "kabul edildikleri ön lisans/lisans programına başlar",
+     "istisna": "",
+     "alinti": "Üniversiteye kabul edilen ön lisans/lisans öğrencilerinden İngilizce dil düzeyi yeterli bulunanlar kabul edildikleri ön lisans/lisans programına başlar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Dil belgem yoksa hazırlık sınıfına mı girerim?",
+     "kural": 1
+    },
+    {
+     "soru": "Yeterlik sınavında başarısız olursam ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "İngilizce yeterliyse doğrudan bölümeme başlayabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Hangi dil sınavı belgesi hazırlığı geçerli kılar?",
+     "kural": 1
+    },
+    {
+     "soru": "Hazırlık programı zorunlu mu?",
+     "kural": 1
+    }
+   ]
+  },
+  "42634_madde_6": {
+   "hash": "287afef37242",
+   "etiket": "Madde 6",
+   "baslik": "İngilizce yeterlik",
+   "kurallar": [
+    {
+     "kime": "ön lisans/lisans öğrencileri",
+     "kosul": "Senato tarafından kabul edilen yabancı dil sınavları ile İngilizce dil bilgilerinin yeterliği belirlenir",
+     "sonuc": "İngilizce dil bilgilerinin yeterliği belirlenir",
+     "istisna": "",
+     "alinti": "Üniversiteye kabul edilen ön lisans/lisans öğrencilerinin İngilizce dil bilgilerinin yeterliği Senato tarafından kabul edilen yabancı dil sınavları ile belirlenir."
+    },
+    {
+     "kime": "üniversiteye ilk defa kayıt yaptıran ön lisans/lisans öğrencileri ve beklemeli durumda olan öğrenciler",
+     "kosul": "İngilizce yeterlik sınavından 100 tam puan üzerinden Senato tarafından belirlenen minimum geçer puanı almaları",
+     "sonuc": "İngilizce dil düzeyleri yeterli kabul edilir",
+     "istisna": "",
+     "alinti": "Üniversiteye ilk defa kayıt yaptıran ön lisans/lisans öğrencileri ve beklemeli durumda olan öğrencilerin İngilizce yeterlik sınavından 100 tam puan üzerinden Senato tarafından belirlenen minimum geçer puanı almaları halinde İngilizce dil düzeyleri yeterli kabul edilir."
+    },
+    {
+     "kime": "Yüksekokul Kurulu",
+     "kosul": "her eğitim-öğretim yılı güz yarıyılı başında",
+     "sonuc": "İngilizce hazırlık programında başarı ve değerlendirmeye ilişkin esaslar belirlenerek ilan edilir",
+     "istisna": "",
+     "alinti": "İngilizce hazırlık programında başarı ve değerlendirmeye ilişkin esaslar her eğitim-öğretim yılı güz yarıyılı başında Yüksekokul Kurulu tarafından belirlenerek ilan edilir."
+    },
+    {
+     "kime": "herhangi bir nedenle İngilizce yeterlik sınavına girmeyenler",
+     "kosul": "İngilizce yeterlik sınavına girmeyenler",
+     "sonuc": "telafi sınavı verilmez",
+     "istisna": "",
+     "alinti": "Herhangi bir nedenle İngilizce yeterlik sınavına girmeyenlere telafi sınavı verilmez."
+    },
+    {
+     "kime": "üniversitenin ön lisans/lisans öğrencisiyken yeniden ÖSYM'nin yaptığı sınava girip Üniversitenin bir ön lisans/lisans programına yerleştirilen öğrenciler",
+     "kosul": "üniversitenin ön lisans/lisans öğrencisiyken yeniden ÖSYM'nin yaptığı sınava girip Üniversitenin bir ön lisans/lisans programına yerleştirilmesi",
+     "sonuc": "İngilizce yeterlik şartı aranmaz",
+     "istisna": "",
+     "alinti": "Üniversitenin ön lisans/lisans öğrencisiyken yeniden ÖSYM'nin yaptığı sınava girip Üniversitenin bir ön lisans/lisans programına yerleştirilen öğrencilerde İngilizce yeterlik şartı aranmaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "İngilizce yeterliliğimi nasıl kanıtlarım?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınavdan kaç puan almalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "Sınava giremesek de tekrar sınava girebilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "ÖSYM'den tekrar üniversiteye girersek İngilizce sınavı gerekir mi?",
+     "kural": 5
+    }
+   ]
+  },
+  "42634_madde_7": {
+   "hash": "d06b43e68e71",
+   "etiket": "Madde 7",
+   "baslik": "Dış sınavlarda İngilizce yeterlik",
+   "kurallar": [
+    {
+     "kime": "öğrenciler",
+     "kosul": "İngilizce yeterliklerini Senato tarafından eşdeğerliği kabul edilen uluslararası dil sınavlarından biriyle kanıtlamak istediklerinde",
+     "sonuc": "Senato tarafından eşdeğerliği kabul edilen uluslararası dil sınavlarından biriyle İngilizce yeterliklerini kanıtlayabilirler",
+     "istisna": "",
+     "alinti": "Öğrenciler, İngilizce yeterliklerini Senato tarafından eşdeğerliği kabul edilen uluslararası dil sınavlarından biriyle de kanıtlayabilir."
+    },
+    {
+     "kime": "İngilizce dil yeterliğini sağlayan öğrenciler",
+     "kosul": "Bu sınav sonuçlarına göre İngilizce dil yeterliğini sağladıklarında",
+     "sonuc": "ilgili fakültede/yüksekokulda öğrenime başlarlar",
+     "istisna": "",
+     "alinti": "Bu sınav sonuçlarına göre İngilizce dil yeterliğini sağlayan öğrenciler, ilgili fakültede/yüksekokulda öğrenime başlar."
+    },
+    {
+     "kime": "lisans/ön lisans hazırlık öğrencileri",
+     "kosul": "Üniversiteye kabul edildikleri eğitim-öğretim yılında, Senato tarafından eşdeğerliği kabul edilen uluslararası sınavlardan birinden başarılı oldukları ve sınav sonuç belgelerini ibraz ettikleri durumda",
+     "sonuc": "o dönem içerisinde İngilizce hazırlık programına devam etmeyebilir ve takip eden yarıyılda fakültelerinde/yüksekokullarında öğrenime başlarlar",
+     "istisna": "",
+     "alinti": "Üniversiteye kabul edildikleri eğitim-öğretim yılında, Senato tarafından eşdeğerliği kabul edilen uluslararası sınavlardan birinden başarılı olan lisans/ön lisans hazırlık öğrencileri, sınav sonuç belgelerini ibraz etmeleri durumunda o dönem içerisinde İngilizce hazırlık programına devam etmeyebilir ve takip eden yarıyılda fakültelerinde/yüksekokullarında öğrenime başlar."
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "İbraz edilen sınav sonuçlarının geçerliliği kabul edilmeden önce",
+     "sonuc": "gerektiğinde söz konusu sonuçlar hakkında araştırma yapar",
+     "istisna": "",
+     "alinti": "İbraz edilen sınav sonuçlarının geçerliliği kabul edilmeden önce Üniversite gerektiğinde söz konusu sonuçlar hakkında araştırma yapar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Dış sınav sonucu ile hazırlığı geçebilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Hangi dış sınavlar kabul ediliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınav sonucunu belgemlemek zorunda mıyım?",
+     "kural": 3
+    },
+    {
+     "soru": "Sınav sonucu ile doğrudan fakülteye başlayabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Üniversite sınav sonucumu araştırabilir mi?",
+     "kural": 4
+    }
+   ]
+  },
+  "42634_madde_8": {
+   "hash": "e3a671664a57",
+   "etiket": "Madde 8",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Ön lisans/lisans hazırlık programı öğrencileri",
+     "kosul": "dil beceri düzeylerinin saptanabilmesi için düzey belirleme sınavına alınarak",
+     "sonuc": "düzeylerine göre Program 4 (orta-üstü/upper-intermediate), Program 3 (orta/intermediate), Program 2 (orta-altı/pre-intermediate) ve Program 1 (başlangıç/elementary) olmak üzere dört gruba ayrılırlar",
+     "istisna": "",
+     "alinti": "Ön lisans/lisans hazırlık programı öğrencileri, dil beceri düzeylerinin saptanabilmesi için düzey belirleme sınavına alınarak düzeylerine göre; Program 4 (orta-üstü/upper-intermediate), Program 3 (orta/intermediate), Program 2 (orta-altı/pre-intermediate) ve Program 1 (başlangıç/elementary) olmak üzere dört gruba ayrılırlar."
+    },
+    {
+     "kime": "Yüksekokul Kurulu",
+     "kosul": "her eğitim-öğretim yılının başında",
+     "sonuc": "düzeylerin haftalık ders saatleri ve düzey değiştirme kuralları belirlenerek duyurulur",
+     "istisna": "",
+     "alinti": "Düzeylerin haftalık ders saatleri ve düzey değiştirme kuralları her eğitim-öğretim yılının başında Yüksekokul Kurulu tarafından belirlenerek duyurulur."
+    },
+    {
+     "kime": "Senato",
+     "kosul": "Yükseköğretim Kurulunun izni ile",
+     "sonuc": "yaz öğretimi açılabilir",
+     "istisna": "şekli, süresi ve yürütülmesi Senato tarafından belirlenen esaslar çerçevesinde",
+     "alinti": "Yükseköğretim Kurulunun izni ile şekli, süresi ve yürütülmesi Senato tarafından belirlenen esaslar çerçevesinde yaz öğretimi açılabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Hazırlık sınıfına hangi seviyede başlayacağımı nasıl öğrenirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Hangi hazırlık sınıfına gideceğimi kim belirler?",
+     "kural": 1
+    },
+    {
+     "soru": "Haftada kaç saat dersim olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Sınıf değiştirebilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Yaz döneminde ders açılabilir mi?",
+     "kural": 3
+    }
+   ]
+  },
+  "42634_madde_9": {
+   "hash": "3a1757dca613",
+   "etiket": "Madde 9",
+   "baslik": "Eğitim-öğretim süresi ve devam zorunluluğu",
+   "kurallar": [
+    {
+     "kime": "Yüksekokul",
+     "kosul": "",
+     "sonuc": "Ön lisans/lisans İngilizce hazırlık programının azami süresi iki yıldır.",
+     "istisna": "",
+     "alinti": "Yüksekokul tarafından yürütülen ön lisans/lisans İngilizce hazırlık programının azami süresi iki yıldır."
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Üniversiteye kabulünü takip eden iki yarıyılda",
+     "sonuc": "Zorunlu ders ve uygulamalar verilir.",
+     "istisna": "",
+     "alinti": "Zorunlu ders ve uygulamalar, öğrencilerin Üniversiteye kabulünü takip eden iki yarıyılda verilir."
+    },
+    {
+     "kime": "Ön lisans/lisans İngilizce hazırlık programı öğrencileri",
+     "kosul": "",
+     "sonuc": "Yürütülen ders ve uygulamaların en az %85'ine katılmakla yükümlüdürler.",
+     "istisna": "",
+     "alinti": "Ön lisans/lisans İngilizce hazırlık programı öğrencileri, yürütülen ders ve uygulamaların en az %85'ine katılmakla yükümlüdür."
+    },
+    {
+     "kime": "Bu yükümlülüğü yerine getirmeyen öğrenciler",
+     "kosul": "",
+     "sonuc": "Devamsızlıkları nedeniyle başarısız sayılırlar ve derslere devam hakkını kaybederler.",
+     "istisna": "",
+     "alinti": "Bu yükümlülüğü yerine getirmeyen öğrenciler devamsızlıkları nedeniyle başarısız sayılır ve derslere devam hakkını kaybederler."
+    },
+    {
+     "kime": "Bu öğrenciler",
+     "kosul": "Güz yarıyılı ve bahar yarıyılı sonunda verilen İngilizce yeterlik sınavına",
+     "sonuc": "Giremezler.",
+     "istisna": "",
+     "alinti": "Bu öğrenciler, güz yarıyılı ve bahar yarıyılı sonunda verilen İngilizce yeterlik sınavına giremez;"
+    },
+    {
+     "kime": "Bu öğrenciler",
+     "kosul": "Aynı eğitim-öğretim yılının yaz öğretimi sonunda Yüksekokul tarafından düzenlenen İngilizce yeterlik sınavına ve bir sonraki eğitim-öğretim yılı içerisindeki tüm İngilizce yeterlik sınavlarına",
+     "sonuc": "Girebilirler.",
+     "istisna": "",
+     "alinti": "ancak bu öğrenciler aynı eğitim-öğretim yılının yaz öğretimi sonunda Yüksekokul tarafından düzenlenen İngilizce yeterlik sınavına ve bir sonraki eğitim-öğretim yılı içerisindeki tüm İngilizce yeterlik sınavlarına girebilir."
+    },
+    {
+     "kime": "Derslere devam edemeyen veya sınavlara giremeyen öğrenciler",
+     "kosul": "",
+     "sonuc": "Mazeretlerini belgelendirmek zorundadırlar.",
+     "istisna": "",
+     "alinti": "Derslere devam edemeyen veya sınavlara giremeyen öğrenciler bu yöndeki mazeretlerini belgelendirmek zorundadırlar."
+    },
+    {
+     "kime": "Öğrenci mazeretleri",
+     "kosul": "",
+     "sonuc": "İlgili mevzuat hükümlerine göre değerlendirilir.",
+     "istisna": "",
+     "alinti": "Öğrenci mazeretleri ilgili mevzuat hükümlerine göre değerlendirilir."
+    },
+    {
+     "kime": "Bu esaslara göre mazeretleri kabul edilen öğrenciler",
+     "kosul": "",
+     "sonuc": "Mazeretli olarak geçirdikleri süre öğrencinin devamsızlık süresinden düşülür.",
+     "istisna": "",
+     "alinti": "Bu esaslara göre mazeretleri kabul edilen öğrencilerin mazeretli olarak geçirdikleri süre öğrencinin devamsızlık süresinden düşülür."
+    },
+    {
+     "kime": "Ön lisans/lisans İngilizce hazırlık programı öğrencileri",
+     "kosul": "",
+     "sonuc": "Almış oldukları raporların toplam süresi, ikinci fıkrada belirtilen, bir yarıyılda katılmakla yükümlü oldukları ders ve uygulamaların toplam süresinin %10'unu geçemez.",
+     "istisna": "",
+     "alinti": "Ön lisans/lisans İngilizce hazırlık programı öğrencilerinin almış oldukları raporların toplam süresi, ikinci fıkrada belirtilen, bir yarıyılda katılmakla yükümlü oldukları ders ve uygulamaların toplam süresinin %10’unu geçemez."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Hazırlık sınıfı en fazla kaç yıl sürer?",
+     "kural": 1
+    },
+    {
+     "soru": "Kayıt olduğumdan sonra kaç yarıyılda ders alırım?",
+     "kural": 2
+    },
+    {
+     "soru": "Derslere en az yüzde kaç oranda gitmeliyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Devamsızlığım çok yüksekse ne olur?",
+     "kural": 4
+    },
+    {
+     "soru": "Devamsızlıktan dolayı başarısız olursam sınava girebilir miyim?",
+     "kural": 5
+    },
+    {
+     "soru": "Yaz döneminde sınava girebilir miyim?",
+     "kural": 6
+    },
+    {
+     "soru": "Devamsız olduğum için belge vermem gerekir mi?",
+     "kural": 7
+    },
+    {
+     "soru": "Raporum varsa devamsızlıktan düşülür mü?",
+     "kural": 9
+    },
+    {
+     "soru": "Bir yarıyılda en fazla kaç gün rapor alabilirim?",
+     "kural": 10
+    }
+   ]
+  },
+  "42634_madde_10": {
+   "hash": "82c5f05f8a75",
+   "etiket": "Madde 10",
+   "baslik": "Değerlendirme ve başarı",
+   "kurallar": [
+    {
+     "kime": "ön lisans/lisans İngilizce hazırlık programındaki öğrenciler",
+     "kosul": "her eğitim-öğretim yılının başında",
+     "sonuc": "Yüksekokul Kurulu tarafından belirlenen ve duyurulan yükümlülleri yerine getirirler",
+     "istisna": "",
+     "alinti": "Öğrencilerin ön lisans/lisans İngilizce hazırlık programındaki eğitim-öğretimleri süresince yerine getirecekleri yükümlülükler, her eğitim-öğretim yılının başında Yüksekokul Kurulu tarafından belirlenerek duyurulur."
+    },
+    {
+     "kime": "ön lisans/lisans İngilizce hazırlık programındaki öğrenciler",
+     "kosul": "bir düzeyi başarıyla tamamlamak için",
+     "sonuc": "o düzeye ilişkin devam yükümlülüklerini, sınav, kısa sınav, ödev, proje ve benzeri çalışmaları kapsayan düzey içi yükümlülleri yerine getirmiş ve her düzey için belirlenmiş olan başarı ölçütlerini sağlamış olmaları",
+     "istisna": "",
+     "alinti": "Bir düzeyin başarıyla tamamlanabilmesi için öğrencilerin o düzeye ilişkin devam yükümlülüklerini, sınav, kısa sınav, ödev, proje ve benzeri çalışmaları kapsayan düzey içi yükümlülüklerini yerine getirmiş ve her düzey için belirlenmiş olan başarı ölçütlerini sağlamış olmaları koşulu aranır."
+    },
+    {
+     "kime": "ön lisans/lisans İngilizce hazırlık programındaki Program 4 (P4) düzeyi öğrencileri",
+     "kosul": "devam koşulunu yerine getirdikleri ve yıl içi sınavlarında 60 not ortalamasını sağladıkları takdirde",
+     "sonuc": "güz yarıyılı sonunda verilen İngilizce yeterlik sınavına girme hakkını elde ederler",
+     "istisna": "",
+     "alinti": "Ön lisans/lisans İngilizce hazırlık programındaki Program 4 (P4) düzeyi öğrencileri devam koşulunu yerine getirdikleri ve yıl içi sınavlarında 60 not ortalamasını sağladıkları takdirde güz yarıyılı sonunda verilen İngilizce yeterlik sınavına girme hakkını elde ederler."
+    },
+    {
+     "kime": "güz yarıyılı sonunda verilen İngilizce yeterlik sınavında başarılı olan öğrenciler",
+     "kosul": "",
+     "sonuc": "fakültelerinde/yüksekokullarında derslere başlarlar",
+     "istisna": "",
+     "alinti": "Bu sınavda başarılı olanlar fakültelerinde/yüksekokullarında derslere başlarlar."
+    },
+    {
+     "kime": "güz yarıyılı sonunda verilen İngilizce yeterlik sınavında başarısız olan öğrenciler",
+     "kosul": "gerekli koşulları sağlamaları halinde",
+     "sonuc": "bahar yarıyılında derslere devam ederler ve yarıyıl sonunda verilen İngilizce yeterlik sınavına girerler",
+     "istisna": "",
+     "alinti": "Bu sınavda başarısız olan öğrenciler ise bahar yarıyılında derslere devam ederler ve gerekli koşulları sağlamaları halinde yarıyıl sonunda verilen İngilizce yeterlik sınavına girerler."
+    },
+    {
+     "kime": "ön lisans/lisans İngilizce hazırlık programındaki Program 3 (P3) düzeyi öğrencileri",
+     "kosul": "devam koşulunu yerine getirdikleri ve yıl içi sınavlarında 60 not ortalaması sağladıkları takdirde",
+     "sonuc": "güz yarıyılı sonunda verilen İngilizce yeterlik sınavına girme hakkını elde ederler",
+     "istisna": "",
+     "alinti": "Ön lisans/lisans İngilizce hazırlık programındaki Program 3 (P3) düzeyi öğrencileri devam koşulunu yerine getirdikleri ve yıl içi sınavlarında 60 not ortalaması sağladıkları takdirde güz yarıyılı sonunda verilen İngilizce yeterlik sınavına girme hakkını elde ederler."
+    },
+    {
+     "kime": "güz yarıyılı sonunda yapılan İngilizce yeterlik sınavında başarısız olan öğrenciler",
+     "kosul": "gerekli koşulları sağlamaları halinde",
+     "sonuc": "bahar yarıyılında derslere devam ederler ve yarıyıl sonunda verilen İngilizce yeterlik sınavına girerler",
+     "istisna": "",
+     "alinti": "Güz yarıyılı sonunda yapılan İngilizce yeterlik sınavında başarısız olan öğrenciler, bahar yarıyılında derslere devam ederler ve gerekli koşulları sağlamaları halinde yarıyıl sonunda verilen İngilizce yeterlik sınavına girerler."
+    },
+    {
+     "kime": "ön lisans/lisans İngilizce hazırlık programındaki Program 2 (P2) düzeyi öğrencileri",
+     "kosul": "devam koşulunu yerine getirdikleri ve yıl içi sınavlarında 80 not ortalaması sağladıkları takdirde",
+     "sonuc": "güz yarıyılı sonunda verilen İngilizce yeterlik sınavına girme hakkını elde ederler",
+     "istisna": "",
+     "alinti": "Ön lisans/lisans İngilizce hazırlık programındaki Program 2 (P2) düzeyi öğrencileri devam koşulunu yerine getirdikleri ve yıl içi sınavlarında 80 not ortalaması sağladıkları takdirde güz yarıyılı sonunda verilen İngilizce yeterlik sınavına girme hakkını elde ederler."
+    },
+    {
+     "kime": "güz yarıyılı sonunda yapılan İngilizce yeterlik sınavında başarısız olan öğrenciler",
+     "kosul": "gerekli koşulları sağlamaları halinde",
+     "sonuc": "bahar yarıyılında derslere devam ederler ve yarıyıl sonunda verilen İngilizce yeterlik sınavına girerler",
+     "istisna": "",
+     "alinti": "Güz yarıyılı sonunda yapılan İngilizce yeterlik sınavında başarısız olan öğrenciler, bahar yarıyılında derslere devam ederler ve gerekli koşulları sağlamaları halinde yarıyıl sonunda verilen İngilizce yeterlik sınavına girerler."
+    },
+    {
+     "kime": "ön lisans/lisans İngilizce hazırlık programındaki Program 1 (P1) düzeyi öğrencileri",
+     "kosul": "güz yarıyılı sonunda",
+     "sonuc": "yapılan İngilizce yeterlik sınavına giremezler",
+     "istisna": "",
+     "alinti": "Ön lisans/lisans İngilizce hazırlık programındaki Program 1 (P1) düzeyi öğrencileri güz yarıyılı sonunda yapılan İngilizce yeterlik sınavına giremezler."
+    },
+    {
+     "kime": "devam şartını yerine getiren ve 60 not ortalamasını sağlayan P1 öğrencileri",
+     "kosul": "bahar yarıyılı sonunda",
+     "sonuc": "verilen İngilizce yeterlik sınavına katılabilirler",
+     "istisna": "",
+     "alinti": "Bu öğrencilerden devam şartını yerine getiren ve 60 not ortalamasını sağlayanlar bahar yarıyılı sonunda verilen İngilizce yeterlik sınavına katılabilirler."
+    },
+    {
+     "kime": "tüm düzeylerde, tüm eğitim-öğretim yılı boyunca devam koşulunu yerine getiren ve yapılan yıl içi değerlendirmelerden 60 not ortalaması sağlayan öğrenciler",
+     "kosul": "bahar yarıyılı sonunda düzenlenen İngilizce yeterlik sınavı için",
+     "sonuc": "girme hakkını elde ederler",
+     "istisna": "",
+     "alinti": "Tüm düzeylerde, tüm eğitim-öğretim yılı boyunca devam koşulunu yerine getiren ve yapılan yıl içi değerlendirmelerden 60 not ortalaması sağlayan öğrenciler bahar yarıyılı sonunda düzenlenen İngilizce yeterlik sınavına girme hakkını elde ederler."
+    },
+    {
+     "kime": "yaz öğretimi dâhil kayıt oldukları öğretim yılının sonunda fakülte ve bölümlerinde lisans; yüksekokullarında ön lisans öğrenimine başlamaya hak kazanamayan öğrenciler",
+     "kosul": "bir sonraki öğretim yılının başında",
+     "sonuc": "yapılan İngilizce yeterlik sınavına girebilirler",
+     "istisna": "",
+     "alinti": "Yaz öğretimi dâhil kayıt oldukları öğretim yılının sonunda fakülte ve bölümlerinde lisans; yüksekokullarında ön lisans öğrenimine başlamaya hak kazanamayan öğrenciler, bir sonraki öğretim yılının başında yapılan İngilizce yeterlik sınavına girebilirler."
+    },
+    {
+     "kime": "en geç güz yarıyılı başlangıcında yapılan İngilizce yeterlik sınavında başarılı olan öğrenciler",
+     "kosul": "",
+     "sonuc": "güz yarıyılında fakültelerinde/yüksekokullarında öğrenimlerine başlayabilirler",
+     "istisna": "",
+     "alinti": "En geç güz yarıyılı başlangıcında yapılan İngilizce yeterlik sınavında başarılı olanlar güz yarıyılında fakültelerinde/yüksekokullarında öğrenimlerine başlayabilirler."
+    },
+    {
+     "kime": "ön lisans/lisans öğrencisi olduktan sonra birinci sınıfta hangi İngilizce derslerini alacakları",
+     "kosul": "",
+     "sonuc": "Senato kararı ile belirlenir",
+     "istisna": "",
+     "alinti": "Öğrencilerin ön lisans/lisans öğrencisi olduktan sonra birinci sınıfta hangi İngilizce derslerini alacakları Senato kararı ile belirlenir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "kayıt oldukları öğretim yılının sonunda ve bir sonraki öğretim yılının başında yapılan İngilizce yeterlik sınavında başarılı olamazsa",
+     "sonuc": "aynı eğitim ve öğretim yılında Yüksekokul tarafından düzenlenen tüm İngilizce yeterlik sınavlarına girebilirler",
+     "istisna": "",
+     "alinti": "Yaz öğretimi dâhil kayıt oldukları öğretim yılının sonunda ve bir sonraki öğretim yılının başında yapılan İngilizce yeterlik sınavında başarılı olamayan öğrenciler, aynı eğitim ve öğretim yılında Yüksekokul tarafından düzenlenen tüm İngilizce yeterlik sınavlarına girebilirler."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Hazırlık programını iki yıl içinde başarı ile tamamlamazsa",
+     "sonuc": "isterlerse İngilizce öğretimin zorunlu olmadığı üniversitelere yatay geçiş için başvuru yapabilirler",
+     "istisna": "",
+     "alinti": "Hazırlık programını iki yıl içinde başarı ile tamamlayamayan öğrenciler isterlerse 2547 sayılı Kanunun 44 üncü maddesi ve 23/3/2016 tarihli ve 29662 sayılı Resmî Gazete’de yayımlanan Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmeliğin 9 uncu maddesi uyarınca İngilizce öğretimin zorunlu olmadığı üniversitelere yatay geçiş için başvuru yapabilirler."
+    },
+    {
+     "kime": "yönlendirme",
+     "kosul": "Yatay geçiş için başvuruda bulunmazsa",
+     "sonuc": "Üniversite ile ilişkileri kesilir",
+     "istisna": "",
+     "alinti": "Yatay geçiş için başvuruda bulunmayan adayların Üniversite ile ilişikleri kesilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "P4 sınıfında yıl içi sınavlardan ortalama kaç almalıyım?",
+     "kural": 3
+    },
+    {
+     "soru": "P3 sınıfında sınav ortalamam 60 olursa son sınava girebilir miyim?",
+     "kural": 6
+    },
+    {
+     "soru": "P2 sınıfında kaç not ortalaması lazım?",
+     "kural": 8
+    },
+    {
+     "soru": "P1 sınıfında ilk yarıyılın sonunda sınava girebilir miyim?",
+     "kural": 10
+    },
+    {
+     "soru": "Tüm sınıflarda yıl boyunca devam edip 60 ortalama alırsam son sınava girebilir miyim?",
+     "kural": 12
+    },
+    {
+     "soru": "Sınıfı geçemeyip bir sonraki yıla geçsem ilk sınava girebilir miyim?",
+     "kural": 13
+    },
+    {
+     "soru": "Birinci sınıfta hangi İngilizce dersi alacağımı kim belirler?",
+     "kural": 15
+    },
+    {
+     "soru": "Yeterlik sınavında geçemeyen bir öğrenci aynı yıl içinde başka sınava girebilir mi?",
+     "kural": 16
+    },
+    {
+     "soru": "Hazırlığı iki sene içinde bitiremeyen bir öğrenci başka üniversiteye geçebilir mi?",
+     "kural": 17
+    },
+    {
+     "soru": "Diğer bir okula geçiş yapmak istemeyen bir öğrenci ne olur?",
+     "kural": 18
+    },
+    {
+     "soru": "Yaz dersleri de dahil mi bu sınavlara?",
+     "kural": 16
+    },
+    {
+     "soru": "Hazırlık programını bitiremeyen herkes mi geçiş yapabilir?",
+     "kural": 17
+    }
+   ]
+  },
+  "42634_madde_11": {
+   "hash": "8e07ffd83fa0",
+   "etiket": "Madde 11",
+   "baslik": "Kayıt yenileme",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "her yarıyıl başında akademik takvimde belirtilen tarihlerde ilgili mevzuat hükümlerine göre yükümlülükleri bulunuyorsa",
+     "sonuc": "o yarıyılın katkı payı/öğrenim ücretini ödemek suretiyle kayıt yenilemek zorundadır",
+     "istisna": "",
+     "alinti": "Öğrenciler, her yarıyıl başında akademik takvimde belirtilen tarihlerde ilgili mevzuat hükümlerine göre yükümlülükleri bulunuyorsa o yarıyılın katkı payı/öğrenim ücretini ödemek suretiyle kayıt yenilemek zorundadır."
+    },
+    {
+     "kime": "katkı payını/öğrenim ücretini yatırmayan öğrenci",
+     "kosul": "",
+     "sonuc": "kayıt işlemleri tamamlanmış sayılmaz ve bu öğrencilere 11/7/2016 tarihli ve 29767 sayılı Resmî Gazete’de yayımlanan İstanbul Teknik Üniversitesi Lisans Eğitim ve Öğretim Yönetmeliğine göre işlem yapılır",
+     "istisna": "",
+     "alinti": "Katkı payını/öğrenim ücretini yatırmayan öğrencilerin kayıt işlemleri tamamlanmış sayılmaz ve bu öğrencilere 11/7/2016 tarihli ve 29767 sayılı Resmî Gazete’de yayımlanan İstanbul Teknik Üniversitesi Lisans Eğitim ve Öğretim Yönetmeliğine göre işlem yapılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Her yeni yarıyıl başında ne zaman kayıt yenilemeliyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Ücreti ödemeyip kayıt yapamazsam ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Kayıt işlemi tamamlanmış sayılmak için ne yapmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğrenim ücretini yatırmamakla birlikte kayıt olabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Kayıt yenileme tarihleri nerede belirtilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Ücreti ödemeyen öğrenciler hangi yönetmelikle işlem görür?",
+     "kural": 2
+    }
+   ]
+  },
+  "42634_madde_12": {
+   "hash": "1b8273f447f6",
+   "etiket": "Madde 12",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Ön Lisans/Lisans İngilizce Hazırlık Programı öğrencileri",
+     "kosul": "İzinli sayılma işlemleri",
+     "sonuc": "İstanbul Teknik Üniversitesi Lisans Eğitim ve Öğretim Yönetmeliği hükümlerine göre yapılır.",
+     "istisna": "",
+     "alinti": "İzinli sayılma işlemleri, İstanbul Teknik Üniversitesi Lisans Eğitim ve Öğretim Yönetmeliği hükümlerine göre yapılır."
+    },
+    {
+     "kime": "Yüksekokul hazırlık programına ilk defa kayıt yaptıran öğrenciler",
+     "kosul": "Bir yarıyıl izin verilmesi",
+     "sonuc": "İzin verilmez.",
+     "istisna": "",
+     "alinti": "Yüksekokul hazırlık programına ilk defa kayıt yaptıran öğrencilere bir yarıyıl izin verilmez."
+    },
+    {
+     "kime": "Yüksekokul hazırlık programına ilk defa kayıt yaptıran öğrenciler",
+     "kosul": "İngilizce hazırlık eğitiminin sürekliliği açısından",
+     "sonuc": "Eğitim-öğretim yılının başlangıcından itibaren iki yarıyıl izin alabilirler.",
+     "istisna": "",
+     "alinti": "Bu öğrenciler, İngilizce hazırlık eğitiminin sürekliliği açısından eğitim-öğretim yılının başlangıcından itibaren iki yarıyıl izin alabilirler."
+    },
+    {
+     "kime": "İngilizce hazırlık programına kabul aldığı yıl izin alan öğrenciler",
+     "kosul": "Güz yarıyılı ve bahar yarıyılı sonunda verilen İngilizce yeterlik sınavına girmek",
+     "sonuc": "Giremezler.",
+     "istisna": "",
+     "alinti": "İngilizce hazırlık programına kabul aldığı yıl izin alan öğrenciler, güz yarıyılı ve bahar yarıyılı sonunda verilen İngilizce yeterlik sınavına giremezler."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "İlk kez kayıt olan bir öğrenci bir yarıyıl izin alabilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Yeni başlayan bir öğrenci toplam kaç yarıyıl izin alabilir?",
+     "kural": 3
+    },
+    {
+     "soru": "İlk yıl izin alan bir öğrenci yeterlik sınavına girebilir mi?",
+     "kural": 4
+    },
+    {
+     "soru": "İzinli sayılma işlemleri hangi yönetmelikle yapılır?",
+     "kural": 1
+    }
+   ]
+  },
+  "42634_madde_13": {
+   "hash": "c0f71401249b",
+   "etiket": "Madde 13",
+   "baslik": "Disiplin",
+   "kurallar": [
+    {
+     "kime": "öğrenciler",
+     "kosul": "disiplin iş ve işlemleri yürütülmek istendiğinde",
+     "sonuc": "2547 sayılı Kanunun 54 üncü maddesi hükümlerine göre yürütülür",
+     "istisna": "",
+     "alinti": "Öğrencilerin disiplin iş ve işlemleri, 2547 sayılı Kanunun 54 üncü maddesi hükümlerine göre yürütülür."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Öğrencinin cezalandırılması nasıl yapılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Disiplin işlemleri kim tarafından yapılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğrenciye disiplin cezası verilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Disiplin işlemleri hangi kanuna göre yapılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğrencinin disiplin cezası alması mümkün mü?",
+     "kural": 1
+    }
+   ]
+  },
+  "42634_madde_14": {
+   "hash": "6e3276e3a427",
+   "etiket": "Madde 14",
+   "baslik": "Hüküm bulunmayan haller",
+   "kurallar": [
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "hüküm bulunmayan haller",
+     "sonuc": "2547 sayılı Kanun ve ilgili diğer mevzuat hükümleri ile Yükseköğretim Kurulu kararları uygulanır",
+     "istisna": "",
+     "alinti": "Bu Yönetmelikte hüküm bulunmayan hallerde, 2547 sayılı Kanun ve ilgili diğer mevzuat hükümleri ile Yükseköğretim Kurulu kararları uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönetmelikte yazmayan bir durum olursa ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Kural yoksa hangi kanun geçerli olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yüksek Öğretim Kurulu kararları ne zaman uygulanır?",
+     "kural": 1
+    }
+   ]
+  },
+  "42634_madde_15": {
+   "hash": "de59b61a0809",
+   "etiket": "Madde 15",
+   "baslik": "Yürürlükten kaldırılan yönetmelik",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Lisans İngilizce Hazırlık Programı Eğitim ve Öğretim Yönetmeliği",
+     "kosul": "21/11/2022 tarihli ve 32020 sayılı Resmî Gazete’de yayımlanmış olması",
+     "sonuc": "yürürlükten kaldırılmıştır",
+     "istisna": "",
+     "alinti": "21/11/2022 tarihli ve 32020 sayılı Resmî Gazete’de yayımlanan İstanbul Teknik Üniversitesi Lisans İngilizce Hazırlık Programı Eğitim ve Öğretim Yönetmeliği yürürlükten kaldırılmıştır."
+    }
+   ],
+   "sorular": []
+  },
+  "42634_madde_16": {
+   "hash": "eb62a6f63b34",
+   "etiket": "Madde 16",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "bu yönetmelik",
+     "kosul": "yayımlandığında",
+     "sonuc": "yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönetmelik ne zaman geçerli olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönetmelik hangi tarihte başlar?",
+     "kural": 1
+    },
+    {
+     "soru": "Yayımlandığında bu kurallar mı devreye girer?",
+     "kural": 1
+    }
+   ]
+  },
+  "42634_madde_17": {
+   "hash": "961137624cbc",
+   "etiket": "Madde 17",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörü",
+     "kosul": "",
+     "sonuc": "Bu Yönetmelik hükümlerini yürütür",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik hükümlerini İstanbul Teknik Üniversitesi Rektörü yürütür."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu hazırlık sınıfı kurallarını kim uyguluyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönetmelikteki kuralları kim yerine getiriyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Hazırlık programı kurallarını kim yürütüyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu kuralları kim icra ediyor?",
+     "kural": 1
+    }
+   ]
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "grup": "İTÜ İngilizce Hazırlık Programı",
+  "anahtar": [
+   "İngilizce hazırlık programı",
+   "ITÜ Yabancı Diller Yüksekokulu",
+   "yeterlik sınavı",
+   "düzey belirleme sınavı",
+   "ön lisans/lisans hazırlık"
+  ]
+ }
+}

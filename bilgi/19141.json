@@ -1,0 +1,774 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ GİRİŞİMCİLİK,İNOVASYON VE YÖNETİM UYGULAMA VE ARAŞTIRMA MERKEZİ YÖNETMELİĞİ",
+ "maddeler": {
+  "19141_madde_1": {
+   "hash": "0601cab2560f",
+   "etiket": "Madde 1",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Girişimcilik, İnovasyon ve Yönetim Uygulama ve Araştırma Merkezi",
+     "kosul": "",
+     "sonuc": "Bu Yönetmelikle amaçları, faaliyet alanları, yönetim organları, yönetim organlarının görevleri ve çalışma şekli ile ilgili usul ve esasları düzenlenir",
+     "istisna": "",
+     "alinti": "Bu Yönetmeliğin amacı; İstanbul Teknik Üniversitesine bağlı olarak kurulan, İstanbul Teknik Üniversitesi Girişimcilik, İnovasyon ve Yönetim Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin usul ve esasları düzenlemektir."
+    }
+   ],
+   "sorular": []
+  },
+  "19141_madde_2": {
+   "hash": "833aeb0ef88b",
+   "etiket": "Madde 2",
+   "baslik": "Kapsam",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Girişimcilik, İnovasyon ve Yönetim Uygulama ve Araştırma Merkezi",
+     "kosul": "",
+     "sonuc": "Bu Yönetmelik, merkezin amacına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin hükümleri kapsar",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik; İstanbul Teknik Üniversitesine bağlı olarak kurulan, İstanbul Teknik Üniversitesi Girişimcilik, İnovasyon ve Yönetim Uygulama ve Araştırma Merkezinin amacına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin hükümleri kapsar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönetmelik neyi kapsıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkezin amacı bu yönetmelikte mi yer alıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkezin faaliyet alanları bu yönetmelikle mi belirleniyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönetim organları bu yönetmelikle mi tanımlanıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönetim organlarının görevleri bu yönetmelikte mi var?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkezin çalışma şekli bu yönetmelikle mi belirleniyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "19141_madde_3": {
+   "hash": "9fc73ca715c3",
+   "etiket": "Madde 3",
+   "baslik": "Dayanak",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Girişimcilik, İnovasyon ve Yönetim Uygulama ve Araştırma Merkezi",
+     "kosul": "",
+     "sonuc": "4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanarak hazırlanır",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik; 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanılarak hazırlanmıştır."
+    }
+   ],
+   "sorular": []
+  },
+  "19141_madde_4": {
+   "hash": "1727c51fe8f0",
+   "etiket": "Madde 4",
+   "baslik": "Tanımlar",
+   "kurallar": [
+    {
+     "kime": "Danışma Kurulu",
+     "kosul": "",
+     "sonuc": "Merkezin Danışma Kurulunu ifade eder.",
+     "istisna": "",
+     "alinti": "a) Danışma Kurulu: Merkezin Danışma Kurulunu,"
+    },
+    {
+     "kime": "Merkez (ARI-GİNOVA)",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Girişimcilik, İnovasyon ve Yönetim Uygulama ve Araştırma Merkezini ifade eder.",
+     "istisna": "",
+     "alinti": "b) Merkez (ARI-GİNOVA): İstanbul Teknik Üniversitesi Girişimcilik, İnovasyon ve Yönetim Uygulama ve Araştırma Merkezini,"
+    },
+    {
+     "kime": "Merkez Kurulu",
+     "kosul": "",
+     "sonuc": "Merkezin Merkez Kurulunu ifade eder.",
+     "istisna": "",
+     "alinti": "c) Merkez Kurulu: Merkezin Merkez Kurulunu,"
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Merkezin Müdürünü ifade eder.",
+     "istisna": "",
+     "alinti": "ç) Müdür: Merkezin Müdürünü,"
+    },
+    {
+     "kime": "Rektör",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Rektörünü ifade eder.",
+     "istisna": "",
+     "alinti": "d) Rektör: İstanbul Teknik Üniversitesi Rektörünü,"
+    },
+    {
+     "kime": "Senato",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Senatosunu ifade eder.",
+     "istisna": "",
+     "alinti": "e) Senato: İstanbul Teknik Üniversitesi Senatosunu,"
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesini ifade eder.",
+     "istisna": "",
+     "alinti": "f) Üniversite: İstanbul Teknik Üniversitesini,"
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Merkezin Yönetim Kurulunu ifade eder.",
+     "istisna": "",
+     "alinti": "g) Yönetim Kurulu: Merkezin Yönetim Kurulunu,"
+    }
+   ],
+   "sorular": []
+  },
+  "19141_madde_5": {
+   "hash": "77f2dee56522",
+   "etiket": "Madde 5",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "faaliyet alanlarına giren konularda bilimsel ve teknolojik araştırma yapar",
+     "istisna": "",
+     "alinti": "Merkezin amacı; faaliyet alanlarına giren konularda bilimsel ve teknolojik araştırma, eğitim ve uzmanlık konularında danışmanlık yapmak ve ülke kalkınma planları çerçevesinde projeler geliştirmektir."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "faaliyet alanlarına giren konularda eğitim yapar",
+     "istisna": "",
+     "alinti": "Merkezin amacı; faaliyet alanlarına giren konularda bilimsel ve teknolojik araştırma, eğitim ve uzmanlık konularında danışmanlık yapmak ve ülke kalkınma planları çerçevesinde projeler geliştirmektir."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "faaliyet alanlarına giren konularda uzmanlık konularında danışmanlık yapar",
+     "istisna": "",
+     "alinti": "Merkezin amacı; faaliyet alanlarına giren konularda bilimsel ve teknolojik araştırma, eğitim ve uzmanlık konularında danışmanlık yapmak ve ülke kalkınma planları çerçevesinde projeler geliştirmektir."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "ülke kalkınma planları çerçevesinde projeler geliştirir",
+     "istisna": "",
+     "alinti": "Merkezin amacı; faaliyet alanlarına giren konularda bilimsel ve teknolojik araştırma, eğitim ve uzmanlık konularında danışmanlık yapmak ve ülke kalkınma planları çerçevesinde projeler geliştirmektir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Merkez ne iş yapıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkez araştırma yapıyor mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkez eğitim veriyor mu?",
+     "kural": 2
+    },
+    {
+     "soru": "Merkez danışmanlık yapıyor mu?",
+     "kural": 3
+    },
+    {
+     "soru": "Merkez proje geliştiriyor mu?",
+     "kural": 4
+    }
+   ]
+  },
+  "19141_madde_6": {
+   "hash": "29084a8d188e",
+   "etiket": "Madde 6",
+   "baslik": "Merkezin faaliyet alanları",
+   "kurallar": [
+    {
+     "kime": "Üniversite öğrencileri",
+     "kosul": "İstanbul Teknik Üniversitesi'nde işletme ve mühendislik alanlarındaki altyapı ve insan kaynaklarından yararlanılmak isteniyorsa",
+     "sonuc": "Öğrencilere bir fikir bulma ve bunu hayata geçirme deneyimi kazandırılır; yenilikçi düşünme ve yönetim ile ilgili genel beceri ve yetkinlikleri geliştirilir",
+     "istisna": "",
+     "alinti": "İstanbul Teknik Üniversitesindeki işletme ve mühendislik alanlarındaki altyapı ve insan kaynaklarından yararlanarak, Üniversite öğrencilerine bir fikir bulma ve bunu hayata geçirme deneyimi kazandırmak, aynı zamanda yenilikçi düşünme ve yönetim ile ilgili genel beceri ve yetkinliklerini geliştirmek."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "Kamu ve özel teşebbüsün girişimcilik, inovasyon ve bunların yönetimi konularındaki sorunları varsa",
+     "sonuc": "Eğitim, araştırma ve uygulama yapılır",
+     "istisna": "",
+     "alinti": "Kamu ve özel teşebbüsün girişimcilik, inovasyon ve bunların yönetimi konularındaki sorunlarına ilişkin eğitim, araştırma ve uygulama yapmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "Ulusal ve uluslararası, resmi veya özel kurum ve kuruluşlar ile Merkezin amacı doğrultusunda işbirliği yapmak isteniyorsa",
+     "sonuc": "İşbirliği bulunur; ortak çalışmalar düzenlenir; uygulama ve araştırma projeleri hazırlanır; bu projelere kaynak yaratılır; projeler uygulanır ve/veya uygulanmasının takibi yapılır",
+     "istisna": "",
+     "alinti": "Merkezin ilgi alanına giren konularda faaliyette bulunan ulusal ve uluslararası, resmi veya özel kurum ve kuruluşlar ile Merkezin amacı doğrultusunda işbirliğinde bulunmak, ortak çalışmalar düzenlemek, uygulama ve araştırma projeleri hazırlamak, bu projelere kaynak yaratmak ve projeleri uygulamak ve/veya uygulanmasının takibini yapmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "Konuyla ilgili çalışmaları daha ileri düzeye çıkarmak isteniyorsa",
+     "sonuc": "Ulusal ve uluslararası nitelikte kurs, seminer, konferans, kongre ve benzeri faaliyetlerde bulunulur",
+     "istisna": "",
+     "alinti": "Konuyla ilgili çalışmaları daha ileri düzeye çıkarabilmek için ulusal ve uluslararası nitelikte kurs, seminer, konferans, kongre ve benzeri faaliyetlerde bulunmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "Uygulama ve araştırma çalışmaları sonunda bilimsel ve teknik bulgular ve veriler elde edilmişse",
+     "sonuc": "Sorunlara çözüm önerileri getiren rapor, bülten, proje, kitap, makale, dergi ve benzeri yayınlarda bulunulur",
+     "istisna": "",
+     "alinti": "Uygulama ve araştırma çalışmaları sonunda elde edilen bilimsel ve teknik bulguları ve verileri açıklayan, sorunlara çözüm önerileri getiren rapor, bülten, proje, kitap, makale, dergi ve benzeri yayınlarda bulunmak."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Öğrenciler yeni bir fikri gerçek hayata dökmeyi öğrenebilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkez öğrencilere yönetim becerisi kazandırır mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğrenciler için yenilikçi düşünme eğitimi var mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Şirketlerin girişimcilik sorunlarına eğitim alabilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Merkez inovasyon konusunda araştırma yapar mı?",
+     "kural": 2
+    },
+    {
+     "soru": "Diğer kurumlarla ortak proje yapılabilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Uluslararası kurumlarla işbirliği kurulabilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Merkez kongre düzenleyebilir mi?",
+     "kural": 4
+    },
+    {
+     "soru": "Seminer organizasyonu yapılabilir mi?",
+     "kural": 4
+    },
+    {
+     "soru": "Araştırma sonuçları dergi olarak yayımlanabilir mi?",
+     "kural": 5
+    }
+   ]
+  },
+  "19141_madde_7": {
+   "hash": "4e38460b4dba",
+   "etiket": "Madde 7",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Yönetim organları Merkez Kurulu, Müdür, Yönetim Kurulu ve Danışma Kurulu'dur.",
+     "istisna": "",
+     "alinti": "Merkezin yönetim organları şunlardır: a) Merkez Kurulu. b) Müdür. c) Yönetim Kurulu. ç) Danışma Kurulu."
+    }
+   ],
+   "sorular": []
+  },
+  "19141_madde_8": {
+   "hash": "b523bea952e1",
+   "etiket": "Madde 8",
+   "baslik": "Merkez Kurulu ve görevleri",
+   "kurallar": [
+    {
+     "kime": "Senato",
+     "kosul": "Merkez Kurulu üyesi seçilirken",
+     "sonuc": "ilgili anabilim dalları öğretim üyeleri ve görevlileri arasından üç yıl için beş öğretim üyesini seçer",
+     "istisna": "",
+     "alinti": "Merkez Kurulu, ilgili anabilim dalları öğretim üyeleri ve görevlileri arasından Senatonun üç yıl için seçtiği beş öğretim üyesi ile Rektörün görevlendireceği en az dört öğretim üyesinden oluşur."
+    },
+    {
+     "kime": "Rektör",
+     "kosul": "Merkez Kurulu üyesi atanırken",
+     "sonuc": "en az dört öğretim üyesini görevlendirir",
+     "istisna": "",
+     "alinti": "Merkez Kurulu, ilgili anabilim dalları öğretim üyeleri ve görevlileri arasından Senatonun üç yıl için seçtiği beş öğretim üyesi ile Rektörün görevlendireceği en az dört öğretim üyesinden oluşur."
+    },
+    {
+     "kime": "süresi biten Merkez Kurulu üyeleri",
+     "kosul": "yeniden seçilmek istediklerinde",
+     "sonuc": "yeniden seçilebilirler",
+     "istisna": "",
+     "alinti": "Süresi biten üyeler yeniden seçilebilir, süresi tamamlanmadan ayrılanların yerine kalan süreyi tamamlamak üzere aynı yöntemle yenileri seçilir."
+    },
+    {
+     "kime": "Merkez Kurulu üyeleri",
+     "kosul": "süresi tamamlanmadan ayrıldıklarında",
+     "sonuc": "kalan süreyi tamamlamak üzere aynı yöntemle yenileri seçilir",
+     "istisna": "",
+     "alinti": "Süresi biten üyeler yeniden seçilebilir, süresi tamamlanmadan ayrılanların yerine kalan süreyi tamamlamak üzere aynı yöntemle yenileri seçilir."
+    },
+    {
+     "kime": "Merkez Kurulu",
+     "kosul": "Müdür tarafından hazırlanmış ve Yönetim Kurulunca uygun görülmüş yıllık çalışma faaliyetleri ve bir sonraki çalışma yılına ait programı değerlendirilirken",
+     "sonuc": "onaylar, yeni çalışma konuları üzerinde tavsiyelerde bulunur",
+     "istisna": "",
+     "alinti": "Merkez Kurulu, Müdür tarafından hazırlanmış ve Yönetim Kurulunca uygun görülmüş yıllık çalışma faaliyetlerini ve bir sonraki çalışma yılına ait programı değerlendirir, onaylar, yeni çalışma konuları üzerinde tavsiyelerde bulunur."
+    },
+    {
+     "kime": "Merkez Kurulu",
+     "kosul": "Danışma Kurulu üyeliği için",
+     "sonuc": "öneride bulunur",
+     "istisna": "",
+     "alinti": "Danışma Kurulu üyeliği için öneride bulunur."
+    },
+    {
+     "kime": "Merkez Kurulu",
+     "kosul": "yılda",
+     "sonuc": "en az iki kez toplanır",
+     "istisna": "",
+     "alinti": "Merkez Kurulu yılda en az iki kez toplanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Merkez Kurulu kimlerden oluşur?",
+     "kural": 1
+    },
+    {
+     "soru": "Rektör kaç öğretim üyesini Merkez Kurulu'na atar?",
+     "kural": 2
+    },
+    {
+     "soru": "Merkez Kurulu üyeleri kaç yıl görev yapar?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkez Kurulu üyeleri tekrar seçilebilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Merkez Kurulu üyesi görevinden ayrılırsa kim seçilir?",
+     "kural": 4
+    },
+    {
+     "soru": "Merkez Kurulu ne kadar sıklıkta toplanır?",
+     "kural": 7
+    },
+    {
+     "soru": "Merkez Kurulu yıllık çalışma programını onaylar mı?",
+     "kural": 5
+    }
+   ]
+  },
+  "19141_madde_9": {
+   "hash": "5f6fee7bb146",
+   "etiket": "Madde 9",
+   "baslik": "Müdür ve görevleri",
+   "kurallar": [
+    {
+     "kime": "öğretim üyesi ve görevli",
+     "kosul": "Üniversitede Merkezin faaliyetleriyle ilgili alanlarda çalışan ve girişimcilik, inovasyon ve bunların yönetimi alanında uzman olmak",
+     "sonuc": "Rektör tarafından üç yıl süre ile Müdür olarak görevlendirilir",
+     "istisna": "",
+     "alinti": "Müdür; Rektör tarafından, Üniversitede Merkezin faaliyetleriyle ilgili alanlarda çalışan ve girişimcilik, inovasyon ve bunların yönetimi alanında uzman öğretim üyesi ve görevlileri arasından üç yıl süre ile görevlendirilir."
+    },
+    {
+     "kime": "süresi biten Müdür",
+     "kosul": "",
+     "sonuc": "aynı usulle yeniden görevlendirilebilir veya görevden alınabilir",
+     "istisna": "",
+     "alinti": "Süresi biten Müdür aynı usulle yeniden görevlendirilebilir veya görevden alınabilir."
+    },
+    {
+     "kime": "Merkez Kurulu üyelerinden bir kişi",
+     "kosul": "Müdürün önerisi ile",
+     "sonuc": "Rektör tarafından üç yıl süre ile Müdür yardımcısı olarak görevlendirilir",
+     "istisna": "",
+     "alinti": "Müdürün önerisi ile Merkez Kurulu üyeleri arasından bir kişi Müdür yardımcısı olarak Rektör tarafından üç yıl süre ile görevlendirilir."
+    },
+    {
+     "kime": "Müdür yardımcısı",
+     "kosul": "Merkezle ilgili konularda",
+     "sonuc": "Müdürün vereceği işleri yapar ve kurulların toplantılarına katılabilir",
+     "istisna": "",
+     "alinti": "Müdür yardımcısı, Merkezle ilgili konularda Müdürün vereceği işleri yapar ve kurulların toplantılarına katılabilir."
+    },
+    {
+     "kime": "Müdür yardımcısı",
+     "kosul": "Müdür kısa süreli ayrılışlarında",
+     "sonuc": "vekâleti yardımcısına bırakır",
+     "istisna": "",
+     "alinti": "Müdür kısa süreli ayrılışlarında vekâleti yardımcısına bırakır."
+    },
+    {
+     "kime": "yeni bir Müdür",
+     "kosul": "vekâlet altı aydan fazla sürer ya da Müdür başka bir nedenle görev süresi dolmadan ayrılır",
+     "sonuc": "Rektör tarafından kalan süreyi doldurmak üzere görevlendirilir",
+     "istisna": "",
+     "alinti": "Bu vekâlet altı aydan fazla sürerse ya da Müdür başka bir nedenle görev süresi dolmadan ayrılırsa, kalan süreyi doldurmak üzere Rektör tarafından yeni bir Müdür görevlendirilir."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Merkezi temsil eder ve Yönetim Kuruluna başkanlık eder",
+     "istisna": "",
+     "alinti": "a) Merkezi temsil ve Yönetim Kuruluna başkanlık etmek, her yılsonunda Merkezin çalışmaları ile ilgili olarak etkinlik raporunu ve sonraki yıla ait çalışma programını hazırlamak ve Yönetim Kuruluna sunmak."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "her yılsonunda Merkezin çalışmaları ile ilgili olarak etkinlik raporunu ve sonraki yıla ait çalışma programını hazırlar ve Yönetim Kuruluna sunar",
+     "istisna": "",
+     "alinti": "a) Merkezi temsil ve Yönetim Kuruluna başkanlık etmek, her yılsonunda Merkezin çalışmaları ile ilgili olarak etkinlik raporunu ve sonraki yıla ait çalışma programını hazırlamak ve Yönetim Kuruluna sunmak."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "Yönetim Kurulunun belirlediği ilkeler ve hedefler doğrultusunda",
+     "sonuc": "Merkezi yönetir, akademik, idari, mali ve teknik yönden işleyişini planlar, kamu ya da özel kuruluşlar arasında koordinasyon sağlar ve Merkez ile ilgili eğitim programlarını düzenler",
+     "istisna": "",
+     "alinti": "b) Yönetim Kurulunun belirlediği ilkeler ve hedefler doğrultusunda Merkezi yönetmek, akademik, idari, mali ve teknik yönden işleyişini planlamak, kamu ya da özel kuruluşlar arasında koordinasyon sağlamak ve Merkez ile ilgili eğitim programlarını düzenlemek."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Merkez müdürü kim olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Müdür kaç yıl görev yapar?",
+     "kural": 1
+    },
+    {
+     "soru": "Müdür süresi bitince tekrar müdür olabilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Müdür yardımcısı kim tarafından seçilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Müdür yardımcısı ne iş yapar?",
+     "kural": 4
+    },
+    {
+     "soru": "Müdür giderse kim başına geçer?",
+     "kural": 5
+    },
+    {
+     "soru": "Müdür uzun süre giderse ne olur?",
+     "kural": 6
+    },
+    {
+     "soru": "Müdürün işleri nelerdir?",
+     "kural": 7
+    },
+    {
+     "soru": "Müdür her yıl ne hazırlar?",
+     "kural": 8
+    },
+    {
+     "soru": "Müdür merkezi nasıl yönetir?",
+     "kural": 9
+    }
+   ]
+  },
+  "19141_madde_10": {
+   "hash": "fc902cd41291",
+   "etiket": "Madde 10",
+   "baslik": "Yönetim Kurulu ve görevleri",
+   "kurallar": [
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Müdür ve yardımcısı ile Senatonun Merkez Kurulu üyeleri arasından seçilecek üç öğretim üyesi ve/veya görevli olmak üzere toplam beş kişiden oluşur.",
+     "istisna": "",
+     "alinti": "Yönetim Kurulu; Müdür ve yardımcısı ile Senatonun Merkez Kurulu üyeleri arasından seçeceği üç öğretim üyesi ve/veya görevlisi olmak üzere toplam beş kişiden oluşur."
+    },
+    {
+     "kime": "Yönetim Kurulu üyeleri",
+     "kosul": "",
+     "sonuc": "Rektör tarafından üç yıl için görevlendirilirler.",
+     "istisna": "",
+     "alinti": "Yönetim Kurulu üyeleri Rektör tarafından üç yıl için görevlendirilir."
+    },
+    {
+     "kime": "Görev süresi biten Yönetim Kurulu üyeleri",
+     "kosul": "",
+     "sonuc": "Yeniden görevlendirilebilirler.",
+     "istisna": "",
+     "alinti": "Görev süresi biten üyeler yeniden görevlendirilebilir."
+    },
+    {
+     "kime": "Süresi bitmeden ayrılan veya Üniversite dışında altı aydan fazla süreyle görevlendirilen Yönetim Kurulu üyeleri",
+     "kosul": "",
+     "sonuc": "Yerlerine kalan süreyi tamamlamak üzere yenileri görevlendirilir.",
+     "istisna": "",
+     "alinti": "Süresi bitmeden ayrılan veya Üniversite dışında altı aydan fazla süreyle görevlendirilenlerin yerine, kalan süreyi tamamlamak üzere yenileri görevlendirilir."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Müdürün başkanlığında ayda en az bir defa toplanırsa",
+     "sonuc": "Merkezin etkinlikleri ve yönetimi ile ilgili konuları görüşülür ve idari kararlar alınır.",
+     "istisna": "",
+     "alinti": "a) Müdürün başkanlığında ayda en az bir defa toplanarak, Merkezin etkinlikleri ve yönetimi ile ilgili konuları görüşmek ve idari kararlar almak."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Müdür her yıl hazırlayacağı etkinlik raporu sunulur",
+     "sonuc": "Etkinlik raporu görüşülür ve bir sonraki yıla ait çalışma programı onaylanır.",
+     "istisna": "",
+     "alinti": "b) Müdürün her yıl hazırlayacağı etkinlik raporunu görüşmek ve bir sonraki yıla ait çalışma programını onaylamak."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yönetim Kurulu kimlerden oluşur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönetim Kurulu üyeleri kaç yıl görev alır?",
+     "kural": 2
+    },
+    {
+     "soru": "Süre dolan üye tekrar görevlendirilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Üye ortadan kalkarsa kim yerini doldurur?",
+     "kural": 4
+    },
+    {
+     "soru": "Yönetim Kurulu ne sıklıkta toplanır?",
+     "kural": 5
+    },
+    {
+     "soru": "Yıllık etkinlik raporu kim tarafından hazırlanır?",
+     "kural": 6
+    }
+   ]
+  },
+  "19141_madde_11": {
+   "hash": "058d9c042256",
+   "etiket": "Madde 11",
+   "baslik": "Danışma Kurulu",
+   "kurallar": [
+    {
+     "kime": "Rektör",
+     "kosul": "Merkez Kurulunun önerisi üzerine",
+     "sonuc": "Üniversite ve Merkezin faaliyet alanlarıyla ilgili kamu ve özel sektör kurum ve kuruluşlarının temsilci üyelerinden oluşan Danışma Kurulu atanır",
+     "istisna": "Danışma Kurulu en fazla dokuz üyeden oluşur",
+     "alinti": "Danışma Kurulu; Merkez Kurulunun önerisi üzerine Rektör tarafından uygun görülen, Üniversite ve Merkezin faaliyet alanlarıyla ilgili kamu ve özel sektör kurum ve kuruluşlarının temsilci üyelerinden olmak üzere en fazla dokuz üyeden oluşur."
+    },
+    {
+     "kime": "Rektör",
+     "kosul": "",
+     "sonuc": "Danışma Kurulu başkanıdır",
+     "istisna": "",
+     "alinti": "Bu Kurulun başkanı Rektördür."
+    },
+    {
+     "kime": "Danışma Kurulu",
+     "kosul": "Merkezin faaliyet alanlarıyla ilgili konularda",
+     "sonuc": "görüş ve tavsiyelerde bulunur",
+     "istisna": "",
+     "alinti": "Danışma Kurulu; Merkezin faaliyet alanlarıyla ilgili konularda görüş ve tavsiyelerde bulunur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Danışma Kurulu kimlerden oluşur?",
+     "kural": 1
+    },
+    {
+     "soru": "Danışma Kurulu en fazla kaç kişiden oluşabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Danışma Kurulu başkanı kim olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Danışma Kurulu ne işe yarar?",
+     "kural": 3
+    }
+   ]
+  },
+  "19141_madde_12": {
+   "hash": "ad6ad30a7dc0",
+   "etiket": "Madde 12",
+   "baslik": "Alt çalışma birimleri",
+   "kurallar": [
+    {
+     "kime": "Merkez",
+     "kosul": "Merkezin faaliyet konularında, Merkezin faaliyetlerini uygulamak ve belirlenecek programa göre gerçekleştirilmesine yardımcı olmak üzere",
+     "sonuc": "Yönetim Kurulu tarafından Merkeze bağlı alt çalışma birimleri kurulabilir",
+     "istisna": "",
+     "alinti": "Merkezin faaliyet konularında, Merkezin faaliyetlerini uygulamak ve belirlenecek programa göre gerçekleştirilmesine yardımcı olmak üzere, Yönetim Kurulu tarafından Merkeze bağlı alt çalışma birimleri kurulabilir."
+    },
+    {
+     "kime": "Çalışma programı tamamlanan alt birimler",
+     "kosul": "",
+     "sonuc": "Görevi sona erer",
+     "istisna": "",
+     "alinti": "Çalışma programı tamamlanan alt birimlerin görevi sona erer."
+    },
+    {
+     "kime": "Fakülte veya diğer birimler",
+     "kosul": "Belirli projelere belirli süre tahsis olunacak laboratuvar, atölye ve personel için",
+     "sonuc": "İşbirliği yapılır",
+     "istisna": "",
+     "alinti": "Belirli projelere belirli süre tahsis olunacak laboratuvar, atölye ve personel için fakülte veya diğer birimlerle işbirliği yapılır."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "Alt çalışma birimlerinin faaliyetlerini yürütmek üzere",
+     "sonuc": "Bir birim yürütücüsü seçer",
+     "istisna": "",
+     "alinti": "Müdür, alt çalışma birimlerinin faaliyetlerini yürütmek üzere bir birim yürütücüsü seçer."
+    },
+    {
+     "kime": "Birim yürütücüleri",
+     "kosul": "Planlanmış ve onaylanmış birim çalışmalarından dolayı",
+     "sonuc": "Müdür ve Yönetim Kuruluna karşı sorumludur",
+     "istisna": "",
+     "alinti": "Birim yürütücüleri, planlanmış ve onaylanmış birim çalışmalarından dolayı Müdür ve Yönetim Kuruluna karşı sorumludur."
+    },
+    {
+     "kime": "Dekan veya Rektör",
+     "kosul": "Fakülteler ve diğer birimlerle işbirliği kapsamında görevlendirmelerle ilgili olarak",
+     "sonuc": "Onayı alınır",
+     "istisna": "",
+     "alinti": "Fakülteler ve diğer birimlerle işbirliği kapsamında görevlendirmelerle ilgili olarak Dekan veya Rektörün onayı alınır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Merkeze bağlı küçük birimler kim tarafından kurulur?",
+     "kural": 1
+    },
+    {
+     "soru": "Bir alt birimin işi bittiğinde ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Kısa süreli laboratuvar ve atölye için kimle işbirliği yapılır?",
+     "kural": 3
+    },
+    {
+     "soru": "Birim yürütücüsü kim tarafından seçilir?",
+     "kural": 4
+    },
+    {
+     "soru": "Birim yürütücü kimlere hesap verir?",
+     "kural": 5
+    },
+    {
+     "soru": "Görevlendirme onayı kimden alınır?",
+     "kural": 6
+    }
+   ]
+  },
+  "19141_madde_13": {
+   "hash": "f955d287b94e",
+   "etiket": "Madde 13",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Merkez",
+     "kosul": "akademik, teknik ve idari personel ihtiyacı olduğunda",
+     "sonuc": "2547 sayılı Kanunun 13 üncü maddesi gereğince Rektör tarafından görevlendirilecek personel tarafından karşılanır",
+     "istisna": "",
+     "alinti": "Merkezin akademik, teknik ve idari personel ihtiyacı, 2547 sayılı Kanunun 13 üncü maddesi gereğince Rektör tarafından görevlendirilecek personel tarafından karşılanır."
+    }
+   ],
+   "sorular": []
+  },
+  "19141_madde_14": {
+   "hash": "f62dc8ae1a5e",
+   "etiket": "Madde 14",
+   "baslik": "Ekipman ve demirbaşlar",
+   "kurallar": [
+    {
+     "kime": "Merkez",
+     "kosul": "Merkez tarafından desteklenen araştırmalar kapsamında her türlü alet, ekipman ve demirbaş alınması",
+     "sonuc": "Merkez hizmetlerinin kullanımına tahsis edilir",
+     "istisna": "",
+     "alinti": "Merkez tarafından desteklenen araştırmalar kapsamında alınan her türlü alet, ekipman ve demirbaşlar Merkez hizmetlerinin kullanımına tahsis edilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Araştırma için alınan aletler kimin kullanımına geçer?",
+     "kural": 1
+    },
+    {
+     "soru": "Projeye alınan ekipmanlar merkeze mi ait olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Desteklenen çalışmada alınan demirbaş nerede kullanılır?",
+     "kural": 1
+    }
+   ]
+  },
+  "19141_madde_15": {
+   "hash": "eb62a6f63b34",
+   "etiket": "Madde 15",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "yayımı tarihinde",
+     "sonuc": "yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer."
+    }
+   ],
+   "sorular": []
+  },
+  "19141_madde_16": {
+   "hash": "961137624cbc",
+   "etiket": "Madde 16",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörü",
+     "kosul": "",
+     "sonuc": "Bu Yönetmelik hükümlerini yürütür",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik hükümlerini İstanbul Teknik Üniversitesi Rektörü yürütür."
+    }
+   ],
+   "sorular": []
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "grup": "İTÜ Girişimcilik, İnovasyon ve Yönetim Uygulama ve Araştırma Merkezi",
+  "anahtar": [
+   "İTÜ Girişimcilik İnovasyon ve Yönetim Uygulama ve Araştırma Merkezi Yönetmeliği",
+   "ARI-GİNOVA Yönetmeliği",
+   "Merkez Kurulu",
+   "Danışma Kurulu",
+   "Yönetim Kurulu",
+   "Merkez Müdürü"
+  ]
+ }
+}

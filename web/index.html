@@ -76,6 +76,7 @@ main { flex: 1; overflow-y: auto; }
 .src > div { min-width: 0; flex: 1; }
 .src details { margin-top: 4px; }
 .src summary { cursor: pointer; color: var(--accent); font-size: 13px; width: fit-content; padding: 4px 0; }
+.src .rel + .rel { margin-top: 8px; }
 .src .law { margin-top: 4px; padding: 10px 12px; max-height: 320px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere;
   background: var(--panel); border: 1px solid var(--line); border-radius: 8px; font-size: 13.5px; line-height: 1.55; }
 .status { color: var(--muted); font-size: .9em; margin-left: 6px; }
@@ -378,6 +379,16 @@ dialog::backdrop { background: rgba(10,15,25,.45); }
         sum.textContent = "Madde metnini göster"; law.className = "law"; law.tabIndex = 0; law.textContent = s.metin;
         d.ontoggle = () => { sum.textContent = d.open ? "Madde metnini gizle" : "Madde metnini göster"; };
         d.append(sum, law); wrap.append(d);
+      }
+      if (s.bagli && s.bagli.length) {
+        const d = document.createElement("details"), sum = document.createElement("summary"), list = document.createElement("div");
+        sum.textContent = "Bağlı hükümler (" + s.bagli.length + ")"; list.className = "law"; list.tabIndex = 0;
+        s.bagli.forEach((x) => {
+          const p = document.createElement("div"), t = document.createElement("b"); p.className = "rel";
+          t.textContent = (x.belge === s.belge ? "" : x.belge + " · ") + x.madde + " (" + x.iliski + "): ";
+          p.append(t, "“" + x.alinti + "”"); list.append(p);
+        });
+        d.append(sum, list); wrap.append(d);
       }
       row.append(n, wrap); box.append(row);
     });

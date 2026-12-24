@@ -2,6 +2,7 @@
 resmî karşılıkları eklenir. Yalnızca aramada kullanılır, LLM'e ve kullanıcıya giden metin değişmez."""
 from __future__ import annotations
 
+import os
 import re
 
 # (kelime başı kalıbı, eklenecek resmî terimler)
@@ -38,6 +39,11 @@ _COMPILED = [(re.compile(r"(?<!\w)" + p), t) for p, t in _TERMS]
 
 
 def expand(query: str) -> str:
+    if os.environ.get("X_JARGON", "1") == "0":
+        return query
+    if os.environ.get("X_JARGON") == "2":
+        from .knowledge import knowledge
+        return knowledge().expand(query)
     low = query.replace("İ", "i").replace("I", "ı").lower()
     extra = [t for p, t in _COMPILED if p.search(low) and t not in low]
     return f"{query} ({', '.join(extra)})" if extra else query

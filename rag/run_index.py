@@ -16,6 +16,6 @@ from rag.indexer import build_index, index_status  # noqa: E402
 if __name__ == "__main__":
     if "--check" in sys.argv:
         missing, total = index_status()
-        print(f"İndeks: {total - missing}/{total} chunk")
+        print(f"İndeks: {total - missing}/{total} kayıt")
         sys.exit(1 if missing else 0)
     build_index(recreate="--recreate" in sys.argv)

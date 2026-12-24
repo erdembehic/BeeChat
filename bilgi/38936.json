@@ -1,0 +1,386 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ DÖNER SERMAYE İŞLETMESİ YÖNETMELİĞİ",
+ "maddeler": {
+  "38936_madde_1": {
+   "hash": "bc479ff47d4f",
+   "etiket": "Madde 1",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Döner Sermaye İşletmesi",
+     "kosul": "",
+     "sonuc": "faaliyet alanlarına, yönetim organlarına, sermaye limitine ve işleyişine ilişkin esaslar düzenlenir",
+     "istisna": "",
+     "alinti": "Bu Yönetmeliğin amacı; İstanbul Teknik Üniversitesi Döner Sermaye İşletmesinin faaliyet alanlarına, yönetim organlarına, sermaye limitine ve işleyişine ilişkin esasları düzenlemektir."
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi eğitim, öğretim, araştırma ve uygulama birimleri",
+     "kosul": "döner sermaye faaliyetleri yürütülür",
+     "sonuc": "Bu Yönetmelik hükümleri kapsanır",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik; İstanbul Teknik Üniversitesinin eğitim, öğretim, araştırma ve uygulama birimlerinin döner sermaye faaliyetlerine ilişkin hükümleri kapsar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönetmelik ne için hazırlanmış?",
+     "kural": 1
+    },
+    {
+     "soru": "Döner sermaye işletmesinin hangi konuları bu yönetmelikle düzenlenmiş?",
+     "kural": 1
+    },
+    {
+     "soru": "İTÜ'nin hangi birimleri bu yönetmelikle bağlanmış?",
+     "kural": 2
+    },
+    {
+     "soru": "Döner sermaye işlemi yapan ünite bu kurallara tabi mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Bu yönetmelik neyi kapsıyor?",
+     "kural": 2
+    }
+   ]
+  },
+  "38936_madde_2": {
+   "hash": "24e8e8bfac43",
+   "etiket": "Madde 2",
+   "baslik": "Dayanak",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Döner Sermaye İşletmesi",
+     "kosul": "",
+     "sonuc": "4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 14 üncü ve 58 inci maddeleri ile 18/6/2020 tarihli ve 31159 sayılı Resmî Gazete’de yayımlanan Yükseköğretim Kurumları Döner Sermaye İşletmelerinin Kurulmasına İlişkin Yönetmelik hükümlerine dayanılarak hazırlanır",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 14 üncü ve 58 inci maddeleri ile 18/6/2020 tarihli ve 31159 sayılı Resmî Gazete’de yayımlanan Yükseköğretim Kurumları Döner Sermaye İşletmelerinin Kurulmasına İlişkin Yönetmelik hükümlerine dayanılarak hazırlanmıştır."
+    }
+   ],
+   "sorular": []
+  },
+  "38936_madde_3": {
+   "hash": "235884ecada7",
+   "etiket": "Madde 3",
+   "baslik": "Tanımlar",
+   "kurallar": [
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "İşletme: İstanbul Teknik Üniversitesi Döner Sermaye İşletmesi ifade edilir.",
+     "istisna": "",
+     "alinti": "a) İşletme: İstanbul Teknik Üniversitesi Döner Sermaye İşletmesini,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "Rektör: İstanbul Teknik Üniversitesi Rektörü ifade edilir.",
+     "istisna": "",
+     "alinti": "b) Rektör: İstanbul Teknik Üniversitesi Rektörünü,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "Üniversite: İstanbul Teknik Üniversitesi ifade edilir.",
+     "istisna": "",
+     "alinti": "c) Üniversite: İstanbul Teknik Üniversitesini,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "Yönetim Kurulu: İstanbul Teknik Üniversitesi Yönetim Kurulu ifade edilir.",
+     "istisna": "",
+     "alinti": "ç) Yönetim Kurulu: İstanbul Teknik Üniversitesi Yönetim Kurulunu,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "Yürütme Kurulu: İstanbul Teknik Üniversitesi Yönetim Kurulunca İşletmeyi idare etmek üzere kurulan Yürütme Kurulu ifade edilir.",
+     "istisna": "",
+     "alinti": "d) Yürütme Kurulu: İstanbul Teknik Üniversitesi Yönetim Kurulunca İşletmeyi idare etmek üzere kurulan Yürütme Kurulunu,"
+    }
+   ],
+   "sorular": []
+  },
+  "38936_madde_4": {
+   "hash": "7a5b2ed8a1ae",
+   "etiket": "Madde 4",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İşletme",
+     "kosul": "çalışmaları sırasında",
+     "sonuc": "eğitim ve öğretim ile bunlara katkıda bulunmayı ön planda tutmak ve Üniversitenin esas faaliyetlerini aksatmamak",
+     "istisna": "",
+     "alinti": "İşletme çalışmaları sırasında eğitim ve öğretim ile bunlara katkıda bulunmayı ön planda tutmak ve Üniversitenin esas faaliyetlerini aksatmamak kaydıyla aşağıda belirtilen faaliyetlerde bulunur:"
+    },
+    {
+     "kime": "İşletme",
+     "kosul": "yükseköğretim kurumları dışındaki kuruluşlar ile gerçek ve tüzel kişiler tarafından talep edilecek konularda",
+     "sonuc": "bilimsel görüş, proje, araştırma hizmetleri yapmak, eğitim programları planlamak, uygulamak, ulusal ve uluslararası düzeyde kurslar, seminerler ve konferanslar düzenlemek",
+     "istisna": "",
+     "alinti": "a) Yükseköğretim kurumları dışındaki kuruluşlar ile gerçek ve tüzel kişiler tarafından talep edilecek konularda; bilimsel görüş, proje, araştırma hizmetleri yapmak, eğitim programları planlamak, uygulamak, ulusal ve uluslararası düzeyde kurslar, seminerler ve konferanslar düzenlemek."
+    },
+    {
+     "kime": "İşletme",
+     "kosul": "",
+     "sonuc": "kimyasal, biyolojik ve benzeri tahliller ile araştırma, uygulama, iş değerlendirmesi ve organizasyon hizmetlerini yapmak",
+     "istisna": "",
+     "alinti": "b) Kimyasal, biyolojik ve benzeri tahliller ile araştırma, uygulama, iş değerlendirmesi ve organizasyon hizmetlerini yapmak."
+    },
+    {
+     "kime": "İşletme",
+     "kosul": "",
+     "sonuc": "danışmanlık, analiz, uygulama, ölçme, değerlendirme, deney, model deneyi, muayene, teknik kontrol, plan, bilgi işlem organizasyonu, teknik bakım, onarım, ekspertiz, ölçü ayarı ve benzeri hizmetleri yapmak, laboratuvar ve atölyelerde yapılan iş ve hizmetlerin gerçekleştirilmesi ve bunlarla ilgili raporları düzenlemek",
+     "istisna": "",
+     "alinti": "c) Danışmanlık, analiz, uygulama, ölçme, değerlendirme, deney, model deneyi, muayene, teknik kontrol, plan, bilgi işlem organizasyonu, teknik bakım, onarım, ekspertiz, ölçü ayarı ve benzeri hizmetleri yapmak, laboratuvar ve atölyelerde yapılan iş ve hizmetlerin gerçekleştirilmesi ve bunlarla ilgili raporları düzenlemek."
+    },
+    {
+     "kime": "İşletme",
+     "kosul": "Türkçe ve yabancı dillerin öğretimi konusunda",
+     "sonuc": "hizmet vermek",
+     "istisna": "",
+     "alinti": "ç) Türkçe ve yabancı dillerin öğretimi konusunda hizmet vermek."
+    },
+    {
+     "kime": "İşletme",
+     "kosul": "",
+     "sonuc": "her türlü yayım ve basım işlerini yapmak",
+     "istisna": "",
+     "alinti": "d) Her türlü yayım ve basım işlerini yapmak."
+    },
+    {
+     "kime": "İşletme",
+     "kosul": "mevcut fiziki kapasite değerlendirilmek ve faaliyet alanı ile sınırlı olmak",
+     "sonuc": "mal ve hizmet üretmek, elde edilen ürünleri önceden Rektörün onayını alarak pazarlamak ve satmak, satış yerleri açmak ve işletmek",
+     "istisna": "elde edilen ürünlerin pazarlanması ve satılması için önceden Rektörün onayı alınmak zorundadır",
+     "alinti": "e) Mevcut fiziki kapasiteyi değerlendirmek, faaliyet alanı ile sınırlı olarak mal ve hizmet üretmek, elde edilen ürünleri önceden Rektörün onayını alarak pazarlamak ve satmak, satış yerleri açmak ve işletmek."
+    },
+    {
+     "kime": "İşletme",
+     "kosul": "İşletme çalışmaları sırasında",
+     "sonuc": "Eğitim ve öğretim ile bunlara katkıda bulunmayı ön planda tutmak ve Üniversitenin esas faaliyetlerini aksatmamak kaydıyla aşağıda belirtilen faaliyetlerde bulunur",
+     "istisna": "",
+     "alinti": "İşletme çalışmaları sırasında eğitim ve öğretim ile bunlara katkıda bulunmayı ön planda tutmak ve Üniversitenin esas faaliyetlerini aksatmamak kaydıyla aşağıda belirtilen faaliyetlerde bulunur:"
+    },
+    {
+     "kime": "İşletme",
+     "kosul": "Belirli bilimsel sonuçların uygulanmasına destek sağlamak",
+     "sonuc": "İşletmenin çalışmaları sırasında elde edilecek bilgi ve teknoloji birikiminin eğitim ve öğretim alanına aktarılmasına katkıda bulunmak",
+     "istisna": "",
+     "alinti": "f) Belirli bilimsel sonuçların uygulanmasına destek sağlamak, İşletmenin çalışmaları sırasında elde edilecek bilgi ve teknoloji birikiminin eğitim ve öğretim alanına aktarılmasına katkıda bulunmak."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "İşletme ne tür hizmet verebilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Laboratuvar ve atölye işleriyle ilgili rapor düzenlenebilir mi?",
+     "kural": 4
+    },
+    {
+     "soru": "Dillerin öğretimi konusunda hizmet verilebilir mi?",
+     "kural": 5
+    },
+    {
+     "soru": "Üretilen ürünler satılabilir mi?",
+     "kural": 7
+    },
+    {
+     "soru": "Ürün satışına Rektör onayı gerekir mi?",
+     "kural": 7
+    },
+    {
+     "soru": "Bilimsel sonuçların uygulanmasına destek verilebilir mi?",
+     "kural": null
+    }
+   ]
+  },
+  "38936_madde_5": {
+   "hash": "58a5d0071b3d",
+   "etiket": "Madde 5",
+   "baslik": "Yönetim organları",
+   "kurallar": [
+    {
+     "kime": "İşletme",
+     "kosul": "",
+     "sonuc": "Yönetim Kurulu, Üniversite Yönetim Kurulu olur.",
+     "istisna": "",
+     "alinti": "İşletmenin Yönetim Kurulu, Üniversite Yönetim Kuruludur."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "İşletmeyi idare etmek üzere Yürütme Kurulu oluşturmak istiyorsa",
+     "sonuc": "Yürütme Kurulu oluşturabilir ve yetkilerini uygun gördüğü ölçüde Yürütme Kuruluna devredebilir; sınırları belirli olmak ve yazılı olmak kaydıyla.",
+     "istisna": "",
+     "alinti": "Yönetim Kurulu, İşletmeyi idare etmek üzere Yürütme Kurulu oluşturabilir ve yetkilerini uygun gördüğü ölçüde; sınırları belirli olmak ve yazılı olmak kaydıyla Yürütme Kuruluna devredebilir."
+    },
+    {
+     "kime": "Yürütme Kurulu",
+     "kosul": "",
+     "sonuc": "Üniversite Yönetim Kurulu tarafından seçilecek bir rektör yardımcısı, üç öğretim elemanı (dekan ve yüksekokul müdürü de olabilir) ve döner sermaye işletme müdürü olmak üzere beş kişiden oluşur.",
+     "istisna": "",
+     "alinti": "Yürütme Kurulu, Üniversite Yönetim Kurulu tarafından seçilecek bir rektör yardımcısı, üç öğretim elemanı (dekan ve yüksekokul müdürü de olabilir) ve döner sermaye işletme müdürü olmak üzere beş kişiden oluşur."
+    },
+    {
+     "kime": "Yürütme Kurulu",
+     "kosul": "Başkanın çağrısı ile toplanıyorsa",
+     "sonuc": "En az üç üyenin katılımıyla toplanır ve kararlar üye tamsayısının salt çoğunluğuyla alınır.",
+     "istisna": "",
+     "alinti": "Yürütme Kurulu, Başkanın çağrısı ile en az üç üyenin katılımı ile toplanır ve kararlar üye tamsayısının salt çoğunluğuyla alınır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "İşletmenin patronu kim?",
+     "kural": 1
+    },
+    {
+     "soru": "Yürütme Kurulu kimler tarafından seçiliyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Yürütme Kurulu ne zaman toplanıyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Yürütme Kurulu toplantısında en az kaç kişi olmalı?",
+     "kural": 4
+    },
+    {
+     "soru": "Yürütme Kurulu kararlarını nasıl alıyor?",
+     "kural": 4
+    }
+   ]
+  },
+  "38936_madde_6": {
+   "hash": "b9cd17e75852",
+   "etiket": "Madde 6",
+   "baslik": "Harcama yetkilisi",
+   "kurallar": [
+    {
+     "kime": "her bir birimin en üst yöneticisi veya anılan görevi yürütmekle görevlendirilen kişi",
+     "kosul": "bütçe ile ödenek tahsis edilen her bir birim",
+     "sonuc": "harcama yetkilisi olur",
+     "istisna": "",
+     "alinti": "Harcama yetkilisi, bütçe ile ödenek tahsis edilen her bir birimin en üst yöneticisi veya anılan görevi yürütmekle görevlendirilen kişidir."
+    },
+    {
+     "kime": "harcama yetkilileri",
+     "kosul": "İlgili mevzuat hükümleri kapsamında",
+     "sonuc": "yazılı olarak ve sınırları açıkça belirtilmek şartıyla yetkilerini yardımcılarına veya hiyerarşik olarak kendilerine en yakın Üniversite personeline devredebilirler",
+     "istisna": "",
+     "alinti": "İlgili mevzuat hükümleri kapsamında; harcama yetkilileri, yazılı olarak ve sınırları açıkça belirtilmek şartıyla yetkilerini yardımcılarına veya hiyerarşik olarak kendilerine en yakın Üniversite personeline devredebilirler."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bir bölümün başkanı harcamalar için kim olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yetkisini başkasına verebilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Yetki devri nasıl yapılır?",
+     "kural": 2
+    },
+    {
+     "soru": "Kimlere yetki devredilebilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Yetki devri yazılı mı olmalı?",
+     "kural": 2
+    }
+   ]
+  },
+  "38936_madde_7": {
+   "hash": "b5348a87258c",
+   "etiket": "Madde 7",
+   "baslik": "Sermaye limiti",
+   "kurallar": [
+    {
+     "kime": "İşletme",
+     "kosul": "",
+     "sonuc": "Sermaye limiti 20.000.000,00 (Yirmi milyon) TL'dir.",
+     "istisna": "",
+     "alinti": "İşletmenin sermaye limiti 20.000.000,00 (Yirmi milyon) TL’dir."
+    }
+   ],
+   "sorular": []
+  },
+  "38936_madde_8": {
+   "hash": "a2d2b36039c4",
+   "etiket": "Madde 8",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Döner Sermaye İşletmesi",
+     "kosul": "Bu Yönetmelikte hüküm bulunmayan haller",
+     "sonuc": "2547 sayılı Kanun, 10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu, 1/5/2007 tarihli ve 26509 sayılı Resmî Gazete’de yayımlanan Döner Sermayeli İşletmeler Bütçe ve Muhasebe Yönetmeliği, Yükseköğretim Kurumları Döner Sermaye İşletmelerinin Kurulmasına İlişkin Yönetmelik ve ilgili diğer mevzuat hükümleri uygulanır",
+     "istisna": "",
+     "alinti": "Bu Yönetmelikte hüküm bulunmayan hallerde, 2547 sayılı Kanun, 10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu, 1/5/2007 tarihli ve 26509 sayılı Resmî Gazete’de yayımlanan Döner Sermayeli İşletmeler Bütçe ve Muhasebe Yönetmeliği, Yükseköğretim Kurumları Döner Sermaye İşletmelerinin Kurulmasına İlişkin Yönetmelik ve ilgili diğer mevzuat hükümleri uygulanır."
+    }
+   ],
+   "sorular": []
+  },
+  "38936_madde_9": {
+   "hash": "c87e81de9927",
+   "etiket": "Madde 9",
+   "baslik": "Yürürlükten kaldırılan yönetmelik",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Döner Sermaye İşletmesi Yönetmeliği",
+     "kosul": "",
+     "sonuc": "yürürlükten kaldırılmıştır",
+     "istisna": "",
+     "alinti": "6/11/2000 tarihli ve 24222 sayılı Resmî Gazete’de yayımlanan İstanbul Teknik Üniversitesi Döner Sermaye İşletmesi Yönetmeliği yürürlükten kaldırılmıştır."
+    }
+   ],
+   "sorular": []
+  },
+  "38936_madde_10": {
+   "hash": "eb62a6f63b34",
+   "etiket": "Madde 10",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "yayımı tarihinde",
+     "sonuc": "yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer."
+    }
+   ],
+   "sorular": []
+  },
+  "38936_madde_11": {
+   "hash": "961137624cbc",
+   "etiket": "Madde 11",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörü",
+     "kosul": "",
+     "sonuc": "Bu Yönetmelik hükümlerini yürütür.",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik hükümlerini İstanbul Teknik Üniversitesi Rektörü yürütür."
+    }
+   ],
+   "sorular": []
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "grup": "İTÜ Döner Sermaye İşletmesi",
+  "anahtar": [
+   "İTÜ Döner Sermaye İşletmesi Yönetmeliği",
+   "İTÜ Döner Sermaye İşletmesi",
+   "Döner Sermaye İşletmesi Yönetmeliği"
+  ]
+ }
+}

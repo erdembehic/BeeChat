@@ -1,0 +1,611 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ SÜREKLİ EĞİTİM MERKEZİ (SEM) YÖNETMELİĞİ Kapsam",
+ "maddeler": {
+  "10339_madde_1": {
+   "hash": "e95e4133aae3",
+   "etiket": "Madde 1",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Sürekli Eğitim Merkezi (SEM)",
+     "kosul": "",
+     "sonuc": "amaç, kuruluş ve işleyiş esasları düzenlenir",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik, 2547 sayılı Yükseköğretim Kanunu'nun 2880 Sayılı Kanunla değişik 7/d-2 Maddesi uyarınca kurulmuş, İstanbul Teknik Üniversitesi Sürekli Eğitim Merkezi'nin (SEM) amaç, kuruluş ve işleyiş esaslarım düzenler."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönetmelik ne işe yarar?",
+     "kural": 1
+    },
+    {
+     "soru": "SEM'nin kuruluş esaslarını kim belirler?",
+     "kural": 1
+    },
+    {
+     "soru": "Sürekli Eğitim Merkezi'nin işleyişi nasıl düzenlenir?",
+     "kural": 1
+    }
+   ]
+  },
+  "10339_madde_2": {
+   "hash": "be5e17633681",
+   "etiket": "Madde 2",
+   "baslik": "Amaç",
+   "kurallar": [
+    {
+     "kime": "SEM",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesinde örgün lisans ve lisansüstü öğretim programları düzenler",
+     "istisna": "",
+     "alinti": "SEM'in amacı, İstanbul Teknik Üniversitesinde örgün lisans ve lisansüstü öğretim programları düzenlemek"
+    },
+    {
+     "kime": "SEM",
+     "kosul": "",
+     "sonuc": "Üniversitenin, kamu, özel sektöre ve uluslararası kuruluşlar ile olan işbirliğinin gelişmesine katkıda bulunur",
+     "istisna": "",
+     "alinti": "bu şekilde Üniversitenin, kamu, özel sektöre ve uluslararası kuruluşlar ile olan işbirliğinin gelişmesine katkıda bulunmaktır"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "SEM üniversitede hangi ders programlarını hazırlıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "SEM lisans ve yüksek lisans programlarıyla ilgileniyor mu?",
+     "kural": 1
+    },
+    {
+     "soru": "SEM devletle, özel şirketlerle ve uluslararası kurumlarla işbirliği yapıyor mu?",
+     "kural": 2
+    },
+    {
+     "soru": "SEM'in işbirliği yapma amacı nedir?",
+     "kural": 2
+    }
+   ]
+  },
+  "10339_madde_3": {
+   "hash": "627d4f4c04c6",
+   "etiket": "Madde 3",
+   "baslik": "Çalışma Alanı",
+   "kurallar": [
+    {
+     "kime": "SEM",
+     "kosul": "amaçları doğrultusunda, kamu, özel sektör ve uluslararası kuruluş ve kişiler ihtiyaç duydukları alanlarda",
+     "sonuc": "ulusal ve uluslararası düzeyde eğitim programları, kurslar, seminerler, konferanslar düzenler",
+     "istisna": "",
+     "alinti": "SEM, amaçları doğrultusunda, kamu, özel sektör ve uluslararası kuruluş ve kişilere, ihtiyaç duydukları alanlarda, ulusal ve uluslararası düzeyde, eğitim programları, kurslar, seminerler, konferanslar düzenler"
+    },
+    {
+     "kime": "SEM",
+     "kosul": "",
+     "sonuc": "bu faaliyetlerin koordinasyonunu sağlar",
+     "istisna": "",
+     "alinti": "bu faaliyetlerin koordinasyonunu sağlar"
+    },
+    {
+     "kime": "SEM",
+     "kosul": "",
+     "sonuc": "bu alanlardaki üniversite olanaklarının tanıtımını yapar",
+     "istisna": "",
+     "alinti": "bu alanlardaki üniversite olanaklarının tanıtımını yapar"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "SEM, şirketlere kurs açabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Yabancı kurumlara seminer düzenleyebilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Üniversite olanaklarını tanıtabilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Kampanya ve etkinlikleri kim düzenliyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Uluslararası düzeyde eğitim programı açabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Kişilere de eğitim verilebilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Konferans düzenlemek SEM'in işine girer mi?",
+     "kural": 1
+    }
+   ]
+  },
+  "10339_madde_4": {
+   "hash": "b42b1aa7b5b5",
+   "etiket": "Madde 4",
+   "baslik": "Kuruluş ve Yöntem",
+   "kurallar": [
+    {
+     "kime": "SEM",
+     "kosul": "",
+     "sonuc": "Aşağıdaki organlardan oluşur: SEM kurulu, SEM Başkanı, SEM Koordinasyon Grupları",
+     "istisna": "",
+     "alinti": "SEM aşağıdaki organlardan oluşur."
+    },
+    {
+     "kime": "SEM",
+     "kosul": "",
+     "sonuc": "SEM kurulu organıdır",
+     "istisna": "",
+     "alinti": "a) SEM kurulu"
+    },
+    {
+     "kime": "SEM",
+     "kosul": "",
+     "sonuc": "SEM Başkanı organıdır",
+     "istisna": "",
+     "alinti": "b) SEM Başkanı"
+    },
+    {
+     "kime": "SEM",
+     "kosul": "",
+     "sonuc": "SEM Koordinasyon Grupları organıdır",
+     "istisna": "",
+     "alinti": "c) SEM Koordinasyon Grupları"
+    }
+   ],
+   "sorular": []
+  },
+  "10339_madde_5": {
+   "hash": "38b19fa4137e",
+   "etiket": "Madde 5",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "her Fakülte Dekanı, Enstitü, Konservatuar, Meslek Yüksekokulu Müdürü ve Rektörlüğe bağlı Bölüm Başkanı",
+     "kosul": "SEM Koordinatörü önermek istediğinde",
+     "sonuc": "birer SEM Koordinatörü önerir",
+     "istisna": "",
+     "alinti": "SEM kurulu, her Fakülte Dekanının, Enstitü, Konservatuar, Meslek Yüksekokulu Müdürünün ve Rektörlüğe bağlı Bölüm Başkanının önereceği ve SEM Başkanı tarafından uygun görülen birer SEM Koordinatöründen oluşur."
+    },
+    {
+     "kime": "SEM Başkanı",
+     "kosul": "önerilen SEM Koordinatörü uygun görüldüğünde",
+     "sonuc": "SEM Koordinatörünü atar",
+     "istisna": "",
+     "alinti": "SEM kurulu, her Fakülte Dekanının, Enstitü, Konservatuar, Meslek Yüksekokulu Müdürünün ve Rektörlüğe bağlı Bölüm Başkanının önereceği ve SEM Başkanı tarafından uygun görülen birer SEM Koordinatöründen oluşur."
+    },
+    {
+     "kime": "SEM Kurulu",
+     "kosul": "",
+     "sonuc": "görev süresi 3 yıldır",
+     "istisna": "",
+     "alinti": "SEM Kurulunun görev süresi 3 yıldır."
+    },
+    {
+     "kime": "SEM Kurulu",
+     "kosul": "",
+     "sonuc": "SEM'in genel strateji ve politikalarını oluşturur",
+     "istisna": "",
+     "alinti": "SEM Kurulunun görevleri, SEM'in genel strateji ve politikalarını oluşturmak, düzenlenecek çeşitli programlarla ilgili faaliyetlerin koordinasyonunu ve değerlendirmesini yapmaktır."
+    },
+    {
+     "kime": "SEM Kurulu",
+     "kosul": "",
+     "sonuc": "düzenlenecek çeşitli programlarla ilgili faaliyetlerin koordinasyonunu ve değerlendirmesini yapar",
+     "istisna": "",
+     "alinti": "SEM Kurulunun görevleri, SEM'in genel strateji ve politikalarını oluşturmak, düzenlenecek çeşitli programlarla ilgili faaliyetlerin koordinasyonunu ve değerlendirmesini yapmaktır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "SEM koordinatörü kimler tarafından önerilir?",
+     "kural": 1
+    },
+    {
+     "soru": "SEM koordinatörünü kim onaylar?",
+     "kural": 2
+    },
+    {
+     "soru": "SEM kurulu üyeleri kaç yıl görev alır?",
+     "kural": 3
+    },
+    {
+     "soru": "SEM kurulu ne işe yarar?",
+     "kural": 4
+    },
+    {
+     "soru": "SEM kurulu programların koordinasyonunu yapar mı?",
+     "kural": 5
+    }
+   ]
+  },
+  "10339_madde_6": {
+   "hash": "270bb93d2d36",
+   "etiket": "Madde 6",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "SEM Kurulu",
+     "kosul": "olağan toplantılar",
+     "sonuc": "SEM Başkanının çağrısı üzerine iki ayda bir, gerekli hallerde daha sık olmak üzere salt çoğunlukla toplanır",
+     "istisna": "",
+     "alinti": "SEM Kurulu, SEM Başkanının çağrısı üzerine olağan olarak iki ayda bir, gerekli hallerde daha sık olmak üzere salt çoğunlukla toplanarak"
+    },
+    {
+     "kime": "SEM Kurulu",
+     "kosul": "olağan toplantılar",
+     "sonuc": "merkezin faaliyetlerini gözden geçirir ve ilgili konularda kararları alır",
+     "istisna": "",
+     "alinti": "merkezin faaliyetlerini gözden geçirir ve ilgili konularda kararları alır."
+    },
+    {
+     "kime": "SEM Kurulu",
+     "kosul": "her faaliyet dönemi sonunda (takvim yılı sonunda)",
+     "sonuc": "Fakültelerden, Enstitülerden, Konservatuar, Meslek Yüksekokulu ve Rektörlüğe bağlı Bölümlerden gelen faaliyet raporlarını değerlendirerek hazırlayıp Rektörlüğe sunacağı raporla ilgili esasları belirler ve bir sonraki döneme ait çalışma programını koordine eder",
+     "istisna": "",
+     "alinti": "SEM Kurulu, SEM Başkanının her faaliyet dönemi sonunda (takvim yılı sonunda) Fakültelerden, Enstitülerden, Konservatuar, Meslek Yüksekokulu ve Rektörlüğe bağlı Bölümlerden gelen faaliyet raporlarını değerlendirerek hazırlayıp Rektörlüğe sunacağı raporla ilgili esasları belirler ve bir sonraki döneme ait çalışma programını koordine eder."
+    },
+    {
+     "kime": "Eğitim programları",
+     "kosul": "sonunda",
+     "sonuc": "ilgili birimlerce hazırlanan katılım belgesi, sertifika ve benzeri belgelerin verilmesi ile ilgili esasları belirler",
+     "istisna": "",
+     "alinti": "Eğitim programları sonunda verilecek olan ve ilgili birimlerce hazırlanan katılım belgesi, sertifika ve benzeri belgelerin verilmesi ile ilgili esasları belirler."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Kurul ne sıklıkta toplanıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Toplantıyı kim çağırıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Kurul ne yapıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Rapor ne zaman hazırlanıyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Belge nasıl veriliyor?",
+     "kural": 4
+    }
+   ]
+  },
+  "10339_madde_7": {
+   "hash": "a6ec36f21560",
+   "etiket": "Madde 7",
+   "baslik": "SEM Başkam",
+   "kurallar": [
+    {
+     "kime": "SEM Başkanı",
+     "kosul": "Rektör tarafından atanmak",
+     "sonuc": "Üniversitenin aylıklı öğretim üyeleri arasından 3 yıl için atanır",
+     "istisna": "",
+     "alinti": "SEM Başkanı, Rektör tarafından, Üniversitenin aylıklı öğretim üyeleri arasından 3 yıl için atanır."
+    },
+    {
+     "kime": "Süresi dolan başkan",
+     "kosul": "yeniden atanmak",
+     "sonuc": "yeniden atanabilir",
+     "istisna": "",
+     "alinti": "Süresi dolan başkan yeniden atanabilir."
+    },
+    {
+     "kime": "Başkan",
+     "kosul": "6 aydan fazla görevinin başında bulunamayacağı durumlarda",
+     "sonuc": "görevi sona erer",
+     "istisna": "",
+     "alinti": "Başkanın 6 aydan fazla görevinin başında bulunamayacağı durumlarda görevi sona erer."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Kim beni başkan seçer?",
+     "kural": 1
+    },
+    {
+     "soru": "Başkanlık süresi kaç yıl?",
+     "kural": 1
+    },
+    {
+     "soru": "Süre bitince tekrar başkan olabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Ne zaman başkanlıktan çıkarılırım?",
+     "kural": 3
+    },
+    {
+     "soru": "Görevime 6 ay devam etmezsem ne olur?",
+     "kural": 3
+    }
+   ]
+  },
+  "10339_madde_8": {
+   "hash": "fa6bbdc11ee8",
+   "etiket": "Madde 8",
+   "baslik": "Başkanın Yetki ve Sorumlulukları",
+   "kurallar": [
+    {
+     "kime": "SEM Başkanı",
+     "kosul": "",
+     "sonuc": "SEM kurulunun aldığı kararları ve hazırladığı çalışma programını uygular",
+     "istisna": "",
+     "alinti": "SEM Başkam, SEM kurulunun aldığı kararları ve hazırladığı çalışma programını uygular."
+    },
+    {
+     "kime": "SEM Başkanı",
+     "kosul": "",
+     "sonuc": "Fakülte, Enstitü, Konservatuar, Meslek Yüksekokulu ve Rektörlüğe bağlı Bölüm Başkanlıklarındaki SEM programlarıyla ilgili koordinasyonu sağlar",
+     "istisna": "",
+     "alinti": "Fakülte, Enstitü, Konservatuar, Meslek Yüksekokulu ve Rektörlüğe bağlı Bölüm Başkanlıklarındaki SEM programlarıyla ilgili koordinasyonu sağlar."
+    },
+    {
+     "kime": "SEM Başkanı",
+     "kosul": "Her faaliyet dönemi sonunda",
+     "sonuc": "Bir faaliyet raporu düzenler ve SEM Kurulunda kabul edildikten sonra Rektörlüğe sunar",
+     "istisna": "",
+     "alinti": "Her faaliyet dönemi sonunda bir faaliyet raporu düzenler ve SEM Kurulunda kabul edildikten sonra Rektörlüğe sunar."
+    },
+    {
+     "kime": "SEM faaliyet raporu",
+     "kosul": "",
+     "sonuc": "Üniversite Yönetim Kurulunca değerlendirilir",
+     "istisna": "",
+     "alinti": "SEM faaliyet raporu, Üniversite Yönetim Kurulunca değerlendirilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Başkan ne yapıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Başkan hangi yerlerle koordinasyon sağlıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Rapor ne zaman hazırlanıyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Raporu kim onaylıyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Raporu kim gönderiyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Raporu kim değerlendiriyor?",
+     "kural": 4
+    }
+   ]
+  },
+  "10339_madde_9": {
+   "hash": "96b858af0d33",
+   "etiket": "Madde 9",
+   "baslik": "Başkan Yardımcısı",
+   "kurallar": [
+    {
+     "kime": "SEM Başkanı",
+     "kosul": "çalışmalarında yardım almak istediğinde",
+     "sonuc": "Üniversitenin aylıklı öğretim üyeleri arasından bir kişiyi Başkan Yardımcısı olarak seçer ve atar",
+     "istisna": "",
+     "alinti": "SEM Başkanı kendisine çalışmalarında yardımcı olmak üzere Üniversitenin aylıklı öğretim üyeleri arasından bir kişiyi Başkan Yardımcısı olarak seçer ve atar."
+    },
+    {
+     "kime": "Başkan Yardımcısı",
+     "kosul": "Başkanın görevi sona erdiğinde",
+     "sonuc": "görevi de sona erer",
+     "istisna": "",
+     "alinti": "Başkanın görevi sona erdiğinde yardımcısının görevi de sona erer."
+    },
+    {
+     "kime": "Başkan Yardımcısı",
+     "kosul": "",
+     "sonuc": "görev süresi en çok 3 yıldır",
+     "istisna": "",
+     "alinti": "Başkan yardımcısının görev süresi en çok 3 yıldır."
+    },
+    {
+     "kime": "Başkan Yardımcısı",
+     "kosul": "3 yıllık süre dolduğunda",
+     "sonuc": "yeniden atanabilir",
+     "istisna": "",
+     "alinti": "Bu süre dolduğunda, yeniden atanabilir."
+    },
+    {
+     "kime": "Başkan Yardımcısı",
+     "kosul": "Başkanın katılmadığı toplantılarda",
+     "sonuc": "başkanlık eder",
+     "istisna": "",
+     "alinti": "Başkanın katılmadığı toplantılara, Başkan Yardımcısı başkanlık eder."
+    },
+    {
+     "kime": "Başkan Yardımcısı",
+     "kosul": "SEM Kurulu toplantılarına",
+     "sonuc": "oy hakkı ile katılır",
+     "istisna": "",
+     "alinti": "Başkan Yardımcısı SEM Kurulu toplantılarına oy hakkı ile katılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Başkan yardımcısı kim olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Başkan giderse yardımcısının işi biter mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Başkan yardımcısı en fazla kaç yıl görev yapabilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Süre dolunca yardımcısı tekrar atanabilir mi?",
+     "kural": 4
+    },
+    {
+     "soru": "Başkan yoksa toplantıyı kim yönlendirir?",
+     "kural": 5
+    },
+    {
+     "soru": "Başkan yardımcısı kurulu toplantısında oylar mı?",
+     "kural": 6
+    }
+   ]
+  },
+  "10339_madde_10": {
+   "hash": "8138d41502e9",
+   "etiket": "Madde 10",
+   "baslik": "SEM Koordinasyon Grupları",
+   "kurallar": [
+    {
+     "kime": "Bu grubun başkanı veya üyelerinden biri",
+     "kosul": "o birimin SEM Kurulu üyesi olarak",
+     "sonuc": "5 inci Madde hükümleri uyarınca atanır",
+     "istisna": "",
+     "alinti": "Bu grubun başkanı veya üyelerinden biri o birimin SEM Kurulu üyesi olarak 5 inci Madde hükümleri uyarınca atanır."
+    },
+    {
+     "kime": "Fakülteler, Enstitüler, Konservatuar, Meslek Yüksek Okulu ve Rektörlüğe bağlı Bölüm Başkanlıkları bünyesindeki çalışmalar",
+     "kosul": "",
+     "sonuc": "bu grubun koordinasyonu ve kararı ile yürütülür",
+     "istisna": "",
+     "alinti": "Fakülteler, Enstitüler, Konservatuar, Meslek Yüksek Okulu ve Rektörlüğe bağlı Bölüm Başkanlıkları bünyesindeki çalışmalar bu grubun koordinasyonu ve kararı ile yürütülür."
+    },
+    {
+     "kime": "Fakülte, Enstitü, Konservatuar, Meslek Yüksekokulu, Rektörlüğe bağlı Bölüm Başkanlıkları",
+     "kosul": "",
+     "sonuc": "Fakültelerde Dekan Yardımcılarından, Enstitüler ve Meslek Yüksekokulunda Müdür Yardımcılarından birinin başkanlığında, Rektörlüğe bağlı Bölümlerde ise Bölüm Başkanının başkanlığında, Fakülte Bölümlerinin başkanlarından, Enstitülerde anadilim dalı başkanlarından, Rektörlüğe bağlı bölümlerde Bölüm Başkan yardımcılarından veya görevlendirecekleri birer öğretim üyesinden oluşan bir SEM Koordinasyon Grubu kurulur",
+     "istisna": "",
+     "alinti": "Her Fakülte, Enstitü, Konservatuar, Meslek Yüksekokulu, Rektörlüğe bağlı Bölüm Başkanlıkları bünyesinde, Fakültelerde Dekan Yardımcılarından, Enstitüler ve Meslek Yüksekokulunda Müdür Yardımcılarından birinin başkanlığında, Rektörlüğe bağlı Bölümlerde ise Bölüm Başkanının başkanlığında, Fakülte Bölümlerinin başkanlarından, Enstitülerde anadilim dalı başkanlarından, Rektörlüğe bağlı bölümlerde Bölüm Başkan yardımcılarından veya görevlendirecekleri birer öğretim üyesinden oluşan bir SEM Koordinasyon Grubu kurulur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Benim bölümümde kimler bu gruba girer?",
+     "kural": null
+    },
+    {
+     "soru": "Grubun başkanı kim olur?",
+     "kural": null
+    },
+    {
+     "soru": "Grubun başkanı veya bir üyesi SEM Kurulu üyesi olabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Bölüm çalışmaları kimle koordin edilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Her bölümde bu grup kurulur mu?",
+     "kural": null
+    },
+    {
+     "soru": "Gruba kimler katılır?",
+     "kural": null
+    }
+   ]
+  },
+  "10339_madde_11": {
+   "hash": "16117346f901",
+   "etiket": "Madde 11",
+   "baslik": "Mali Konular ve SEM Çalışma Esasları",
+   "kurallar": [
+    {
+     "kime": "Üniversite Yönetim Kurulu",
+     "kosul": "SEM Kurulu tarafından Senato Esasları üzerinde değişiklik önerisi hazırlanmışsa",
+     "sonuc": "karara bağlanır",
+     "istisna": "",
+     "alinti": "Üniversite Yönetim Kurulunca karara bağlanır"
+    },
+    {
+     "kime": "SEM Kurulu",
+     "kosul": "SEM'in gelirlerinin toplanması, toplanan gelirin dağıtımı, SEM harcamalarının nasıl yapılacağı ve SEM çalışma esasları ile ilgili Senato Esasları üzerinde değişiklik önerisi gerekli görüldüğünde",
+     "sonuc": "değişiklik önerisi hazırlanır",
+     "istisna": "",
+     "alinti": "SEM'in gelirlerinin toplanması, toplanan gelirin Üniversite, SEM ve gelirin sağlanmasında hizmeti geçen kişi ve birimlere dağıtımı, SEM harcamalarının nasıl yapılacağı ve SEM çalışma esasları ile ilgili olarak Senato Esasları üzerinde yapılması gerekli görülen değişiklik önerileri SEM Kurulunca hazırlanır"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "SEM'nin para nasıl toplanır?",
+     "kural": null
+    },
+    {
+     "soru": "Gelen para kimlere dağıtılır?",
+     "kural": null
+    },
+    {
+     "soru": "SEM harcamalarını nasıl yapar?",
+     "kural": null
+    },
+    {
+     "soru": "SEM nasıl çalışır?",
+     "kural": null
+    },
+    {
+     "soru": "Bu önerileri kim onaylar?",
+     "kural": 1
+    }
+   ]
+  },
+  "10339_madde_12": {
+   "hash": "874bf2472d5d",
+   "etiket": "Madde 12",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Sürekli Eğitim Merkezi (SEM)",
+     "kosul": "Yönetmelik yayımlandığı tarihte",
+     "sonuc": "Yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik yayımlandığı tarihte yürürlüğe girer."
+    }
+   ],
+   "sorular": []
+  },
+  "10339_madde_13": {
+   "hash": "2df2e7db30b4",
+   "etiket": "Madde 13",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörü",
+     "kosul": "",
+     "sonuc": "Bu Yönetmeliği yürütür",
+     "istisna": "",
+     "alinti": "Bu Yönetmeliği İstanbul Teknik Üniversitesi Rektörü yürütür."
+    }
+   ],
+   "sorular": []
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "grup": "İstanbul Teknik Üniversitesi Sürekli Eğitim Merkezi (SEM)",
+  "anahtar": [
+   "İstanbul Teknik Üniversitesi Sürekli Eğitim Merkezi",
+   "ITÜ SEM Yönetmelik",
+   "SEM Kurulu",
+   "SEM Başkanı",
+   "SEM Koordinasyon Grupları"
+  ]
+ }
+}

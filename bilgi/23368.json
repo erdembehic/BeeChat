@@ -1,0 +1,3607 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ LİSANSÜSTÜ EĞİTİM VE ÖĞRETİM YÖNETMELİĞİ",
+ "maddeler": {
+  "23368_madde_1": {
+   "hash": "dc439334255d",
+   "etiket": "Madde 1",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi'ne bağlı enstitüler",
+     "kosul": "",
+     "sonuc": "Lisansüstü eğitim, öğretim ve sınavlara ilgili esaslar düzenlenir",
+     "istisna": "",
+     "alinti": "Bu Yönetmeliğin amacı; İstanbul Teknik Üniversitesine bağlı enstitülerde yürütülen lisansüstü eğitim, öğretim ve sınavlarla ilgili esasları düzenlemektir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönetmelik hangi dersleri ve sınavları kapsıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Enstitülerde lisansüstü eğitim için hangi kurallar geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu yönetmelik ne için hazırlanmış?",
+     "kural": 1
+    }
+   ]
+  },
+  "23368_madde_2": {
+   "hash": "9c67425688c9",
+   "etiket": "Madde 2",
+   "baslik": "Kapsam",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi'ne bağlı enstitüler",
+     "kosul": "tezli ve tezsiz yüksek lisans, doktora ve sanatta yeterlik programları yürütülüyor",
+     "sonuc": "bu Yönetmelik kapsar",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik; İstanbul Teknik Üniversitesine bağlı enstitülerde yürütülen tezli ve tezsiz yüksek lisans, doktora ve sanatta yeterlik programları ile bunların gerektirdiği eğitim, bilimsel araştırma ve uygulama faaliyetlerine yönelik programlardan oluşan lisansüstü eğitim ve öğretime ilişkin hükümleri kapsar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönetmelik hangi üniversitede geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "Hangi bölümlerde bu kurallar uygulanıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yüksek lisans ve doktora programları bu kapsama giriyor mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Tezsiz yüksek lisans programı da dahil mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Sanatta yeterlik programı bu yönetmelikle mi düzenleniyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu kurallar hangi tür eğitimi kapsıyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "23368_madde_3": {
+   "hash": "719c69a13fce",
+   "etiket": "Madde 3",
+   "baslik": "Dayanak",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği",
+     "kosul": "",
+     "sonuc": "4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 14 üncü maddesine dayanılarak hazırlanmıştır",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 14 üncü maddesine dayanılarak hazırlanmıştır."
+    }
+   ],
+   "sorular": []
+  },
+  "23368_madde_4": {
+   "hash": "cda382a7e2aa",
+   "etiket": "Madde 4",
+   "baslik": "Tanımlar",
+   "kurallar": [
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "Akademik yarıyıl, Senato tarafından kabul edilen bir akademik takvim yarıyılını ifade eder.",
+     "istisna": "",
+     "alinti": "a) Akademik yarıyıl: Senato tarafından kabul edilen bir akademik takvim yarıyılını,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "AKTS, Avrupa Kredi Transfer Sistemini ifade eder.",
+     "istisna": "",
+     "alinti": "b) AKTS: Avrupa Kredi Transfer Sistemini,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "ALES, Akademik Personel ve Lisansüstü Eğitimi Giriş Sınavını ifade eder.",
+     "istisna": "",
+     "alinti": "c) ALES: Akademik Personel ve Lisansüstü Eğitimi Giriş Sınavını,"
+    },
+    {
+     "kime": "Yüksek lisans ve doktora öğrencileri",
+     "kosul": "Azami süre belirlenirken",
+     "sonuc": "Yüksek lisans öğreniminde altı yarıyıl, doktora öğreniminde yüksek lisans derecesi ile kabul edilenler için on iki yarıyıl, lisans derecesi ile kabul edilenler için on dört yarıyıllık süre geçerlidir.",
+     "istisna": "",
+     "alinti": "ç) Azami süre: Yüksek lisans öğreniminde altı yarıyıl, doktora öğreniminde ise yüksek lisans derecesi ile kabul edilenler için on iki yarıyıl, lisans derecesi ile kabul edilenler için on dört yarıyıllık süreyi,"
+    },
+    {
+     "kime": "Enstitüde kayıtlı öğrenciler",
+     "kosul": "Ders ve yüksek lisans tezi, doktora tezi, sanatta yeterlik tezi ve uygulaması gibi tez çalışması dönemlerinde",
+     "sonuc": "Enstitü yönetim kurulu tarafından atanan öğretim üyeleri, doktora ve sanatta yeterlik unvanına sahip öğretim görevlileri tarafından rehberlik edilirler.",
+     "istisna": "",
+     "alinti": "d) Danışman: Enstitüde kayıtlı öğrenciye ders ve yüksek lisans tezi, doktora tezi, sanatta yeterlik tezi ve uygulaması gibi tez çalışması dönemlerinde rehberlik etmek üzere enstitü yönetim kurulu tarafından atanan öğretim üyeleri, doktora ve sanatta yeterlik unvanına sahip öğretim görevlilerini,"
+    },
+    {
+     "kime": "Program yürütme kurulu, enstitü anabilim/anasanat dalı başkanı ve enstitü yönetim kurulu",
+     "kosul": "Doktora yeterlik/sanatta ön yeterlik komitesi kurulurken",
+     "sonuc": "Üç yıl süreyle görev yapan, Üniversitenin öğretim üyeleri içinden seçilen beş üyeden oluşan ve yeterlik/ön yeterlik sınavlarını düzenleyen ve yürüten komite kurulur.",
+     "istisna": "",
+     "alinti": "e) Doktora yeterlik/sanatta ön yeterlik komitesi: Program yürütme kurulunun önerisi enstitü anabilim/anasanat dalı başkanının uygun görüşü ve enstitü yönetim kurulunun onayı ile kurulan, üç yıl süreyle görev yapan, Üniversitenin öğretim üyeleri içinden seçilen beş üyeden oluşan ve yeterlik/ön yeterlik sınavlarını düzenleyen ve yürüten komiteyi,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "Enstitü, İstanbul Teknik Üniversitesine bağlı lisansüstü eğitim-öğretim ve araştırma yapan ilgili enstitüyü ifade eder.",
+     "istisna": "",
+     "alinti": "f) (Değişik:RG-12/5/2026-33251) Enstitü: İstanbul Teknik Üniversitesine bağlı lisansüstü eğitim-öğretim ve araştırma yapan ilgili enstitüyü,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "Enstitü anabilim/anasanat dalı, Enstitüde eğitim programı bulunan ilgili anabilim dalını ifade eder.",
+     "istisna": "",
+     "alinti": "g) Enstitü anabilim/anasanat dalı: Enstitüde eğitim programı bulunan ilgili anabilim dalını,"
+    },
+    {
+     "kime": "Enstitü anabilim/anasanat dalı",
+     "kosul": "",
+     "sonuc": "Lisansüstü düzeyde ders veren ve/veya tez yöneten, tam zamanlı öğretim üyelerinden ve doktora ve sanatta yeterlik unvanına sahip öğretim görevlilerinden oluşan akademik kurulu bulunur.",
+     "istisna": "",
+     "alinti": "ğ) Enstitü anabilim/anasanat dalı akademik kurulu: Enstitü anabilim ya da anasanat dalının, lisansüstü düzeyde ders veren ve/veya tez yöneten, tam zamanlı öğretim üyelerinden ve doktora ve sanatta yeterlik unvanına sahip öğretim görevlilerinden oluşan ilgili kurulu,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "Enstitü anabilim/anasanat dalı başkanı, Enstitüde lisansüstü programı bulunan anabilim/anasanat dalı başkanını ifade eder.",
+     "istisna": "",
+     "alinti": "h) Enstitü anabilim/anasanat dalı başkanı: Enstitüde lisansüstü programı bulunan anabilim/anasanat dalı başkanını,"
+    },
+    {
+     "kime": "Enstitü müdürü, müdür yardımcıları ve enstitü anabilim/anasanat dalı başkanları",
+     "kosul": "",
+     "sonuc": "Enstitü müdürünün başkanlığında enstitü kurulu oluşturulur.",
+     "istisna": "",
+     "alinti": "ı) Enstitü kurulu: Enstitü müdürünün başkanlığında, enstitü müdür yardımcıları ve enstitüde öğretim programları bulunan ve/veya ortak öğretim programı yürüten enstitü anabilim/anasanat dalı başkanlarını,"
+    },
+    {
+     "kime": "Müdür, müdür yardımcıları ve seçilecek öğretim üyeleri",
+     "kosul": "Müdürce gösterilecek altı aday arasından enstitü kurulu tarafından üç yıl için seçilmekte",
+     "sonuc": "Müdürün başkanlığında, müdür yardımcıları ve üç öğretim üyesinden oluşan enstitü yönetim kurulu oluşturulur.",
+     "istisna": "",
+     "alinti": "i) Enstitü yönetim kurulu: Müdürün başkanlığında, müdür yardımcıları, müdürce gösterilecek altı aday arasından enstitü kurulu tarafından üç yıl için seçilecek üç öğretim üyesinden oluşan ilgili kurulu,"
+    },
+    {
+     "kime": "Tez çalışması yapan öğrenciler",
+     "kosul": "Tez çalışmasının niteliğinin gerektirdiği durumlarda",
+     "sonuc": "İkinci danışman (eş danışman) atanır.",
+     "istisna": "",
+     "alinti": "j) Eş danışman: Tez çalışmasının niteliğinin gerektirdiği durumlarda atanan ikinci danışmanı,"
+    },
+    {
+     "kime": "Herkes",
+     "kosul": "Başkalarının fikirlerini, metotlarını, verilerini veya eserlerini bilimsel kurallara uygun biçimde atıf yapmadan kısmen veya tamamen kendi eseri gibi gösterilirse",
+     "sonuc": "Bu durum intihal sayılır.",
+     "istisna": "",
+     "alinti": "k) İntihal: Başkalarının fikirlerini, metotlarını, verilerini veya eserlerini bilimsel kurallara uygun biçimde atıf yapmadan kısmen veya tamamen kendi eseri gibi göstermeyi,"
+    },
+    {
+     "kime": "Kredili bir lisansüstü dersi",
+     "kosul": "Bir yarıyıl devam ediyorsa",
+     "sonuc": "Kredi değeri, haftalık teorik ders saatinin tamamı ile haftalık uygulama, atölye çalışması ya da laboratuvar saatinin yarısının toplamıdır.",
+     "istisna": "",
+     "alinti": "l) Kredi: Kredili bir lisansüstü dersinin yarıyıl kredi değeri; bir yarıyıl devam eden bir dersin haftalık teorik ders saatinin tamamı ile haftalık uygulama, atölye çalışması ya da laboratuvar saatinin yarısının toplamını,"
+    },
+    {
+     "kime": "Program yürütme kurulu ve enstitü anabilim/anasanat dalı başkanlığı",
+     "kosul": "Her akademik yarıyıl öncesinde",
+     "sonuc": "Öğrenci kabul komisyonu önerilir ve enstitü yönetim kurulu kararıyla onaylanır.",
+     "istisna": "",
+     "alinti": "m) Öğrenci kabul komisyonu: Her akademik yarıyıl öncesi program yürütme kurulu ve enstitü anabilim/anasanat dalı başkanlığınca önerilen ve enstitü yönetim kurulu kararıyla onaylanan Üniversitenin öğretim üyeleri içinden seçilen en az üç asil ve iki yedek öğretim üyesi ve/veya doktora ve sanatta yeterlik unvanına sahip öğretim görevlisinden oluşan komisyonu,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "ÖSYM, Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığını ifade eder.",
+     "istisna": "",
+     "alinti": "n) ÖSYM: Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığını,"
+    },
+    {
+     "kime": "Yüksek lisans, doktora veya sanatta yeterlik unvanlarına yönelik programlar",
+     "kosul": "",
+     "sonuc": "Belirli sayıda ve belirli içerikte zorunlu ve seçmeli dersler ile doktora yeterlik/sanatta ön yeterlik sınavı, tez ve uygulamalarını içerir.",
+     "istisna": "",
+     "alinti": "o) Program: Yüksek lisans, doktora veya sanatta yeterlik unvanlarına yönelik belirli sayıda ve belirli içerikte zorunlu ve seçmeli dersler ile doktora yeterlik/sanatta ön yeterlik sınavı, tez ve uygulamalarını,"
+    },
+    {
+     "kime": "Aynı enstitü anabilim/anasanat dalında birden çok program olduğu durumlarda",
+     "kosul": "",
+     "sonuc": "Her program için program akademik kurulu kurulur.",
+     "istisna": "",
+     "alinti": "ö) Program akademik kurulu: Aynı enstitü anabilim/anasanat dalında birden çok program olduğu durumlarda her program için kurulan kurulu,"
+    },
+    {
+     "kime": "Program akademik kurulu ve yürütme kurulu",
+     "kosul": "",
+     "sonuc": "Program koordinatörü tarafından başkanlık edilir.",
+     "istisna": "",
+     "alinti": "p) Program koordinatörü: Program akademik kuruluna ve yürütme kuruluna başkanlık eden öğretim üyesini,"
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "",
+     "sonuc": "Program yürütme kurulu, üç veya beş kişiden oluşur ve üç yıl süreyle görev yapmak üzere kurulur; ilgili lisansüstü programın yürütülmesinden sorumludur.",
+     "istisna": "",
+     "alinti": "r) Program yürütme kurulu: Üç veya beş kişiden oluşan ve üç yıl süreyle görev yapmak üzere kurulan, ilgili lisansüstü programın yürütülmesinden sorumlu olan ilgili kurulu,"
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "",
+     "sonuc": "Rektör, İstanbul Teknik Üniversitesi Rektörüdür.",
+     "istisna": "",
+     "alinti": "s) Rektör: İstanbul Teknik Üniversitesi Rektörünü,"
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "",
+     "sonuc": "Senato, İstanbul Teknik Üniversitesi Senatosudur.",
+     "istisna": "",
+     "alinti": "ş) Senato: İstanbul Teknik Üniversitesi Senatosunu,"
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "",
+     "sonuc": "Tez, yüksek lisans tezi, doktora tezi/sanatta yeterlik tezi ve uygulamasını ifade eder.",
+     "istisna": "",
+     "alinti": "t) Tez: Yüksek lisans tezi, doktora tezi/sanatta yeterlik tezi ve uygulamasını,"
+    },
+    {
+     "kime": "Doktora ve sanatta yeterlik programlarında kayıtlı öğrenci",
+     "kosul": "",
+     "sonuc": "Tez çalışmasını izleyen komite, tez izleme komitesidir.",
+     "istisna": "",
+     "alinti": "u) Tez izleme komitesi: Doktora ve sanatta yeterlik programlarında kayıtlı öğrencinin tez çalışmasını izleyen komiteyi,"
+    },
+    {
+     "kime": "Tezli yüksek lisans, doktora ve sanatta yeterlikteki öğrenci",
+     "kosul": "",
+     "sonuc": "Tez çalışmasındaki başarı durumunu belirleyen jüri, tez jürisidir.",
+     "istisna": "",
+     "alinti": "ü) Tez jürisi: Tezli yüksek lisans doktora ve sanatta yeterlikte öğrencinin tez çalışmasındaki başarı durumunu belirleyen jüriyi,"
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "",
+     "sonuc": "Üniversite, İstanbul Teknik Üniversitesi'dir.",
+     "istisna": "",
+     "alinti": "v) Üniversite: İstanbul Teknik Üniversitesini,"
+    },
+    {
+     "kime": "Doktora ve sanatta yeterlik programlarındaki öğrenci",
+     "kosul": "Kayıtlı oldukları programlardaki temel konularda ve tezi ile ilgili konularda yeterli bilgiye sahip olup olmadığının belirlenmesi gerekir",
+     "sonuc": "Yeterlik sınavı yapılır.",
+     "istisna": "",
+     "alinti": "y) Yeterlik sınavı: Doktora ve sanatta yeterlik programlarındaki öğrencilerin kayıtlı oldukları programlardaki temel konularda ve tezi ile ilgili konularda yeterli bilgiye sahip olup olmadığının belirlendiği sınavı"
+    },
+    {
+     "kime": "Üniversitenin lisans programlarının ilk beş yarıyılını başarı ile tamamlayanlar",
+     "kosul": "",
+     "sonuc": "Öğrenimleri, yüksek lisans programı ile kesintisiz olarak birleştirilir ve süreklilik gerektiren; ders, tez ve stajı içeren program (bütünleşik yüksek lisans) uygulanır.",
+     "istisna": "",
+     "alinti": "z) (Ek:RG-22/7/2022-31900) Bütünleşik yüksek lisans: Üniversitenin lisans programlarının ilk beş yarıyılını başarı ile tamamlayanların öğrenimlerinin, yüksek lisans programı ile kesintisiz olarak birleştirildiği ve süreklilik gerektiren; ders, tez ve stajı içeren programı,"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yüksek lisans için en fazla kaç yarıyıl okuyabilirim?",
+     "kural": 4
+    },
+    {
+     "soru": "Doktora için en fazla kaç yarıyıl sürem var?",
+     "kural": 4
+    },
+    {
+     "soru": "Danışman kimler olabilir?",
+     "kural": 5
+    },
+    {
+     "soru": "Eş danışman ne zaman atanır?",
+     "kural": 13
+    },
+    {
+     "soru": "İntihal nedir?",
+     "kural": 14
+    },
+    {
+     "soru": "Bir dersin kredisi nasıl hesaplanır?",
+     "kural": 15
+    },
+    {
+     "soru": "AKTS ne demek?",
+     "kural": 2
+    },
+    {
+     "soru": "Program yürütme kurulu kaç kişiden oluşur?",
+     "kural": 21
+    },
+    {
+     "soru": "Program yürütme kurulu ne kadar süre görev yapar?",
+     "kural": 21
+    },
+    {
+     "soru": "Tez jürisi ne işe yarar?",
+     "kural": 26
+    },
+    {
+     "soru": "Yeterlik sınavı kimler için yapılır?",
+     "kural": 28
+    },
+    {
+     "soru": "Bütünleşik yüksek lisans ne demek?",
+     "kural": 29
+    },
+    {
+     "soru": "Tez izleme komitesi kimler için kurulur?",
+     "kural": 25
+    },
+    {
+     "soru": "Tezin anlamı nedir?",
+     "kural": 24
+    }
+   ]
+  },
+  "23368_madde_5": {
+   "hash": "f89effa430b6",
+   "etiket": "Madde 5",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "yüksek lisans programı",
+     "kosul": "",
+     "sonuc": "tezli ve/veya tezsiz olmak üzere iki şekilde yürütülebilir",
+     "istisna": "",
+     "alinti": "Yüksek lisans programı, tezli ve/veya tezsiz olmak üzere iki şekilde yürütülebilir."
+    },
+    {
+     "kime": "Senato",
+     "kosul": "",
+     "sonuc": "bu programların hangi enstitü anabilim dallarında ve nasıl yürütüleceği belirlenir",
+     "istisna": "",
+     "alinti": "Bu programların hangi enstitü anabilim dallarında ve nasıl yürütüleceği Senato tarafından belirlenir."
+    },
+    {
+     "kime": "Senato",
+     "kosul": "tezli ve tezsiz yüksek lisans programları arasında geçiş",
+     "sonuc": "koşullar belirlenir",
+     "istisna": "",
+     "alinti": "Tezli ve tezsiz yüksek lisans programları arasında geçişe ilişkin koşullar Senato tarafından belirlenir."
+    },
+    {
+     "kime": "lisansüstü uzaktan öğretim programları",
+     "kosul": "bilgi ve iletişim teknolojilerine dayalı olarak öğretim faaliyetlerinin planlandığı ve yürütüldüğü; öğretim elemanı ve öğrencilerin aynı mekânda bulunma zorunluluğu olmaksızın",
+     "sonuc": "açılabilir",
+     "istisna": "",
+     "alinti": "Öğretim elemanı ve öğrencilerin aynı mekânda bulunma zorunluluğu olmaksızın, bilgi ve iletişim teknolojilerine dayalı olarak öğretim faaliyetlerinin planlandığı ve yürütüldüğü lisansüstü uzaktan öğretim programları açılabilir."
+    },
+    {
+     "kime": "ikinci öğretim programları",
+     "kosul": "",
+     "sonuc": "sadece tezsiz yüksek lisans eğitimi yürütülebilir",
+     "istisna": "",
+     "alinti": "İkinci öğretim programlarında sadece tezsiz yüksek lisans eğitimi yürütülebilir."
+    },
+    {
+     "kime": "ikinci öğretim programları",
+     "kosul": "",
+     "sonuc": "doktora ve tezli yüksek lisans eğitimi yapılamaz",
+     "istisna": "",
+     "alinti": "Bu programlarda doktora ve tezli yüksek lisans eğitimi yapılamaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yüksek lisansı tezsiz mi yoksa tezli mi okuyabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Hangi bölümde yüksek lisans açılacağını kim karar verir?",
+     "kural": 2
+    },
+    {
+     "soru": "Tezsizden tezsiz yüksek lisansa geçebilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Evimden yüksek lisans okuyabilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "İkinci öğretimde yüksek lisans okuyabilir miyim?",
+     "kural": 5
+    },
+    {
+     "soru": "İkinci öğretimde tezli yüksek lisans yapabilir miyim?",
+     "kural": 6
+    }
+   ]
+  },
+  "23368_madde_6": {
+   "hash": "50ebc411aa00",
+   "etiket": "Madde 6",
+   "baslik": "Tezli yüksek lisans programı",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "bilimsel araştırma yaparak bilgiye erişme, bilgiyi değerlendirme, yorumlama, kullanma ve üretme yeteneğini kazanır",
+     "istisna": "",
+     "alinti": "Tezli yüksek lisans programının amacı; öğrencinin bilimsel araştırma yaparak bilgiye erişme, bilgiyi değerlendirme, yorumlama, kullanma ve üretme yeteneğini kazanmasını sağlamaktır."
+    },
+    {
+     "kime": "program",
+     "kosul": "yedi adet dersten az olmamak kaydıyla",
+     "sonuc": "en az yirmi bir kredilik dersler ile kredisiz dersler, bir seminer dersi ve tez çalışmasından oluşur",
+     "istisna": "",
+     "alinti": "Bu program; yedi adet dersten az olmamak kaydıyla en az yirmi bir kredilik dersler ile kredisiz dersler, bir seminer dersi ve tez çalışmasından oluşur."
+    },
+    {
+     "kime": "sanatla ilgili program",
+     "kosul": "",
+     "sonuc": "uygulama çalışması da aranır",
+     "istisna": "",
+     "alinti": "Sanatla ilgili programlarda ayrıca uygulama çalışması da aranır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bütünleşik programın onuncu yarıyılında veya yüksek lisans programının ikinci yarıyılında",
+     "sonuc": "tez çalışmasına kaydolur ve eş zamanlı olarak 100 iş günü boyunca staj görür",
+     "istisna": "",
+     "alinti": "Öğrenci, bütünleşik programın onuncu, yüksek lisans programının ise ikinci yarıyılında tez çalışmasına kaydolur ve eş zamanlı olarak 100 iş günü boyunca staj görür."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Tezli yüksek lisansda en az kaç ders almalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "Ne zaman teze başlayabilirim?",
+     "kural": 4
+    },
+    {
+     "soru": "Staj kaç gün sürmeli?",
+     "kural": 4
+    },
+    {
+     "soru": "Sanat bölümlerinde ek olarak ne yapmalıyım?",
+     "kural": 3
+    },
+    {
+     "soru": "Bu programla ne öğrenebilirim?",
+     "kural": 1
+    }
+   ]
+  },
+  "23368_madde_7": {
+   "hash": "030a98c0eeee",
+   "etiket": "Madde 7",
+   "baslik": "Süre",
+   "kurallar": [
+    {
+     "kime": "tezli yüksek lisans programındaki öğrenci",
+     "kosul": "",
+     "sonuc": "kayıt olduğu programa ilişkin derslerin verildiği dönemden başlamak üzere, her dönem için kayıt yaptırıp yaptırmadığına bakılmaksızın dört yarıyıl süresi vardır",
+     "istisna": "bilimsel hazırlıkta geçen süre",
+     "alinti": "Tezli yüksek lisans programının süresi bilimsel hazırlıkta geçen süre hariç, kayıt olduğu programa ilişkin derslerin verildiği dönemden başlamak üzere, her dönem için kayıt yaptırıp yaptırmadığına bakılmaksızın dört yarıyıl olup"
+    },
+    {
+     "kime": "tezli yüksek lisans programındaki öğrenci",
+     "kosul": "",
+     "sonuc": "program en çok altı yarıyılda tamamlanır",
+     "istisna": "",
+     "alinti": "program en çok altı yarıyılda tamamlanır"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "dört yarıyıl sonunda öğretim planında yer alan kredili derslerini ve seminer dersini başarıyla tamamlamaması veya bu süre içerisinde programın öngördüğü başarı koşullarını/ölçütlerini yerine getirmemesi",
+     "sonuc": "Üniversite ile ilişkisi kesilir",
+     "istisna": "",
+     "alinti": "Dört yarıyıl sonunda öğretim planında yer alan kredili derslerini ve seminer dersini başarıyla tamamlayamayan veya bu süre içerisinde programın öngördüğü başarı koşullarını/ölçütlerini yerine getiremeyen; azami süreler içerisinde ise tez çalışmasında başarısız olan veya tez savunmasına girmeyen öğrencinin Üniversite ile ilişiği kesilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "azami süreler içerisinde tez çalışmasında başarısız olması veya tez savunmasına girmemesi",
+     "sonuc": "Üniversite ile ilişkisi kesilir",
+     "istisna": "",
+     "alinti": "azami süreler içerisinde ise tez çalışmasında başarısız olan veya tez savunmasına girmeyen öğrencinin Üniversite ile ilişiği kesilir"
+    },
+    {
+     "kime": "afet ve salgınlarda tez aşamasındaki lisansüstü eğitim öğrencisi",
+     "kosul": "talep etmesi",
+     "sonuc": "bir dönem ek süre verilebilir",
+     "istisna": "verilen bu ek süreler azami süreden sayılmaz",
+     "alinti": "Afet ve salgınlarda tez aşamasındaki lisansüstü eğitim öğrencilerine talepleri halinde bir dönem, afet veya salgının aşamasına göre tekrar başvurmaları durumunda bir dönem daha olmak üzere en fazla iki dönem ek süre verilebilir, verilen bu ek süreler azami süreden sayılmaz"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Dersleri bitirmek için en fazla kaç yarıyılım var?",
+     "kural": 1
+    },
+    {
+     "soru": "Tezimi bitirmek için toplam kaç yarıyılım hakkım var?",
+     "kural": 2
+    },
+    {
+     "soru": "Dört yarıyılım sonunda derslerimi bitirmezsem ne olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Tezimi bitiremezsem veya savunmaya girmezsem okuldan atılabilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Deprem veya salgın sırasında tez aşamasındaysam ek süre alabilir miyim?",
+     "kural": 5
+    }
+   ]
+  },
+  "23368_madde_8": {
+   "hash": "f8422ba8bad5",
+   "etiket": "Madde 8",
+   "baslik": "Tez danışmanı atanması",
+   "kurallar": [
+    {
+     "kime": "öğretim üyeleri",
+     "kosul": "tezli yüksek lisans programında danışmanlık yapacak olan",
+     "sonuc": "çalışma konuları ilgili programlar tarafından ilan edilir",
+     "istisna": "",
+     "alinti": "Tezli yüksek lisans programında danışmanlık yapacak olan öğretim üyelerinin çalışma konuları ilgili programlar tarafından ilan edilir."
+    },
+    {
+     "kime": "danışmanlık yapacak öğretim üyesi",
+     "kosul": "",
+     "sonuc": "en geç birinci yarıyılın sonuna kadar belirlenir",
+     "istisna": "",
+     "alinti": "Danışmanlık yapacak öğretim üyesi en geç birinci yarıyılın sonuna kadar belirlenir."
+    },
+    {
+     "kime": "Senato",
+     "kosul": "kayıt olan öğrencilerin danışman atama işlemleri",
+     "sonuc": "nasıl yapılacağı belirlenir",
+     "istisna": "",
+     "alinti": "Kayıt olan öğrencilerin danışman atama işlemlerinin nasıl yapılacağı Senato tarafından belirlenir."
+    },
+    {
+     "kime": "ikinci bir danışman",
+     "kosul": "tez çalışmasının niteliğinin gerektirdiği durumlarda",
+     "sonuc": "eş danışman olarak atanabilir",
+     "istisna": "",
+     "alinti": "Tez çalışmasının niteliğinin gerektirdiği durumlarda ikinci bir danışman, eş danışman olarak atanabilir."
+    },
+    {
+     "kime": "öğrenci ve/veya danışman",
+     "kosul": "program yürütme kuruluna yazılı başvurusu, danışmanın, enstitü anabilim/anasanat dalı başkanının görüşü ve enstitü yönetim kurulunun kararı ile",
+     "sonuc": "danışman değişikliği gerçekleşir",
+     "istisna": "yeni danışmanın onayı da aranır",
+     "alinti": "Danışman değişikliği öğrencinin ve/veya danışmanın program yürütme kuruluna yazılı başvurusu, danışmanın, enstitü anabilim/anasanat dalı başkanının görüşü ve enstitü yönetim kurulunun kararı ile gerçekleşir. Danışman değişikliğinde yeni danışmanın onayı da aranır."
+    },
+    {
+     "kime": "program yürütme kurulu",
+     "kosul": "öğrencinin alacağı derslerin belirlenmesi ve kayıt işlemleri, danışman atanmadıysa",
+     "sonuc": "yürütülür",
+     "istisna": "",
+     "alinti": "Öğrencinin alacağı derslerin belirlenmesi ve kayıt işlemleri danışman atanıncaya kadar program yürütme kurulu tarafından"
+    },
+    {
+     "kime": "danışman",
+     "kosul": "öğrencinin alacağı derslerin belirlenmesi ve kayıt işlemleri, danışman atandıktan sonra",
+     "sonuc": "yürütülür",
+     "istisna": "",
+     "alinti": "danışman atanması sonrasında ise danışman tarafından yürütülür."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Danışman kim olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Danışman seçilene kadar ders kaydı kim yapar?",
+     "kural": 6
+    },
+    {
+     "soru": "Danışman atandıktan sonra ders kaydı kim yapar?",
+     "kural": 7
+    },
+    {
+     "soru": "Danışman değiştirilebilir mi?",
+     "kural": 5
+    },
+    {
+     "soru": "İki danışman olabilir mi?",
+     "kural": 4
+    },
+    {
+     "soru": "Danışman ataması nasıl yapılır?",
+     "kural": 3
+    },
+    {
+     "soru": "Danışmanın çalışma konusu ilan mı olur?",
+     "kural": 1
+    }
+   ]
+  },
+  "23368_madde_9": {
+   "hash": "69e883b4d1b2",
+   "etiket": "Madde 9",
+   "baslik": "Yüksek lisans tezinin sonuçlanması",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "Senato tarafından belirlenen tez yazım kılavuzuna uygun biçimde yazılmış ve danışmanınca onaylanmış yüksek lisans tezi varsa",
+     "sonuc": "tezini jüri önünde sözlü olarak savunmak zorundadır",
+     "istisna": "",
+     "alinti": "Öğrenci, Senato tarafından belirlenen tez yazım kılavuzuna uygun biçimde yazılan ve danışmanınca onaylanan tezini jüri önünde sözlü olarak savunmak zorundadır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Senato tarafından belirlenen yazım kurallarına uygun biçimde yazıldığı danışmanınca onaylanmış yüksek lisans tezi varsa",
+     "sonuc": "tezini jüri önünde sözlü olarak savunmak zorundadır",
+     "istisna": "",
+     "alinti": "Öğrenci, Senato tarafından belirlenen yazım kurallarına uygun biçimde yazıldığı danışmanınca onaylanan tezini jüri önünde sözlü olarak savunmak zorundadır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yüksek lisans tezinin savunmasından önce",
+     "sonuc": "tezini tamamlayarak danışmanına sunar",
+     "istisna": "",
+     "alinti": "Yüksek lisans tezinin savunmasından önce ve düzeltme verilen tezlerde ise düzeltme ile birlikte öğrenci tezini tamamlayarak danışmanına sunar."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "düzeltme verilen tezlerde",
+     "sonuc": "düzeltme ile birlikte tezini tamamlayarak danışmanına sunar",
+     "istisna": "",
+     "alinti": "Yüksek lisans tezinin savunmasından önce ve düzeltme verilen tezlerde ise düzeltme ile birlikte öğrenci tezini tamamlayarak danışmanına sunar."
+    },
+    {
+     "kime": "Danışman",
+     "kosul": "söz konusu teze ilişkin intihal yazılım programı raporu alınırsa",
+     "sonuc": "tezle birlikte Enstitüye sunar",
+     "istisna": "",
+     "alinti": "Danışman, söz konusu teze ilişkin intihal yazılım programı raporunu alarak tezle birlikte Enstitüye sunar."
+    },
+    {
+     "kime": "tez",
+     "kosul": "Rapordaki verilerde gerçek bir intihal tespit edilirse",
+     "sonuc": "gerekçesi ile birlikte karar verilmek üzere enstitü yönetim kuruluna gönderilir",
+     "istisna": "",
+     "alinti": "Rapordaki verilerde gerçek bir intihalin tespiti halinde gerekçesi ile birlikte karar verilmek üzere tez enstitü yönetim kuruluna gönderilir."
+    },
+    {
+     "kime": "yüksek lisans tez jürisi",
+     "kosul": "tezin enstitüye tesliminden itibaren bir hafta içinde",
+     "sonuc": "program yürütme kurulu önerisi, anabilim/anasanat dalı başkanının görüşü ile enstitüye iletilir ve enstitü yönetim kurulu kararı ile atanır",
+     "istisna": "",
+     "alinti": "Yüksek lisans tez jürisi, tezin enstitüye tesliminden itibaren bir hafta içinde, program yürütme kurulu önerisi, anabilim/anasanat dalı başkanının görüşü ile enstitüye iletilir ve enstitü yönetim kurulu kararı ile atanır."
+    },
+    {
+     "kime": "jüri",
+     "kosul": "eş danışman olmama durumu",
+     "sonuc": "biri öğrencinin danışmanı ve en az biri başka bir yükseköğretim kurumundan olmak üzere üç kişiden oluşur",
+     "istisna": "",
+     "alinti": "Jüri, biri öğrencinin danışmanı ve en az biri başka bir yükseköğretim kurumundan olmak üzere üç kişiden oluşur."
+    },
+    {
+     "kime": "jüri",
+     "kosul": "eş danışman olması durumunda",
+     "sonuc": "en az ikisi Üniversite içindeki başka bir anabilim/anasanat dalından veya başka bir yükseköğretim kurumundan olmak üzere beş kişiden oluşur",
+     "istisna": "",
+     "alinti": "Eş danışman olması durumunda jüri, en az ikisi Üniversite içindeki başka bir anabilim/anasanat dalından veya başka bir yükseköğretim kurumundan olmak üzere beş kişiden oluşur."
+    },
+    {
+     "kime": "jüri üyesi",
+     "kosul": "yükseköğretim kurumları dışındaki kurum ve kuruluşlarda görev yapan ilgili konuda doktora/sanatta yeterlik unvanına sahip uzmanlardan seçilirse",
+     "sonuc": "en fazla bir jüri üyesi olabilir",
+     "istisna": "",
+     "alinti": "En fazla bir jüri üyesi yükseköğretim kurumları dışındaki kurum ve kuruluşlarda görev yapan ilgili konuda doktora/sanatta yeterlik unvanına sahip uzmanlardan seçilebilir."
+    },
+    {
+     "kime": "Jüri üyeleri",
+     "kosul": "tezin kendilerine teslim edildiği tarihten itibaren",
+     "sonuc": "en geç bir ay içinde toplanarak öğrenciyi tez sınavına alır",
+     "istisna": "",
+     "alinti": "Jüri üyeleri, tezin kendilerine teslim edildiği tarihten itibaren en geç bir ay içinde toplanarak öğrenciyi tez sınavına alır."
+    },
+    {
+     "kime": "Sınav",
+     "kosul": "",
+     "sonuc": "tez çalışmasının sunulması ve bunu izleyen soru-cevap bölümünden oluşur",
+     "istisna": "",
+     "alinti": "Sınav, tez çalışmasının sunulması ve bunu izleyen soru-cevap bölümünden oluşur."
+    },
+    {
+     "kime": "jüri",
+     "kosul": "Tez sınavının tamamlanmasından sonra",
+     "sonuc": "tez hakkında oy çokluğu veya oy birliğiyle kabul, ret veya düzeltme kararı verir",
+     "istisna": "",
+     "alinti": "Tez sınavının tamamlanmasından sonra jüri tez hakkında oy çokluğu veya oy birliğiyle kabul, ret veya düzeltme kararı verir."
+    },
+    {
+     "kime": "enstitü anabilim/anasanat dalı başkanlığı",
+     "kosul": "tez sınavını izleyen üç gün içinde",
+     "sonuc": "kararı enstitüye tutanakla bildirir",
+     "istisna": "",
+     "alinti": "Bu karar enstitü anabilim/anasanat dalı başkanlığınca tez sınavını izleyen üç gün içinde enstitüye tutanakla bildirilir."
+    },
+    {
+     "kime": "Tezi hakkında düzeltme kararı verilen öğrenci",
+     "kosul": "",
+     "sonuc": "en geç üç ay içinde gereğini yaparak tezini aynı jüri önünde yeniden savunur",
+     "istisna": "",
+     "alinti": "Tezi hakkında düzeltme kararı verilen öğrenci en geç üç ay içinde gereğini yaparak tezini aynı jüri önünde yeniden savunur."
+    },
+    {
+     "kime": "Tez çalışması başarısız bulunan öğrenci",
+     "kosul": "talebi halinde ve tezsiz yüksek lisans programının ders kredi yükü ve dönem projesi gereklerini yerine getirmiş olmak kaydıyla",
+     "sonuc": "tezsiz yüksek lisans diploması verilir",
+     "istisna": "",
+     "alinti": "Tez çalışması başarısız bulunan öğrencilere talepleri halinde tezsiz yüksek lisans programının ders kredi yükü ve dönem projesi gereklerini yerine getirmiş olmak kaydıyla tezsiz yüksek lisans diploması verilir."
+    },
+    {
+     "kime": "Senato",
+     "kosul": "",
+     "sonuc": "tezsiz yüksek lisans diplomasına geçişin nasıl yapılacağını belirler",
+     "istisna": "",
+     "alinti": "Bu değişikliğin nasıl yapılacağı Senato tarafından belirlenir."
+    },
+    {
+     "kime": "Senato",
+     "kosul": "",
+     "sonuc": "Yüksek lisans mezuniyet şartlarını belirler",
+     "istisna": "",
+     "alinti": "Yüksek lisans mezuniyet şartları Senato tarafından belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Tezimi jüri önünde nasıl savunuyorum?",
+     "kural": 1
+    },
+    {
+     "soru": "Danışmanım onayladıktan sonra ne yapmalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "Savunmadan önce tezim bitmemişse ne olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Düzeltme istedilerse tekrar savunmalı mıyım?",
+     "kural": 15
+    },
+    {
+     "soru": "Jüri kimlerden oluşur?",
+     "kural": 8
+    },
+    {
+     "soru": "Sınav sonucu ne zaman öğrenirim?",
+     "kural": 14
+    },
+    {
+     "soru": "Tezim reddedilirse ne olur?",
+     "kural": 16
+    }
+   ]
+  },
+  "23368_madde_10": {
+   "hash": "cce6a21eb692",
+   "etiket": "Madde 10",
+   "baslik": "Tezli yüksek lisans diploması",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "tez sınavında başarılı olan ve diğer koşulları sağlayan öğrenci, gerekli düzeltmeleri de tamamladıktan sonra",
+     "sonuc": "Senatonun belirlediği tez yazım kılavuzuna göre yazılmış ve ciltlenmiş bir kopya yüksek lisans tezini ve tezin iki elektronik kopyasını tez danışmanının kabul yazısıyla birlikte tez sınavına giriş tarihinden itibaren bir ay içinde enstitüye teslim eder",
+     "istisna": "",
+     "alinti": "Tez sınavında başarılı olan ve diğer koşulları sağlayan öğrenci, gerekli düzeltmeleri de tamamladıktan sonra Senatonun belirlediği tez yazım kılavuzuna göre yazılmış ve ciltlenmiş bir kopya yüksek lisans tezini ve tezin iki elektronik kopyasını tez danışmanının kabul yazısıyla birlikte tez sınavına giriş tarihinden itibaren bir ay içinde enstitüye teslim eder."
+    },
+    {
+     "kime": "Enstitü yönetim kurulu",
+     "kosul": "talep halinde",
+     "sonuc": "teslim süresini en fazla bir ay daha uzatabilir",
+     "istisna": "",
+     "alinti": "Enstitü yönetim kurulu talep halinde teslim süresini en fazla bir ay daha uzatabilir."
+    },
+    {
+     "kime": "Bu koşulları yerine getirmeyen öğrenci",
+     "kosul": "koşulları yerine getirinceye kadar",
+     "sonuc": "diplomasını alamaz, öğrencilik haklarından yararlanamaz ve azami süresinin dolması halinde Üniversite ile ilişki kesilir",
+     "istisna": "",
+     "alinti": "Bu koşulları yerine getirmeyen öğrenci koşulları yerine getirinceye kadar diplomasını alamaz, öğrencilik haklarından yararlanamaz ve azami süresinin dolması halinde Üniversite ile ilişiği kesilir."
+    },
+    {
+     "kime": "Mezuniyetine enstitü yönetim kurulunca karar verilen öğrenci",
+     "kosul": "",
+     "sonuc": "Senatoca uygun görülen tezli yüksek lisans diploması verilir",
+     "istisna": "",
+     "alinti": "Mezuniyetine enstitü yönetim kurulunca karar verilen öğrenciye Senatoca uygun görülen tezli yüksek lisans diploması verilir."
+    },
+    {
+     "kime": "tezli yüksek lisans diploması",
+     "kosul": "",
+     "sonuc": "üzerinde öğrencinin tamamladığı enstitü anabilim/anasanat dalındaki programın onaylanmış adı bulunur",
+     "istisna": "",
+     "alinti": "Tezli yüksek lisans diploması üzerinde öğrencinin tamamladığı enstitü anabilim/anasanat dalındaki programın onaylanmış adı bulunur."
+    },
+    {
+     "kime": "mezuniyet tarihi",
+     "kosul": "",
+     "sonuc": "tezin sınav jüri komisyonu tarafından imzalı nüshasının teslim edildiği tarihtir",
+     "istisna": "",
+     "alinti": "Mezuniyet tezin sınav jüri komisyonu tarafından imzalı nüshasının teslim edildiği tarihtir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Tezimi sınavdan geçirdim ve düzeltmeleri bitirdim, ne zaman enstitüye teslim etmeliyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Tezimi teslim etme süremi uzatabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Tezimi teslim etmezsem ne olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Diplomamı kim verir?",
+     "kural": 4
+    },
+    {
+     "soru": "Diplomamın üzerinde hangi bölümün adı olur?",
+     "kural": 5
+    },
+    {
+     "soru": "Mezuniyet tarihim ne zaman olur?",
+     "kural": 6
+    }
+   ]
+  },
+  "23368_madde_11": {
+   "hash": "ee850d5cc866",
+   "etiket": "Madde 11",
+   "baslik": "Tezsiz yüksek lisans programı",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "tezsiz yüksek lisans programının amacı, öğrenciye mesleki konuda bilgi kazandırmak ve mevcut bilginin uygulamada nasıl kullanılacağını göstermektir",
+     "istisna": "",
+     "alinti": "Tezsiz yüksek lisans programının amacı; öğrenciye mesleki konuda bilgi kazandırmak ve mevcut bilginin uygulamada nasıl kullanılacağını göstermektir."
+    },
+    {
+     "kime": "tezsiz yüksek lisans programı",
+     "kosul": "",
+     "sonuc": "toplam otuz krediden az, kırk krediden fazla olmamak",
+     "istisna": "",
+     "alinti": "Tezsiz yüksek lisans programı toplam otuz krediden az, kırk krediden fazla olmamak koşuluyla"
+    },
+    {
+     "kime": "tezsiz yüksek lisans programı",
+     "kosul": "",
+     "sonuc": "en az on adet en fazla on üç adet ders ile dönem projesi dersinden oluşur",
+     "istisna": "",
+     "alinti": "en az on adet en fazla on üç adet ders ile dönem projesi dersinden oluşur."
+    },
+    {
+     "kime": "dönem projesi",
+     "kosul": "",
+     "sonuc": "başarılı veya başarısız olarak değerlendirilir",
+     "istisna": "",
+     "alinti": "Dönem projesi, başarılı veya başarısız olarak değerlendirilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "dönem projesinin alındığı yarıyılda",
+     "sonuc": "dönem projesine kayıt yaptırmak",
+     "istisna": "",
+     "alinti": "Öğrenci, dönem projesinin alındığı yarıyılda dönem projesine kayıt yaptırmak"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yarıyıl sonunda",
+     "sonuc": "yazılı bir rapor vermek",
+     "istisna": "",
+     "alinti": "yarıyıl sonunda yazılı bir rapor vermek zorundadır."
+    },
+    {
+     "kime": "tezsiz yüksek lisans programı",
+     "kosul": "",
+     "sonuc": "ikinci öğretimde yürütülebilir",
+     "istisna": "",
+     "alinti": "Tezsiz yüksek lisans programı ikinci öğretimde de yürütülebilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Tezsiz yüksek lisans programında en az kaç ders almalıyım?",
+     "kural": 3
+    },
+    {
+     "soru": "Dönem projesi için en fazla kaç ders seçebilirim?",
+     "kural": 3
+    },
+    {
+     "soru": "Dönem projesi başarılı mı başarısız mı diye mi değerlendiriliyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Dönem projesini hangi dönemde almalıyım?",
+     "kural": 5
+    },
+    {
+     "soru": "Dönem projesi bitiminde ne teslim etmem lazım?",
+     "kural": 6
+    },
+    {
+     "soru": "Tezsiz yüksek lisans programı akşam öğretiminde de olabilir mi?",
+     "kural": 7
+    },
+    {
+     "soru": "Tezsiz yüksek lisans programında toplam kredi sınırı nedir?",
+     "kural": 2
+    }
+   ]
+  },
+  "23368_madde_12": {
+   "hash": "f5fe548fd8f4",
+   "etiket": "Madde 12",
+   "baslik": "Birinci öğretim tezsiz yüksek lisans programı süre ve ders yükleri",
+   "kurallar": [
+    {
+     "kime": "tezsiz yüksek lisans öğrencisi",
+     "kosul": "",
+     "sonuc": "tamamlama süresi, bilimsel hazırlıkta geçen süre hariç, kayıt olduğu programa ilişkin derslerin verildiği dönemden başlamak üzere, her dönem için kayıt yaptırıp yaptırmadığına bakılmaksızın en az iki yarıyıl, en çok üç yarıyıldır",
+     "istisna": "bilimsel hazırlıkta geçen süre",
+     "alinti": "Tezsiz yüksek lisans programını tamamlama süresi, bilimsel hazırlıkta geçen süre hariç, kayıt olduğu programa ilişkin derslerin verildiği dönemden başlamak üzere, her dönem için kayıt yaptırıp yaptırmadığına bakılmaksızın en az iki yarıyıl, en çok üç yarıyıldır."
+    },
+    {
+     "kime": "tezsiz yüksek lisans öğrencisi",
+     "kosul": "sürenin sonunda başarısız olan veya programı tamamlayamayan",
+     "sonuc": "Üniversite ile ilişkisi kesilir",
+     "istisna": "",
+     "alinti": "Bu sürenin sonunda başarısız olan veya programı tamamlayamayan öğrencinin Üniversite ile ilişiği kesilir."
+    },
+    {
+     "kime": "Senato",
+     "kosul": "",
+     "sonuc": "tezsiz yüksek lisans programındaki ders yükleri, süre ve mezuniyet ile ilgili diğer şartları belirler",
+     "istisna": "",
+     "alinti": "Tezsiz yüksek lisans programındaki ders yükleri, süre ve mezuniyet ile ilgili diğer şartlar Senato tarafından belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "En az kaç yarıyıl bitiremem lazım?",
+     "kural": 1
+    },
+    {
+     "soru": "En fazla kaç yarıyıl sürebilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Süre bitince bitiremezsem ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Ders yükleri kim tarafından belirlenir?",
+     "kural": 3
+    },
+    {
+     "soru": "Hazırlık süresi sayılacak mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Her yarıyıl kayıt yaptırmak zorunda mıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Mezuniyet şartları kim tarafından belirlenir?",
+     "kural": 3
+    }
+   ]
+  },
+  "23368_madde_13": {
+   "hash": "bf69e135c64c",
+   "etiket": "Madde 13",
+   "baslik": "İkinci öğretim tezsiz yüksek lisans programı süre ve ders yükleri",
+   "kurallar": [
+    {
+     "kime": "İkinci öğretim programları",
+     "kosul": "",
+     "sonuc": "Sadece tezsiz yüksek lisans öğretimi yürütülebilir.",
+     "istisna": "",
+     "alinti": "İkinci öğretim programlarında sadece tezsiz yüksek lisans öğretimi yürütülebilir."
+    },
+    {
+     "kime": "Tezsiz yüksek lisans programındaki öğrenci",
+     "kosul": "Bilimsel hazırlık süresi hariç, kayıt olduğu programa ilişkin derslerin verildiği dönemden başlayarak",
+     "sonuc": "Programı tamamlama süresi en az iki yarıyıl, en çok üç yarıyıldır; her dönem kayıt yaptırıp yaptırmadığına bakılmaksızın.",
+     "istisna": "",
+     "alinti": "Tezsiz yüksek lisans programını tamamlama süresi, bilimsel hazırlıkta geçen süre hariç, kayıt olduğu programa ilişkin derslerin verildiği dönemden başlamak üzere, her dönem için kayıt yaptırıp yaptırmadığına bakılmaksızın en az iki yarıyıl, en çok üç yarıyıldır."
+    },
+    {
+     "kime": "Bu sürenin sonunda başarısız olan veya programı tamamlayamayan öğrenci",
+     "kosul": "",
+     "sonuc": "Üniversite ile ilişkisi kesilir.",
+     "istisna": "",
+     "alinti": "Bu sürenin sonunda başarısız olan veya programı tamamlayamayan öğrencinin Üniversite ile ilişiği kesilir."
+    },
+    {
+     "kime": "Senato",
+     "kosul": "",
+     "sonuc": "Süre ve mezuniyet ile ilgili diğer şartları belirler.",
+     "istisna": "",
+     "alinti": "Süre ve mezuniyet ile ilgili diğer şartlar Senato tarafından belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "En kısa ne kadar sürede bitirebilirim?",
+     "kural": 2
+    },
+    {
+     "soru": "En fazla kaç yarıyıl sürebilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Süre bitince bitiremezsem ne olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Ders almayan dönemler de süreyi mi uzatır?",
+     "kural": 2
+    },
+    {
+     "soru": "Diğer mezuniyet şartlarını kim belirler?",
+     "kural": 4
+    }
+   ]
+  },
+  "23368_madde_14": {
+   "hash": "c6d4383b5aea",
+   "etiket": "Madde 14",
+   "baslik": "Danışman atanması",
+   "kurallar": [
+    {
+     "kime": "enstitü anabilim dalı başkanlığı",
+     "kosul": "tezsiz yüksek lisans programında her öğrenci için",
+     "sonuc": "ders seçiminde ve dönem projesinin yürütülmesinde danışmanlık yapacak bir öğretim üyesi veya Senato tarafından belirlenen niteliklere sahip bir öğretim görevlisini en geç birinci yarıyılın sonuna kadar belirler",
+     "istisna": "",
+     "alinti": "Tezsiz yüksek lisans programında, enstitü anabilim dalı başkanlığı her öğrenci için ders seçiminde ve dönem projesinin yürütülmesinde danışmanlık yapacak bir öğretim üyesi veya Senato tarafından belirlenen niteliklere sahip bir öğretim görevlisini en geç birinci yarıyılın sonuna kadar belirler."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Danışmanım kim olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Danışman seçimi ne zaman bitmeli?",
+     "kural": 1
+    },
+    {
+     "soru": "Kim benim danışmanımı seçer?",
+     "kural": 1
+    },
+    {
+     "soru": "Ders seçiminde kim bana yardımcı olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Dönem projemi kim takip eder?",
+     "kural": 1
+    }
+   ]
+  },
+  "23368_madde_15": {
+   "hash": "f4b24bcf42f8",
+   "etiket": "Madde 15",
+   "baslik": "Tezsiz yüksek lisans diploması",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "derslerini ve dönem projesini başarı ile tamamlayan",
+     "sonuc": "mezuniyetine enstitü yönetim kurulu tarafından karar verilir ve tezsiz yüksek lisans diploması verilir",
+     "istisna": "",
+     "alinti": "Derslerini ve dönem projesini başarı ile tamamlayan öğrencinin mezuniyetine enstitü yönetim kurulunca karar verilir ve tezsiz yüksek lisans diploması verilir."
+    },
+    {
+     "kime": "tezsiz yüksek lisans diploması",
+     "kosul": "",
+     "sonuc": "üzerinde öğrencinin tamamladığı enstitü anabilim/anasanat dalındaki programın onaylanmış adı bulunur",
+     "istisna": "",
+     "alinti": "Tezsiz yüksek lisans diploması üzerinde öğrencinin tamamladığı enstitü anabilim/anasanat dalındaki programın onaylanmış adı bulunur."
+    },
+    {
+     "kime": "tezsiz yüksek lisans programına devam eden öğrenci",
+     "kosul": "başvurdukları yükseköğretim kurumunca tezli yüksek lisans programı için belirlenmiş olan asgari şartları yerine getirmek kaydıyla",
+     "sonuc": "tezli yüksek lisans programına geçiş yapabilirler",
+     "istisna": "",
+     "alinti": "Tezsiz yüksek lisans programına devam edenler, başvurdukları yükseköğretim kurumunca tezli yüksek lisans programı için belirlenmiş olan asgari şartları yerine getirmek kaydıyla, tezli yüksek lisans programına geçiş yapabilirler."
+    },
+    {
+     "kime": "tezsiz yüksek lisans programında alınan dersler",
+     "kosul": "öğrenci tezli yüksek lisans programına geçiş yaparsa",
+     "sonuc": "enstitü yönetim kurulu kararıyla tezli yüksek lisans programındaki derslerin yerine sayılır",
+     "istisna": "",
+     "alinti": "Bu durumda tezsiz yüksek lisans programında alınan dersler enstitü yönetim kurulu kararıyla tezli yüksek lisans programındaki derslerin yerine sayılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Derslerimi ve dönem projem bitince nasıl mezun olabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Diplomamda hangi bölümün adı yazacak?",
+     "kural": 2
+    },
+    {
+     "soru": "Tezsizden tezli programa geçebilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Geçiş yapınca aldığım dersler sayılır mı?",
+     "kural": 4
+    }
+   ]
+  },
+  "23368_madde_16": {
+   "hash": "ff8f6820aaee",
+   "etiket": "Madde 16",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "doktora öğrencisi",
+     "kosul": "",
+     "sonuc": "bağımsız araştırma yapma, bilimsel olayları geniş ve derin bir bakış açısı ile irdeleyerek yorum yapma ve yeni sentezlere ulaşmak için gerekli adımları belirleme yeteneği kazanır",
+     "istisna": "",
+     "alinti": "Doktora programının amacı; öğrenciye bağımsız araştırma yapma, bilimsel olayları geniş ve derin bir bakış açısı ile irdeleyerek yorum yapma ve yeni sentezlere ulaşmak için gerekli adımları belirleme yeteneği kazandırmaktır."
+    },
+    {
+     "kime": "lisans derecesi ile kabul edilmiş doktora öğrencisi",
+     "kosul": "toplam kırk iki krediden az olmamak",
+     "sonuc": "doktora programı on dört adet ders, seminer, yeterlik sınavı, tez önerisi ve tez çalışmasından oluşur",
+     "istisna": "",
+     "alinti": "lisans derecesi ile kabul edilmiş olan öğrenciler için ise toplam kırk iki krediden az olmamak koşuluyla on dört adet ders, seminer, yeterlik sınavı, tez önerisi ve tez çalışmasından oluşur."
+    },
+    {
+     "kime": "doktora programı",
+     "kosul": "",
+     "sonuc": "yurt içi ve yurt dışı entegre doktora programları şeklinde düzenlenebilir",
+     "istisna": "",
+     "alinti": "Doktora programları yurt içi ve yurt dışı entegre doktora programları şeklinde de düzenlenebilir."
+    },
+    {
+     "kime": "lisans derecesi ile kabul edilmiş ve en az yirmi bir kredilik dersi başarı ile tamamlamış doktora öğrencisi",
+     "kosul": "",
+     "sonuc": "yüksek lisans programına geçebilir",
+     "istisna": "",
+     "alinti": "Doktora programına lisans derecesi ile kabul edilmiş ve en az (Değişik ibare:RG-12/5/2026-33251) yirmi bir kredilik dersini başarı ile tamamlamış bir öğrenci yüksek lisans programına geçebilir."
+    },
+    {
+     "kime": "Senato",
+     "kosul": "yüksek lisans programına geçiş",
+     "sonuc": "belirlenir",
+     "istisna": "",
+     "alinti": "Yüksek lisans programına geçiş Senato tarafından belirlenir."
+    },
+    {
+     "kime": "doktora öğrencisi",
+     "kosul": "doktora çalışmaları sonunda tezin hazırlanması",
+     "sonuc": "tezin bilime yenilik getirmesi, yeni bir bilimsel yöntem geliştirmesi veya bilinen bir yöntemi yeni bir alana uygulaması niteliklerinden birini yerine getirmesi",
+     "istisna": "",
+     "alinti": "Doktora çalışmaları sonunda hazırlanacak tezin; a) Bilime yenilik getirmesi, b) Yeni bir bilimsel yöntem geliştirmesi, c) Bilinen bir yöntemi yeni bir alana uygulama, niteliklerinden birini yerine getirmesi gerekir."
+    },
+    {
+     "kime": "doktora tezi",
+     "kosul": "doktora çalışmaları sonunda hazırlanması",
+     "sonuc": "bilime yenilik getirmesi",
+     "istisna": "",
+     "alinti": "a) Bilime yenilik getirmesi,"
+    },
+    {
+     "kime": "doktora tezi",
+     "kosul": "doktora çalışmaları sonunda hazırlanması",
+     "sonuc": "yeni bir bilimsel yöntem geliştirmesi",
+     "istisna": "",
+     "alinti": "b) Yeni bir bilimsel yöntem geliştirmesi,"
+    },
+    {
+     "kime": "doktora tezi",
+     "kosul": "doktora çalışmaları sonunda hazırlanması",
+     "sonuc": "bilinen bir yöntemi yeni bir alana uygulama",
+     "istisna": "",
+     "alinti": "c) Bilinen bir yöntemi yeni bir alana uygulama,"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Doktora tezimde ne yapmam lazım?",
+     "kural": null
+    },
+    {
+     "soru": "Yüksek lisansım varsa kaç ders almalıyım?",
+     "kural": null
+    },
+    {
+     "soru": "Sadece lisans mezunuyum, kaç ders almalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "Doktora okuyup yüksek lisansa geçebilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Doktora programı yurt dışında da olabilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Doktora eğitiminin amacı ne?",
+     "kural": 1
+    },
+    {
+     "soru": "Yüksek lisansa geçiş kim tarafından karar verilir?",
+     "kural": 5
+    }
+   ]
+  },
+  "23368_madde_17": {
+   "hash": "d36ae8ce9e14",
+   "etiket": "Madde 17",
+   "baslik": "Süre",
+   "kurallar": [
+    {
+     "kime": "tezli yüksek lisans derecesi ile doktora programına kabul edilen öğrenci",
+     "kosul": "doktora programında kayıtlı",
+     "sonuc": "kayıt yaptığı programla ilgili derslerin verildiği dönemden başlayarak sekiz yarıyıl süresi vardır; kayıt yaptırıp yaptırmadığına bakılmaksızın azami tamamlama süresi on iki yarıyıldır",
+     "istisna": "bilimsel hazırlıkta geçen süre bu süreye dahil değildir",
+     "alinti": "Doktora programı, bilimsel hazırlıkta geçen süre hariç tezli yüksek lisans derecesi ile kabul edilenler için kayıt olduğu programa ilişkin derslerin verildiği dönemden başlamak üzere, her dönem için kayıt yaptırıp yaptırmadığına bakılmaksızın sekiz yarıyıl olup azami tamamlama süresi on iki yarıyıl"
+    },
+    {
+     "kime": "lisans derecesi ile doktora programına kabul edilen öğrenci",
+     "kosul": "doktora programında kayıtlı",
+     "sonuc": "on yarıyıl süresi vardır; azami tamamlama süresi on dört yarıyıldır",
+     "istisna": "",
+     "alinti": "lisans derecesi ile kabul edilenler için on yarıyıl olup azami tamamlama süresi on dört yarıyıldır"
+    },
+    {
+     "kime": "yüksek lisans derecesi ile doktora programına kabul edilen öğrenci",
+     "kosul": "gerekli kredili dersleri tamamlamak",
+     "sonuc": "azami dört yarıyıl süresi vardır",
+     "istisna": "",
+     "alinti": "Doktora programı için gerekli kredili dersleri başarıyla tamamlamanın azami süresi yüksek lisans derecesi ile kabul edilenler için dört yarıyıl"
+    },
+    {
+     "kime": "lisans derecesi ile doktora programına kabul edilen öğrenci",
+     "kosul": "gerekli kredili dersleri tamamlamak",
+     "sonuc": "azami altı yarıyıl süresi vardır",
+     "istisna": "",
+     "alinti": "lisans derecesi ile kabul edilenler için altı yarıyıldır"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "gerekli kredili dersleri azami süre içinde tamamlamaz",
+     "sonuc": "Üniversite ile ilişkisi kesilir",
+     "istisna": "",
+     "alinti": "Gerekli kredili dersleri azami süre içinde tamamlamayan öğrencilerin Üniversite ile ilişiği kesilir"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "azami süre içinde kredili derslerini başarıyla tamamlamaz veya Üniversitenin öngördüğü en az genel not ortalamasını sağlayamaz",
+     "sonuc": "Üniversite ile ilişkisi kesilir",
+     "istisna": "",
+     "alinti": "Bu süre içinde kredili derslerini başarıyla tamamlayamayan veya Üniversitenin öngördüğü en az genel not ortalamasını sağlayamayan öğrencinin Üniversite ile ilişiği kesilir"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "kredili derslerini başarıyla bitirmiş, yeterlik sınavında başarılı bulunmuş ve tez önerisi kabul edilmiş ancak birinci fıkrada belirtilen on iki veya on dört yarıyıl sonuna kadar tez çalışmasını tamamlayamaz",
+     "sonuc": "Üniversite ile ilişkisi kesilir",
+     "istisna": "",
+     "alinti": "Kredili derslerini başarıyla bitiren, yeterlik sınavında başarılı bulunan ve tez önerisi kabul edilen, ancak tez çalışmasını birinci fıkrada belirtilen on iki veya on dört yarıyıl sonuna kadar tamamlayamayan öğrencinin Üniversite ile ilişiği kesilir"
+    },
+    {
+     "kime": "lisans derecesi ile doktora programına başvurmuş öğrenci",
+     "kosul": "kredili derslerini ve/veya azami süresi içinde tez çalışmasını tamamlayamaz veya doktora tezinde başarılı olamaz",
+     "sonuc": "talebi halinde tezsiz yüksek lisans diploması verilir",
+     "istisna": "tezsiz yüksek lisans için gerekli kredi yükü, proje ve benzeri diğer şartları yerine getirmiş olmalıdır",
+     "alinti": "Lisans derecesi ile doktora programına başvurmuş öğrencilerden, kredili derslerini ve/veya azami süresi içinde tez çalışmasını tamamlayamayanlara, doktora tezinde başarılı olamayanlara tezsiz yüksek lisans için gerekli kredi yükü, proje ve benzeri diğer şartları yerine getirmiş olmaları kaydıyla talepleri halinde tezsiz yüksek lisans diploması verilir"
+    },
+    {
+     "kime": "afet ve salgınlarda tez aşamasındaki lisansüstü eğitim öğrencisi",
+     "kosul": "talepte bulunur",
+     "sonuc": "bir dönem ek süre verilir; afet veya salgının aşamasına göre tekrar başvurması durumunda bir dönem daha olmak üzere en fazla iki dönem ek süre verilir",
+     "istisna": "verilen bu ek süreler azami süreden sayılmaz",
+     "alinti": "Afet ve salgınlarda tez aşamasındaki lisansüstü eğitim öğrencilerine talepleri halinde bir dönem, afet veya salgının aşamasına göre tekrar başvurmaları durumunda bir dönem daha olmak üzere en fazla iki dönem ek süre verilebilir, verilen bu ek süreler azami süreden sayılmaz"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Doktora için en çok kaç yarıyıl okuyabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Lisansla doktora başlarsam en çok kaç yarıyıl sürem var?",
+     "kural": 2
+    },
+    {
+     "soru": "Dersleri bitirmek için en fazla kaç yarıyılım var?",
+     "kural": 3
+    },
+    {
+     "soru": "Dersleri bitiremezsem üniversiteden çıkarılamıyor muyum?",
+     "kural": 5
+    },
+    {
+     "soru": "Yeterlik sınavından geçsem ama tezi bitiremezsem ne olur?",
+     "kural": 7
+    },
+    {
+     "soru": "Doktora bitiremezsem tezsiz yüksek lisans diploması alabilir miyim?",
+     "kural": 8
+    },
+    {
+     "soru": "Deprem veya salgın sırasında tezim varsa ek süre alabilir miyim?",
+     "kural": 9
+    }
+   ]
+  },
+  "23368_madde_18": {
+   "hash": "df8e123ab7d0",
+   "etiket": "Madde 18",
+   "baslik": "Tez danışmanı atanması",
+   "kurallar": [
+    {
+     "kime": "öğretim üyeleri",
+     "kosul": "doktora programında danışmanlık yapacak olmaları",
+     "sonuc": "çalışma konularıyla birlikte Senato tarafından belirlenen esaslar çerçevesinde ilgili programlar tarafından ilan edilirler",
+     "istisna": "",
+     "alinti": "Doktora programında danışmanlık yapacak olan öğretim üyeleri ve çalışma konuları Senato tarafından belirlenen esaslar çerçevesinde ilgili programlar tarafından ilan edilir."
+    },
+    {
+     "kime": "öğretim üyeleri",
+     "kosul": "doktora programlarında tez yönetebilmek",
+     "sonuc": "başarı ile tamamlanmış en az bir yüksek lisans tezi yönetmiş olmaları gerekir",
+     "istisna": "",
+     "alinti": "Doktora programlarında öğretim üyelerinin tez yönetebilmesi için, başarı ile tamamlanmış en az bir yüksek lisans tezi yönetmiş olması gerekir."
+    },
+    {
+     "kime": "doktora öğrencisi",
+     "kosul": "çalışmak istediği tez konusu ve danışmanını belirten bir dilekçe ile başvurmak",
+     "sonuc": "program yürütme kurulu, danışmanın onayını alarak, enstitü anabilim dalı başkanı görüşü ile birlikte enstitü yönetim kuruluna sunar",
+     "istisna": "",
+     "alinti": "Doktora öğrencisi, çalışmak istediği tez konusu ve danışmanını belirten bir dilekçe ile program yürütme kuruluna başvurur. Program yürütme kurulu, danışmanın onayını alarak, enstitü anabilim dalı başkanı görüşü ile birlikte enstitü yönetim kuruluna sunar."
+    },
+    {
+     "kime": "danışman",
+     "kosul": "atama süreci",
+     "sonuc": "enstitü yönetim kurulu kararı ile kesinleşir",
+     "istisna": "",
+     "alinti": "Danışman atanması enstitü yönetim kurulu kararı ile kesinleşir."
+    },
+    {
+     "kime": "eş danışman",
+     "kosul": "tez çalışmasının niteliğinin birden fazla tez danışmanı gerektirdiği durumlarda",
+     "sonuc": "danışman önerisi, program yürütme kurulu ve enstitü anabilim dalı başkanının uygun görüşü ile enstitü yönetim kurulu kararı ile atanır",
+     "istisna": "",
+     "alinti": "Tez çalışmasının niteliğinin birden fazla tez danışmanı gerektirdiği durumlarda eş danışman; danışman önerisi, program yürütme kurulu ve enstitü anabilim dalı başkanının uygun görüşü ile enstitü yönetim kurulu kararı ile atanır."
+    },
+    {
+     "kime": "ikinci tez danışmanı",
+     "kosul": "atama süreci",
+     "sonuc": "Üniversite kadrosu dışından da en az doktora derecesine sahip kişilerden olabilir",
+     "istisna": "",
+     "alinti": "Atanacak ikinci tez danışmanı Üniversite kadrosu dışından da en az doktora derecesine sahip kişilerden olabilir."
+    },
+    {
+     "kime": "öğrenci ve/veya danışman",
+     "kosul": "danışman değişikliği için yazılı başvuru yapmaları",
+     "sonuc": "danışman öğretim üyelerinin, program yürütme kurulunun ve enstitü anabilim dalı başkanının görüşü alınarak enstitü yönetim kurulu kararı ile yapılır",
+     "istisna": "",
+     "alinti": "Danışman değişikliği, öğrencinin ve/veya danışmanın yazılı başvurusu üzerine danışman öğretim üyelerinin, program yürütme kurulunun ve enstitü anabilim dalı başkanının görüşü alınarak enstitü yönetim kurulu kararı ile yapılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Doktora tezime danışman nasıl seçilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Bir doktora öğrencisi iki danışman olabilir mi?",
+     "kural": 5
+    },
+    {
+     "soru": "Danışmanı değiştirmek istiyorsam ne yapmalıyım?",
+     "kural": 7
+    },
+    {
+     "soru": "Doktora tezi yönetebilecek hocanın şartı nedir?",
+     "kural": 2
+    },
+    {
+     "soru": "Dışarıdan bir hocamı eş danışman yapabilir miyim?",
+     "kural": 6
+    }
+   ]
+  },
+  "23368_madde_19": {
+   "hash": "9e9183103e57",
+   "etiket": "Madde 19",
+   "baslik": "Yeterlik sınavı",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "yeterlik sınavının amacı, öğrencinin bulunduğu programdaki temel konularda ve tezi ile ilgili konularda yeterli bilgiye sahip olup olmadığının sınanmasıdır",
+     "istisna": "",
+     "alinti": "Yeterlik sınavının amacı, öğrencinin bulunduğu programdaki temel konularda ve tezi ile ilgili konularda yeterli bilgiye sahip olup olmadığının sınanmasıdır."
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "yeterlik sınavı güz ve bahar yarıyıllarının sonunda olmak üzere yılda iki kez yapılır",
+     "istisna": "",
+     "alinti": "Yeterlik sınavı güz ve bahar yarıyıllarının sonunda olmak üzere yılda iki kez yapılır."
+    },
+    {
+     "kime": "yüksek lisans derecesi ile kabul edilen öğrenci",
+     "kosul": "kredilerini tamamlamış ve ağırlıklı genel not ortalaması en az 3,00 olan",
+     "sonuc": "en geç beşinci yarıyılın sonuna kadar yeterlik sınavına girmek zorundadır",
+     "istisna": "",
+     "alinti": "Kredilerini tamamlayan, ağırlıklı genel not ortalaması en az 3,00 olan yüksek lisans derecesi ile kabul edilen öğrenci en geç beşinci yarıyılın, lisans derecesi ile kabul edilmiş olan öğrenci en geç yedinci yarıyılın sonuna kadar yeterlik sınavına girmek zorundadır."
+    },
+    {
+     "kime": "lisans derecesi ile kabul edilmiş olan öğrenci",
+     "kosul": "",
+     "sonuc": "en geç yedinci yarıyılın sonuna kadar yeterlik sınavına girmek zorundadır",
+     "istisna": "",
+     "alinti": "lisans derecesi ile kabul edilmiş olan öğrenci en geç yedinci yarıyılın sonuna kadar yeterlik sınavına girmek zorundadır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yeterlik sınavına girmediği takdirde",
+     "sonuc": "başarısız sayılır",
+     "istisna": "",
+     "alinti": "Girmediği takdirde başarısız sayılır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yeterlik sınavına girmek için başvuruda bulunmuş ve yeterlik sınavına girmediği takdirde",
+     "sonuc": "başarısız sayılır",
+     "istisna": "",
+     "alinti": "Yeterlik sınavına girmek için başvuruda bulunan öğrenci, yeterlik sınavına girmediği takdirde başarısız sayılır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yeterlik sınavında başarısız olan",
+     "sonuc": "bir sonraki yarıyılda tekrar sınava alınır",
+     "istisna": "",
+     "alinti": "Yeterlik sınavında başarısız olan öğrenci bir sonraki yarıyılda tekrar sınava alınır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yeterlik sınavında iki kez başarısız olan",
+     "sonuc": "Üniversite ile ilişkisi kesilir",
+     "istisna": "",
+     "alinti": "Yeterlik sınavında iki kez başarısız olan öğrencinin Üniversite ile ilişiği kesilir."
+    },
+    {
+     "kime": "doktora yeterlik komitesi",
+     "kosul": "Senato tarafından belirlenen esaslara göre",
+     "sonuc": "yeterlik sınavlarını düzenler ve yürütür",
+     "istisna": "",
+     "alinti": "Yeterlik sınavları, Senato tarafından belirlenen esaslara göre doktora yeterlik komitesi tarafından düzenlenir ve yürütülür."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yeterlik sınavı ne için yapılıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yıl içinde kaç kez yeterlik sınavı var?",
+     "kural": 2
+    },
+    {
+     "soru": "Yüksek lisans öğrencisi en geç hangi yarıyılın sonuna kadar sınava girmeli?",
+     "kural": 3
+    },
+    {
+     "soru": "Lisansla gelen öğrenci en geç hangi yarıyılın sonuna kadar sınava girmeli?",
+     "kural": 4
+    },
+    {
+     "soru": "Sınava girmezsem ne olur?",
+     "kural": 5
+    },
+    {
+     "soru": "Başvuru yapıp sınava gitmezsem başarısız mıyım?",
+     "kural": 6
+    },
+    {
+     "soru": "Sınavdan kaldıysam tekrar ne zaman girerim?",
+     "kural": 7
+    },
+    {
+     "soru": "İki kez kaldıysam ne olur?",
+     "kural": 8
+    },
+    {
+     "soru": "Sınavı kim hazırlıyor ve yapıyor?",
+     "kural": 9
+    }
+   ]
+  },
+  "23368_madde_20": {
+   "hash": "39d35983f956",
+   "etiket": "Madde 20",
+   "baslik": "Tez izleme komitesi",
+   "kurallar": [
+    {
+     "kime": "yeterlik sınavında başarılı bulunan öğrenci",
+     "kosul": "danışmanın önerisi, program yürütme kurulunun ve enstitü anabilim dalı başkanının uygun görüşü ve enstitü yönetim kurulu kararı ile",
+     "sonuc": "en geç bir ay içinde bir tez izleme komitesi oluşturulur",
+     "istisna": "",
+     "alinti": "Yeterlik sınavında başarılı bulunan öğrenci için; danışmanın önerisi, program yürütme kurulunun ve enstitü anabilim dalı başkanının uygun görüşü ve enstitü yönetim kurulu kararı ile en geç bir ay içinde bir tez izleme komitesi oluşturulur."
+    },
+    {
+     "kime": "tez izleme komitesi üyeleri",
+     "kosul": "tez izleme komitesinin kurulmasından sonraki dönemlerde, enstitü anabilim dalı başkanlığının önerisi ve enstitü yönetim kurulu kararı ile",
+     "sonuc": "üyelerde değişiklik yapılabilir",
+     "istisna": "",
+     "alinti": "Tez izleme komitesinin kurulmasından sonraki dönemlerde, enstitü anabilim dalı başkanlığının önerisi ve enstitü yönetim kurulu kararı ile üyelerde değişiklik yapılabilir."
+    },
+    {
+     "kime": "tez izleme komitesi oluşturulması",
+     "kosul": "",
+     "sonuc": "esasları Senato tarafından belirlenir",
+     "istisna": "",
+     "alinti": "Tez izleme komitesinin oluşturulması ile ilgili esaslar Senato tarafından belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yeterlik sınavından geçtiyseniz, danışmanınızın önerisiyle ne kadar sürede tez takip komitesi kurulur?",
+     "kural": 1
+    },
+    {
+     "soru": "Tez takip komitesinin üyeleri daha sonra değiştirilebilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Tez takip komitesi nasıl kurulur, bunların kuralları kim belirler?",
+     "kural": 3
+    }
+   ]
+  },
+  "23368_madde_21": {
+   "hash": "03a61b5eceb1",
+   "etiket": "Madde 21",
+   "baslik": "Tez önerisi savunması",
+   "kurallar": [
+    {
+     "kime": "Doktora yeterlik sınavını başarı ile tamamlayan öğrenci",
+     "kosul": "en geç altı ay içinde",
+     "sonuc": "yapacağı araştırmanın amacını, yöntemini ve çalışma planını kapsayan tez önerisini enstitüye ve tez izleme komitesine sunar ve tez izleme komitesi önünde sözlü olarak savunur",
+     "istisna": "",
+     "alinti": "Doktora yeterlik sınavını başarı ile tamamlayan öğrenci, en geç altı ay içinde, yapacağı araştırmanın amacını, yöntemini ve çalışma planını kapsayan tez önerisini enstitüye ve tez izleme komitesine sunar ve tez izleme komitesi önünde sözlü olarak savunur."
+    },
+    {
+     "kime": "tez izleme komitesi",
+     "kosul": "tez öneri savunmasını değerlendirirken",
+     "sonuc": "oy çokluğu veya oy birliğiyle kabul veya ret kararı verir ve karar bir tutanak ile üç gün içinde enstitüye bildirilir",
+     "istisna": "",
+     "alinti": "Savunmayı değerlendiren tez izleme komitesi, oy çokluğu veya oy birliğiyle kabul veya ret kararı verir ve karar bir tutanak ile üç gün içinde enstitüye bildirilir."
+    },
+    {
+     "kime": "tez izleme komitesi",
+     "kosul": "öğrencinin sunduğu tez önerisini değerlendirirken",
+     "sonuc": "kabulüne, düzeltilmesine veya reddine salt çoğunlukla karar verir",
+     "istisna": "",
+     "alinti": "Tez izleme komitesi, öğrencinin sunduğu tez önerisinin kabulüne, düzeltilmesine veya reddine salt çoğunlukla karar verir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "tez önerisi düzeltme kararı verildiğinde",
+     "sonuc": "bir ay süre verilir",
+     "istisna": "",
+     "alinti": "Düzeltme için bir ay süre verilir."
+    },
+    {
+     "kime": "tez izleme komitesi",
+     "kosul": "düzeltme süresi sonunda",
+     "sonuc": "kabul veya red yönünde salt çoğunlukla verilen karar, enstitü anabilim/anasanat dalı başkanlığınca işlemin bitişini izleyen üç gün içinde enstitüye tutanakla bildirilir",
+     "istisna": "",
+     "alinti": "Bu süre sonunda kabul veya red yönünde salt çoğunlukla verilen karar, enstitü anabilim/anasanat dalı başkanlığınca işlemin bitişini izleyen üç gün içinde enstitüye tutanakla bildirilir."
+    },
+    {
+     "kime": "süresi içerisinde tez önerisini yazılı olarak vermeyen, savunma yapmayan veya tez önerisi reddedilen öğrenci",
+     "kosul": "",
+     "sonuc": "yeni bir danışman ve tez konusu seçme hakkına sahiptir",
+     "istisna": "",
+     "alinti": "Süresi içerisinde tez önerisini yazılı olarak vermeyen, savunma yapmayan veya tez önerisi reddedilen öğrenci, yeni bir danışman ve tez konusu seçme hakkına sahiptir."
+    },
+    {
+     "kime": "yeni bir tez izleme komitesi",
+     "kosul": "program yürütme kurulunun önerisi, enstitü anabilim dalı başkanının onayı ve enstitü yönetim kurulu kararı ile",
+     "sonuc": "seçilebilir",
+     "istisna": "",
+     "alinti": "Böyle bir durumda program yürütme kurulunun önerisi, enstitü anabilim dalı başkanının onayı ve enstitü yönetim kurulu kararı ile yeni bir tez izleme komitesi seçilebilir."
+    },
+    {
+     "kime": "programa aynı danışmanla fakat yeni bir tez konusu ile devam etmek isteyen öğrenci",
+     "kosul": "",
+     "sonuc": "üç ay içinde yeniden tez önerisi savunmasına alınır",
+     "istisna": "",
+     "alinti": "Programa aynı danışmanla fakat yeni bir tez konusu ile devam etmek isteyen öğrenci üç ay içinde, danışmanını ve tez konusunu değiştiren öğrenci ise altı ay içinde yeniden tez önerisi savunmasına alınır."
+    },
+    {
+     "kime": "danışmanını ve tez konusunu değiştiren öğrenci",
+     "kosul": "",
+     "sonuc": "altı ay içinde yeniden tez öneri savunmasına alınır",
+     "istisna": "",
+     "alinti": "Programa aynı danışmanla fakat yeni bir tez konusu ile devam etmek isteyen öğrenci üç ay içinde, danışmanını ve tez konusunu değiştiren öğrenci ise altı ay içinde yeniden tez önerisi savunmasına alınır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "tez önerisinin süresi içinde iki defa üst üste verilmesi veya tez izleme komitesi tarafından iki defa üst üste başarısız bulunulması durumunda",
+     "sonuc": "Üniversite ile ilişkisi kesilir",
+     "istisna": "",
+     "alinti": "Tez önerisinin süresi içinde iki defa üst üste verilmemesi veya tez izleme komitesi tarafından iki defa üst üste başarısız bulunulması durumunda öğrencinin Üniversite ile ilişiği kesilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Doktora sınavını geçtikten sonra ne zaman tez önerimi sunmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Tez önerimi kimler değerlendiriyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Tez önerim kabul edilmezse ne olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Tez önerimi düzeltmesi istenirse kaç gün sürem var?",
+     "kural": 4
+    },
+    {
+     "soru": "Tez önerimi zamanında vermemekle beraber ne olur?",
+     "kural": 6
+    },
+    {
+     "soru": "Yeni danışman seçmek istersem kimler onaylamalı?",
+     "kural": 7
+    },
+    {
+     "soru": "Aynı danışmanla yeni konu ile devam edebilir miyim?",
+     "kural": 8
+    },
+    {
+     "soru": "Tez önerimi iki kez başarısız olursam ne olur?",
+     "kural": 10
+    }
+   ]
+  },
+  "23368_madde_22": {
+   "hash": "14c09e34eab9",
+   "etiket": "Madde 22",
+   "baslik": "Doktora tezinin izlenmesi",
+   "kurallar": [
+    {
+     "kime": "tez önerisi kabul edilen öğrenci",
+     "kosul": "Ocak-Haziran ve Temmuz-Aralık ayları arasında birer defa olmak üzere yılda iki kez",
+     "sonuc": "tez çalışmasının gelişmesi ile ilgili enstitüye yazılı bir rapor sunar ve bu raporu takip eden ve Senato tarafından belirlenen sürede tezini tez izleme komitesi önünde savunur",
+     "istisna": "",
+     "alinti": "Tez önerisi kabul edilen öğrenci, Ocak-Haziran ve Temmuz-Aralık ayları arasında birer defa olmak üzere yılda iki kez tez çalışmasının gelişmesi ile ilgili enstitüye yazılı bir rapor sunarak bu raporu takip eden ve Senato tarafından belirlenen sürede tezini tez izleme komitesi önünde savunur."
+    },
+    {
+     "kime": "tez önerisi kabul edilen öğrenci",
+     "kosul": "raporunda",
+     "sonuc": "tez konusu ile ilgili yaptığı çalışmaları ve yapacağı çalışma planını belirtir",
+     "istisna": "",
+     "alinti": "Bu raporda tez konusu ile ilgili yaptığı çalışmaları ve yapacağı çalışma planını belirtir."
+    },
+    {
+     "kime": "öğrencinin tez çalışması",
+     "kosul": "komite tarafından",
+     "sonuc": "başarılı veya başarısız olarak değerlendirilir ve bir tutanakla program yürütme kurulu aracılığı ile enstitü müdürlüğüne bildirilir",
+     "istisna": "",
+     "alinti": "Öğrencinin tez çalışması, komite tarafından başarılı veya başarısız olarak değerlendirilir ve bir tutanakla program yürütme kurulu aracılığı ile enstitü müdürlüğüne bildirilir."
+    },
+    {
+     "kime": "Tez izleme komitesi tarafından üst üste iki kez veya aralıklı olarak üç kez başarısız bulunan öğrenci",
+     "kosul": "",
+     "sonuc": "Üniversite ile ilişkisi kesilir",
+     "istisna": "",
+     "alinti": "Tez izleme komitesi tarafından üst üste iki kez veya aralıklı olarak üç kez başarısız bulunan öğrencinin Üniversite ile ilişiği kesilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yılda kaç kez rapor vermem lazım?",
+     "kural": 1
+    },
+    {
+     "soru": "Raporumu ne zaman verebilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Raporuma ne yazmalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "Komite beni başarısız sayarsa ne olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Kaç kez başarısız olursam okuldan atılırım?",
+     "kural": 4
+    },
+    {
+     "soru": "Başarısız olursam üniversiteyle bağlantım kesilir mi?",
+     "kural": 4
+    }
+   ]
+  },
+  "23368_madde_23": {
+   "hash": "ef9b97bef4b7",
+   "etiket": "Madde 23",
+   "baslik": "Doktora tezinin sonuçlandırılması",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "Senatoca belirlenen tez yazım kılavuzu esaslarına uygun şekilde hazırladığı tezi varsa",
+     "sonuc": "danışmanının görüşü ile birlikte enstitüye teslim eder",
+     "istisna": "",
+     "alinti": "Öğrenci, Senatoca belirlenen tez yazım kılavuzu esaslarına uygun şekilde hazırladığı tezini, danışmanının görüşü ile birlikte enstitüye teslim eder."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Senato tarafından belirlenen yazım kurallarına uygun biçimde yazıldığı danışmanınca onaylanan tezi varsa",
+     "sonuc": "jüri önünde sözlü olarak savunmak zorundadır",
+     "istisna": "",
+     "alinti": "Öğrenci, Senato tarafından belirlenen yazım kurallarına uygun biçimde yazıldığı danışmanınca onaylanan tezini jüri önünde sözlü olarak savunmak zorundadır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "düzeltme verilen tezlerde",
+     "sonuc": "düzeltme ile birlikte öğrenci tezini tamamlayarak danışmanına sunar",
+     "istisna": "",
+     "alinti": "Doktora tezinin savunmasından önce ve düzeltme verilen tezlerde ise düzeltme ile birlikte öğrenci tezini tamamlayarak danışmanına sunar."
+    },
+    {
+     "kime": "Danışman",
+     "kosul": "teze ilişkin intihal yazılım programı raporu alınırsa",
+     "sonuc": "tezle birlikte Enstitüye sunar",
+     "istisna": "",
+     "alinti": "Danışman, söz konusu teze ilişkin intihal yazılım programı raporunu alarak tezle birlikte Enstitüye sunar."
+    },
+    {
+     "kime": "tez",
+     "kosul": "Rapordaki verilerde gerçek bir intihal tespit edilirse",
+     "sonuc": "gerekçesi ile birlikte karar verilmek üzere enstitü yönetim kuruluna gönderilir",
+     "istisna": "",
+     "alinti": "Rapordaki verilerde gerçek bir intihalin tespiti halinde gerekçesi ile birlikte karar verilmek üzere tez enstitü yönetim kuruluna gönderilir."
+    },
+    {
+     "kime": "Doktora tez jürisi",
+     "kosul": "danışman ve program yürütme kurulunun önerisi, enstitü anabilim/anasanat dalı başkanının görüşü ve enstitü yönetim kurulunun kararıyla belirlenirse",
+     "sonuc": "jüri, üçü öğrencinin tez izleme komitesinde yer alan öğretim üyeleri ve en az ikisi Üniversite dışından olmak üzere danışman dâhil beş öğretim üyesinden oluşur",
+     "istisna": "Danışmanın oy hakkı olmaması durumunda jüri altı öğretim üyesinden oluşur",
+     "alinti": "(Değişik:RG-2/11/2020-31292)(1) Doktora tez jürisi, danışman ve program yürütme kurulunun önerisi, enstitü anabilim/anasanat dalı başkanının görüşü ve enstitü yönetim kurulunun kararıyla belirlenir. Jüri, üçü öğrencinin tez izleme komitesinde yer alan öğretim üyeleri ve en az ikisi Üniversite dışından olmak üzere danışman dâhil beş öğretim üyesinden oluşur. Danışmanın oy hakkı olup olmadığı hususunda ilgili yönetim kurulu karar verir. Danışmanın oy hakkı olmaması durumunda jüri altı öğretim üyesinden oluşur."
+    },
+    {
+     "kime": "jüri",
+     "kosul": "yükseköğretim kurumları dışındaki kurum ve kuruluşlarda görev yapan doktor unvanına sahip uzman seçilirse",
+     "sonuc": "en çok bir jüri üyesi olabilir",
+     "istisna": "",
+     "alinti": "En çok bir jüri üyesi yükseköğretim kurumları dışındaki kurum ve kuruluşlarda görev yapan doktor unvanına sahip uzmanlardan seçilebilir."
+    },
+    {
+     "kime": "Enstitü yönetim kurulu",
+     "kosul": "jüri için yedek üye seçilirse",
+     "sonuc": "birisi Üniversiteden, diğeri ise başka bir yükseköğretim kurumunun öğretim üyelerinden olmak üzere iki yedek üye seçer",
+     "istisna": "",
+     "alinti": "Enstitü yönetim kurulu, ayrıca birisi Üniversiteden, diğeri ise başka bir yükseköğretim kurumunun öğretim üyelerinden olmak üzere iki yedek üye seçer."
+    },
+    {
+     "kime": "Eş danışman",
+     "kosul": "jüriye yer almak istiyorsa",
+     "sonuc": "oy hakkı olmaksızın jüride yer alabilir",
+     "istisna": "",
+     "alinti": "Eş danışman oy hakkı olmaksızın jüride yer alabilir."
+    },
+    {
+     "kime": "jüri üyeleri",
+     "kosul": "haklı ve geçerli mazeretleri nedeniyle jüriye katılamayacaklarsa",
+     "sonuc": "katılamama gerekçelerini tezi teslim aldıkları tarihten itibaren en geç bir hafta içinde yazılı olarak enstitü müdürlüğüne bildirirler",
+     "istisna": "",
+     "alinti": "Haklı ve geçerli mazeretleri nedeniyle jüriye katılamayacak olan üyeler katılamama gerekçelerini tezi teslim aldıkları tarihten itibaren en geç bir hafta içinde yazılı olarak enstitü müdürlüğüne bildirirler."
+    },
+    {
+     "kime": "İlgili enstitü",
+     "kosul": "tezi incelemeye tabi tutulacaksa",
+     "sonuc": "iki hafta süre ile incelemeye tabi tutar ve bunu Rektörlüğe, fakültelere ve diğer enstitülere ilan edilmek üzere duyurur",
+     "istisna": "",
+     "alinti": "İlgili enstitü, tezi iki hafta süre ile incelemeye tabi tutar ve bunu Rektörlüğe, fakültelere ve diğer enstitülere ilan edilmek üzere duyurur."
+    },
+    {
+     "kime": "enstitü müdürlüğü",
+     "kosul": "bu süre içinde tezle ilgili yazılı görüşler gelirse",
+     "sonuc": "jüri üyelerine yazılı olarak bildirilir",
+     "istisna": "",
+     "alinti": "Bu süre içinde gelen tezle ilgili yazılı görüşler enstitü müdürlüğünce jüri üyelerine yazılı olarak bildirilir."
+    },
+    {
+     "kime": "Jüri üyeleri",
+     "kosul": "adayın sunduğu doktora tezini bilimsel ve biçimsel yönden inceleyerek kişisel rapor hazırlayacaklarsa",
+     "sonuc": "tezin kendilerine teslim edildiği tarihten itibaren en geç yirmi bir gün içinde enstitü müdürlüğüne verirler",
+     "istisna": "Bu süre sonunda raporunu teslim etmeyen jüri üyelerinin yerine yedek jüri üyeleri görevlendirilir",
+     "alinti": "Jüri üyeleri adayın sunduğu doktora tezini, bilimsel ve biçimsel yönden inceleyerek tez hakkında hazırladıkları kişisel raporları, tezin kendilerine teslim edildiği tarihten itibaren en geç yirmi bir gün içinde enstitü müdürlüğüne verirler. Bu süre sonunda raporunu teslim etmeyen jüri üyelerinin yerine yedek jüri üyeleri görevlendirilir."
+    },
+    {
+     "kime": "raporunu süresi içerisinde sunmayan öğretim üyesi",
+     "kosul": "raporu süresi içerisinde sunmazsa",
+     "sonuc": "gerekçelerini enstitü müdürlüğüne yazılı olarak bildirmesi gerekir",
+     "istisna": "",
+     "alinti": "Raporunu süresi içerisinde sunmayan öğretim üyesinin gerekçelerini enstitü müdürlüğüne yazılı olarak bildirmesi gerekir."
+    },
+    {
+     "kime": "Jüri üyeleri",
+     "kosul": "söz konusu tezin kendilerine teslim edildiği tarihten itibaren en geç bir ay içinde toplanırsa",
+     "sonuc": "öğrenciyi tez sınavına alır",
+     "istisna": "",
+     "alinti": "Jüri üyeleri, söz konusu tezin kendilerine teslim edildiği tarihten itibaren en geç bir ay içinde toplanarak öğrenciyi tez sınavına alır."
+    },
+    {
+     "kime": "enstitülerce",
+     "kosul": "Doktora tez sınavının tarihi ve yeri belirlenecekse",
+     "sonuc": "danışmanın önerisi ile belirlenir ve jüri üyelerine yazılı olarak bildirilir",
+     "istisna": "",
+     "alinti": "Doktora tez sınavının tarihi ve yeri danışmanın önerisi ile enstitülerce belirlenir ve jüri üyelerine yazılı olarak bildirilir."
+    },
+    {
+     "kime": "jüri",
+     "kosul": "Tez sınavından sonra dinleyicilere kapalı olarak toplanırsa",
+     "sonuc": "tez hakkında oy çokluğu veya oy birliğiyle kabul, ret veya düzeltme kararı verir ve bir tutanakla belgelenir",
+     "istisna": "",
+     "alinti": "Tez sınavından sonra, jüri dinleyicilere kapalı olarak toplanır, tez hakkında oy çokluğu veya oy birliğiyle kabul, ret veya düzeltme kararı verir ve bir tutanakla belgelenir."
+    },
+    {
+     "kime": "jüri",
+     "kosul": "doktora tezini ve sınavı değerlendirilecekse",
+     "sonuc": "bir ortak rapor düzenler",
+     "istisna": "",
+     "alinti": "Ayrıca doktora tezini ve sınavı değerlendiren bir ortak rapor düzenler."
+    },
+    {
+     "kime": "jüri",
+     "kosul": "Tezin oy çokluğuyla kabul edilmesi durumunda",
+     "sonuc": "ret oyu veren jüri üyelerinin görüşleri ile diğer jüri üyeleriince bu görüşlere verilen cevaplar da bu raporda yer alır",
+     "istisna": "",
+     "alinti": "Tezin oy çokluğuyla kabul edilmesi durumunda ret oyu veren jüri üyelerinin görüşleri ile diğer jüri üyelerince bu görüşlere verilen cevaplar da bu raporda yer alır."
+    },
+    {
+     "kime": "program yürütme kurulu",
+     "kosul": "jüri tarafından ortak rapor ve tutanak iletilirse",
+     "sonuc": "program koordinatörü ve anabilim dalı başkanlığının onayıyla tez sınavını izleyen üç gün içinde enstitüye bildirilir",
+     "istisna": "",
+     "alinti": "Jüri tarafından program yürütme kuruluna iletilen ortak rapor ve tutanak, program koordinatörü ve anabilim dalı başkanlığının onayıyla tez sınavını izleyen üç gün içinde enstitüye bildirilir."
+    },
+    {
+     "kime": "tezi reddedilen öğrenci",
+     "kosul": "",
+     "sonuc": "Üniversite ile ilişkisi kesilir",
+     "istisna": "",
+     "alinti": "Tezi reddedilen öğrencinin Üniversite ile ilişiği kesilir."
+    },
+    {
+     "kime": "tezi hakkında düzeltme kararı verilen öğrenci",
+     "kosul": "",
+     "sonuc": "en geç altı ay içinde gereğini yaparak danışmanının onayıyla enstitüye teslim ettiği düzeltilmiş tezini aynı jüri önünde yeniden savunur",
+     "istisna": "",
+     "alinti": "Tezi hakkında düzeltme kararı verilen öğrenci en geç altı ay içinde gereğini yaparak danışmanının onayıyla enstitüye teslim ettiği düzeltilmiş tezini aynı jüri önünde yeniden savunur."
+    },
+    {
+     "kime": "düzeltmiş tezin tesliminden sonraki savunma sınavında tezi kabul edilmeyen öğrenci",
+     "kosul": "",
+     "sonuc": "Üniversite ile ilişkisi kesilir",
+     "istisna": "",
+     "alinti": "... veya düzeltilmiş tezini teslim ettikten sonraki savunma sınavı sonunda da tezi kabul edilmeyen öğrencinin Üniversite ile ilişiği kesilir."
+    },
+    {
+     "kime": "lisans derecesi ile doktoraya kabul edilmiş olanlardan tezde başarılı olamayanlar",
+     "kosul": "talepleri halinde tezsiz yüksek lisans programının ders kredi yükü, proje yazımı ve benzeri gereklerini yerine getirmiş olmak",
+     "sonuc": "tezsiz yüksek lisans diploması verilir",
+     "istisna": "",
+     "alinti": "Lisans derecesi ile doktoraya kabul edilmiş olanlardan tezde başarılı olamayanlar için talepleri halinde tezsiz yüksek lisans programının ders kredi yükü, proje yazımı ve benzeri gereklerini yerine getirmiş olmak kaydıyla tezsiz yüksek lisans diploması verilir."
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "Doktora öğreniminde mezuniyet şartları Senato tarafından belirlenir",
+     "istisna": "",
+     "alinti": "Doktora öğreniminde mezuniyet şartları Senato tarafından belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Tezimi nasıl teslim edebilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Tezimi savunmak zorunlu mu?",
+     "kural": 2
+    },
+    {
+     "soru": "Tezime düzeltme isterse ne yapmalıyım?",
+     "kural": 3
+    },
+    {
+     "soru": "Danışmanım tezimle ilgili intihal raporunu almalı mı?",
+     "kural": 4
+    },
+    {
+     "soru": "Tezimde intihal varsa ne olur?",
+     "kural": 5
+    },
+    {
+     "soru": "Tez jürisi kimlerden oluşur?",
+     "kural": 6
+    },
+    {
+     "soru": "Jüride danışmanın oy hakkı var mı?",
+     "kural": 6
+    },
+    {
+     "soru": "Jüride dışarıdan uzman olabilir mi?",
+     "kural": 7
+    },
+    {
+     "soru": "Jüri yedek üyeleri kimler olur?",
+     "kural": 8
+    },
+    {
+     "soru": "Eş danışmanım jüride oy kullanabilir mi?",
+     "kural": 9
+    },
+    {
+     "soru": "Tezim reddedilirse ne olur?",
+     "kural": 21
+    },
+    {
+     "soru": "Düzeltme yapmamı söylüyorlar, ne kadar sürem var?",
+     "kural": 22
+    },
+    {
+     "soru": "Düzeltmiş tezim zamanında teslim edilmezse ne olur?",
+     "kural": null
+    },
+    {
+     "soru": "Düzeltmiş tezimle tekrar sınava girip geçememekle kalmazsam ne olur?",
+     "kural": 23
+    },
+    {
+     "soru": "Doktora bitiremezsem yüksek lisans diploması alabilir miyim?",
+     "kural": 24
+    },
+    {
+     "soru": "Doktora mezun olabilmek için ne yapmam lazım?",
+     "kural": 25
+    }
+   ]
+  },
+  "23368_madde_24": {
+   "hash": "808120a65ace",
+   "etiket": "Madde 24",
+   "baslik": "Doktora diploması",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "tez sınavında başarılı olan ve diğer koşulları sağlayan öğrenci gerekli düzeltmeleri de tamamladıktan sonra",
+     "sonuc": "Senato tarafından belirlenen tez yazım kılavuzuna göre yazılmış ve ciltlenmiş bir kopya doktora tezini ve tezin iki elektronik kopyasını tez danışmanının kabul yazısıyla birlikte tez sınavına giriş tarihinden itibaren bir ay içinde enstitüye teslim eder",
+     "istisna": "",
+     "alinti": "Tez sınavında başarılı olan ve diğer koşulları sağlayan öğrenci gerekli düzeltmeleri de tamamladıktan sonra, Senato tarafından belirlenen tez yazım kılavuzuna göre yazılmış ve ciltlenmiş bir kopya doktora tezini ve tezin iki elektronik kopyasını tez danışmanının kabul yazısıyla birlikte tez sınavına giriş tarihinden itibaren bir ay içinde enstitüye teslim eder."
+    },
+    {
+     "kime": "Enstitü yönetim kurulu",
+     "kosul": "başvuru üzerine",
+     "sonuc": "teslim süresini en fazla bir ay daha uzatabilir",
+     "istisna": "",
+     "alinti": "Enstitü yönetim kurulu başvuru üzerine teslim süresini en fazla bir ay daha uzatabilir."
+    },
+    {
+     "kime": "Bu koşulları yerine getirmeyen öğrenci",
+     "kosul": "koşulları yerine getirinceye kadar",
+     "sonuc": "diplomasını alamaz, öğrencilik haklarından yararlanamaz ve azami süresinin dolması halinde Üniversite ile ilişiği kesilir",
+     "istisna": "",
+     "alinti": "Bu koşulları yerine getirmeyen öğrenci koşulları yerine getirinceye kadar diplomasını alamaz, öğrencilik haklarından yararlanamaz ve azami süresinin dolması halinde Üniversite ile ilişiği kesilir."
+    },
+    {
+     "kime": "Enstitü yönetim kurulu tarafından jüri raporları doğrultusunda kabul edilen ve tezi biçim yönünden uygun bulunan öğrenci",
+     "kosul": "doktor unvanı almaya hak kazanması için",
+     "sonuc": "Senato tarafından belirlenen mezuniyet şartını sağlaması gerekir",
+     "istisna": "",
+     "alinti": "Enstitü yönetim kurulu tarafından jüri raporları doğrultusunda kabul edilen ve tezi biçim yönünden uygun bulunan öğrencinin, doktor unvanı almaya hak kazanması için Senato tarafından belirlenen mezuniyet şartını sağlaması gerekir."
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "Mezuniyet tarihi; tezin sınav jüri komisyonu tarafından imzalı nüshasının teslim edildiği tarihtir",
+     "istisna": "",
+     "alinti": "Mezuniyet tarihi; tezin sınav jüri komisyonu tarafından imzalı nüshasının teslim edildiği tarihtir."
+    },
+    {
+     "kime": "Doktora diploması",
+     "kosul": "",
+     "sonuc": "üzerinde öğrencinin izlemiş olduğu enstitü anabilim dalındaki programın onaylanmış adı bulunur",
+     "istisna": "",
+     "alinti": "Doktora diploması üzerinde öğrencinin izlemiş olduğu enstitü anabilim dalındaki programın onaylanmış adı bulunur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Tezimi teslim etmek için ne kadar sürem var?",
+     "kural": 1
+    },
+    {
+     "soru": "Teslim süresini uzatabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Şartları yerine getirmezsem ne olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Doktor unvanı almak için ne yapmalıyım?",
+     "kural": 4
+    },
+    {
+     "soru": "Bitirme tarihi ne zaman olur?",
+     "kural": 5
+    },
+    {
+     "soru": "Diplomamda hangi bölümün adı yazıyor?",
+     "kural": 6
+    }
+   ]
+  },
+  "23368_madde_25": {
+   "hash": "6ad26c3a947b",
+   "etiket": "Madde 25",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "sanatta yeterlik programı",
+     "kosul": "",
+     "sonuc": "öğrenciye bağımsız araştırma yapmayı ve sanat dalında yeni sentezlere ulaşmak için gerekli adımları belirleme yeteneği kazandırmayı ve öğrencinin kendi disiplini içerisindeki temel konularda yeterlik sahibi olmasını amaçlar",
+     "istisna": "",
+     "alinti": "Sanatta yeterlik programı, öğrenciye bağımsız araştırma yapmayı ve sanat dalında yeni sentezlere ulaşmak için gerekli adımları belirleme yeteneği kazandırmayı ve öğrencinin kendi disiplini içerisindeki temel konularda yeterlik sahibi olmasını amaçlar."
+    },
+    {
+     "kime": "lisans derecesi ile kabul edilmiş olan öğrenciler",
+     "kosul": "sanatta yeterlik programı",
+     "sonuc": "toplam en az kırk iki krediden az olmamak koşuluyla on dört adet ders, proje, sergi, resital, konser, gösteri, temsil ve benzeri uygulamalar ile ön yeterlik sınavı, tez önerisi, tez ve uygulama çalışmalarından oluşur",
+     "istisna": "",
+     "alinti": "lisans derecesi ile kabul edilmiş olan öğrenciler için ise toplam en az kırk iki krediden az olmamak koşuluyla on dört adet ders, proje, sergi, resital, konser, gösteri, temsil ve benzeri uygulamalar ile ön yeterlik sınavı, tez önerisi, tez ve uygulama çalışmalarından oluşur."
+    },
+    {
+     "kime": "sanatta yeterlik programları",
+     "kosul": "",
+     "sonuc": "yurt içi ve yurt dışı entegre sanatta yeterlik programları şeklinde düzenlenebilir",
+     "istisna": "",
+     "alinti": "Sanatta yeterlik programları yurt içi ve yurt dışı entegre sanatta yeterlik programları şeklinde de düzenlenebilir."
+    },
+    {
+     "kime": "lisans derecesi ile kabul edilmiş ve en az yirmi bir kredilik dersini başarı ile tamamlamış bir öğrenci",
+     "kosul": "",
+     "sonuc": "yüksek lisans programına geçebilir",
+     "istisna": "",
+     "alinti": "Sanatta yeterlik programına lisans derecesi ile kabul edilmiş ve en az yirmi bir kredilik dersini başarı ile tamamlamış bir öğrenci yüksek lisans programına geçebilir."
+    },
+    {
+     "kime": "Senato",
+     "kosul": "yüksek lisans programına geçiş",
+     "sonuc": "esasları belirlenir",
+     "istisna": "",
+     "alinti": "Yüksek lisans programına geçiş esasları Senato tarafından belirlenir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "sanatta yeterlik programı sonunda hazırlanacak tezin ve birlikte sunulacak olan uygulamalı sergi, bireysel icra, gösteri, temsil ve benzeri çalışmalar",
+     "sonuc": "aşağıdaki niteliklerden birini yerine getirmesi gerekir",
+     "istisna": "",
+     "alinti": "Sanatta yeterlik programı sonunda hazırlanacak tezin ve birlikte sunulacak olan uygulamalı sergi, bireysel icra, gösteri, temsil ve benzeri çalışmaların;"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "sanatta yeterlik programı sonunda hazırlanacak tezin ve birlikte sunulacak olan uygulamalı sergi, bireysel icra, gösteri, temsil ve benzeri çalışmalar",
+     "sonuc": "sanat dalına yenilik getirmesi",
+     "istisna": "",
+     "alinti": "a) Sanat dalına yenilik getirme,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "sanatta yeterlik programı sonunda hazırlanacak tezin ve birlikte sunulacak olan uygulamalı sergi, bireysel icra, gösteri, temsil ve benzeri çalışmalar",
+     "sonuc": "yeni bir sanatsal yöntem geliştirmesi",
+     "istisna": "",
+     "alinti": "b) Yeni bir sanatsal yöntem geliştirme,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "sanatta yeterlik programı sonunda hazırlanacak tezin ve birlikte sunulacak olan uygulamalı sergi, bireysel icra, gösteri, temsil ve benzeri çalışmalar",
+     "sonuc": "bilinen bir sanatsal yöntemi yeni bir alana uygulaması",
+     "istisna": "",
+     "alinti": "c) Bilinen bir sanatsal yöntemi yeni bir alana uygulama,"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yüksek lisans derecesi olan bir öğrenci en az kaç ders almalı?",
+     "kural": null
+    },
+    {
+     "soru": "Lisansla gelen bir öğrenci toplam kaç kredi almalı?",
+     "kural": 2
+    },
+    {
+     "soru": "Lisansla gelen bir öğrenci yüksek lisansa geçebilir mi?",
+     "kural": 4
+    },
+    {
+     "soru": "Tezle birlikte ne sunmak zorundasın?",
+     "kural": null
+    },
+    {
+     "soru": "Yüksek lisansa geçiş kurallarını kim belirler?",
+     "kural": 5
+    }
+   ]
+  },
+  "23368_madde_26": {
+   "hash": "023bf1a0b560",
+   "etiket": "Madde 26",
+   "baslik": "Süre",
+   "kurallar": [
+    {
+     "kime": "yüksek lisans derecesi ile kabul edilen öğrenci",
+     "kosul": "sanatta yeterlik programını tamamlamak",
+     "sonuc": "kayıt olduğu programa ilişkin derslerin verildiği dönemden başlamak üzere her dönem için kayıt yaptırıp yaptırmadığına bakılmaksızın sekiz yarıyıl süresi vardır",
+     "istisna": "azami tamamlama süresi on iki yarıyıl",
+     "alinti": "Sanatta yeterlik programını tamamlama süresi, bilimsel hazırlıkta geçen süre hariç yüksek lisans derecesi ile kabul edilenler için kayıt olduğu programa ilişkin derslerin verildiği dönemden başlamak üzere, her dönem için kayıt yaptırıp yaptırmadığına bakılmaksızın sekiz yarıyıl olup azami tamamlama süresi on iki yarıyıl"
+    },
+    {
+     "kime": "lisans derecesi ile kabul edilen öğrenci",
+     "kosul": "sanatta yeterlik programını tamamlamak",
+     "sonuc": "kayıt olduğu programa ilişkin derslerin verildiği dönemden başlamak üzere her dönem için kayıt yaptırıp yaptırmadığına bakılmaksızın on yarıyıl süresi vardır",
+     "istisna": "azami tamamlama süresi on dört yarıyıl",
+     "alinti": "lisans derecesi ile kabul edilenler için on yarıyıl olup azami tamamlama süresi on dört yarıyıldır"
+    },
+    {
+     "kime": "tezli yüksek lisans derecesi ile kabul edilen öğrenci",
+     "kosul": "sanatta yeterlik programı için gerekli kredili dersleri başarıyla tamamlamak",
+     "sonuc": "dört yarıyıl süresi vardır",
+     "istisna": "",
+     "alinti": "Sanatta yeterlik programı için gerekli kredili dersleri başarıyla tamamlamanın azami süresi tezli yüksek lisans derecesi ile kabul edilenler için dört yarıyıl"
+    },
+    {
+     "kime": "lisans derecesi ile kabul edilen öğrenci",
+     "kosul": "sanatta yeterlik programı için gerekli kredili dersleri başarıyla tamamlamak",
+     "sonuc": "altı yarıyıl süresi vardır",
+     "istisna": "",
+     "alinti": "lisans derecesi ile kabul edilenler için altı yarıyıldır"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "kredili derslerini başarıyla tamamlayamaması veya Üniversitenin öngördüğü en az genel not ortalamasını sağlayamaması",
+     "sonuc": "Üniversite ile ilişkisi kesilir",
+     "istisna": "",
+     "alinti": "Bu süre içinde kredili derslerini başarıyla tamamlayamayan veya Üniversitenin öngördüğü en az genel not ortalamasını sağlayamayan öğrencinin Üniversite ile ilişiği kesilir"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "kredili derslerini ve uygulamalarını başarıyla bitirmiş ancak tez, sergi, proje, resital, konser, temsil gibi çalışmalarını birinci fıkrada belirtilen azami on iki yarıyıl veya dört yarıyıl sonuna kadar tamamlayamaması",
+     "sonuc": "Üniversite ile ilişkisi kesilir",
+     "istisna": "",
+     "alinti": "Kredili derslerini ve uygulamalarını başarıyla bitiren; ancak tez, sergi, proje, resital, konser, temsil gibi çalışmalarını birinci fıkrada belirtilen azami on iki yarıyıl veya dört yarıyıl sonuna kadar tamamlayamayan öğrencinin Üniversite ile ilişiği kesilir"
+    },
+    {
+     "kime": "lisans derecesi ile sanatta yeterlik programına başvurmuş öğrenci",
+     "kosul": "gerekli kredi yükü, proje ve benzeri diğer şartları yerine getirmiş olmaları kaydıyla sanatta yeterlik tezinde başarılı olamaması",
+     "sonuc": "talepleri halinde tezsiz yüksek lisans diploması verilir",
+     "istisna": "",
+     "alinti": "Lisans derecesi ile sanatta yeterlik programına başvurmuş öğrencilerden, gerekli kredi yükü, proje ve benzeri diğer şartları yerine getirmiş olmaları kaydıyla sanatta yeterlik tezinde başarılı olamayanlara talepleri halinde tezsiz yüksek lisans diploması verilir"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ders bitirdim ama tezim bitti mi diye bakılamıyor, ne olur?",
+     "kural": 6
+    },
+    {
+     "soru": "Yüksek lisansa geçtim, sanatta yeterlik programını bitirmek için kaç yarıyıl sürem var?",
+     "kural": 1
+    },
+    {
+     "soru": "Lisansla başladım, dersleri bitirmek için en fazla kaç yarıyıl sürem var?",
+     "kural": 4
+    },
+    {
+     "soru": "Not ortalamam düşükse ders bitirmeden üniversiteden çıkarılamam mı?",
+     "kural": 5
+    },
+    {
+     "soru": "Tezsiz yüksek lisans diploması almak için ne yapmalıyım?",
+     "kural": 7
+    },
+    {
+     "soru": "Dersleri bitirdim ama tezimi bitiremedim, üniversiteden çıkarılamam mı?",
+     "kural": 6
+    },
+    {
+     "soru": "Lisans derecesiyle sanatta yeterlik programına başlayabilir miyim?",
+     "kural": 2
+    }
+   ]
+  },
+  "23368_madde_27": {
+   "hash": "2bb5b3cb5c39",
+   "etiket": "Madde 27",
+   "baslik": "Tez danışmanı atanması",
+   "kurallar": [
+    {
+     "kime": "öğretim üyeleri",
+     "kosul": "sanatta yeterlik programında danışmanlık yapacak olanlar",
+     "sonuc": "ilişki program tarafından ilan edilir",
+     "istisna": "",
+     "alinti": "Sanatta yeterlik programında danışmanlık yapacak olan öğretim üyeleri ve çalışma konuları ilgili programlar tarafından ilan edilir."
+    },
+    {
+     "kime": "danışman",
+     "kosul": "sanatta yeterlik programında atama",
+     "sonuc": "en geç ikinci dönem sonuna kadar yapılır",
+     "istisna": "",
+     "alinti": "Danışman ataması en geç ikinci dönem sonuna kadar yapılır."
+    },
+    {
+     "kime": "sanatta yeterlik öğrencisi",
+     "kosul": "çalışmak istediği tez konusu ve danışmanını belirten bir dilekçe ile başvurmak",
+     "sonuc": "program yürütme kuruluna başvurur",
+     "istisna": "",
+     "alinti": "Sanatta yeterlik öğrencisi, çalışmak istediği tez konusu ve danışmanını belirten bir dilekçe ile program yürütme kuruluna başvurur."
+    },
+    {
+     "kime": "program yürütme kurulu",
+     "kosul": "danışman ataması için",
+     "sonuc": "danışmanın onayını alarak, enstitü anabilim dalı başkanı görüşü ile birlikte enstitü yönetim kuruluna sunar",
+     "istisna": "",
+     "alinti": "Program yürütme kurulu, danışmanın onayını alarak, enstitü anabilim dalı başkanı görüşü ile birlikte enstitü yönetim kuruluna sunar."
+    },
+    {
+     "kime": "danışman atanması",
+     "kosul": "enstitü yönetim kurulu kararı ile",
+     "sonuc": "kesinleşir",
+     "istisna": "",
+     "alinti": "Danışman atanması enstitü yönetim kurulu kararı ile kesinleşir."
+    },
+    {
+     "kime": "tez çalışması",
+     "kosul": "niteliğinin birden fazla tez danışmanı gerektirdiği durumlarda",
+     "sonuc": "eş danışman atanır",
+     "istisna": "",
+     "alinti": "Tez çalışmasının niteliğinin birden fazla tez danışmanı gerektirdiği durumlarda eş danışman; danışman önerisi, program yürütme kurulu ve enstitü anabilim dalı başkanının uygun görüşü ile enstitü yönetim kurulu kararı ile atanır."
+    },
+    {
+     "kime": "ikinci tez danışmanı",
+     "kosul": "atama",
+     "sonuc": "Üniversite kadrosu dışında da doktora/sanatta yeterlik derecesine sahip kişilerden olabilir",
+     "istisna": "",
+     "alinti": "Atanacak ikinci tez danışmanı Üniversite kadrosu dışında da doktora/sanatta yeterlik derecesine sahip kişilerden olabilir."
+    },
+    {
+     "kime": "danışman değişikliği",
+     "kosul": "öğrencinin ve/veya danışmanın yazılı başvurusu üzerine",
+     "sonuc": "danışman öğretim üyelerinin, program yürütme kurulunun ve enstitü anabilim dalı başkanının görüşü alınarak enstitü yönetim kurulu kararı ile yapılır",
+     "istisna": "",
+     "alinti": "Danışman değişikliği, öğrencinin ve/veya danışmanın yazılı başvurusu üzerine danışman öğretim üyelerinin, program yürütme kurulunun ve enstitü anabilim dalı başkanının görüşü alınarak enstitü yönetim kurulu kararı ile yapılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Danışmanı kim seçer?",
+     "kural": 4
+    },
+    {
+     "soru": "Danışman ataması en geç ne zaman olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Danışmanı nasıl değiştirebilirim?",
+     "kural": 8
+    },
+    {
+     "soru": "İki danışman olabilir mi?",
+     "kural": 6
+    },
+    {
+     "soru": "Dışarıdan danışman olabilir mi?",
+     "kural": 7
+    },
+    {
+     "soru": "Danışman ataması nasıl kesinleşir?",
+     "kural": 5
+    }
+   ]
+  },
+  "23368_madde_28": {
+   "hash": "45108df0f86c",
+   "etiket": "Madde 28",
+   "baslik": "Sanatta yeterlik çalışmasının sonuçlanması",
+   "kurallar": [
+    {
+     "kime": "tez hazırlayan öğrenci",
+     "kosul": "elde ettiği sonuçları açıklayan ve belgeleyen metni yazarak",
+     "sonuc": "tez, sergi, proje, resital, konser, temsil gibi çalışmalarını jüri önünde sözlü olarak savunur",
+     "istisna": "",
+     "alinti": "Tez hazırlayan öğrenci elde ettiği sonuçları, sergi, proje, resital, konser, temsil gibi çalışmasını açıklayan ve belgeleyen metni Senato tarafından kabul edilen yazım kurallarına uygun biçimde yazarak, tez, sergi, proje, resital, konser, temsil gibi çalışmalarını jüri önünde sözlü olarak savunur."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "savunmadan önce ve düzeltme verilen tez ve çalışmalarda",
+     "sonuc": "tezini/çalışmasını tamamlayarak danışmanına sunar",
+     "istisna": "",
+     "alinti": "Sanatta yeterlik çalışmasının savunmasından önce ve düzeltme verilen tez ve çalışmalarda ise düzeltme ile birlikte öğrenci tezini/çalışmasını tamamlayarak danışmanına sunar."
+    },
+    {
+     "kime": "danışman",
+     "kosul": "tezin savunulabilir olduğuna ilişkin görüşü ile birlikte",
+     "sonuc": "tezi enstitüye teslim eder",
+     "istisna": "",
+     "alinti": "Danışman tezin savunulabilir olduğuna ilişkin görüşü ile birlikte tezi enstitüye teslim eder."
+    },
+    {
+     "kime": "enstitü",
+     "kosul": "söz konusu teze ilişkin intihal yazılım programı raporunu alarak",
+     "sonuc": "danışmana ve jüri üyelerine gönderir",
+     "istisna": "",
+     "alinti": "Enstitü söz konusu teze ilişkin intihal yazılım programı raporunu alarak danışmana ve jüri üyelerine gönderir."
+    },
+    {
+     "kime": "tez",
+     "kosul": "rapordaki verilerde bir intihalin tespiti halinde",
+     "sonuc": "gerekçesi ile birlikte karar verilmek üzere enstitü yönetim kuruluna gönderilir",
+     "istisna": "",
+     "alinti": "Rapordaki verilerde bir intihalin tespiti halinde gerekçesi ile birlikte karar verilmek üzere tez enstitü yönetim kuruluna gönderilir."
+    },
+    {
+     "kime": "sanatta yeterlik çalışmasını tamamlayan öğrenci",
+     "kosul": "",
+     "sonuc": "tezin istenen sayıda nüshasını danışmanına teslim eder",
+     "istisna": "",
+     "alinti": "Sanatta yeterlik çalışmasını tamamlayan öğrenci, tezin istenen sayıda nüshasını danışmanına teslim eder."
+    },
+    {
+     "kime": "danışman",
+     "kosul": "tezin yazım kurallarına uygunluğu yönünden",
+     "sonuc": "görüşünü yazılı olarak belirtir ve tezleri anabilim/anasanat dalı başkanlığı aracılığıyla enstitüye gönderir",
+     "istisna": "",
+     "alinti": "Danışman, tezin yazım kurallarına uygunluğu yönünden görüşünü yazılı olarak belirtir ve tezleri anabilim/anasanat dalı başkanlığı aracılığıyla enstitüye gönderir."
+    },
+    {
+     "kime": "sanatta yeterlik jürisi",
+     "kosul": "danışman ve enstitü anabilim/anasanat dalı başkanlığının önerisi ve enstitü yönetim kurulu onayı ile",
+     "sonuc": "atanır",
+     "istisna": "",
+     "alinti": "Sanatta yeterlik jürisi, danışman ve enstitü anabilim/anasanat dalı başkanlığının önerisi ve enstitü yönetim kurulu onayı ile atanır."
+    },
+    {
+     "kime": "jüri",
+     "kosul": "",
+     "sonuc": "en az ikisi kendi yükseköğretim kurumu dışından öğretim üyesi olmak üzere danışman dahil beş kişiden oluşur",
+     "istisna": "Danışmanın oy hakkı olmaması durumunda jüri altı kişiden oluşur. Ayrıca ikinci tez danışmanı oy hakkı olmaksızın jüride yer alabilir.",
+     "alinti": "Jüri, en az ikisi kendi yükseköğretim kurumu dışından öğretim üyesi olmak üzere danışman dahil beş kişiden oluşur. Danışmanın oy hakkı olup olmadığı hususunda enstitü yönetim kurulu karar verir. Danışmanın oy hakkı olmaması durumunda jüri altı kişiden oluşur. Ayrıca ikinci tez danışmanı oy hakkı olmaksızın jüride yer alabilir."
+    },
+    {
+     "kime": "enstitü yönetim kurulu",
+     "kosul": "danışmanın oy hakkı olup olmadığı hususunda",
+     "sonuc": "karar verir",
+     "istisna": "",
+     "alinti": "Danışmanın oy hakkı olup olmadığı hususunda enstitü yönetim kurulu karar verir."
+    },
+    {
+     "kime": "jüri üyeleri",
+     "kosul": "söz konusu tezin veya metnin kendilerine teslim edildiği tarihten itibaren en geç bir ay içinde",
+     "sonuc": "toplanarak öğrenciyi sınava alır",
+     "istisna": "",
+     "alinti": "Jüri üyeleri, söz konusu tezin veya metnin kendilerine teslim edildiği tarihten itibaren en geç bir ay içinde toplanarak öğrenciyi sınava alır."
+    },
+    {
+     "kime": "sınav",
+     "kosul": "",
+     "sonuc": "sanatta yeterlik çalışmasının sunumu ve bunu izleyen soru-cevap bölümünden oluşur",
+     "istisna": "",
+     "alinti": "Sınav, sanatta yeterlik çalışmasının sunumu ve bunu izleyen soru-cevap bölümünden oluşur."
+    },
+    {
+     "kime": "sınav",
+     "kosul": "",
+     "sonuc": "öğretim elemanları, lisansüstü öğrenciler ve alanın uzmanlarından oluşan dinleyicilerin katılımına açık olarak yapılır",
+     "istisna": "",
+     "alinti": "Sınav öğretim elemanları, lisansüstü öğrenciler ve alanın uzmanlarından oluşan dinleyicilerin katılımına açık olarak yapılır."
+    },
+    {
+     "kime": "jüri",
+     "kosul": "sınavın tamamlanmasından sonra",
+     "sonuc": "dinleyicilere kapalı olarak, öğrencinin tez, sergi, proje, resital, konser, temsil gibi sanatta yeterlik çalışması hakkında salt çoğunlukla kabul, ret veya düzeltme kararı verir",
+     "istisna": "",
+     "alinti": "Sınavın tamamlanmasından sonra jüri, dinleyicilere kapalı olarak, öğrencinin tez, sergi, proje, resital, konser, temsil gibi sanatta yeterlik çalışması hakkında salt çoğunlukla kabul, ret veya düzeltme kararı verir."
+    },
+    {
+     "kime": "tezi ve sanatta yeterlik çalışması kabul edilen öğrenciler",
+     "kosul": "",
+     "sonuc": "başarılı olarak değerlendirilir",
+     "istisna": "",
+     "alinti": "Tezi ve sanatta yeterlik çalışması kabul edilen öğrenciler başarılı olarak değerlendirilir."
+    },
+    {
+     "kime": "enstitü anabilim/anasanat dalı başkanlığı",
+     "kosul": "sınavı izleyen üç gün içinde",
+     "sonuc": "bu karar enstitüye tutanakla bildirilir",
+     "istisna": "",
+     "alinti": "Bu karar, enstitü anabilim/anasanat dalı başkanlığınca sınavı izleyen üç gün içinde enstitüye tutanakla bildirilir."
+    },
+    {
+     "kime": "tezi ve sanatta yeterlik çalışması başarısız bulunarak reddedilen öğrenci",
+     "kosul": "",
+     "sonuc": "Üniversite ile ilişkisi kesilir",
+     "istisna": "",
+     "alinti": "Tezi ve sanatta yeterlik çalışması başarısız bulunarak reddedilen öğrencinin Üniversite ile ilişiği kesilir."
+    },
+    {
+     "kime": "sanatta yeterlik çalışması hakkında düzeltme kararı verilen öğrenci",
+     "kosul": "en geç altı ay içinde gerekli düzeltmeleri yaparak",
+     "sonuc": "tez, sergi, proje, resital, konser, temsil gibi sanatta yeterlik çalışmasını aynı jüri önünde yeniden savunur",
+     "istisna": "",
+     "alinti": "Sanatta yeterlik çalışması hakkında düzeltme kararı verilen öğrenci en geç altı ay içinde gerekli düzeltmeleri yaparak tez, sergi, proje, resital, konser, temsil gibi sanatta yeterlik çalışmasını aynı jüri önünde yeniden savunur."
+    },
+    {
+     "kime": "bu savunma sonunda da başarısız bulunarak sanatta yeterlik çalışması kabul edilmeyen öğrenci",
+     "kosul": "",
+     "sonuc": "Üniversite ile ilişkisi kesilir",
+     "istisna": "",
+     "alinti": "Bu savunma sonunda da başarısız bulunarak sanatta yeterlik çalışması kabul edilmeyen öğrencinin Üniversite ile ilişiği kesilir."
+    },
+    {
+     "kime": "lisans derecesi ile sanatta yeterlik programına kabul edilmiş olanlardan tez, sergi, proje, resital, konser, temsil gibi sanatta yeterlik çalışması başarılı olamayanlar",
+     "kosul": "talepleri halinde",
+     "sonuc": "26 ncı maddenin dördüncü fıkrasına göre tezsiz yüksek lisans diploması verilir",
+     "istisna": "",
+     "alinti": "Lisans derecesi ile sanatta yeterlik programına kabul edilmiş olanlardan tez, sergi, proje, resital, konser, temsil gibi sanatta yeterlik çalışması başarılı olamayanlar için talepleri halinde 26 ncı maddenin dördüncü fıkrasına göre tezsiz yüksek lisans diploması verilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Jüriye kimler girebilir?",
+     "kural": 9
+    },
+    {
+     "soru": "Danışman oy kullanabilir mi?",
+     "kural": 10
+    },
+    {
+     "soru": "Sınav ne zaman yapılır?",
+     "kural": 11
+    },
+    {
+     "soru": "Sınavda kimler dinleyici olabilir?",
+     "kural": 13
+    },
+    {
+     "soru": "Jüri hangi kararı verebilir?",
+     "kural": 14
+    },
+    {
+     "soru": "Düzeltme için ne kadar süre var?",
+     "kural": 18
+    },
+    {
+     "soru": "Reddedilirse ne olur?",
+     "kural": 17
+    },
+    {
+     "soru": "Diploma alabilir miyim?",
+     "kural": 20
+    }
+   ]
+  },
+  "23368_madde_29": {
+   "hash": "564c5e5e0132",
+   "etiket": "Madde 29",
+   "baslik": "Sanatta yeterlik tezinin sonuçlandırılması",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "Senatoca belirlenen tez yazım kılavuzu esaslarına uygun şekilde hazırladığı tezi, danışmanının görüşü ile birlikte teslim eder",
+     "sonuc": "enstitüye teslim eder",
+     "istisna": "",
+     "alinti": "Öğrenci, Senatoca belirlenen tez yazım kılavuzu esaslarına uygun şekilde hazırladığı tezini, danışmanının görüşü ile birlikte enstitüye teslim eder."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Senato tarafından belirlenen yazım kurallarına uygun biçimde yazıldığı danışmanınca onaylanan tezi",
+     "sonuc": "jüri önünde sözlü olarak savunmak zorundadır",
+     "istisna": "",
+     "alinti": "Öğrenci, Senato tarafından belirlenen yazım kurallarına uygun biçimde yazıldığı danışmanınca onaylanan tezini jüri önünde sözlü olarak savunmak zorundadır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "savunmadan önce ve düzeltme verilen tezlerde",
+     "sonuc": "düzeltme ile birlikte öğrenci tezini tamamlayarak danışmanına sunar",
+     "istisna": "",
+     "alinti": "Sanatta yeterlik tezinin savunmasından önce ve düzeltme verilen tezlerde ise düzeltme ile birlikte öğrenci tezini tamamlayarak danışmanına sunar."
+    },
+    {
+     "kime": "danışman",
+     "kosul": "tezin savunulabilir olduğuna ilişkin görüşü ile birlikte",
+     "sonuc": "tezi enstitüye teslim eder",
+     "istisna": "",
+     "alinti": "Danışman tezin savunulabilir olduğuna ilişkin görüşü ile birlikte tezi enstitüye teslim eder."
+    },
+    {
+     "kime": "enstitü",
+     "kosul": "söz konusu teze ilişkin",
+     "sonuc": "intihal yazılım programı raporunu alarak tezle birlikte danışmana ve jüri üyelerine gönderir",
+     "istisna": "",
+     "alinti": "Enstitü söz konusu teze ilişkin intihal yazılım programı raporunu alarak tezle birlikte danışmana ve jüri üyelerine gönderir."
+    },
+    {
+     "kime": "enstitü yönetim kurulu",
+     "kosul": "rapordaki verilerde bir intihalin tespiti halinde",
+     "sonuc": "gerekçesi ile birlikte karar verilmek üzere tez enstitü yönetim kuruluna gönderilir",
+     "istisna": "",
+     "alinti": "Rapordaki verilerde bir intihalin tespiti halinde gerekçesi ile birlikte karar verilmek üzere tez enstitü yönetim kuruluna gönderilir."
+    },
+    {
+     "kime": "Sanatta yeterlik tez jürisi",
+     "kosul": "program yürütme kurulunun önerisi, enstitü anabilim/anasanat dalı başkanının görüşü ve enstitü yönetim kurulunun kararıyla",
+     "sonuc": "belirlenir",
+     "istisna": "",
+     "alinti": "Sanatta yeterlik tez jürisi, program yürütme kurulunun önerisi, enstitü anabilim/anasanat dalı başkanının görüşü ve enstitü yönetim kurulunun kararıyla belirlenir."
+    },
+    {
+     "kime": "jüri",
+     "kosul": "",
+     "sonuc": "en az ikisi başka bir yükseköğretim kurumunun öğretim üyesi olmak üzere beş üyeden oluşur",
+     "istisna": "",
+     "alinti": "Jüri en az ikisi başka bir yükseköğretim kurumunun öğretim üyesi olmak üzere beş üyeden oluşur."
+    },
+    {
+     "kime": "danışman",
+     "kosul": "Sanatta yeterlik sınavında",
+     "sonuc": "oy hakkı vardır",
+     "istisna": "",
+     "alinti": "Sanatta yeterlik sınavında danışmanın oy hakkı vardır."
+    },
+    {
+     "kime": "jüri üyesi",
+     "kosul": "yükseköğretim kurumları dışındaki kurum ve kuruluşlarda görev yapan doktor unvanına sahip uzmanlardan",
+     "sonuc": "en çok bir jüri üyesi seçilebilir",
+     "istisna": "",
+     "alinti": "En çok bir jüri üyesi yükseköğretim kurumları dışındaki kurum ve kuruluşlarda görev yapan doktor unvanına sahip uzmanlardan seçilebilir."
+    },
+    {
+     "kime": "enstitü yönetim kurulu",
+     "kosul": "",
+     "sonuc": "birisi Üniversiteden, diğeri ise başka bir yükseköğretim kurumunun öğretim üyelerinden olmak üzere iki yedek üye seçer",
+     "istisna": "",
+     "alinti": "Enstitü yönetim kurulu, ayrıca birisi Üniversiteden, diğeri ise başka bir yükseköğretim kurumunun öğretim üyelerinden olmak üzere iki yedek üye seçer."
+    },
+    {
+     "kime": "jüri",
+     "kosul": "Tez çalışması eş danışmanla yapılıyor ise",
+     "sonuc": "en az üçü Üniversite dışından olmak üzere yedi üyeden oluşur",
+     "istisna": "",
+     "alinti": "Tez çalışması eş danışmanla yapılıyor ise jüri, en az üçü Üniversite dışından olmak üzere yedi üyeden oluşur."
+    },
+    {
+     "kime": "jüriye katılamayacak olan üyeler",
+     "kosul": "haklı ve geçerli mazeretleri nedeniyle",
+     "sonuc": "katılamama gerekçelerini tezi teslim aldıkları tarihten itibaren en geç bir hafta içinde yazılı olarak enstitü müdürlüğüne bildirirler",
+     "istisna": "",
+     "alinti": "Haklı ve geçerli mazeretleri nedeniyle jüriye katılamayacak olan üyeler katılamama gerekçelerini tezi teslim aldıkları tarihten itibaren en geç bir hafta içinde yazılı olarak enstitü müdürlüğüne bildirirler."
+    },
+    {
+     "kime": "İlgili enstitü",
+     "kosul": "",
+     "sonuc": "tezi iki hafta süre ile incelemeye tabi tutar ve bunu Rektörlüğe, fakültelere ve diğer enstitülere ilan edilmek üzere duyurur",
+     "istisna": "",
+     "alinti": "İlgili enstitü, tezi iki hafta süre ile incelemeye tabi tutar ve bunu Rektörlüğe, fakültelere ve diğer enstitülere ilan edilmek üzere duyurur."
+    },
+    {
+     "kime": "enstitü müdürlüğü",
+     "kosul": "bu süre içinde gelen tezle ilgili yazılı görüşler",
+     "sonuc": "jüri üyelerine yazılı olarak bildirilir",
+     "istisna": "",
+     "alinti": "Bu süre içinde gelen tezle ilgili yazılı görüşler enstitü müdürlüğünce jüri üyelerine yazılı olarak bildirilir."
+    },
+    {
+     "kime": "jüri üyeleri",
+     "kosul": "adayın sunduğu sanatta yeterlik tezini, bilimsel ve biçimsel yönden inceleyerek tez hakkında hazırladıkları kişisel raporları",
+     "sonuc": "tezin kendilerine teslim edildiği tarihten itibaren en geç yirmi bir gün içinde enstitü müdürlüğüne verirler",
+     "istisna": "",
+     "alinti": "Jüri üyeleri adayın sunduğu sanatta yeterlik tezini, bilimsel ve biçimsel yönden inceleyerek tez hakkında hazırladıkları kişisel raporları, tezin kendilerine teslim edildiği tarihten itibaren en geç yirmi bir gün içinde enstitü müdürlüğüne verirler."
+    },
+    {
+     "kime": "yedek jüri üyeleri",
+     "kosul": "bu süre sonunda raporunu teslim etmeyen jüri üyelerinin yerine",
+     "sonuc": "görevlendirilir",
+     "istisna": "",
+     "alinti": "Bu süre sonunda raporunu teslim etmeyen jüri üyelerinin yerine yedek jüri üyeleri görevlendirilir."
+    },
+    {
+     "kime": "öğretim üyesi",
+     "kosul": "raporunu süresi içerisinde sunmayan",
+     "sonuc": "gerekçelerini enstitü müdürlüğüne yazılı olarak bildirmesi gerekir",
+     "istisna": "",
+     "alinti": "Raporunu süresi içerisinde sunmayan öğretim üyesinin gerekçelerini enstitü müdürlüğüne yazılı olarak bildirmesi gerekir."
+    },
+    {
+     "kime": "jüri üyeleri",
+     "kosul": "söz konusu tezin kendilerine teslim edildiği tarihten itibaren en geç bir ay içinde toplanarak öğrenciyi tez sınavına alır",
+     "sonuc": "Sanatta yeterlik tez sınavının tarihi ve yeri danışmanın önerisi gözetilerek enstitü tarafından belirlenir, jüri üyelerine yazılı olarak bildirilir",
+     "istisna": "",
+     "alinti": "Jüri üyeleri, söz konusu tezin kendilerine teslim edildiği tarihten itibaren en geç bir ay içinde toplanarak öğrenciyi tez sınavına alır. Sanatta yeterlik tez sınavının tarihi ve yeri danışmanın önerisi gözetilerek enstitü tarafından belirlenir, jüri üyelerine yazılı olarak bildirilir."
+    },
+    {
+     "kime": "jüri",
+     "kosul": "Tez sınavından sonra, jüri dinleyicilere kapalı olarak toplanır",
+     "sonuc": "tez hakkında oy çokluğu veya oy birliğiyle kabul, ret veya düzeltme kararı verir ve bunu bir tutanakla belgeler",
+     "istisna": "",
+     "alinti": "Tez sınavından sonra, jüri dinleyicilere kapalı olarak toplanır, tez hakkında oy çokluğu veya oy birliğiyle kabul, ret veya düzeltme kararı verir ve bunu bir tutanakla belgeler."
+    },
+    {
+     "kime": "jüri",
+     "kosul": "",
+     "sonuc": "sanatta yeterlik tezini ve sınavı değerlendiren bir ortak rapor düzenler",
+     "istisna": "",
+     "alinti": "Ayrıca sanatta yeterlik tezini ve sınavı değerlendiren bir ortak rapor düzenler."
+    },
+    {
+     "kime": "jüri üyeleri",
+     "kosul": "Tezin oy çokluğuyla kabul edilmesi durumunda",
+     "sonuc": "ret oyu veren jüri üyelerinin görüşleri ile diğer jüri üyelerince bu görüşlere verilen cevaplar da bu raporda yer alır",
+     "istisna": "",
+     "alinti": "Tezin oy çokluğuyla kabul edilmesi durumunda ret oyu veren jüri üyelerinin görüşleri ile diğer jüri üyelerince bu görüşlere verilen cevaplar da bu raporda yer alır."
+    },
+    {
+     "kime": "program yürütme kurulu",
+     "kosul": "jüri tarafından ortak rapor ve tutanak iletilmesi",
+     "sonuc": "program koordinatörü ve anabilim dalı başkanlığının onayıyla tez sınavını izleyen üç gün içinde enstitüye bildirilir",
+     "istisna": "",
+     "alinti": "Jüri tarafından program yürütme kuruluna iletilen ortak rapor ve tutanak, program koordinatörü ve anabilim dalı başkanlığının onayıyla tez sınavını izleyen üç gün içinde enstitüye bildirilir."
+    },
+    {
+     "kime": "tezi reddedilen öğrenci",
+     "kosul": "tez reddedilmesi",
+     "sonuc": "Üniversite ile ilişkisi kesilir",
+     "istisna": "",
+     "alinti": "Tezi reddedilen öğrencinin Üniversite ile ilişiği kesilir."
+    },
+    {
+     "kime": "düzeltme kararı verilen öğrenci",
+     "kosul": "tez hakkında düzeltme kararı verilmesi",
+     "sonuc": "en geç altı ay içinde gereğini yaparak danışmanının onayıyla enstitüye teslim ettiği düzeltilmiş tezini aynı jüri önünde yeniden savunur",
+     "istisna": "",
+     "alinti": "Tezi hakkında düzeltme kararı verilen öğrenci en geç altı ay içinde gereğini yaparak danışmanının onayıyla enstitüye teslim ettiği düzeltilmiş tezini aynı jüri önünde yeniden savunur."
+    },
+    {
+     "kime": "yeniden savunma sonucunda tezi kabul edilmeyen öğrenci",
+     "kosul": "yeniden savunma sonunda tezin kabul edilmemesi",
+     "sonuc": "Üniversite ile ilişkisi kesilir",
+     "istisna": "",
+     "alinti": "Bu savunma sonunda da tezi kabul edilmeyen öğrencinin Üniversite ile ilişiği kesilir."
+    },
+    {
+     "kime": "lisans derecesi ile sanatta yeterliğe kabul edilmiş olanlardan tezde başarılı olamayanlar",
+     "kosul": "talepleri halinde tezsiz yüksek lisans programının ders kredi yükü, proje yazımı ve benzeri gereklerini yerine getirmek",
+     "sonuc": "tezsiz yüksek lisans diploması verilir",
+     "istisna": "",
+     "alinti": "Lisans derecesi ile sanatta yeterliğe kabul edilmiş olanlardan tezde başarılı olamayanlar için talepleri halinde tezsiz yüksek lisans programının ders kredi yükü, proje yazımı ve benzeri gereklerini yerine getirmiş olmak kaydıyla tezsiz yüksek lisans diploması verilir."
+    },
+    {
+     "kime": "sanatta yeterlik öğreniminde mezun olacak olanlar",
+     "kosul": "",
+     "sonuc": "mezuniyet şartları Senato tarafından belirlenir",
+     "istisna": "",
+     "alinti": "Sanatta yeterlik öğreniminde mezuniyet şartları Senato tarafından belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Tezimi nasıl teslim edebilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Tezimi savunmak zorunlu mu?",
+     "kural": 2
+    },
+    {
+     "soru": "Tezime düzeltme isterse ne olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Tezimi kim onaylıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Jüri kimler tarafından seçiliyor?",
+     "kural": 7
+    },
+    {
+     "soru": "Jüride kaç kişi var?",
+     "kural": 8
+    },
+    {
+     "soru": "Danışmanım oy kullanabilir mi?",
+     "kural": 9
+    },
+    {
+     "soru": "Jüride dışarıdan uzman olabilir mi?",
+     "kural": 10
+    },
+    {
+     "soru": "Eş danışmanım varsa jüri sayısı değişir mi?",
+     "kural": 12
+    },
+    {
+     "soru": "Jüriye gelemeyeceğim ne olur?",
+     "kural": 13
+    },
+    {
+     "soru": "Jüri tezimi reddederse ne olur?",
+     "kural": 24
+    },
+    {
+     "soru": "Düzeltme yapmamı söyledilerse ne kadar sürem var?",
+     "kural": 25
+    },
+    {
+     "soru": "İkinci sınavda da geçemeyeceğim olursa ne olur?",
+     "kural": 26
+    },
+    {
+     "soru": "Tez bitiremezsem tezsiz yüksek lisans diploması alabilir miyim?",
+     "kural": 27
+    },
+    {
+     "soru": "Sanatta yeterlikten mezun olmak için ne şartları arıyor?",
+     "kural": 28
+    }
+   ]
+  },
+  "23368_madde_30": {
+   "hash": "70ac637d2d80",
+   "etiket": "Madde 30",
+   "baslik": "Sanatta yeterlik diploması",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "Tez sınavında başarılı olan ve diğer koşulları sağlayan",
+     "sonuc": "Senato tarafından belirlenen tez yazım kılavuzuna göre yazılmış ve ciltlenmiş bir kopya sanatta yeterlik tezinin ve tezin iki elektronik kopyasının, tez danışmanının kabul yazısıyla birlikte, tez sınavına giriş tarihinden itibaren bir ay içerisinde enstitüye teslim edilir",
+     "istisna": "",
+     "alinti": "Tez sınavında başarılı olan ve diğer koşulları sağlayan öğrenci, Senato tarafından belirlenen tez yazım kılavuzuna göre yazılmış ve ciltlenmiş bir kopya sanatta yeterlik tezini ve tezin iki elektronik kopyasını tez danışmanının kabul yazısıyla birlikte tez sınavına giriş tarihinden itibaren bir ay içerisinde enstitüye teslim eder."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "mezuniyetine karar verilmesi için",
+     "sonuc": "sanatta yeterlik tezinin 1. fıkrada belirtilen şekilde teslim edilmesi gerekir",
+     "istisna": "",
+     "alinti": "Öğrencinin mezuniyetine karar verilmesi için, sanatta yeterlik tezinin bu fıkrada belirtilen şekilde teslim edilmesi gerekir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Enstitü yönetim kurulu tarafından jüri raporları doğrultusunda kabul edilmiş ve tezi biçim yönünden uygun bulunmuş ve Senato tarafından belirlenen mezuniyet şartını da sağlamış",
+     "sonuc": "sanat dalının özelliğine göre alanını belirleyen ve öğrencinin izlemiş olduğu enstitü anasanat dalındaki programın onaylanmış adı bulunan sanatta yeterlik diploması verilir",
+     "istisna": "",
+     "alinti": "Enstitü yönetim kurulu tarafından jüri raporları doğrultusunda kabul edilen ve tezi biçim yönünden uygun bulunan öğrenciye, Senato tarafından belirlenen mezuniyet şartını da sağladığı takdirde sanat dalının özelliğine göre alanını belirleyen ve öğrencinin izlemiş olduğu enstitü anasanat dalındaki programın onaylanmış adı bulunan sanatta yeterlik diploması verilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "Mezuniyet tarihi; tezin sınav jüri komisyonu tarafından imzalı nüshasının teslim edildiği tarihtir",
+     "istisna": "",
+     "alinti": "Mezuniyet tarihi; tezin sınav jüri komisyonu tarafından imzalı nüshasının teslim edildiği tarihtir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Tezimi sınavdan geçirdim, ne zaman teslim etmeliyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Tezimi kopyalarla birlikte nerede bırakmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Diplomamı nasıl alırım?",
+     "kural": 3
+    },
+    {
+     "soru": "Bitirme tarihim ne olur?",
+     "kural": 4
+    }
+   ]
+  },
+  "23368_madde_31": {
+   "hash": "c83f4b516c30",
+   "etiket": "Madde 31",
+   "baslik": "",
+   "kurallar": [],
+   "sorular": [
+    {
+     "soru": "Farklı bölümden mezun olsam yüksek lisansa girebilirim mi?",
+     "kural": null
+    },
+    {
+     "soru": "Başka üniversiteden mezun olanlar için hazırlık programı var mı?",
+     "kural": null
+    },
+    {
+     "soru": "Doktora için farklı üniversiteden mezun olursam hazırlık ders almalıyım mı?",
+     "kural": null
+    },
+    {
+     "soru": "Doktora programıyla ilgili olmayan alanda mezun isem hazırlık programı uygulanabilir mi?",
+     "kural": null
+    }
+   ]
+  },
+  "23368_madde_32": {
+   "hash": "9b8144dc1b27",
+   "etiket": "Madde 32",
+   "baslik": "Özel öğrenci kabulü",
+   "kurallar": [
+    {
+     "kime": "yüksek lisans, doktora ya da sanatta yeterlik programına kayıtlı öğrenci",
+     "kosul": "kayıtlı olduğu enstitü anabilim/anasanat dalı başkanlığının onayı ile",
+     "sonuc": "Üniversitedeki lisansüstü derslere özel öğrenci olarak kabul edilebilir",
+     "istisna": "",
+     "alinti": "Bir yüksek lisans, doktora ya da sanatta yeterlik programına kayıtlı olan öğrenci, kayıtlı olduğu enstitü anabilim/anasanat dalı başkanlığının onayı ile Üniversitedeki lisansüstü derslere özel öğrenci olarak kabul edilebilir."
+    },
+    {
+     "kime": "Senato",
+     "kosul": "",
+     "sonuc": "özel öğrenci kabulüne ilişkin hususları belirler",
+     "istisna": "",
+     "alinti": "Özel öğrenci kabulüne ilişkin hususlar Senato tarafından belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Başka bir bölümün dersine özel öğrenci olarak girebilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Özel öğrenci kabulü için kimden onay almalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Özel öğrenci olarak ders almak için hangi şartlar aranıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Özel öğrenci kabulünün kurallarını kim belirliyor?",
+     "kural": 2
+    }
+   ]
+  },
+  "23368_madde_33": {
+   "hash": "119d43f597a1",
+   "etiket": "Madde 33",
+   "baslik": "Lisansüstü programa başvuru koşulları, kontenjan, kabul ve kayıt",
+   "kurallar": [
+    {
+     "kime": "Senato",
+     "kosul": "Lisansüstü programa başvuru koşulları, kontenjanlar, ön kayıt, kabul ve kesin kayda ilişkin süreçler düzenlenirken",
+     "sonuc": "İlgili mevzuat hükümlerine uygun olarak düzenlenir",
+     "istisna": "",
+     "alinti": "Lisansüstü programa başvuru koşulları, kontenjanlar, ön kayıt, kabul ve kesin kayda ilişkin süreçler, ilgili mevzuat hükümlerine uygun olarak Senato tarafından düzenlenir."
+    },
+    {
+     "kime": "Senato",
+     "kosul": "Öğrenci kabul edilecek lisansüstü programlar, kontenjanlar, başvuru koşulları ve lisansüstü programlarına kabul için adaylarda aranacak nitelikler belirlenirken",
+     "sonuc": "Program türüne bağlı olarak belirlenir",
+     "istisna": "",
+     "alinti": "Öğrenci kabul edilecek lisansüstü programlar, kontenjanlar, başvuru koşulları ve lisansüstü programlarına kabul için adaylarda aranacak nitelikler program türüne bağlı olmak üzere, Senato tarafından belirlenir."
+    },
+    {
+     "kime": "Lisansüstü program kontenjanları",
+     "kosul": "Yükseköğretim Kurulu tarafından belirlenen lisansüstü programlarda görev alabilecek öğretim üyesi sayısı ve mevcut öğretim üyesi başına düşen öğrenci sayısı dikkate alınarak",
+     "sonuc": "Tezli yüksek lisans ve doktora programları için öğretim üyesi başına düşen tez danışmanlığı en fazla 14, tezsiz yüksek lisans programları için ise tezli yüksek lisans ve doktora programları hariç en fazla 16 öğrenci düşecek şekilde belirlenir",
+     "istisna": "",
+     "alinti": "(Ek:RG-2/11/2020-31292)(1) Lisansüstü program kontenjanları, Yükseköğretim Kurulu tarafından belirlenen lisansüstü programlarda görev alabilecek öğretim üyesi sayısı ve mevcut öğretim üyesi başına düşen öğrenci sayısı dikkate alınarak, tezli yüksek lisans ve doktora programları için öğretim üyesi başına düşen tez danışmanlığı en fazla 14, tezsiz yüksek lisans programları için ise tezli yüksek lisans ve doktora programları hariç en fazla 16 öğrenci düşecek şekilde belirlenir."
+    },
+    {
+     "kime": "Yükseköğretim Kurulu ile yapılan protokol dâhilinde ve Üniversite sanayi işbirliği çerçevesinde yürütülen lisansüstü programlar",
+     "kosul": "Kontenjan artırılması gerektiğinde",
+     "sonuc": "Bu kontenjan %50’ye kadar artırılabilir",
+     "istisna": "Yükseköğretim Kurulu ile yapılan protokol dâhilinde ve Üniversite sanayi işbirliği çerçevesinde yürütülen lisansüstü programlar",
+     "alinti": "Ancak, Yükseköğretim Kurulu ile yapılan protokol dâhilinde ve Üniversite sanayi işbirliği çerçevesinde yürütülen lisansüstü programlar için bu kontenjan %50’ye kadar artırılabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bir öğretim üyesi en fazla kaç teze danışmanlık yapabilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Tezsiz yüksek lisans programında bir öğretim üyesinden en fazla kaç öğrenci alınabilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Kontenjan ne kadar artırılabilir?",
+     "kural": 4
+    },
+    {
+     "soru": "Kontenjan artırımı hangi programlar için geçerli?",
+     "kural": 4
+    },
+    {
+     "soru": "Kontenjanları kim belirler?",
+     "kural": 2
+    },
+    {
+     "soru": "Başvuru koşulları kim tarafından düzenlenir?",
+     "kural": 1
+    }
+   ]
+  },
+  "23368_madde_34": {
+   "hash": "768ddbe8d756",
+   "etiket": "Madde 34",
+   "baslik": "Yatay geçiş yoluyla öğrenci kabulü",
+   "kurallar": [
+    {
+     "kime": "üniversitedeki veya başka bir yükseköğretim kurumundaki lisansüstü programda en az bir yarıyılı tamamlamış öğrenci",
+     "kosul": "Senato tarafından belirlenen esaslar çerçevesinde",
+     "sonuc": "yatay geçiş yoluyla Üniversitenin lisansüstü programlarına kabul edilebilir",
+     "istisna": "",
+     "alinti": "Üniversitedeki veya başka bir yükseköğretim kurumundaki lisansüstü programda en az bir yarıyılı tamamlamış öğrenci, Senato tarafından belirlenen esaslar çerçevesinde yatay geçiş yoluyla Üniversitenin lisansüstü programlarına kabul edilebilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Başka bir üniversitedeki yüksek lisans programında bir yarıyıl okudum, buraya geçebilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Yüksek lisans programını bir yarıyıl tamamlamışsam, bu üniversitedeki başka bir programa geçiş yapabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Senato'nun belirlediği kurallara uygun olarak, bir yarıyıl okuduktan sonra başka bir lisansüstü programa geçebilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Diğer bir yükseköğretim kurumundaki doktora programında bir yarıyıl tamamladım, buraya yatay geçiş yapabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Bir yarıyıl okuduktan sonra, bu üniversitedeki yüksek lisans programına geçiş yapmak için ne yapmalıyım?",
+     "kural": 1
+    }
+   ]
+  },
+  "23368_madde_35": {
+   "hash": "bdf98bfd3632",
+   "etiket": "Madde 35",
+   "baslik": "Yabancı uyruklu adayların kabulü",
+   "kurallar": [
+    {
+     "kime": "Senato",
+     "kosul": "program yürütme kurulu ve enstitü anabilim/anasanat dalı başkanlığının görüşü ve enstitü yönetim kurulu önerisi üzerine",
+     "sonuc": "yabancı uyruklu adayların lisansüstü eğitim programlarına kabul koşullarını belirler",
+     "istisna": "",
+     "alinti": "Senato tarafından belirlenir."
+    },
+    {
+     "kime": "Senato",
+     "kosul": "Yabancı uyruklu adayların lisansüstü eğitim programlarına kabul koşulları belirlenirken",
+     "sonuc": "program yürütme kurulu ve enstitü anabilim/anasanat dalı başkanlığının görüşü ve enstitü yönetim kurulunun önerisi alınır",
+     "istisna": "",
+     "alinti": "Yabancı uyruklu adayların lisansüstü eğitim programlarına kabul koşulları, program yürütme kurulu ve enstitü anabilim/anasanat dalı başkanlığının görüşü ve enstitü yönetim kurulunun önerisi üzerine Senato tarafından belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yabancı birisi yüksek lisansa girmek için ne yapmalı?",
+     "kural": null
+    },
+    {
+     "soru": "Dışarıdan gelen bir adayın doktora programına kabulü kim tarafından karar verilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Yabancı öğrenci alınırken bölüm başkanı ne iş yapar?",
+     "kural": null
+    },
+    {
+     "soru": "Enstitü yönetim kurulu yabancı adayların kabulüne nasıl katkıda bulunur?",
+     "kural": null
+    },
+    {
+     "soru": "Yabancı bir adayın yüksek lisansa girmesi için koşulları kim koyar?",
+     "kural": null
+    }
+   ]
+  },
+  "23368_madde_36": {
+   "hash": "f02551b2f955",
+   "etiket": "Madde 36",
+   "baslik": "Lisansüstü programlara kayıt, kayıt yenileme, süre ve katkı payı",
+   "kurallar": [
+    {
+     "kime": "hakkı elde eden adaylar",
+     "kosul": "akademik takvimde belirlenen süre içinde",
+     "sonuc": "Senato tarafından belirlenen esaslara göre kayıt yaptırırlar",
+     "istisna": "",
+     "alinti": "Üniversitede başvurdukları lisansüstü programlarda öğrenim yapma hakkı elde eden adaylar kayıtlarını, akademik takvimde belirlenen süre içinde Senato tarafından belirlenen esaslara göre yaptırırlar."
+    },
+    {
+     "kime": "kayıt için istenen belgeler",
+     "kosul": "aslı veya onaylı örnek olarak sunulur",
+     "sonuc": "kabul edilir",
+     "istisna": "",
+     "alinti": "Kayıt için istenen belgelerin aslı veya onaylı örneği kabul edilir."
+    },
+    {
+     "kime": "askerlik durumu ve adli sicil kaydı",
+     "kosul": "adayı beyanına dayanılarak",
+     "sonuc": "işlem yapılır",
+     "istisna": "",
+     "alinti": "Askerlik durumu ve adli sicil kaydına ilişkin olarak ise adayın beyanına dayanılarak işlem yapılır."
+    },
+    {
+     "kime": "lisansüstü öğrencileri",
+     "kosul": "her yarıyıl başında",
+     "sonuc": "Senato kararlarına göre kayıtlarını yenilerler",
+     "istisna": "",
+     "alinti": "Lisansüstü öğrencileri her yarıyıl başında, Senato kararlarına göre kayıtlarını yenilerler."
+    },
+    {
+     "kime": "bilimsel hazırlık derslerini tamamlayamayan öğrenci",
+     "kosul": "bilimsel hazırlık öğretiminin birinci yılının sonunda",
+     "sonuc": "Üniversite ile ilişkisi kesilir",
+     "istisna": "",
+     "alinti": "Bilimsel hazırlık öğretiminin birinci yılının sonunda, bilimsel hazırlık derslerini tamamlayamayan öğrencinin Üniversite ile ilişiği kesilir."
+    },
+    {
+     "kime": "Senato",
+     "kosul": "",
+     "sonuc": "lisansüstü eğitimde kayıt yenileme esaslarını belirler",
+     "istisna": "",
+     "alinti": "Lisansüstü eğitimde kayıt yenileme esasları Senato tarafından belirlenir."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "dönem başlarında akademik takvimde belirtilen tarihlerde",
+     "sonuc": "ilgili mevzuat hükümleri uyarınca belirlenen öğrenci katkı payı ve/veya öğrenim ücretleri ödenir",
+     "istisna": "",
+     "alinti": "İlgili mevzuat hükümleri uyarınca belirlenen öğrenci katkı payı ve/veya öğrenim ücretleri, dönem başlarında akademik takvimde belirtilen tarihlerde ödenir."
+    },
+    {
+     "kime": "süresi içinde katkı payı ve/veya öğrenim ücretini ödemeyenler",
+     "kosul": "mazareti enstitü yönetim kurulu tarafından kabul edilmezse",
+     "sonuc": "o dönem için kayıt yaptıramaz/yeniletemez ve öğrencilik haklarından yararlanamaz",
+     "istisna": "mazareti enstitü yönetim kurulu tarafından kabul edilenler",
+     "alinti": "Mazeretleri enstitü yönetim kurulunca kabul edilenler hariç, süresi içinde katkı payı ve/veya öğrenim ücretini ödemeyenler o dönem için kayıt yaptıramaz/yeniletemez ve öğrencilik haklarından yararlanamaz."
+    },
+    {
+     "kime": "öğrenci katkı payı ve/veya öğrenim ücretini yatırmış olan fakat daha sonra Üniversiteden ayrılan, çıkarılan, kaydı silinen veya mezun olan öğrenciler",
+     "kosul": "eğitim ve öğretim başladıktan sonra",
+     "sonuc": "o yarıyılda ödemiş oldukları öğrenci katkı payı ve/veya öğrenim ücreti iade edilmez",
+     "istisna": "",
+     "alinti": "Eğitim ve öğretim başladıktan sonra, öğrenci katkı payı ve/veya öğrenim ücretini yatırmış olan fakat daha sonra Üniversiteden ayrılan, çıkarılan, kaydı silinen veya mezun olanların o yarıyılda ödemiş oldukları öğrenci katkı payı ve/veya öğrenim ücreti iade edilmez."
+    },
+    {
+     "kime": "öğrenci değişim programlarına, ortak programlara ve benzer programlara katılan öğrenciler",
+     "kosul": "",
+     "sonuc": "katkı paylarının ve/veya öğrenim ücretlerinin nasıl ödeneceği Üniversiteler arasındaki protokolle belirlenir",
+     "istisna": "",
+     "alinti": "Öğrenci değişim programlarına, ortak programlara ve benzer programlara katılan öğrencilerin katkı paylarının ve/veya öğrenim ücretlerinin nasıl ödeneceği Üniversiteler arasındaki protokolle belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Kayıt yapmak için hangi belgeleri vermem gerekiyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Askerlik ve sicil kaydını nasıl gösteririm?",
+     "kural": 3
+    },
+    {
+     "soru": "Her yarıyıl başında kayıtımı nasıl yenilerim?",
+     "kural": 4
+    },
+    {
+     "soru": "Hazırlık sınıfını bitirmezsem ne olur?",
+     "kural": 5
+    },
+    {
+     "soru": "Kayıt ücretini ne zaman ödemem lazım?",
+     "kural": 7
+    },
+    {
+     "soru": "Ücreti zamanında ödememe hakkım kısıtlanır mı?",
+     "kural": 8
+    },
+    {
+     "soru": "Yarıyıl başladığında ücreti iade eder misiniz?",
+     "kural": 9
+    },
+    {
+     "soru": "Değişim programında ücreti nasıl öderim?",
+     "kural": 10
+    }
+   ]
+  },
+  "23368_madde_37": {
+   "hash": "49283b0b319c",
+   "etiket": "Madde 37",
+   "baslik": "Derslerin açılması ve ders sorumlulukları",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "danışman tarafından açılan ve tez çalışmasına yönelik olan uzmanlık alan dersleri",
+     "sonuc": "kredisiz olarak açılır",
+     "istisna": "",
+     "alinti": "Öğrencilerin danışmanları tarafından açılan ve tez çalışmasına yönelik olan uzmanlık alan dersleri kredisiz olarak açılır."
+    },
+    {
+     "kime": "Senato",
+     "kosul": "",
+     "sonuc": "uzmanlık alan derslerinin ders yükünü belirler",
+     "istisna": "",
+     "alinti": "Uzmanlık alan derslerinin ders yükü, Senato tarafından belirlenir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "tez çalışmasına kayıt yaptırdığı dönem başından itibaren her yarıyıl",
+     "sonuc": "tez çalışmasına ve danışmanınca açılan uzmanlık alan dersine kayıt yaptırmak zorundadır",
+     "istisna": "",
+     "alinti": "Öğrenci, tez çalışmasına kayıt yaptırdığı dönem başından itibaren her yarıyıl tez çalışmasına ve danışmanınca açılan uzmanlık alan dersine kayıt yaptırmak zorundadır."
+    },
+    {
+     "kime": "uzmanlık alan dersleri",
+     "kosul": "tez çalışması süresince",
+     "sonuc": "devam eder",
+     "istisna": "",
+     "alinti": "Uzmanlık alan dersleri tez çalışması süresince devam eder."
+    },
+    {
+     "kime": "ilk danışman",
+     "kosul": "tez çalışmasının iki danışman tarafından yönetildiği durumlarda",
+     "sonuc": "uzmanlık alan dersleri açılır",
+     "istisna": "",
+     "alinti": "Tez çalışmasının iki danışman tarafından yönetildiği durumlarda uzmanlık alan dersleri ilk danışman tarafından açılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Danışmanım benim için açtığımız dersin kredisi olur mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu dersin haftalık saati kim belirliyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Her yarıyıl mı tekrar kayıt olmam lazım?",
+     "kural": 3
+    },
+    {
+     "soru": "Tez bitene kadar bu ders devam eder mi?",
+     "kural": 4
+    },
+    {
+     "soru": "İki danışmanım varsa kim bu dersi açar?",
+     "kural": 5
+    }
+   ]
+  },
+  "23368_madde_38": {
+   "hash": "68cb66fbaa58",
+   "etiket": "Madde 38",
+   "baslik": "Ölçme ve değerlendirme",
+   "kurallar": [
+    {
+     "kime": "lisansüstü programlar",
+     "kosul": "",
+     "sonuc": "ölçme ve değerlendirilmesi, programlar için belirlenmiş olan hedeflerin gerçekleşme düzeylerini tespit ederek sisteme geri besleme yapmak ve kalitenin yükseltilmesine katkıda bulunmak amacıyla yapılır",
+     "istisna": "",
+     "alinti": "Lisansüstü programların ölçme ve değerlendirilmesinin amacı; programlar için belirlenmiş olan hedeflerin gerçekleşme düzeylerini tespit ederek sisteme geri besleme yapmak, kalitenin yükseltilmesine katkıda bulunmaktır."
+    },
+    {
+     "kime": "lisansüstü düzeyindeki dersler",
+     "kosul": "ilke olarak",
+     "sonuc": "öğretim üyeleri tarafından verilir",
+     "istisna": "",
+     "alinti": "Lisansüstü düzeyindeki dersler, ilke olarak öğretim üyeleri tarafından verilir."
+    },
+    {
+     "kime": "doktora ve sanatta yeterlik unvanına sahip öğretim görevlilerine, Üniversite dışındaki kurum ve kuruluşlarda görev yapan doktor ünvanlı uzmanlara ve sanatçı öğretim elemanlarına",
+     "kosul": "program akademik kurulunda ilgili dersi verecek öğretim üyesinin bulunmaması durumunda ve program yürütme kurulu ve enstitü anabilim/anasanat dalı başkanlığının gerekçeli önerisi ile enstitü yönetim kurulunun onayı varsa",
+     "sonuc": "lisansüstü düzeyde dersler verdirilebilir",
+     "istisna": "",
+     "alinti": "Program akademik kurulunda ilgili dersi verecek öğretim üyesinin bulunmaması durumunda, program yürütme kurulu ve enstitü anabilim/anasanat dalı başkanlığının gerekçeli önerisi ve enstitü yönetim kurulunun onayı ile doktora ve sanatta yeterlik unvanına sahip öğretim görevlilerine, Üniversite dışındaki kurum ve kuruluşlarda görev yapan doktor ünvanlı uzmanlara ve sanatçı öğretim elemanlarına da lisansüstü düzeyde dersler verdirilebilir."
+    },
+    {
+     "kime": "programların ölçme ve değerlendirmesi",
+     "kosul": "her program için Senato tarafından belirlenen koşullar çerçevesinde",
+     "sonuc": "yapılır",
+     "istisna": "",
+     "alinti": "Programların ölçme ve değerlendirmesi, her program için Senato tarafından belirlenen koşullar çerçevesinde yapılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Dersleri kimler anlatıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Öğretim elemanı yoksa kimler ders verebilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Dersi kimler verebilecek?",
+     "kural": 3
+    },
+    {
+     "soru": "Dersleri kimler anlatıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Dersleri kimler verebilecek?",
+     "kural": 3
+    },
+    {
+     "soru": "Dersleri kimler anlatıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Dersleri kimler verebilecek?",
+     "kural": 3
+    }
+   ]
+  },
+  "23368_madde_39": {
+   "hash": "e67012e9c20d",
+   "etiket": "Madde 39",
+   "baslik": "Kredi sistemi",
+   "kurallar": [
+    {
+     "kime": "lisansüstü dersler",
+     "kosul": "",
+     "sonuc": "ulusal kredi sistemi ve AKTS'ye göre düzenlenir",
+     "istisna": "",
+     "alinti": "Kredi sistemi, ulusal kredi sistemi ve AKTS’ye göre düzenlenir."
+    },
+    {
+     "kime": "bir lisansüstü ders",
+     "kosul": "bir yarıyıl devam ediyorsa",
+     "sonuc": "yarıyıl ulusal kredi değeri, haftalık teorik ders saatinin tamamı ile haftalık uygulama veya laboratuvar saatinin yarısının toplamıdır",
+     "istisna": "",
+     "alinti": "Bir lisansüstü dersin yarıyıl ulusal kredi değeri, bir yarıyıl devam eden bir dersin haftalık teorik ders saatinin tamamı ile haftalık uygulama veya laboratuvar saatinin yarısının toplamıdır."
+    },
+    {
+     "kime": "lisansüstü bir dersin AKTS kredisi",
+     "kosul": "",
+     "sonuc": "Yükseköğretim Yeterlilikler Çerçevesinde yedinci ve sekizinci düzeyler için belirlenen ve program bazında öngörülen bilgi, beceri ve yetkinliklerin kazandırılmasına dayalı haftalık öğrenci iş yükünü temsil eder",
+     "istisna": "",
+     "alinti": "Lisansüstü bir dersin AKTS kredisi, Yükseköğretim Yeterlilikler Çerçevesinde yedinci ve sekizinci düzeyler için belirlenen ve program bazında öngörülen bilgi, beceri ve yetkinliklerin kazandırılmasına dayalı haftalık öğrenci iş yükünü temsil eder."
+    },
+    {
+     "kime": "AKTS kullanımı",
+     "kosul": "",
+     "sonuc": "enstitü yönetim kurulu önerisiyle Senato tarafından belirlenir",
+     "istisna": "",
+     "alinti": "AKTS kullanımı ile ilgili temel esaslar enstitü yönetim kurulu önerisiyle Senato tarafından belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Dersin kredisi nasıl hesaplanır?",
+     "kural": 2
+    },
+    {
+     "soru": "AKTS kredisi neye dayanır?",
+     "kural": 3
+    },
+    {
+     "soru": "AKTS kurallarını kim belirler?",
+     "kural": 4
+    }
+   ]
+  },
+  "23368_madde_40": {
+   "hash": "ef8f8a84173d",
+   "etiket": "Madde 40",
+   "baslik": "İzin",
+   "kurallar": [
+    {
+     "kime": "Senato",
+     "kosul": "Lisansüstü eğitiminde verilebilecek izinler ile ilgili hususlar",
+     "sonuc": "Belirlenir",
+     "istisna": "",
+     "alinti": "Lisansüstü eğitiminde verilebilecek izinler ile ilgili hususlar Senato tarafından belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Lisansüstü derslerde izin almak isterken kimden izin almalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Yüksek lisans veya doktora sırasında izin hakkım var mı?",
+     "kural": 1
+    },
+    {
+     "soru": "İzin kurallarını kim belirliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Lisansüstü eğitimde izin almak için ne yapmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "İzin hakkım senato tarafından mı belirleniyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "23368_madde_41": {
+   "hash": "f9d982ee3833",
+   "etiket": "Madde 41",
+   "baslik": "Ders sınavları ve değerlendirme",
+   "kurallar": [
+    {
+     "kime": "Senato",
+     "kosul": "Lisansüstü programlarla ilgili devam, ders sınavları, ders notları, derslerden başarılı sayılma koşulları, ders tekrarı, öğrencilerin alması gereken ders türleri ve diğer hususlar",
+     "sonuc": "Belirlenir",
+     "istisna": "",
+     "alinti": "Lisansüstü programlarla ilgili devam, ders sınavları, ders notları, derslerden başarılı sayılma koşulları, ders tekrarı, öğrencilerin alması gereken ders türleri ve diğer hususlar Senato tarafından belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ders sınavları nasıl yapılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Ders notları nasıl belirlenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Bir dersi tekrar almak için ne yapmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Hangi dersleri almalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Dersden başarılı olmak için ne gerekiyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "23368_madde_42": {
+   "hash": "3fc785540685",
+   "etiket": "Madde 42",
+   "baslik": "Öğretim dili",
+   "kurallar": [
+    {
+     "kime": "lisansüstü öğretim",
+     "kosul": "",
+     "sonuc": "Türkçe, Türkçe-İngilizce veya İngilizce dillerinde yapılır",
+     "istisna": "",
+     "alinti": "Lisansüstü öğretimi Türkçe, Türkçe-İngilizce veya İngilizce dillerinde yapılır."
+    },
+    {
+     "kime": "Türkçe-İngilizce yürütülen programlardaki öğrenciler",
+     "kosul": "mezuniyet için gerekli toplam kredilerinin en az %30'unu İngilizce verilen derslerden almak zorundadırlar",
+     "sonuc": "İngilizce verilen derslerden en az %30'luk kredi alınır",
+     "istisna": "",
+     "alinti": "Türkçe-İngilizce yürütülen programlarda öğrenciler, mezuniyet için gerekli toplam kredilerinin en az %30'unu İngilizce verilen derslerden almak zorundadırlar."
+    },
+    {
+     "kime": "değişim programları çerçevesinde alınan dersler",
+     "kosul": "eşdeğerliği kabul edilen ancak farklı yabancı dilde alınan",
+     "sonuc": "İngilizce ders kapsamında değerlendirilir",
+     "istisna": "",
+     "alinti": "Değişim programları çerçevesinde, eşdeğerliği kabul edilen ancak farklı yabancı dilde alınan dersler İngilizce ders kapsamında değerlendirilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Lisansüstü dersler hangi dillerde veriliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "İngilizce-Türkçe programda mezun olmak için kaç yüzde İngilizce ders almalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "Değişim programında başka bir yabancı dilde aldığım ders İngilizce ders sayılabilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Tüm lisansüstü programlar mı İngilizce ile de öğretiliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "İngilizce ders yüzdesi her program için aynı mı?",
+     "kural": 2
+    }
+   ]
+  },
+  "23368_madde_43": {
+   "hash": "6458d4dd77a0",
+   "etiket": "Madde 43",
+   "baslik": "Lisansüstü programların yürütülmesi",
+   "kurallar": [
+    {
+     "kime": "program yürütme kurulları",
+     "kosul": "lisansüstü programları yürütmek",
+     "sonuc": "anabilim dalı başkanlıklarına bağlı olarak yürütülür",
+     "istisna": "",
+     "alinti": "Lisansüstü programları anabilim dalı başkanlıklarına bağlı olarak program yürütme kurullarınca yürütülür."
+    },
+    {
+     "kime": "Senato",
+     "kosul": "lisansüstü programların yürütülmesi ile ilgili esasların belirlenmesi",
+     "sonuc": "esasları belirler",
+     "istisna": "",
+     "alinti": "Bu konu ile ilgili esaslar Senato tarafından belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Lisansüstü programları kim yürütür?",
+     "kural": 1
+    },
+    {
+     "soru": "Program yürütme kurulu hangi başkanlığa bağlıdır?",
+     "kural": 1
+    },
+    {
+     "soru": "Lisansüstü programların esaslarını kim belirler?",
+     "kural": 2
+    }
+   ]
+  },
+  "23368_madde_44": {
+   "hash": "2ad11a10177c",
+   "etiket": "Madde 44",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği'ne tabi olan herkes",
+     "kosul": "Yönetmelikte hüküm bulunmayan haller",
+     "sonuc": "İlgili diğer mevzuat hükümleri uygulanır",
+     "istisna": "",
+     "alinti": "Bu Yönetmelikte hüküm bulunmayan hallerde ilgili diğer mevzuat hükümleri uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönetmelikte yoksa ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yoksa hangi kurallar geçerli olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Diğer mevzuat ne zaman uygulanır?",
+     "kural": 1
+    }
+   ]
+  },
+  "23368_madde_45": {
+   "hash": "d642cd099e84",
+   "etiket": "Madde 45",
+   "baslik": "Yürürlükten kaldırılan yönetmelik",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği",
+     "kosul": "16/1/2014 tarihli ve 28884 sayılı Resmî Gazete'de yayımlanmış olması",
+     "sonuc": "yürürlükten kaldırılmıştır",
+     "istisna": "",
+     "alinti": "16/1/2014 tarihli ve 28884 sayılı Resmî Gazete’de yayımlanan İstanbul Teknik Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği yürürlükten kaldırılmıştır."
+    }
+   ],
+   "sorular": []
+  },
+  "23368_madde_46": {
+   "hash": "eb62a6f63b34",
+   "etiket": "Madde 46",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliği",
+     "kosul": "yayımı tarihinde",
+     "sonuc": "yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer."
+    }
+   ],
+   "sorular": []
+  },
+  "23368_madde_47": {
+   "hash": "e7bc92fb8fd3",
+   "etiket": "Madde 47",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörü",
+     "kosul": "",
+     "sonuc": "Bu Yönetmelik hükümlerini yürütür.",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik hükümlerini İstanbul Teknik Üniversitesi Rektörü yürütür."
+    },
+    {
+     "kime": "",
+     "kosul": "2020-2021 eğitim-öğretim yılı başından geçerli olmak üzere",
+     "sonuc": "Bu değişiklik yayımı tarihinde yürürlüğe girer.",
+     "istisna": "",
+     "alinti": "Bu değişiklik 2020-2021 eğitim-öğretim yılı başından geçerli olmak üzere yayımı tarihinde yürürlüğe girer."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönetmeliği kim uygular?",
+     "kural": 1
+    },
+    {
+     "soru": "Değişiklik ne zaman geçerli olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Yeni kurallar hangi sene başından itibaren sayılır?",
+     "kural": 2
+    }
+   ]
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "grup": "İTÜ lisansüstü öğrencileri",
+  "anahtar": [
+   "İTÜ Lisansüstü Eğitim ve Öğretim Yönetmeliği",
+   "İTÜ lisansüstü yönetmelik",
+   "İTÜ yüksek lisans ve doktora yönetmelik",
+   "İTÜ lisansüstü sınav ve eğitim yönetmelik"
+  ]
+ }
+}

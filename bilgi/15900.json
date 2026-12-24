@@ -1,0 +1,822 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ TÜRK MUSİKİSİ DEVLET KONSERVATUARI LİSANS EĞİTİM VE ÖĞRETİM YÖNETMELİĞİ",
+ "maddeler": {
+  "15900_madde_1": {
+   "hash": "08c112078ff8",
+   "etiket": "Madde 1",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Türk Musikisi Devlet Konservatuarı",
+     "kosul": "",
+     "sonuc": "Lisans eğitim-öğretimine ilişkin esaslar düzenlenir",
+     "istisna": "",
+     "alinti": "Bu Yönetmeliğin amacı; İstanbul Teknik Üniversitesi Türk Musikisi Devlet Konservatuarında yürütülen lisans eğitim-öğretimine ilişkin esasları düzenlemektir."
+    }
+   ],
+   "sorular": []
+  },
+  "15900_madde_2": {
+   "hash": "2b4e7f9a3ce3",
+   "etiket": "Madde 2",
+   "baslik": "Kapsam",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Türk Musikisi Devlet Konservatuarı lisans bölümleri",
+     "kosul": "",
+     "sonuc": "Öğrenci kabulü, eğitim-öğretim, sınavlar, notlar, işaretler, değerlendirmeler, diploma ve benzeri faaliyetlerin düzenlenmesine ilişkin hükümler kapsanır",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik; İstanbul Teknik Üniversitesi Türk Musikisi Devlet Konservatuarına lisans bölümleri düzeyinde öğrenci kabulü, eğitim-öğretim, sınavlar, notlar, işaretler, değerlendirmeler, diploma ve benzeri faaliyetlerin düzenlenmesine ilişkin hükümleri kapsar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönetmelik hangi bölümleri kapsıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğrenci kabulü bu yönetmelikle mı düzenleniyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınavlar ve notlar bu kapsamda mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Diploma işlemleri de bu yönetmelikle mi yapılıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Eğitim-öğretim faaliyetleri bu kapsamda mı?",
+     "kural": 1
+    }
+   ]
+  },
+  "15900_madde_3": {
+   "hash": "719c69a13fce",
+   "etiket": "Madde 3",
+   "baslik": "Dayanak",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Türk Müzikisi Devlet Konservatuarı",
+     "kosul": "",
+     "sonuc": "4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 14 üncü maddesine dayanılarak hazırlanır",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 14 üncü maddesine dayanılarak hazırlanmıştır."
+    }
+   ],
+   "sorular": []
+  },
+  "15900_madde_4": {
+   "hash": "1897b9a9ee30",
+   "etiket": "Madde 4",
+   "baslik": "Tanımlar",
+   "kurallar": [
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "Konservatuar terimi geçtiğinde",
+     "sonuc": "İstanbul Teknik Üniversitesi Türk Musikisi Devlet Konservatuarını ifade eder",
+     "istisna": "",
+     "alinti": "a) Konservatuar: İstanbul Teknik Üniversitesi Türk Musikisi Devlet Konservatuarını,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "Konservatuar Kurulu terimi geçtiğinde",
+     "sonuc": "İstanbul Teknik Üniversitesi Türk Musikisi Devlet Konservatuarı Kurulunu ifade eder",
+     "istisna": "",
+     "alinti": "b) Konservatuar Kurulu: İstanbul Teknik Üniversitesi Türk Musikisi Devlet Konservatuarı Kurulunu,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "Konservatuar Yönetim Kurulu terimi geçtiğinde",
+     "sonuc": "İstanbul Teknik Üniversitesi Türk Musikisi Devlet Konservatuarı Yönetim Kurulunu ifade eder",
+     "istisna": "",
+     "alinti": "c) Konservatuar Yönetim Kurulu: İstanbul Teknik Üniversitesi Türk Musikisi Devlet Konservatuarı Yönetim Kurulunu,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "Müdür/Müdürlük terimi geçtiğinde",
+     "sonuc": "İstanbul Teknik Üniversitesi Türk Musikisi Devlet Konservatuarı Müdürünü/Müdürlüğünü ifade eder",
+     "istisna": "",
+     "alinti": "ç) Müdür/Müdürlük: İstanbul Teknik Üniversitesi Türk Musikisi Devlet Konservatuarı Müdürünü/Müdürlüğünü,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "Senato terimi geçtiğinde",
+     "sonuc": "İstanbul Teknik Üniversitesi Senatosunu ifade eder",
+     "istisna": "",
+     "alinti": "d) Senato: İstanbul Teknik Üniversitesi Senatosunu,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "Üniversite terimi geçtiğinde",
+     "sonuc": "İstanbul Teknik Üniversitesini ifade eder",
+     "istisna": "",
+     "alinti": "e) Üniversite: İstanbul Teknik Üniversitesini,"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Konservatuar kelimesi ne anlama geliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Konservatuar Kurulu nedir?",
+     "kural": 2
+    },
+    {
+     "soru": "Konservatuar Yönetim Kurulu kimlerdir?",
+     "kural": 3
+    },
+    {
+     "soru": "Müdür veya Müdürlük kimden bahsediyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Senato ne demek?",
+     "kural": 5
+    },
+    {
+     "soru": "Üniversite sözcüğü hangi okulu kastediyor?",
+     "kural": 6
+    }
+   ]
+  },
+  "15900_madde_5": {
+   "hash": "4dad8e263361",
+   "etiket": "Madde 5",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Konservatuar Kurulu",
+     "kosul": "Konservatuarın tüm bölümleri için Başvuru, Giriş Sınavı Kriterleri, Kabul ve Kesin Kayıtlara İlişkin Esasları belirlerken",
+     "sonuc": "Senatonun onayı ile belirlenerek ilan edilir",
+     "istisna": "",
+     "alinti": "Konservatuarın tüm bölümleri için Başvuru, Giriş Sınavı Kriterleri, Kabul ve Kesin Kayıtlara İlişkin Esaslar Konservatuar Kurulunun önerisi, Senatonun onayı ile belirlenerek ilan edilir."
+    },
+    {
+     "kime": "Konservatuar Kurulu",
+     "kosul": "Konservatuarın tüm bölümleri için Başvuru, Giriş Sınavı Kriterleri, Kabul ve Kesin Kayıtlara İlişkin Esaslar belirlenmek istendiğinde",
+     "sonuc": "Senatonun onayı ile esaslar belirlenir ve ilan edilir",
+     "istisna": "",
+     "alinti": "Konservatuarın tüm bölümleri için Başvuru, Giriş Sınavı Kriterleri, Kabul ve Kesin Kayıtlara İlişkin Esaslar Konservatuar Kurulunun önerisi, Senatonun onayı ile belirlenerek ilan edilir."
+    }
+   ],
+   "sorular": []
+  },
+  "15900_madde_6": {
+   "hash": "75c72fe8e8db",
+   "etiket": "Madde 6",
+   "baslik": "Öğretim şekli",
+   "kurallar": [
+    {
+     "kime": "konservatuar",
+     "kosul": "",
+     "sonuc": "lisans öğretiminin normal süresi sekiz yarıyıldır",
+     "istisna": "",
+     "alinti": "Konservatuarda lisans öğretiminin normal süresi sekiz yarıyıldır."
+    },
+    {
+     "kime": "öğretim",
+     "kosul": "",
+     "sonuc": "öğretim planında öngörülen dersler, uygulamalar, atölye çalışmaları, toplu çalışmalar, alan araştırmaları ve uygulamalar, seminerler, bitirme çalışması ve benzeri çalışmalardan oluşabilir",
+     "istisna": "",
+     "alinti": "Öğretim; öğretim planında öngörülen dersler, uygulamalar, atölye çalışmaları, toplu çalışmalar, alan araştırmaları ve uygulamalar, seminerler, bitirme çalışması ve benzeri çalışmalardan oluşabilir."
+    },
+    {
+     "kime": "Konservatuar Kurulu ve Senato",
+     "kosul": "aksi kararlaştırılmadıkça",
+     "sonuc": "öğretim planlarındaki derslerin ve her türlü akademik etkinliklerin süresi bir yarıyıldır",
+     "istisna": "",
+     "alinti": "Konservatuar Kurulu ve Senato tarafından aksi kararlaştırılmadıkça, öğretim planlarındaki derslerin ve her türlü akademik etkinliklerin süresi bir yarıyıldır."
+    },
+    {
+     "kime": "öğretim planındaki dersler",
+     "kosul": "",
+     "sonuc": "zorunlu ve seçmeli derslerden oluşur",
+     "istisna": "",
+     "alinti": "Öğretim planındaki dersler, zorunlu ve seçmeli derslerden oluşur."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "zorunlu dersler",
+     "sonuc": "almak zorunda olduğu derslerdir",
+     "istisna": "",
+     "alinti": "Zorunlu dersler, öğrencinin almak zorunda bulunduğu, seçmeli dersler ise öğrencinin belirli ders grupları içinden seçerek almak zorunda olduğu derslerdir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "seçmeli dersler",
+     "sonuc": "belirli ders grupları içinden seçerek almak zorunda olduğu derslerdir",
+     "istisna": "",
+     "alinti": "Zorunlu dersler, öğrencinin almak zorunda bulunduğu, seçmeli dersler ise öğrencinin belirli ders grupları içinden seçerek almak zorunda olduğu derslerdir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Lisans eğitimi kaç yarıyıl sürer?",
+     "kural": 1
+    },
+    {
+     "soru": "Dersler ne kadar sürer?",
+     "kural": 3
+    },
+    {
+     "soru": "Zorunlu dersler ne demek?",
+     "kural": 5
+    },
+    {
+     "soru": "Seçmeli dersler nasıl alınır?",
+     "kural": 6
+    },
+    {
+     "soru": "Öğretim planında neler yer alabilir?",
+     "kural": 2
+    }
+   ]
+  },
+  "15900_madde_7": {
+   "hash": "a86202ca906b",
+   "etiket": "Madde 7",
+   "baslik": "Ön koşul",
+   "kurallar": [
+    {
+     "kime": "Konservatuar Kurulu ve Senato",
+     "kosul": "Bir programa ait derslerin ön koşulları belirlenirken",
+     "sonuc": "Konservatuar Kurulunun önerisi ve Senatonun onayı ile belirlenir ve ilan edilir",
+     "istisna": "",
+     "alinti": "Bir programa ait derslerin ön koşulları, Konservatuar Kurulunun önerisi ve Senatonun onayı ile belirlenir ve ilan edilir."
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Bir dersin ön koşulu olarak belirlenen dersten/derslerden ön koşulun sağlanması için",
+     "sonuc": "Aranan ders notunun DD veya üzeri olması gerekir",
+     "istisna": "",
+     "alinti": "Bir dersin ön koşulu olarak belirlenen dersten/derslerden ön koşulun sağlanması için aranan ders notunun DD veya üzeri, sınavı jürili olarak yapılan derslerde ise CC veya üzeri olması gerekir."
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Sınavı jürili olarak yapılan derslerde ön koşulun sağlanması için",
+     "sonuc": "CC veya üzeri ders notu gerekir",
+     "istisna": "",
+     "alinti": "Bir dersin ön koşulu olarak belirlenen dersten/derslerden ön koşulun sağlanması için aranan ders notunun DD veya üzeri, sınavı jürili olarak yapılan derslerde ise CC veya üzeri olması gerekir."
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Ön koşul olarak belirlenen dersler kredisiz dersler ise",
+     "sonuc": "Ön koşulun sağlanabilmesi için bu derslerden başarılı olma (BL) şartı aranır",
+     "istisna": "",
+     "alinti": "Ön koşul olarak belirlenen dersler kredisiz dersler ise ön koşulun sağlanabilmesi için bu derslerden başarılı olma (BL) şartı aranır."
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Ön koşullar ilan edildiği tarihi izleyen yarıyılda",
+     "sonuc": "Ön koşullar uygulanır",
+     "istisna": "",
+     "alinti": "Ön koşullar ilan edildiği tarihi izleyen yarıyılda uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bir dersi almak için önce başka bir dersi geçmek zorunda mıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Ön şart dersi için en az kaç not almalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "Jürili sınav olan dersler için farklı bir not kuralı var mı?",
+     "kural": 3
+    },
+    {
+     "soru": "Kredi yoksa ön şartı nasıl sağlarım?",
+     "kural": 4
+    },
+    {
+     "soru": "Ön şartlar ne zaman başlıyor?",
+     "kural": 5
+    }
+   ]
+  },
+  "15900_madde_8": {
+   "hash": "a66fd1b2d474",
+   "etiket": "Madde 8",
+   "baslik": "Çalgı değiştirme",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "öğrenim görülen bölümün eğitim planında öngörülen ilk yarıyılın sonunda",
+     "sonuc": "bir defaya mahsus çalgı değiştirebilir",
+     "istisna": "",
+     "alinti": "Öğrenciler, en geç öğrenim görülen bölümün eğitim planında öngörülen ilk yarıyılın sonunda bir defaya mahsus olmak üzere çalgı değiştirebilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "eğitim süreci içinde hastalık, kaza ve benzer nedenler ile fiziksel olarak mevcut çalgısını çalamayacak şekilde bir engeli oluştuğunu sağlık raporu ile belgelemeleri halinde",
+     "sonuc": "çalgı değiştirme işlemi için tekrar başvurabilir",
+     "istisna": "",
+     "alinti": "Ancak; öğrenciler eğitim süreci içinde hastalık, kaza ve benzer nedenler ile fiziksel olarak mevcut çalgısını çalamayacak şekilde bir engeli oluştuğunu, sağlık raporu ile belgelemeleri halinde çalgı değiştirme işlemi için tekrar başvurabilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Çalgı değiştirme başvurusu yapan öğrenciler, Konservatuar Yönetim Kurulu tarafından oluşturulan bir komisyon tarafından yapılan değerlendirme sonrasında",
+     "sonuc": "komisyonun öngördüğü çalgıya ve yarıyıla Konservatuar Yönetim Kurulunun onayıyla, bu Yönetmelik hükümlerine göre intibak ettirilir",
+     "istisna": "",
+     "alinti": "Çalgı değiştirme başvurusu yapan öğrenciler, Konservatuar Yönetim Kurulu tarafından oluşturulan bir komisyon tarafından yapılan değerlendirme sonrasında, komisyonun öngördüğü çalgıya ve yarıyıla Konservatuar Yönetim Kurulunun onayıyla, bu Yönetmelik hükümlerine göre intibak ettirilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "En geç hangi sürede çalgı değiştirebilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Bir kez çalgı değiştirdim, tekrar değiştirebilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Hastalık veya kaza nedeniyle çalgı değiştirmek için ne yapmalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "Çalgı değişikliğimi kim onaylar?",
+     "kural": 3
+    },
+    {
+     "soru": "Hangi çalgıya ve hangi yarıyıla devam edeceğimi kim belirler?",
+     "kural": 3
+    }
+   ]
+  },
+  "15900_madde_9": {
+   "hash": "44939ded29e2",
+   "etiket": "Madde 9",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "bir dersteki başarısı bağıl değerlendirme yöntemi ile belirleniyor",
+     "sonuc": "yarıyıl içi çalışmalarındaki başarı ve yarıyıl sonu sınav notu birlikte değerlendirilir; sınıfın genel başarı düzeyi göz önünde bulundurularak not saptanır",
+     "istisna": "",
+     "alinti": "Lisans eğitim ve öğretiminde, öğrencinin bir dersteki başarısı, bağıl değerlendirme yöntemi ile belirlenir. Bu değerlendirme, öğrencinin yarıyıl içi çalışmalarında gösterdiği başarı ve yarıyıl sonu sınavında aldığı not birlikte değerlendirilerek ve sınıfın genel başarı düzeyi göz önünde bulundurularak saptanır."
+    },
+    {
+     "kime": "ilgili bölümler",
+     "kosul": "bağıl değerlendirme yapılıyor",
+     "sonuc": "en az ham not belirlenir",
+     "istisna": "",
+     "alinti": "İlgili bölümler tarafından belirlenen en az ham not üzerindeki bağıl değerlendirme..."
+    },
+    {
+     "kime": "notların dağılımı ve sınıf ortalaması göz önünde bulundurularak",
+     "kosul": "bağıl değerlendirme yapılıyor",
+     "sonuc": "dersi veren öğretim üyesi tarafından değerlendirme yapılır",
+     "istisna": "",
+     "alinti": "...dersi veren öğretim üyesi tarafından, notların dağılımı ve sınıf ortalaması göz önünde bulundurularak yapılır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bir dersten AA, BA+, BA, BB+, BB, CB+, CB, CC+ veya CC notlarından birini alıyor",
+     "sonuc": "o dersi başarmış sayılır",
+     "istisna": "",
+     "alinti": "a) Bir dersten (AA), (BA+), (BA), (BB+), (BB), (CB+), (CB), (CC+) ve (CC) notlarından birisini alan öğrenci o dersi başarmış sayılır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bir dersten DC+, DC, DD+ veya DD notlarından birini alıyor",
+     "sonuc": "o dersi şartlı başarmış kabul edilir",
+     "istisna": "",
+     "alinti": "b) Bir dersten (DC+), (DC), (DD+) ve (DD) notlarından birisini alan öğrenci, o dersi şartlı başarmış kabul edilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bir dersten FF notunu alıyor",
+     "sonuc": "o dersten başarısız sayılır",
+     "istisna": "",
+     "alinti": "c) Bir dersten (FF) notunu alan öğrenci o dersten başarısız sayılır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bir dersten VF notunu alıyor",
+     "sonuc": "yıl sonu sınavına giremez ve başarısız kabul edilir",
+     "istisna": "",
+     "alinti": "ç) Bir dersten (VF) notunu alan öğrenci yıl sonu sınavına giremez ve başarısız kabul edilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "kredisiz olarak alınan dersten başarılı oluyor",
+     "sonuc": "BL notu kullanılır",
+     "istisna": "",
+     "alinti": "a) BL: Kredisiz olarak alınan dersten başarılı."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "kredisiz olarak alınan dersten başarısız oluyor",
+     "sonuc": "BZ notu kullanılır",
+     "istisna": "",
+     "alinti": "b) BZ: Kredisiz olarak alınan dersten başarısız."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "kayıt yaptırdığı dersten çekiliyor",
+     "sonuc": "T notu verilir",
+     "istisna": "",
+     "alinti": "c) T: Kayıt yaptırdığı dersten çekilen öğrenciye verilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "proje, tasarım projesi ve benzeri çalışmalarda çalışmasını belirlenen sürede bitiremiyor",
+     "sonuc": "E notu verilir; çalışmanın ne zaman tamamlanacağı öğretim üyesi tarafından belirlenir",
+     "istisna": "belirlenen sürede çalışmasını tamamlayamayan öğrenciye FF notu verilir",
+     "alinti": "ç) E: Proje, tasarım projesi ve benzeri çalışmalarda, çalışmasını belirlenen sürede bitiremeyen öğrenciye verilir. Çalışmanın ne zaman tamamlanacağı öğretim üyesi tarafından belirlenir. Belirlenen sürede çalışmasını tamamlayamayan öğrenciye FF notu verilir."
+    },
+    {
+     "kime": "üniversite tarafından muaf tutulan dersler",
+     "kosul": "muaf tutuluyor",
+     "sonuc": "M notu kullanılır; bu dersler ağırlıklı genel not ortalamasına katılmaz",
+     "istisna": "",
+     "alinti": "d) M: Üniversite tarafından muaf tutulan dersler için kullanılan notu ifade eder. Bu dersler ağırlıklı genel not ortalamasına katılmaz."
+    },
+    {
+     "kime": "jürili yapılan sınavlarda",
+     "kosul": "bağıl değerlendirme yapılacak",
+     "sonuc": "bağıl değerlendirme yapılmaz",
+     "istisna": "",
+     "alinti": "Jürili yapılan sınavlarda bağıl değerlendirme yapılmaz."
+    },
+    {
+     "kime": "Konservatuar Kurulu",
+     "kosul": "jürili sınavlarda final notu belirleniyor",
+     "sonuc": "öğrencinin yıl içi çalışmaları ve jürinin ortak notu üzerinden oranlar her dönemin başında ilan edilerek belirlenir",
+     "istisna": "",
+     "alinti": "Final notu, öğrencinin yıl içi çalışmaları ve jürinin ortak notu üzerinden Konservatuar Kurulunun belirlediği oranlar dahilinde her dönemin başında ilan edilerek belirlenir."
+    },
+    {
+     "kime": "jürili sınavlarda",
+     "kosul": "CC notunun altındaki değerlendirmeler yapılıyor",
+     "sonuc": "başarısız olarak FF notu kabul edilir",
+     "istisna": "",
+     "alinti": "CC notunun altındaki değerlendirmeler başarısız olarak, FF notu kabul edilir."
+    },
+    {
+     "kime": "jürili sınavlar",
+     "kosul": "öğretim elemanlarına açıktır",
+     "sonuc": "öğrenciye yalnız jüri üyeleri soru sorabilir",
+     "istisna": "",
+     "alinti": "Jürili yapılan sınavlar öğretim elemanlarına açıktır, ancak öğrenciye yalnız jüri üyeleri soru sorabilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bir derste başarı durumu belirlenirken",
+     "sonuc": "başarı notu ile belirlenir",
+     "istisna": "",
+     "alinti": "Bir dersteki başarı durumu başarı notu ile belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Notlarım nasıl hesaplanıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınıf ortalaması notuma etkili mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Hangi harf notlarıyla dersi geçmiş olurum?",
+     "kural": 4
+    },
+    {
+     "soru": "Şartlı geçme notu hangileridir?",
+     "kural": 5
+    },
+    {
+     "soru": "FF notu almak ne anlama geliyor?",
+     "kural": 6
+    },
+    {
+     "soru": "VF notu alınırsa ne olur?",
+     "kural": 7
+    },
+    {
+     "soru": "E notu verildiğinde ne yapmalıyım?",
+     "kural": 11
+    },
+    {
+     "soru": "Jürili sınavda not nasıl belirlenir?",
+     "kural": 14
+    }
+   ]
+  },
+  "15900_madde_10": {
+   "hash": "636c0e8abd6f",
+   "etiket": "Madde 10",
+   "baslik": "Sınav şekli",
+   "kurallar": [
+    {
+     "kime": "Yarıyıl sonu sınavları",
+     "kosul": "",
+     "sonuc": "Genelde yazılı olarak yapılır.",
+     "istisna": "",
+     "alinti": "Yarıyıl sonu sınavları genelde yazılı olarak yapılır."
+    },
+    {
+     "kime": "Konservatuar Kurulu",
+     "kosul": "Bölümlerden istek üzerine",
+     "sonuc": "Sınavların sözlü veya sözlü-yazılı, uygulamalı, jürili yapılmasına karar verebilir.",
+     "istisna": "",
+     "alinti": "Ancak bölümlerden gelecek istek üzerine Konservatuar Kurulu sınavların sözlü veya sözlü-yazılı, uygulamalı, jürili yapılmasına karar verebilir."
+    },
+    {
+     "kime": "Jürili olmayan yarıyıl sonu sınavları",
+     "kosul": "",
+     "sonuc": "Bu yöndeki bir karar yarıyıl başında verilen başarı değerlendirme formunda ilan edilmesi gerekir.",
+     "istisna": "Jürili yapılan dersler hariç",
+     "alinti": "Yarıyıl sonu sınavları jürili yapılan dersler hariç, bu yöndeki bir kararın yarıyıl başında verilen başarı değerlendirme formunda ilan edilmesi gerekir."
+    },
+    {
+     "kime": "O dersi vermekle sorumlu öğretim elemanı",
+     "kosul": "",
+     "sonuc": "Yarıyıl sonu sınavlarını düzenler ve yönetir.",
+     "istisna": "Jürili yapılan dersler hariç",
+     "alinti": "Yarıyıl sonu sınavlarını, jürili yapılan dersler hariç, o dersi vermekle sorumlu öğretim elemanı düzenler ve yönetir."
+    },
+    {
+     "kime": "Sorumlu öğretim elemanı",
+     "kosul": "Sınav günü Konservatuarda bulunmaması halinde",
+     "sonuc": "Sınavı kimin yapacağı bölüm başkanı tarafından belirlenir.",
+     "istisna": "",
+     "alinti": "Sorumlu öğretim elemanının sınav günü Konservatuarda bulunmaması halinde, sınavı kimin yapacağı bölüm başkanı tarafından belirlenir."
+    },
+    {
+     "kime": "Konservatuarın bütün öğretim üyeleri, öğretim görevlileri ve öğretim yardımcıları",
+     "kosul": "Sınavların düzenli bir biçimde yürütülmesi için",
+     "sonuc": "Görevlendirilebilirler.",
+     "istisna": "",
+     "alinti": "Sınavların düzenli bir biçimde yürütülmesi için Konservatuarın bütün öğretim üyeleri, öğretim görevlileri ve öğretim yardımcıları görevlendirilebilir."
+    },
+    {
+     "kime": "Jürili yapılan sınavların jüri ve yedek jüri üyeleri",
+     "kosul": "",
+     "sonuc": "Konservatuar Yönetim Kurulunca oluşturularak ilan edilir.",
+     "istisna": "Konservatuardaki öğretim elemanlarından veya diğer üniversitelerdeki öğretim elemanlarından",
+     "alinti": "Jürili yapılan sınavların jüri ve yedek jüri üyeleri, Konservatuardaki öğretim elemanlarından veya diğer üniversitelerdeki öğretim elemanlarından, Konservatuar Yönetim Kurulunca oluşturularak ilan edilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Sınav yazılı mı yoksa sözlü mü olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınavın şeklini kim değiştirebilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Sınav türü öğrencilere ne zaman söylenir?",
+     "kural": 3
+    },
+    {
+     "soru": "Sınavı kim hazırlar ve uygular?",
+     "kural": 4
+    },
+    {
+     "soru": "Öğretmen sınav günü yoksa kim sınavı yapar?",
+     "kural": 5
+    },
+    {
+     "soru": "Kimler sınavın düzenli yapılması için görevlendirilir?",
+     "kural": 6
+    },
+    {
+     "soru": "Jürili sınavlarda jüri kimler tarafından seçilir?",
+     "kural": 7
+    }
+   ]
+  },
+  "15900_madde_11": {
+   "hash": "dff2468c6b5f",
+   "etiket": "Madde 11",
+   "baslik": "Sınav sonuçlarına itiraz",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "jürili olmayan bir derste başarı durumu sonucuna itiraz etmek istiyorsa",
+     "sonuc": "dersin başarı durumu listesinin ilan edilmesinden itibaren bir hafta içerisinde Müdürlüğe yazılı olarak itiraz edebilir",
+     "istisna": "jürili yapılan sınavlar",
+     "alinti": "Öğrenci, jürili yapılan sınavlar hariç, bir dersteki başarı durumu sonucuna, dersin başarı durumu listesinin ilan edilmesinden itibaren bir hafta içerisinde, Müdürlüğe yazılı olarak itiraz edebilir."
+    },
+    {
+     "kime": "Müdürlük",
+     "kosul": "öğrencinin yazılı itirazı geldiğinde",
+     "sonuc": "ilişki öğretim üyesine veya jüri üyelerine, öğrencinin başarı notuna katkısı bulunan bütün çalışmaları tekrar inceletir",
+     "istisna": "",
+     "alinti": "Müdürlük, ilgili öğretim üyesine veya jüri üyelerine, öğrencinin başarı notuna katkısı bulunan bütün çalışmaları tekrar inceletir."
+    },
+    {
+     "kime": "Konservatuar Yönetim Kurulu",
+     "kosul": "öğrencinin itirazı ve öğretim üyesinin/jüri üyelerinin yeniden değerlendirmesi",
+     "sonuc": "iki hafta içinde karara bağlanır",
+     "istisna": "",
+     "alinti": "Öğrencinin itirazı ve öğretim üyesinin/jüri üyelerinin yeniden değerlendirmesi iki hafta içinde Konservatuar Yönetim Kurulunda karara bağlanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Notuma itiraz edebilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Kaç gün içinde itiraz edebilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Kimlere itiraz edebilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Itirazım nasıl yazılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Itiraz sonucu ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Itirazımın sonucu ne zaman çıkar?",
+     "kural": 3
+    }
+   ]
+  },
+  "15900_madde_12": {
+   "hash": "fa927a4e371e",
+   "etiket": "Madde 12",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Konservatuar Yönetim Kurulu",
+     "kosul": "Öğrencilerin her yarıyıl Konservatuara ve bölümlere kayıt olmaları, yatay ve dikey geçişleri, öğretim ve sınavlara ait işlemleri, Konservatuar veya bölümle ilişiklerinin kesilmeleri",
+     "sonuc": "Konservatuar Yönetim Kurulu karar verir",
+     "istisna": "",
+     "alinti": "Öğrencilerin her yarıyıl Konservatuara ve bölümlere kayıt olmaları, yatay ve dikey geçişleri, öğretim ve sınavlara ait işlemleri, Konservatuar veya bölümle ilişiklerinin kesilmeleri hakkında Konservatuar Yönetim Kurulu karar verir."
+    },
+    {
+     "kime": "Öğrenciler",
+     "kosul": "Konservatuar Yönetim Kurulu kararlarına karşı itiraz etmek istedikleri durumda",
+     "sonuc": "Onbeş gün içinde Üniversite Yönetim Kuruluna itiraz edebilirler",
+     "istisna": "",
+     "alinti": "Öğrenciler, bu kararlara karşı onbeş gün içinde Üniversite Yönetim Kuruluna itiraz edebilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Kayıt işlemleri kim tarafından yapılıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Bölüm değiştirmek için kim karar verir?",
+     "kural": 1
+    },
+    {
+     "soru": "Karara itiraz etmek için ne kadar süre var?",
+     "kural": 2
+    },
+    {
+     "soru": "Itirazı nereye gönderirim?",
+     "kural": 2
+    },
+    {
+     "soru": "Sınav işlemleri kim tarafından yönetiliyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "15900_madde_13": {
+   "hash": "b01e91ce518f",
+   "etiket": "Madde 13",
+   "baslik": "Diploma",
+   "kurallar": [
+    {
+     "kime": "Konservatuar öğrenimlerini başarı ile tamamlayanlar",
+     "kosul": "",
+     "sonuc": "Bölüm adı açıklanarak, gerekiyorsa öğrenim görülen program da belirtilmek suretiyle, Konservatuarın Müzik Teknolojileri, Kompozisyon, Müzikoloji, Ses Eğitimi, Müzik Teorisi, Türk Halk Oyunları, Çalgı bölümleri lisans diploması verilir",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik hükümlerine göre Konservatuar öğrenimlerini başarı ile tamamlayanlara, bölüm adı açıklanarak, gerekiyorsa öğrenim görülen program da belirtilmek suretiyle, Konservatuarın Müzik Teknolojileri, Kompozisyon, Müzikoloji, Ses Eğitimi, Müzik Teorisi, Türk Halk Oyunları, Çalgı bölümleri lisans diploması verilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Diplomamı nasıl alabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Diplomada bölümüm yazılı mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Diplomada programım da yer alabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Hangi bölümlerde lisans diploması veriliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Diplomamı kimler alıyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "15900_madde_14": {
+   "hash": "7ddc35886cd4",
+   "etiket": "Madde 14",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "Hüküm bulunmayan haller",
+     "sonuc": "İstanbul Teknik Üniversitesi Lisans Eğitim ve Öğretim Yönetmeliği ve ilgili diğer mevzuat hükümleri ile Konservatuar Yönetim Kurulu, Üniversite Yönetim Kurulu ve Senato kararları uygulanır.",
+     "istisna": "",
+     "alinti": "Bu Yönetmelikte hüküm bulunmayan hallerde, İstanbul Teknik Üniversitesi Lisans Eğitim ve Öğretim Yönetmeliği ve ilgili diğer mevzuat hükümleri ile Konservatuar Yönetim Kurulu, Üniversite Yönetim Kurulu ve Senato kararları uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönetmelikte yoksa ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Kural yoksa hangi kurallar geçerli olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Boşluk doldurmak için kimlerin kararları kullanılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Diğer mevzuat ne zaman işe yarar?",
+     "kural": 1
+    },
+    {
+     "soru": "Senato ne zaman karar verir?",
+     "kural": 1
+    }
+   ]
+  },
+  "15900_madde_15": {
+   "hash": "03852e6463e4",
+   "etiket": "Madde 15",
+   "baslik": "Yürürlükten kaldırılan yönetmelik",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Türk Musikisi Devlet Konservatuarı Lisans Eğitim ve Öğretim Yönetmeliği",
+     "kosul": "6/12/2009 tarihli ve 27424 sayılı Resmî Gazete’de yayımlanmış olması",
+     "sonuc": "yürürlükten kaldırılmıştır",
+     "istisna": "",
+     "alinti": "6/12/2009 tarihli ve 27424 sayılı Resmî Gazete’de yayımlanan İstanbul Teknik Üniversitesi Türk Musikisi Devlet Konservatuarı Lisans Eğitim ve Öğretim Yönetmeliği yürürlükten kaldırılmıştır."
+    }
+   ],
+   "sorular": []
+  },
+  "15900_madde_16": {
+   "hash": "eb62a6f63b34",
+   "etiket": "Madde 16",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "yayımı tarihinde",
+     "sonuc": "yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer."
+    }
+   ],
+   "sorular": []
+  },
+  "15900_madde_17": {
+   "hash": "b5cf632e63b3",
+   "etiket": "Madde 17",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörü",
+     "kosul": "",
+     "sonuc": "Bu Yönetmelik hükümlerini yürütür.",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik hükümlerini İstanbul Teknik Üniversitesi Rektörü yürütür."
+    }
+   ],
+   "sorular": []
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "grup": "İTÜ Türk Musikisi Devlet Konservatuarı Lisans Öğrencileri",
+  "anahtar": [
+   "Türk Musikisi Devlet Konservatuarı Lisans Eğitim ve Öğretim Yönetmeliği",
+   "ITÜ Türk Musikisi Konservatuarı Lisans Yönetmeliği",
+   "Konservatuar Lisans Eğitim Öğretim Yönetmeliği"
+  ]
+ }
+}

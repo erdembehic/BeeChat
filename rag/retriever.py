@@ -5,9 +5,11 @@ parçanın ait olduğu maddenin bütünü verilir."""
 from __future__ import annotations
 
 import json
+import os
 import re
 import threading
 from collections import Counter
+from dataclasses import replace
 
 from qdrant_client import QdrantClient
 from qdrant_client.models import FieldCondition, Filter, MatchValue
@@ -18,6 +20,8 @@ from .config import PROGRAM_DOCS, Config
 from .config import cfg as default_cfg
 from .embedder import embed_queries
 from .ids import point_id
+from .indexer import questions_name
+from .knowledge import knowledge
 from .lexical import BM25, stems
 from .models import Chunk, RetrievedChunk
 from .reranker_api import rerank
@@ -49,6 +53,7 @@ def _join(chunks: list[Chunk]) -> str:
 
 class Retriever:
     _staff_articles: set[str] = set()
+    _has_questions: bool | None = None
 
     def __init__(self, cfg: Config = default_cfg, client: QdrantClient | None = None):
         self.cfg = cfg
@@ -130,6 +135,28 @@ class Retriever:
                 out.append(rc)
         return out
 
+    def _linked(self, scored: list[tuple[RetrievedChunk, float]]) -> list[RetrievedChunk]:
+        """En iyi adayların, belgede açıkça atıf yaptığı ya da istisna/aşama/tanım bağıyla bağlı olduğu maddeler."""
+        arts = knowledge().articles
+        have = {rc.chunk.metadata.get("parent_id", rc.chunk.id) for rc, _ in scored}
+        ids: dict[str, None] = {}
+        for pid in list(dict.fromkeys(rc.chunk.metadata.get("parent_id", rc.chunk.id) for rc, _ in scored))[:4]:
+            ids.update({q: None for q in list(arts.get(pid, {}))[:4] if q not in have})
+        return list(self._fetch(list(ids)[:8], "ref_expansion").values())
+
+    # ── Öğrenci soruları ──────────────────────────────────────────────── #
+
+    def _similar_questions(self, vec: list[float]) -> dict[str, list[str]]:
+        """{parça: [ona ait, sorulana en çok benzeyen öğrenci soruları]}, benzerlik sırasıyla."""
+        name = questions_name(self.cfg)
+        if self._has_questions is None:
+            self._has_questions = name in {c.name for c in self.client.get_collections().collections}
+        out: dict[str, list[str]] = {}
+        if self._has_questions:
+            for p in self.client.query_points(name, query=vec, limit=self.cfg.pool // 2, with_payload=True).points:
+                out.setdefault(p.payload["chunk_id"], []).append(p.payload["soru"])
+        return out
+
     # ── Kelime araması ve birleştirme ─────────────────────────────────── #
 
     def _lexical(self) -> tuple[BM25, list[str]]:
@@ -172,6 +199,12 @@ class Retriever:
             for rank, i in enumerate(top):
                 points[ids[i]] = points.get(ids[i], 0.0) + 1 / (_RRF_K + rank)
             found.update(self._fetch([ids[i] for i in top if ids[i] not in found]))
+        asked = self._similar_questions(vec) if qfilter is None and self.cfg.question_weight else {}
+        found.update(self._fetch([cid for cid in asked if cid not in found]))
+        for rank, cid in enumerate(asked):
+            points[cid] = points.get(cid, 0.0) + self.cfg.question_weight / (_RRF_K + rank)
+            if cid in found:
+                found[cid].chunk.metadata["sorular"] = asked[cid][:2]
         q = _low(text)
         ranked = [(found[cid], p - _RRF_PENALTY * (self._off_program(q, found[cid].chunk)
                                                    + self._other_law(q, found[cid].chunk)
@@ -184,6 +217,8 @@ class Retriever:
     @staticmethod
     def _off_program(q: str, chunk: Chunk) -> bool:
         """Sorunun anmadığı bir programa ait yönetmelik mi? (bkz. config.PROGRAM_DOCS)"""
+        if os.environ.get("X_PROG", "1") == "1":
+            return knowledge().off_program(q, str(chunk.metadata.get("mevzuatNo", "")))
         kws = PROGRAM_DOCS.get(str(chunk.metadata.get("mevzuatNo", "")))
         return bool(kws) and not any(k in q for k in kws)
 
@@ -218,6 +253,12 @@ class Retriever:
 
     # ── Rerank ────────────────────────────────────────────────────────── #
 
+    @staticmethod
+    def _rerank_text(chunk: Chunk) -> str:
+        """Parça + ona ait benzer öğrenci soruları: reranker öğrenci diliyle resmî dili böylece eşleştirir."""
+        asked = " ".join(chunk.metadata.get("sorular", [])) if os.environ.get("X_ON") == "1" else ""
+        return (f"{asked}\n" if asked else "") + search_text(chunk.content, chunk.metadata)
+
     def rerank_chunks(self, query: str, candidates: list[RetrievedChunk], top_k: int | None = None,
                       prior: dict[str, float] | None = None) -> list[RetrievedChunk]:
         """En iyi `top_k` madde (madde başına en iyi parça) + en fazla `ref_slots` çapraz atıf maddesi.
@@ -225,7 +266,7 @@ class Retriever:
         if not candidates:
             return candidates
         top_n = top_k or self.cfg.rerank_top_k
-        ranked = rerank(query, [search_text(rc.chunk.content, rc.chunk.metadata) for rc in candidates],
+        ranked = rerank(query, [self._rerank_text(rc.chunk) for rc in candidates],
                         top_n=len(candidates))
         if ranked and all(score is None for _, score in ranked):  # rerank yok: ilk aşamanın sırası kalır
             order = [(rc, 0.0) for rc in candidates]
@@ -252,6 +293,12 @@ class Retriever:
                 refs.setdefault(pid, rc)
             elif len(main) < top_n:
                 main.setdefault(pid, rc)
+        # İlk maddelere bağlı olup sırada geride kalan aday da atıf maddesi sayılır
+        linked = {b for pid in list(main)[:3] for b in list(knowledge().articles.get(pid, {}))[:6]}
+        for rc, _ in order:
+            pid = rc.chunk.metadata.get("parent_id", rc.chunk.id)
+            if pid in linked and pid not in main and rc.source != "ref_expansion" and pid not in refs:
+                refs[pid] = replace(rc, source="ref_expansion")
         # Herkese uygulanan genel kanun en iyi sonuç olsa da öğrenciye özgü hükümlerin arkasında durur
         hits = sorted(main.values(), key=lambda rc: self._other_law(q, rc.chunk))
         return hits + [rc for pid, rc in refs.items() if pid not in main][:n_refs]
@@ -295,7 +342,7 @@ class Retriever:
                 top_k: int | None = None) -> list[RetrievedChunk]:
         candidates = [rc for rc, _ in scored]
         if self.cfg.expand_refs:
-            candidates = self.expand_refs(candidates, vec)
+            candidates = self.expand_refs(candidates + self._linked(scored), vec)
         prior = {rc.chunk.id: s for rc, s in scored}
         return self._whole_articles(self.rerank_chunks(query, candidates, top_k, prior))
 

@@ -13,3 +13,5 @@ qdrant_data/
 .venv/
 dist/
 prova_raporu.md
+.bag_onbellek.json
+bilgi/*.tmp

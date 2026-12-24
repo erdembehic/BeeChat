@@ -10,6 +10,7 @@ import re
 from . import jargon
 from .config import PROGRAM_DOCS
 from .context import label_items
+from .knowledge import knowledge
 from .lexical import BM25
 from .models import RetrievedChunk
 from .reranker_api import rerank
@@ -18,6 +19,7 @@ _ARTICLES = 3    # hükümleri incelenen madde sayısı
 _POOL = 40       # reranker'a giden en çok hüküm
 _TOP = 6         # reranker'ın seçtiği en çok hüküm
 _TOP_WORDS = 4   # soruyla ortak ayırt edici kelimeye göre seçilen en çok hüküm
+_LINKS = 6       # seçilen hükümlere bağlı en çok ek hüküm (istisna, sonraki aşama, tanım)
 _MARGIN = 4.0    # en iyi hükümden bu kadar düşük puanlılar gösterilmez
 _NOTE = re.compile(r"\((?:Değişik|Ek|Mülga|İptal|Yeniden)[^()]*(?:\([^()]*\)[^()]*)*\)\s*")
 _SENT = re.compile(r"(?<=[^\d\s.][.;])\s+(?=[A-ZÇĞİÖŞÜ(])")
@@ -46,13 +48,39 @@ def _other_program(q: str, rc: RetrievedChunk) -> bool:
     return bool(kws) and not any(k in q for k in kws)
 
 
+_KINDS = ("istisna", "sonraki", "-istisna", "-tanim", "tanim", "derece")
+
+
+def _follow_links(pool: list[tuple[int, str]], keep: set[int], chunks: list[RetrievedChunk]) -> set[int]:
+    """Seçilen hükümlere belgede bağlı olan hükümler: istisnası, sonraki aşaması, aynı fiilin diğer hâli …
+    Bağlar belgeden çıkarılmıştır (bilgi/); eklenen de yine maddenin kendi cümlesidir."""
+    k = knowledge()
+    if not k.links:
+        return set()
+    pid = {no: rc.chunk.metadata.get("parent_id", rc.chunk.id) for no, rc in enumerate(chunks, 1)}
+    where: dict[str, int] = {}
+    for i, (no, clause) in enumerate(pool):
+        for rid in k.rules_of(pid[no], clause):
+            where.setdefault(rid, i)
+    found: dict[int, tuple] = {}
+    for rid, i in where.items():
+        if i not in keep:
+            continue
+        for other, kind in k.links.get(rid, []):
+            j = where.get(other)
+            if j is not None and j not in keep and kind in _KINDS:
+                rank = (_KINDS.index(kind), pool[j][0] != pool[i][0], abs(i - j))
+                found[j] = min(found.get(j, rank), rank)
+    return set(sorted(found, key=found.get)[:_LINKS])
+
+
 def relevant_clauses(question: str, chunks: list[RetrievedChunk], whole: bool = False) -> list[tuple[int, str]]:
     """[(kaynak no, hüküm)]: soruyla en ilgili hükümler, belgedeki sırayla. whole: en ilgili maddede seçilen
     bendin tamamı verilir (aşamalı süreçlerde sonraki aşama aynı bendin devam cümlesindedir)."""
     q = question.replace("İ", "i").replace("I", "ı").lower()
     use = [(no, rc) for no, rc in enumerate(chunks, 1)
-           if no == 1 or not (_other_program(q, rc) or rc.chunk.metadata.get("gecici"))][:_ARTICLES]
-    parts = [(no, c, line) for no, rc in use for c, line in clauses(rc.chunk.content).items()]
+           if no == 1 or not (_other_program(q, rc) or rc.chunk.metadata.get("gecici"))]
+    parts = [(no, c, line) for no, rc in use[:_ARTICLES] for c, line in clauses(rc.chunk.content).items()]
     pool = [(no, c) for no, c, _ in parts]
     if not pool:
         return []
@@ -70,6 +98,10 @@ def relevant_clauses(question: str, chunks: list[RetrievedChunk], whole: bool = 
             keep.add(i + 1)
         if i and pool[i - 1][0] == pool[i][0] and _LINKED.match(pool[i][1]):
             keep.add(i - 1)
+    # Geri kalan maddeler soruyla değil, yalnızca seçilen hükümlere bağlıysa alıntılanır
+    parts += [(no, c, line) for no, rc in use[_ARTICLES:] for c, line in clauses(rc.chunk.content).items()]
+    pool = [(no, c) for no, c, _ in parts]
+    keep |= _follow_links(pool, keep, chunks)
     if whole:
         best = pool[short[ranked[0][0]]][0]
         lines = {parts[i][2] for i in keep if pool[i][0] == best}

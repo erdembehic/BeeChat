@@ -1,0 +1,3110 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ SİBER GÜVENLİK MESLEK YÜKSEKOKULU ÖN LİSANS EĞİTİM VE ÖĞRETİM YÖNETMELİĞİ",
+ "maddeler": {
+  "40469_madde_1": {
+   "hash": "02bfc513ed68",
+   "etiket": "Madde 1",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Siber Güvenlik Meslek Yüksekokulu",
+     "kosul": "",
+     "sonuc": "Ön lisans düzeyinde yürütülen eğitim ve öğretim düzenlenir",
+     "istisna": "",
+     "alinti": "Bu Yönetmeliğin amacı; İstanbul Teknik Üniversitesine bağlı Siber Güvenlik Meslek Yüksekokulunda ön lisans düzeyinde yürütülen eğitim ve öğretimi düzenlemektir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönetmelik ne işe yarar?",
+     "kural": 1
+    },
+    {
+     "soru": "Hangi okulun dersleri bu kurallarla düzenleniyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu kurallar hangi seviyedeki eğitim için geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "Eğitim ve öğretim nasıl düzenleniyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "40469_madde_2": {
+   "hash": "f00beb86f3d7",
+   "etiket": "Madde 2",
+   "baslik": "Kapsam",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Siber Güvenlik Meslek Yüksekokulu",
+     "kosul": "",
+     "sonuc": "Yürütülen eğitim ve öğretime ilişkin hükümleri kapsar",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik; İstanbul Teknik Üniversitesine bağlı Siber Güvenlik Meslek Yüksekokulunda yürütülen eğitim ve öğretime ilişkin hükümleri kapsar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönetmelik hangi okulun dersleri için geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "Siber güvenlik meslek yüksekokulu dersleri bu kurula girer mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu kurallar hangi üniversiteye bağlı?",
+     "kural": 1
+    },
+    {
+     "soru": "Eğitim ve öğretimle ilgili kurallar bu yönetmelikte mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu yönetmelik ne konuyu kapsıyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "40469_madde_3": {
+   "hash": "8ff864609e87",
+   "etiket": "Madde 3",
+   "baslik": "Dayanak",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Siber Güvenlik Meslek Yüksekokulu Ön Lisans Eğitim ve Öğretim Yönetmeliği",
+     "kosul": "",
+     "sonuc": "4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 14 üncü, 44 üncü ve 46 ncı maddelerine dayanarak hazırlanmıştır",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik; 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 14 üncü, 44 üncü ve 46 ncı maddelerine dayanılarak hazırlanmıştır."
+    }
+   ],
+   "sorular": []
+  },
+  "40469_madde_4": {
+   "hash": "a44cd9395237",
+   "etiket": "Madde 4",
+   "baslik": "Tanımlar",
+   "kurallar": [
+    {
+     "kime": "Öğrenci",
+     "kosul": "Ağırlıklı genel not ortalaması hesaplanacak",
+     "sonuc": "Alınmış tüm derslerin kredilerinin başarı notları ile çarpımının toplam değeri, ortalamaya katılan başarı notu T, E, BL, BZ veya M olan dersler hariç kredi toplamına bölünür",
+     "istisna": "Ortalamaya katılan başarı notu T, E, BL, BZ veya M olan dersler",
+     "alinti": "Ağırlıklı genel not ortalaması: Öğrencinin almış olduğu tüm derslerin kredilerinin başarı notları ile çarpımının toplam değerinin ortalamaya katılan başarı notu T, E, BL, BZ veya M olan dersler hariç kredi toplamına bölümünü"
+    },
+    {
+     "kime": "Eğitim-öğretim yılı",
+     "kosul": "Başlama ve bitiş tarihleri ile kayıt ve sınav tarihleri gibi önemli tarihler belirlenmek istendiğinde",
+     "sonuc": "Akademik takvim oluşturulur",
+     "istisna": "",
+     "alinti": "Akademik takvim: Eğitim-öğretim yılının başlama ve bitiş tarihleri ile kayıt ve sınav tarihleri gibi önemli tarihleri içeren takvimi"
+    },
+    {
+     "kime": "Öğrenciler",
+     "kosul": "Eğitim-öğretim ve üniversite yaşamıyla ilgili sorunlarıyla ilgilenilmek istenildiğinde",
+     "sonuc": "Bölüm başkanının önerisi ve Siber Güvenlik Meslek Yüksekokulu Yönetim Kurulu kararı ile öğretim elemanı danışman olarak görevlendirilir",
+     "istisna": "",
+     "alinti": "Danışman: Öğrencilerin eğitim-öğretim ve üniversite yaşamıyla ilgili sorunlarıyla ilgilenmek üzere bölüm başkanının önerisi ve Siber Güvenlik Meslek Yüksekokulu Yönetim Kurulu kararı ile görevlendirilen öğretim elemanını"
+    },
+    {
+     "kime": "Öğrenciler",
+     "kosul": "Herhangi bir yarıyıl sonunda ağırlıklı genel not ortalaması 20 nci maddede belirtilen ortalamanın altında olursa",
+     "sonuc": "Gözetim listesine dahil edilirler",
+     "istisna": "",
+     "alinti": "Gözetim listesi: Herhangi bir yarıyıl sonunda ağırlıklı genel not ortalaması 20 nci maddede belirtilen ortalamanın altında olan öğrencilerin oluşturduğu listeyi"
+    },
+    {
+     "kime": "Siber Güvenlik Meslek Yüksekokulu",
+     "kosul": "İlgili kurul ifadesi kullanıldığında",
+     "sonuc": "Siber Güvenlik Meslek Yüksekokulu Kurulu anılır",
+     "istisna": "",
+     "alinti": "İlgili kurul: Siber Güvenlik Meslek Yüksekokulu Kurulunu"
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "Meslek Yüksekokulu ifadesi kullanıldığında",
+     "sonuc": "İstanbul Teknik Üniversitesi'ne bağlı Siber Güvenlik Meslek Yüksekokulu anılır",
+     "istisna": "",
+     "alinti": "e) Meslek Yüksekokulu: İstanbul Teknik Üniversitesine bağlı Siber Güvenlik Meslek Yüksekokulunu,"
+    },
+    {
+     "kime": "Siber Güvenlik Meslek Yüksekokulu",
+     "kosul": "Meslek Yüksekokulu Yönetim Kurulu ifadesi kullanıldığında",
+     "sonuc": "Siber Güvenlik Meslek Yüksekokulu Yönetim Kurulu anılır",
+     "istisna": "",
+     "alinti": "Meslek Yüksekokulu Yönetim Kurulu: Siber Güvenlik Meslek Yüksekokulu Yönetim Kurulunu"
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "Öğrenci İşleri Daire Başkanlığı ifadesi kullanıldığında",
+     "sonuc": "İstanbul Teknik Üniversitesi Öğrenci İşleri Daire Başkanlığı anılır",
+     "istisna": "",
+     "alinti": "Öğrenci İşleri Daire Başkanlığı: İstanbul Teknik Üniversitesi Öğrenci İşleri Daire Başkanlığını"
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Bir veya birkaç dersin daha önce başarılması koşulu aranılan bir dersi kaydı yapmak istediğinde",
+     "sonuc": "Ön koşullu ders olarak tanımlanan dersi kaydettirir",
+     "istisna": "",
+     "alinti": "Ön koşullu ders: Kayıt olunabilmesi için daha önce bir veya birkaç dersin başarılması koşulu aranılan dersi"
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "Rektör ifadesi kullanıldığında",
+     "sonuc": "İstanbul Teknik Üniversitesi Rektörü anılır",
+     "istisna": "",
+     "alinti": "Rektör: İstanbul Teknik Üniversitesi Rektörünü"
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "Senato ifadesi kullanıldığında",
+     "sonuc": "İstanbul Teknik Üniversitesi Senatosu anılır",
+     "istisna": "",
+     "alinti": "Senato: İstanbul Teknik Üniversitesi Senatosunu"
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "Üniversite ifadesi kullanıldığında",
+     "sonuc": "İstanbul Teknik Üniversitesi anılır",
+     "istisna": "",
+     "alinti": "Üniversite: İstanbul Teknik Üniversitesini"
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "Üniversite Yönetim Kurulu ifadesi kullanıldığında",
+     "sonuc": "İstanbul Teknik Üniversitesi Yönetim Kurulu anılır",
+     "istisna": "",
+     "alinti": "Üniversite Yönetim Kurulu: İstanbul Teknik Üniversitesi Yönetim Kurulunu"
+    },
+    {
+     "kime": "Akademik yıl",
+     "kosul": "Güz veya bahar dönemi ifadesi kullanıldığında",
+     "sonuc": "Yarıyıl olarak tanımlanır",
+     "istisna": "",
+     "alinti": "Yarıyıl: Bir akademik yıldaki güz veya bahar dönemini"
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Yükseköğretim kurumunun ön lisans programına kayıtlı olan öğrenci, Yükseköğretim Kurulu ve Senato tarafından belirlenen esaslar çerçevesinde aynı düzeydeki diğer diploma programlarında öğrenime devam etmek istediğinde",
+     "sonuc": "Yatay geçiş hakkı kazanır",
+     "istisna": "",
+     "alinti": "Yatay geçiş: Bir yükseköğretim kurumunun ön lisans programına kayıtlı olan öğrencinin Yükseköğretim Kurulu ve Senato tarafından belirlenen esaslar çerçevesinde, aynı düzeydeki diğer diploma programlarında öğrenime devam etme hakkı kazanmasını"
+    },
+    {
+     "kime": "Öğrenciler",
+     "kosul": "Güz ve bahar yarıyılları dışında kalan yaz tatil ayları içerisinde eğitim-öğretim verimliliğini arttırmak ve daha kısa sürede mezun olmak istenildiğinde",
+     "sonuc": "Üniversitenin eğitim ve öğretim olanaklarının yaz aylarında da değerlendirilerek yaz öğretimi programı uygulanır",
+     "istisna": "",
+     "alinti": "Yaz öğretimi: Güz ve bahar yarıyılları dışında kalan yaz tatil ayları içerisinde uygulanan ve Üniversitenin eğitim ve öğretim olanaklarının yaz aylarında da değerlendirilerek eğitim ve öğretim verimliliğini arttırmayı amaçlayan öğrencilerin daha kısa sürede mezun olabilmelerine olanak sağlayan bir eğitim-öğretim programını"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Not ortalamam nasıl hesaplanıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Akademik takvimde ne var?",
+     "kural": 2
+    },
+    {
+     "soru": "Danışmanım kim olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Gözetim listesine nasıl girerim?",
+     "kural": 4
+    },
+    {
+     "soru": "Ön koşullu ders nedir?",
+     "kural": 9
+    },
+    {
+     "soru": "Yatay geçiş nasıl olur?",
+     "kural": 15
+    },
+    {
+     "soru": "Yaz dersine nasıl kaydolurum?",
+     "kural": 16
+    }
+   ]
+  },
+  "40469_madde_5": {
+   "hash": "dedc3b5342a5",
+   "etiket": "Madde 5",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "dönem başlarında akademik takvimde belirtilen tarihlerde ödenir",
+     "istisna": "",
+     "alinti": "2547 sayılı Kanunun 46 ncı maddesi ve diğer ilgili mevzuat hükümleri uyarınca belirlenen öğrenci katkı payı ve/veya öğrenim ücretleri, dönem başlarında akademik takvimde belirtilen tarihlerde ödenir."
+    },
+    {
+     "kime": "süresi içinde katkı payı ve/veya öğrenim ücretini ödemeyenler",
+     "kosul": "",
+     "sonuc": "o dönem için kayıt yaptıramaz/yeniletemez ve öğrencilik haklarından yararlanamaz",
+     "istisna": "mazaretleri ilgili yönetim kurulu tarafından kabul edilenler",
+     "alinti": "Mazeretleri ilgili yönetim kurulunca kabul edilenler hariç, süresi içinde katkı payı ve/veya öğrenim ücretini ödemeyenler o dönem için kayıt yaptıramaz/yeniletemez ve öğrencilik haklarından yararlanamaz."
+    },
+    {
+     "kime": "Eğitim ve öğretim başladıktan sonra Üniversiteden ayrılan, çıkarılan, kaydı silinen veya mezun olan öğrenciler",
+     "kosul": "",
+     "sonuc": "o yarıyılda ödemiş oldukları öğrenci katkı payı ve/veya öğrenim ücreti iade edilmez",
+     "istisna": "",
+     "alinti": "Eğitim ve öğretim başladıktan sonra, öğrenci katkı payı ve/veya öğrenim ücretini yatırmış olan Üniversiteden ayrılan, çıkarılan, kaydı silinen veya mezun olanların o yarıyılda ödemiş oldukları öğrenci katkı payı ve/veya öğrenim ücreti iade edilmez."
+    },
+    {
+     "kime": "Gençlik ve Spor Bakanlığından katkı kredisi çıkıp, katkı payı ödemesi yapılan öğrenciler",
+     "kosul": "",
+     "sonuc": "ödedikleri katkı payı ücretleri iade edilir",
+     "istisna": "",
+     "alinti": "Ancak öğrenci katkı payı taksitini yatırdıktan sonra, Gençlik ve Spor Bakanlığından katkı kredisi çıkıp, katkı payı ödemesi yapılan öğrencilerin ödedikleri katkı payı ücretleri iade edilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ödeme süresi geçtiyse ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Üniversiteden ayrılsam para iade edilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Katkı kredisi çıkarsa para iade olur mu?",
+     "kural": 4
+    },
+    {
+     "soru": "Ücretleri ne zaman ödemem gerekiyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Mazeretim varsa ödemeyi erteltebilir miyim?",
+     "kural": 2
+    }
+   ]
+  },
+  "40469_madde_6": {
+   "hash": "4f0c1eee206b",
+   "etiket": "Madde 6",
+   "baslik": "Kabul esasları ve kesin kayıtlar",
+   "kurallar": [
+    {
+     "kime": "ön lisans programına kayıt yapmak isteyen aday",
+     "kosul": "ortaöğretim kurumundan mezun olmuş olmak",
+     "sonuc": "kayıt yaptırabilir",
+     "istisna": "",
+     "alinti": "Üniversitenin ön lisans programlarına kayıt yaptırabilmek için, ortaöğretim kurumlarından mezun olmuş olmak"
+    },
+    {
+     "kime": "ön lisans programına kayıt yapmak isteyen aday",
+     "kosul": "ÖSYM tarafından yapılan sınavı kazanmış veya ÖSYM tarafından yerleştirilmiş olmak",
+     "sonuc": "kayıt yaptırabilir",
+     "istisna": "",
+     "alinti": "Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığı (ÖSYM) tarafından yapılan sınavı kazanmış veya ÖSYM tarafından yerleştirilmiş olmak"
+    },
+    {
+     "kime": "ön lisans programına kayıt yapmak isteyen aday",
+     "kosul": "başka bir yükseköğretim kurumunda, örgün öğretim yapan aynı düzeydeki programa kayıtlı olmamak",
+     "sonuc": "kayıt yaptırabilir",
+     "istisna": "",
+     "alinti": "ve başka bir yükseköğretim kurumunda, örgün öğretim yapan aynı düzeydeki programa kayıtlı olmamak gerekir."
+    },
+    {
+     "kime": "yükseköğretim kurumları arasında yatay geçiş yapanlar",
+     "kosul": "",
+     "sonuc": "saklı hükümlere tabi tutulur",
+     "istisna": "",
+     "alinti": "Yükseköğretim kurumları arasında yatay geçişlerle ilgili hükümler saklıdır."
+    },
+    {
+     "kime": "yabancı uyruklu öğrenci",
+     "kosul": "Yükseköğretim Kurulu tarafından belirlenen esaslarda yer alan koşulları taşımak",
+     "sonuc": "Meslek Yüksekokuluna kesin kayıt yaptırabilir",
+     "istisna": "",
+     "alinti": "Yabancı uyruklu öğrenciler ile ortaöğretiminin tamamını yurt dışında tamamlayan öğrencilerin, Meslek Yüksekokuluna 2547 sayılı Kanunun 45 inci maddesinin birinci fıkrasının (f) bendi uyarınca kesin kayıt yaptırabilmesi için Yükseköğretim Kurulu tarafından belirlenen esaslarda yer alan koşulları taşıması"
+    },
+    {
+     "kime": "ortaöğretiminin tamamını yurt dışında tamamlayan öğrenci",
+     "kosul": "Yükseköğretim Kurulu tarafından belirlenen esaslarda yer alan koşulları taşımak",
+     "sonuc": "Meslek Yüksekokuluna kesin kayıt yaptırabilir",
+     "istisna": "",
+     "alinti": "Yabancı uyruklu öğrenciler ile ortaöğretiminin tamamını yurt dışında tamamlayan öğrencilerin, Meslek Yüksekokuluna 2547 sayılı Kanunun 45 inci maddesinin birinci fıkrasının (f) bendi uyarınca kesin kayıt yaptırabilmesi için Yükseköğretim Kurulu tarafından belirlenen esaslarda yer alan koşulları taşıması"
+    },
+    {
+     "kime": "yabancı uyruklu öğrenci",
+     "kosul": "başka bir yükseköğretim kurumunun örgün ön lisans programında kayıtlı olmamak",
+     "sonuc": "Meslek Yüksekokuluna kesin kayıt yaptırabilir",
+     "istisna": "",
+     "alinti": "ve başka bir yükseköğretim kurumunun örgün ön lisans programında kayıtlı olmaması gerekir."
+    },
+    {
+     "kime": "ortaöğretiminin tamamını yurt dışında tamamlayan öğrenci",
+     "kosul": "başka bir yükseköğretim kurumunun örgün ön lisans programında kayıtlı olmamak",
+     "sonuc": "Meslek Yüksekokuluna kesin kayıt yaptırabilir",
+     "istisna": "",
+     "alinti": "ve başka bir yükseköğretim kurumunun örgün ön lisans programında kayıtlı olmaması gerekir."
+    },
+    {
+     "kime": "üniversiteye yerleşme hakkı kazanan aday",
+     "kosul": "kesin kayıt için istenen belgelerin asılları veya asıllarını ibraz etmek koşulu ile onaylı örneği sunmak",
+     "sonuc": "kesin kayıt için belgeler kabul edilir",
+     "istisna": "",
+     "alinti": "Üniversiteye yerleşme hakkı kazanan adaylardan kesin kayıt için istenen belgelerin asılları veya asıllarını ibraz etmek koşulu ile onaylı örneği kabul edilir."
+    },
+    {
+     "kime": "adayı",
+     "kosul": "askerlik durumu ve adli sicil kaydına ilişkin olarak",
+     "sonuc": "yazılı beyanına dayanılarak işlem yapılır",
+     "istisna": "",
+     "alinti": "Askerlik durumu ve adli sicil kaydına ilişkin olarak ise adayın yazılı beyanına dayanılarak işlem yapılır."
+    },
+    {
+     "kime": "sahte veya tahrif edilmiş belge kullanan kişi",
+     "kosul": "kesin kayıt için",
+     "sonuc": "kayıt, kayıt tarihi itibarıyla iptal edilir ve hakkında kanuni işlemler başlatılır",
+     "istisna": "",
+     "alinti": "Kesin kayıt için sahte veya tahrif edilmiş belge kullanan, yalan beyanda bulunan veya üniversiteye giriş sınavında sahtecilik yaptığı belirlenen kişinin kaydı, kayıt tarihi itibarıyla iptal edilir ve hakkında kanuni işlemler başlatılır."
+    },
+    {
+     "kime": "yalan beyanda bulunan kişi",
+     "kosul": "kesin kayıt için",
+     "sonuc": "kayıt, kayıt tarihi itibarıyla iptal edilir ve hakkında kanuni işlemler başlatılır",
+     "istisna": "",
+     "alinti": "Kesin kayıt için sahte veya tahrif edilmiş belge kullanan, yalan beyanda bulunan veya üniversiteye giriş sınavında sahtecilik yaptığı belirlenen kişinin kaydı, kayıt tarihi itibarıyla iptal edilir ve hakkında kanuni işlemler başlatılır."
+    },
+    {
+     "kime": "üniversiteye giriş sınavında sahtecilik yaptığı belirlenen kişi",
+     "kosul": "kesin kayıt için",
+     "sonuc": "kayıt, kayıt tarihi itibarıyla iptal edilir ve hakkında kanuni işlemler başlatılır",
+     "istisna": "",
+     "alinti": "Kesin kayıt için sahte veya tahrif edilmiş belge kullanan, yalan beyanda bulunan veya üniversiteye giriş sınavında sahtecilik yaptığı belirlenen kişinin kaydı, kayıt tarihi itibarıyla iptal edilir ve hakkında kanuni işlemler başlatılır."
+    },
+    {
+     "kime": "üniversiteden ayrılmış kişi",
+     "kosul": "sahte veya tahrif edilmiş belge kullanan, yalan beyanda bulunan veya üniversiteye giriş sınavında sahtecilik olduğu belirlenmiş",
+     "sonuc": "kendisine verilen diploma dahil tüm belgeler iptal edilir",
+     "istisna": "",
+     "alinti": "Bu kişi Üniversiteden ayrılmışsa kendisine verilen diploma dâhil tüm belgeler iptal edilir."
+    },
+    {
+     "kime": "sahte veya tahrif edilmiş belge kullanan, yalan beyanda bulunan veya üniversiteye giriş sınavında sahtecilik yaptığı belirlenen kişi",
+     "kosul": "öğrenci katkı payı ve/veya öğrenim ücreti yatırmış",
+     "sonuc": "geri ödenmez",
+     "istisna": "",
+     "alinti": "Bu kişilerin yatırmış olduğu öğrenci katkı payı ve/veya öğrenim ücretleri geri ödenmez."
+    },
+    {
+     "kime": "öğrenci adayı",
+     "kosul": "Senatonun belirlediği esaslarda tanımlanan istisnai durumlarda ve yukarıdaki hükümlere uymak",
+     "sonuc": "öğrenci işleri daire başkanlığına bir dilekçe vererek, belirledikleri vekilleri aracılığıyla kesin kayıt işlemlerini yaptırabilir",
+     "istisna": "",
+     "alinti": "Mazeretlerin kabulü ile ilgili olarak, Senatonun belirlediği esaslarda tanımlanan istisnai durumlarda, öğrenci adayları, yukarıdaki hükümlere uymak koşulu ile öğrenci işleri daire başkanlığına bir dilekçe vererek, belirledikleri vekilleri aracılığıyla kesin kayıt işlemlerini yaptırabilirler."
+    },
+    {
+     "kime": "kayıt olan öğrenci",
+     "kosul": "Üniversite tarafından düzenlenen ve tarihi ilan edilen İngilizce yeterlik sınavına alınırlar",
+     "sonuc": "İngilizce yeterlik sınavına girer",
+     "istisna": "",
+     "alinti": "Kayıt olan öğrenciler, Üniversite tarafından düzenlenen ve tarihi ilan edilen İngilizce yeterlik sınavına alınırlar."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Güz yarıyılı başlangıç tarihine kadar Senato tarafından eş değerliği kabul edilen ulusal ve uluslararası sınavlarda, Senato tarafından belirlenen düzeyde başarılı olduklarını belgeleyenler",
+     "sonuc": "ilişki yönetim kurulu kararı ile ön lisans öğrencisi olurlar ve ön lisans öğrenimlerine başlarlar",
+     "istisna": "",
+     "alinti": "Güz yarıyılı başlangıç tarihine kadar Senato tarafından eş değerliği kabul edilen ulusal ve uluslararası sınavlarda, Senato tarafından belirlenen düzeyde başarılı olduklarını belgeleyenler ile bu tarihe kadar Üniversite tarafından açılan İngilizce yeterlik sınavlarından birinde başarılı olanlar, ilgili yönetim kurulu kararı ile ön lisans öğrencisi olurlar ve ön lisans öğrenimlerine başlarlar."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bu tarihe kadar Üniversite tarafından açılan İngilizce yeterlik sınavlarından birinde başarılı olmak",
+     "sonuc": "ilişki yönetim kurulu kararı ile ön lisans öğrencisi olurlar ve ön lisans öğrenimlerine başlarlar",
+     "istisna": "",
+     "alinti": "Güz yarıyılı başlangıç tarihine kadar Senato tarafından eş değerliği kabul edilen ulusal ve uluslararası sınavlarda, Senato tarafından belirlenen düzeyde başarılı olduklarını belgeleyenler ile bu tarihe kadar Üniversite tarafından açılan İngilizce yeterlik sınavlarından birinde başarılı olanlar, ilgili yönetim kurulu kararı ile ön lisans öğrencisi olurlar ve ön lisans öğrenimlerine başlarlar."
+    },
+    {
+     "kime": "söz konusu sınavlarda başarısız olan veya bu sınavlara katılmayan öğrenci",
+     "kosul": "süresi içinde öğrenci işleri daire başkanlığı aracılığıyla yüksekokula kayıt yaptırmak",
+     "sonuc": "yüksekokul tarafından yürütülen İngilizce hazırlık öğretimine devam ederler",
+     "istisna": "",
+     "alinti": "Söz konusu sınavlarda başarısız olan veya bu sınavlara katılmayan öğrenciler ise süresi içinde öğrenci işleri daire başkanlığı aracılığıyla yüksekokula kayıt yaptırırlar ve yüksekokul tarafından yürütülen İngilizce hazırlık öğretimine devam ederler."
+    },
+    {
+     "kime": "bu öğretim yılının sonunda yaz öğretimi dahil, ilgili fakülte ve bölümlerinde lisans öğretimine başlamaya hak kazanamayan öğrenci",
+     "kosul": "bir sonraki öğretim yılının başında",
+     "sonuc": "tüm İngilizce yeterlik sınavlarına girebilirler",
+     "istisna": "",
+     "alinti": "Bu öğretim yılının sonunda yaz öğretimi dâhil, ilgili fakülte ve bölümlerinde lisans öğretimine başlamaya hak kazanamayan öğrenciler, bir sonraki öğretim yılının başında yapılan tüm İngilizce yeterlik sınavlarına girebilirler."
+    },
+    {
+     "kime": "en geç güz yarıyılı başlangıcında yapılan İngilizce yeterlik sınavında başarılı olan öğrenci",
+     "kosul": "",
+     "sonuc": "güz yarıyılında öğrenimlerine başlayabilirler",
+     "istisna": "",
+     "alinti": "En geç güz yarıyılı başlangıcında yapılan İngilizce yeterlik sınavında başarılı olanlar güz yarıyılında öğrenimlerine başlayabilirler."
+    },
+    {
+     "kime": "İngilizce hazırlık öğretimine devam etme hakkı olan öğrenci",
+     "kosul": "İngilizce yeterlik sınavlarında başarısız olmak",
+     "sonuc": "ikinci kez İngilizce hazırlık öğretimine devam etme hakkı yoktur",
+     "istisna": "",
+     "alinti": "Bu sınavlarda başarısız olan öğrencilerin ikinci kez İngilizce hazırlık öğretimine devam etme hakları yoktur."
+    },
+    {
+     "kime": "İngilizce yeterlik sınavlarında başarısız olan öğrenci",
+     "kosul": "aynı eğitim ve öğretim yılında",
+     "sonuc": "yüksekokulun İngilizce hazırlık öğretimi çerçevesinde yaptığı tüm yeterlik sınavlarına girerler",
+     "istisna": "",
+     "alinti": "Bu öğrenciler aynı eğitim ve öğretim yılında, yüksekokulun İngilizce hazırlık öğretimi çerçevesinde yaptığı tüm yeterlik sınavlarına girerler."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yaz öğretimi sonu sınavında başarısız olmak",
+     "sonuc": "Üniversite ile ilişkileri kesilir",
+     "istisna": "",
+     "alinti": "Bu sınavda da başarısız olan öğrencilerin Üniversite ile ilişikleri kesilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yaz öğretimi sonu sınavı",
+     "sonuc": "son haktur",
+     "istisna": "",
+     "alinti": "Yaz öğretimi sonu sınavı son haklarıdır."
+    },
+    {
+     "kime": "İngilizce hazırlık öğretiminin İngilizce yeterlik sınavında başarısız olan öğrenciler",
+     "kosul": "İsterlerse",
+     "sonuc": "İngilizce öğretimin zorunlu olmadığı üniversitelere yatay geçiş için başvuru yapabilirler",
+     "istisna": "",
+     "alinti": "Üniversitenin Yabancı Diller Yüksekokulunun İngilizce hazırlık öğretiminin İngilizce yeterlik sınavında başarısız olan öğrenciler isterlerse, 23/3/2016 tarihli ve 29662 sayılı Resmî Gazete’de yayımlanan Yükseköğretim Kurumlarında Yabancı Dil Öğretimi ve Yabancı Dille Öğretim Yapılmasında Uyulacak Esaslara İlişkin Yönetmeliğin 8 inci maddesinin on beşinci fıkrası uyarınca, İngilizce öğretimin zorunlu olmadığı üniversitelere yatay geçiş için başvuru yapabilirler."
+    },
+    {
+     "kime": "Yatay geçiş için başvuruda bulunmayan adaylar",
+     "kosul": "",
+     "sonuc": "Üniversite ile ilişkileri kesilir",
+     "istisna": "",
+     "alinti": "Yatay geçiş için başvuruda bulunmayan adayların Üniversite ile ilişikleri kesilir."
+    },
+    {
+     "kime": "Üniversite öğrencisi iken yeniden ÖSYM’nin yaptığı sınava girip Üniversitenin bir ön lisans veya lisans programına yerleştirilen öğrenciler",
+     "kosul": "",
+     "sonuc": "İngilizce yeterlik şartı aranmaz",
+     "istisna": "",
+     "alinti": "Üniversite öğrencisi iken yeniden ÖSYM’nin yaptığı sınava girip Üniversitenin bir ön lisans veya lisans programına yerleştirilen öğrencilerde, İngilizce yeterlik şartı aranmaz."
+    },
+    {
+     "kime": "Üniversiteye kesin kabul kayıt işlemlerini süresi içinde yaptırmayan öğrenci adayları",
+     "kosul": "",
+     "sonuc": "Üniversite öğrencisi olma hakkından vazgeçmiş sayılırlar ve herhangi bir hak iddia edemezler",
+     "istisna": "",
+     "alinti": "Üniversiteye kesin kabul kayıt işlemlerini süresi içinde yaptırmayan öğrenci adayları, Üniversite öğrencisi olma hakkından vazgeçmiş sayılırlar ve herhangi bir hak iddia edemezler."
+    },
+    {
+     "kime": "Senato",
+     "kosul": "",
+     "sonuc": "Üniversitenin Yabancı Diller Yüksekokulu tarafından yapılan İngilizce hazırlık öğretiminin uygulama esaslarını düzenler",
+     "istisna": "",
+     "alinti": "Üniversitenin Yabancı Diller Yüksekokulu tarafından yapılan İngilizce hazırlık öğretiminin uygulama esasları, Senato tarafından düzenlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "liseyi bitirdim ama ÖSYM'den yerleşme hakkım yok, kayıt olabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "başka bir üniversitede aynı sınıfta okuyorum, buraya da kayıt olabilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "yabancıyım, buraya kayıt olabilir miyim?",
+     "kural": 5
+    },
+    {
+     "soru": "belgelerimin aslı yok, onaylı kopyası yeterli mi?",
+     "kural": 9
+    },
+    {
+     "soru": "askerlik ve sicil kaydım için ne yapmalıyım?",
+     "kural": 10
+    },
+    {
+     "soru": "sahte belgeyle kayıt olursam ne olur?",
+     "kural": 11
+    },
+    {
+     "soru": "İngilizce sınavına girmeden direkt hazırlığa girebilir miyim?",
+     "kural": 20
+    },
+    {
+     "soru": "İngilizce sınavından başarısız olursam hazırlığı tekrar okuyabilir miyim?",
+     "kural": 23
+    },
+    {
+     "soru": "İngilizce sınavında kaldıysam başka bir üniversiteye geçebilir miyim?",
+     "kural": 27
+    },
+    {
+     "soru": "Geçiş yapmak için başvurmasam ne olur?",
+     "kural": 28
+    },
+    {
+     "soru": "Zaten üniversite öğrencisiyken yeni sınava girip başka bir bölüme yerleşirsem İngilizce şartı sorulur mu?",
+     "kural": 29
+    },
+    {
+     "soru": "Kayıt işlemlerini zamanında yapmazsam hakkımı kaybeder miyim?",
+     "kural": 30
+    },
+    {
+     "soru": "Hazırlık sınıfının kurallarını kim belirler?",
+     "kural": 31
+    }
+   ]
+  },
+  "40469_madde_7": {
+   "hash": "718268b73b77",
+   "etiket": "Madde 7",
+   "baslik": "Kayıt yenileme",
+   "kurallar": [
+    {
+     "kime": "üniversite öğrencileri",
+     "kosul": "her yarıyıl",
+     "sonuc": "Senato tarafından belirlenen tarihlerde kayıtlarını yenilemek zorundadırlar",
+     "istisna": "",
+     "alinti": "Üniversite öğrencileri her yarıyıl Senato tarafından belirlenen tarihlerde kayıtlarını yenilemek zorundadırlar."
+    },
+    {
+     "kime": "üniversite öğrencileri",
+     "kosul": "kayıt yenileme işlemi",
+     "sonuc": "derse kayıt ve öğrenci katkı payının ödenmesini içerir",
+     "istisna": "",
+     "alinti": "Kayıt yenileme işlemi, derse kayıt ve öğrenci katkı payının ödenmesini içerir."
+    },
+    {
+     "kime": "ilan edilen tarihlerde kayıtlarını yenilemeyen öğrenciler",
+     "kosul": "kayıt bitim tarihinden sonra bir hafta içerisinde",
+     "sonuc": "gecikmeli kayıt yaptırırlar",
+     "istisna": "",
+     "alinti": "İlan edilen tarihlerde kayıtlarını yenilemeyen öğrenciler, kayıt bitim tarihinden sonra bir hafta içerisinde gecikmeli kayıt yaptırırlar."
+    },
+    {
+     "kime": "gecikmeli kayıt koşulları",
+     "kosul": "her yıl",
+     "sonuc": "Üniversite Yönetim Kurulu tarafından belirlenir",
+     "istisna": "",
+     "alinti": "Gecikmeli kayıt koşulları her yıl Üniversite Yönetim Kurulu tarafından belirlenir."
+    },
+    {
+     "kime": "Öğrenci İşleri Daire Başkanlığı",
+     "kosul": "bir önceki yarıyılın son haftasında",
+     "sonuc": "kayıt takvimi ve kayıt prosedürünü ilan eder",
+     "istisna": "",
+     "alinti": "Kayıt takvimi ve kayıt prosedürü bir önceki yarıyılın son haftasında Öğrenci İşleri Daire Başkanlığı tarafından ilan edilir."
+    },
+    {
+     "kime": "kayıt yenilenmeyen yarıyıl",
+     "kosul": "",
+     "sonuc": "öğretim süresinden sayılır",
+     "istisna": "",
+     "alinti": "Kayıt yenilenmeyen yarıyıl, öğretim süresinden sayılır."
+    },
+    {
+     "kime": "kaydını yenilemeyen öğrenci",
+     "kosul": "o yarıyıl içinde",
+     "sonuc": "herhangi bir öğrenci belgesi verilmez ve bu öğrenci öğrencilik haklarından yararlanamaz",
+     "istisna": "",
+     "alinti": "Kaydını yenilemeyen öğrenciye o yarıyıl içinde herhangi bir öğrenci belgesi verilmez ve bu öğrenci öğrencilik haklarından yararlanamaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Her yarıyıl ne zaman kayıt yenilemem gerekiyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Kayıt yenilemek için ne ödemem lazım?",
+     "kural": 2
+    },
+    {
+     "soru": "Kayıt tarihini kaçırırsam ne olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Gecikmeli kayıt kurallarını kim belirliyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Kayıt takvimi ne zaman açıklanıyor?",
+     "kural": 5
+    },
+    {
+     "soru": "Kayıt yapmayan yarıyıl eğitim sürem içinde sayılır mı?",
+     "kural": 6
+    },
+    {
+     "soru": "Kayıt yenilemezsem belge alabilir miyim?",
+     "kural": 7
+    }
+   ]
+  },
+  "40469_madde_8": {
+   "hash": "38b82748d16c",
+   "etiket": "Madde 8",
+   "baslik": "Öğrenci işlemleri",
+   "kurallar": [
+    {
+     "kime": "Meslek Yüksekokulu Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Öğrencilerin işlemleri ile ilgili kararlar alınır",
+     "istisna": "",
+     "alinti": "Öğrencilerin işlemleri ile ilgili kararlar Meslek Yüksekokulu Yönetim Kurulunda alınır."
+    },
+    {
+     "kime": "Öğrenciler",
+     "kosul": "Meslek Yüksekokulu Yönetim Kurulu tarafından alınan öğrenci işlemleri kararları için",
+     "sonuc": "Üniversite Yönetim Kuruluna on beş gün içinde itirazda bulunabilirler",
+     "istisna": "",
+     "alinti": "Öğrenciler bu kararlar için Üniversite Yönetim Kuruluna on beş gün içinde itirazda bulunabilirler."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Okul yönetimi benimle ilgili bir karar alırsa buna itiraz edebilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "İtirazımı ne zaman yapmalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "Kimlere itiraz edebilirim?",
+     "kural": 2
+    },
+    {
+     "soru": "Öğrenci işlemleriyle ilgili kararları kim alıyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "40469_madde_9": {
+   "hash": "e6e09c4512fa",
+   "etiket": "Madde 9",
+   "baslik": "Danışmanlık",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "İlgili bölümce bir öğretim üyesi veya öğretim görevlisi danışman olarak atanır.",
+     "istisna": "",
+     "alinti": "Her öğrenci için ilgili bölümce bir öğretim üyesi veya öğretim görevlisi danışman olarak atanır."
+    },
+    {
+     "kime": "danışman",
+     "kosul": "öğrenimi boyunca",
+     "sonuc": "Öğrenciyi izler ve öğrencinin alması gereken zorunlu ve seçmeli derslerle ilgili olarak öğrenciye tavsiyelerde bulunur.",
+     "istisna": "",
+     "alinti": "Danışman, öğrenimi boyunca öğrenciyi izler ve öğrencinin devam etmekte olduğu ön lisans öğretimi programı çerçevesinde öğrencinin alması gereken zorunlu ve seçmeli derslerle ilgili olarak öğrenciye tavsiyelerde bulunur."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yarıyıl kayıtlarının yapılması veya yenilenmesi sırasında",
+     "sonuc": "Derslerini kendi seçer ve sonra danışmanın onayı ile kayıt tamamlanır.",
+     "istisna": "",
+     "alinti": "Öğrenci, yarıyıl kayıtlarının yapılması veya yenilenmesi sırasında derslerini kendi seçer ve sonra danışmanın onayı ve öğrenci bilgi sistemi üzerine aktarılacak danışman görüşü ile kayıt tamamlanır."
+    },
+    {
+     "kime": "danışman öğretim üyeleri",
+     "kosul": "kayıt süresi içerisinde",
+     "sonuc": "Haftalık programları ile öğrenci görüşme saatlerini ilan ederler.",
+     "istisna": "",
+     "alinti": "Danışman öğretim üyeleri kayıt süresi içerisindeki haftalık programlar ile öğrenci görüşme saatlerini ilan eder."
+    },
+    {
+     "kime": "danışman",
+     "kosul": "geçerli bir mazereti nedeniyle Üniversitede bulunamayacak olan",
+     "sonuc": "Bu durumu bir yazı ile ilgili bölüm başkanlığına bildirir.",
+     "istisna": "",
+     "alinti": "Geçerli bir mazereti nedeniyle Üniversitede bulunamayacak olan danışman bu durumu bir yazı ile ilgili bölüm başkanlığına bildirir."
+    },
+    {
+     "kime": "bölüm başkanı",
+     "kosul": "danışman üniversitede bulunamayacak durumda",
+     "sonuc": "Bu danışman yerine geçici olarak kayıt süresince bir öğretim üyesini görevlendirir ve bunu ilgili öğrencilere duyurur.",
+     "istisna": "",
+     "alinti": "Bölüm başkanı, bu danışman yerine geçici olarak kayıt süresince bir öğretim üyesini görevlendirir ve bunu ilgili öğrencilere duyurur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Danışman kim olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Danışman ne işe yarar?",
+     "kural": 2
+    },
+    {
+     "soru": "Dersleri kim seçer?",
+     "kural": 3
+    },
+    {
+     "soru": "Kayıt nasıl tamamlanır?",
+     "kural": 3
+    },
+    {
+     "soru": "Danışman ne zaman görüşme saati koyar?",
+     "kural": 4
+    },
+    {
+     "soru": "Danışman okulda yoksa ne olur?",
+     "kural": 5
+    },
+    {
+     "soru": "Yerine kim geçer?",
+     "kural": 6
+    }
+   ]
+  },
+  "40469_madde_10": {
+   "hash": "2973feb885c4",
+   "etiket": "Madde 10",
+   "baslik": "Kimlik kartı",
+   "kurallar": [
+    {
+     "kime": "6. madde uyarınca kesin kayıtlarını yaptıran öğrenciler",
+     "kosul": "",
+     "sonuc": "Üniversite öğrencisi olduklarını belirten fotoğraflı bir kimlik kartı Rektörlük tarafından verilir",
+     "istisna": "",
+     "alinti": "6 ncı madde uyarınca kesin kayıtlarını yaptıran öğrencilere, Üniversite öğrencisi olduklarını belirten fotoğraflı bir kimlik kartı Rektörlük tarafından verilir."
+    },
+    {
+     "kime": "kimlik kartını kaybeden öğrenci",
+     "kosul": "kimlik kartının kaybedilmesi",
+     "sonuc": "yeni bir öğrenci kimlik kartı verilir",
+     "istisna": "kaybın yerel veya ulusal bir gazetede ilan edilmesi ve bu ilanın bir dilekçe ekinde ilgili birime sunulması",
+     "alinti": "Kimlik kartının kaybedilmesi halinde yenisinin verilebilmesi için, kaybın yerel veya ulusal bir gazetede ilan edilmesi ve bu ilanın bir dilekçe ekinde ilgili birime sunulması gerekir. Bu durumda öğrenciye yeni bir öğrenci kimlik kartı verilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Öğrenci kimliğimi nasıl alabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğrenci kartımı kaybettim, yeni bir tane nasıl alırım?",
+     "kural": 2
+    },
+    {
+     "soru": "Kayıp öğrenci kartı için gazetede ilan vermem gerekir mi?",
+     "kural": 2
+    }
+   ]
+  },
+  "40469_madde_11": {
+   "hash": "7bebd69c688c",
+   "etiket": "Madde 11",
+   "baslik": "Diploma",
+   "kurallar": [
+    {
+     "kime": "Meslek Yüksekokulunu başarı ile tamamlayanlar",
+     "kosul": "Bu Yönetmelik hükümlerine göre Meslek Yüksekokulunu başarı ile tamamlamak",
+     "sonuc": "Üniversitenin ön lisans diploması verilir; bölüm adı açıklanır ve gerekli hallerde öğrenim görülen programın adı da belirtilir",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik hükümlerine göre Meslek Yüksekokulunu başarı ile tamamlayanlara bölüm adı açıklanmak ve gerekli hallerde öğrenim görülen programın adı da belirtilmek suretiyle, Üniversitenin ön lisans diploması verilir."
+    },
+    {
+     "kime": "Üniversite tarafından verilen diplomalar",
+     "kosul": "",
+     "sonuc": "Senato tarafından belirlenen yönergeye göre düzenlenir",
+     "istisna": "",
+     "alinti": "Üniversite tarafından verilen diplomalar Senato tarafından belirlenen yönergeye göre düzenlenir."
+    },
+    {
+     "kime": "Öğrenciler",
+     "kosul": "Diploma verilebilmek için",
+     "sonuc": "Katkı payı/öğrenim ücreti ve Üniversite ile ilgili tüm yükümlülüklerin yerine getirilmesi zorunludur",
+     "istisna": "",
+     "alinti": "Öğrencilere diploma verilebilmesi için, katkı payı/öğrenim ücreti ve Üniversite ile ilgili tüm yükümlülüklerin yerine getirilmesi zorunludur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Diplomamı almak için borcumun sıfırlanmış olması gerekir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Diplomada bölümümün adı yazılı mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Diplomamı kim düzenliyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Yüksekokulu başarıyla bitirince diploma mı alıyorum?",
+     "kural": 1
+    },
+    {
+     "soru": "Diplomada program adı da yazabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Ödemem gerekenler varsa diploma alabilir miyim?",
+     "kural": 3
+    }
+   ]
+  },
+  "40469_madde_12": {
+   "hash": "1323a199a9e1",
+   "etiket": "Madde 12",
+   "baslik": "Yatay geçişler",
+   "kurallar": [
+    {
+     "kime": "her türlü yatay geçiş yapan",
+     "kosul": "Üniversite içinden veya dışından Üniversitenin Meslek Yüksekokuluna yapılacak",
+     "sonuc": "24/4/2010 tarihli ve 27561 sayılı Resmî Gazete’de yayımlanan Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik hükümlerine ve Senato tarafından belirlenen esaslara göre yürütülür",
+     "istisna": "",
+     "alinti": "Üniversite içinden veya dışından Üniversitenin Meslek Yüksekokuluna yapılacak her türlü yatay geçiş, 24/4/2010 tarihli ve 27561 sayılı Resmî Gazete’de yayımlanan Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik hükümlerine ve Senato tarafından belirlenen esaslara göre yürütülür."
+    },
+    {
+     "kime": "yönelik yatay geçiş kontenjanları",
+     "kosul": "Üniversite içinden yapılacak",
+     "sonuc": "iliştiği kurulca belirlenir ve Senato tarafından onaylanır",
+     "istisna": "",
+     "alinti": "Üniversite içinden yapılacak yatay geçiş kontenjanları, ilgili kurulca belirlenir ve Senato tarafından onaylanır."
+    },
+    {
+     "kime": "yönelik yatay geçiş kontenjanları",
+     "kosul": "Üniversite dışından yapılacak",
+     "sonuc": "Yükseköğretim Kurulu tarafından belirlenir",
+     "istisna": "",
+     "alinti": "Üniversite dışından yapılacak yatay geçişler için kontenjanlar ise, Yükseköğretim Kurulu tarafından belirlenir."
+    },
+    {
+     "kime": "intibak işlemleri",
+     "kosul": "",
+     "sonuc": "iliştiği yönetim kurulu tarafından yapılır",
+     "istisna": "",
+     "alinti": "İntibak işlemleri ilgili yönetim kurulu tarafından yapılır."
+    },
+    {
+     "kime": "yatay geçiş yapacak öğrenciler",
+     "kosul": "Bu Yönetmelik uyarınca",
+     "sonuc": "Senatonun kabul ettiği İngilizce başarı belgelerinden herhangi birini sunmak veya Üniversitenin Yabancı Diller Yüksekokul tarafından düzenlenen İngilizce yeterlik sınavını başarmak zorundadır",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik uyarınca yatay geçiş yapacak öğrenciler, Senatonun kabul ettiği İngilizce başarı belgelerinden herhangi birini sunmak veya Üniversitenin Yabancı Diller Yüksekokul tarafından düzenlenen İngilizce yeterlik sınavını başarmak zorundadır."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "Bu belgelerden herhangi birini sunamayan ve/veya Üniversitenin Yabancı Diller Yüksekokulu tarafından düzenlenen İngilizce yeterlik sınavını başaramayan",
+     "sonuc": "Üniversiteye yatay geçiş işlemleri yapılmaz",
+     "istisna": "",
+     "alinti": "Bu belgelerden herhangi birini sunamayan ve/veya Üniversitenin Yabancı Diller Yüksekokulu tarafından düzenlenen İngilizce yeterlik sınavını başaramayan öğrencilerin Üniversiteye yatay geçiş işlemleri yapılmaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "İstanbul Teknik Üniversitesi Meslek Yüksekokuluna başka bir yerden geçmek istiyorum, hangi kurallara uygun olmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "İçerden başka bir bölümden bu yüksekokula geçiş yapabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Başka bir üniversiteden buraya geçiş için kontenjanı kim belirler?",
+     "kural": 3
+    },
+    {
+     "soru": "Geçişten sonra derslerin intibakı nasıl yapılır?",
+     "kural": 4
+    },
+    {
+     "soru": "İngilizce bilmediğim için geçiş yapamam mı?",
+     "kural": 5
+    },
+    {
+     "soru": "İngilizce sınavından başarısız olursam geçişim iptal olur mu?",
+     "kural": 6
+    }
+   ]
+  },
+  "40469_madde_13": {
+   "hash": "e2af5497d7ae",
+   "etiket": "Madde 13",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğretim yılı",
+     "kosul": "",
+     "sonuc": "güz ve bahar yarıyılları ile yaz öğretiminden oluşur",
+     "istisna": "",
+     "alinti": "Öğretim yılı, güz ve bahar yarıyılları ile yaz öğretiminden oluşur."
+    },
+    {
+     "kime": "güz ve bahar yarıyıllarının her biri",
+     "kosul": "",
+     "sonuc": "normal süresi on dört haftadır",
+     "istisna": "",
+     "alinti": "Güz ve bahar yarıyıllarının her birinin normal süresi on dört haftadır."
+    },
+    {
+     "kime": "güz ve bahar yarıyıllarının normal süresi",
+     "kosul": "gerekli hallerde",
+     "sonuc": "Senato tarafından değiştirilebilir",
+     "istisna": "",
+     "alinti": "Gerekli hallerde bu süre Senatoca değiştirilebilir."
+    },
+    {
+     "kime": "akademik takvim",
+     "kosul": "her akademik yılın başlamasından önce",
+     "sonuc": "Senato tarafından belirlenir ve ilan edilir",
+     "istisna": "",
+     "alinti": "Akademik takvim, her akademik yılın başlamasından önce Senato tarafından belirlenir ve ilan edilir."
+    },
+    {
+     "kime": "yaz öğretiminin uygulama esasları",
+     "kosul": "",
+     "sonuc": "ayrı olarak Senato tarafından düzenlenir",
+     "istisna": "",
+     "alinti": "Yaz öğretiminin uygulama esasları ayrı olarak Senato tarafından düzenlenir."
+    },
+    {
+     "kime": "öğretimin yapılacağı gün ve saatler",
+     "kosul": "",
+     "sonuc": "Senato tarafından belirlenir",
+     "istisna": "",
+     "alinti": "Öğretimin yapılacağı gün ve saatler Senatoca belirlenir."
+    },
+    {
+     "kime": "öğretim ve sınav",
+     "kosul": "resmi tatil günleri",
+     "sonuc": "yapılmaz",
+     "istisna": "",
+     "alinti": "Resmi tatil günleri öğretim ve sınav yapılmaz."
+    },
+    {
+     "kime": "dersi veren birim tarafından önerilen ve Üniversite Yönetim Kurulunca uygun görülen derslerin, ders ve sınavları",
+     "kosul": "gerektiğinde",
+     "sonuc": "cumartesi ve pazar günleri yapılabilir",
+     "istisna": "",
+     "alinti": "Ancak gerektiğinde dersi veren birim tarafından önerilen ve Üniversite Yönetim Kurulunca uygun görülen derslerin, ders ve sınavları cumartesi ve pazar günleri yapılabilir."
+    },
+    {
+     "kime": "14 üncü maddenin birinci fıkrasında belirtilen azami süre içinde diploma alamayan öğrenciler",
+     "kosul": "müfredat değişikliği veya isimleri değişmemekle birlikte ders içeriğinin değişmesi ya da ders içeriği değişmemekle birlikte aradan uzun bir sürenin geçmesi nedeniyle",
+     "sonuc": "daha önce başarılı olunan derslerden hangilerini yeniden almaları gerektiği Senato tarafından belirlenir",
+     "istisna": "",
+     "alinti": "14 üncü maddenin birinci fıkrasında belirtilen azami süre içinde diploma alamayan öğrenciler bakımından, müfredat değişikliği veya isimleri değişmemekle birlikte ders içeriğinin değişmesi ya da ders içeriği değişmemekle birlikte aradan uzun bir sürenin geçmesi nedeniyle, daha önce başarılı olunan derslerden hangilerini yeniden almaları gerektiği; eğitim-öğretim süreçlerinin sürekli iyileştirilmesine yönelik iç ve dış kalite güvencesi uygulamaları ve eğitim-öğretimin devamına ilişkin diğer hususlar Senato tarafından belirlenir."
+    },
+    {
+     "kime": "eğitim-öğretim süreçlerinin sürekli iyileştirilmesine yönelik iç ve dış kalite güvencesi uygulamaları ve eğitim-öğretimin devamına ilişkin diğer hususlar",
+     "kosul": "",
+     "sonuc": "Senato tarafından belirlenir",
+     "istisna": "",
+     "alinti": "eğitim-öğretim süreçlerinin sürekli iyileştirilmesine yönelik iç ve dış kalite güvencesi uygulamaları ve eğitim-öğretimin devamına ilişkin diğer hususlar Senato tarafından belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Öğretim yılı kaç bölümden oluşur?",
+     "kural": 1
+    },
+    {
+     "soru": "Güz ve bahar yarıyılları normalde kaç hafta sürer?",
+     "kural": 2
+    },
+    {
+     "soru": "Yarıyıl süresi kimin tarafından değiştirilebilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Akademik takvim kimler tarafından hazırlanır ve açıklanır?",
+     "kural": 4
+    },
+    {
+     "soru": "Yaz dersleri nasıl düzenlenir?",
+     "kural": 5
+    },
+    {
+     "soru": "Derslerin hangi gün ve saatlerde yapılacağına kim karar verir?",
+     "kural": 6
+    },
+    {
+     "soru": "Resmi tatillerde ders ve sınav yapılıyor mu?",
+     "kural": 7
+    },
+    {
+     "soru": "Hafta sonunda ders ve sınav yapılabilir mi?",
+     "kural": 8
+    },
+    {
+     "soru": "Süre dolmadan mezun olamayan öğrenci eski derslerini tekrar almalı mı?",
+     "kural": 9
+    },
+    {
+     "soru": "Kalite çalışmaları ve eğitime devam konuları kim tarafından belirlenir?",
+     "kural": 10
+    }
+   ]
+  },
+  "40469_madde_14": {
+   "hash": "c953b9c0084f",
+   "etiket": "Madde 14",
+   "baslik": "Öğretim süresi ve şekli",
+   "kurallar": [
+    {
+     "kime": "ön lisans öğrencileri",
+     "kosul": "",
+     "sonuc": "ön lisans öğrenimini tamamlamak için tanınan azami süre İngilizce hazırlık süresi hariç dört yıldır",
+     "istisna": "",
+     "alinti": "Ön lisans öğrenimlerini tamamlamak için tanınan azami süre yabancı diller yüksekokulunca düzenlenen İngilizce hazırlık öğretimindeki süre hariç dört yıldır."
+    },
+    {
+     "kime": "15 inci maddede tanımlanan son sınıf öğrencileri",
+     "kosul": "azami süre sonunda mezun olamayan",
+     "sonuc": "başarısız oldukları bütün dersler için iki ek sınav hakkı verilir",
+     "istisna": "",
+     "alinti": "Azami süre sonunda mezun olamayan 15 inci maddede tanımlanan son sınıf öğrencilerine başarısız oldukları bütün dersler için iki ek sınav hakkı verilir."
+    },
+    {
+     "kime": "15 inci maddede tanımlanan son sınıf öğrencileri",
+     "kosul": "iki ek sınav hakkı kullanılan dersler",
+     "sonuc": "bu derslerin sınavlarının açılacağı ilk iki yarıyıl sonu sınav döneminde kullanılır",
+     "istisna": "",
+     "alinti": "Bu iki ek sınav hakkı bu derslerin sınavlarının açılacağı ilk iki yarıyıl sonu sınav döneminde kullandırılır."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "daha önce hiç alınmamış veya alınıp da bir kez sınava girme hakkı elde edilememiş dersler",
+     "sonuc": "ek sınav hakları kullanılamaz",
+     "istisna": "",
+     "alinti": "Daha önce hiç alınmamış veya alınıp da bir kez sınava girme hakkı elde edilememiş dersler için ek sınav hakları kullanılamaz."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "ek sınavlar sonunda başarısız ders sayısını daha önce hiç alınmayan veya alınıp da sınava girme hakkı elde edilemeyen dersler de dahil olmak üzere en fazla beş veya en az iki derse indirenler",
+     "sonuc": "üç yarıyıl verilir",
+     "istisna": "",
+     "alinti": "Bu sınavlar sonunda başarısız ders sayısını daha önce hiç alınmayan veya alınıp da sınava girme hakkı elde edilemeyen dersler de dâhil olmak üzere en fazla beş veya en az iki derse indirenlere üç yarıyıl, ek sınavları almadan beş derse indirenlere dört yarıyıl verilir."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "ek sınavları almadan beş derse indirenler",
+     "sonuc": "dört yarıyıl verilir",
+     "istisna": "",
+     "alinti": "Bu sınavlar sonunda başarısız ders sayısını daha önce hiç alınmayan veya alınıp da sınava girme hakkı elde edilemeyen dersler de dâhil olmak üzere en fazla beş veya en az iki derse indirenlere üç yarıyıl, ek sınavları almadan beş derse indirenlere dört yarıyıl verilir."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "ek sınavlar sonunda daha önce alınmayan veya sınava girme hakkı kazanılmayan dersler varsa",
+     "sonuc": "bu derslere bu Yönetmelik hükümlerine göre kayıt olmaları ve belirtilen süreler içinde sınavlara girmeleri zorunludur",
+     "istisna": "",
+     "alinti": "Ek sınavlar sonunda daha önce alınmayan veya sınava girme hakkı kazanılmayan dersler varsa öğrencilerin, bu derslere bu Yönetmelik hükümlerine göre kayıt olmaları ve belirtilen süreler içinde sınavlara girmeleri zorunludur."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "ek süreler sonunda mezuniyet şartını sağlamayan",
+     "sonuc": "Üniversite ile ilişkisi kesilir",
+     "istisna": "",
+     "alinti": "Ek süreler sonunda mezuniyet şartını sağlamayan öğrencilerin Üniversite ile ilişiği kesilir."
+    },
+    {
+     "kime": "15 inci maddede tanımlanan son sınıf öğrencileri",
+     "kosul": "azami süre sonunda mezun olamayan",
+     "sonuc": "uygulamalı dersler ve daha önce alınmamış veya alınıp da sınava girme hakkı elde edilememiş dersler dışındaki derslere devam şartı aranmaz",
+     "istisna": "uygulamalı dersler ve daha önce alınmamış veya alınıp da sınava girme hakkı elde edilememiş dersler",
+     "alinti": "Azami süre sonunda mezun olamayan 15 inci maddede tanımlanan son sınıf öğrencilerine uygulamalı dersler ve daha önce alınmamış veya alınıp da sınava girme hakkı elde edilememiş dersler dışındaki derslere devam şartı aranmaz."
+    },
+    {
+     "kime": "devam şartı aranmayan öğrenciler",
+     "kosul": "",
+     "sonuc": "verilecek başarı notu, devam şartı dışındaki yarıyıl içi çalışmaları ve yarıyıl sonu sınav sonucu göz önünde bulundurularak dersin öğretim üyesince değerlendirilir",
+     "istisna": "",
+     "alinti": "Devam şartı aranmayan öğrenciye verilecek başarı notu, devam şartı dışındaki yarıyıl içi çalışmaları ve yarıyıl sonu sınav sonucu göz önünde bulundurularak dersin öğretim üyesince değerlendirilir."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "başarısız ders sayısını tek derse indirenler",
+     "sonuc": "sınırsız sınav hakkından yararlanır",
+     "istisna": "",
+     "alinti": "Başarısız ders sayısını tek derse indiren öğrenci sınırsız sınav hakkından yararlanır."
+    },
+    {
+     "kime": "son sınıf öğrencileri",
+     "kosul": "kayıtlı oldukları ön lisans programından mezun olmak için gerekli bütün derslerden geçer not almış ve öğretim planındaki mezun olmak için istenilen tüm şartları sağlamış ancak 2,00 ağırlıklı genel not ortalamasını sağlayamayan",
+     "sonuc": "ağırlıklı genel not ortalamalarını yükseltmek ve mezun olmak için öğretim planında yer alan derslerin içinden seçtikleri derslerden sınırsız sınav hakkı tanınır",
+     "istisna": "",
+     "alinti": "Kayıtlı oldukları ön lisans programından mezun olmak için gerekli bütün derslerden geçer not aldıkları ve öğretim planındaki mezun olmak için istenilen tüm şartları sağladıkları halde, mezun olabilmek için gerekli olan 2,00 ağırlıklı genel not ortalamasını sağlayamayan son sınıf öğrencilerine, ağırlıklı genel not ortalamalarını yükseltmek ve mezun olmak için öğretim planında yer alan derslerin içinden seçtikleri derslerden sınırsız sınav hakkı tanınır."
+    },
+    {
+     "kime": "son sınıf öğrencileri",
+     "kosul": "dört yıllık azami süresi dolmadan önce kayıtlı oldukları ön lisans programından mezun olmak için gerekli bütün derslerden geçer not almış ve öğretim planındaki mezun olmak için istenilen tüm şartları sağlamış ancak 2,00 ağırlıklı genel not ortalamasını sağlayamayan ve Meslek Yüksekokuluna yazılı olarak başvuran",
+     "sonuc": "sınırsız sınav hakkından yararlanabilirler",
+     "istisna": "",
+     "alinti": "Dört yıllık azami süresi dolmadan önce kayıtlı oldukları ön lisans programından mezun olmak için gerekli bütün derslerden geçer not aldıkları ve öğretim planındaki mezun olmak için istenilen tüm şartları sağladıkları halde, mezun olabilmek için gerekli olan 2,00 ağırlıklı genel not ortalamasını sağlayamayan son sınıf öğrencileri de Meslek Yüksekokuluna yazılı olarak başvurmaları halinde sınırsız sınav hakkından yararlanabilirler."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "dört yıllık azami süreden önce, kayıtlı olduğu lisans programının ders planında yer alan uygulamalı derslerden başarılı olmak şartıyla mezun olmak için tek dersi kalan ve bu dersten daha önce bir kez sınava girme hakkı almış",
+     "sonuc": "Meslek Yüksekokuluna dilekçe ile başvurarak açılacak yarıyıl sonu sınavına sınırsız girme hakkından yararlanabilirler",
+     "istisna": "",
+     "alinti": "Dört yıllık azami süreden önce, kayıtlı olduğu lisans programının ders planında yer alan uygulamalı derslerden başarılı olmak şartıyla mezun olmak için tek dersi kalan öğrenciler de, bu dersten daha önce bir kez sınava girme hakkı almış olmaları şartıyla, Meslek Yüksekokuluna dilekçe ile başvurarak açılacak yarıyıl sonu sınavına sınırsız girme hakkından yararlanabilirler."
+    },
+    {
+     "kime": "ek sınav haklarını ve sınırsız sınav hakkını kullanan öğrenciler",
+     "kosul": "",
+     "sonuc": "öğrenci katkı paylarını ödemeye devam ederler ancak sınav hakkı dışındaki diğer öğrencilik haklarından yararlanamazlar",
+     "istisna": "",
+     "alinti": "Ek sınav haklarını ve sınırsız sınav hakkını kullanan öğrenciler, öğrenci katkı paylarını ödemeye devam ederler ancak sınav hakkı dışındaki diğer öğrencilik haklarından yararlanamazlar."
+    },
+    {
+     "kime": "sınırsız sınav hakkı kullanılan derslerdeki öğrenciler",
+     "kosul": "",
+     "sonuc": "başarı durumu, eski yarıyıl içi çalışma sonuçlarına bakılmaksızın, sadece yarıyıl sonu sınav notu ile belirlenir",
+     "istisna": "",
+     "alinti": "Sınırsız sınav hakkı kullanılan derslerdeki başarı durumu, eski yarıyıl içi çalışma sonuçlarına bakılmaksızın, sadece yarıyıl sonu sınav notu ile belirlenir."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "açılacak sınavlara üst üste veya aralıklı olarak toplam üç eğitim-öğretim yılı hiç girmeyen",
+     "sonuc": "sınırsız sınav hakkından vazgeçmiş sayılır ve bu haktan artık yararlanamaz",
+     "istisna": "",
+     "alinti": "Açılacak sınavlara üst üste veya aralıklı olarak toplam üç eğitim-öğretim yılı hiç girmeyen öğrenci sınırsız sınav hakkından vazgeçmiş sayılır ve bu haktan artık yararlanamaz."
+    },
+    {
+     "kime": "öğretim",
+     "kosul": "",
+     "sonuc": "öğretim planında öngörülen dersler, uygulamalar, proje ve stüdyolar, laboratuvar ve atölye çalışmaları, pratik çalışmalar, stajlar, eskizler, arazi üzerinde uygulamalar, seminerler ve benzeri çalışmalardan oluşabilir",
+     "istisna": "",
+     "alinti": "Öğretim; öğretim planında öngörülen dersler, uygulamalar, proje ve stüdyolar, laboratuvar ve atölye çalışmaları, pratik çalışmalar, stajlar, eskizler, arazi üzerinde uygulamalar, seminerler ve benzeri çalışmalardan oluşabilir."
+    },
+    {
+     "kime": "öğretim planlarındaki zorunlu ve seçmeli dersler ve derslere bağlı olarak yapılan proje, laboratuvar, arazi çalışması gibi akademik etkinlikler",
+     "kosul": "Senatoda aksi kararlaştırılmadıkça",
+     "sonuc": "süresi bir yarıyıldır",
+     "istisna": "",
+     "alinti": "Senatoda aksi kararlaştırılmadıkça, öğretim planlarındaki zorunlu ve seçmeli derslerin ve derslere bağlı olarak yapılan proje, laboratuvar, arazi çalışması gibi akademik etkinliklerin süresi bir yarıyıldır."
+    },
+    {
+     "kime": "öğretim planındaki dersler",
+     "kosul": "",
+     "sonuc": "zorunlu ve seçmeli derslerden oluşur",
+     "istisna": "",
+     "alinti": "Öğretim planındaki dersler, zorunlu ve seçmeli derslerden oluşur."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "seçmeli ders",
+     "sonuc": "belirli ders grupları içinden seçerek almak zorunda olduğu derslerdir",
+     "istisna": "",
+     "alinti": "seçmeli dersler ise öğrencinin belirli ders grupları içinden seçerek almak zorunda olduğu derslerdir."
+    },
+    {
+     "kime": "öğretim dili % 30 İngilizce olan ön lisans programlarında kayıtlı olan öğrenciler",
+     "kosul": "ön lisans öğrenimleri süresince",
+     "sonuc": "öğrencisi oldukları programın öğretim planında bulunan derslerin en az % 30’unu İngilizce derslerden almak zorundadırlar",
+     "istisna": "",
+     "alinti": "Öğretim dili % 30 İngilizce olan ön lisans programlarında kayıtlı olan öğrenciler, ön lisans öğrenimleri süresince öğrencisi oldukları programın öğretim planında bulunan derslerin en az % 30’unu İngilizce derslerden almak zorundadırlar."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "Bölüm başkanlığının uygun görmesi durumunda",
+     "sonuc": "derslerden bazılarını, Üniversitenin diğer bölümlerinin/programlarının öğretim planlarında yer alan denkliği kabul edilen derslerden alabilirler",
+     "istisna": "",
+     "alinti": "Bölüm başkanlığının uygun görmesi durumunda öğrenciler derslerden bazılarını, Üniversitenin diğer bölümlerinin/programlarının öğretim planlarında yer alan denkliği kabul edilen derslerden alabilirler."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Maksimum kaç yıl içinde bitirmeliyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Süre dolduysa ama son sınıfdayım, ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Ek sınavları hangi dönemde verebilirim?",
+     "kural": 3
+    },
+    {
+     "soru": "Hiç almadığım ders için ek sınava girebilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Ek sınavdan sonra kaç ders kaldıysa sürem uzar?",
+     "kural": 5
+    },
+    {
+     "soru": "Ek sınava girmeden beş ders kaldıysa ne kadar süre verilir?",
+     "kural": 6
+    },
+    {
+     "soru": "Ek sınavdan sonra yeni ders almak zorunda mıyım?",
+     "kural": 7
+    },
+    {
+     "soru": "Uzatma süresi bitince mezun olamazsam ne olur?",
+     "kural": 8
+    },
+    {
+     "soru": "Son sınıfdayım ama devam şartı var mı?",
+     "kural": 9
+    },
+    {
+     "soru": "Devam şartı yoksa not nasıl hesaplanır?",
+     "kural": 10
+    },
+    {
+     "soru": "Dersler ne kadar sürer?",
+     "kural": 19
+    },
+    {
+     "soru": "Zorunlu ders nedir?",
+     "kural": null
+    },
+    {
+     "soru": "Seçmeli ders nasıl alınır?",
+     "kural": 21
+    },
+    {
+     "soru": "İngilizce ders almak zorunlu mu?",
+     "kural": 22
+    },
+    {
+     "soru": "Başka bölümden ders alabilir miyim?",
+     "kural": 23
+    },
+    {
+     "soru": "Dersler nasıl seçilir?",
+     "kural": 21
+    },
+    {
+     "soru": "Ders süresi ne kadar?",
+     "kural": 19
+    }
+   ]
+  },
+  "40469_madde_15": {
+   "hash": "d3297c174f81",
+   "etiket": "Madde 15",
+   "baslik": "Öğretim planları",
+   "kurallar": [
+    {
+     "kime": "Meslek Yüksekokulu Kurulu",
+     "kosul": "Yükseköğretim Kurulunca belirlenen ve Senato tarafından kabul edilen ortak dersler göz önünde tutulmak ve bölümlerin görüşleri alınmak suretiyle",
+     "sonuc": "öğretim planını kararlaştırır ve Senato tarafından onaylatır; öğretim bu plana göre yapılır",
+     "istisna": "",
+     "alinti": "Meslek Yüksekokulunda öğretim, Yükseköğretim Kurulunca belirlenen ve Senato tarafından kabul edilen ortak dersler göz önünde tutulmak ve bölümlerin görüşleri alınmak suretiyle, Meslek Yüksekokulu Kurulu tarafından kararlaştırılan ve Senato tarafından onaylanan öğretim planına göre yapılır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "öğretim planından en az 35 kredilik dersi tamamlamış",
+     "sonuc": "ikinci sınıf öğrencisi (son sınıf) olarak tanımlanır",
+     "istisna": "",
+     "alinti": "Bunlardan, öğretim planından en az 35 kredilik dersi tamamlayanlar ikinci sınıf öğrencisi (son sınıf) olarak tanımlanırlar."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "birinci yarıyılda",
+     "sonuc": "bölümlerinin ders planında yer alan birinci yarıyıl derslerini almak zorundadırlar",
+     "istisna": "",
+     "alinti": "Öğrenciler birinci yarıyılda bölümlerinin ders planında yer alan birinci yarıyıl derslerini almak zorundadırlar."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "herhangi bir nedenle normal olarak alması gereken yarıyılın derslerini almamış ve 17 nci maddenin birinci fıkrasında belirtilen kredi sınırlarına uymak",
+     "sonuc": "ön koşulsuz üst yarıyıl derslerini de alabilirler",
+     "istisna": "",
+     "alinti": "Öğrenciler, herhangi bir nedenle normal olarak alması gereken yarıyılın derslerini almamış ise, 17 nci maddenin birinci fıkrasında belirtilen kredi sınırlarına uymak koşulu ile ön koşulsuz üst yarıyıl derslerini de alabilirler."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "ön koşulsuz veya ön koşulunu sağladıkları dersleri çakışmamak, 17 nci maddenin birinci fıkrasında belirtilen kredi sınırlarına uymak ve 20 nci maddenin birinci fıkrasındaki koşulları sağlamak",
+     "sonuc": "öğrenimlerine devam ederler",
+     "istisna": "",
+     "alinti": "Öğrenciler, öğrenimlerine; ön koşulsuz veya ön koşulunu sağladıkları dersleri çakışmamak, 17 nci maddenin birinci fıkrasında belirtilen kredi sınırlarına uymak ve 20 nci maddenin birinci fıkrasındaki koşulları sağlamak suretiyle devam ederler."
+    },
+    {
+     "kime": "Meslek Yüksekokulu Yönetim Kurulu",
+     "kosul": "öğretim planının dördüncü yarıyılında yer alan staj çalışmaları",
+     "sonuc": "İTÜ Staj Genel Esasına uygun şekilde yürütülür",
+     "istisna": "",
+     "alinti": "Öğretim planının dördüncü yarıyılında yer alan staj çalışmaları, Meslek Yüksekokulu Yönetim Kurulu tarafından İTÜ Staj Genel Esaslarına uygun şekilde yürütülür."
+    },
+    {
+     "kime": "staj çalışması",
+     "kosul": "kayıt olunan dönem içerisinde",
+     "sonuc": "haftada üç gün olacak şekilde gerçekleştirilir",
+     "istisna": "",
+     "alinti": "İlgili staj çalışması kayıt olunan dönem içerisinde haftada üç gün olacak şekilde gerçekleştirilir."
+    },
+    {
+     "kime": "Meslek Yüksekokulu Yönetim Kurulu",
+     "kosul": "üniversite binaları dışında yapılması gereken ders ve uygulamalar",
+     "sonuc": "bahar yarıyılının bitiminden sonra da belirlenen sürelerde yaptırılabilir",
+     "istisna": "",
+     "alinti": "Üniversite binaları dışında yapılması gereken ders ve uygulamalar, yarıyıl süresince yapılabileceği gibi, Meslek Yüksekokulu Yönetim Kurulu tarafından belirlenen sürelerde, bahar yarıyılının bitiminden sonra da yaptırılabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "İlk sınıfımın ilk yarıyılında bölümümün planındaki dersleri mi almalıyım?",
+     "kural": 3
+    },
+    {
+     "soru": "35 kredi bitirince son sınıf mı olurum?",
+     "kural": 2
+    },
+    {
+     "soru": "Bir ders alamazsam üst sınıfın dersini şartı olmadan alabilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Stajımı haftada kaç gün yapmalıyım?",
+     "kural": 7
+    },
+    {
+     "soru": "Sınıf dışındaki dersleri bahar bitiminde mi yapabilirim?",
+     "kural": 8
+    }
+   ]
+  },
+  "40469_madde_16": {
+   "hash": "8b0ab32c9c12",
+   "etiket": "Madde 16",
+   "baslik": "Ön koşul",
+   "kurallar": [
+    {
+     "kime": "Meslek Yüksekokulu Kurulu ve Senato",
+     "kosul": "Bir programa ait derslerin ön koşulları belirlenirken",
+     "sonuc": "Meslek Yüksekokulu Kurulunun önerisi ve Senatonun onayı ile belirlenir ve Üniversitenin resmî internet sitesinde ilan edilir",
+     "istisna": "",
+     "alinti": "Bir programa ait derslerin ön koşulları, Meslek Yüksekokulu Kurulunun önerisi ve Senatonun onayı ile belirlenir ve Üniversitenin resmî internet sitesinde ilan edilir."
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Bir dersin ön koşulu olarak belirlenen ders/derslerden ön koşulun sağlanabilmesi için",
+     "sonuc": "Aranacak ders notunun DD veya üzeri olması gerekir",
+     "istisna": "",
+     "alinti": "Bir dersin ön koşulu olarak belirlenen ders/derslerden ön koşulun sağlanabilmesi için aranacak ders notunun DD veya üzeri olması gerekir."
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Ön koşul olarak belirlenen bir ders kredisiz ise",
+     "sonuc": "Ön koşulun sağlanabilmesi için bu dersten başarılı olma (BL) şartı aranır",
+     "istisna": "",
+     "alinti": "Ön koşul olarak belirlenen bir ders, kredisiz ise ön koşulun sağlanabilmesi için bu dersten başarılı olma (BL) şartı aranır."
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Ön koşullar ilan edildiği tarihi izleyen yarıyılda",
+     "sonuc": "Ön koşullar uygulanır",
+     "istisna": "",
+     "alinti": "Ön koşullar ilan edildiği tarihi izleyen yarıyılda uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Dersi almak için önce hangi dersi bitirmem gerekiyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Ön şart dersi için en düşük notum kaç olmalı?",
+     "kural": 2
+    },
+    {
+     "soru": "Kredisi olmayan bir dersi ön şart olarak geçebilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Ön şartlar ne zaman geçerli olur?",
+     "kural": 4
+    }
+   ]
+  },
+  "40469_madde_17": {
+   "hash": "f82e48f01e92",
+   "etiket": "Madde 17",
+   "baslik": "Derse yazılma",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "20 nci maddenin birinci fıkrası kapsamında kayıtlı olduğu programın birinci sınıfının birinci yarıyıl öğrencisi ve son sınıf öğrencisi hariç olmak üzere, gözetim listesinde bulunmayan",
+     "sonuc": "herhangi bir yarıyılda kredi yükü en az 13 kredi, en çok 23 kredi olmak zorundadır",
+     "istisna": "20 nci maddenin birinci fıkrası kapsamında kayıtlı olduğu programın birinci sınıfının birinci yarıyıl öğrencileri ve son sınıf öğrencileri",
+     "alinti": "20 nci maddenin birinci fıkrası kapsamında kayıtlı olduğu programın birinci sınıfının birinci yarıyıl öğrencileri ve son sınıf öğrencileri hariç olmak üzere, gözetim listesinde bulunmayan öğrencilerin, herhangi bir yarıyılda kredi yükü en az 13 kredi, en çok 23 kredi olmak zorundadır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "daha fazla kredi almak istiyor",
+     "sonuc": "25 kredi de dahil olmak üzere en az 2.25 ağırlıklı genel not ortalaması aranır",
+     "istisna": "",
+     "alinti": "Daha fazla kredi almak isteyen öğrencilerden; 25 kredi de dahil olmak üzere en az 2.25 ağırlıklı genel not ortalaması, 25 kredinin üzerinde kredi almak isteyen öğrencilerden en az 3.00 ağırlıklı genel not ortalaması aranır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "25 kredinin üzerinde kredi almak istiyor",
+     "sonuc": "en az 3.00 ağırlıklı genel not ortalaması aranır",
+     "istisna": "",
+     "alinti": "Daha fazla kredi almak isteyen öğrencilerden; 25 kredi de dahil olmak üzere en az 2.25 ağırlıklı genel not ortalaması, 25 kredinin üzerinde kredi almak isteyen öğrencilerden en az 3.00 ağırlıklı genel not ortalaması aranır."
+    },
+    {
+     "kime": "ilişki yönetim kurulu",
+     "kosul": "gerekli hallerde",
+     "sonuc": "bir yarıyılda alınması gereken en az 13 kredilik ders yükünün azaltılması yönünde karar alınabilir",
+     "istisna": "",
+     "alinti": "Gerekli hallerde bir yarıyılda alınması gereken en az 13 kredilik ders yükünün azaltılması yönünde ilgili yönetim kurulu kararı alınabilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yarıyılın başlangıcından itibaren bir hafta içerisinde danışmanının onayını alarak",
+     "sonuc": "ders planındaki derslerden birisini bırakıp bir başka derse kayıt yaptırabilir",
+     "istisna": "",
+     "alinti": "Öğrenci, yarıyılın başlangıcından itibaren bir hafta içerisinde danışmanının onayını alarak ders planındaki derslerden birisini bırakıp bir başka derse kayıt yaptırabilir, ayrıca iki hafta içerisinde kayıt yaptırdığı bir dersten tümüyle çekilebilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "iki hafta içerisinde",
+     "sonuc": "kayıt yaptırdığı bir dersten tümüyle çekilebilir",
+     "istisna": "",
+     "alinti": "Öğrenci, yarıyılın başlangıcından itibaren bir hafta içerisinde danışmanının onayını alarak ders planındaki derslerden birisini bırakıp bir başka derse kayıt yaptırabilir, ayrıca iki hafta içerisinde kayıt yaptırdığı bir dersten tümüyle çekilebilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "birinci yarıyıl hariç bir yarıyılda",
+     "sonuc": "en fazla bir dersten çekilebilir",
+     "istisna": "",
+     "alinti": "Öğrenci birinci yarıyıl hariç bir yarıyılda en fazla bir ders, ön lisans öğretimi süresi içerisinde en fazla dört dersten çekilebilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "ön lisans öğretimi süresi içerisinde",
+     "sonuc": "en fazla dört dersten çekilebilir",
+     "istisna": "",
+     "alinti": "Öğrenci birinci yarıyıl hariç bir yarıyılda en fazla bir ders, ön lisans öğretimi süresi içerisinde en fazla dört dersten çekilebilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "tekrarlamak veya ilk defa almak zorunda oldukları derslerin çokluğu ve alınacak derslerin çakışması durumunda",
+     "sonuc": "kayıt olacakları yarıyılın öğretim planındaki derslerin bir kısmını veya tamamını almayabilirler",
+     "istisna": "bu nedenle derse kayıt olunamaması 14 üncü maddenin birinci fıkrasında öngörülen öğretim süresinin işlemesine engel olmaz",
+     "alinti": "Öğrenciler tekrarlamak veya ilk defa almak zorunda oldukları derslerin çokluğu ve alınacak derslerin çakışması durumunda, kayıt olacakları yarıyılın öğretim planındaki derslerin bir kısmını veya tamamını almayabilirler. Ancak, bu nedenle derse kayıt olunamaması 14 üncü maddenin birinci fıkrasında öngörülen öğretim süresinin işlemesine engel olmaz."
+    },
+    {
+     "kime": "üniversiteye kayıtlı öğrenci",
+     "kosul": "aynı dönemde örgün öğretim yapmakta olan başka bir yükseköğretim kurumuna",
+     "sonuc": "kayıt yaptıramaz ve öğrenim göremezler",
+     "istisna": "",
+     "alinti": "Üniversiteye kayıtlı öğrenciler de aynı dönemde örgün öğretim yapmakta olan başka bir yükseköğretim kurumuna kayıt yaptıramaz ve öğrenim göremezler."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Meslek Yüksekokulunun ilgili fakültelerle birlikte belirlediği lisans dersleri içerisinden",
+     "sonuc": "toplamda en fazla iki adet lisans dersini seçmeli ders kapsamında kredili olarak alabilirler",
+     "istisna": "",
+     "alinti": "Öğrenciler Meslek Yüksekokulunun ilgili fakültelerle birlikte belirlediği lisans dersleri içerisinden toplamda en fazla iki adet lisans dersini seçmeli ders kapsamında kredili olarak alabilirler."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "En az kaç kredi almalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "En fazla kaç kredi alabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Ders bırakıp başka birine geçebilir miyim?",
+     "kural": 5
+    },
+    {
+     "soru": "Bir dersi tamamen iptal edebilir miyim?",
+     "kural": 6
+    },
+    {
+     "soru": "Bir yarıyılda kaç dersi bırakabilirim?",
+     "kural": 7
+    },
+    {
+     "soru": "Okul süresince toplam kaç dersi bırakabilirim?",
+     "kural": 8
+    },
+    {
+     "soru": "Ders almak için not ortalamam kaç olmalı?",
+     "kural": 2
+    },
+    {
+     "soru": "25 krediden fazla ders alabilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Başka bir okula da kayıt olabilir miyim?",
+     "kural": 10
+    },
+    {
+     "soru": "Lisans dersini alabilir miyim?",
+     "kural": 11
+    }
+   ]
+  },
+  "40469_madde_18": {
+   "hash": "1e9d8a22e7a1",
+   "etiket": "Madde 18",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "yabancı dil hazırlık programındaki öğrenciler",
+     "kosul": "yabancı dil hazırlık programındaki notlar, sınavlar ve başarı durumu ile ilgili hususlarda",
+     "sonuc": "21/11/2022 tarihli ve 32020 sayılı Resmî Gazete’de yayımlanan İstanbul Teknik Üniversitesi Lisans İngilizce Hazırlık Programı Eğitim ve Öğretim Yönetmeliği hükümleri uygulanır",
+     "istisna": "",
+     "alinti": "Yabancı dil hazırlık programındaki notlar, sınavlar ve başarı durumu ile ilgili hususlarda; 21/11/2022 tarihli ve 32020 sayılı Resmî Gazete’de yayımlanan İstanbul Teknik Üniversitesi Lisans İngilizce Hazırlık Programı Eğitim ve Öğretim Yönetmeliği hükümleri uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Hazırlık sınıfındaki sınav notlarım hangi kurallara göre hesaplanıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Hazırlık programında başarılı olmam için ne yapmam gerekiyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yabancı dil hazırlık sınavları nasıl yapılıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Hazırlık sınıfında notlarım kim tarafından belirleniyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Hazırlık programındaki başarı durumu nasıl değerlendiriliyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "40469_madde_19": {
+   "hash": "90548b590535",
+   "etiket": "Madde 19",
+   "baslik": "Notlar ve işaretler",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "ön lisans eğitim ve öğretiminde bir derste başarısı belirlenirken",
+     "sonuc": "bağıl değerlendirme yöntemi ile belirlenir",
+     "istisna": "",
+     "alinti": "Ön lisans eğitim ve öğretiminde, öğrencinin bir dersteki başarısı, bağıl değerlendirme yöntemi ile belirlenir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bağıl değerlendirme yapılırken",
+     "sonuc": "yarıyıl içi çalışmalarında gösterdiği başarı ve yarıyıl sonu sınavında aldığı not birlikte değerlendirilir ve sınıfın genel başarı düzeyi göz önünde bulundurularak saptanır",
+     "istisna": "",
+     "alinti": "Bu değerlendirme, öğrencinin yarıyıl içi çalışmalarında gösterdiği başarı ve yarıyıl sonu sınavında aldığı not birlikte değerlendirilerek ve sınıfın genel başarı düzeyi göz önünde bulundurularak saptanır."
+    },
+    {
+     "kime": "ilgili bölümler",
+     "kosul": "en az ham not üzerindeki bağıl değerlendirme belirlenirken",
+     "sonuc": "dersi veren öğretim üyesi tarafından, notların dağılımı ve sınıf ortalaması göz önünde bulundurularak yapılır",
+     "istisna": "",
+     "alinti": "İlgili bölümler tarafından belirlenen en az ham not üzerindeki bağıl değerlendirme, dersi veren öğretim üyesi tarafından, notların dağılımı ve sınıf ortalaması göz önünde bulundurularak yapılır."
+    },
+    {
+     "kime": "bir dersten (AA), (BA+), (BA), (BB+), (BB), (CB+), (CB), (CC+) ve (CC) notlarından birini alan öğrenci",
+     "kosul": "",
+     "sonuc": "o dersi başarmış sayılır",
+     "istisna": "",
+     "alinti": "a) Bir dersten (AA), (BA+), (BA), (BB+), (BB), (CB+), (CB), (CC+) ve (CC) notlarından birisini alan öğrenci o dersi başarmış sayılır."
+    },
+    {
+     "kime": "bir dersten (DC+), (DC), (DD+) ve (DD) notlarından birini alan öğrenci",
+     "kosul": "",
+     "sonuc": "o dersi şartlı başarmış kabul edilir",
+     "istisna": "",
+     "alinti": "b) Bir dersten (DC+), (DC), (DD+) ve (DD) notlarından birisini alan öğrenci, o dersi şartlı başarmış kabul edilir."
+    },
+    {
+     "kime": "bir dersten (FF) notunu alan öğrenci",
+     "kosul": "",
+     "sonuc": "o dersten başarısız sayılır",
+     "istisna": "",
+     "alinti": "c) Bir dersten (FF) notunu alan öğrenci o dersten başarısız sayılır."
+    },
+    {
+     "kime": "bir dersten (VF) notunu alan öğrenci",
+     "kosul": "",
+     "sonuc": "yılsonu sınavına giremez ve başarısız kabul edilir",
+     "istisna": "",
+     "alinti": "ç) Bir dersten (VF) notunu alan öğrenci yılsonu sınavına giremez ve başarısız kabul edilir."
+    },
+    {
+     "kime": "kredisiz olarak alınan dersten başarılı olan öğrenci",
+     "kosul": "",
+     "sonuc": "BL işareti kullanılır",
+     "istisna": "",
+     "alinti": "a) BL: Kredisiz olarak alınan dersten başarılı."
+    },
+    {
+     "kime": "kredisiz olarak alınan dersten başarısız olan öğrenci",
+     "kosul": "",
+     "sonuc": "BZ işareti kullanılır",
+     "istisna": "",
+     "alinti": "b) BZ: Kredisiz olarak alınan dersten başarısız."
+    },
+    {
+     "kime": "kayıtlı bulundukları bir dersten 17 nci maddenin üçüncü fıkrasında belirtilen süre içerisinde çekilen öğrenci",
+     "kosul": "",
+     "sonuc": "T işareti gösterilir",
+     "istisna": "",
+     "alinti": "c) T: Öğrencilerin kayıtlı bulundukları bir dersten 17 nci maddenin üçüncü fıkrasında belirtilen süre içerisinde çekildiklerini gösteren işarettir."
+    },
+    {
+     "kime": "proje ve benzeri çalışmalarda çalışmasını belirlenen sürede bitiremeyen öğrenci",
+     "kosul": "",
+     "sonuc": "E notu verilir; çalışmanın ne zaman tamamlanacağı öğretim üyesi tarafından belirlenir",
+     "istisna": "belirlenen sürede çalışmasını tamamlayamayan öğrenciye FF notu verilir",
+     "alinti": "ç) E: Proje ve benzeri çalışmalarda, çalışmasını belirlenen sürede bitiremeyen öğrenciye verilir. Çalışmanın ne zaman tamamlanacağı öğretim üyesi tarafından belirlenir. Belirlenen sürede çalışmasını tamamlayamayan öğrenciye FF notu verilir."
+    },
+    {
+     "kime": "üniversite tarafından muaf tutulan dersler",
+     "kosul": "",
+     "sonuc": "M notu kullanılır; bu dersler ağırlıklı genel not ortalamasına katılmaz",
+     "istisna": "",
+     "alinti": "d) M: Üniversite tarafından muaf tutulan dersler için kullanılan notu ifade eder. Bu dersler ağırlıklı genel not ortalamasına katılmaz."
+    },
+    {
+     "kime": "AA notu alan öğrenci",
+     "kosul": "",
+     "sonuc": "başarı notu 4.00 ve başarı derecesi Mükemmel",
+     "istisna": "",
+     "alinti": "Mükemmel AA 4.00"
+    },
+    {
+     "kime": "BA+ notu alan öğrenci",
+     "kosul": "",
+     "sonuc": "başarı notu 3.75 ve başarı derecesi Çok iyi üzeri",
+     "istisna": "",
+     "alinti": "Çok iyi üzeri BA+ 3.75"
+    },
+    {
+     "kime": "BA notu alan öğrenci",
+     "kosul": "",
+     "sonuc": "başarı notu 3.50 ve başarı derecesi Çok iyi",
+     "istisna": "",
+     "alinti": "Çok iyi BA 3.50"
+    },
+    {
+     "kime": "BB+ notu alan öğrenci",
+     "kosul": "",
+     "sonuc": "başarı notu 3.25 ve başarı derecesi İyi üzeri",
+     "istisna": "",
+     "alinti": "İyi üzeri BB+ 3.25"
+    },
+    {
+     "kime": "CB+ notu alan öğrenci",
+     "kosul": "",
+     "sonuc": "başarı notu 2.75 ve başarı derecesi Orta üzeri",
+     "istisna": "",
+     "alinti": "Orta üzeri CB+ 2.75"
+    },
+    {
+     "kime": "CB notu alan öğrenci",
+     "kosul": "",
+     "sonuc": "başarı notu 2.50 ve başarı derecesi Orta",
+     "istisna": "",
+     "alinti": "Orta CB 2.50"
+    },
+    {
+     "kime": "CC+ notu alan öğrenci",
+     "kosul": "",
+     "sonuc": "başarı notu 2.25 ve başarı derecesi Yeterli üzeri",
+     "istisna": "",
+     "alinti": "Yeterli üzeri CC+ 2.25"
+    },
+    {
+     "kime": "CC notu alan öğrenci",
+     "kosul": "",
+     "sonuc": "başarı notu 2.00 ve başarı derecesi Yeterli",
+     "istisna": "",
+     "alinti": "Yeterli CC 2.00"
+    },
+    {
+     "kime": "DC+ notu alan öğrenci",
+     "kosul": "",
+     "sonuc": "başarı notu 1.75 ve başarı derecesi Koşullu-geçer",
+     "istisna": "",
+     "alinti": "Koşullu-geçer DC+ 1.75"
+    },
+    {
+     "kime": "DC notu alan öğrenci",
+     "kosul": "",
+     "sonuc": "başarı notu 1.50 ve başarı derecesi Koşullu-geçer",
+     "istisna": "",
+     "alinti": "Koşullu-geçer DC 1.50"
+    },
+    {
+     "kime": "DD+ notu alan öğrenci",
+     "kosul": "",
+     "sonuc": "başarı notu 1.25 ve başarı derecesi Koşullu-geçer",
+     "istisna": "",
+     "alinti": "Koşullu-geçer DD+ 1.25"
+    },
+    {
+     "kime": "DD notu alan öğrenci",
+     "kosul": "",
+     "sonuc": "başarı notu 1.00 ve başarı derecesi Koşullu-geçer",
+     "istisna": "",
+     "alinti": "Koşullu-geçer DD 1.00"
+    },
+    {
+     "kime": "FF notu alan öğrenci",
+     "kosul": "",
+     "sonuc": "başarı notu 0.00 ve başarı derecesi Başarısız",
+     "istisna": "",
+     "alinti": "Başarısız FF 0.00"
+    },
+    {
+     "kime": "VF notu alan öğrenci",
+     "kosul": "",
+     "sonuc": "başarı notu 0.00 ve başarı derecesi Vizesiz başarısız",
+     "istisna": "",
+     "alinti": "Vizesiz başarısız VF 0.00"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bir derste",
+     "sonuc": "başarı durumu başarı notu ile belirlenir",
+     "istisna": "",
+     "alinti": "Bir dersteki başarı durumu başarı notu ile belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Dersimi geçtiğimi nasıl anlarım?",
+     "kural": 4
+    },
+    {
+     "soru": "Şartlı geçme notu hangileridir?",
+     "kural": 5
+    },
+    {
+     "soru": "FF notu almak ne anlama gelir?",
+     "kural": 6
+    },
+    {
+     "soru": "Vizesiz kaldıysam ne olur?",
+     "kural": 7
+    },
+    {
+     "soru": "Dersi iptal ettirmek için ne işaret kullanılır?",
+     "kural": 10
+    },
+    {
+     "soru": "E notu alıp bitirmezsem ne olur?",
+     "kural": 11
+    },
+    {
+     "soru": "Harf notlarının puan katsayısı nedir?",
+     "kural": 13
+    }
+   ]
+  },
+  "40469_madde_20": {
+   "hash": "1cfef29be905",
+   "etiket": "Madde 20",
+   "baslik": "Gözetim listesi",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "herhangi bir yarıyıl sonunda ağırlıklı genel not ortalaması 1.80'in altında",
+     "sonuc": "öğrenci gözetim listesine alınır",
+     "istisna": "",
+     "alinti": "Herhangi bir yarıyıl sonunda ağırlıklı genel not ortalamaları 1.80’in altında olan öğrenciler gözetim listesine alınır."
+    },
+    {
+     "kime": "gözetim listesine alınan öğrenci",
+     "kosul": "bir yarıyılda",
+     "sonuc": "kredi yükü en fazla 18 olabilir",
+     "istisna": "",
+     "alinti": "Gözetim listesine alınan öğrencilerin bir yarıyıldaki kredi yükü en fazla 18 olabilir."
+    },
+    {
+     "kime": "gözetim listesinde olan öğrenci",
+     "kosul": "daha önce başarısız olduğu, şartlı başardığı ve/veya ön şartını sağladığı ders açıldığı takdirde",
+     "sonuc": "dersi yarıyıl gözetmeksizin alabilir",
+     "istisna": "",
+     "alinti": "Bu öğrenciler, açıldığı takdirde, daha önce başarısız oldukları, şartlı başardıkları ve/veya ön şartlarını sağladıkları dersleri yarıyıl gözetmeksizin alabilirler."
+    },
+    {
+     "kime": "gözetim listesinde olan öğrenci",
+     "kosul": "ağırlıklı genel not ortalamasını belirtilen düzeylerin üzerine çıkartırsa",
+     "sonuc": "normal statüde öğrenimine devam eder",
+     "istisna": "",
+     "alinti": "Gözetim listesinde iken ağırlıklı genel not ortalamalarını belirtilen düzeylerin üzerine çıkartan öğrenciler normal statüde öğrenimlerine devam ederler."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "kayıtlı bulunulan yarıyıl sonu itibarıyla ağırlıklı genel not ortalaması belirlenirken",
+     "sonuc": "alt yarıyıllardan alınamayan dersler ve 17 nci maddenin üçüncü fıkrası uyarınca çekilen dersler ağırlıklı not ortalamasına katılmaz",
+     "istisna": "",
+     "alinti": "Kayıtlı bulunulan yarıyıl sonu itibarıyla ağırlıklı genel not ortalaması belirlenirken, alt yarıyıllardan alınamayan derslerle, 17 nci maddenin üçüncü fıkrası uyarınca öğrencinin çekildiği dersler ağırlıklı not ortalamasına katılmaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Not ortalamam 1.80'in altına düştüğümde ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Gözetim listesindeyken en fazla kaç kredi alabilirim?",
+     "kural": 2
+    },
+    {
+     "soru": "Geçemediğim bir dersi tekrar alabilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Not ortalamamı yükselterek normal sisteme nasıl dönerim?",
+     "kural": 4
+    },
+    {
+     "soru": "Çektigim dersler not ortalamama girer mi?",
+     "kural": 5
+    }
+   ]
+  },
+  "40469_madde_21": {
+   "hash": "7eed23189429",
+   "etiket": "Madde 21",
+   "baslik": "Ağırlıklı genel not ortalamasının yükseltilmesi",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "genel not ortalamasını yükseltmek istiyorsa ve 14. madde hükümleri saklı kalmak koşuluyla",
+     "sonuc": "daha önce alıp başardığı dersleri tekrar alabilir; bu dersler için son alınan notlar geçerlidir",
+     "istisna": "",
+     "alinti": "Genel not ortalamasını yükseltmek isteyen öğrenci, 14 üncü maddede belirtilen hükümler saklı kalmak koşulu ile daha önce alıp başardığı dersleri tekrar alabilir. Bu dersler için son alınan notlar geçerlidir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Üniversitede aldığı derslerin bütün notları ve işaretleri",
+     "sonuc": "öğrenim belgesinde gösterilir",
+     "istisna": "",
+     "alinti": "Öğrencinin Üniversitede aldığı derslerin bütün notları ve işaretleri öğrenim belgesinde gösterilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "AA notu ile geçtiği dersleri tekrar etmek istediğinde",
+     "sonuc": "tekrar edemez",
+     "istisna": "",
+     "alinti": "Öğrenciler AA notu ile geçtikleri dersleri tekrar edemezler."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Notumu yükseltmek için geçtiğim dersi tekrar alabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Eski notlarım ve işaretlerim belgemde görünür mü?",
+     "kural": 2
+    },
+    {
+     "soru": "AA aldığım dersi tekrar okuyabilir miyim?",
+     "kural": 3
+    }
+   ]
+  },
+  "40469_madde_22": {
+   "hash": "3948aebaa5e9",
+   "etiket": "Madde 22",
+   "baslik": "Değerlendirme",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "derslere devam edecek",
+     "sonuc": "%70 oranında devam zorunludur",
+     "istisna": "",
+     "alinti": "Derslere %70, laboratuvar ve atölye gibi bağımsız uygulamalı derslere en az %80 oranında devam zorunludur."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "laboratuvar ve atölye gibi bağımsız uygulamalı derslere devam edecek",
+     "sonuc": "en az %80 oranında devam zorunludur",
+     "istisna": "",
+     "alinti": "Derslere %70, laboratuvar ve atölye gibi bağımsız uygulamalı derslere en az %80 oranında devam zorunludur."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yarıyıl içi başarı notunu ve devam koşulunu sağlamış",
+     "sonuc": "yarıyıl sonu sınavına girer",
+     "istisna": "",
+     "alinti": "Ders Başarı Ölçme ve Değerlendirme Senato Esaslarına uygun şekilde, bölümün önerisi, Meslek Yüksekokulu Kurulunun onayı ile belirlenerek açıklanmış olan yarıyıl içi başarı notunu ve devam koşulunu sağlayan öğrenci yarıyıl sonu sınavına girer."
+    },
+    {
+     "kime": "ilgili bölüm başkanlığı",
+     "kosul": "yarıyıl sonu sınavı yapılmayan ve sadece yarıyıl içi çalışmasına bağlı olarak başarı notu verilen dersler",
+     "sonuc": "belirlenir ve ilan edilir",
+     "istisna": "",
+     "alinti": "Yarıyıl sonu sınavı yapılmayan ve sadece yarıyıl içi çalışmasına bağlı olarak başarı notu verilen dersler ilgili bölüm başkanlığı tarafından belirlenir ve ilan edilir."
+    },
+    {
+     "kime": "öğretim elemanı",
+     "kosul": "yarıyıl başında",
+     "sonuc": "dersin yarıyıl içi başarı notunun ne olacağı ve ağırlıklı hesaplama değerleri ders müfredat formu üzerinde gösterilir",
+     "istisna": "",
+     "alinti": "Yarıyıl başında, dersin yarıyıl içi başarı notunun ne olacağı ve ağırlıklı hesaplama değerleri ders müfredat formu üzerinde gösterilmek zorundadır."
+    },
+    {
+     "kime": "öğretim elemanı",
+     "kosul": "akademik takvime göre",
+     "sonuc": "yarıyıl içi başarı notlarını ve yarıyıl sonu sınavına giremeyecek öğrencilerin listesini ilan eder",
+     "istisna": "",
+     "alinti": "Öğretim elemanı, yarıyıl içi başarı notlarını ve yarıyıl sonu sınavına giremeyecek öğrencilerin listesini akademik takvime göre ilan eder."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bir dersin yarıyıl içi başarı koşulunu yerine getiremeyen",
+     "sonuc": "bu dersten VF harf notu alır ve yarıyıl sonu sınavına giremez",
+     "istisna": "",
+     "alinti": "Bir dersin yarıyıl içi başarı koşulunu yerine getiremeyen öğrenci, bu dersten VF harf notu alır ve yarıyıl sonu sınavına giremez."
+    },
+    {
+     "kime": "bir dersten VF harf notu alarak başarısız olan öğrenci",
+     "kosul": "",
+     "sonuc": "o dersi tekrar almak ve yarıyıl içi başarı koşullarını sağlamak zorundadır",
+     "istisna": "",
+     "alinti": "Bir dersten VF harf notu alarak başarısız olan öğrenci, o dersi tekrar almak ve yarıyıl içi başarı koşullarını sağlamak zorundadır."
+    },
+    {
+     "kime": "yarıyıl sonu sınavının başarı notuna katkısı",
+     "kosul": "",
+     "sonuc": "%30’dan az, %60’tan fazla olamaz",
+     "istisna": "Gerekli görülen hallerde ilgili kurul kararı ile bu oranlar değiştirilebilir",
+     "alinti": "Yarıyıl sonu sınavının başarı notuna katkısı %30’dan az, %60’tan fazla olamaz. Gerekli görülen hallerde ilgili kurul kararı ile bu oranlar değiştirilebilir."
+    },
+    {
+     "kime": "öğretim elemanı",
+     "kosul": "akademik takvimde ilan edilen tarihe göre",
+     "sonuc": "öğrencilerin bir dersteki başarı durumunu gösteren listeyi açıklanır",
+     "istisna": "",
+     "alinti": "Öğrencilerin bir dersteki başarı durumunu gösteren liste, akademik takvimde ilan edilen tarihe göre öğretim elemanı tarafından açıklanır."
+    },
+    {
+     "kime": "İlgili yönetim kurulu",
+     "kosul": "gerekli gördüğü hallerde",
+     "sonuc": "bir dersin öğretim elemanından, dersle ilgili başarı durumunu yeniden değerlendirmesini isteyebilir",
+     "istisna": "",
+     "alinti": "İlgili yönetim kurulu gerektiğinde bir dersin öğretim elemanından, dersle ilgili başarı durumunu yeniden değerlendirmesini isteyebilir."
+    },
+    {
+     "kime": "dersin öğretim elemanı",
+     "kosul": "o yarıyılın sonunda akademik takvimde ilan edilen tarihe göre",
+     "sonuc": "yarıyıl içi ve yarıyıl sonu not dağılımlarının başarı durumu değerlendirme istatistikleri ilgili bölüm başkanlığına teslim edilir",
+     "istisna": "",
+     "alinti": "Yarıyıl içi ve yarıyıl sonu not dağılımlarının başarı durumu değerlendirme istatistikleri dersin öğretim elemanı tarafından ilgili bölüm başkanlığına o yarıyılın sonunda akademik takvimde ilan edilen tarihe göre teslim edilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "ağırlıklı genel not ortalaması en az 2,00 olan, bir yarıyıl sonunda o yarıyılda en az 18 kredi ders almış ve başarmış",
+     "sonuc": "sadece mezun olduğu yarıyılda kredi limiti aranılmadan onur veya yüksek onur öğrencisi olarak tanımlanır",
+     "istisna": "Herhangi bir yarıyılda not belgesinde FF veya VF bulunan öğrenci not ortalaması yeterli olsa bile o yarıyılda onur veya yüksek onur öğrencisi olamaz",
+     "alinti": "Ağırlıklı genel not ortalaması en az 2,00 olan, bir yarıyıl sonunda o yarıyılda en az 18 kredi ders almış ve başarmış öğrenci ile en az sürede mezun durumuna gelmiş olan öğrenci, sadece mezun olduğu yarıyılda kredi limiti aranılmadan; a) Yarıyıl sonu not ortalaması 3,00-3,49 arasında olan onur, b) 3,50-4,00 arasında olan yüksek onur, öğrencisi olarak tanımlanır. Bu değerlendirmeler not belgesinde yarıyıl bazında belirtilir. Herhangi bir yarıyılda not belgesinde FF veya VF bulunan öğrenci not ortalaması yeterli olsa bile o yarıyılda onur veya yüksek onur öğrencisi olamaz."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yarıyıl içi başarı notu hesaplanacaksa",
+     "sonuc": "yarıyıl içinde yapılan çalışmaların, ödevlerin, projelerin, ara sınavların, kısa sınavların ve benzeri faaliyetlerin ağırlıklı ortalaması alınır",
+     "istisna": "",
+     "alinti": "Yarıyıl içi başarı notu; yarıyıl içinde yapılan çalışmaların, ödevlerin, projelerin, ara sınavların, kısa sınavların ve benzeri faaliyetlerin ağırlıklı ortalamasıdır."
+    },
+    {
+     "kime": "ders",
+     "kosul": "dersin başarı notu belirlenirken",
+     "sonuc": "yarıyıl içi başarı notu ve yarıyıl sonu sınav notunun bağıl not sistemi ile değerlendirilmesi sonucu oluşur",
+     "istisna": "",
+     "alinti": "Bir dersin başarı notu; yarıyıl içi başarı notu ve yarıyıl sonu sınav notunun bağıl not sistemi ile değerlendirilmesi sonucu oluşur."
+    },
+    {
+     "kime": "bölüm başkanlığı",
+     "kosul": "yarıyıl başında",
+     "sonuc": "hem yarıyıl içi başarı notu hem de yarıyıl sonu sınavının ders başarı notuna katkısı ders müfredat formu aracılığı ile ilan edilir",
+     "istisna": "",
+     "alinti": "Hem yarıyıl içi başarı notu hem de yarıyıl sonu sınavının ders başarı notuna katkısı bölüm başkanlığı tarafından yarıyıl başında ders müfredat formu aracılığı ile ilan edilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Derslere kaç yüzde devam etmeliyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Lab veya atölye dersine kaç yüzde devam etmeliyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Sınava girmek için ne yapmalıyım?",
+     "kural": 3
+    },
+    {
+     "soru": "Devam şartını sağlayamazsam ne olur?",
+     "kural": 7
+    },
+    {
+     "soru": "VF aldım, tekrar alabilir miyim?",
+     "kural": 8
+    },
+    {
+     "soru": "Final sınavı notuma ne kadar katkı sağlar?",
+     "kural": 9
+    },
+    {
+     "soru": "Notlarımı kim açıklıyor?",
+     "kural": 10
+    },
+    {
+     "soru": "Onur öğrencisi olmak için ne gerekiyor?",
+     "kural": 13
+    }
+   ]
+  },
+  "40469_madde_23": {
+   "hash": "0d377d4dbd9b",
+   "etiket": "Madde 23",
+   "baslik": "Mazeretler",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "yarıyıl içi sınavlarına geçerli mazeretleri nedeniyle giremeyen ve mazeretlerinin kabul edilmesi halinde olan öğrenciler",
+     "sonuc": "mazeret sınavına alınırlar",
+     "istisna": "Senato tarafından belirlenen esaslarda tanımlanan istisnai durumlar",
+     "alinti": "Mazeretlerin kabulü ile ilgili olarak Senato tarafından belirlenen esaslarda tanımlanan istisnai durumlarda, yarıyıl içi sınavlarına geçerli mazeretleri nedeniyle giremeyen öğrenciler, mazeretlerinin kabul edilmesi halinde mazeret sınavına alınırlar."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "mazeretli sayılması için Senato tarafından belirlenen esaslara uygun olarak ilgili yönetim kurulu tarafından karar verildiği durumda",
+     "sonuc": "mazeretli olduğu yarıyıl içi sınav notu mazeret sınavından aldığı nottur",
+     "istisna": "",
+     "alinti": "Bu durumda olan öğrencilerin mazeretli olduğu yarıyıl içi sınav notu mazeret sınavından aldığı nottur."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "mazeretleri nedeniyle yarıyıl sonu sınavına giremeyen öğrenciler",
+     "sonuc": "mazeretlerinin bitimini izleyen beş iş günü içinde Meslek Yüksekokuluna başvururlar",
+     "istisna": "",
+     "alinti": "Mazeretleri nedeniyle yarıyıl sonu sınavına giremeyen öğrenciler mazeretlerinin bitimini izleyen beş iş günü içinde Meslek Yüksekokuluna başvururlar."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "geçerli mazeretlerini Senatonun belirlediği esaslara uygun olarak belgelendiren ve mazeretleri ilgili yönetim kurulu tarafından kabul edilen öğrenciler",
+     "sonuc": "yarıyıl sonu sınavlarını izleyen hafta içerisinde yapılacak yarıyıl sonu mazeret sınavına girebilirler",
+     "istisna": "",
+     "alinti": "Geçerli mazeretlerini, Senatonun belirlediği esaslara uygun olarak belgelendiren ve mazeretleri ilgili yönetim kurulunca kabul edilen öğrenciler, yarıyıl sonu sınavlarını izleyen hafta içerisinde yapılacak yarıyıl sonu mazeret sınavına girebilirler."
+    },
+    {
+     "kime": "ilişki yönetim kurulu",
+     "kosul": "mazeretlerin kabulünün takdirinde",
+     "sonuc": "yetkisi aittir",
+     "istisna": "",
+     "alinti": "Mazeretlerin kabulünün takdiri ilgili yönetim kuruluna aittir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Senato tarafından belirlenen esaslara uygun olarak mazeretli sayılması",
+     "sonuc": "ilgili yönetim kurulu tarafından karar verilir",
+     "istisna": "",
+     "alinti": "Öğrencilerin mazeretli sayılmasına Senato tarafından belirlenen esaslara uygun olarak, ilgili yönetim kurulu tarafından karar verilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Sınava giremezsem ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Mazeret sınavı notu nasıl hesaplanır?",
+     "kural": 2
+    },
+    {
+     "soru": "Final sınavını kaçırsam ne yapmalıyım?",
+     "kural": 3
+    },
+    {
+     "soru": "Mazeret sınavına ne zaman girebilirim?",
+     "kural": 4
+    },
+    {
+     "soru": "Mazeretimi kim onaylar?",
+     "kural": 5
+    }
+   ]
+  },
+  "40469_madde_24": {
+   "hash": "a976985b0640",
+   "etiket": "Madde 24",
+   "baslik": "Yarıyıl sonu sınav dönemi",
+   "kurallar": [
+    {
+     "kime": "herkes",
+     "kosul": "",
+     "sonuc": "her yarıyıl sonunda bir sınav dönemi vardır",
+     "istisna": "",
+     "alinti": "Her yarıyıl sonunda bir sınav dönemi vardır."
+    },
+    {
+     "kime": "ilişki yönetim kurulu",
+     "kosul": "sınav dönemi içinde ilgili yönetim kurulunca kabul edilecek nedenlerle sınavı yapılamayan dersler varsa",
+     "sonuc": "o sınav dönemine süre eklenir",
+     "istisna": "",
+     "alinti": "Sınav dönemi içinde ilgili yönetim kurulunca kabul edilecek nedenlerle sınavı yapılamayan dersler için o sınav dönemine süre eklenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Sınav dönemi ne zaman başlar?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınava giremezsem ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Sınav süresi uzatılabilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Kim sınav süresini uzatır?",
+     "kural": 2
+    },
+    {
+     "soru": "Sınav dönemi ne kadar sürer?",
+     "kural": 1
+    }
+   ]
+  },
+  "40469_madde_25": {
+   "hash": "ab252a939d48",
+   "etiket": "Madde 25",
+   "baslik": "Sınav programları ve sınavların yeri",
+   "kurallar": [
+    {
+     "kime": "öğrenci işleri daire başkanlığı",
+     "kosul": "yarıyıl sonu sınav programları",
+     "sonuc": "sınav dönemi başlamadan en az iki hafta önce ilan edilir",
+     "istisna": "",
+     "alinti": "Yarıyıl sonu sınav programları, öğrenci işleri daire başkanlığı tarafından, sınav dönemi başlamadan en az iki hafta önce ilan edilir."
+    },
+    {
+     "kime": "",
+     "kosul": "sınavlar",
+     "sonuc": "programda gösterilen gün, yer ve saatte Üniversite binalarında yapılır",
+     "istisna": "",
+     "alinti": "Sınavlar, programda gösterilen gün, yer ve saatte Üniversite binalarında yapılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Sınav programı ne zaman açıklanır?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınav programını kimler hazırlar?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınavlar nerede yapılır?",
+     "kural": 2
+    },
+    {
+     "soru": "Sınav günü ve saati nasıl öğrenilir?",
+     "kural": 2
+    }
+   ]
+  },
+  "40469_madde_26": {
+   "hash": "ec19a2f9f457",
+   "etiket": "Madde 26",
+   "baslik": "Sınav şekli",
+   "kurallar": [
+    {
+     "kime": "yarıyıl sonu sınavları",
+     "kosul": "",
+     "sonuc": "genelde yazılı olarak yapılır",
+     "istisna": "",
+     "alinti": "Yarıyıl sonu sınavları genelde yazılı olarak yapılır."
+    },
+    {
+     "kime": "bölümlerden gelen istek üzerine ilgili kurullar",
+     "kosul": "",
+     "sonuc": "sınavın sözlü veya sözlü-yazılı veya proje değerlendirme ve/veya sunum olarak yapılmasına karar verebilir",
+     "istisna": "",
+     "alinti": "Ancak bölümlerden gelecek istek üzerine ilgili kurullar sınavın sözlü veya sözlü-yazılı veya proje değerlendirme ve/veya sunum olarak yapılmasına karar verebilir."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "sınav şekli ile ilgili karar alınırsa",
+     "sonuc": "yarıyılın başında verilen başarı değerlendirme formunda ilan edilir",
+     "istisna": "",
+     "alinti": "Bu yöndeki karar yarıyılın başında öğrencilere verilen başarı değerlendirme formunda ilan edilir."
+    },
+    {
+     "kime": "o dersi vermekle görevli öğretim üyesi veya öğretim görevlisi, okutman ve benzeri kişiler",
+     "kosul": "",
+     "sonuc": "sınavları düzenler ve yönetir",
+     "istisna": "",
+     "alinti": "Sınavları, o dersi vermekle görevli öğretim üyesi veya öğretim görevlisi, okutman ve benzeri kişiler düzenler ve yönetir."
+    },
+    {
+     "kime": "sorumlu öğretim üyesi veya öğretim görevlisi, okutman",
+     "kosul": "sınav günü Üniversitede bulunmaması halinde",
+     "sonuc": "sınavı kimin yapacağı bölüm başkanı tarafından belirlenir",
+     "istisna": "",
+     "alinti": "Sorumlu öğretim üyesi veya öğretim görevlisi, okutmanın sınav günü Üniversitede bulunmaması halinde, sınavı kimin yapacağı bölüm başkanı tarafından belirlenir."
+    },
+    {
+     "kime": "Meslek Yüksekokulundaki bütün öğretim elemanları",
+     "kosul": "sınavların düzenli bir biçimde yürütülebilmesi için",
+     "sonuc": "görevlendirilebilir",
+     "istisna": "",
+     "alinti": "Sınavların düzenli bir biçimde yürütülebilmesi için Meslek Yüksekokulundaki bütün öğretim elemanları görevlendirilebilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Final sınavı yazılı mı yoksa sözlü mü olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınav şekli kim tarafından belirlenir?",
+     "kural": 2
+    },
+    {
+     "soru": "Sınav türü öğrencilere nereden öğrenilebilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Sınavı kim düzenler ve yönetir?",
+     "kural": 4
+    },
+    {
+     "soru": "Öğretim elemanı sınav günü yoksa kim sınavı yapar?",
+     "kural": 5
+    },
+    {
+     "soru": "Sınavın düzenli yürütülmesi için kimler görevlendirilebilir?",
+     "kural": 6
+    }
+   ]
+  },
+  "40469_madde_27": {
+   "hash": "ba265f9c73a3",
+   "etiket": "Madde 27",
+   "baslik": "Sınav sonuçlarına itiraz ve not değişikliği",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "bir dersteki başarı durumu sonucuna itiraz etmek istiyorsa",
+     "sonuc": "dersin başarı durumu listesinin ilan edilmesinden itibaren beş iş günü içerisinde Meslek Yüksekokulu Müdürlüğüne yazılı olarak başvurur",
+     "istisna": "",
+     "alinti": "Öğrenci, bir dersteki başarı durumu sonucuna, dersin başarı durumu listesinin ilan edilmesinden itibaren beş iş günü içerisinde, Meslek Yüksekokulu Müdürlüğüne yazılı olarak başvurarak itiraz edebilir."
+    },
+    {
+     "kime": "Meslek Yüksekokulu Müdürlüğü",
+     "kosul": "öğrencinin itirazı ile dersin öğretim elemanına öğrencinin başarı notuna katkısı bulunan bütün çalışmaların tekrar incelenmesi",
+     "sonuc": "öğrencinin itirazını ve öğretim elemanının yaptığı yeni değerlendirmeyi iki hafta içinde ilgili yönetim kurulu karara bağlar",
+     "istisna": "",
+     "alinti": "Meslek Yüksekokulu Müdürlüğü, dersin öğretim elemanına öğrencinin başarı notuna katkısı bulunan bütün çalışmaları tekrar inceleterek, öğrencinin itirazını ve öğretim elemanının yaptığı yeni değerlendirmeyi iki hafta içinde ilgili yönetim kurulunda karara bağlar."
+    },
+    {
+     "kime": "öğretim elemanı",
+     "kosul": "ilan edilen notun değiştirilmesini istiyorsa",
+     "sonuc": "iki hafta içerisinde Meslek Yüksekokulu Müdürlüğüne yazılı olarak başvurur",
+     "istisna": "",
+     "alinti": "İlan edilen notun değiştirilmesini isteyen öğretim elemanı iki hafta içerisinde Meslek Yüksekokulu Müdürlüğüne yazılı olarak başvurur."
+    },
+    {
+     "kime": "ilişki yönetim kurulu",
+     "kosul": "öğretim elemanının notun değiştirilmesine ilişkin talebi",
+     "sonuc": "iki hafta içerisinde karara bağlar",
+     "istisna": "",
+     "alinti": "İlgili yönetim kurulu öğretim elemanının notun değiştirilmesine ilişkin talebini iki hafta içerisinde karara bağlar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Notuma itiraz etmek istiyorum, kaç gün içinde başvurabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Itirazımı nereye yazılı olarak yapmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Itirazımın sonucunu ne zaman öğrenebilirim?",
+     "kural": 2
+    },
+    {
+     "soru": "Öğretim elemanı notumu değiştirmek isterse ne yapmalı?",
+     "kural": 3
+    },
+    {
+     "soru": "Not değişikliği talebi ne zaman sonuçlanır?",
+     "kural": 4
+    }
+   ]
+  },
+  "40469_madde_28": {
+   "hash": "f3b0071d6e2e",
+   "etiket": "Madde 28",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "ders, uygulama, laboratuvar, proje, seminer ve atölye",
+     "kosul": "",
+     "sonuc": "öğretim bakımından değerlendirilmesi birim kredi üzerinden yapılır",
+     "istisna": "",
+     "alinti": "Ders, uygulama, laboratuvar, proje, seminer ve atölyenin öğretim bakımından değerlendirilmesi birim kredi üzerinden yapılır."
+    },
+    {
+     "kime": "dersler ve seminerler",
+     "kosul": "bir yarıyıl süre ile haftada bir ders saati",
+     "sonuc": "bir kredidir",
+     "istisna": "",
+     "alinti": "Derslerin ve seminerlerin, bir yarıyıl süre ile haftada bir ders saati, bir kredidir."
+    },
+    {
+     "kime": "uygulama, laboratuvar, proje ve atölye çalışmaları",
+     "kosul": "haftada bir saati",
+     "sonuc": "yarım kredi olarak kabul edilir",
+     "istisna": "",
+     "alinti": "Uygulama, laboratuvar, proje ve atölye çalışmalarının haftada bir saati, yarım kredi olarak kabul edilir."
+    },
+    {
+     "kime": "sertifika almaya yönelik dersler",
+     "kosul": "Senatonun kararı ile",
+     "sonuc": "kredisiz olarak açılabilir",
+     "istisna": "",
+     "alinti": "Senatonun kararı ile sertifika almaya yönelik dersler kredisiz olarak açılabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bir haftada bir saat ders alıyorsam kaç kredi olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Uygulama dersi haftada bir saatse kaç kredi verir?",
+     "kural": 3
+    },
+    {
+     "soru": "Sertifika dersleri kredisiz olabilir mi?",
+     "kural": 4
+    },
+    {
+     "soru": "Seminerler nasıl kredilendirilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Laboratuvar saati için kredi nasıl hesaplanır?",
+     "kural": 3
+    }
+   ]
+  },
+  "40469_madde_29": {
+   "hash": "1e87fe41f41f",
+   "etiket": "Madde 29",
+   "baslik": "Ağırlıklı genel not ortalaması",
+   "kurallar": [
+    {
+     "kime": "öğrenim belgeleri",
+     "kosul": "",
+     "sonuc": "ağırlıklı genel not ortalaması virgülden sonra iki hane ile gösterilir",
+     "istisna": "",
+     "alinti": "Ağırlıklı genel not ortalaması; öğrenim belgelerinde virgülden sonra iki hane ile gösterilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Not ortalamam kaçıyla yazılacak?",
+     "kural": 1
+    },
+    {
+     "soru": "Virgülden sonra kaç basamak gösterilecek?",
+     "kural": 1
+    },
+    {
+     "soru": "Belgemde not ortalaması nasıl görünür?",
+     "kural": 1
+    },
+    {
+     "soru": "Not ortalamam yuvarlanacak mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Not ortalamam kaç hane olacak?",
+     "kural": 1
+    }
+   ]
+  },
+  "40469_madde_30": {
+   "hash": "10c64069dece",
+   "etiket": "Madde 30",
+   "baslik": "Öğretimi bitirme",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "kayıtlı olduğu programın öğretim planında gösterilen zorunlu derslerle, ders planında yer alan toplam krediyi sağlayacak şekilde seçmeli dersleri alan ve başaran, ağırlıklı genel not ortalamasını en az 2.00 düzeyine çıkarmış, bu Yönetmelikte belirtilen stajlar dahil, bütün çalışmalarını başarmış ve aldığı kredilerin, % 30 İngilizce programında en az % 30’unu İngilizce derslerden alarak tamamlamış",
+     "sonuc": "öğrenimini bitirmiş/tamamlamış sayılır ve kendisine 11 inci maddede belirtilen diploma verilir",
+     "istisna": "",
+     "alinti": "Kayıtlı olduğu programın öğretim planında gösterilen zorunlu derslerle, ders planında yer alan toplam krediyi sağlayacak şekilde seçmeli dersleri alan ve başaran, ağırlıklı genel not ortalamasını en az 2.00 düzeyine çıkarmış, bu Yönetmelikte belirtilen stajlar dahil, bütün çalışmaları başarmış ve aldığı kredilerin, % 30 İngilizce programında en az % 30’unu İngilizce derslerden alarak tamamlamış öğrenci, öğrenimini bitirmiş/tamamlamış sayılır ve kendisine 11 inci maddede belirtilen diploma verilir."
+    },
+    {
+     "kime": "kayıtlı oldukları programlarını yukarıda belirtilen şekilde tamamlayanlar",
+     "kosul": "",
+     "sonuc": "ilgili programları, aldıkları ders, proje, laboratuvar ve benzeri çalışmalarını, başarı notları ve ağırlıklı genel not ortalamasını, gözetim, iyi durum, onur ve yüksek onur listelerinde olduklarını gösteren bir öğrenim belgesi/transkript verilir",
+     "istisna": "",
+     "alinti": "Kayıtlı oldukları programlarını yukarıda belirtilen şekilde tamamlayanlara, ilgili programları, aldıkları ders, proje, laboratuvar ve benzeri çalışmalarını, başarı notları ve ağırlıklı genel not ortalamasını, gözetim, iyi durum, onur ve yüksek onur listelerinde olduklarını gösteren bir öğrenim belgesi/transkript verilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "İngilizce alarak başardığı dersler varsa",
+     "sonuc": "öğrenim belgesinde, öğrencinin İngilizce alarak başardığı dersler ayrıca belirtilir",
+     "istisna": "",
+     "alinti": "Öğrenim belgesinde, öğrencinin İngilizce alarak başardığı dersler ayrıca belirtilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Not ortalamam kaç olmalı?",
+     "kural": 1
+    },
+    {
+     "soru": "Stajımı bitirmemişsem mezun olabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "İngilizce ders almak zorunda mıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Transkriptimde neler yer alır?",
+     "kural": 2
+    },
+    {
+     "soru": "İngilizce derslerim belgemde görünür mü?",
+     "kural": 3
+    }
+   ]
+  },
+  "40469_madde_31": {
+   "hash": "f4bc1d71e32e",
+   "etiket": "Madde 31",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "İlgili akademik birimin onayı ile geçici bir süre için kayıtlı olduğu programa/programlara ara vermek istiyorsa",
+     "sonuc": "İzin verilir",
+     "istisna": "",
+     "alinti": "İzin, öğrencilerin ilgili akademik birimlerin onayı ile geçici bir süre için kayıtlı oldukları programa/programlara ara vermeleridir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "İzin başvurusu yapmak istiyorsa",
+     "sonuc": "Başvuru tarihinde kayıtlı veya izinli statüde olması zorunludur",
+     "istisna": "",
+     "alinti": "İzin başvurusu yapılabilmesi için başvuru tarihinde öğrencinin kayıtlı veya izinli statüde olması zorunludur."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Sağlık raporları ile belgelenmiş sağlıkla ilgili mazereti varsa",
+     "sonuc": "İlgili yönetim kurulu kararıyla izin verilebilir",
+     "istisna": "",
+     "alinti": "a) Öğrencinin sağlık raporları ile belgelenmiş sağlıkla ilgili mazeretinin olması."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "2547 sayılı Kanunun 7 nci maddesi uyarınca eğitim ve öğretimin aksaması sonucunu doğuracak olaylar nedeniyle Yükseköğretim Kurulunca eğitim ve öğretime ara verilmesi",
+     "sonuc": "İlgili yönetim kurulu kararıyla izin verilebilir",
+     "istisna": "",
+     "alinti": "b) 2547 sayılı Kanunun 7 nci maddesi uyarınca eğitim ve öğretimin aksaması sonucunu doğuracak olaylar nedeniyle Yükseköğretim Kurulunca eğitim ve öğretime ara verilmesi."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Mahallin en büyük mülki idare amirince verilecek bir belge ile belgelenmiş tabii afetler nedeniyle öğrenimine ara vermek zorunda kalmışsa",
+     "sonuc": "İlgili yönetim kurulu kararıyla izin verilebilir",
+     "istisna": "Mahallin en büyük mülki idare amirince verilecek bir belge ile belgelenmiş olması şartı",
+     "alinti": "c) Mahallin en büyük mülki idare amirince verilecek bir belge ile belgelenmiş olması şartı ile tabii afetler nedeniyle öğrencinin öğrenimine ara vermek zorunda kalmış olması."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Tutukluluk halindeyse",
+     "sonuc": "İlgili yönetim kurulu kararıyla izin verilebilir",
+     "istisna": "",
+     "alinti": "ç) Öğrencinin tutukluluk hali."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Yükseköğretim kurumundan çıkarma cezası almasını gerektirmeyen mahkûmiyet halindeyse",
+     "sonuc": "İlgili yönetim kurulu kararıyla izin verilebilir",
+     "istisna": "",
+     "alinti": "d) Öğrencinin, yükseköğretim kurumundan çıkarma cezası almasını gerektirmeyen mahkûmiyet halinin olması."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Askere alınmışsa",
+     "sonuc": "İlgili yönetim kurulu kararıyla izin verilebilir",
+     "istisna": "",
+     "alinti": "e) Öğrencinin askere alınması."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "İlgili birim yönetim kurulunun haklı ve geçerli kabul edeceği diğer nedenler ortaya çıkarsa",
+     "sonuc": "İlgili yönetim kurulu kararıyla izin verilebilir",
+     "istisna": "",
+     "alinti": "f) İlgili birim yönetim kurulunun haklı ve geçerli kabul edeceği diğer nedenlerin ortaya çıkması."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Öğrenimini sürdürmesine engel teşkil eden ekonomik sebeplerin varlığı",
+     "sonuc": "İlgili yönetim kurulu kararıyla izin verilebilir",
+     "istisna": "",
+     "alinti": "g) Öğrencinin öğrenimini sürdürmesine engel teşkil eden ekonomik sebeplerin varlığı."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Birinci fıkrada yer alan nedenlerle izin istenilmesi halinde",
+     "sonuc": "Olayın meydana gelmesinden itibaren en geç otuz gün içinde, bağlı bulunduğu Meslek Yüksekokuluna başvurması ve olayı gerekli belgelerle kanıtlaması zorunludur",
+     "istisna": "",
+     "alinti": "Birinici fıkrada yer alan nedenlerle izin istenilmesi halinde öğrencinin, olayın meydana gelmesinden itibaren en geç otuz gün içinde, bağlı bulunduğu Meslek Yüksekokuluna başvurması ve olayı gerekli belgelerle kanıtlaması zorunludur."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Hastalık, doğal afetler, tutukluluk, mahkûmiyet ve askerlik tecilinin kaldırılması gibi önceden öngörülemeyen ve bilinemeyen nedenlerle yarıyıl süresi içinde izin istenilmesi halinde",
+     "sonuc": "İzin verilebilir",
+     "istisna": "",
+     "alinti": "Hastalık, doğal afetler, tutukluluk, mahkûmiyet ve askerlik tecilinin kaldırılması gibi önceden öngörülemeyen ve bilinemeyen nedenlerle yarıyıl süresi içinde de izin verilebilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Belirtilen nedenler sınav döneminde ortaya çıkarsa",
+     "sonuc": "Aynı usulle işlem yapılır",
+     "istisna": "",
+     "alinti": "Belirtilen nedenlerin sınav döneminde ortaya çıkması halinde, aynı usulle işlem yapılır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Yarıyıl içinde izin verilmesi halinde",
+     "sonuc": "Öğrenci yarıyıl başından itibaren izinli sayılır",
+     "istisna": "",
+     "alinti": "Yarıyıl içinde izin verilmesi halinde, öğrenci yarıyıl başından itibaren izinli sayılır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Ekonomik nedenler ve ilgili yönetim kurullarınca önceden öngörülemeyen ve bilinemeyen nedenler haricinde ki kabul edilebilecek diğer nedenlerle izin istenilmesi halinde",
+     "sonuc": "İzin ancak yarıyıl başında verilebilir",
+     "istisna": "Ekonomik nedenler ve ilgili yönetim kurullarınca önceden öngörülemeyen ve bilinemeyen nedenler",
+     "alinti": "Ekonomik nedenler ve ilgili yönetim kurullarınca önceden öngörülemeyen ve bilinemeyen nedenler haricinde ki kabul edilebilecek diğer nedenlerle izin ancak yarıyıl başında verilebilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Kayıt işlemleri tamamlandıktan sonraki otuz gün içinde izin başvurusu yapılması, nedenlerinin açıklanması ve belgelenmesi",
+     "sonuc": "İzin başvurusu işleme konulur",
+     "istisna": "Ani hastalık ve beklenmedik haller dışında bu süreler bittikten sonra yapılacak başvurular işleme konulmaz",
+     "alinti": "Bu durumda izin için başvurunun, nedenlerinin açıklanması ve belgelenmesinin kayıt işlemleri tamamlandıktan sonraki otuz gün içinde yapılması zorunludur."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Öğretim süresince toplam olarak en çok dört yarıyıl izin verilmesi halinde",
+     "sonuc": "İzin verilir",
+     "istisna": "Ekonomik nedenlerle verilen izinler dışında bu madde de belirtilen diğer nedenlerin devamı halinde, ilgili Yönetim Kurulunca iznin uzatılması yoluna gidilebilir",
+     "alinti": "Bir öğrenciye öğretim süresince toplam olarak en çok dört yarıyıl izin verilebilir. Ancak ekonomik nedenlerle verilen izinler dışında bu madde de belirtilen diğer nedenlerin devamı halinde, ilgili Yönetim Kurulunca iznin uzatılması yoluna gidilebilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Askerlik, tutukluluk ve mahkûmiyet durumlarında",
+     "sonuc": "İzin, bu hallerin süresi kadardır",
+     "istisna": "",
+     "alinti": "Askerlik, tutukluluk ve mahkûmiyet durumlarında ise izin, bu hallerin süresi kadardır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "İzinli öğrenci Üniversiteye girişte verdiği belgeler",
+     "sonuc": "Geri verilmez",
+     "istisna": "",
+     "alinti": "İzinli öğrencilerin Üniversiteye girişte verdiği belgeler geri verilmez."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Ekonomik nedenler, yurt dışında yabancı dil öğrenimi için verilen izinler ve ilgili yönetim kurullarınca kabul edilebilecek diğer nedenlerle öğrencilere verilen ve kararda süreden sayıldığı belirtilen izinler hariç olmak üzere bu maddede belirtilen diğer nedenlerle izin ve hakların saklı tutulması halinde",
+     "sonuc": "Öğrencinin öğrenim süresi ve ek süresi işlemez ve bu süreler azami öğretim sürelerinin hesabında dikkate alınmaz",
+     "istisna": "Ekonomik nedenler, yurt dışında yabancı dil öğrenimi için verilen izinler ve ilgili yönetim kurullarınca kabul edilebilecek diğer nedenlerle öğrencilere verilen ve kararda süreden sayıldığı belirtilen izinler",
+     "alinti": "Ekonomik nedenler, yurt dışında yabancı dil öğrenimi için verilen izinler ve ilgili yönetim kurullarınca kabul edilebilecek diğer nedenlerle öğrencilere verilen ve kararda süreden sayıldığı belirtilen izinler hariç olmak üzere bu maddede belirtilen diğer nedenlerle izin ve hakların saklı tutulması halinde öğrencinin öğrenim süresi ve ek süresi işlemez ve bu süreler azami öğretim sürelerinin hesabında dikkate alınmaz."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "İzin süresi içinde",
+     "sonuc": "Öğrenci izinli sayılır ve tüm öğrencilik hakları saklı tutulur",
+     "istisna": "",
+     "alinti": "Bu süre içinde öğrenciler izinli sayılır ve tüm öğrencilik hakları saklı tutulur."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "İzin süresince",
+     "sonuc": "Öğrenci eğitim ve öğretim faaliyetleri ile sınavlara katılamaz",
+     "istisna": "",
+     "alinti": "İzin süresince öğrenci eğitim ve öğretim faaliyetleri ile sınavlara katılamaz."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "İzni bittiğinde",
+     "sonuc": "İzne ayrıldığı öğretim durumundan başlayarak öğrenciliğe devam eder",
+     "istisna": "",
+     "alinti": "Öğrenci, izni bittiğinde izne ayrıldığı öğretim durumundan başlayarak öğrenciliğe devam eder."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "ani hastalık ve beklenmedik haller dışında, izin başvuru süreleri bittikten sonra başvuru yapılması",
+     "sonuc": "başvuru işleme konulmaz",
+     "istisna": "ani hastalık ve beklenmedik haller",
+     "alinti": "Ani hastalık ve beklenmedik haller dışında bu süreler bittikten sonra yapılacak başvurular işleme konulmaz."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "psikolojik rahatsızlıklar nedeniyle tüm öğretim süresi içinde devamsızlığı iki yılı aşmak ve bu durumu bir sağlık kuruluşundan alınacak sağlık raporu ile belgelendirmek",
+     "sonuc": "öğrenimine devam etmek istediği takdirde yeniden sağlık raporu alması istenir",
+     "istisna": "",
+     "alinti": "Psikolojik rahatsızlıklar nedeni ile tüm öğretim süresi içinde devamsızlığı iki yılı aşan ve bu durumunu bir sağlık kuruluşundan alınacak sağlık raporu ile belgelendiren öğrencilerden, öğrenimlerine devam etmek istedikleri takdirde, yeniden sağlık raporu almaları istenir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yeni sağlık raporu ilgili yönetim kurulu tarafından incelenmek",
+     "sonuc": "öğrencinin öğrenimine devam edip edemeyeceğine karar verilir",
+     "istisna": "",
+     "alinti": "Bu rapor, ilgili yönetim kurulunca incelendikten sonra, öğrencinin öğrenimine devam edip edemeyeceğine karar verilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "İzin almak için ne zaman başvurmalıyım?",
+     "kural": 11
+    },
+    {
+     "soru": "En fazla kaç yarıyıl izin alabilirim?",
+     "kural": 17
+    },
+    {
+     "soru": "İzinliyken sınava girebilir miyim?",
+     "kural": 22
+    },
+    {
+     "soru": "İzinim bittiğinde nereden devam ederim?",
+     "kural": 23
+    },
+    {
+     "soru": "Hastalık sebebiyle ortadan yarım yarıyıl izin alabilir miyim?",
+     "kural": 12
+    },
+    {
+     "soru": "İzinliyken ders işlememeye devam edebilir miyim?",
+     "kural": 22
+    },
+    {
+     "soru": "İzin başvurusu yaparken neye ihtiyacım var?",
+     "kural": 11
+    },
+    {
+     "soru": "İzinliyken okula girebilirim mi?",
+     "kural": 19
+    },
+    {
+     "soru": "İki yıldan fazla devamsız kaldım, tekrar derslere devam edebilir miyim?",
+     "kural": 25
+    },
+    {
+     "soru": "Sağlık raporum var, devam etmek için yeni rapor lazım mı?",
+     "kural": 25
+    },
+    {
+     "soru": "Yeni raporu kim inceleyecek?",
+     "kural": 26
+    },
+    {
+     "soru": "Rapor onaylandıysa derslere devam edebilir miyim?",
+     "kural": 26
+    }
+   ]
+  },
+  "40469_madde_32": {
+   "hash": "1da46f156486",
+   "etiket": "Madde 32",
+   "baslik": "Üniversiteden ayrılma",
+   "kurallar": [
+    {
+     "kime": "kendi isteği ile Üniversiteden ayrılacak öğrenci",
+     "kosul": "",
+     "sonuc": "öğrenci işleri daire başkanlığına yazılı olarak başvurur",
+     "istisna": "",
+     "alinti": "Kendi isteği ile Üniversiteden ayrılacak öğrenci, öğrenci işleri daire başkanlığına yazılı olarak başvurur."
+    },
+    {
+     "kime": "2547 sayılı Kanunun 54 üncü maddesine göre yükseköğretim kurumundan çıkarma cezası almış öğrenciler",
+     "kosul": "ilişkili birim yönetim kurulu kararıyla",
+     "sonuc": "Üniversite ile ilişkileri kesilir",
+     "istisna": "",
+     "alinti": "Öğrencilerin, 2547 sayılı Kanunun 54 üncü maddesine göre yükseköğretim kurumundan çıkarma cezası almış olmaları halinde ilgili birim yönetim kurulu kararıyla Üniversite ile ilişikleri kesilir."
+    },
+    {
+     "kime": "azami süreler içinde katkı payı veya öğrenim ücretinin ödenmemesi ile kayıt yenilenemeyen öğrenciler",
+     "kosul": "",
+     "sonuc": "ilişkileri kesilmez",
+     "istisna": "",
+     "alinti": "Azami süreler içinde katkı payı veya öğrenim ücretinin ödenmemesi ile kayıt yenilenmemesi nedeniyle öğrencilerin ilişikleri kesilmez."
+    },
+    {
+     "kime": "dört yıl üst üste katkı payı veya öğrenim ücretinin ödenmemesi ile kayıt yenilenemeyen öğrenciler",
+     "kosul": "Senatonun kararı ve Yükseköğretim Kurulunun onayı ile",
+     "sonuc": "ilişkileri kesilebilir",
+     "istisna": "",
+     "alinti": "Ancak Senatonun kararı ve Yükseköğretim Kurulunun onayı ile dört yıl üst üste katkı payı veya öğrenim ücretinin ödenmemesi ile kayıt yenilenmemesi nedeniyle öğrencilerin ilişikleri kesilebilir."
+    },
+    {
+     "kime": "ilişiği kesilen öğrenciler",
+     "kosul": "yazılı olarak başvurmaları halinde",
+     "sonuc": "durumlarını gösteren bir belge verilir",
+     "istisna": "",
+     "alinti": "İlişiği kesilen öğrencilere, yazılı olarak başvurmaları halinde durumlarını gösteren bir belge verilir."
+    },
+    {
+     "kime": "Üniversiteye kayıt sırasında belgeler veren öğrenciler",
+     "kosul": "",
+     "sonuc": "sadece lise diploması geri verilir",
+     "istisna": "",
+     "alinti": "Üniversiteye kayıt sırasında verdikleri belgelerden sadece lise diploması geri verilir."
+    },
+    {
+     "kime": "diplomanın bir fotokopisi",
+     "kosul": "üzerine öğrencinin aslını elden aldığına dair yazılı beyanı alındıktan sonra",
+     "sonuc": "öğrencinin dosyasında saklanır",
+     "istisna": "",
+     "alinti": "Diplomanın bir fotokopisi, üzerine öğrencinin aslını elden aldığına dair yazılı beyanı alındıktan sonra öğrencinin dosyasında saklanır."
+    },
+    {
+     "kime": "üniversiteden yatay geçiş yolu ile ayrılanların dosya muhteviyatı",
+     "kosul": "geçiş yaptığı yükseköğretim kurumunun yazısı üzerine",
+     "sonuc": "ilişkili birime gönderilir",
+     "istisna": "",
+     "alinti": "Üniversiteden yatay geçiş yolu ile ayrılanların dosya muhteviyatı, geçiş yaptığı yükseköğretim kurumunun yazısı üzerine ilgili birime gönderilir."
+    },
+    {
+     "kime": "gönderilen belgelerin tümünün birer fotokopisi",
+     "kosul": "",
+     "sonuc": "öğrencinin dosyasında saklanır",
+     "istisna": "",
+     "alinti": "Gönderilen belgelerin tümünün birer fotokopisi öğrencinin dosyasında saklanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Okulu terk etmek istersem ne yapmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Çıkarma cezası alınırsa üniversiteden çıkarılamaz mı?",
+     "kural": 2
+    },
+    {
+     "soru": "Ücreti ödemeyince kayıt iptal olur mu?",
+     "kural": 3
+    },
+    {
+     "soru": "Dört yıl üst üste ücret ödenmezse ne olur?",
+     "kural": 4
+    },
+    {
+     "soru": "Çıkarıldıktan sonra belge alabilir miyim?",
+     "kural": 5
+    },
+    {
+     "soru": "Verdiğim belgelerden neyi geri alabilirim?",
+     "kural": 6
+    },
+    {
+     "soru": "Diplomanın kopyası dosyada kalır mı?",
+     "kural": 7
+    },
+    {
+     "soru": "Başka bir üniversiteye geçiş yaparsam dosyam nereye gider?",
+     "kural": 8
+    },
+    {
+     "soru": "Gönderilen belgelerin kopyası dosyada mı kalır?",
+     "kural": 9
+    }
+   ]
+  },
+  "40469_madde_33": {
+   "hash": "9df2447d6535",
+   "etiket": "Madde 33",
+   "baslik": "Yaz öğretimi",
+   "kurallar": [
+    {
+     "kime": "Senato",
+     "kosul": "",
+     "sonuc": "Yaz öğretiminde uyulacak esasları belirler",
+     "istisna": "",
+     "alinti": "Yaz öğretiminde uyulacak esaslar Senato tarafından belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yaz dersleri nasıl yapılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz okulunda neler dikkat edilmeli?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz döneminde nasıl ders alınır?",
+     "kural": 1
+    }
+   ]
+  },
+  "40469_madde_34": {
+   "hash": "a6361f3a98b7",
+   "etiket": "Madde 34",
+   "baslik": "Tebligat",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "her türlü tebligat yapılırken",
+     "sonuc": "öğrencinin üniversiteye kayıt sırasında bildirdiği ya da öğrenci bilgi sisteminde güncellediği posta adresine taahhütlü olarak yapılması veya üniversite tarafından verilen resmî kullanıcı adına tanımlanmış e-posta adresine gönderilmesi veya meslek yüksekokulunda ilan edilmesi suretiyle tamamlanmış sayılır",
+     "istisna": "",
+     "alinti": "Her türlü tebligat, öğrencinin Üniversiteye kayıt sırasında bildirdiği ya da daha sonra öğrenci bilgi sisteminde güncellediği posta adresine taahhütlü olarak yapılmak veya Üniversite tarafından verilen resmî kullanıcı adına tanımlanmış e-posta adresine gönderilmek veya Meslek Yüksekokulunda ilan edilmek suretiyle tamamlanmış sayılır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "üniversite tarafından verilen resmî e-posta adresini aktif durumda tutmak, sürekli e-postalarını takip etmek, üniversiteye kayıt sırasında bildirdiği adresi değiştirdiği takdirde yeni adresini öğrenci bilgi sistemi üzerinden güncellemek zorundadır",
+     "istisna": "",
+     "alinti": "Öğrenci, Üniversite tarafından verilen resmî e-posta adresini aktif durumda tutmak, sürekli e-postalarını takip etmek, Üniversiteye kayıt sırasında bildirdiği adresi değiştirdiği takdirde yeni adresini öğrenci bilgi sistemi üzerinden güncellemek zorundadır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "öğrencinin takip etmemesi nedeniyle e-postanın gönderildiği resmî e-posta adresinin aktif olmaması nedeniyle okunmamış tebligatlar veya yanlış/eksik adres beyan edilmiş adrese yapılmış tebligatlar",
+     "sonuc": "tebliğ edilmiş sayılır",
+     "istisna": "",
+     "alinti": "Öğrencinin takip etmemesi nedeniyle e-postanın gönderildiği resmî e-posta adresinin aktif olmaması nedeniyle okunmamış tebligatlar veya yanlış/eksik adres beyan edilmiş adrese yapılmış tebligatlar tebliğ edilmiş sayılır."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "öğrencilerin genelini ilgilendiren yönetmelik, yönerge, senato esasları, akademik işlemler ve değişiklikler ve diğer işlemler ile ilgili düzenlemeler",
+     "sonuc": "üniversitenin resmi web sitesinde yayımlanır; öğrenci duyuruları takip etmekle yükümlüdür",
+     "istisna": "",
+     "alinti": "Öğrencilerin genelini ilgilendiren yönetmelik, yönerge, senato esasları, akademik işlemler ve değişiklikler ve sair işlemler ile ilgili düzenlemeler, Üniversitenin resmi web sitesinde yayımlanır. Öğrenci duyuruları takip etmekle yükümlüdür."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Okul bana mesajı nasıl ulaştırır?",
+     "kural": 1
+    },
+    {
+     "soru": "E-posta adresimi değiştirsem ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Mailimi okumazsam geçerli mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Duyuruları nereden takip ederim?",
+     "kural": 4
+    },
+    {
+     "soru": "Okul mailimi kontrol etmem gerekir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Adresimi güncellemem lazım mı?",
+     "kural": 2
+    },
+    {
+     "soru": "Okul bülteninden mı bakıyorum?",
+     "kural": 1
+    },
+    {
+     "soru": "Yeni kurallar nerede yayımlanır?",
+     "kural": 4
+    }
+   ]
+  },
+  "40469_madde_35": {
+   "hash": "c274d0534b5d",
+   "etiket": "Madde 35",
+   "baslik": "Engelli öğrenciler",
+   "kurallar": [
+    {
+     "kime": "Üniversite Yönetim Kurulu ve ilgili birim yönetim kurulu",
+     "kosul": "engelli öğrenciler için gerekli düzenlemeleri yapma ve uygulama konusunda",
+     "sonuc": "yetkilidir",
+     "istisna": "",
+     "alinti": "Üniversite Yönetim Kurulu ve ilgili birim yönetim kurulu, engelli öğrenciler için gerekli düzenlemeleri yapma ve uygulama konusunda yetkilidir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Engelli öğrenciler için düzenlemeler kim yapıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Engelli öğrencilere özel düzenlemeler yapmak yetkili mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Engelli öğrenciler için düzenlemeler uygulayan kim?",
+     "kural": 1
+    },
+    {
+     "soru": "Engelli öğrenciler için düzenlemeler yapmak ve uygulamak kimden?",
+     "kural": 1
+    }
+   ]
+  },
+  "40469_madde_36": {
+   "hash": "2f751e2e50e5",
+   "etiket": "Madde 36",
+   "baslik": "Disiplin",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "disiplin iş ve işlemleri, 2547 sayılı Kanunun 54 üncü maddesi hükümlerine göre yapılır",
+     "istisna": "",
+     "alinti": "Öğrencilerin disiplin iş ve işlemleri, 2547 sayılı Kanunun 54 üncü maddesi hükümlerine göre yapılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Öğrencinin cezalandırılması nasıl yapılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Disiplin işlemleri kimle ilgili?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğrenci cezası nasıl verilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Disiplin işlemleri hangi kanuna göre yapılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğrenciye disiplin cezası kimin tarafından verilir?",
+     "kural": 1
+    }
+   ]
+  },
+  "40469_madde_37": {
+   "hash": "ebcc17396bb2",
+   "etiket": "Madde 37",
+   "baslik": "Hüküm bulunmayan haller",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Siber Güvenlik Meslek Yüksekokulu",
+     "kosul": "Bu Yönetmelikte hüküm bulunmayan haller",
+     "sonuc": "İlgili diğer mevzuat hükümleri ile Senato kararları uygulanır",
+     "istisna": "",
+     "alinti": "Bu Yönetmelikte hüküm bulunmayan hallerde ilgili diğer mevzuat hükümleri ile Senato kararları uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönetmelikte yoksa ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Boşluk doldurulacaksa hangi kurallar kullanılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Senato ne zaman devreye girer?",
+     "kural": 1
+    },
+    {
+     "soru": "Diğer mevzuat ne işe yarar?",
+     "kural": 1
+    },
+    {
+     "soru": "Kural yoksa kim karar verir?",
+     "kural": 1
+    }
+   ]
+  },
+  "40469_madde_38": {
+   "hash": "eb62a6f63b34",
+   "etiket": "Madde 38",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "yayımı tarihinde",
+     "sonuc": "yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yönetim bu kuralları ne zaman geçerli kılar?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu kurallar ne zaman başlar?",
+     "kural": 1
+    },
+    {
+     "soru": "Yayınlandığı gün bu kurallar mı olur?",
+     "kural": 1
+    }
+   ]
+  },
+  "40469_madde_39": {
+   "hash": "961137624cbc",
+   "etiket": "Madde 39",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörü",
+     "kosul": "",
+     "sonuc": "Bu Yönetmelik hükümlerini yürütür",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik hükümlerini İstanbul Teknik Üniversitesi Rektörü yürütür."
+    }
+   ],
+   "sorular": []
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "grup": "ITÜ Siber Güvenlik Meslek Yüksekokulu Ön Lisans",
+  "anahtar": [
+   "ITÜ Siber Güvenlik Meslek Yüksekokulu Ön Lisans Eğitim ve Öğretim Yönetmeliği",
+   "Siber Güvenlik Meslek Yüksekokulu ön lisans",
+   "ITÜ MYO Siber Güvenlik yönetmeliği"
+  ]
+ }
+}
