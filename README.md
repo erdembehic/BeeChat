@@ -52,18 +52,22 @@ Sunum paketi (kod + kurulu indeks, tek zip): `python tools/package.py` → `dist
 ```bash
 python tools/eval_retrieval.py -v                          # 29 altın soru (eval/gold.jsonl)
 python tools/eval_retrieval.py --gold eval/prova.json      # prova soruları
-python tools/eval_retrieval.py --gold eval/holdout.jsonl   # ayar yapılırken kullanılmayan 25 soru
+python tools/eval_retrieval.py --gold eval/holdout.jsonl   # ayrı tutulan 25 kontrol sorusu
 python tools/prova.py                                      # çalışan uygulamaya sorar, yanıtları raporlar (PROVA.md)
 python tools/calibrate_guard.py                            # konu içi/dışı ayrımı
 ```
 
 Getirme: vektör + kelime araması (BM25) → 20 aday → rerank → maddenin tamamı (yerel modeller, 4 CPU):
 
-| Set | Soru | İlk sırada doğru | İlk 3 | İlk 6 (LLM'e giden) | MRR | süre (p50) |
-|---|---|---|---|---|---|---|
-| Altın | 29 | %93 | %100 | %100 | 0,97 | 0,88 sn |
-| Prova | 22 | %82 | %95 | %100 | 0,90 | 0,82 sn |
-| **Bağımsız (holdout)** | 25 | **%88** | **%96** | **%100** | **0,92** | 0,91 sn |
+| Set | Soru | İlk sırada doğru | İlk 3 | İlk 6 (LLM'e giden) | MRR |
+|---|---|---|---|---|---|
+| Altın | 29 | %90 | %100 | %100 | 0,94 |
+| Günlük dil | 18 | %89 | %94 | %94 | 0,92 |
+| Lisansüstü | 40 | %68 | %85 | %98 | 0,78 |
+| Kampüs yaşamı (yurt, burs, kütüphane …) | 24 | %67 | %100 | %100 | 0,83 |
+| Prova | 22 | %64 | %91 | %95 | 0,78 |
+| **Ayrı tutulan (holdout)** | 25 | **%80** | **%96** | **%100** | **0,89** |
+| **Toplam** | 158 | **%75** | | **%98** | |
 
 Durum analizi sorularında LLM'in çıkardığı ek sorgular olmadan, yalnızca ham metinle ölçüldü.
 Ölçülen, doğru maddenin bulunmasıdır; LLM'in yanıt doğruluğu ayrıca elle denetlenmelidir (`tools/prova.py`).
@@ -74,8 +78,8 @@ kek tarifinden düşük puan alıyor), bu yüzden alaka eşiği (`RELEVANCE_MIN`
 Takip mesajları (önceki soru konu içiyken 28 + 28 kısa mesaj): yanlış ret 0/28, kaçan 0/28, 20'si LLM'siz
 engellendi, kalanı LLM sınıflandırıcısına kaldı.
 
-Uyarı: Soru setleri küçüktür. Altın ve prova soruları ayar yapılırken kullanıldı, holdout kullanılmadı;
-yeni ayar yaparken holdout'a bakmayın. Gerçek öğrenci sorularıyla genişletilmeli.
+Uyarı: Soru setleri küçüktür. Holdout dışındaki setler ayar yapılırken kullanıldı; holdout yalnızca
+kontrol için izlendi, yeni ayar yaparken ona göre seçim yapmayın. Gerçek öğrenci sorularıyla genişletilmeli.
 
 ## Kurulum (Docker, ~100 kullanıcı)
 
@@ -130,8 +134,8 @@ python tools/validate_llm.py --model <id>        # madde bazlı atomik denetim �
 
 ## Bilgi katmanı: kurallar, öğrenci soruları ve bağlar (`bilgi/`)
 
-Mevzuat değişince elle kural yazılmaz; katman belgelerden yeniden üretilir (1104 madde, 5810 kural, 4923 öğrenci sorusu,
-531 maddeler arası bağ):
+Mevzuat değişince elle kural yazılmaz; katman belgelerden yeniden üretilir (2240 madde, 13361 kural, 13800 kadar öğrenci sorusu,
+2259 maddeler arası bağ):
 
 ```bash
 python tools/build_knowledge.py                 # yalnızca metni değişen maddeler yeniden işlenir
