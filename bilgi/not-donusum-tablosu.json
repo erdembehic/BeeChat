@@ -165,7 +165,13 @@
    ]
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "not-donusum-tablosu_madde_b1#15",
+   "b": "not-donusum-tablosu_madde_b1#16",
+   "tur": "sonraki"
+  }
+ ],
  "profil": {
   "genel": true,
   "grup": "tüm lisans öğrencileri",

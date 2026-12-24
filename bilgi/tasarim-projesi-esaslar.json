@@ -592,7 +592,142 @@
    ]
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "tasarim-projesi-esaslar_madde_1#1",
+   "b": "tasarim-projesi-esaslar_madde_2#1",
+   "tur": "tanim",
+   "kanit": "proje dersi"
+  },
+  {
+   "a": "tasarim-projesi-esaslar_madde_11#1",
+   "b": "tasarim-projesi-esaslar_madde_11#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "tasarim-projesi-esaslar_madde_12#1",
+   "b": "tasarim-projesi-esaslar_madde_5#4",
+   "tur": "istisna",
+   "kanit": "bahar yarıy"
+  },
+  {
+   "a": "tasarim-projesi-esaslar_madde_13#1",
+   "b": "2547_madde_66#1",
+   "tur": "istisna",
+   "kanit": "yürür kaldı"
+  },
+  {
+   "a": "tasarim-projesi-esaslar_madde_2#1",
+   "b": "tasarim-projesi-esaslar_madde_2#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tasarim-projesi-esaslar_madde_5#1",
+   "b": "tasarim-projesi-esaslar_madde_5#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tasarim-projesi-esaslar_madde_5#1",
+   "b": "tasarim-projesi-esaslar_madde_5#7",
+   "tur": "tanim"
+  },
+  {
+   "a": "tasarim-projesi-esaslar_madde_5#3",
+   "b": "tasarim-projesi-esaslar_madde_12#1",
+   "tur": "istisna",
+   "kanit": "bahar yarıy"
+  },
+  {
+   "a": "tasarim-projesi-esaslar_madde_5#3",
+   "b": "tasarim-projesi-esaslar_madde_5#4",
+   "tur": "derece"
+  },
+  {
+   "a": "tasarim-projesi-esaslar_madde_5#3",
+   "b": "tasarim-projesi-esaslar_madde_5#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tasarim-projesi-esaslar_madde_5#3",
+   "b": "tasarim-projesi-esaslar_madde_5#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tasarim-projesi-esaslar_madde_5#4",
+   "b": "tasarim-projesi-esaslar_madde_5#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tasarim-projesi-esaslar_madde_5#4",
+   "b": "tasarim-projesi-esaslar_madde_5#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tasarim-projesi-esaslar_madde_7#1",
+   "b": "tasarim-projesi-esaslar_madde_5#7",
+   "tur": "sonraki",
+   "kanit": "sınav dönem"
+  },
+  {
+   "a": "tasarim-projesi-esaslar_madde_7#1",
+   "b": "tasarim-projesi-esaslar_madde_7#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tasarim-projesi-esaslar_madde_7#1",
+   "b": "tasarim-projesi-esaslar_madde_7#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tasarim-projesi-esaslar_madde_7#1",
+   "b": "tasarim-projesi-esaslar_madde_7#4",
+   "tur": "sonraki",
+   "kanit": "yarıy sonu"
+  },
+  {
+   "a": "tasarim-projesi-esaslar_madde_7#2",
+   "b": "tasarim-projesi-esaslar_madde_7#3",
+   "tur": "sonraki",
+   "kanit": "ikinc hafta"
+  },
+  {
+   "a": "tasarim-projesi-esaslar_madde_7#2",
+   "b": "tasarim-projesi-esaslar_madde_7#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tasarim-projesi-esaslar_madde_7#2",
+   "b": "tasarim-projesi-esaslar_madde_9#1",
+   "tur": "sonraki",
+   "kanit": "ıı sınav"
+  },
+  {
+   "a": "tasarim-projesi-esaslar_madde_7#3",
+   "b": "tasarim-projesi-esaslar_madde_5#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tasarim-projesi-esaslar_madde_7#3",
+   "b": "tasarim-projesi-esaslar_madde_7#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tasarim-projesi-esaslar_madde_9#1",
+   "b": "tasarim-projesi-esaslar_madde_7#3",
+   "tur": "sonraki",
+   "kanit": "ıı sınav"
+  },
+  {
+   "a": "tasarim-projesi-esaslar_madde_9#3",
+   "b": "tasarim-projesi-esaslar_madde_9#1",
+   "tur": "derece"
+  },
+  {
+   "a": "tasarim-projesi-esaslar_madde_9#3",
+   "b": "tasarim-projesi-esaslar_madde_9#2",
+   "tur": "tanim"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "Mimarlık Fakültesi",

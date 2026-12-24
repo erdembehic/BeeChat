@@ -33,7 +33,8 @@ from rag.retriever import CORE_LAW, _join  # noqa: E402
 OUT = ROOT / "bilgi"
 STATS: Counter = Counter()
 # Personel ve yönetim belgeleri: aranır ve yanıtlanır, ama öğrenci sorusu ve kural çıkarılmaz (yalnızca kapsamı belirlenir)
-STAFF = {d["ad"] for d in json.loads((ROOT / "itu" / "belgeler.json").read_text(encoding="utf-8")) if d.get("idari")}
+LISTED = {d["ad"]: d for d in json.loads((ROOT / "itu" / "belgeler.json").read_text(encoding="utf-8"))}
+STAFF = {no for no, d in LISTED.items() if d.get("idari")}
 GUIDES: dict[str, dict] = {}  # enstitü rehberleri ve YÖK çerçeve yönetmelikleri: kural çıkarılmaz, yalnızca kapsamları türetilir
 
 
@@ -183,7 +184,9 @@ def main() -> int:
         senato = {no: d for no, d in docs_all.items() if not no.isdigit()}
         docs_all = {no: d for no, d in docs_all.items() if no.isdigit()}
         derived = derive_scope(docs_all)
-        derived |= inherit_scope(derived, docs_all, {**senato, **GUIDES})
+        children = {no: {**d, "yasam": no in LISTED and no not in STAFF and LISTED[no]["tur"] != "yok", "idari": no in STAFF,
+                         "kapsam": LISTED.get(no, {}).get("kapsam")} for no, d in {**senato, **GUIDES}.items()}
+        derived |= inherit_scope(derived, docs_all, children)
         scope = {no: [" ".join(k) for k in v] for no, v in sorted(derived.items())}
         (OUT / "kapsam.json").write_text(json.dumps(scope, ensure_ascii=False, indent=1), encoding="utf-8")
     if args.asama == "profil":

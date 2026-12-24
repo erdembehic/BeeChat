@@ -1,0 +1,1821 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ ÖDÜL YÖNERGESİ",
+ "maddeler": {
+  "odul-yonerge_madde_1": {
+   "hash": "9cb5512f8c89",
+   "etiket": "Madde 1",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "",
+     "sonuc": "Bu Yönergenin amacı, İstanbul Teknik Üniversitesi'ne bilim, teknoloji, sanat, eğitim, öğretim ve kurumsal gelişim alanlarında önemli katkılar sunmuş kişileri ve kurumları ödüllendirmek, genç akademisyenleri desteklemek, eğitim ve öğretimde fark yaratan çalışmaları teşvik etmek ve Üniversitenin toplumsal etkisini artırmaktır.",
+     "istisna": "",
+     "alinti": "Bu Yönergenin amacı; İstanbul Teknik Üniversitesine (İTÜ) bilim, teknoloji, sanat, eğitim, öğretim ve kurumsal gelişim alanlarında önemli katkılar sunmuş kişileri ve kurumları ödüllendirmek, genç akademisyenleri desteklemek, eğitim ve öğretimde fark yaratan çalışmaları teşvik etmek ve Üniversitenin toplumsal etkisini artırmaktır."
+    }
+   ],
+   "sorular": []
+  },
+  "odul-yonerge_madde_2": {
+   "hash": "01c82a569efd",
+   "etiket": "Madde 2",
+   "baslik": "Kapsam ve Dayanak",
+   "kurallar": [
+    {
+     "kime": "İTÜ Ödül Programı başvuru ve değerlendirme süreçleri",
+     "kosul": "Temel Bilimler, Mühendislik Bilimleri ve Mimarlık-Sanat-Sosyal Bilimler alanlarında verilen Bilim, Eğitim ve Öğretim, Bilimsel Telif Eser, Üniversite-Sanayi İş Birliği, Uluslararası İş Birliği, Yenilikçilik, Hizmet ve Özel Ödül kategorilerinde",
+     "sonuc": "Bu Yönerge’de belirtilen usul ve esaslar uygulanır",
+     "istisna": "",
+     "alinti": "Bu Yönerge; Temel Bilimler, Mühendislik Bilimleri ve Mimarlık-Sanat- Sosyal Bilimler alanlarında verilen Bilim, Eğitim ve Öğretim, Bilimsel Telif Eser, Üniversite-Sanayi İş Birliği, Uluslararası İş Birliği, Yenilikçilik, Hizmet ve Özel Ödül kategorilerinde, İTÜ Ödül Programı’na ilişkin başvuru ve değerlendirme süreçlerinde uyulacak usul ve esasları kapsar."
+    },
+    {
+     "kime": "Bu Yönerge",
+     "kosul": "",
+     "sonuc": "2547 sayılı Yükseköğretim Kanununun 4/c maddesi ve 14. maddesine dayanılarak hazırlanmıştır",
+     "istisna": "",
+     "alinti": "Bu yönerge 2547 sayılı Yükseköğretim Kanunun 4/c maddesi ve 14. maddesine dayanılarak hazırlanmıştır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ödül başvurusu yapmak için hangi alanda olmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Hangi tür ödüller bu kurallar kapsamında?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu yönerge hangi kanuna dayanıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Ödül değerlendirmesi nasıl yapılıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Özel ödül için bu yönerge geçerli mi?",
+     "kural": 1
+    }
+   ]
+  },
+  "odul-yonerge_madde_3": {
+   "hash": "1826adfcc8db",
+   "etiket": "Madde 3",
+   "baslik": "Ödül Tanımları Bilim Ödülleri",
+   "kurallar": [
+    {
+     "kime": "bilim insanları ve akademisyenleri",
+     "kosul": "bilim alanlarındaki araştırma ve uygulama çalışmaları ve hizmetleri değerlendirilecek, yetkinlik ve katkıları belgelenecek, çalışmalara destek olunacak ve yeni kuşaklar özendirilecek",
+     "sonuc": "aşağıdaki alt başlıklarda ödül verilir",
+     "istisna": "",
+     "alinti": "Bilim insanları ve akademisyenleri, bilim alanlarındaki araştırma ve uygulama çalışmaları ve hizmetlerini değerlendirmek, bu konulardaki yetkinlik ve katkılarını belgeleyerek çalışmalarına destek olmak ve yeni kuşakları özendirmek amacıyla, aşağıdaki alt başlıklarda verilir."
+    },
+    {
+     "kime": "hayattaki bilim insanları",
+     "kosul": "ülkemizde yaptığı çalışmalarla bilime uluslararası düzeyde önemli katkılarda bulunmuş",
+     "sonuc": "Bilim Ödülü verilir",
+     "istisna": "",
+     "alinti": "a) Bilim Ödülü: Ülkemizde yaptığı çalışmalarla bilime uluslararası düzeyde önemli katkılarda bulunmuş hayattaki bilim insanlarına verilir."
+    },
+    {
+     "kime": "Temel Bilimler, Mühendislik Bilimleri, Mimarlık-Sanat-Sosyal Bilimler alanları",
+     "kosul": "her biri",
+     "sonuc": "birer Bilim Ödülü verilir",
+     "istisna": "",
+     "alinti": "Temel Bilimler, Mühendislik Bilimleri, Mimarlık-Sanat-Sosyal Bilimler alanlarının her birinde birer ödül verilir."
+    },
+    {
+     "kime": "öğretim elemanları",
+     "kosul": "başvuru yapılan yılın ilk günü itibarıyla 40 yaşından gün almamış ve doktora ünvanına sahip ve İTÜ’de görev yapan",
+     "sonuc": "Genç Akademisyen Başarı Ödülü verilir",
+     "istisna": "",
+     "alinti": "b) Genç Akademisyen Başarı Ödülü: Başvuru yapılan yılın ilk günü itibarıyla 40 yaşından gün almamış, doktora ünvanına sahip ve İTÜ’de görev yapan öğretim elemanlarına verilir."
+    },
+    {
+     "kime": "genç akademisyenler",
+     "kosul": "ülkemizde yaptığı çalışmalarla bilime gelecekte uluslararası düzeyde önemli katkılarda bulunabileceğini kanıtlamış",
+     "sonuc": "teşvik edilir",
+     "istisna": "",
+     "alinti": "Ödül, ülkemizde yaptığı çalışmalarla bilime gelecekte uluslararası düzeyde önemli katkılarda bulunabileceğini kanıtlamış genç akademisyenleri teşvik etmeyi amaçlar."
+    },
+    {
+     "kime": "Temel Bilimler, Mühendislik Bilimleri, Mimarlık-Sanat-Sosyal Bilimler alanları",
+     "kosul": "her biri",
+     "sonuc": "birer Genç Akademisyen Başarı Ödülü verilir",
+     "istisna": "",
+     "alinti": "Temel Bilimler, Mühendislik Bilimleri, Mimarlık-Sanat-Sosyal Bilimler alanlarının her birinde birer ödül verilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bilim Ödülü kimler alabilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Bilim Ödülü kaç farklı alanda veriliyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Genç Akademisyen Başarı Ödülü için yaş sınırı nedir?",
+     "kural": 4
+    },
+    {
+     "soru": "Genç Akademisyen Başarı Ödülü almak için doktora ünvanı gerekir mi?",
+     "kural": 4
+    },
+    {
+     "soru": "Genç Akademisyen Başarı Ödülü hangi alanlarda veriliyor?",
+     "kural": 6
+    }
+   ]
+  },
+  "odul-yonerge_madde_4": {
+   "hash": "8d0d358b95ea",
+   "etiket": "Madde 4",
+   "baslik": "Eğitim ve Öğretim Ödülleri",
+   "kurallar": [
+    {
+     "kime": "öğretim üyeleri",
+     "kosul": "Temel Bilimler, Mühendislik Bilimleri, Mimarlık-Sanat-Sosyal Bilimler alanlarından her birinde veya ilgili görülen diğer alanlarda eğitimde ve öğretimde üstün başarı göstermek",
+     "sonuc": "Öğretim Üyeleri Eğitim/Öğretimde Üstün Başarı Ödülü verilir",
+     "istisna": "",
+     "alinti": "a) Öğretim Üyeleri Eğitim/Öğretimde Üstün Başarı Ödülü: Temel Bilimler, Mühendislik Bilimleri, Mimarlık-Sanat-Sosyal Bilimler alanlarından her birinde veya ilgili görülen diğer alanlarda üstün başarı gösteren öğretim üyelerine verilir."
+    },
+    {
+     "kime": "öğretim elemanı yardımcıları",
+     "kosul": "Temel Bilimler, Mühendislik Bilimleri, Mimarlık-Sanat-Sosyal Bilimler alanlarından her birinde veya ilgili görülen diğer alanlarda eğitimde ve öğretimde başarı göstermek",
+     "sonuc": "Öğretim Üyeleri Yardımcısı Başarı Ödülü verilir",
+     "istisna": "",
+     "alinti": "b) Öğretim Üyeleri Yardımcısı Başarı Ödülü: Temel Bilimler, Mühendislik Bilimleri, Mimarlık-Sanat-Sosyal Bilimler alanlarından her birinde veya ilgili görülen diğer alanlarda başarı gösteren öğretim elemanı yardımcılarına verilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Öğretim üyesine ödül vermek için ne kadar başarılı olmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğretim elemanı yardımcılarına hangi durumda ödül verilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Öğretim üyesine ödül vermek için ne kadar başarılı olmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğretim elemanı yardımcılarına hangi durumda ödül verilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Öğretim üyesine ödül vermek için ne kadar başarılı olmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğretim elemanı yardımcılarına hangi durumda ödül verilir?",
+     "kural": 2
+    }
+   ]
+  },
+  "odul-yonerge_madde_5": {
+   "hash": "35ede1cc5265",
+   "etiket": "Madde 5",
+   "baslik": "Bilimsel Telif Eser Ödülü",
+   "kurallar": [
+    {
+     "kime": "İTÜ öğretim elemanları",
+     "kosul": "kendi uzmanlık alanlarında bilimsel nitelikli kitap, ders kitabı, ders materyali, monografi, telif eser veya benzeri akademik katkı hazırlaması",
+     "sonuc": "Temel Bilimler, Mühendislik Bilimleri veya Mimarlık-Sanat-Sosyal Bilimler alanlarından birinde Bilimsel Telif Eser Ödülü verilir",
+     "istisna": "",
+     "alinti": "İTÜ öğretim elemanlarının, kendi uzmanlık alanlarında hazırladıkları bilimsel nitelikli kitap, ders kitabı, ders materyali, monografi, telif eser veya benzeri akademik katkıların değerlendirilmesi, desteklenmesi ve nitelikli bilimsel üretimin teşvik edilmesi amacıyla, Temel Bilimler, Mühendislik Bilimleri, Mimarlık-Sanat-Sosyal Bilimler alanlarından birinde verilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Öğretim elemanı olan bir akademisyen kitap yazarsa ödül alabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Ders kitabı hazırlayan hocaya ödül verilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Monografi yazan öğretim üyesine ödül verilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Akademik bir eser yazan öğretim elemanı ödül kazanabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğretim elemanı ders materyali hazırlarsa ödül alabilir mi?",
+     "kural": 1
+    }
+   ]
+  },
+  "odul-yonerge_madde_6": {
+   "hash": "d2b0dc5668db",
+   "etiket": "Madde 6",
+   "baslik": "Üniversite-Sanayi İş Birliği Ödülü",
+   "kurallar": [
+    {
+     "kime": "İTÜ öğretim elemanları",
+     "kosul": "sanayi kuruluşları ile yürüttükleri başarılı iş birliği",
+     "sonuc": "Temel Bilimler, Mühendislik Bilimleri, Mimarlık-Sanat-Sosyal Bilimler alanlarından birinde Üniversite-Sanayi İş Birliği Ödülü verilir",
+     "istisna": "",
+     "alinti": "İTÜ öğretim elemanlarının sanayi kuruluşları ile yürüttükleri başarılı iş birliklerini değerlendirmek, desteklemek ve üniversite-sanayi iş birliğini teşvik etmek amacıyla, Temel Bilimler, Mühendislik Bilimleri, Mimarlık-Sanat-Sosyal Bilimler alanlarından birinde verilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Öğretim elemanıysam sanayi ile iş birliği yapıp ödül alabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Sanayi kuruluşu ile yaptığım başarılı çalışma için hangi alanda ödül verilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu ödülü kimler kazanabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Sanayi ile iş birliği yapan öğretim elemanı ödül alabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Ödül hangi alanlarda veriliyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "odul-yonerge_madde_7": {
+   "hash": "091e5345ee5c",
+   "etiket": "Madde 7",
+   "baslik": "Uluslararası İş Birliği Ödülü",
+   "kurallar": [
+    {
+     "kime": "İTÜ öğretim elemanları",
+     "kosul": "Uluslararası kurumlarla başarılı iş birliği gerçekleştirdikleri",
+     "sonuc": "Uluslararası İş Ödülü ile değerlendirilir, desteklenir ve uluslararası ortak çalışmaların artması teşvik edilir",
+     "istisna": "",
+     "alinti": "İTÜ öğretim elemanlarının uluslararası kurumlarla gerçekleştirdikleri başarılı iş birliklerini değerlendirmek, desteklemek ve uluslararası ortak çalışmaların artmasını teşvik etmek amacıyla"
+    },
+    {
+     "kime": "Uluslararası İş Ödülü",
+     "kosul": "",
+     "sonuc": "Temel Bilimler, Mühendislik Bilimleri, Mimarlık-Sanat-Sosyal Bilimler alanlarından birinde verilir",
+     "istisna": "",
+     "alinti": "Temel Bilimler, Mühendislik Bilimleri, Mimarlık-Sanat-Sosyal Bilimler alanlarından birinde verilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Öğretim elemanı uluslararası bir kurumla iş birliği yaptıysa ödül alabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu ödül hangi alanlarda veriliyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Ödül vermek amacıyla ne yapmak istiyorlar?",
+     "kural": 1
+    },
+    {
+     "soru": "Mühendislik alanında bu ödül veriliyor mu?",
+     "kural": 2
+    },
+    {
+     "soru": "Uluslararası iş birliği yapan hocaya ne oluyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Sosyal bilimler alanında bu ödül var mı?",
+     "kural": 2
+    },
+    {
+     "soru": "Ödül vermek için ne gerekli?",
+     "kural": 1
+    }
+   ]
+  },
+  "odul-yonerge_madde_8": {
+   "hash": "368d241e3381",
+   "etiket": "Madde 8",
+   "baslik": "Yenilikçilik Ödülü",
+   "kurallar": [
+    {
+     "kime": "ITÜ çatısı altında geliştirilen fikir, yazılım, buluş, girişim ve ürün gibi çıktılar",
+     "kosul": "alanında özgün ve yenilikçi olmalı",
+     "sonuc": "eğitim-öğretim, araştırma veya yaygın etki açısından değerlendirilir ve desteklenir",
+     "istisna": "",
+     "alinti": "İTÜ çatısı altında geliştirilen fikir, yazılım, buluş, girişim ve ürün gibi, alanında özgün ve yenilikçi çıktıları, eğitim-öğretim, araştırma veya yaygın etki açısından değerlendirmek ve desteklemek amacıyla"
+    },
+    {
+     "kime": "Temel Bilimler, Mühendislik Bilimleri, Mimarlık-Sanat-Sosyal Bilimler alanlarından biri",
+     "kosul": "",
+     "sonuc": "Yenilikçilik Ödülü verilir",
+     "istisna": "",
+     "alinti": "Temel Bilimler, Mühendislik Bilimleri, Mimarlık-Sanat-Sosyal Bilimler alanlarından birinde verilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yenilikçilik ödülü kimler alabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Hangi tür projeler bu ödül için değerlendirilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Ödül hangi alanlarda veriliyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Yenilikçi bir yazılım geliştirdim bu ödülü alabilir miyim?",
+     "kural": 1
+    }
+   ]
+  },
+  "odul-yonerge_madde_9": {
+   "hash": "06aa0082d9b2",
+   "etiket": "Madde 9",
+   "baslik": "Hizmet Ödülü",
+   "kurallar": [
+    {
+     "kime": "İTÜ’ye hizmet etmiş kişiler",
+     "kosul": "İTÜ’nün gelişimine, kurumsal kimliğine, eğitim, araştırma veya toplumsal katkı faaliyetlerine uzun vadeli ve üstün hizmetleri ile önemli katkılar sağlamış olmaları",
+     "sonuc": "Hizmet Ödülü verilir",
+     "istisna": "",
+     "alinti": "İTÜ’nün gelişimine, kurumsal kimliğine, eğitim, araştırma veya toplumsal katkı faaliyetlerine uzun vadeli ve üstün hizmetleri ile önemli katkılar sağlamış kişileri onurlandırmak amacıyla verilir."
+    },
+    {
+     "kime": "İTÜ’ye hizmet etmiş kişiler",
+     "kosul": "",
+     "sonuc": "Ödül, alan ayırımı gözetmeksizin verilir",
+     "istisna": "",
+     "alinti": "Ödül, alan ayırımı gözetmeksizin, İTÜ’ye hizmet etmiş kişilere verilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Kim ödül alabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Ne yapmak lazım ödül almak için?",
+     "kural": 1
+    },
+    {
+     "soru": "Hangi bölümden olanlar ödül alabilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Ödül herkese mi verilir?",
+     "kural": 2
+    }
+   ]
+  },
+  "odul-yonerge_madde_10": {
+   "hash": "a00648ec2a09",
+   "etiket": "Madde 10",
+   "baslik": "Özel Ödül",
+   "kurallar": [
+    {
+     "kime": "İTÜ’ye hizmet etmiş ve kamuoyunca tanınan şu an hayatta olmayan bir akademisyen",
+     "kosul": "İlgili yıla özgü",
+     "sonuc": "İsmi ile anılan bir ödül verilir",
+     "istisna": "",
+     "alinti": "İlgili yıla özgü, İTÜ’ye hizmet etmiş ve kamuoyunca tanınan şu an hayatta olmayan bir akademisyenin ismi ile anılan, ödülün isim sahibi ilgili akademisyenin çalışma alanıyla ilişkili konularda bilimsel/sanatsal başarılara ve/veya hizmetlere sahip kişilere, bir ödül olmak üzere verilir."
+    },
+    {
+     "kime": "İlgili akademisyenin çalışma alanıyla ilişkili konularda bilimsel/sanatsal başarılara ve/veya hizmetlere sahip kişiler",
+     "kosul": "",
+     "sonuc": "Özel Ödül verilir",
+     "istisna": "",
+     "alinti": "ödülün isim sahibi ilgili akademisyenin çalışma alanıyla ilişkili konularda bilimsel/sanatsal başarılara ve/veya hizmetlere sahip kişilere, bir ödül olmak üzere verilir."
+    },
+    {
+     "kime": "Senato",
+     "kosul": "Özel Ödül kategorisinde belirlenen alan o yılın teması olarak belirlenmek istendiğinde",
+     "sonuc": "O yılın teması olarak belirlenir",
+     "istisna": "",
+     "alinti": "Özel Ödül kategorisinde belirlenen alan, o yılın teması olarak Senato kararıyla belirlenir ve Rektörlük tarafından ilan edilir."
+    },
+    {
+     "kime": "Rektörlük",
+     "kosul": "Senato tarafından o yılın teması olarak belirlenen alan",
+     "sonuc": "İlan edilir",
+     "istisna": "",
+     "alinti": "Özel Ödül kategorisinde belirlenen alan, o yılın teması olarak Senato kararıyla belirlenir ve Rektörlük tarafından ilan edilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ölmüş bir hocanın ismiyle verilen bu ödülü kim alabilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Bu ödül her yıl aynı konuda mı verilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Ödülün konusu kim tarafından belirlenir?",
+     "kural": 3
+    },
+    {
+     "soru": "Ödülün konusu kim tarafından ilan edilir?",
+     "kural": 4
+    },
+    {
+     "soru": "Bu ödülü kimler kazanabilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Ölmüş bir akademisyene ait ödül her yıl mı verilir?",
+     "kural": 1
+    }
+   ]
+  },
+  "odul-yonerge_madde_11": {
+   "hash": "c194c94188d4",
+   "etiket": "Madde 11",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İTÜ Ödül Komisyonu",
+     "kosul": "Her yıl İTÜ Ödülleri için başvuru ilanı, tarihleri ve yöntemleri önerilirken",
+     "sonuc": "Senato kararıyla belirlenir ve Rektörlük tarafından ilan edilir",
+     "istisna": "",
+     "alinti": "(1) Her yıl, İTÜ Ödülleri için İTÜ Ödül Komisyonu tarafından önerilen başvuru ilanı, tarihleri ve yöntemleri Senato kararıyla belirlenir ve Rektörlük tarafından ilan edilir."
+    },
+    {
+     "kime": "Ödül alanları, kategorileri ve sayıları",
+     "kosul": "Uygulanırken",
+     "sonuc": "Bu yönergede tanımlandığı şekilde uygulanır",
+     "istisna": "",
+     "alinti": "Ödül alanları, kategorileri ve sayıları ise bu yönergede tanımlandığı şekilde uygulanır."
+    },
+    {
+     "kime": "İlgili üniversiteler ve/veya kurumlar",
+     "kosul": "Başvuru ve program tarihleri duyurulurken",
+     "sonuc": "Duyurulur",
+     "istisna": "",
+     "alinti": "(2) Başvuru ve program tarihleri, ilgili üniversitelere ve/veya kurumlara duyurulur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ödül başvurusu için ilan ne zaman çıkar?",
+     "kural": 1
+    },
+    {
+     "soru": "Ödül başvuru tarihleri kim tarafından belirlenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Ödül kategorileri ve sayıları nasıl belirlenir?",
+     "kural": 2
+    },
+    {
+     "soru": "Başvuru tarihleri diğer üniversitelere mi duyurulur?",
+     "kural": 3
+    },
+    {
+     "soru": "Ödül başvurusu için ilan kim tarafından çıkar?",
+     "kural": 1
+    },
+    {
+     "soru": "Ödül başvuru yöntemleri kim tarafından önerilir?",
+     "kural": 1
+    }
+   ]
+  },
+  "odul-yonerge_madde_12": {
+   "hash": "5e69697f3a6e",
+   "etiket": "Madde 12",
+   "baslik": "Başvuru",
+   "kurallar": [
+    {
+     "kime": "herkes",
+     "kosul": "Hizmet Ödülü ve Özel Ödül hariç tüm ödül kategorilerine ilişkin başvuru yapmak istiyorsa",
+     "sonuc": "ilişkin dönemde ödül komisyonunca belirlenen yöntem ve/veya formlar ile belirtilen şekilde bireysel olarak başvuru yapabilir",
+     "istisna": "",
+     "alinti": "Hizmet Ödülü ve Özel Ödül hariç, tüm ödül kategorilerine ilişkin başvurular, ilgili dönemde ödül komisyonunca belirlenen yöntem ve/veya formlar ile belirtilen şekilde bireysel olarak gerçekleştirilebilir."
+    },
+    {
+     "kime": "herkes",
+     "kosul": "Hizmet Ödülü veya Özel Ödül için bireysel başvuru yapmak istiyorsa",
+     "sonuc": "bireysel başvuru yapılamaz",
+     "istisna": "",
+     "alinti": "Hizmet Ödülü ve Özel Ödül için bireysel başvuru yapılmaz;"
+    },
+    {
+     "kime": "Madde 13’te belirtilen kişi ve kuruluşlar",
+     "kosul": "Hizmet Ödülü veya Özel Ödül için aday göstermek istiyorsa",
+     "sonuc": "yalnızca aday gösterilebilir",
+     "istisna": "",
+     "alinti": "yalnızca Madde 13’te belirtilen kişi ve kuruluşlar tarafından aday gösterilebilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Hizmet Ödülü ve Özel Ödül dışındaki ödellere nasıl başvurabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Hizmet Ödülü veya Özel Ödül için kendimi aday gösterebilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Hizmet Ödülü ve Özel Ödül için kim aday gösterebilir?",
+     "kural": 3
+    }
+   ]
+  },
+  "odul-yonerge_madde_13": {
+   "hash": "9cf2bc82e4cb",
+   "etiket": "Madde 13",
+   "baslik": "Aday Gösterme",
+   "kurallar": [
+    {
+     "kime": "Yükseköğretim kurumları ile bilimsel araştırma yapan diğer araştırma kuruluşlarının temsilcileri ve yetkili kurulları ve meslek kuruluşları",
+     "kosul": "",
+     "sonuc": "Tüm ödüller için aday gösterme yapabilirler",
+     "istisna": "",
+     "alinti": "Tüm ödüller için aday gösterme, aşağıda belirtilen kişi ve kuruluşlar tarafından yapılabilir: a) Yükseköğretim kurumları ile bilimsel araştırma yapan diğer araştırma kuruluşlarının temsilcileri ve yetkili kurulları ve meslek kuruluşları,"
+    },
+    {
+     "kime": "İTÜ Ödül Komisyon Üyeleri",
+     "kosul": "",
+     "sonuc": "Tüm ödüller için aday gösterme yapabilirler",
+     "istisna": "",
+     "alinti": "b) İTÜ Ödül Komisyon Üyeleri."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ödül adayı kimler gösterebilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Ödül komisyonu üyesi aday gösterebilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Diğer araştırma kuruluşlarının yetkilileri ödül adayı gösterebilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Meslek kuruluşları ödül adayı gösterebilir mi?",
+     "kural": 1
+    }
+   ]
+  },
+  "odul-yonerge_madde_14": {
+   "hash": "5374f5ace1d8",
+   "etiket": "Madde 14",
+   "baslik": "Genel Başvuru Koşulları",
+   "kurallar": [
+    {
+     "kime": "İTÜ öğretim elemanları",
+     "kosul": "Verilen tüm ödüller için başvuru yapmak istediğinde",
+     "sonuc": "Başvurularına açıktır",
+     "istisna": "",
+     "alinti": "Verilen tüm ödüller İTÜ öğretim elemanlarının başvurusuna açık olup"
+    },
+    {
+     "kime": "İTÜ dışından kişi ve kurumlar",
+     "kosul": "Aşağıdaki ödüller için başvuru yapmak veya aday gösterilmek istediğinde",
+     "sonuc": "Başvurabilirler veya aday gösterilebilirler",
+     "istisna": "",
+     "alinti": "aşağıdaki ödüllere, İTÜ dışından kişi ve kurumlar da başvurabilir veya aday gösterilebilir: a) Bilim Ödülü, b) Özel Ödül, c) Yenilikçilik Ödülü."
+    },
+    {
+     "kime": "İTÜ Ödül Komisyonu üyeleri",
+     "kosul": "Görevleri süresince",
+     "sonuc": "Bu ödüllere aday gösterilemezler ve başvuramazlar",
+     "istisna": "",
+     "alinti": "İTÜ Ödül Komisyonu üyeleri, görevleri süresince bu ödüllere aday gösterilemezler ve başvuramazlar."
+    },
+    {
+     "kime": "Kişi ve kurumlar",
+     "kosul": "Daha önce almış oldukları ödüllere tekrar aday olmak veya aday gösterilmek istediğinde",
+     "sonuc": "Tekrar aday olamazlar veya aday gösterilemezler",
+     "istisna": "İlgili ödülden farklı bir ödül için, başvuru koşullarınca düzenlenen şekliyle aday olabilir veya aday gösterilebilirler",
+     "alinti": "Kişi ve kurumlar, daha önce almış oldukları ödüllere, tekrar aday olamaz veya aday gösterilemezler. Fakat ilgili ödülden farklı bir ödül için, başvuru koşullarınca düzenlenen şekliyle aday olabilir veya aday gösterilebilirler."
+    },
+    {
+     "kime": "Aynı kişi veya kurum",
+     "kosul": "Aynı ödüle başvuruda bulunmak istediğinde",
+     "sonuc": "Üç defadan fazla başvuruda bulunamaz",
+     "istisna": "",
+     "alinti": "Aynı ödüle, aynı kişi veya kurum üç defadan fazla başvuruda bulunamaz."
+    },
+    {
+     "kime": "Kişi ve kurumlar",
+     "kosul": "daha önce almış oldukları ödüllere tekrar aday olmak veya aday gösterilmek istemesi",
+     "sonuc": "tekrar aday olamazlar veya aday gösterilemezler",
+     "istisna": "",
+     "alinti": "Kişi ve kurumlar, daha önce almış oldukları ödüllere, tekrar aday olamaz veya aday gösterilemezler."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ödüllere kim başvurabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Üniversite dışından biri ödül alabilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Ödül komitesi üyesiyim, ödül için başvurabilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Daha önce aldığım ödülü tekrar alabilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Aynı ödülü kaç kez almaya çalışabilirim?",
+     "kural": 5
+    }
+   ]
+  },
+  "odul-yonerge_madde_15": {
+   "hash": "a84f0f1efa9d",
+   "etiket": "Madde 15",
+   "baslik": "Bilim Ödülleri Başvuru Koşulları",
+   "kurallar": [
+    {
+     "kime": "Madde 3’te belirtilen aday kriterlerini karşılayan kişiler",
+     "kosul": "Bilim Ödülü başvurusu yapmak",
+     "sonuc": "Bilim Ödülü verilir",
+     "istisna": "",
+     "alinti": "Bilim Ödülleri, Madde 3’te belirtilen aday kriterlerini karşılayan kişilere verilir."
+    },
+    {
+     "kime": "ilişki alanlarında bilimsel katkı sağlayan tüm adaylar",
+     "kosul": "Bilim Ödülü başvurusu yapmak",
+     "sonuc": "kamu veya özel kurum ayrımı gözetmeksizin başvurulara açıktır",
+     "istisna": "",
+     "alinti": "Bilim Ödülü, kamu veya özel kurum ayrımı gözetmeksizin, ilgili alanlarda bilimsel katkı sağlayan tüm adayların başvurusuna açıktır."
+    },
+    {
+     "kime": "İTÜ’de görev yapmakta olan öğretim elemanları",
+     "kosul": "Genç Akademisyen Başarı Öcüne başvurmak",
+     "sonuc": "yalnızca bu kişiler başvurulabilir",
+     "istisna": "",
+     "alinti": "Genç Akademisyen Başarı Ödülüne ise yalnızca İTÜ’de görev yapmakta olan öğretim elemanları başvurulabilir."
+    },
+    {
+     "kime": "Genç Akademisyen Başarı Ödülü kapsamındaki adaylar",
+     "kosul": "başvuru yapılan yılın ilk günü itibarıyla 40 yaşından gün almamış olmak",
+     "sonuc": "başvuruda bulunabilir",
+     "istisna": "Kadın adayların yaş sınırına, her doğum için bir yıl ilave edilir.",
+     "alinti": "Yaş sınırı bulunan Genç Akademisyen Başarı Ödülü kapsamında, ilan edilen yaş sınırını aşmamış (başvuru yapılan yılın ilk günü itibarıyla 40 yaşından gün almamış) adaylar başvuruda bulunabilir. Kadın adayların yaş sınırına, her doğum için bir yıl ilave edilir."
+    },
+    {
+     "kime": "Genç Akademisyen Başarı Ödülü adayları",
+     "kosul": "başvuru yapılan yılın ilk günü itibarıyla 40 yaşından gün almamış olmak",
+     "sonuc": "başvuruda bulunabilir",
+     "istisna": "kadın adayların yaş sınırına her doğum için bir yıl ilave edilir",
+     "alinti": "(4) Yaş sınırı bulunan Genç Akademisyen Başarı Ödülü kapsamında, ilan edilen yaş sınırını aşmamış (başvuru yapılan yılın ilk günü itibarıyla 40 yaşından gün almamış) adaylar başvuruda bulunabilir. Kadın adayların yaş sınırına, her doğum için bir yıl ilave edilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bilim Ödülü'ne kimler başvurabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Özel sektörde çalışan bir bilim insanı bu ödüre başvurabilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Genç Akademisyen Başarı Ödülü'ne sadece ITÜ öğretim elemanları mı başvurabilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Genç Akademisyen Ödülü'ne başvurmak için yaş sınırı nedir?",
+     "kural": 4
+    },
+    {
+     "soru": "Kadın adaylar için yaş sınırı nasıl hesaplanır?",
+     "kural": 4
+    }
+   ]
+  },
+  "odul-yonerge_madde_16": {
+   "hash": "6e001c4caa48",
+   "etiket": "Madde 16",
+   "baslik": "Eğitim ve Öğretim Ödülleri Başvuru Koşulları",
+   "kurallar": [
+    {
+     "kime": "İTÜ öğretim üyeleri ve öğretim yardımcıları",
+     "kosul": "Eğitim ve Öğretim Başarı Ödüllerine başvurmak istiyorlarsa",
+     "sonuc": "doğrudan İTÜ Ödül Komisyonu’na başvurabilirler",
+     "istisna": "",
+     "alinti": "Eğitim ve Öğretim Başarı Ödüllerine başvurular, İTÜ öğretim üyeleri ve öğretim yardımcıları tarafından doğrudan İTÜ Ödül Komisyonu’na yapılabileceği gibi"
+    },
+    {
+     "kime": "Fakülte Yönetim Kurulu veya Enstitü Yönetim Kurulu",
+     "kosul": "öğretim elemanlarını aday gösteren teklif mektubu ile ilgili karar hazırlanırsa",
+     "sonuc": "teklif mektubu, ilgili karar ile birlikte İTÜ Ödül Komisyonu’na iletilir",
+     "istisna": "",
+     "alinti": "Fakülte Yönetim Kurulu veya Enstitü Yönetim Kurulu tarafından aday gösterilen öğretim elemanlarına ilişkin teklif mektubu, ilgili karar ile birlikte İTÜ Ödül Komisyonu’na iletir"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Öğretim üyesiyim, ödül başvurusunu kendim mi yapmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Fakülte yönetim kurulu bana aday gösterirse başvuru nasıl olur?",
+     "kural": null
+    },
+    {
+     "soru": "Öğretim yardımcıları da ödül için başvuru yapabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Fakülte yönetim kurulu aday gösterdiğinde neye ihtiyaç var?",
+     "kural": 2
+    },
+    {
+     "soru": "Ödül başvurusu kimlere gider?",
+     "kural": 1
+    }
+   ]
+  },
+  "odul-yonerge_madde_17": {
+   "hash": "2c495112bb33",
+   "etiket": "Madde 17",
+   "baslik": "Bilimsel Telif Eser Ödülü Başvuru Koşulları",
+   "kurallar": [
+    {
+     "kime": "öğretim elemanı",
+     "kosul": "İTÜ'de görev yapmakta olmak",
+     "sonuc": "Bilimsel Telif Eser Ödülü için başvuruda bulunabilir",
+     "istisna": "",
+     "alinti": "Bilimsel Telif Eser Ödülü için başvuruda bulunabilecek adaylar, İTÜ’de görev yapmakta olan öğretim elemanlarıdır."
+    },
+    {
+     "kime": "başvuran",
+     "kosul": "başvuru tarihinden itibaren en fazla iki yıl önce yayımlanmış olmak",
+     "sonuc": "eser ödül için başvurulabilir",
+     "istisna": "",
+     "alinti": "Başvurulan eser, ödül başvuru tarihinden itibaren en fazla iki yıl önce yayımlanmış olmalı"
+    },
+    {
+     "kime": "başvuran",
+     "kosul": "eser basılı veya elektronik ortamda olmak",
+     "sonuc": "İTÜ Ödül Komisyonu’na teslim edilmelidir",
+     "istisna": "",
+     "alinti": "Eser, basılı veya elektronik ortamda İTÜ Ödül Komisyonu’na teslim edilmelidir."
+    },
+    {
+     "kime": "başvuran",
+     "kosul": "eserin ödül başvuru tarihinden itibaren en fazla iki yıl önce yayımlanmış olması",
+     "sonuc": "eser başvurulabilir",
+     "istisna": "",
+     "alinti": "Başvurulan eser, ödül başvuru tarihinden itibaren en fazla iki yıl önce yayımlanmış olmalı"
+    },
+    {
+     "kime": "başvuran",
+     "kosul": "",
+     "sonuc": "eser, basılı veya elektronik ortamda İTÜ Ödül Komisyonu'na teslim edilmelidir",
+     "istisna": "",
+     "alinti": "Eser, basılı veya elektronik ortamda İTÜ Ödül Komisyonu'na teslim edilmelidir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ödül için kim başvurabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Kitabım kaç yıl önce çıkmış olmalı?",
+     "kural": 2
+    },
+    {
+     "soru": "Eseri nereye teslim etmeliyim?",
+     "kural": 3
+    },
+    {
+     "soru": "E-books da kabul ediliyor mu?",
+     "kural": 3
+    }
+   ]
+  },
+  "odul-yonerge_madde_18": {
+   "hash": "7ae058dd36fb",
+   "etiket": "Madde 18",
+   "baslik": "Üniversite-Sanayi İş Birliği Ödülü Başvuru Koşulları",
+   "kurallar": [
+    {
+     "kime": "öğretim elemanı",
+     "kosul": "İTÜ’de görev yapmakta olmak",
+     "sonuc": "Üniversite-Sanayi İş Birliği Ödülü için başvuruya bulunabilir",
+     "istisna": "",
+     "alinti": "Üniversite-Sanayi İş Birliği Ödülü için başvuruda bulunabilecek adaylar, İTÜ’de görev yapmakta olan öğretim elemanlarıdır."
+    },
+    {
+     "kime": "başvuru yapan",
+     "kosul": "başvuruya konu çalışmaların tamamlanmış olması",
+     "sonuc": "başvuru kabul edilebilir",
+     "istisna": "",
+     "alinti": "Başvuruya konu çalışmaların tamamlanmış olması gerekir."
+    },
+    {
+     "kime": "öğretim elemanı",
+     "kosul": "İTÜ’de görev yapmakta olmak",
+     "sonuc": "Üniversite-Sanayi İş Birliği Ödülü için başvuru yapabilir",
+     "istisna": "",
+     "alinti": "Üniversite-Sanayi İş Birliği Ödülü için başvuruda bulunabilecek adaylar, İTÜ’de görev yapmakta olan öğretim elemanlarıdır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ödül için kim başvurabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "İTÜ'de çalışmayan bir öğretmen bu ödül için başvurabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Başvuru yapmak için çalışmalar bitmiş olmalı mı?",
+     "kural": 2
+    },
+    {
+     "soru": "Devam eden bir çalışma ile başvuru yapabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Ödül başvurusunda kimler yer alabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Çalışmalar henüz bitmemişse başvuru yapılır mı?",
+     "kural": 2
+    }
+   ]
+  },
+  "odul-yonerge_madde_19": {
+   "hash": "cbb737935489",
+   "etiket": "Madde 19",
+   "baslik": "Uluslararası İş Birliği Ödülü Başvuru Koşulları",
+   "kurallar": [
+    {
+     "kime": "öğretim elemanları",
+     "kosul": "İTÜ’de görev yapmakta olmak",
+     "sonuc": "Uluslararası İş Birliği Ödülü için başvuruda bulunabilir",
+     "istisna": "",
+     "alinti": "a) İTÜ’de görev yapmakta olan öğretim elemanları,"
+    },
+    {
+     "kime": "Türk vatandaşları",
+     "kosul": "yurtdışında görev yapmakta olup İTÜ ile ortak çalışmalar yürütmek",
+     "sonuc": "Uluslararası İş Birliği Ödülü için başvuruda bulunabilir",
+     "istisna": "",
+     "alinti": "b) Yurtdışında görev yapmakta olup İTÜ ile ortak çalışmalar yürüten Türk vatandaşları,"
+    },
+    {
+     "kime": "yabancı adaylar",
+     "kosul": "Türkiye’de görev yapmakta olup İTÜ ile ortak çalışmalar yürütmek",
+     "sonuc": "Uluslararası İş Birliği Ödülü için başvuruda bulunabilir",
+     "istisna": "",
+     "alinti": "c) Türkiye’de görev yapmakta olup İTÜ ile ortak çalışmalar yürüten yabancı adaylar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Kim bu ödül için başvuru yapabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurtdışında çalışan bir Türk başvuru yapabilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Türkiye’de çalışan bir yabancı başvuru yapabilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Öğretim elemanı olmak zorunda mı?",
+     "kural": 1
+    },
+    {
+     "soru": "İTÜ ile işbirliği yapmak gerekir mi?",
+     "kural": 2
+    }
+   ]
+  },
+  "odul-yonerge_madde_20": {
+   "hash": "885f16d47b6c",
+   "etiket": "Madde 20",
+   "baslik": "Yenilikçilik Ödülü Başvuru Koşulları",
+   "kurallar": [
+    {
+     "kime": "İTÜ mensubu öğretim elemanları ve öğrenciler ile İTÜ dışından kurum veya kuruluşlar",
+     "kosul": "Yenilikçilik Ödülü'ne başvuruda bulunmak",
+     "sonuc": "Aday olabilirler",
+     "istisna": "",
+     "alinti": "Yenilikçilik Ödülü’ne başvuruda bulunabilecek adaylar; İTÜ mensubu öğretim elemanları ve öğrenciler ile İTÜ dışından kurum veya kuruluşlardan oluşur."
+    },
+    {
+     "kime": "Başvuru yapan adaylar",
+     "kosul": "Başvuruların İTÜ çatısı altında geliştirilen ve Madde 8’de tanımı yapılan fikir, yazılım, buluş, girişim ve ürün gibi özgün ve yenilikçi çıktılara dayanması",
+     "sonuc": "Başvuru kabul edilebilir",
+     "istisna": "",
+     "alinti": "Başvurular, İTÜ çatısı altında geliştirilen ve Madde 8’de tanımı yapılan fikir, yazılım, buluş, girişim ve ürün gibi özgün ve yenilikçi çıktılara dayanmalıdır."
+    },
+    {
+     "kime": "Başvuruya konu çalışmalar",
+     "kosul": "Başvuruya konu çalışmaların tamamlanmış olması",
+     "sonuc": "Gerekli şart sağlanmış olur",
+     "istisna": "",
+     "alinti": "Başvuruya konu çalışmaların tamamlanmış olması gerekir."
+    },
+    {
+     "kime": "İTÜ dışında başka kurumlar veya endüstri ile ortaklıklar kapsamında yürütülen projelerden ortaya çıkan çalışmalar",
+     "kosul": "Bu ödül kategorisinde değerlendirilmek istenmesi",
+     "sonuc": "Değerlendirilmezler",
+     "istisna": "",
+     "alinti": "İTÜ dışında başka kurumlar veya endüstri ile ortaklıklar kapsamında yürütülen projelerden ortaya çıkan çalışmalar bu ödül kategorisinde değerlendirilmez."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Kimler bu ödüle başvurabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Hangi tür projelerle başvurabilirim?",
+     "kural": 2
+    },
+    {
+     "soru": "Projem bitmemişse başvurabilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Başka bir şirketle ortaklık yaparak yaptığım işle başvurabilir miyim?",
+     "kural": 4
+    }
+   ]
+  },
+  "odul-yonerge_madde_21": {
+   "hash": "fe670af943f7",
+   "etiket": "Madde 21",
+   "baslik": "Hizmet Ödülü Aday Gösterme Koşulları",
+   "kurallar": [
+    {
+     "kime": "Hizmet Ödülü adayı",
+     "kosul": "Madde 9’da verilen tanımı karşılaması",
+     "sonuc": "Hizmet Ödülü verilir",
+     "istisna": "",
+     "alinti": "Hizmet Ödülü, Madde 9’da verilen tanımı karşılayan adaylara verilir."
+    },
+    {
+     "kime": "Hizmet Ödülüne hak kazanacak aday",
+     "kosul": "Ülkenin, teknoloji, ekonomi ve sanat alanlarında kalkınması adına, ihtiyaç görülen sektörlerin ve altyapıların kurulması, geliştirilmesi ya da var olanların verimli duruma getirilmesi konusunda çalışmalarının bulunması",
+     "sonuc": "Aday gösterilmesi için ölçüt sağlanmış sayılır",
+     "istisna": "",
+     "alinti": "a) Ülkenin, teknoloji, ekonomi ve sanat alanlarında kalkınması adına, ihtiyaç görülen sektörlerin ve altyapıların kurulması, geliştirilmesi ya da var olanların verimli duruma getirilmesi konusunda çalışmalarının bulunması,"
+    },
+    {
+     "kime": "Hizmet Ödülüne hak kazanacak aday",
+     "kosul": "Ülkenin araştırma çalışmalarında potansiyelinin artırılmasına önemli katkılarda bulunması",
+     "sonuc": "Aday gösterilmesi için ölçüt sağlanmış sayılır",
+     "istisna": "",
+     "alinti": "b) Ülkenin araştırma çalışmalarında potansiyelinin artırılmasına önemli katkılarda bulunması,"
+    },
+    {
+     "kime": "Hizmet Ödülüne hak kazanacak aday",
+     "kosul": "Araştırma sonuçlarının bilime ve endüstriye aktarılması sonucu, kalkınmanın sağlanması ya da etkisinin artırılması adına çalışmalarda bulunması",
+     "sonuc": "Aday gösterilmesi için ölçüt sağlanmış sayılır",
+     "istisna": "",
+     "alinti": "c) Araştırma sonuçlarının bilime ve endüstriye aktarılması sonucu, kalkınmanın sağlanması ya da etkisinin artırılması adına çalışmalarda bulunması,"
+    },
+    {
+     "kime": "Hizmet Ödülüne hak kazanacak aday",
+     "kosul": "Araştırma ve geliştirme konusunda, yeni nesillerin yetiştirilmesi için katkısının olması",
+     "sonuc": "Aday gösterilmesi için ölçüt sağlanmış sayılır",
+     "istisna": "",
+     "alinti": "d) Araştırma ve geliştirme konusunda, yeni nesillerin yetiştirilmesi için katkısının olması,"
+    },
+    {
+     "kime": "Hizmet Ödülüne hak kazanacak aday",
+     "kosul": "İTÜ’nün eğitim, öğretim veya araştırma faaliyetlerine doğrudan veya dolaylı olarak katkıda bulunması",
+     "sonuc": "Aday gösterilmesi için ölçüt sağlanmış sayılır",
+     "istisna": "",
+     "alinti": "e) İTÜ’nün eğitim, öğretim veya araştırma faaliyetlerine doğrudan veya dolaylı olarak katkıda bulunması (örneğin: eğitim programı kurgulamak, araştırma merkezi, laboratuvar veya atölye kurmak vb. gibi)."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ödül almak için ne yapmam lazım?",
+     "kural": 2
+    },
+    {
+     "soru": "Araştırma yapmak yeterli mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Bulgarımı endüstriyle paylaşırsam ödül alabilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Yeni nesillere şey öğretmek sayılır mı?",
+     "kural": 5
+    },
+    {
+     "soru": "Ders programı hazırlamak yeterli mi?",
+     "kural": 6
+    }
+   ]
+  },
+  "odul-yonerge_madde_22": {
+   "hash": "ef3d9f9aee57",
+   "etiket": "Madde 22",
+   "baslik": "Özel Ödül Aday Gösterme Koşulları",
+   "kurallar": [
+    {
+     "kime": "Özel Ödül adayı",
+     "kosul": "İTÜ’ye hizmet etmiş ve kamuoyunca tanınan, hayatta olmayan bir akademisyenin adıyla anılan ödül kapsamında aday gösterilmek isteniyorsa",
+     "sonuc": "Adayın çalışmaları ilgili akademisyenin alanıyla ilişkili olmalıdır",
+     "istisna": "",
+     "alinti": "a) İTÜ’ye hizmet etmiş ve kamuoyunca tanınan, hayatta olmayan bir akademisyenin adıyla anılan ödül kapsamında, adayın çalışmalarının ilgili akademisyenin alanıyla ilişkili olması,"
+    },
+    {
+     "kime": "Özel Ödül adayı",
+     "kosul": "",
+     "sonuc": "İlgili alanda bilimsel ve/veya sanatsal başarılara veya hizmetlere sahip olunmalıdır",
+     "istisna": "",
+     "alinti": "b) İlgili alanda bilimsel ve/veya sanatsal başarılara veya hizmetlere sahip olunması."
+    },
+    {
+     "kime": "Özel Ödül aday gösterilecek adaylar",
+     "kosul": "İTÜ’ye hizmet etmiş ve kamuoyunca tanınan, hayatta olmayan bir akademisyenin adıyla anılan ödül kapsamında aday gösterilmek istenirse",
+     "sonuc": "Adayın çalışmalarının ilgili akademisyenin alanıyla ilişkili olması gerekir",
+     "istisna": "",
+     "alinti": "a) İTÜ’ye hizmet etmiş ve kamuoyunca tanınan, hayatta olmayan bir akademisyenin adıyla anılan ödül kapsamında, adayın çalışmalarının ilgili akademisyenin alanıyla ilişkili olması"
+    },
+    {
+     "kime": "Özel Ödül aday gösterilecek adaylar",
+     "kosul": "Özel Ödül’e aday gösterilmek istenirse",
+     "sonuc": "İlgili alanda bilimsel ve/veya sanatsal başarılara veya hizmetlere sahip olunması gerekir",
+     "istisna": "",
+     "alinti": "b) İlgili alanda bilimsel ve/veya sanatsal başarılara veya hizmetlere sahip olunması."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Özel ödül için kimler aday gösterilebilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Özel ödül adayı olmak için ne yapmak gerekiyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Özel ödül adayının çalışmaları hangi alana uygun olmalı?",
+     "kural": 1
+    },
+    {
+     "soru": "Özel ödül adayı için hangi başarılar bekleniyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Özel ödül adayı kim olabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Özel ödül aday gösteriminde hangi şartlar aranır?",
+     "kural": 2
+    }
+   ]
+  },
+  "odul-yonerge_madde_23": {
+   "hash": "36b1871dec69",
+   "etiket": "Madde 23",
+   "baslik": "İTÜ Ödül Komisyonu",
+   "kurallar": [
+    {
+     "kime": "İTÜ Ödül Komisyonu",
+     "kosul": "",
+     "sonuc": "İTÜ Senatosu tarafından belirlenen bir başkan ve üniversitede tam zamanlı olarak görev yapan öğretim üyeleri arasından seçilen 12 üyeden oluşur.",
+     "istisna": "",
+     "alinti": "İTÜ Senatosu tarafından belirlenen bir başkan ve üniversitede tam zamanlı olarak görev yapan öğretim üyeleri arasından seçilen 12 üyeden oluşur."
+    },
+    {
+     "kime": "Komisyon başkanı ve üyeleri",
+     "kosul": "",
+     "sonuc": "Görev süresi üç yıldır.",
+     "istisna": "",
+     "alinti": "Komisyon başkanı ve üyelerinin görev süresi üç yıldır."
+    },
+    {
+     "kime": "Komisyon başkanı ve üyeleri",
+     "kosul": "İTÜ Senatosu gerekli gördüğü hallerde",
+     "sonuc": "Görevlerine son verilebilir.",
+     "istisna": "",
+     "alinti": "Bu süre dolmadan da İTÜ Senatosu gerekli gördüğü hallerde görevlerine son verilebilir."
+    },
+    {
+     "kime": "Komisyon başkan ve üyeleri",
+     "kosul": "Görev sürelerinin dolmasının akabinde",
+     "sonuc": "Aynı görevlerine yeniden seçilebilmeleri mümkündür.",
+     "istisna": "",
+     "alinti": "Komisyon başkan ve üyelerinin görev sürelerinin dolmasının akabinde aynı görevlerine yeniden seçilebilmeleri mümkündür."
+    },
+    {
+     "kime": "İTÜ Senatosu",
+     "kosul": "İTÜ Senatosunun onayı ile",
+     "sonuc": "Üniversite içinden ve/veya dışından üyelerden oluşan alt komisyonlar oluşturulabilir.",
+     "istisna": "",
+     "alinti": "İTÜ Senatosunun onayı ile üniversite içinden ve/veya dışından üyelerden oluşan alt komisyonlar oluşturulabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ödül komisyonunda kimler yer alır?",
+     "kural": 1
+    },
+    {
+     "soru": "Komisyon üyeleri kaç yıl görev alır?",
+     "kural": 2
+    },
+    {
+     "soru": "Üyeler süresi bitmeden mi görevden çıkabilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Görevi biten üye tekrar seçilebilir mi?",
+     "kural": 4
+    },
+    {
+     "soru": "Alt komisyon kurulabilir mi?",
+     "kural": 5
+    }
+   ]
+  },
+  "odul-yonerge_madde_24": {
+   "hash": "eab539c3637b",
+   "etiket": "Madde 24",
+   "baslik": "Değerlendirme",
+   "kurallar": [
+    {
+     "kime": "İTÜ Ödül Komisyonu",
+     "kosul": "Bu yönergeye uygun biçimde önerilen adaylar arasından hangilerine ödül verileceği belirlenmek istendiğinde",
+     "sonuc": "İTÜ Ödül Komisyonu tarafından belirlenir",
+     "istisna": "",
+     "alinti": "Bu yönergeye uygun biçimde önerilen adaylar arasından hangilerine ödül verileceği, İTÜ Ödül Komisyonu tarafından belirlenir."
+    },
+    {
+     "kime": "İTÜ Ödül Komisyonu",
+     "kosul": "İlgili ödül için",
+     "sonuc": "Tanımlanan alanlarda Alt Değerlendirme Komisyonları oluşturur ve başvuruların değerlendirilmesi gerçekleştirilir",
+     "istisna": "",
+     "alinti": "Komisyon, ilgili ödül için, tanımlanan alanlarda Alt Değerlendirme Komisyonları oluşturur ve başvuruların değerlendirilmesi gerçekleştirilir."
+    },
+    {
+     "kime": "Alt Değerlendirme Komisyonları",
+     "kosul": "Alan esaslı tanımlanması durumunda",
+     "sonuc": "Seçilen adayların İTÜ Ödül Komisyonuna belirtilen tarihte bildirilmesinden sorumludur",
+     "istisna": "",
+     "alinti": "Alt Değerlendirme Komisyonları alan esaslı tanımlanır ve seçilen adayların İTÜ Ödül Komisyonuna belirtilen tarihte bildirilmesinden sorumludur."
+    },
+    {
+     "kime": "Komisyon",
+     "kosul": "Gerekli görüldüğü durumlarda",
+     "sonuc": "Dış hakem görüşü alabilir",
+     "istisna": "",
+     "alinti": "Gerekli görüldüğü durumlarda, komisyon dış hakem görüşü alabilir."
+    },
+    {
+     "kime": "İTÜ Senatosu",
+     "kosul": "İTÜ Ödül Komisyonunun aday önerileri doğrultusunda",
+     "sonuc": "Ödüller verilir",
+     "istisna": "",
+     "alinti": "Ödüller, İTÜ Ödül Komisyonunun aday önerileri doğrultusunda İTÜ Senatosu tarafından verilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ödül verilecek kişileri kim seçer?",
+     "kural": 1
+    },
+    {
+     "soru": "Ödüllere başvuranları kimler değerlendirir?",
+     "kural": 2
+    },
+    {
+     "soru": "Seçilen adayları kimler ödül komisyonuna bildirir?",
+     "kural": 3
+    },
+    {
+     "soru": "Komisyon dışarıdan kimler hakkında görüş alabilir?",
+     "kural": 4
+    },
+    {
+     "soru": "Ödülleri kim verir?",
+     "kural": 5
+    }
+   ]
+  },
+  "odul-yonerge_madde_25": {
+   "hash": "94dd19afef7f",
+   "etiket": "Madde 25",
+   "baslik": "Bilim Ödülleri Değerlendirme Kriterleri",
+   "kurallar": [
+    {
+     "kime": "bilim ödülü adayı",
+     "kosul": "Madde 3’te verilen tanımı karşılayan",
+     "sonuc": "bilim ödülü verilir",
+     "istisna": "",
+     "alinti": "Bilim ödülleri Madde 3’te verilen tanımı karşılayan adaya verilir."
+    },
+    {
+     "kime": "bilim ödülü adayı",
+     "kosul": "akademik toplum ile meslek kuruluşlarına katkıda bulunmuş",
+     "sonuc": "değerlendirilir",
+     "istisna": "",
+     "alinti": "akademik toplum ile meslek kuruluşlarına katkıda bulunmuş olmak kriterleri doğrultusunda değerlendirilir."
+    },
+    {
+     "kime": "Aday",
+     "kosul": "alanında özgün ve yenilikçi bilimsel çalışmalar yapmış",
+     "sonuc": "değerlendirilir",
+     "istisna": "",
+     "alinti": "Adaylar, alanında özgün ve yenilikçi bilimsel çalışmalar yapmış, ulusal/uluslararası hakemli dergilerde yayın üretmiş, yayınlarının atıf ve etkisi yüksek, bilimsel iş birlikleri ve projelere katkı sağlamış ve akademik toplum ile meslek kuruluşlarına katkıda bulunmuş olmak kriterleri doğrultusunda değerlendirilir."
+    },
+    {
+     "kime": "Aday",
+     "kosul": "ulusal/uluslararası hakemli dergilerde yayın üretmiş",
+     "sonuc": "değerlendirilir",
+     "istisna": "",
+     "alinti": "Adaylar, alanında özgün ve yenilikçi bilimsel çalışmalar yapmış, ulusal/uluslararası hakemli dergilerde yayın üretmiş, yayınlarının atıf ve etkisi yüksek, bilimsel iş birlikleri ve projelere katkı sağlamış ve akademik toplum ile meslek kuruluşlarına katkıda bulunmuş olmak kriterleri doğrultusunda değerlendirilir."
+    },
+    {
+     "kime": "Aday",
+     "kosul": "yayınlarının atıf ve etkisi yüksek",
+     "sonuc": "değerlendirilir",
+     "istisna": "",
+     "alinti": "Adaylar, alanında özgün ve yenilikçi bilimsel çalışmalar yapmış, ulusal/uluslararası hakemli dergilerde yayın üretmiş, yayınlarının atıf ve etkisi yüksek, bilimsel iş birlikleri ve projelere katkı sağlamış ve akademik toplum ile meslek kuruluşlarına katkıda bulunmuş olmak kriterleri doğrultusunda değerlendirilir."
+    },
+    {
+     "kime": "Aday",
+     "kosul": "bilimsel iş birlikleri ve projelere katkı sağlamış",
+     "sonuc": "değerlendirilir",
+     "istisna": "",
+     "alinti": "Adaylar, alanında özgün ve yenilikçi bilimsel çalışmalar yapmış, ulusal/uluslararası hakemli dergilerde yayın üretmiş, yayınlarının atıf ve etkisi yüksek, bilimsel iş birlikleri ve projelere katkı sağlamış ve akademik toplum ile meslek kuruluşlarına katkıda bulunmuş olmak kriterleri doğrultusunda değerlendirilir."
+    },
+    {
+     "kime": "Aday",
+     "kosul": "akademik toplum ile meslek kuruluşlarına katkıda bulunmuş",
+     "sonuc": "değerlendirilir",
+     "istisna": "",
+     "alinti": "Adaylar, alanında özgün ve yenilikçi bilimsel çalışmalar yapmış, ulusal/uluslararası hakemli dergilerde yayın üretmiş, yayınlarının atıf ve etkisi yüksek, bilimsel iş birlikleri ve projelere katkı sağlamış ve akademik toplum ile meslek kuruluşlarına katkıda bulunmuş olmak kriterleri doğrultusunda değerlendirilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Kim ödül alabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Ne tür çalışma yapmış olmalıyım?",
+     "kural": null
+    },
+    {
+     "soru": "Hangi dergilerde yazı yazmış olmalıyım?",
+     "kural": null
+    },
+    {
+     "soru": "Makalelerimin kaç kez atıf almış olması gerekir?",
+     "kural": null
+    },
+    {
+     "soru": "Projeye katkıda bulunmak gerekir mi?",
+     "kural": null
+    },
+    {
+     "soru": "Meslek kuruluşunda iş yapmış olmalı mıyım?",
+     "kural": 2
+    }
+   ]
+  },
+  "odul-yonerge_madde_26": {
+   "hash": "b03810557db3",
+   "etiket": "Madde 26",
+   "baslik": "Eğitim ve Öğretim Ödülleri Değerlendirme Kriterleri",
+   "kurallar": [
+    {
+     "kime": "Eğitim ve Öğretim Ödülleri adayı",
+     "kosul": "Madde 4’te verilen tanımı karşılaması",
+     "sonuc": "Ödül verilir",
+     "istisna": "",
+     "alinti": "Eğitim ve Öğretim Ödülleri, Madde 4’te verilen tanımı karşılayan adaylara verilir."
+    },
+    {
+     "kime": "Ödülleri kazanan aday",
+     "kosul": "Eğitim ve öğretim kalitesini ve verimliliğini artırmış olması",
+     "sonuc": "Ödül kazanma koşulundan en az bir tanesine sahip olması gerekir",
+     "istisna": "",
+     "alinti": "a) Eğitim ve öğretim kalitesini ve verimliliğini artırmış olması,"
+    },
+    {
+     "kime": "Ödülleri kazanan aday",
+     "kosul": "Vermiş olduğu ders(ler) için, öğrencilere yönelik etkileşimli uygulama ve yazılımlar geliştirmesi ve/veya kullanması",
+     "sonuc": "Ödül kazanma koşulundan en az bir tanesine sahip olması gerekir",
+     "istisna": "",
+     "alinti": "b) Vermiş olduğu ders(ler) için, öğrencilere yönelik etkileşimli uygulama ve yazılımlar geliştirmesi ve/veya kullanması,"
+    },
+    {
+     "kime": "Ödülleri kazanan aday",
+     "kosul": "Öğrenciler için uygulamalı çalışmalar yapabilmesi adına yer ve/veya imkanlar sağlaması",
+     "sonuc": "Ödül kazanma koşulundan en az bir tanesine sahip olması gerekir",
+     "istisna": "",
+     "alinti": "c) Öğrenciler için uygulamalı çalışmalar yapabilmesi adına yer ve/veya imkanlar sağlaması,"
+    },
+    {
+     "kime": "Ödülleri kazanan aday",
+     "kosul": "Öğrenciler ile birlikte, üç ödül alanında proje ve yayınlar yapması veya öğrencilerin yapmalarını sağlaması",
+     "sonuc": "Ödül kazanma koşulundan en az bir tanesine sahip olması gerekir",
+     "istisna": "",
+     "alinti": "d) Öğrenciler ile birlikte, üç ödül alanında proje ve yayınlar yapması veya öğrencilerin yapmalarını sağlaması,"
+    },
+    {
+     "kime": "Ödülleri kazanan aday",
+     "kosul": "Öğrencileri ile birlikte, üç ödül alanında ulusal/uluslararası yarışma veya etkinliklere katılması veya öğrencilerin katılmalarını sağlaması",
+     "sonuc": "Ödül kazanma koşulundan en az bir tanesine sahip olması gerekir",
+     "istisna": "",
+     "alinti": "e) Öğrencileri ile birlikte, üç ödül alanında ulusal/uluslararası yarışma veya etkinliklere katılması veya öğrencilerin katılmalarını sağlaması,"
+    },
+    {
+     "kime": "Ödülleri kazanan aday",
+     "kosul": "Yukarıdaki a-e koşullardan en az bir tanesine sahip olmaması",
+     "sonuc": "Ödül kazanma koşulu sağlanmamış olur",
+     "istisna": "",
+     "alinti": "koşullarından en az bir tanesine sahip olması gerekir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ödül almak için ne yapmam lazım?",
+     "kural": 2
+    },
+    {
+     "soru": "Ders için uygulama veya yazılım geliştirmek yeterli mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Öğrencilerle birlikte proje yapmak ödül getirir mi?",
+     "kural": 5
+    },
+    {
+     "soru": "Öğrencilerle yarışmaya katılmak ödül için yeterli mi?",
+     "kural": 6
+    },
+    {
+     "soru": "Uygulamalı çalışma için yer sağlamak ödül şartı mı?",
+     "kural": 4
+    },
+    {
+     "soru": "Öğretim kalitesini artırmak ödül şartı mı?",
+     "kural": 2
+    },
+    {
+     "soru": "Bu şartlardan sadece birine sahip olsam ödül alabilir miyim?",
+     "kural": 7
+    }
+   ]
+  },
+  "odul-yonerge_madde_27": {
+   "hash": "86d035a4848c",
+   "etiket": "Madde 27",
+   "baslik": "Bilimsel Telif Eser Ödülü Değerlendirme Kriterleri",
+   "kurallar": [
+    {
+     "kime": "Bilimsel Telif Eser Ödülü başvuruları",
+     "kosul": "Madde 17’de tanımlanan koşullar ve usuller çerçevesinde",
+     "sonuc": "değerlendirilir",
+     "istisna": "",
+     "alinti": "Bilimsel Telif Eser Ödülü başvuruları, Madde 17’de tanımlanan koşullar ve usuller çerçevesinde değerlendirilir."
+    },
+    {
+     "kime": "Bilimsel Telif Eseri",
+     "kosul": "Değerlendirmede",
+     "sonuc": "Eserin özgün bilimsel katkı ve yenilik değeri ölçütü esas alınır",
+     "istisna": "",
+     "alinti": "a) Eserin özgün bilimsel katkı ve yenilik değeri,"
+    },
+    {
+     "kime": "Bilimsel Telif Eseri",
+     "kosul": "Değerlendirmede",
+     "sonuc": "Ulusal ve/veya uluslararası düzeyde akademik alanda yarattığı etki ölçütü esas alınır",
+     "istisna": "",
+     "alinti": "b) Ulusal ve/veya uluslararası düzeyde akademik alanda yarattığı etki,"
+    },
+    {
+     "kime": "Bilimsel Telif Eseri",
+     "kosul": "Değerlendirmede",
+     "sonuc": "İlgili alanda eğitim-öğretime ve bilimsel bilgi birikimine sağladığı katkı ölçütü esas alınır",
+     "istisna": "",
+     "alinti": "c) İlgili alanda eğitim-öğretime ve bilimsel bilgi birikimine sağladığı katkı,"
+    },
+    {
+     "kime": "Bilimsel Telif Eseri",
+     "kosul": "Değerlendirmede",
+     "sonuc": "Yayının bilimsel etik ilkelere uygunluğu ölçütü esas alınır",
+     "istisna": "",
+     "alinti": "d) Yayının bilimsel etik ilkelere uygunluğu."
+    },
+    {
+     "kime": "değerlendirme",
+     "kosul": "",
+     "sonuc": "a) Eserin özgün bilimsel katkı ve yenilik değeri, b) Ulusal ve/veya uluslararası düzeyde akademik alanda yarattığı etki, c) İlgili alanda eğitim-öğretime ve bilimsel bilgi birikimine sağladığı katkı, d) Yayının bilimsel etik ilkelere uygunluğu ölçütleri esas alınır",
+     "istisna": "",
+     "alinti": "Değerlendirmede aşağıdaki ölçütler esas alınır: a) Eserin özgün bilimsel katkı ve yenilik değeri, b) Ulusal ve/veya uluslararası düzeyde akademik alanda yarattığı etki, c) İlgili alanda eğitim-öğretime ve bilimsel bilgi birikimine sağladığı katkı, d) Yayının bilimsel etik ilkelere uygunluğu."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Makalem yenilikçi mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Yazımın ülke veya dünya üzerindeki etkisi ne kadar?",
+     "kural": 3
+    },
+    {
+     "soru": "Ders ve bilimsel bilgi katkısı var mı?",
+     "kural": 4
+    },
+    {
+     "soru": "Yayın etik kurallara uygun mu?",
+     "kural": 5
+    },
+    {
+     "soru": "Başvuru için hangi şartlar ve kurallar geçerli?",
+     "kural": 1
+    }
+   ]
+  },
+  "odul-yonerge_madde_28": {
+   "hash": "a506a0f1c69a",
+   "etiket": "Madde 28",
+   "baslik": "Üniversite-Sanayi İş Birliği Ödülü Değerlendirme Kriterleri",
+   "kurallar": [
+    {
+     "kime": "Madde 6’da verilen tanımı karşılayan adaylar",
+     "kosul": "Üniversite-Sanayi İş Birliği Ödülü adayı olmak",
+     "sonuc": "Ödül verilir",
+     "istisna": "",
+     "alinti": "Üniversite-Sanayi İş Birliği Ödülü, Madde 6’da verilen tanımı karşılayan adaylara verilir."
+    },
+    {
+     "kime": "Ödülü kazanan adaylar",
+     "kosul": "Ulusal veya öz kaynak destekleri ile ilgili sanayi kuruluşu ortaklığında yürütülen çalışmalar kapsamında aşağıdaki koşullardan en az birine sahip olmak",
+     "sonuc": "Ödül kazanma şartı sağlanır",
+     "istisna": "",
+     "alinti": "Ödülü kazanan adayların, ulusal veya öz kaynak destekleri ile ilgili sanayi kuruluşu ortaklığında yürütülen çalışmalar kapsamında aşağıdaki koşullardan en az birine sahip olması gerekir:"
+    },
+    {
+     "kime": "Ödül adayı",
+     "kosul": "Ortak araştırma faaliyetlerinin yapılmış olması",
+     "sonuc": "Ödül kazanma koşulu sağlanır",
+     "istisna": "",
+     "alinti": "a) Ortak araştırma faaliyetlerinin yapılmış olması,"
+    },
+    {
+     "kime": "Ödül adayı",
+     "kosul": "Patent veya yenilikçilik temelli çıktılar ile sonuçlanmış olması",
+     "sonuc": "Ödül kazanma koşulu sağlanır",
+     "istisna": "",
+     "alinti": "b) Patent veya yenilikçilik temelli çıktılar ile sonuçlanmış olması,"
+    },
+    {
+     "kime": "Ödül adayı",
+     "kosul": "Sanayi çalışanlarının eğitim seviyesini artıracak programlar düzenlemiş olması",
+     "sonuc": "Ödül kazanma koşulu sağlanır",
+     "istisna": "",
+     "alinti": "c) Sanayi çalışanlarının eğitim seviyesini artıracak programlar düzenlemiş olması,"
+    },
+    {
+     "kime": "Ödül adayı",
+     "kosul": "İstihdamı artıracak çalışmaların yapılmış olması",
+     "sonuc": "Ödül kazanma koşulu sağlanır",
+     "istisna": "",
+     "alinti": "d) İstihdamı artıracak çalışmaların yapılmış olması,"
+    },
+    {
+     "kime": "Ödül adayı",
+     "kosul": "Öğrencilere nitelikli staj imkânları sağlayacak programların düzenlenmiş olması",
+     "sonuc": "Ödül kazanma koşulu sağlanır",
+     "istisna": "",
+     "alinti": "e) Öğrencilere nitelikli staj imkânları sağlayacak programların düzenlenmiş olması."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ödülü almak için ne yapmam lazım?",
+     "kural": 2
+    },
+    {
+     "soru": "Ortak araştırma yapmak ödül için yeterli mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Patent almak ödül kazandırır mı?",
+     "kural": 4
+    },
+    {
+     "soru": "Staj programı düzenlemek ödül için yeterli mi?",
+     "kural": 7
+    },
+    {
+     "soru": "İşçi eğitimi programı yapmak ödül kazandırır mı?",
+     "kural": 5
+    }
+   ]
+  },
+  "odul-yonerge_madde_29": {
+   "hash": "508c29fb3eea",
+   "etiket": "Madde 29",
+   "baslik": "Uluslararası İş Birliği Ödülü Değerlendirme Kriterleri",
+   "kurallar": [
+    {
+     "kime": "Uluslararası İş Ödülü adayları",
+     "kosul": "Madde 7’de tanımlanan kriterleri karşılıyorsa",
+     "sonuc": "Uluslararası İş Ödülü verilir",
+     "istisna": "",
+     "alinti": "Uluslararası İş Birliği Ödülü, Madde 7’de tanımlanan kriterleri karşılayan adaylara verilir."
+    },
+    {
+     "kime": "Ödül kazanan adaylar",
+     "kosul": "Ulusal ve uluslararası kurumlarca desteklenen projelerden (TÜBİTAK, Avrupa Birliği, NSF, NRC ve benzeri) en az birine sahip olmalı",
+     "sonuc": "Ödül kazanırlar",
+     "istisna": "",
+     "alinti": "Ödül kazanan adayların, ulusal ve uluslararası kurumlarca desteklenen projelerden (TÜBİTAK, Avrupa Birliği, NSF, NRC ve benzeri) en az birine sahip olması gerekir."
+    },
+    {
+     "kime": "Ödül kazanan adaylar",
+     "kosul": "Ulusal ve uluslararası kurumlarca desteklenen projelerden (TÜBİTAK, Avrupa Birliği, NSF, NRC ve benzeri) en az birine sahip olmak",
+     "sonuc": "Ödül kazanma şartı sağlanır",
+     "istisna": "",
+     "alinti": "Ödül kazanan adayların, ulusal ve uluslararası kurumlarca desteklenen projelerden (TÜBİTAK, Avrupa Birliği, NSF, NRC ve benzeri) en az birine sahip olması gerekir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ödül almak için hangi şartları sağlamalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Hangi projelerle ödül kazanabilirim?",
+     "kural": 2
+    },
+    {
+     "soru": "Birden fazla projeye ihtiyacım var mı?",
+     "kural": 2
+    },
+    {
+     "soru": "TÜBİTAK projesi yeterli mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Madde 7'deki kriterler neler?",
+     "kural": 1
+    }
+   ]
+  },
+  "odul-yonerge_madde_30": {
+   "hash": "677ef738b352",
+   "etiket": "Madde 30",
+   "baslik": "İTÜ Yenilikçilik Ödülü Değerlendirme Kriterleri",
+   "kurallar": [
+    {
+     "kime": "İTÜ mensubu aday(lar)",
+     "kosul": "İTÜ Yenilikçilik Ödülü adayı olmak",
+     "sonuc": "İTÜ’de görev yapan akademisyenlerle, araştırmacılarla ve/veya öğrencilerle, bilimsel ve/veya girişimcilik kapsamındaki iş birliklerinde bulunmuş olması gerekir",
+     "istisna": "",
+     "alinti": "Ödülü kazanan İTÜ mensubu aday(lar)ın, İTÜ’de görev yapan akademisyenlerle, araştırmacılarla ve/veya öğrencilerle, bilimsel ve/veya girişimcilik kapsamındaki iş birliklerinde bulunmuş olması gerekir."
+    },
+    {
+     "kime": "Madde 8 kapsamına giren çalışmalar",
+     "kosul": "İTÜ dışında ortaklıklar (başka araştırma kurumları ve/veya endüstri ile iş birlikleri) kapsamında yürütülen projelerden ortaya çıkmak",
+     "sonuc": "Bu ödül kategorisinde değerlendirilmemektedir",
+     "istisna": "",
+     "alinti": "Madde 8 kapsamına giren, İTÜ dışında ortaklıklar (başka araştırma kurumları ve/veya endüstri ile iş birlikleri) kapsamında yürütülen projelerden ortaya çıkan çalışmalar bu ödül kategorisinde değerlendirilmemektedir."
+    },
+    {
+     "kime": "İTÜ Yenilikçilik Ödülü adayları",
+     "kosul": "Madde 8’de tanımı karşılayan çalışmalar",
+     "sonuc": "İTÜ Yenilikçilik Ödülü verilir",
+     "istisna": "",
+     "alinti": "(1) İTÜ Yenilikçilik Ödülü, Madde 8’de tanımı karşılayan çalışmalara verilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ödül almak için ITÜ'deki öğretim elemanlarıyla mı iş birliği yapmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "ITÜ dışındaki bir şirketle yaptığım proje bu ödül için değerlendirilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Öğrencilerle birlikte yaptığım çalışma bu ödül için yeterli mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Başka bir üniversitedeki araştırmacıyla ortak çalıştığım proje bu ödül kapsamına girer mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Girişimcilikle ilgili iş birliği yapmak ödül şartı mı?",
+     "kural": 1
+    },
+    {
+     "soru": "ITÜ dışındaki bir kurumla iş birliği yaptığım çalışma bu ödül için değerlendirilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Ödül almak için ITÜ'de çalışan bir akademisyenle ortak çalışmak zorunda mıyım?",
+     "kural": 1
+    }
+   ]
+  },
+  "odul-yonerge_madde_31": {
+   "hash": "033f39466cad",
+   "etiket": "Madde 31",
+   "baslik": "Hizmet Ödülü Değerlendirme Kriterleri",
+   "kurallar": [
+    {
+     "kime": "kişiler",
+     "kosul": "İTÜ’ye uzun vadeli ve kalıcı katkılarda bulunmuş",
+     "sonuc": "Hizmet Ödülü verilir",
+     "istisna": "",
+     "alinti": "Hizmet Ödülü, İTÜ’ye uzun vadeli ve kalıcı katkılarda bulunmuş kişilere verilir."
+    },
+    {
+     "kime": "ödül değerlendirmesi",
+     "kosul": "",
+     "sonuc": "Madde 21’de tanımlanan koşullar ve usuller çerçevesinde gerçekleştirilir",
+     "istisna": "",
+     "alinti": "Ödül değerlendirmesi, Madde 21’de tanımlanan koşullar ve usuller çerçevesinde gerçekleştirilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Hangi kişilere hizmet ödülü verilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Hizmet ödülü için ne kadar süreli katkı beklenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Ödül değerlendirmesi nasıl yapılır?",
+     "kural": 2
+    },
+    {
+     "soru": "Ödül değerlendirmesinde hangi kurallar geçerli?",
+     "kural": 2
+    },
+    {
+     "soru": "Hizmet ödülü kimler için?",
+     "kural": 1
+    },
+    {
+     "soru": "Ödül almak için ne yapmak gerekir?",
+     "kural": 1
+    },
+    {
+     "soru": "Hizmet ödülü değerlendirmesi hangi maddeye göre olur?",
+     "kural": 2
+    }
+   ]
+  },
+  "odul-yonerge_madde_32": {
+   "hash": "fcb01786a4a6",
+   "etiket": "Madde 32",
+   "baslik": "Özel Ödül Değerlendirme Kriterleri",
+   "kurallar": [
+    {
+     "kime": "aday",
+     "kosul": "Madde 10’da verilen tanımı karşılıyorsa",
+     "sonuc": "Özel Ödül verilir",
+     "istisna": "",
+     "alinti": "Özel Ödül, Madde 10’da verilen tanımı karşılayan adaya verilir."
+    },
+    {
+     "kime": "Ödülü kazanan adaylar",
+     "kosul": "her yıl anısına seçilecek kişinin alanıyla ilişkili olarak belirlenmiş tematik alanda",
+     "sonuc": "a) Bilim, teknoloji ve sanatta, ilgili alanda dünyaca kabul görmüş çalışmalarının olması, b) Belirlenen alanda yenilikçi, çığır açıcı bir buluş veya çalışma yapmış olması koşullarından en az birine sahip olması gözetilir",
+     "istisna": "",
+     "alinti": "Ödülü kazanan adayların, her yıl anısına seçilecek kişinin alanıyla ilişkili olarak belirlenmiş tematik alanda, a) Bilim, teknoloji ve sanatta, ilgili alanda dünyaca kabul görmüş çalışmalarının olması, b) Belirlenen alanda yenilikçi, çığır açıcı bir buluş veya çalışma yapmış olması, koşullarından en az birine sahip olması gözetilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Özel ödülü kim alabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Ödül için hangi çalışmalara ihtiyacım var?",
+     "kural": 2
+    },
+    {
+     "soru": "İki koşuldan sadece birine sahip olsam ödül kazanabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Ödül hangi alanda veriliyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Madde 10'daki tanım ne anlama geliyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "odul-yonerge_madde_33": {
+   "hash": "41c0605dc6ee",
+   "etiket": "Madde 33",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İTÜ Ödül Komisyonu ve İTÜ Senato",
+     "kosul": "Yönergede öngörülmeyen hususlar ortaya çıktığında",
+     "sonuc": "İTÜ Ödül Komisyonunun önerisi ve İTÜ Senato'sunun onayı alınarak karar verilir",
+     "istisna": "",
+     "alinti": "Bu yönergede öngörülmeyen hususlarda İTÜ Ödül Komisyonunun önerisi ve İTÜ Senato'sunun onayı alınarak karar verilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yönergede yazmadığı bir durum çıkarsa kim karar verir?",
+     "kural": 1
+    },
+    {
+     "soru": "Yeni bir durumla karşılaşınca önce kim öneri yapar?",
+     "kural": 1
+    },
+    {
+     "soru": "Ödül komisyonu öneri verdiği halde kim onaylamalı?",
+     "kural": 1
+    }
+   ]
+  },
+  "odul-yonerge_madde_34": {
+   "hash": "30b911d5cfd7",
+   "etiket": "Madde 34",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "İTÜ Senatosu",
+     "kosul": "yönerge kabul edildiği tarihte",
+     "sonuc": "yürürlüğe girmiştir",
+     "istisna": "",
+     "alinti": "Bu yönerge İTÜ Senatosu tarafından kabul edildiği tarihte yürürlüğe girmiştir."
+    }
+   ],
+   "sorular": []
+  },
+  "odul-yonerge_madde_35": {
+   "hash": "2b61eb119063",
+   "etiket": "Madde 35",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "İTÜ Rektörü",
+     "kosul": "",
+     "sonuc": "Bu Yönerge hükümlerini yürütür",
+     "istisna": "",
+     "alinti": "Bu Yönerge hükümlerini İTÜ Rektörü yürütür."
+    }
+   ],
+   "sorular": []
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "genel": false,
+  "grup": "akademisyen ve personel",
+  "anahtar": [
+   "ödül",
+   "akademisyen",
+   "yardımcı",
+   "komisyon"
+  ]
+ }
+}

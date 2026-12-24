@@ -1154,7 +1154,347 @@
    ]
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "ders-basari-esaslar_madde_10#1",
+   "b": "ders-basari-esaslar_madde_4#10",
+   "tur": "tanim",
+   "kanit": "ders dosya"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_10#10",
+   "b": "ders-basari-esaslar_madde_10#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_10#11",
+   "b": "ders-basari-esaslar_madde_4#10",
+   "tur": "tanim",
+   "kanit": "ders dosya"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_10#9",
+   "b": "ders-basari-esaslar_madde_4#10",
+   "tur": "tanim",
+   "kanit": "ders dosya"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_4#17",
+   "b": "22644_madde_18#4",
+   "tur": "istisna",
+   "kanit": "ıı dersl"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_5#1",
+   "b": "ders-basari-esaslar_madde_5#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_5#1",
+   "b": "ders-basari-esaslar_madde_5#25",
+   "tur": "paralel"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_5#10",
+   "b": "ders-basari-esaslar_madde_5#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_5#12",
+   "b": "ders-basari-esaslar_madde_4#12",
+   "tur": "tanim",
+   "kanit": "genel değer"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_5#13",
+   "b": "ders-basari-esaslar_madde_5#12",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_5#18",
+   "b": "ders-basari-esaslar_madde_4#12",
+   "tur": "tanim",
+   "kanit": "genel değer"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_5#19",
+   "b": "ders-basari-esaslar_madde_5#18",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_5#21",
+   "b": "ders-basari-esaslar_madde_4#12",
+   "tur": "tanim",
+   "kanit": "genel değer"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_5#22",
+   "b": "ders-basari-esaslar_madde_5#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_5#23",
+   "b": "ders-basari-esaslar_madde_5#24",
+   "tur": "tanim"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_5#26",
+   "b": "ders-basari-esaslar_madde_5#27",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_5#28",
+   "b": "ders-basari-esaslar_madde_5#29",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_5#3",
+   "b": "ders-basari-esaslar_madde_5#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_5#31",
+   "b": "ders-basari-esaslar_madde_5#32",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_5#5",
+   "b": "ders-basari-esaslar_madde_4#12",
+   "tur": "tanim",
+   "kanit": "genel değer"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_5#6",
+   "b": "ders-basari-esaslar_madde_4#12",
+   "tur": "tanim",
+   "kanit": "genel değer"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_5#7",
+   "b": "ders-basari-esaslar_madde_5#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_5#9",
+   "b": "ders-basari-esaslar_madde_4#12",
+   "tur": "tanim",
+   "kanit": "genel değer"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_6#1",
+   "b": "ders-basari-esaslar_madde_6#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_6#1",
+   "b": "ders-basari-esaslar_madde_6#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_6#10",
+   "b": "22644_madde_20#2",
+   "tur": "paralel",
+   "kanit": "sınav aldığ"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_6#10",
+   "b": "22644_madde_23#18",
+   "tur": "paralel",
+   "kanit": "başar notu"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_6#10",
+   "b": "ders-basari-esaslar_madde_6#11",
+   "tur": "derece"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_6#10",
+   "b": "ders-basari-esaslar_madde_6#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_6#11",
+   "b": "22644_madde_23#4",
+   "tur": "paralel",
+   "kanit": "çalış bağlı"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_6#12",
+   "b": "ders-basari-esaslar_madde_6#13",
+   "tur": "tanim"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_6#2",
+   "b": "ders-basari-esaslar_madde_6#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_6#3",
+   "b": "ders-basari-esaslar_madde_6#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_6#4",
+   "b": "ders-basari-esaslar_madde_6#10",
+   "tur": "tanim"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_6#6",
+   "b": "ders-basari-esaslar_madde_6#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_6#7",
+   "b": "ders-basari-esaslar_madde_6#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_6#8",
+   "b": "22644_madde_23#7",
+   "tur": "paralel",
+   "kanit": "koşul yerin"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_6#8",
+   "b": "ders-basari-esaslar_madde_6#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_7#1",
+   "b": "22644_madde_20#1",
+   "tur": "tanim",
+   "kanit": "başar bağıl"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_7#1",
+   "b": "ders-basari-esaslar_madde_7#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_7#1",
+   "b": "ders-basari-esaslar_madde_7#16",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_7#1",
+   "b": "ders-basari-esaslar_madde_7#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_7#1",
+   "b": "ders-basari-esaslar_madde_7#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_7#1",
+   "b": "ders-basari-esaslar_madde_7#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_7#1",
+   "b": "ders-basari-esaslar_madde_7#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_7#1",
+   "b": "ders-basari-esaslar_madde_7#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_7#1",
+   "b": "ders-basari-esaslar_madde_7#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_7#2",
+   "b": "ders-basari-esaslar_madde_7#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_7#2",
+   "b": "ders-basari-esaslar_madde_7#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_7#4",
+   "b": "ders-basari-esaslar_madde_7#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_7#5",
+   "b": "ders-basari-esaslar_madde_7#12",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_7#6",
+   "b": "ders-basari-esaslar_madde_7#13",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_7#7",
+   "b": "ders-basari-esaslar_madde_7#14",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_7#8",
+   "b": "ders-basari-esaslar_madde_7#14",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_7#9",
+   "b": "ders-basari-esaslar_madde_7#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_8#1",
+   "b": "22644_madde_14#16",
+   "tur": "istisna",
+   "kanit": "sınav hakkı"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_9#1",
+   "b": "ders-basari-esaslar_madde_10#1",
+   "tur": "tanim",
+   "kanit": "ders dosya"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_9#1",
+   "b": "ders-basari-esaslar_madde_10#9",
+   "tur": "tanim",
+   "kanit": "ders dosya"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_9#1",
+   "b": "ders-basari-esaslar_madde_4#10",
+   "tur": "tanim",
+   "kanit": "ders dosya"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_9#1",
+   "b": "ders-basari-esaslar_madde_9#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_9#1",
+   "b": "ders-basari-esaslar_madde_9#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_9#1",
+   "b": "ders-basari-esaslar_madde_9#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_9#2",
+   "b": "ders-basari-esaslar_madde_9#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ders-basari-esaslar_madde_9#3",
+   "b": "ders-basari-esaslar_madde_9#4",
+   "tur": "sonraki"
+  }
+ ],
  "profil": {
   "genel": true,
   "grup": "ITÜ lisans ve lisansüstü öğrencileri",

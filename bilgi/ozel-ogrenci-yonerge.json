@@ -782,7 +782,215 @@
    ]
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "ozel-ogrenci-yonerge_madde_6",
+   "b": "ozel-ogrenci-yonerge_madde_2",
+   "tur": "atif",
+   "alinti": "· Bu yönergenin 10/2. Maddesinde belirtilen yabancı dil yeterliliğine ilişkin belge,"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_10#1",
+   "b": "ozel-ogrenci-yonerge_madde_10#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_10#1",
+   "b": "ozel-ogrenci-yonerge_madde_10#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_10#1",
+   "b": "ozel-ogrenci-yonerge_madde_10#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_10#1",
+   "b": "ozel-ogrenci-yonerge_madde_10#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_10#1",
+   "b": "ozel-ogrenci-yonerge_madde_10#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_10#10",
+   "b": "ozel-ogrenci-yonerge_madde_10#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_10#2",
+   "b": "ozel-ogrenci-yonerge_madde_10#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_10#4",
+   "b": "ozel-ogrenci-yonerge_madde_10#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_10#4",
+   "b": "ozel-ogrenci-yonerge_madde_10#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_10#4",
+   "b": "ozel-ogrenci-yonerge_madde_10#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_10#4",
+   "b": "ozel-ogrenci-yonerge_madde_10#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_10#4",
+   "b": "ozel-ogrenci-yonerge_madde_10#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_11#1",
+   "b": "ozel-ogrenci-yonerge_madde_5#14",
+   "tur": "tanim",
+   "kanit": "statü yarar"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_11#1",
+   "b": "ozel-ogrenci-yonerge_madde_5#16",
+   "tur": "tanim",
+   "kanit": "statü yarar"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_11#1",
+   "b": "ozel-ogrenci-yonerge_madde_5#3",
+   "tur": "tanim",
+   "kanit": "disip yönet"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_4#1",
+   "b": "ozel-ogrenci-yonerge_madde_5#16",
+   "tur": "tanim",
+   "kanit": "kurum kayıt"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_5#1",
+   "b": "ozel-ogrenci-yonerge_madde_5#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_5#10",
+   "b": "ozel-ogrenci-yonerge_madde_6#5",
+   "tur": "sonraki",
+   "kanit": "güven tehdi"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_5#12",
+   "b": "ozel-ogrenci-yonerge_madde_5#13",
+   "tur": "istisna"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_5#12",
+   "b": "ozel-ogrenci-yonerge_madde_5#14",
+   "tur": "istisna"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_5#12",
+   "b": "ozel-ogrenci-yonerge_madde_5#15",
+   "tur": "istisna"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_5#12",
+   "b": "ozel-ogrenci-yonerge_madde_5#16",
+   "tur": "istisna"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_5#12",
+   "b": "ozel-ogrenci-yonerge_madde_5#17",
+   "tur": "istisna"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_5#12",
+   "b": "ozel-ogrenci-yonerge_madde_5#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_5#12",
+   "b": "ozel-ogrenci-yonerge_madde_5#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_5#2",
+   "b": "ozel-ogrenci-yonerge_madde_5#13",
+   "tur": "tanim"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_5#2",
+   "b": "ozel-ogrenci-yonerge_madde_5#15",
+   "tur": "tanim"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_5#3",
+   "b": "ozel-ogrenci-yonerge_madde_5#14",
+   "tur": "tanim"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_5#3",
+   "b": "ozel-ogrenci-yonerge_madde_5#16",
+   "tur": "tanim"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_5#6",
+   "b": "ozel-ogrenci-yonerge_madde_5#17",
+   "tur": "tanim"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_5#8",
+   "b": "ozel-ogrenci-yonerge_madde_6#2",
+   "tur": "sonraki",
+   "kanit": "resmi sağlı"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_6#1",
+   "b": "ozel-ogrenci-yonerge_madde_5#3",
+   "tur": "tanim",
+   "kanit": "disip cezas"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_6#2",
+   "b": "ozel-ogrenci-yonerge_madde_5#9",
+   "tur": "tanim",
+   "kanit": "resmi sağlı"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_6#3",
+   "b": "ozel-ogrenci-yonerge_madde_5#6",
+   "tur": "tanim",
+   "kanit": "itü öğren"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_6#4",
+   "b": "ozel-ogrenci-yonerge_madde_5#8",
+   "tur": "tanim",
+   "kanit": "resmi sağlı"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_6#4",
+   "b": "ozel-ogrenci-yonerge_madde_5#9",
+   "tur": "tanim",
+   "kanit": "resmi sağlı"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_8#1",
+   "b": "ozel-ogrenci-yonerge_madde_8#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-ogrenci-yonerge_madde_8#1",
+   "b": "ozel-ogrenci-yonerge_madde_8#3",
+   "tur": "istisna"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "lisans özel öğrenci",

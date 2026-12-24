@@ -1,0 +1,2033 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ FİKRİ VE SINAİ MÜLKİYET HAKLARINA İLİŞKİN İLKE VE ESASLAR YÖNERGESİ",
+ "maddeler": {
+  "fikri-mulkiyet-yonerge_madde_1": {
+   "hash": "1af3e3548e51",
+   "etiket": "Madde 1",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Öğretim elemanları, öğrenciler ve stajyerler",
+     "kosul": "",
+     "sonuc": "Patent, faydalı model, tasarım vb. her türlü fikri ve sınai mülkiyet haklarının belirlenmesi, korunması, gelirlerinin paylaşılması, lisanslanması ve ticarileştirilmesi konularındaki çalışma usul ve esasları düzenlenir",
+     "istisna": "",
+     "alinti": "Bu yönerge, İstanbul Teknik Üniversitesi öğretim elemanlarının, öğrencilerin ve stajyerlerinin patent, faydalı model, tasarım vb. her türlü fikri ve sınai mülkiyet haklarının belirlenmesi, korunması, gelirlerinin paylaşılması, lisanslanması ve ticarileştirilmesi konularındaki çalışma usul ve esaslarını düzenler."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu kurallar kimler için geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "Patent ve tasarım gibi hakların nasıl korunacağını bu yönerge mi belirliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Gelir paylaşımı ve lisanslama işlemleri bu metinde mi yer alıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Stajyerler de bu kapsamda mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Fikri mülkiyet haklarının ticarileştirilmesiyle ilgili kurallar buradan mı çıkıyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "fikri-mulkiyet-yonerge_madde_2": {
+   "hash": "1a7662c3ce79",
+   "etiket": "Madde 2",
+   "baslik": "",
+   "kurallar": [],
+   "sorular": [
+    {
+     "soru": "Bu yönerge hangi kanunlara dayanıyor?",
+     "kural": null
+    },
+    {
+     "soru": "Yükseköğretim Kanunu hangi tarihte yayımlanmış?",
+     "kural": null
+    },
+    {
+     "soru": "Sınai Mülkiyet Kanunu'nun uygulanmasına dair yönetmelik hangi tarihte yayımlanmış?",
+     "kural": null
+    },
+    {
+     "soru": "Çalışan buluşlarına dair yönetmelik hangi tarihte yayımlanmış?",
+     "kural": null
+    }
+   ]
+  },
+  "fikri-mulkiyet-yonerge_madde_3": {
+   "hash": "98bca76f4f51",
+   "etiket": "Madde 3",
+   "baslik": "Tanımlar",
+   "kurallar": [
+    {
+     "kime": "Bu Yönerge",
+     "kosul": "",
+     "sonuc": "Araştırma: herhangi bir ürün, hizmet, süreç ya da ekonomik değer içeren bir fikrin geliştirilmesini mümkün kılacak ya da ilerletecek bilginin üretilmesi için yapılan deneysel ve uygulamalı çalışmalarıdır",
+     "istisna": "",
+     "alinti": "a) Araştırma: Herhangi bir ürün, hizmet, süreç ya da ekonomik değer içeren bir fikrin geliştirilmesini mümkün kılacak ya da ilerletecek bilginin üretilmesi için yapılan deneysel ve uygulamalı çalışmaları,"
+    },
+    {
+     "kime": "Araştırmacı",
+     "kosul": "üniversite kaynaklarını kullanan ve Üniversite'de araştırma görevi icra eden ya da harici destekleyici ve sponsorlar tarafından finanse edilenler de dahil olmak üzere başka bir şekilde Üniversite tarafından yürütülen araştırma projelerine katılan",
+     "sonuc": "üniversitenin tam ve yarı zamanlı çalışan öğretim elemanları, üniversite öğrencileri (ön lisans, lisans ve lisansüstü), stajyerleri, üniversitenin diğer personeli ile tüm misafir araştırmacılarıdır",
+     "istisna": "",
+     "alinti": "b) Araştırmacı: Üniversite kaynaklarını kullanan ve Üniversite'de araştırma görevi icra eden ya da harici destekleyici ve sponsorlar tarafından finanse edilenler de dahil olmak üzere başka bir şekilde Üniversite tarafından yürütülen araştırma projelerine katılan, üniversitenin tam ve yarı zamanlı çalışan öğretim elemanları, üniversite öğrencileri (ön lisans, lisans ve lisansüstü), stajyerleri, üniversitenin diğer personeli ile tüm misafir araştırmacıları,"
+    },
+    {
+     "kime": "Araştırma Projesi",
+     "kosul": "",
+     "sonuc": "Kamu destekli Ar-Ge projeleri, Ar-Ge projeleri, Uluslararası Ar-Ge projeleri ve diğer projeleridir",
+     "istisna": "",
+     "alinti": "c) Araştırma Projesi: Kamu destekli Ar-Ge projeleri, Ar-Ge projeleri, Uluslararası Ar-Ge projeleri ve diğer projeleri,"
+    },
+    {
+     "kime": "Kamu Destekli Ar-Ge Projesi",
+     "kosul": "üniversite araştırmacılarının araştırma-geliştirme faaliyetleri amacıyla yer aldığı projenin toplam bedelinin, tamamının ya da bir kısmının kamu desteklerinden (AB Proje hibe destekleri dahil) karşılandığı",
+     "sonuc": "Kamu Destekli Ar-Ge Projesidir",
+     "istisna": "",
+     "alinti": "Kamu Destekli Ar-Ge Projeleri: Üniversite araştırmacılarının araştırma-geliştirme faaliyetleri amacıyla yer aldığı projenin toplam bedelinin, tamamının ya da bir kısmının kamu desteklerinden (AB Proje hibe destekleri dahil) karşılandığı projeleri,"
+    },
+    {
+     "kime": "Araştırma Geliştirme Projesi",
+     "kosul": "üniversite araştırmacılarının araştırma-geliştirme faaliyetleri amacıyla yer aldığı projenin toplam bedelinin, tamamının ya da bir kısmının üçüncü taraflarca ödendiği ve/veya Üniversite'nin söz konusu proje sözleşmesine taraf olduğu",
+     "sonuc": "Araştırma Geliştirme Projesidir",
+     "istisna": "",
+     "alinti": "Araştırma Geliştirme Projeleri: Üniversite araştırmacılarının araştırma-geliştirme faaliyetleri amacıyla yer aldığı projenin toplam bedelinin, tamamının ya da bir kısmının üçüncü taraflarca ödendiği ve/veya Üniversite'nin söz konusu proje sözleşmesine taraf olduğu projeleri,"
+    },
+    {
+     "kime": "Uluslararası Ar-Ge Projesi",
+     "kosul": "üniversite araştırmacılarının araştırma-geliştirme faaliyetleri amacıyla yer aldığı projenin toplam bedelinin, tamamının ya da bir kısmının uluslararası kurum ve kuruluşlar tarafından karşılandığı",
+     "sonuc": "Uluslararası Ar-Ge Projesidir",
+     "istisna": "",
+     "alinti": "Uluslararası Ar-Ge Projeleri: Üniversite araştırmacılarının araştırma-geliştirme faaliyetleri amacıyla yer aldığı projenin toplam bedelinin, tamamının ya da bir kısmının uluslararası kurum ve kuruluşlar tarafından karşılandığı projeleri,"
+    },
+    {
+     "kime": "Diğer Proje",
+     "kosul": "üniversite araştırmacılarının üçüncü taraflar ile gerçekleştirdikleri danışmanlık projeleri dahil olmak üzere kamu destekli Ar-Ge, uluslararası Ar-Ge projeleri dışındaki",
+     "sonuc": "Diğer Projedir",
+     "istisna": "",
+     "alinti": "Diğer Projeler: Üniversite araştırmacılarının üçüncü taraflar ile gerçekleştirdikleri danışmanlık projeleri dahil olmak üzere kamu destekli Ar-Ge, uluslararası Ar-Ge projeleri dışındaki diğer projeleri,"
+    },
+    {
+     "kime": "Başvuru Sahibi",
+     "kosul": "fikri mülkiyet haklarının korunması için yetkili kurumlara başvuru yapan ve fikri mülkiyet hakkının sahibi olan",
+     "sonuc": "kişi/kişileri, kurum/kurumlarıdır",
+     "istisna": "",
+     "alinti": "d) Başvuru Sahibi: Fikri mülkiyet haklarının korunması için yetkili kurumlara başvuru yapan ve fikri mülkiyet hakkının sahibi olan kişi/kişileri, kurum/kurumları,"
+    },
+    {
+     "kime": "Buluş",
+     "kosul": "tarım alanı da dahil olmak üzere sanayinin herhangi bir kolunda mevcut problemlere teknik çözüm getiren",
+     "sonuc": "yeni bir cihaz, ürün veya yöntemlerin tümüdür",
+     "istisna": "",
+     "alinti": "e) Buluş: Tarım alanı da dahil olmak üzere sanayinin herhangi bir kolunda mevcut problemlere teknik çözüm getiren yeni bir cihaz, ürün veya yöntemlerin tümünü,"
+    },
+    {
+     "kime": "Buluşçu/Buluşu Yapan",
+     "kosul": "fikri mülkiyet hakkının oluşturulmasına katkıda bulunan",
+     "sonuc": "Üniversite çalışanları ile araştırmaya katılan ve/veya araştırma yapan diğer kişilerdir",
+     "istisna": "",
+     "alinti": "f) Buluşçu/Buluşu Yapan: Fikri mülkiyet hakkının oluşturulmasına katkıda bulunan Üniversite çalışanları ile araştırmaya katılan ve/veya araştırma yapan diğer kişileri,"
+    },
+    {
+     "kime": "Buluş Bildirim Formu",
+     "kosul": "buluşçuların yazılı olarak yaptığı",
+     "sonuc": "buluşa ait teknik/detay bilgilerin yer aldığı bildirimdir",
+     "istisna": "",
+     "alinti": "g) Buluş Bildirim Formu: Buluşa ait teknik/detay bilgilerin yer aldığı ve buluşçu/buluşçuların yazılı olarak yaptığı bildirimi,"
+    },
+    {
+     "kime": "Çalışan",
+     "kosul": "özel hukuk sözleşmesi veya benzeri bir hukuki ilişki gereğince başkasının hizmetinde olan ve bu hizmet ilişkisini işverenin gösterdiği belli bir işle ilgili olarak, kişisel bir bağımlılık içinde ona karşı yerine getirmekle yükümlü olan",
+     "sonuc": "kişiler ile kamu görevlileridir",
+     "istisna": "",
+     "alinti": "h) Çalışan: Özel hukuk sözleşmesi veya benzeri bir hukuki ilişki gereğince başkasının hizmetinde olan ve bu hizmet ilişkisini işverenin gösterdiği belli bir işle ilgili olarak, kişisel bir bağımlılık içinde ona karşı yerine getirmekle yükümlü olan kişiler ile kamu görevlilerini,"
+    },
+    {
+     "kime": "Devir Sözleşmesi",
+     "kosul": "patent/faydalı model/tasarım başvurusu sahibinin, patent/faydalı model/tasarım başvurusu üzerindeki hakkını, unvanını ve menfaatini bir başkasına devrettiği",
+     "sonuc": "bir sözleşmedir",
+     "istisna": "",
+     "alinti": "i) Devir Sözleşmesi: patent/faydalı model/tasarım başvurusu sahibinin, patent/faydalı model/tasarım başvurusu üzerindeki hakkını, unvanını ve menfaatini bir başkasına devrettiği bir sözleşmedir."
+    },
+    {
+     "kime": "Eser",
+     "kosul": "sahibinin özelliğini taşıyan bilim ve edebiyat, musiki, güzel sanatlar ile sinema eserleri olarak sayılan",
+     "sonuc": "her çeşit fikir ve sanat ürünleridir",
+     "istisna": "",
+     "alinti": "j) Eser: Sahibinin özelliğini taşıyan bilim ve edebiyat, musiki, güzel sanatlar ile sinema eserleri olarak sayılan her çeşit fikir ve sanat ürünlerini,"
+    },
+    {
+     "kime": "Fikir Ürünü",
+     "kosul": "bir biçim verilerek ifade edilmiş",
+     "sonuc": "fikirlerdir",
+     "istisna": "",
+     "alinti": "k) Fikir Ürünü: Bir biçim verilerek ifade edilmiş fikirleri,"
+    },
+    {
+     "kime": "Fikri Mülkiyet Hakları",
+     "kosul": "patent, faydalı model, tasarım, entegre devre topografyaları, bilgisayar programları, know-how, ticari sır vb. her türlü fikri ürünler üzerindeki",
+     "sonuc": "haklardır",
+     "istisna": "",
+     "alinti": "l) Fikri Mülkiyet Hakları: Patent, faydalı model, tasarım, entegre devre topografyaları, bilgisayar programları, know-how, ticari sır vb. her türlü fikri ürünler üzerindeki hakları,"
+    },
+    {
+     "kime": "Gelir Payı",
+     "kosul": "üniversitenin fikri mülkiyet hakkından elde ettiği gelirden",
+     "sonuc": "buluşçulara dağıtılan tutardır",
+     "istisna": "",
+     "alinti": "m) Gelir Payı: Üniversitenin fikri mülkiyet hakkından elde ettiği gelirden buluşçulara dağıtılan tutarı,"
+    },
+    {
+     "kime": "Araştırma Projesi",
+     "kosul": "",
+     "sonuc": "Kamu destekli Ar-Ge projeleri, Ar-Ge projeleri, Uluslararası Ar-Ge projeleri ve diğer projeleri anlamına gelir",
+     "istisna": "",
+     "alinti": "c) Araştırma Projesi: Kamu destekli Ar-Ge projeleri, Ar-Ge projeleri, Uluslararası Ar-Ge projeleri ve diğer projeleri"
+    },
+    {
+     "kime": "Kamu Destekli Ar-Ge Projeleri",
+     "kosul": "üniversite araştırmacılarının araştırma-geliştirme faaliyetleri amacıyla yer aldığı projenin toplam bedelinin tamamının ya da bir kısmının kamu desteklerinden (AB Proje hibe destekleri dahil) karşılandığı",
+     "sonuc": "bu proje türü anlamına gelir",
+     "istisna": "",
+     "alinti": "Kamu Destekli Ar-Ge Projeleri: Üniversite araştırmacılarının araştırma-geliştirme faaliyetleri amacıyla yer aldığı projenin toplam bedelinin, tamamının ya da bir kısmının kamu desteklerinden (AB Proje hibe destekleri dahil) karşılandığı projeleri"
+    },
+    {
+     "kime": "Araştırma Geliştirme Projeleri",
+     "kosul": "üniversite araştırmacılarının araştırma-geliştirme faaliyetleri amacıyla yer aldığı projenin toplam bedelinin tamamının ya da bir kısmının üçüncü taraflarca ödendiği ve/veya Üniversite'nin söz konusu proje sözleşmesine taraf olduğu",
+     "sonuc": "bu proje türü anlamına gelir",
+     "istisna": "",
+     "alinti": "Araştırma Geliştirme Projeleri: Üniversite araştırmacılarının araştırma-geliştirme faaliyetleri amacıyla yer aldığı projenin toplam bedelinin, tamamının ya da bir kısmının üçüncü taraflarca ödendiği ve/veya Üniversite'nin söz konusu proje sözleşmesine taraf olduğu projeleri"
+    },
+    {
+     "kime": "Uluslararası Ar-Ge Projeleri",
+     "kosul": "üniversite araştırmacılarının araştırma-geliştirme faaliyetleri amacıyla yer aldığı projenin toplam bedelinin tamamının ya da bir kısmının uluslararası kurum ve kuruluşlar tarafından karşılandığı",
+     "sonuc": "bu proje türü anlamına gelir",
+     "istisna": "",
+     "alinti": "Uluslararası Ar-Ge Projeleri: Üniversite araştırmacılarının araştırma-geliştirme faaliyetleri amacıyla yer aldığı projenin toplam bedelinin, tamamının ya da bir kısmının uluslararası kurum ve kuruluşlar tarafından karşılandığı projeleri"
+    },
+    {
+     "kime": "Diğer Projeler",
+     "kosul": "",
+     "sonuc": "Araştırma Projesi kapsamında bir proje türü anlamına gelir",
+     "istisna": "",
+     "alinti": "Diğer Projeler:"
+    },
+    {
+     "kime": "Çalışan",
+     "kosul": "bir işletme veya kamu idaresinde yükümlü olduğu faaliyeti gereği gerçekleştirdiği veya işyerinin faaliyet gösterdiği alanlar içinde, büyük ölçüde işletme veya kamu idaresinin deneyim ve çalışmalarına dayanarak iş ilişkisi sırasında yaptığı",
+     "sonuc": "hizmet buluşu anlamına gelir",
+     "istisna": "",
+     "alinti": "n) Hizmet buluşu: Çalışanın, bir işletme veya kamu idaresinde yükümlü olduğu faaliyeti gereği gerçekleştirdiği veya işyerinin faaliyet gösterdiği alanlar içinde, büyük ölçüde işletme veya kamu idaresinin deneyim ve çalışmalarına dayanarak iş ilişkisi sırasında yaptığı buluşları"
+    },
+    {
+     "kime": "İTÜ 1773 TTO",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Teknoloji Transfer Ofisi’ni ifade eder",
+     "istisna": "",
+     "alinti": "o) İTÜ 1773 TTO: İstanbul Teknik Üniversitesi Teknoloji Transfer Ofisi’ni"
+    },
+    {
+     "kime": "İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi",
+     "kosul": "",
+     "sonuc": "İTÜ adına patent/ faydalı model/ tasarım/ marka süreçlerinin idari, mali ve teknik işlemlerin yürütülmesinden sorumlu olan birimdir",
+     "istisna": "",
+     "alinti": "p) İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi: İTÜ adına patent/ faydalı model/ tasarım/ marka süreçlerinin idari, mali ve teknik işlemlerin yürütülmesinden sorumlu olan birim"
+    },
+    {
+     "kime": "İnovasyon",
+     "kosul": "yeni veya önemli ölçüde değiştirilmiş ürün (mal/hizmet) ya da süreci; yeni bir pazarlama yönteminin veya iş uygulamalarında, iş yeri organizasyonunda ya da dış ilişkilerde yeni bir örgütsel yöntemin uygulanması",
+     "sonuc": "anlamına gelir",
+     "istisna": "",
+     "alinti": "q) İnovasyon: Yeni veya önemli ölçüde değiştirilmiş ürün (mal/hizmet) ya da süreci; yeni bir pazarlama yönteminin veya iş uygulamalarında, iş yeri organizasyonunda ya da dış ilişkilerde yeni bir örgütsel yöntemin uygulanmasını"
+    },
+    {
+     "kime": "Kanun",
+     "kosul": "",
+     "sonuc": "10.01.2017 tarihinde yürürlüğe giren 6769 Sayılı Sınai Mülkiyet Kanununu ifade eder",
+     "istisna": "",
+     "alinti": "r) Kanun: 10.01.2017 tarihinde yürürlüğe giren 6769 Sayılı Sınai Mülkiyet Kanununu"
+    },
+    {
+     "kime": "Know-How",
+     "kosul": "belirli bir faaliyetin yürütülebilmesi için gerekli olan bilgi birikimi",
+     "sonuc": "anlamına gelir",
+     "istisna": "",
+     "alinti": "s) Know-How: Belirli bir faaliyetin yürütülebilmesi için gerekli olan bilgi birikimini"
+    },
+    {
+     "kime": "Kuluçka Merkezi",
+     "kosul": "belli koşullarda ve belli süre için şirketlere rehberlik hizmeti sunan, ofis alanı sağlayan ve yatırımcı bulma gibi konularda destek olan",
+     "sonuc": "merkeze verilen addır",
+     "istisna": "",
+     "alinti": "t) Kuluçka Merkezi: Şirketlere belli koşullarda ve belli süre için rehberlik hizmeti sunan, ofis alanı sağlayan ve yatırımcı bulma gibi konularda destek olan merkezi"
+    },
+    {
+     "kime": "Kurum",
+     "kosul": "",
+     "sonuc": "Türk Patent ve Marka Kurumu’nu ifade eder",
+     "istisna": "",
+     "alinti": "u) Kurum: Türk Patent ve Marka Kurumu’nu"
+    },
+    {
+     "kime": "Lisanslama",
+     "kosul": "fikri mülkiyet haklarının kullanımının bedel karşılığında kiralanması",
+     "sonuc": "anlamına gelir",
+     "istisna": "",
+     "alinti": "v) Lisanslama: Fikri mülkiyet haklarının kullanımının bedel karşılığında kiralanmasını"
+    },
+    {
+     "kime": "Marka",
+     "kosul": "bir teşebbüsün mallarının veya hizmetlerinin diğer teşebbüslerin mallarından veya hizmetlerinden ayırt edilmesini sağlaması ve marka sahibine sağlanan korumanın konusunun açık ve kesin olarak anlaşılmasını sağlayabilecek şekilde ve sicilde gösterilebilir olması",
+     "sonuc": "işaret anlamına gelir",
+     "istisna": "",
+     "alinti": "w) Marka: Bir teşebbüsün mallarının veya hizmetlerinin diğer teşebbüslerin mallarından veya hizmetlerinden ayırt edilmesini sağlaması ve marka sahibine sağlanan korumanın konusunun açık ve kesin olarak anlaşılmasını sağlayabilecek şekilde ve sicilde gösterilebilir olması koşuluyla; kişi adları dâhil sözcükler, şekiller, renkler, harfler, sayılar, sesler ve malların veya ambalajlarının biçimi olmak üzere her tür işareti"
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi'nin ön lisans, lisans ve lisansüstü öğrencilerini ifade eder",
+     "istisna": "",
+     "alinti": "x) Öğrenci: İstanbul Teknik Üniversitesi'nin ön lisans, lisans ve lisansüstü öğrencilerini"
+    },
+    {
+     "kime": "Öğretim elemanı",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi’nde görevli öğretim elemanlarını ifade eder",
+     "istisna": "",
+     "alinti": "y) Öğretim elemanı: İstanbul Teknik Üniversitesi’nde görevli öğretim elemanlarını"
+    },
+    {
+     "kime": "Ön araştırma raporu",
+     "kosul": "",
+     "sonuc": "teknolojinin patentlenebilirlik kriterlerini taşıyıp taşımadığına dair görüş bildiren rapor anlamına gelir",
+     "istisna": "",
+     "alinti": "z) Ön araştırma raporu: Teknolojinin patentlenebilirlik kriterlerini taşıyıp taşımadığına dair görüş bildiren raporu"
+    },
+    {
+     "kime": "Patent",
+     "kosul": "teknolojinin her alanındaki buluşlara; yeni olması, buluş basamağı içermesi ve sanayiye uygulanabilir olması",
+     "sonuc": "ulusal patent ofisleri tarafından verilen yasal fikri mülkiyet hakkı anlamına gelir",
+     "istisna": "",
+     "alinti": "aa) Patent: Teknolojinin her alanındaki buluşlara; yeni olması, buluş basamağı içermesi ve sanayiye uygulanabilir olması koşuluyla ulusal patent ofisleri tarafından verilen yasal fikri mülkiyet hakkını"
+    },
+    {
+     "kime": "Rektör",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Rektör’ünü ifade eder",
+     "istisna": "",
+     "alinti": "bb) Rektör: İstanbul Teknik Üniversitesi Rektör’ünü"
+    },
+    {
+     "kime": "Rektörlük",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Rektörlüğü’nü ifade eder",
+     "istisna": "",
+     "alinti": "cc) Rektörlük: İstanbul Teknik Üniversitesi Rektörlüğü’nü"
+    },
+    {
+     "kime": "Senato",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Senatosunu ifade eder",
+     "istisna": "",
+     "alinti": "dd) Senato: İstanbul Teknik Üniversitesi Senatosunu"
+    },
+    {
+     "kime": "Serbest buluş",
+     "kosul": "hizmet buluşlarının dışında kalan buluşlar ve yükseköğretim kurumlarında gerçekleştirilen buluşların dışında kalan buluşlar",
+     "sonuc": "anlamına gelir",
+     "istisna": "",
+     "alinti": "ee) Serbest buluş: Hizmet buluşlarının dışında kalan buluşları ve yükseköğretim kurumlarında gerçekleştirilen buluşların dışında kalan buluşları"
+    },
+    {
+     "kime": "Sınai Mülkiyet Hakları Değerlendirme Kurulu (SMHDK)",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Sınai Mülkiyet Değerlendirme Kurulu’nu ifade eder",
+     "istisna": "",
+     "alinti": "ff) Sınai Mülkiyet Hakları Değerlendirme Kurulu (SMHDK): İstanbul Teknik Üniversitesi Sınai Mülkiyet Değerlendirme Kurulu’nu"
+    },
+    {
+     "kime": "Araştırma projesi",
+     "kosul": "Kamu destekli Ar-Ge projesi, Ar-Ge projesi, Uluslararası Ar-Ge projesi veya diğer proje",
+     "sonuc": "Araştırma projesi olarak tanımlanır",
+     "istisna": "",
+     "alinti": "c) Araştırma Projesi: Kamu destekli Ar-Ge projeleri, Ar-Ge projeleri, Uluslararası Ar-Ge projeleri ve diğer projeleri"
+    },
+    {
+     "kime": "Kamu Destekli Ar-Ge Projesi",
+     "kosul": "Üniversite araştırmacılarının araştırma-geliştirme faaliyetleri amacıyla yer aldığı projenin toplam bedelinin, tamamının ya da bir kısmının kamu desteklerinden (AB Proje hibe destekleri dahil) karşılandığı proje",
+     "sonuc": "Kamu Destekli Ar-Ge Projesi olarak tanımlanır",
+     "istisna": "",
+     "alinti": "Kamu Destekli Ar-Ge Projeleri: Üniversite araştırmacılarının araştırma-geliştirme faaliyetleri amacıyla yer aldığı projenin toplam bedelinin, tamamının ya da bir kısmının kamu desteklerinden (AB Proje hibe destekleri dahil) karşılandığı projeleri"
+    },
+    {
+     "kime": "Araştırma Geliştirme Projesi",
+     "kosul": "Üniversite araştırmacılarının araştırma-geliştirme faaliyetleri amacıyla yer aldığı projenin toplam bedelinin, tamamının ya da bir kısmının üçüncü taraflarca ödendiği ve/veya Üniversite'nin söz konusu proje sözleşmesine taraf olduğu proje",
+     "sonuc": "Araştırma Geliştirme Projesi olarak tanımlanır",
+     "istisna": "",
+     "alinti": "Araştırma Geliştirme Projeleri: Üniversite araştırmacılarının araştırma-geliştirme faaliyetleri amacıyla yer aldığı projenin toplam bedelinin, tamamının ya da bir kısmının üçüncü taraflarca ödendiği ve/veya Üniversite'nin söz konusu proje sözleşmesine taraf olduğu projeleri"
+    },
+    {
+     "kime": "Uluslararası Ar-Ge Projesi",
+     "kosul": "Üniversite araştırmacılarının araştırma-geliştirme faaliyetleri amacıyla yer aldığı projenin toplam bedelinin, tamamının ya da bir kısmının uluslararası kurum ve kuruluşlar tarafından karşılandığı proje",
+     "sonuc": "Uluslararası Ar-Ge Projesi olarak tanımlanır",
+     "istisna": "",
+     "alinti": "Uluslararası Ar-Ge Projeleri: Üniversite araştırmacılarının araştırma-geliştirme faaliyetleri amacıyla yer aldığı projenin toplam bedelinin, tamamının ya da bir kısmının uluslararası kurum ve kuruluşlar tarafından karşılandığı projeleri"
+    },
+    {
+     "kime": "Diğer Projeler",
+     "kosul": "",
+     "sonuc": "Diğer Projeler olarak tanımlanır",
+     "istisna": "",
+     "alinti": "Diğer Projeler:"
+    },
+    {
+     "kime": "Spin-Off Şirketi",
+     "kosul": "Bir kamu kurumu veya üniversitenin entellektüel birikimiyle kurulan küçük ve yeni teknoloji tabanlı şirket",
+     "sonuc": "Spin-Off Şirketi olarak tanımlanır",
+     "istisna": "",
+     "alinti": "gg) Spin-Off Şirketi: Bir kamu kurumu veya üniversitenin entellektüel birikimiyle kurulan küçük ve yeni teknoloji tabanlı şirketleri"
+    },
+    {
+     "kime": "Stajyer",
+     "kosul": "İstanbul Teknik Üniversitesi’nde görevli stajyer",
+     "sonuc": "Stajyer olarak tanımlanır",
+     "istisna": "",
+     "alinti": "hh) Stajyer: İstanbul Teknik Üniversitesi’nde görevli stajyerleri"
+    },
+    {
+     "kime": "Start-Up",
+     "kosul": "Yeni kurulmuş ve hızla büyüyen girişim",
+     "sonuc": "Start-Up olarak tanımlanır",
+     "istisna": "",
+     "alinti": "ii) Start-Up: Yeni kurulmuş ve hızla büyüyen girişimi"
+    },
+    {
+     "kime": "Tasarım",
+     "kosul": "Ürünün tümü veya bir parçasının ya da üzerindeki süslemenin çizgi, şekil, biçim, renk, malzeme veya yüzey dokusu gibi özelliklerinden kaynaklanan görünüm",
+     "sonuc": "Tasarım olarak tanımlanır",
+     "istisna": "",
+     "alinti": "jj) Tasarım: Ürünün tümü veya bir parçasının ya da üzerindeki süslemenin çizgi, şekil, biçim, renk, malzeme veya yüzey dokusu gibi özelliklerinden kaynaklanan görünümünü"
+    },
+    {
+     "kime": "Teknokent",
+     "kosul": "26/6/2001 tarihli ve 4691 sayılı Teknoloji Geliştirme Bölgeleri Kanunu kapsamında kurulan teknoloji geliştirme bölgelerinde faaliyet gösteren Yönetici Şirketi",
+     "sonuc": "Teknokent olarak tanımlanır",
+     "istisna": "",
+     "alinti": "kk) Teknokent: 26/6/2001 tarihli ve 4691 sayılı Teknoloji Geliştirme Bölgeleri Kanunu kapsamında kurulan teknoloji geliştirme bölgelerinde faaliyet gösteren Yönetici Şirketi"
+    },
+    {
+     "kime": "Teknoloji Değerlendirme Raporu",
+     "kosul": "Teknolojinin ticari ve pazar potansiyeline dair görüş bildiren rapor",
+     "sonuc": "Teknoloji Değerlendirme Raporu olarak tanımlanır",
+     "istisna": "",
+     "alinti": "ll) Teknoloji Değerlendirme Raporu: Teknolojinin ticari ve pazar potansiyeline dair görüş bildiren raporu"
+    },
+    {
+     "kime": "Ticarileştirme",
+     "kosul": "Fikri mülkiyet haklarının; devir, lisanslama, kuluçka merkezi, start up ve spin-off şirketi aracılığı ile veya herhangi bir şekilde kullanılması da dahil olmak üzere ticari amaçlı tasarruf",
+     "sonuc": "Ticarileştirme olarak tanımlanır",
+     "istisna": "",
+     "alinti": "mm) Ticarileştirme: Fikri mülkiyet haklarının; devir, lisanslama, kuluçka merkezi, start up ve spin-off şirketi aracılığı ile veya herhangi bir şekilde kullanılması da dahil olmak üzere ticari amaçlı tasarrufunu"
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "İstanbul Teknik Üniversitesi",
+     "sonuc": "Üniversite olarak tanımlanır",
+     "istisna": "",
+     "alinti": "nn) Üniversite: İstanbul Teknik Üniversitesi’ni"
+    },
+    {
+     "kime": "Üniversite Kaynağı",
+     "kosul": "Doğrudan veya dolaylı olarak Üniversite tarafından sağlanan, nakdi destek, ekipman, sarf malzemeleri, laboratuvar, atölye ve insan kaynakları dahil olmak üzere her türlü kaynak",
+     "sonuc": "Üniversite Kaynağı olarak tanımlanır",
+     "istisna": "",
+     "alinti": "oo) Üniversite Kaynağı: Doğrudan veya dolaylı olarak Üniversite tarafından sağlanan, nakdi destek, ekipman, sarf malzemeleri, laboratuvar, atölye ve insan kaynakları dahil olmak üzere her türlü kaynağı"
+    },
+    {
+     "kime": "Üçüncü Taraf",
+     "kosul": "Araştırmacıların, proje geliştirilmesi, buluşun değerlendirilmesi ve desteklenmesi, buluşa ait fikri mülkiyet haklarının ticarileştirilmesi ve bunlarla sınırlı olmayan amaçların gerçekleştirilmesi için temas halinde oldukları ve/veya işbirliği yaptıkları kişi, kurum ve kuruluşlar",
+     "sonuc": "Üçüncü Taraf olarak tanımlanır",
+     "istisna": "",
+     "alinti": "pp) Üçüncü Taraf: Araştırmacıların, proje geliştirilmesi, buluşun değerlendirilmesi ve desteklenmesi, buluşa ait fikri mülkiyet haklarının ticarileştirilmesi ve bunlarla sınırlı olmayan amaçların gerçekleştirilmesi için temas halinde oldukları ve/veya işbirliği yaptıkları kişi, kurum ve kuruluşları"
+    },
+    {
+     "kime": "Yatırım",
+     "kosul": "Belirli bir kaynağın veya değerin, gelir sağlamak amacıyla kalıcı bir biçimde kullanılma",
+     "sonuc": "Yatırım olarak tanımlanır",
+     "istisna": "",
+     "alinti": "qq) Yatırım: Belirli bir kaynağın veya değerin, gelir sağlamak amacıyla kalıcı bir biçimde kullanılmasını"
+    },
+    {
+     "kime": "Yönetici",
+     "kosul": "İTÜ 1773 TTO Yöneticisi",
+     "sonuc": "Yönetici olarak tanımlanır",
+     "istisna": "",
+     "alinti": "rr) Yönetici: İTÜ 1773 TTO Yöneticisi’ni"
+    },
+    {
+     "kime": "Üniversite Yönetim Kurulu",
+     "kosul": "İstanbul Teknik Üniversitesi Yönetim Kurulu",
+     "sonuc": "Üniversite Yönetim Kurulu olarak tanımlanır",
+     "istisna": "",
+     "alinti": "rr) Yönetici: İTÜ 1773 TTO Yöneticisi’ni, Üniversite Yönetim Kurulu: İstanbul Teknik Üniversitesi Yönetim Kurulu’nu"
+    },
+    {
+     "kime": "İTÜNOVA Yönetim Kurulu",
+     "kosul": "İTÜNOVA Teknoloji A.Ş. Yönetim Kurulu",
+     "sonuc": "İTÜNOVA Yönetim Kurulu olarak tanımlanır",
+     "istisna": "",
+     "alinti": "rr) Yönetici: İTÜ 1773 TTO Yöneticisi’ni, Üniversite Yönetim Kurulu: İstanbul Teknik Üniversitesi Yönetim Kurulu’nu, İTÜNOVA Yönetim Kurulu: İTÜNOVA Teknoloji A.Ş. Yönetim Kurulu’nu"
+    },
+    {
+     "kime": "Yönetmelik",
+     "kosul": "29/09/2017 tarihli ve 30195 sayılı Çalışan Buluşlarına, Yükseköğretim Kurumlarında Gerçekleştirilen Buluşlara ve Kamu Destekli Projelerde Ortaya Çıkan Buluşlara Dair Yönetmelik",
+     "sonuc": "Yönetmelik olarak tanımlanır",
+     "istisna": "",
+     "alinti": "ss) Yönetmelik: 29/09/2017 tarihli ve 30195 sayılı Çalışan Buluşlarına, Yükseköğretim Kurumlarında Gerçekleştirilen Buluşlara ve Kamu Destekli Projelerde Ortaya Çıkan Buluşlara Dair Yönetmeliği"
+    },
+    {
+     "kime": "Yükseköğretim Kurumları",
+     "kosul": "4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 3 üncü maddesinin birinci fıkrasının (c) bendinde tanımlanan yükseköğretim kurumları ile Milli Savunma Bakanlığı ve İçişleri Bakanlığına bağlı yükseköğretim kurumları",
+     "sonuc": "Yükseköğretim Kurumları olarak tanımlanır",
+     "istisna": "",
+     "alinti": "tt) Yükseköğretim Kurumları: 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 3 üncü maddesinin birinci fıkrasının (c) bendinde tanımlanan yükseköğretim kurumları ile Milli Savunma Bakanlığı ve İçişleri Bakanlığına bağlı yükseköğretim kurumlarını, ifade eder."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Araştırma ne demek?",
+     "kural": 1
+    },
+    {
+     "soru": "Kim araştırmacı sayılır?",
+     "kural": 2
+    },
+    {
+     "soru": "Araştırma projesi türleri neler?",
+     "kural": 3
+    },
+    {
+     "soru": "Kamu destekli proje nedir?",
+     "kural": 4
+    },
+    {
+     "soru": "Ar-Ge projesi ne demek?",
+     "kural": 5
+    },
+    {
+     "soru": "Uluslararası proje nedir?",
+     "kural": 6
+    },
+    {
+     "soru": "Diğer proje türü neler?",
+     "kural": 7
+    },
+    {
+     "soru": "Başvuru sahibi kim olur?",
+     "kural": 8
+    },
+    {
+     "soru": "Buluş nedir?",
+     "kural": 9
+    },
+    {
+     "soru": "Buluş bildirim formu ne işe yarar?",
+     "kural": 11
+    },
+    {
+     "soru": "Öğrenci kimlerdir?",
+     "kural": 33
+    },
+    {
+     "soru": "Patent nedir?",
+     "kural": 36
+    },
+    {
+     "soru": "İnovasyon ne demek?",
+     "kural": 26
+    },
+    {
+     "soru": "Marka nasıl tanımlanır?",
+     "kural": 32
+    },
+    {
+     "soru": "Know-How nedir?",
+     "kural": 28
+    },
+    {
+     "soru": "Kuluçka Merkezi ne iş yapar?",
+     "kural": 29
+    },
+    {
+     "soru": "Hizmet buluşu nedir?",
+     "kural": 23
+    },
+    {
+     "soru": "Araştırma projesi türleri nelerdir?",
+     "kural": 18
+    },
+    {
+     "soru": "Araştırma projesi ne demek?",
+     "kural": 42
+    },
+    {
+     "soru": "Kamu destekli proje nedir?",
+     "kural": 43
+    },
+    {
+     "soru": "Ar-Ge projesi nedir?",
+     "kural": 44
+    },
+    {
+     "soru": "Uluslararası proje nedir?",
+     "kural": 45
+    },
+    {
+     "soru": "Diğer proje nedir?",
+     "kural": 46
+    },
+    {
+     "soru": "Spin-off şirketi nedir?",
+     "kural": 47
+    },
+    {
+     "soru": "Stajyer kimdir?",
+     "kural": 48
+    },
+    {
+     "soru": "Start-up nedir?",
+     "kural": 49
+    },
+    {
+     "soru": "Tasarım nedir?",
+     "kural": 50
+    },
+    {
+     "soru": "Teknokent nedir?",
+     "kural": 51
+    }
+   ]
+  },
+  "fikri-mulkiyet-yonerge_madde_4": {
+   "hash": "a96dcb4cc2f6",
+   "etiket": "Madde 4",
+   "baslik": "Genel Hükümler",
+   "kurallar": [
+    {
+     "kime": "araştırmacı",
+     "kosul": "geliştirdiği her türlü buluş ile ilgili",
+     "sonuc": "6769 sayılı Sınai Mülkiyet Kanunu Yükseköğretim kurumlarında gerçekleştirilen buluşlar Madde 121-2’ye göre Üniversite’ye bildirim yapma zorunluluğu vardır",
+     "istisna": "",
+     "alinti": "Araştırmacıların, geliştirdikleri her türlü buluş ile ilgili 6769 sayılı Sınai Mülkiyet Kanunu Yükseköğretim kurumlarında gerçekleştirilen buluşlar Madde 121-2’ye göre; Üniversite’ye bildirim yapma zorunlulukları bulunmaktadır."
+    },
+    {
+     "kime": "araştırmacı",
+     "kosul": "Üniversite kaynağını kullanılarak yaptıkları bilimsel araştırma ve çalışmalar sonucu ortaya çıkan her türlü buluş",
+     "sonuc": "Üniversite hak sahipliği talebinde bulunabilir",
+     "istisna": "",
+     "alinti": "Üniversite kaynağını kullanılarak yaptıkları bilimsel araştırma ve çalışmalar sonucu ortaya çıkan her türlü buluş üzerinde Üniversite hak sahipliği talebinde bulunabilir."
+    },
+    {
+     "kime": "araştırmacı buluşçu",
+     "kosul": "Üniversitenin hak sahipliği talebinde bulunduğu fikri mülkiyet haklarının korunması için yapılan başvurularda",
+     "sonuc": "araştırmacı buluşçu, Üniversite ise başvuru sahibi olarak yer alır",
+     "istisna": "",
+     "alinti": "araştırmacı buluşçu, Üniversite ise başvuru sahibi olarak yer alır."
+    },
+    {
+     "kime": "araştırmacı",
+     "kosul": "Üniversitenin hak sahipliği talebinde bulunmadığı buluşlarla ilgili olarak",
+     "sonuc": "araştırmacının hakkı saklıdır",
+     "istisna": "",
+     "alinti": "Üniversitenin hak sahipliği talebinde bulunmadığı buluşlarla ilgili olarak araştırmacının hakkı saklıdır."
+    },
+    {
+     "kime": "öğretim elemanları ile stajyerler ve öğrenciler",
+     "kosul": "diğer kamu kurumları veya özel kuruluşlarla belirli bir sözleşme kapsamında yapmış oldukları çalışmalar sonucunda ortaya çıkan buluşlar üzerindeki hak sahipliğinin belirlenmesinde",
+     "sonuc": "diğer kanunlardaki hükümler saklı kalmak kaydıyla sözleşme hükümleri esas alınır",
+     "istisna": "diğer kanunlardaki hükümler saklı kalmak kaydıyla",
+     "alinti": "2547 sayılı Kanunun 3 üncü maddesinin birinci fıkrasının (l) bendinde tanımlanan öğretim elemanları ile stajyerlerin ve öğrencilerin diğer kamu kurumları veya özel kuruluşlarla belirli bir sözleşme kapsamında yapmış oldukları çalışmalar sonucunda ortaya çıkan buluşlar üzerindeki hak sahipliğinin belirlenmesinde, diğer kanunlardaki hükümler saklı kalmak kaydıyla sözleşme hükümleri esas alınır."
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "her türlü araştırma projeleri kapsamında ortaya çıkan buluşlara",
+     "sonuc": "ortak olma ve lisans bedeli talep etme hakkına sahiptir",
+     "istisna": "",
+     "alinti": "Üniversite, her türlü araştırma projeleri kapsamında ortaya çıkan buluşlara ortak olma ve lisans bedeli talep etme hakkına sahiptir."
+    },
+    {
+     "kime": "araştırmacı",
+     "kosul": "Üniversite kaynakları kullanılmaksızın alanları dışında gerçekleştirdikleri buluşlar",
+     "sonuc": "serbest buluş niteliğindedir ve buluş üzerindek inisiyatif buluşçuya aittir",
+     "istisna": "",
+     "alinti": "Araştırmacıların, Üniversite kaynakları kullanılmaksızın alanları dışında gerçekleştirdikleri buluşlar serbest buluş niteliğindedir ve buluş üzerindek inisiyatif buluşçuya aittir."
+    },
+    {
+     "kime": "Üniversite tarafından, başka bir kurumda misafir araştırmacı, proje ortağı veya yardımcı araştırmacı vb. olarak görevlendirilen araştırmacılar",
+     "kosul": "faaliyetleri sonucu ortaya çıkan fikri mülkiyet hakkı niteliğindeki haklar",
+     "sonuc": "Üniversite ile diğer kurum arasında yapılacak bir sözleşme ile belirlenir",
+     "istisna": "",
+     "alinti": "Üniversite tarafından, başka bir kurumda misafir araştırmacı, proje ortağı veya yardımcı araştırmacı vb. olarak görevlendirilen araştırmacıların faaliyetleri sonucu ortaya çıkan fikri mülkiyet hakkı niteliğindeki haklar, Üniversite ile diğer kurum arasında yapılacak bir sözleşme ile belirlenir."
+    },
+    {
+     "kime": "Üniversite dışında görevlendirilen araştırmacı",
+     "kosul": "Üniversite'ye ait bir fikri hakkı kullanarak görevlendirildiği kurumda buluşun iyileştirilmesi/geliştirilmesi için bir projeye dahil olması durumunda",
+     "sonuc": "Üniversite'ye bilgi vermekle yükümlüdür",
+     "istisna": "Gerektiği durumlarda Üniversite'nin know- how için lisans bedeli talep etme hakkı saklıdır",
+     "alinti": "Üniversite dışında görevlendirilen araştırmacı, Üniversite'ye ait bir fikri hakkı kullanarak görevlendirildiği kurumda buluşun iyileştirilmesi/geliştirilmesi için bir projeye dahil olması durumunda, Üniversite'ye bilgi vermekle yükümlüdür. Gerektiği durumlarda Üniversite'nin know- how için lisans bedeli talep etme hakkı saklıdır."
+    },
+    {
+     "kime": "buluşu yapan",
+     "kosul": "Üniversite'de elde ettiği deneyim ile ilgili olarak ve/veya Üniversite'nin olanaklarını kullanarak geliştirdiği buluşa ilişkin Üniversite'ye bildirim yapmadan bir patent başvurusunda bulunmuşsa",
+     "sonuc": "patent başvuru tarihinden itibaren gecikmeksizin Üniversite'ye bildirimde bulunmalıdır",
+     "istisna": "",
+     "alinti": "Buluşu yapan, Üniversite'de elde ettiği deneyim ile ilgili olarak ve/veya Üniversite'nin olanaklarını kullanarak geliştirdiği buluşa ilişkin Üniversite'ye bildirim yapmadan bir patent başvurusunda bulunmuşsa, patent başvuru tarihinden itibaren gecikmeksizin Üniversite'ye bildirimde bulunmalıdır."
+    },
+    {
+     "kime": "buluşu yapan",
+     "kosul": "bildirimin yapılmaması sebebiyle Üniversite'nin uğrayacağı her türlü hak kaybı ve zarar",
+     "sonuc": "buluşu yapan sorumlu olacaktır",
+     "istisna": "",
+     "alinti": "Buluş yapanın bildirimde bulunmaması sebebiyle Üniversite'nin uğrayacağı her türlü hak kaybı ve zarardan buluşu yapan sorumlu olacaktır."
+    },
+    {
+     "kime": "buluşu yapan",
+     "kosul": "başvuru işlemlerinin veya patent hakkınının sürdürülebilmesi için Üniversitenin ihtiyaç duyduğu bilgiler",
+     "sonuc": "sağlamakla yükümlüdür",
+     "istisna": "",
+     "alinti": "Buluşu yapan, başvuru işlemlerinin veya patent hakkınının sürdürülebilmesi için Üniversitenin ihtiyaç duyduğu bilgileri sağlamakla yükümlüdür."
+    },
+    {
+     "kime": "milli güvenlik açısından önem taşıyan buluşlar (gizli patent)",
+     "kosul": "",
+     "sonuc": "6769 sayılı Sınai Mülkiyet Kanunu'nun ilgili hükümleri uygulanır",
+     "istisna": "",
+     "alinti": "Milli güvenlik açısından önem taşıyan buluşlar (gizli patent) hakkında 6769 sayılı Sınai Mülkiyet Kanunu'nun ilgili hükümleri uygulanır."
+    },
+    {
+     "kime": "araştırmacı ve sürece katılan diğer tüm taraflar",
+     "kosul": "Bu yönerge kapsamında yapılan araştırma, geliştirme faaliyetleri ile ilgili bütün işlemlerde",
+     "sonuc": "gizlilik ilkelerini esas alarak hazırlanan sözleşmeye uygun davranması esastır",
+     "istisna": "",
+     "alinti": "Bu yönerge kapsamında yapılan araştırma, geliştirme faaliyetleri ile ilgili bütün işlemlerde araştırmacı ve sürece katılan diğer tüm tarafların gizlilik ilkelerini esas alarak hazırlanan sözleşmeye uygun davranması esastır."
+    },
+    {
+     "kime": "araştırmacı",
+     "kosul": "geliştirdiği her türlü buluş ile ilgili 6769 sayılı Sınai Mülkiyet Kanunu Yükseköğretim kurumlarında gerçekleştirilen buluşlar Madde 121-2’ye göre",
+     "sonuc": "Üniversite’ye bildirim yapma zorunluluğu vardır",
+     "istisna": "",
+     "alinti": "(1) Araştırmacıların, geliştirdikleri her türlü buluş ile ilgili 6769 sayılı Sınai Mülkiyet Kanunu Yükseköğretim kurumlarında gerçekleştirilen buluşlar Madde 121-2’ye göre; Üniversite’ye bildirim yapma zorunlulukları bulunmaktadır."
+    },
+    {
+     "kime": "araştırmacı",
+     "kosul": "Çalışan Buluşlarına, Yükseköğretim Kurumlarında Gerçekleştirilen Buluşlara ve Kamu Destekli Projelerde Ortaya Çıkan Buluşlara Dair Yönetmelik Madde 28-1’e göre",
+     "sonuc": "Üniversite’de edindiği bilgi ve tecrübe ile ortaya çıkan hertürlü buluş ile Üniversite kaynağını kullanılarak yaptıkları bilimsel araştırma ve çalışmalar sonucu ortaya çıkan her türlü buluş üzerinde Üniversite hak sahipliği talebinde bulunabilir",
+     "istisna": "",
+     "alinti": "(2) Çalışan Buluşlarına, Yükseköğretim Kurumlarında Gerçekleştirilen Buluşlara ve Kamu Destekli Projelerde Ortaya Çıkan Buluşlara Dair Yönetmelik Madde 28-1’e göre; Araştırmacıların, Üniversite’de edindiği bilgi ve tecrübe ile ortaya çıkan hertürlü buluş ile Üniversite kaynağını kullanılarak yaptıkları bilimsel araştırma ve çalışmalar sonucu ortaya çıkan her türlü buluş üzerinde Üniversite hak sahipliği talebinde bulunabilir."
+    },
+    {
+     "kime": "Üniversite dışında görevlendirilen araştırmacı",
+     "kosul": "Üniversite'ye ait bir fikri hakkı kullanarak görevlendirildiği kurumda buluşun iyileştirilmesi/geliştirilmesi için bir projeye dahil olması durumunda",
+     "sonuc": "Üniversite'ye bilgi vermekle yükümlüdür",
+     "istisna": "",
+     "alinti": "(9) Üniversite dışında görevlendirilen araştırmacı, Üniversite'ye ait bir fikri hakkı kullanarak görevlendirildiği kurumda buluşun iyileştirilmesi/geliştirilmesi için bir projeye dahil olması durumunda, Üniversite'ye bilgi vermekle yükümlüdür."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bulmuş olduğum bir şeyi üniversiteye mi bildirmem lazım?",
+     "kural": 1
+    },
+    {
+     "soru": "Üniversite kaynaklarını kullanarak yaptığım araştırmadan çıkan buluşun sahibi kim olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Üniversiteye bildirmeden patent başvurusu yapabilir miyim?",
+     "kural": 10
+    },
+    {
+     "soru": "Üniversite dışında bir kurumla yaptığım çalışmanın buluşları kimindir?",
+     "kural": 5
+    },
+    {
+     "soru": "Üniversite buluşun sahibi olmasını istemiyorsa ne olur?",
+     "kural": 4
+    },
+    {
+     "soru": "Üniversite projelerinden çıkan buluşlara mülkiyet hakkı talep edebilir mi?",
+     "kural": 6
+    },
+    {
+     "soru": "Üniversite kaynaklarını kullanmadan kendi alanım dışında bulduğum şey kimindir?",
+     "kural": 7
+    }
+   ]
+  },
+  "fikri-mulkiyet-yonerge_madde_5": {
+   "hash": "0ffb62386e45",
+   "etiket": "Madde 5",
+   "baslik": "Yükümlülükler",
+   "kurallar": [
+    {
+     "kime": "İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi ve/veya İTÜ 1773 TTO",
+     "kosul": "fikri mülkiyet hakları konusundaki tüm bildirimlerin alınması, yanıtlanması ve yürütülmesiyle ilgili işlemler",
+     "sonuc": "bu işlemleri İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi ve/veya İTÜ 1773 TTO aracılığıyla yapar",
+     "istisna": "",
+     "alinti": "Üniversite; fikri mülkiyet hakları konusundaki tüm bildirimlerin alınması, yanıtlanması ve yürütülmesiyle ilgili işlemleri İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi ve/veya İTÜ 1773 TTO aracılığıyla yapar."
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "fikri mülkiyet haklarının korunması ve bu hakların kamu yararına aykırı kullanımının engellenmesi",
+     "sonuc": "gizli nitelikteki bilgi ve belgelerin saklı tutulması için gerekli tedbirleri almak ve buluşun gizliliğini korumak",
+     "istisna": "",
+     "alinti": "Üniversite, fikri mülkiyet haklarının korunması ve bu hakların kamu yararına aykırı kullanımının engellenmesi için gizli nitelikteki bilgi ve belgelerin saklı tutulması için gerekli tedbirleri almak ve buluşun gizliliğini korumak yükümlülüğü altındadır."
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "hak sahipliği talebinde bulunduğu fikri mülkiyet hakları (patent/faydalı model/tasarım) ile ilgili olarak",
+     "sonuc": "iliğe ilgili yere başvuru yapmalıdır",
+     "istisna": "",
+     "alinti": "Üniversite, hak sahipliği talebinde bulunduğu fikri mülkiyet hakları (patent/faydalı model/tasarım) ile ilgili olarak ilgili yere başvuru yapmalıdır."
+    },
+    {
+     "kime": "Üniversite’nin ilgili birimi veya İTÜ 1773 TTO",
+     "kosul": "hak sahipliği talep edilen buluşlarla ilgili fikri mülkiyet haklarının korunma ve Sınai Mülkiyet Hakları Değerlendirme Kurulu (SMHDK)’nun kararı ile belirlenecek buluşların koruma ve ticarileştirme giderleri",
+     "sonuc": "giderleri karşılanır",
+     "istisna": "",
+     "alinti": "Hak sahipliği talep edilen buluşlarla ilgili fikri mülkiyet haklarının korunma ve Sınai Mülkiyet Hakları Değerlendirme Kurulu (SMHDK)’nun kararı ile belirlenecek buluşların koruma ve ticarileştirme giderleri Üniversite’nin ilgili birimi veya İTÜ 1773 TTO tarafından karşılanır."
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "Diğer kurum ve kuruluşlarla ortak yürütülen projelerde",
+     "sonuc": "fikri mülkiyet haklarını koruma ve ticarileştirilme giderlerinin nasıl karşılanacağını sözleşme ile belirlemekle yükümlüdür",
+     "istisna": "",
+     "alinti": "Diğer kurum ve kuruluşlarla ortak yürütülen projelerde, fikri mülkiyet haklarını koruma ve ticarileştirilme giderlerinin nasıl karşılanacağını sözleşme ile belirlemekle yükümlüdür."
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "Üniversitenin hak sahibi olduğu fikri mülkiyet haklarının üçüncü kişiler tarafından hukuka aykırı kullanılma durumunun tespit edilmesi halinde",
+     "sonuc": "her türlü hukuki sürecin takibini yapmak",
+     "istisna": "",
+     "alinti": "Üniversitenin hak sahibi olduğu fikri mülkiyet haklarının üçüncü kişiler tarafından hukuka aykırı kullanılma durumunun tespit edilmesi halinde her türlü hukuki sürecin takibini yapmakla yükümlüdür."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Buluşun gizliliği nasıl korunur?",
+     "kural": 2
+    },
+    {
+     "soru": "Patent başvurusu kim yapar?",
+     "kural": 3
+    },
+    {
+     "soru": "Koruma masrafları kim öder?",
+     "kural": 4
+    },
+    {
+     "soru": "Başkası hakkıma sızarsa ne olur?",
+     "kural": 6
+    },
+    {
+     "soru": "Ortak projede giderler nasıl bölünür?",
+     "kural": 5
+    },
+    {
+     "soru": "Bilgi bildirimleri nasıl yapılır?",
+     "kural": 1
+    }
+   ]
+  },
+  "fikri-mulkiyet-yonerge_madde_6": {
+   "hash": "f5a8d22b1a1b",
+   "etiket": "Madde 6",
+   "baslik": "Buluş Yapanın Yükümlülükleri",
+   "kurallar": [
+    {
+     "kime": "buluşçu",
+     "kosul": "üniversitede yapılan bilimsel çalışma ve araştırmalar sonucu gerçekleştirilen buluşlar",
+     "sonuc": "geciktirilmeksizin ve yazılı olarak İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’ne bildirilir",
+     "istisna": "",
+     "alinti": "Üniversitede yapılan bilimsel çalışma ve araştırmalar sonucu gerçekleştirilen buluşlar, buluşçu tarafından geciktirilmeksizin ve yazılı olarak İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’nebildirilir."
+    },
+    {
+     "kime": "buluş bildirimi yapan",
+     "kosul": "buluş bildiriminde",
+     "sonuc": "buluşun konusu, teknik problem, bu problemin çözümü ve buluşun nasıl gerçekleştirilmiş olduğu açıklanır; varsa gerekli diğer bilgi ve belgeler de buluş bildirim formuna eklenir",
+     "istisna": "",
+     "alinti": "Buluş bildiriminde; buluşun konusu, teknik problem, bu problemin çözümü ve buluşun nasıl gerçekleştirilmiş olduğu açıklanır. Buluşun daha iyi açıklanması bakımından varsa gerekli diğer bilgi ve belgeler de buluş bildirim formuna eklenir."
+    },
+    {
+     "kime": "birden çok kişi tarafından gerçekleştirilen buluşun buluşçuları",
+     "kosul": "buluş birden çok kişi tarafından gerçekleştirilmişse",
+     "sonuc": "buluş bildirimi birlikte yapılabilir",
+     "istisna": "",
+     "alinti": "Buluş, birden çok kişi tarafından gerçekleştirilmiş ise, buluş bildirimi birlikte yapılabilir."
+    },
+    {
+     "kime": "farklı yükseköğretim kurumundaki kişiler tarafından yapılan buluşun buluş sahipleri",
+     "kosul": "buluş farklı yükseköğretim kurumundaki kişiler tarafından yapılmışsa",
+     "sonuc": "buluş bildirimini kendi yükseköğretim kurumlarına ayrı ayrı yapmalıdır; bildirimde buluş sahiplerinin adları ve buluş üzerindeki katkı paylarının toplamı % 100 olacak şekilde belirtilir",
+     "istisna": "katkı payları belirtilmemişse, katkı paylarının eşit olduğu kabul edilir",
+     "alinti": "Buluş, farklı yükseköğretim kurumundaki kişiler tarafından yapılmışsa, buluşu yapanlar buluş bildirimini kendi yükseköğretim kurumlarına ayrı ayrı yapmalıdır. Yapılacak bildirimde buluş sahiplerinin adları ve buluş üzerindeki katkı paylarının toplamı % 100 olacak şekilde belirtilir. Katkı payları belirtilmemişse, katkı paylarının eşit olduğu kabul edilir."
+    },
+    {
+     "kime": "farklı yükseköğretim kurumlarının imkanlarını da kullanarak buluşu gerçekleştiren buluşu yapan",
+     "kosul": "buluşu kendi yükseköğretim kurumu dışında farklı yükseköğretim kurumlarının imkanlarını da kullanarak gerçekleştirmişse",
+     "sonuc": "buluş bildirimini kendi yükseköğretim kurumuna ve imkanlarından yararlanılan yükseköğretim kurumuna ayrı ayrı yapmalıdır",
+     "istisna": "",
+     "alinti": "Buluşu yapan, buluşu kendi yükseköğretim kurumu dışında farklı yükseköğretim kurumlarının imkanlarını da kullanarak gerçekleştirmişse, buluş bildirimini kendi yükseköğretim kurumuna ve imkanlarından yararlanılan yükseköğretim kurumuna ayrı ayrı yapmalıdır."
+    },
+    {
+     "kime": "buluşu yapan",
+     "kosul": "Yönergenin 7/1-b maddesine göre tespit edilen eksiklikler, bildirimin kendisine ulaştığı tarihten itibaren bir ay içinde giderilmezse",
+     "sonuc": "buluş bildiriminin usulüne uygun yapılmadığı kabul edilir; buluş bildiriminin yeniden yapılması gerekir",
+     "istisna": "",
+     "alinti": "Buluşu yapan, Yönergenin 7/1-b maddesine göre tespit edilen eksiklikleri, bildirimin kendisine ulaştığı tarihten itibaren bir ay içinde giderir. Aksi takdirde, buluş bildiriminin usulüne uygun yapılmadığı kabul edilir. Bu durumda buluş bildiriminin yeniden yapılması gerekir."
+    },
+    {
+     "kime": "buluşu yapan",
+     "kosul": "bildirim yükümlülüğünü yerine getirmemesi nedeniyle yükseköğretim kurumu aleyhine zarar doğarsa",
+     "sonuc": "zararlardan sorumludur",
+     "istisna": "",
+     "alinti": "Buluşu yapan, bildirim yükümlülüğünü yerine getirmemesi nedeniyle yükseköğretim kurumu aleyhine doğan zararlardan sorumludur."
+    },
+    {
+     "kime": "buluşu yapan",
+     "kosul": "patent başvurusunun tüm aşamalarında, patent tescilinden sonra ve buluşun ticarileşmesi sürecinde",
+     "sonuc": "İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’ne her türlü destek sağlanır",
+     "istisna": "",
+     "alinti": "Buluşu yapan, patent başvurusunun tüm aşamalarında, patent tescilinden sonra ve buluşun ticarileşmesi sürecinde İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’neher türlü destek buluş sahipleri tarafından sağlanır."
+    },
+    {
+     "kime": "buluşu yapan",
+     "kosul": "İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi tarafından mail ile yapılan bildirimlere",
+     "sonuc": "en geç 10 iş günü içerisinde cevap vermek ile sorumludur",
+     "istisna": "Aksi halde İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’nin süreci yürütme sorumluluğu ortadan kalkacak olup Buluşu yapan, süresi içerisinde cevap vermemesi nedeni ile yaşanacak olası hak kayıplarından sorumlu olacaktır",
+     "alinti": "Buluşu yapan, İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi tarafından mail ile yapılan bildirimlere en geç 10 iş günü içerisinde cevap vermek ile sorumludur. Aksi halde İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’nin süreci yürütme sorumluluğu ortadan kalkacak olup Buluşu yapan, süresi içerisinde cevap vermemesi nedeni ile yaşanacak olası hak kayıplarından sorumlu olacaktır."
+    },
+    {
+     "kime": "proje sorumlusu",
+     "kosul": "kamu kurum ve kuruluşları tarafından desteklenen projeler kapsamında yapılan çalışmalar sonucu ortaya çıkan buluşlar",
+     "sonuc": "destek sağlayan kamu kurum ve kuruluşu ile Üniversiteye bildirilmek zorundadır",
+     "istisna": "",
+     "alinti": "Kamu kurum ve kuruluşları tarafından desteklenen projeler kapsamında yapılan çalışmalar sonucu ortaya çıkan buluşlar, proje sorumlusu tarafından destek sağlayan kamu kurum ve kuruluşu ile Üniversiteye bildirilmek zorundadır."
+    },
+    {
+     "kime": "üniversite dışında görevlendirilen araştırmacı",
+     "kosul": "görevlendirildiği kurumda yaptığı çalışmalar sonucu ortaya çıkan buluşa ait bildirimler",
+     "sonuc": "görevlendirildiği kuruma yapılır",
+     "istisna": "",
+     "alinti": "Üniversite dışında görevlendirilen araştırmacı, görevlendirildiği kurumda yaptığı çalışmalar sonucu ortaya çıkan buluşa ait bildirimleri görevlendirildiği kuruma yapar."
+    },
+    {
+     "kime": "araştırmacının görevlendirildiği kurum veya araştırmacı",
+     "kosul": "buluşla ilgili herhangi bir patent başvurusu yapılırsa",
+     "sonuc": "patent başvurusuna ait bilgiler, araştırmacının görevlendirildiği kurum veya araştırmacı tarafından gizlilik ihlali oluşturmayacak şekilde Üniversiteye bildirilir",
+     "istisna": "",
+     "alinti": "Buluşla ilgili herhangi bir patent başvurusu yapılırsa, patent başvurusuna ait bilgiler, araştırmacının görevlendirildiği kurum veya araştırmacı tarafından gizlilik ihlali oluşturmayacak şekilde Üniversiteye bildirilir."
+    },
+    {
+     "kime": "buluşu yapan",
+     "kosul": "buluş bildirimi yapılır",
+     "sonuc": "buluşun konusu, teknik problemi, bu problemin çözümü ve buluşun nasıl gerçekleştirildiği açıklanır",
+     "istisna": "",
+     "alinti": "(2) Buluş bildiriminde; buluşun konusu, teknik problem, bu problemin çözümü ve buluşun nasıl gerçekleştirilmiş olduğu açıklanır."
+    },
+    {
+     "kime": "buluşu yapan",
+     "kosul": "Yönergenin 7/1-b maddesine göre tespit edilen eksiklikler vardır ve bildirim kendisine ulaştı",
+     "sonuc": "eksiklikler bildirimin kendisine ulaştığı tarihten itibaren bir ay içinde giderilir",
+     "istisna": "Aksi takdirde, buluş bildiriminin usulüne uygun yapılmadığı kabul edilir ve buluş bildiriminin yeniden yapılması gerekir.",
+     "alinti": "(5) Buluşu yapan, Yönergenin 7/1-b maddesine göre tespit edilen eksiklikleri, bildirimin kendisine ulaştığı tarihten itibaren bir ay içinde giderir. Aksi takdirde, buluş bildiriminin usulüne uygun yapılmadığı kabul edilir. Bu durumda buluş bildiriminin yeniden yapılması gerekir."
+    },
+    {
+     "kime": "buluşu yapan",
+     "kosul": "İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi tarafından mail ile bildirim yapıldı",
+     "sonuc": "en geç 10 iş günü içerisinde cevap vermek zorundadır",
+     "istisna": "Aksi halde İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’nin süreci yürütme sorumluluğu ortadan kalkar ve Buluşu yapan, süresi içerisinde cevap vermemesi nedeni ile yaşanacak olası hak kayıplarından sorumlu olacaktır.",
+     "alinti": "(8) Buluşu yapan, İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi tarafından mail ile yapılan bildirimlere en geç 10 iş günü içerisinde cevap vermek ile sorumludur. Aksi halde İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’nin süreci yürütme sorumluluğu ortadan kalkacak olup Buluşu yapan, süresi içerisinde cevap vermemesi nedeni ile yaşanacak olası hak kayıplarından sorumlu olacaktır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Buluşumu bildirmek için ne yapmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Buluş bildiriminde neler yazmalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "Arkadaşımla birlikte buluş bildirimi yapabilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Başka üniversitedeki arkadaşla ortak buluş yaptık, bildirimi nasıl yaparız?",
+     "kural": 4
+    },
+    {
+     "soru": "Diğer üniversitenin imkanlarını kullandım, bildirimi nereye yapmalıyım?",
+     "kural": 5
+    },
+    {
+     "soru": "Buluş bildiriminde eksiklik varsa ne olur?",
+     "kural": 6
+    },
+    {
+     "soru": "Buluşumu bildirmezsem ne olur?",
+     "kural": 7
+    },
+    {
+     "soru": "Patent işlerinde ofise destek vermek zorunda mıyım?",
+     "kural": 8
+    },
+    {
+     "soru": "Ofis bana mail atarsa kaç gün içinde cevap vermeliyim?",
+     "kural": 9
+    },
+    {
+     "soru": "Devlet projesiyle ilgili buluşumu kimlere bildirmeliyim?",
+     "kural": 10
+    }
+   ]
+  },
+  "fikri-mulkiyet-yonerge_madde_7": {
+   "hash": "827a1ec93cb0",
+   "etiket": "Madde 7",
+   "baslik": "İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’nin Yükümlülükleri",
+   "kurallar": [
+    {
+     "kime": "İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi",
+     "kosul": "",
+     "sonuc": "Buluş bildirimini kayıt altına almak",
+     "istisna": "",
+     "alinti": "a) Buluş bildirimini kayıt altına almak"
+    },
+    {
+     "kime": "İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi",
+     "kosul": "Buluş bildiriminde eksiklik tespit etmesi durumunda",
+     "sonuc": "Bildirimin kendisine ulaştığı tarihten itibaren iki ay içinde, buluşu yapana eksikliklerin giderilmesi için bildirimde bulunmak",
+     "istisna": "",
+     "alinti": "b) Buluş bildiriminde eksiklik tespit etmesi durumunda, bildirimin kendisine ulaştığı tarihten itibaren iki ay içinde, buluşu yapana eksikliklerin giderilmesi için bildirimde bulunmak,"
+    },
+    {
+     "kime": "İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi",
+     "kosul": "Üniversitenin hak sahipliği talebinde bulunduğu fikri mülkiyet hakları ile ilgili",
+     "sonuc": "Bu hakların korunması ile ilgili başvuruları ve bu hakların ticarileştirilmesine yönelik çalışmaları yapmak",
+     "istisna": "",
+     "alinti": "c) Üniversitenin hak sahipliği talebinde bulunduğu fikri mülkiyet haklarının korunması ile ilgili başvuruları ve bu hakların ticarileştirilmesine yönelik çalışmaları yapmak,"
+    },
+    {
+     "kime": "İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi",
+     "kosul": "Fikri mülkiyet haklarının korunması ve ticarileştirilmesi ile ilgili faaliyetlerde",
+     "sonuc": "Üniversite ve araştırmacıların hak, itibar ve çıkarlarını gözetmek",
+     "istisna": "",
+     "alinti": "ç) Fikri mülkiyet haklarının korunması ve ticarileştirilmesi ile ilgili faaliyetlerde Üniversite ve araştırmacıların hak, itibar ve çıkarlarını gözetmek,"
+    },
+    {
+     "kime": "İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi",
+     "kosul": "Fikri mülkiyet haklarının korunma ve ticarileştirme süreçleri ile ilgili SMHDK tarafından alınan kararlar",
+     "sonuc": "Bu kararları uygulamak ve talep edilmesi halinde görüş bildirmek",
+     "istisna": "",
+     "alinti": "d) Fikri mülkiyet haklarının korunma ve ticarileştirme süreçleri ile ilgili SMHDK tarafından alınan kararları uygulamak ve talep edilmesi halinde görüş bildirmek,"
+    },
+    {
+     "kime": "İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi",
+     "kosul": "Üniversitenin hak sahibi olduğu fikri mülkiyet haklarının üçüncü kişiler tarafından hukuka aykırı kullanılma durumunun tespit edilmesi halinde",
+     "sonuc": "Hukuk departmanı ile gerekli işlemleri yapmak",
+     "istisna": "",
+     "alinti": "e) Üniversitenin hak sahibi olduğu fikri mülkiyet haklarının üçüncü kişiler tarafından hukuka aykırı kullanılma durumunun tespit edilmesi halinde hukuk departmanı ile gerekli işlemleri yapmak,"
+    },
+    {
+     "kime": "İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi",
+     "kosul": "",
+     "sonuc": "Fikri mülkiyet haklarının korunması ve ticarileştirilmesi sürecini takip etmek",
+     "istisna": "",
+     "alinti": "f) Fikri mülkiyet haklarının korunması ve ticarileştirilmesi sürecini takip etmek,"
+    },
+    {
+     "kime": "İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi",
+     "kosul": "Fikri mülkiyet haklarının korunması ve ticarileştirilmesi sürecinde gerekli olduğunda",
+     "sonuc": "Üçüncü kişilerden yardım ve/veya hizmet satın almak",
+     "istisna": "",
+     "alinti": "g) Fikri mülkiyet haklarının korunması ve ticarileştirilmesi sürecinde gerektiğinde üçüncü kişilerden yardım ve/veya hizmet satın almak,"
+    },
+    {
+     "kime": "İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi",
+     "kosul": "Tescili gereken ve tescil ettirilmesi kararlaştırılan fikri haklar",
+     "sonuc": "Yönelik tüm başvuru ve takip işlemlerini yönetmek ve Üniversite adına takip etmek",
+     "istisna": "",
+     "alinti": "h) Tescili gereken ve tescil ettirilmesi kararlaştırılan fikri haklara yönelik tüm başvuru ve takip işlemlerini yönetmek ve Üniversite adına takip etmek."
+    },
+    {
+     "kime": "İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi",
+     "kosul": "Fikri mülkiyet haklarının yönetimi ve ticarileştirme faaliyetleri için oluşturulabilecek bütçe",
+     "sonuc": "Kararlaştırılması",
+     "istisna": "",
+     "alinti": "ı) Fikri mülkiyet haklarının yönetimi ve ticarileştirme faaliyetleri için oluşturulabilecek bütçenin kararlaştırılması."
+    },
+    {
+     "kime": "İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi",
+     "kosul": "",
+     "sonuc": "Buluşla ilgili ticarileştirme stratejisinin oluşturulması ve SMHDK ve Üniversite Yönetim Kurulu’na sunulması",
+     "istisna": "",
+     "alinti": "i)Buluşla ilgili ticarileştirme stratejisinin oluşturulması ve SMHDK ve Üniversite Yönetim Kurulu’na sunulması."
+    },
+    {
+     "kime": "İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi",
+     "kosul": "Ticariletiştirme portföyüne alınacak ya da portföyden çıkartılacak buluşlar",
+     "sonuc": "Belli kriterler (coğrafi koruma kapsamı, tarifname kalitesi, yurtiçi yurtdışı başvuru süreci, patentin geçerlilik süresi, teknoloji hazırlık seviyesi, protatip durumu, yenilik durumu, buluşçuların desteği, ortak başvuru, buluşçunun şirket kurma opsiyonu, potansiyel lisansiyer durumu vb.) doğrultusunda belirlenmesi",
+     "istisna": "",
+     "alinti": "j) Ticariletiştirme portföyüne alınacak ya da portföyden çıkartılacak buluşların belli kriterler( coğrafi koruma kapsamı, tarifname kalitesi, yurtiçi yurtdışı başvuru süreci, patentin geçerlilik süresi, teknoloji hazırlık seviyesi,protatip durumu, yenilik durumu, buluşçuların desteği, ortak başvuru, buluşçunun şirket kurma opsiyonu, potansiyel lisansiyer durumu vb.) doğrultusunda belirlenmesi"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Beni buluşumu bildirdiğimde ofis bunu kaydeder mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Buluşumda eksik varsa ofis bunu ne zaman bana söyler?",
+     "kural": 2
+    },
+    {
+     "soru": "Ofis benim buluşumu ticarileştirmeye çalışır mı?",
+     "kural": 3
+    },
+    {
+     "soru": "Ofis benim hakkımı ve itibarımı korur mu?",
+     "kural": 4
+    },
+    {
+     "soru": "SMHDK'nın kararlarını ofis uygular mı?",
+     "kural": 5
+    },
+    {
+     "soru": "Başkası buluşumu haksızlıkla kullanırsa ofis ne yapar?",
+     "kural": 6
+    },
+    {
+     "soru": "Ofis buluşumu sürecini takip eder mi?",
+     "kural": 7
+    },
+    {
+     "soru": "Ofis buluşum için dışarıdan yardım alabilir mi?",
+     "kural": 8
+    },
+    {
+     "soru": "Ofis benim buluşumu tescil eder mi?",
+     "kural": 9
+    },
+    {
+     "soru": "Ofis buluşum için bütçe ayırır mı?",
+     "kural": 10
+    }
+   ]
+  },
+  "fikri-mulkiyet-yonerge_madde_8": {
+   "hash": "88e1548c82db",
+   "etiket": "Madde 8",
+   "baslik": "Sınai Mülkiyet Hakları Değerlendirme Kurulu (SMHDK)'nun Yükümlülükleri",
+   "kurallar": [
+    {
+     "kime": "SMHDK",
+     "kosul": "",
+     "sonuc": "Üniversite’nin fikri mülkiyet ile ilgili politikalarını belirlemek",
+     "istisna": "",
+     "alinti": "a) Üniversite’nin fikri mülkiyet ile ilgili politikalarını belirlemek,"
+    },
+    {
+     "kime": "SMHDK",
+     "kosul": "",
+     "sonuc": "Fikri mülkiyet hakları kapsamındaki tüm fikir ürünlerini idari, hukuki ve ekonomik açıdan yönetmek",
+     "istisna": "",
+     "alinti": "b) Fikri mülkiyet hakları kapsamındaki tüm fikir ürünlerini idari, hukuki ve ekonomik açıdan yönetmek,"
+    },
+    {
+     "kime": "SMHDK",
+     "kosul": "Üniversite lehine korunan fikir ürünlerinin, üçüncü kişiler tarafından izinsiz kullanımıyla oluşan hak ihlali durumlarında yapılacak işlemlerde",
+     "sonuc": "karar vermeye aracılık etmek",
+     "istisna": "",
+     "alinti": "c) Üniversite lehine korunan fikir ürünlerinin, üçüncü kişiler tarafından izinsiz kullanımıyla oluşan hak ihlali durumlarında yapılacak işlemlerde karar vermeye aracılık etmek,"
+    },
+    {
+     "kime": "SMHDK",
+     "kosul": "İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’ne bildirimi yapılan tüm buluşlarla ilgili hak sahipliği ve başvuru süreçlerine ilişkin",
+     "sonuc": "kararları vermek",
+     "istisna": "",
+     "alinti": "d) İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’ne bildirimi yapılan tüm buluşlarla ilgili hak sahipliği ve başvuru süreçlerine ilişkin kararları vermek"
+    },
+    {
+     "kime": "SMHDK",
+     "kosul": "Fikir ürünlerinin korunması için ulusal ve uluslararası başvuruların hangi ülkelerde yapılacağı",
+     "sonuc": "kararını vermek",
+     "istisna": "",
+     "alinti": "e) Fikir ürünlerinin korunması için ulusal ve uluslararası başvuruların hangi ülkelerde yapılacağının kararını vermek,"
+    },
+    {
+     "kime": "SMHDK",
+     "kosul": "Rektörlükten gelen talep ile seçilen İTÜ Markalarının İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi üzerinden süreçlerinin takip edilmesi",
+     "sonuc": "kararını vermek",
+     "istisna": "",
+     "alinti": "f) Rektörlükten gelen talep ile seçilen İTÜ Markalarının İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi üzerinden süreçlerinin takip edilmesi kararını vermek,"
+    },
+    {
+     "kime": "SMHDK",
+     "kosul": "Konunun özelliğine ve belirlenmiş işletme politikalarına uygunluğuna göre, bazı fikri ürünlerinin ticaret sırrı olarak saklanmasının ve açıklanmamasının",
+     "sonuc": "kararını vermek",
+     "istisna": "",
+     "alinti": "g) Konunun özelliğine ve belirlenmiş işletme politikalarına uygunluğuna göre, bazı fikri ürünlerinin ticaret sırrı olarak saklanmasının ve açıklanmamasının kararını vermek,"
+    },
+    {
+     "kime": "SMHDK Başkanlığı",
+     "kosul": "Bu yönergeye uygun olarak fikir ürünlerine ilişkin hak sahipliğinden doğan haklarla ilgili bedellerin belirlenmesi için",
+     "sonuc": "Üniversite Yönetim Kuruluna başvurmak",
+     "istisna": "",
+     "alinti": "h) Bu yönergeye uygun olarak fikir ürünlerine ilişkin hak sahipliğinden doğan haklarla ilgili bedellerin belirlenmesi için SMHDK Başkanlığı aracılığı ile Üniversite Yönetim Kuruluna başvurmak,"
+    },
+    {
+     "kime": "SMHDK",
+     "kosul": "Teknoloji transferi, Üniversite-Sanayi İşbirliği sonucunda ortaya çıkan/çıkabilecek fikri mülkiyet hakları üzerindeki hak sahipliği konusunda",
+     "sonuc": "gerekli kararları almak",
+     "istisna": "",
+     "alinti": "i) Teknoloji transferi, Üniversite-Sanayi İşbirliği sonucunda ortaya çıkan/çıkabilecek fikri mülkiyet hakları üzerindeki hak sahipliği konusunda gerekli kararları almak,"
+    },
+    {
+     "kime": "SMHDK",
+     "kosul": "Patent veya faydalı model belgelerine ilişkin yıllık ücretlerin yatırılması ile tasarımların süresinde yenilenmesi",
+     "sonuc": "kararlarını vermek ve uygulamak",
+     "istisna": "",
+     "alinti": "j) Patent veya faydalı model belgelerine ilişkin yıllık ücretlerin yatırılması ile tasarımların süresinde yenilenmesi kararlarını vermek ve uygulamak,"
+    },
+    {
+     "kime": "SMHDK",
+     "kosul": "Üniversite öğretim elemanları tarafından üretilen bilgi sonucunda ortaya çıkan fikri mülkiyet hak sahipliği konusunda \"Ön Araştırma Raporları/Teknoloji Değerlendirme Raporları\"nı incelemek",
+     "sonuc": "konuyla ilgili üniversitenin hak sahipliği kararını vermek",
+     "istisna": "",
+     "alinti": "k) Üniversite öğretim elemanları tarafından üretilen bilgi sonucunda ortaya çıkan fikri mülkiyet hak sahipliği konusunda \"Ön Araştırma Raporları/Teknoloji Değerlendirme Raporları\"nı inceleyerek konuyla ilgili üniversitenin hak sahipliği kararını vermek,"
+    },
+    {
+     "kime": "SMHDK",
+     "kosul": "Üniversitenin fikri mülkiyet üzerindeki hak sahipliğinden feragat etme, buluş ve tasarımın serbest buluş ve tasarım niteliği kazanması",
+     "sonuc": "kararını vermek",
+     "istisna": "",
+     "alinti": "l) Üniversitenin fikri mülkiyet üzerindeki hak sahipliğinden feragat etme, buluş ve tasarımın serbest buluş ve tasarım niteliği kazanması kararını vermek,"
+    },
+    {
+     "kime": "SMHDK",
+     "kosul": "Üniversitenin başvuru yapmayacağı ülkelerdeki fikri mülkiyete ilişkin haklarını, hak sahibinin talebine istinaden, ilgiliye devretme",
+     "sonuc": "kararını vermek",
+     "istisna": "",
+     "alinti": "m) Üniversitenin başvuru yapmayacağı ülkelerdeki fikri mülkiyete ilişkin haklarını, hak sahibinin talebine istinaden, ilgiliye devretme kararını vermek,"
+    },
+    {
+     "kime": "SMHDK",
+     "kosul": "Başvurusu yapılmış buluşun başvuru yapılmasından itibaren 8 yılın sonunda ticarileşmemesi durumunda, üniversitenin fikri mülkiyet üzerindeki hakkından vazgeçme",
+     "sonuc": "kararını değerlendirmek",
+     "istisna": "",
+     "alinti": "n) Başvurusu yapılmış buluşun başvuru yapılmasından itibaren 8 yılın sonunda ticarileşmemesi durumunda, üniversitenin fikri mülkiyet üzerindeki hakkından vazgeçme kararını değerlendirmek,"
+    },
+    {
+     "kime": "SMHDK",
+     "kosul": "Fikri mülkiyet haklarının ticarileştirilmesi ile ilgili",
+     "sonuc": "kararı vermek",
+     "istisna": "",
+     "alinti": "o) Fikri mülkiyet haklarının ticarileştirilmesi ile ilgili kararı vermek,"
+    },
+    {
+     "kime": "SMHDK",
+     "kosul": "Üniversitenin fikri mülkiyet hakkı ile ilgili hak sahipliğinden doğan haklara ilişkin bedelleri (lisans, devir vb.)",
+     "sonuc": "belirlemek",
+     "istisna": "",
+     "alinti": "p) Üniversitenin fikri mülkiyet hakkı ile ilgili hak sahipliğinden doğan haklara ilişkin bedelleri (lisans, devir vb.) belirlemek,"
+    },
+    {
+     "kime": "SMHDK",
+     "kosul": "Üniversite Yönetim Kurulu tarafından verilmiş kararları",
+     "sonuc": "uygulamaktır",
+     "istisna": "",
+     "alinti": "q) Üniversite Yönetim Kurulu tarafından verilmiş kararları, uygulamaktır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Üniversitenin fikirleriyle ilgili politikalarını kim belirliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Fikir ürünleri nasıl yönetiliyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Başkası izin izinsiz kullanırsa ne olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Buluşların sahibi kim olur ve başvuru nasıl yapılır?",
+     "kural": 4
+    },
+    {
+     "soru": "Fikirlerin hangi ülkelerde başvurusu yapılıyor?",
+     "kural": 5
+    },
+    {
+     "soru": "İTÜ markalarının takibi kim tarafından yapılıyor?",
+     "kural": 6
+    },
+    {
+     "soru": "Bazı fikirler neden gizli tutuluyor?",
+     "kural": 7
+    },
+    {
+     "soru": "Fikirlerden gelen para nasıl belirleniyor?",
+     "kural": 8
+    },
+    {
+     "soru": "Sanayi işbirliğinden çıkan fikirlerin sahibi kim?",
+     "kural": 9
+    },
+    {
+     "soru": "Patent ücreti kim ödüyor ve tasarım nasıl yenileniyor?",
+     "kural": 10
+    }
+   ]
+  },
+  "fikri-mulkiyet-yonerge_madde_9": {
+   "hash": "e8ccce95ed64",
+   "etiket": "Madde 9",
+   "baslik": "SMHDK’nin Oluşumu, Toplanması ve Kararları",
+   "kurallar": [
+    {
+     "kime": "SMHDK",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Rektörlüğü'ne bağlıdır ve onbeş (15) kişiden oluşur.",
+     "istisna": "",
+     "alinti": "SMHDK, İstanbul Teknik Üniversitesi Rektörlüğü’ne bağlı olup onbeş (15) kişiden oluşur."
+    },
+    {
+     "kime": "SMHDK Kurul üyeleri",
+     "kosul": "",
+     "sonuc": "Rektör, Rektör Yardımcıları, Araştırma Dekanlığı Dekanı, İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi Koordinatörü, Akademisyenler, İTÜ 1773 TTO Genel Müdürü ve Fikri ve Sınai Mülkiyet Hakları Sorumlularından oluşur.",
+     "istisna": "",
+     "alinti": "Kurul üyeleri; • Rektör • Rektör Yardımcıları, • Araştırma Dekanlığı Dekanı • İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi Koordinatörü • Akademisyenler • İTÜ 1773 TTO Genel Müdürü • Fikri ve Sınai Mülkiyet Hakları Sorumlularından oluşur."
+    },
+    {
+     "kime": "İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi",
+     "kosul": "",
+     "sonuc": "SMHDK'nın sekretaryasını ve kurul işlerini yapar.",
+     "istisna": "",
+     "alinti": "İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi, SMHDK'nın sekretaryasını ve kurul işlerini yapar."
+    },
+    {
+     "kime": "SMHDK",
+     "kosul": "gerekli hallerde",
+     "sonuc": "Üniversite bünyesindeki ve/veya Üniversite dışındaki konunun uzmanlarından görüş ister.",
+     "istisna": "",
+     "alinti": "SMHDK gerekli hallerde Üniversite bünyesindeki ve/veya Üniversite dışındaki konunun uzmanlarından görüş ister."
+    },
+    {
+     "kime": "SMHDK Başkanı",
+     "kosul": "",
+     "sonuc": "Rektör'dür.",
+     "istisna": "",
+     "alinti": "SMHDK Başkanı, Rektör’dür."
+    },
+    {
+     "kime": "SMHDK Üyeleri",
+     "kosul": "Rektör tarafından görevlendirildiklerinde",
+     "sonuc": "üç yıl süreyle görevlendirilirler.",
+     "istisna": "",
+     "alinti": "Üyeler, Rektör tarafından üç yıl süreyle görevlendirilir."
+    },
+    {
+     "kime": "Makam boşalması nedeniyle boşalan üyelik",
+     "kosul": "",
+     "sonuc": "Rektör tarafından yeniden görevlendirme yapılır.",
+     "istisna": "",
+     "alinti": "Makam boşalması nedeniyle boşalan üyelik için Rektör tarafından yeniden görevlendirme yapılır."
+    },
+    {
+     "kime": "Süresi dolan üye",
+     "kosul": "",
+     "sonuc": "yeniden görevlendirilebilir.",
+     "istisna": "",
+     "alinti": "Süresi dolan üye, yeniden görevlendirilebilir."
+    },
+    {
+     "kime": "SMHDK Başkan Vekili",
+     "kosul": "",
+     "sonuc": "Rektör Yardımcısıdır.",
+     "istisna": "",
+     "alinti": "SMHDK Başkan Vekili Rektör Yardımcısıdır."
+    },
+    {
+     "kime": "Kurul Başkan Vekili",
+     "kosul": "Kurul Başkanı toplantıya katılamadığı durumda",
+     "sonuc": "Kurula Başkanlık eder.",
+     "istisna": "",
+     "alinti": "Kurul Başkanının toplantıya katılamadığı durumda Kurula Kurul Başkan Vekili Başkanlık eder."
+    },
+    {
+     "kime": "Kurul",
+     "kosul": "gerek görüldüğü takdirde",
+     "sonuc": "toplanır.",
+     "istisna": "",
+     "alinti": "Kurul, gerek görüldükçe toplanır."
+    },
+    {
+     "kime": "SMHDK",
+     "kosul": "üye sayısının salt çoğunluğu ile toplanıldığında",
+     "sonuc": "kararlar, toplantıya katılan üyelerin salt çoğunluğuyla alınır.",
+     "istisna": "",
+     "alinti": "SMHDK, üye sayısının salt çoğunluğu ile toplanır ve kararlar, toplantıya katılan üyelerin salt çoğunluğuyla alınır."
+    },
+    {
+     "kime": "SMHDK üyeleri",
+     "kosul": "",
+     "sonuc": "Rektör tarafından üç yıl süreyle görevlendirilir.",
+     "istisna": "",
+     "alinti": "Üyeler, Rektör tarafından üç yıl süreyle görevlendirilir."
+    },
+    {
+     "kime": "Kurul Başkan Vekili",
+     "kosul": "Kurul Başkanı toplantıya katılamadığı durumda",
+     "sonuc": "Kurula Kurul Başkan Vekili Başkanlık eder.",
+     "istisna": "",
+     "alinti": "Kurul Başkanının toplantıya katılamadığı durumda Kurula Kurul Başkan Vekili Başkanlık eder."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Komiteye kimler girer?",
+     "kural": 2
+    },
+    {
+     "soru": "Komiteye ne kadar süreyle atanırsın?",
+     "kural": 6
+    },
+    {
+     "soru": "Başkan kim olur?",
+     "kural": 5
+    },
+    {
+     "soru": "Başkan yoksa kim başkanlık yapar?",
+     "kural": 10
+    },
+    {
+     "soru": "Komite ne zaman toplanır?",
+     "kural": 11
+    },
+    {
+     "soru": "Karar nasıl alınır?",
+     "kural": 12
+    }
+   ]
+  },
+  "fikri-mulkiyet-yonerge_madde_10": {
+   "hash": "70adb95fe10f",
+   "etiket": "Madde 10",
+   "baslik": "Hak Sahipliği",
+   "kurallar": [
+    {
+     "kime": "İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi",
+     "kosul": "Buluş bildiriminin usulüne uygun olarak ofise ulaşmışsa",
+     "sonuc": "Hak sahipliği kararı en geç dört ay içerisinde sonuçlandırılır ve buluşu yapan/yapanlara yazılı olarak bildirilir",
+     "istisna": "",
+     "alinti": "Buluş üzerinde Üniversite tarafından verilen hak sahipliği kararının, buluş bildiriminin usulüne uygun olarak İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’neulaştığı tarihten itibaren en geç dört ay içerisinde sonuçlandırılması ve buluşu yapan/yapanlara yazılı olarak bildirilmesi gerekir."
+    },
+    {
+     "kime": "İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi",
+     "kosul": "Hak sahipliği kararı buluşu yapana bildirilmişse",
+     "sonuc": "Bildirimin tarihinden itibaren dört ay içerisinde patent başvurusu yapmakla yükümlüdür",
+     "istisna": "Buluşçu ile Üniversitenin anlaşması halinde en geç altı ay içinde",
+     "alinti": "İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi, hak sahipliği kararının, buluşu yapana bildirim tarihinden itibaren dört ay içerisinde (buluşçu ile Üniversitenin anlaşması halinde en geç altı ay içinde) patent başvurusu yapmakla yükümlüdür."
+    },
+    {
+     "kime": "Buluş yapan",
+     "kosul": "Hak sahipliğine ilişkin karar bildirim tarihinden itibaren iki ay içerisinde",
+     "sonuc": "Buluşun serbest buluş olduğunu ileri sürerek hak sahipliği kararına karşı itiraz edebilir",
+     "istisna": "",
+     "alinti": "Buluş yapan, hak sahipliğine ilişkin kararın kendisine bildirim tarihinden itibaren iki ay içerisinde buluşunun serbest buluş olduğunu ileri sürerek hak sahipliği kararına karşı itiraz edebilir."
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "İtiraz kabul edilirse veya itiraz hakkında iki ay içerisinde karar verilmezse",
+     "sonuc": "Buluş serbest buluş niteliği kazanır",
+     "istisna": "",
+     "alinti": "İtiraz kabul edilirse veya yapılan itiraz hakkında, Üniversite tarafından iki ay içerisinde karar verilmemesi halinde buluş, serbest buluş niteliği kazanır."
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "Patent başvurusu veya patent hakkından vazgeçer ise",
+     "sonuc": "Öncelikle buluşu yapana başvuru veya patent hakkını üç ay içerisinde devralmasını teklif eder",
+     "istisna": "",
+     "alinti": "Üniversite, patent başvurusu veya patent hakkından vazgeçer ise öncelikle buluşu yapana başvuru veya patent hakkını üç ay içerisinde devralmasını teklif eder."
+    },
+    {
+     "kime": "Buluş yapan",
+     "kosul": "Üniversitenin teklifini kabul ederse",
+     "sonuc": "Buluş üzerindeki haklar bedelsiz devredilir ve buluşla ilgili gerekli olan belgeler teslim edilir",
+     "istisna": "",
+     "alinti": "Buluş yapanın teklifi kabul etmesi durumunda buluş üzerindeki haklar bedelsiz devredilerek buluşla ilgili gerekli olan belgeler teslim edilir."
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "Başvuru veya patent hakkı buluşu yapana devredilirse",
+     "sonuc": "İnhisari nitelikte olmayan kullanma hakkını uygun bir bedel karşılığında saklı tutabilir",
+     "istisna": "",
+     "alinti": "Üniversite, başvuru veya patent hakkını buluşu yapana devretmesi durumunda inhisari nitelikte olmayan kullanma hakkını uygun bir bedel karşılığında saklı tutabilir."
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "Buluş yapan teklifi kabul etmezse",
+     "sonuc": "Patent başvurusu veya patent üzerindeki tasarruf yetkisi Üniversiteye ait olur",
+     "istisna": "",
+     "alinti": "Buluş yapanın teklifi kabul etmemesi durumunda patent başvurusu veya patent üzerindeki tasarruf yetkisi Üniversiteye ait olur."
+    },
+    {
+     "kime": "Buluş yapan",
+     "kosul": "Bildirim yapılmaksızın patent başvurusu yapılmışsa",
+     "sonuc": "Bir ay içerisinde Üniversiteye bilgi verilir",
+     "istisna": "",
+     "alinti": "Bildirim yapılmaksızın patent başvurusu yapılmışsa, buluş yapan tarafından bir ay içerisinde Üniversiteye bilgi verilir."
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "Buluş yapan tarafından bir ay içerisinde bilgi verilmişse",
+     "sonuc": "İki ay içerisinde başvurunun kendi başvurusu olarak kabul edilmesi ve işlem görmesi için ilgili kurumlar nezdinde girişimlerde bulunur",
+     "istisna": "",
+     "alinti": "Bu durumda Üniversite iki ay içerisinde başvurunun kendi başvurusu olarak kabul edilmesi ve işlem görmesi için ilgili kurumlar nezdinde girişimlerde bulunur."
+    },
+    {
+     "kime": "Buluş",
+     "kosul": "Üniversite iki ay içerisinde girişimde bulunmazsa",
+     "sonuc": "Buluşun serbest buluş olduğu kabul edilir",
+     "istisna": "",
+     "alinti": "Aksi takdirde buluşun serbest buluş olduğu kabul edilir."
+    },
+    {
+     "kime": "buluş",
+     "kosul": "İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi, hak sahipliği kararının buluşu yapana bildirim tarihinden itibaren dört ay içerisinde (buluşçu ile Üniversitenin anlaşması halinde en geç altı ay içinde) patent başvurusu yapmazsa",
+     "sonuc": "buluş, serbest buluş niteliği kazanır",
+     "istisna": "",
+     "alinti": "Aksi takdirde buluş, serbest buluş niteliği kazanır."
+    },
+    {
+     "kime": "buluş",
+     "kosul": "itiraz kabul edilmez ve Üniversitesi tarafından iki ay içerisinde itiraz hakkında karar verilmez",
+     "sonuc": "buluş, serbest buluş niteliği kazanır",
+     "istisna": "",
+     "alinti": "Aksi takdirde buluşun serbest buluş olduğu kabul edilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Beni buluş sahibi olarak ilan etme kararı ne zaman çıkarılacak?",
+     "kural": 1
+    },
+    {
+     "soru": "Patent başvurusunu kim yapacak ve kaç günde?",
+     "kural": 2
+    },
+    {
+     "soru": "Karara itiraz edebilir miyim ve ne kadar sürem var?",
+     "kural": 3
+    },
+    {
+     "soru": "İtirazım kabul edilmezse veya cevap gelmezse ne olur?",
+     "kural": 4
+    },
+    {
+     "soru": "Üniversite patentten vaz geçerse bana mı teklif eder?",
+     "kural": 5
+    },
+    {
+     "soru": "Teklifi kabul ederimse haklarım nasıl geçer?",
+     "kural": 6
+    },
+    {
+     "soru": "Üniversite hakkı bana verirse ne saklayabilir?",
+     "kural": 7
+    },
+    {
+     "soru": "Teklifi reddedersem yetki kimde kalır?",
+     "kural": 8
+    },
+    {
+     "soru": "Bildirim yapmadan başvuru yapılırsa ne yapmalıyım?",
+     "kural": 9
+    },
+    {
+     "soru": "Bilgi verirsem üniversite ne yapacak?",
+     "kural": 10
+    }
+   ]
+  },
+  "fikri-mulkiyet-yonerge_madde_11": {
+   "hash": "c88567910f43",
+   "etiket": "Madde 11",
+   "baslik": "Buluş Bildirim Süreci ve Süreçle ilgili İş Akışı",
+   "kurallar": [
+    {
+     "kime": "Buluş yapan",
+     "kosul": "",
+     "sonuc": "Buluş bildirim formunu doldurup İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’ne iletir",
+     "istisna": "",
+     "alinti": "Buluş yapan, buluş bildirim formunu doldurup İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’ne iletir"
+    },
+    {
+     "kime": "Bildirim süreci",
+     "kosul": "Buluş bildirimin İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’ne ulaşması",
+     "sonuc": "Bildirim süreci başlar",
+     "istisna": "",
+     "alinti": "Buluş bildirimin İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’neulaşması ile bildirim süreci başlar."
+    },
+    {
+     "kime": "Buluşçular",
+     "kosul": "Buluş Sahiplerinin Tamamının İstanbul Teknik Üniversitesinden Olması Halinde; Üniversitede yürütülen bilimsel çalışmalar ve araştırmalar sonucunda gerçekleştirilen buluşlar",
+     "sonuc": "Buluş bildirim formu Buluşçular tarafından doldurulup elektronik ortamda İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’ndenilgili uzmana ve ıslak imzalı olarak da geciktirmeksizin İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’ne bildirilir",
+     "istisna": "",
+     "alinti": "Üniversitede yürütülen bilimsel çalışmalar ve araştırmalar sonucunda gerçekleştirilen buluşlar için buluş bildirim formu Buluşçular tarafından doldurulup elektronik ortamda İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’ndenilgili uzmana ve ıslak imzalı olarak da geciktirmeksizin İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’nebildirilir."
+    },
+    {
+     "kime": "Birden fazla Buluşçunun olduğu durum",
+     "kosul": "Buluş üzerindeki hak paylaşımları",
+     "sonuc": "Tüm buluşçuların imzalamış olduğu buluş bildirim formunda belirtilen oranlar esas alınır",
+     "istisna": "",
+     "alinti": "Birden fazla Buluşçunun olması halinde buluşçuların, Buluş üzerindeki hak paylaşımları için tüm buluşçuların imzalamış olduğu buluş bildirim formunda belirtilen oranlar esas alınır."
+    },
+    {
+     "kime": "Buluşçu",
+     "kosul": "Bildirimde bulunmaksızın patent/faydalı model veya tasarım başvurusu yapmışsa",
+     "sonuc": "Geciktirmeksizin başvuru evrakları ile birlikte başvuru yapıldığına dair bildirimi İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’neyapar",
+     "istisna": "",
+     "alinti": "Buluşçu bildirimde bulunmaksızın patent/faydalı model veya tasarım başvurusu yapmışsa, gecikmeksizin başvuru evrakları ile birlikte başvuru yapıldığına dair bildirimi İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’neyapar."
+    },
+    {
+     "kime": "Buluşçu",
+     "kosul": "Bildirimde bulunmaması sebebiyle Üniversite’nin uğrayacağı her türlü hak kaybı ve zarar",
+     "sonuc": "Buluşçu sorumludur",
+     "istisna": "",
+     "alinti": "Buluşçunun bildirimde bulunmaması sebebiyle Üniversite’nin uğrayacağı her türlü hak kaybı ve zarardan buluşçu sorumludur."
+    },
+    {
+     "kime": "Buluşçulardan bir veya daha fazlası buluş bildirimi yapıldığı tarihte başka üniversite çalışanı ise",
+     "kosul": "İlk bildirimi İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’neyapılmadıysa",
+     "sonuc": "Bağlı bulunduğu üniversiteye yazılı olarak bildirimin yapıldığı tarihin ve bildirim sonucunda alınan kararı, buluş bildirim formu ile birlikte İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’ne bildirir",
+     "istisna": "",
+     "alinti": "Buluşçulardan bir veya daha fazlası buluş bildirimi yapıldığı tarihte başka üniversite çalışanı ise; ilk bildirimi İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’neyapılmadıysa; bağlı bulunduğu üniversiteye yazılı olarak bildirimin yapıldığı tarihin ve bildirim sonucunda alınan kararı, buluş bildirim formu ile birlikte İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’nebildirir."
+    },
+    {
+     "kime": "Herhangi bir işletmeye sahip veya ortak olan Araştırmacı ve Üniversite Çalışanları",
+     "kosul": "Bir buluş gerçekleştirdikleri zaman",
+     "sonuc": "Buluş bildirim formu ile birlikte İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’ne bildirmelidirler",
+     "istisna": "",
+     "alinti": "Herhangi bir işletmeye sahip veya ortak olan Araştırmacı ve Üniversite Çalışanları bir buluş gerçekleştirdikleri zaman buluş bildirim formu ile birlikte İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’nebildirmelidirler."
+    },
+    {
+     "kime": "İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’neyapılan bildirim",
+     "kosul": "Buluşun, işletmenin kaynaklarını kullanarak işletmenin faaliyet alanında yapıldığını ve Üniversite kaynaklarının kullanılmadığını gösteren Serbest Buluş olduğunu ispatlamak",
+     "sonuc": "İspatlayıcı belgeler de eklenmelidir",
+     "istisna": "",
+     "alinti": "İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’neyapılan bildirime buluşun, işletmenin kaynaklarını kullanarak işletmenin faaliyet alanında yapıldığını ve Üniversite kaynaklarının kullanılmadığını gösteren Serbest Buluş olduğunu ispatlayıcı belgeler de eklenmelidir."
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi Bilimsel Araştırma Projeleri Koordinatörlüğü tarafından desteklenen projelerden Buluş ortaya çıkması durumunda projede yer alan Araştırmacılar ve Proje detayları",
+     "kosul": "",
+     "sonuc": "Buluş bildirim formuna eklenerek İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’ne bildirilmelidir",
+     "istisna": "",
+     "alinti": "İstanbul Teknik Üniversitesi Bilimsel Araştırma Projeleri Koordinatörlüğü tarafından desteklenen projelerden Buluş ortaya çıkması durumunda projede yer alan Araştırmacılar ve Proje detayları buluş bildirim formuna eklenerek İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’nebildirilmelidir."
+    },
+    {
+     "kime": "Kamu destekli projeler kapsamında gerçekleştirilen deneysel çalışmalar, araştırma geliştirme ve benzeri faaliyetler sırasında ortaya çıkan Buluşlar",
+     "kosul": "",
+     "sonuc": "Kamu destekli projelerde ortaya çıkan Buluşlar olarak kabul edilir",
+     "istisna": "",
+     "alinti": "Kamu destekli projeler kapsamında gerçekleştirilen deneysel çalışmalar, araştırma geliştirme ve benzeri faaliyetler sırasında ortaya çıkan Buluşlar, kamu destekli projelerde ortaya çıkan Buluşlar olarak kabul edilir."
+    },
+    {
+     "kime": "Kamu kurum ve kuruluşları tarafından desteklen projelerde ortaya çıkan Buluşlar",
+     "kosul": "",
+     "sonuc": "Destek sağlayan kamu kurumuna ve İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’ne ayrı ayrı bildirilmelidir",
+     "istisna": "",
+     "alinti": "Kamu kurum ve kuruluşları tarafından desteklen projelerde ortaya çıkan Buluşlar, destek sağlayan kamu kurumuna ve İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’neayrı ayrı bildirilmelidir."
+    },
+    {
+     "kime": "Araştırmacılar ve Üniversite Çalışanları",
+     "kosul": "Üçüncü Taraflarla belirli bir sözleşme ve/veya proje kapsamında yapmış oldukları çalışmalar sonucunda ortaya çıkan Buluşlar",
+     "sonuc": "Buluş Bildirim Formu ile İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’ne ve Üçüncü taraflara ayrı ayrı bildirilmelidir",
+     "istisna": "",
+     "alinti": "Araştırmacıların ve Üniversite Çalışanlarının Üçüncü Taraflarla belirli bir sözleşme ve/veya proje kapsamında yapmış oldukları çalışmalar sonucunda ortaya çıkan Buluşlar; Buluş Bildirim Formu ile İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’neve Üçüncü taraflara ayrı ayrı bildirilmelidir."
+    },
+    {
+     "kime": "Araştırmacılar ve Üniversite Çalışanları",
+     "kosul": "Üçüncü Taraflarla belirli bir sözleşme ve/veya proje kapsamında yapılmış çalışmalar sonucunda ortaya çıkan Buluşlar bildirilirken",
+     "sonuc": "Üçüncü Taraflar ile imzalanan sözleşmelerin ve/veya projelerin bir nüshası Buluş Bildirim Formuna eklenmelidir",
+     "istisna": "",
+     "alinti": "Söz konusu bildirimde Üçüncü Taraflar ile imzalanan sözleşmelerin ve/veya projelerin bir nüshası da Buluş Bildirim Formuna eklenmelidir."
+    },
+    {
+     "kime": "Araştırmacılar ve Üniversite Çalışanları",
+     "kosul": "Üçüncü Taraflarla imzalanan sözleşme ve/veya proje kapsamında çalışma yapılmışsa",
+     "sonuc": "Sözleşmenin ve/veya projenin bir nüshası Buluş Bildirim Formuna eklenmelidir",
+     "istisna": "",
+     "alinti": "Söz konusu bildirimde Üçüncü Taraflar ile imzalanan sözleşmelerin ve/veya projelerin bir nüshası da Buluş Bildirim Formuna eklenmelidir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Beniim buluşumu bildirmek için ne yapmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Bildirim formu ne zaman resmi olarak başlar?",
+     "kural": 2
+    },
+    {
+     "soru": "Buluş formunu elektronik olarak kime gönderirim?",
+     "kural": 3
+    },
+    {
+     "soru": "Arkadaşımla ortak buluş yaparsak paylaşım oranlarını nasıl belirleriz?",
+     "kural": 4
+    },
+    {
+     "soru": "Patent başvurusunu önce ben yaparsam ne olur?",
+     "kural": 5
+    },
+    {
+     "soru": "Bildirim yapmazsam üniversiteye zarar vermiş olur muyum?",
+     "kural": 6
+    },
+    {
+     "soru": "Diğer üniversiteden bir arkadaşla ortak buluş yaparsam ne yapmalıyım?",
+     "kural": 7
+    },
+    {
+     "soru": "Kendi işletmemi varsa buluşumu bildirmem gerekir mi?",
+     "kural": 8
+    },
+    {
+     "soru": "İşletme kaynaklarını kullandığımı nasıl kanıtlarım?",
+     "kural": 9
+    },
+    {
+     "soru": "BAP projesiyle ilgili buluşumu nasıl bildirim?",
+     "kural": 10
+    },
+    {
+     "soru": "Üçüncü kişiyle beraber yaptığım çalışmadan çıkan buluşu kime bildirmem lazım?",
+     "kural": 13
+    },
+    {
+     "soru": "Buluş bildiriminde sözleşmenin kopyasını eklemem gerekir mi?",
+     "kural": 14
+    },
+    {
+     "soru": "Proje kapsamında ortaya çıkan buluşu iki yere ayrı ayrı mi bildirmem gerekiyor?",
+     "kural": 13
+    },
+    {
+     "soru": "Üçüncü tarafla imzaladığım anlaşmanın bir nüshasını bildirim formuna eklemem mi lazım?",
+     "kural": 14
+    },
+    {
+     "soru": "Buluş bildirim formunu hangi ofise göndermem gerekiyor?",
+     "kural": 13
+    }
+   ]
+  },
+  "fikri-mulkiyet-yonerge_madde_12": {
+   "hash": "191abc03b8b5",
+   "etiket": "Madde 12",
+   "baslik": "Değerlendirme Süreci",
+   "kurallar": [
+    {
+     "kime": "buluşu yapan",
+     "kosul": "buluş bildirim formu ve gerekli ek belgelerle patent ön araştırması yapıldığında",
+     "sonuc": "patent ön araştırması yapılır",
+     "istisna": "",
+     "alinti": "Buluş bildirim formu ve gerekli ek belgelerle patent ön araştırması yapılır."
+    },
+    {
+     "kime": "buluşu yapan",
+     "kosul": "ön araştırma sonucu elde edilen bilgiler ışığında Ön Araştırma Raporu hazırlandığında",
+     "sonuc": "Ön Araştırma Raporu değerlendirilmek üzere buluşu yapana iletilir",
+     "istisna": "",
+     "alinti": "Yapılan ön araştırma sonucu elde edilen bilgiler ışığında Ön Araştırma Raporu hazırlanır ve değerlendirilmek üzere buluşu yapana iletilir."
+    },
+    {
+     "kime": "buluşu yapan",
+     "kosul": "buluşu yapandan gelen görüşler ile birlikte Ön Araştırma Raporu nihai halini almak istendiğinde",
+     "sonuc": "Ön Araştırma Raporu nihai halini alır",
+     "istisna": "",
+     "alinti": "Buluşu yapandan gelen görüşler ile birlikte Ön Araştırma Raporu nihai halini alır."
+    },
+    {
+     "kime": "SMHDK",
+     "kosul": "ön araştırması tamamlanan buluş",
+     "sonuc": "ön araştırması tamamlanan buluş SMHDK’na sunulur",
+     "istisna": "",
+     "alinti": "Ön araştırması tamamlanan buluş SMHDK’na sunulur."
+    },
+    {
+     "kime": "hak sahibi",
+     "kosul": "hazırlanan rapor ve fikri sınai mülkiyet hakları sorumlularının görüşleri ışığında",
+     "sonuc": "hak sahipliğine ilişkin karar verilir",
+     "istisna": "",
+     "alinti": "Hazırlanan rapor ve fikri sınai mülkiyet hakları sorumlularının görüşleri ışığında hak sahipliğine ilişkin karar verilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Patent ön araştırması nasıl yapılıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Ön araştırma raporu kimlere gönderiliyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Raporun son hali nasıl belirleniyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Araştırma bittiğinde buluş kime sunuluyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Patent hakkı kimseye verilir?",
+     "kural": 5
+    }
+   ]
+  },
+  "fikri-mulkiyet-yonerge_madde_13": {
+   "hash": "2101641bae30",
+   "etiket": "Madde 13",
+   "baslik": "Ticarileştirme",
+   "kurallar": [
+    {
+     "kime": "SMHDK ve Üniversite Yönetim Kurulu",
+     "kosul": "Buluşla ilgili ticarileştirme stratejisi belirlenmek istendiğinde",
+     "sonuc": "Strateji belirlenir",
+     "istisna": "",
+     "alinti": "Buluşla ilgili ticarileştirme stratejisi SMHDK ve Üniversite Yönetim Kurulu tarafından belirlenir."
+    },
+    {
+     "kime": "İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi ve/veya İTÜ 1773 TTO",
+     "kosul": "Belirlenen stratejinin uygulanması süreci yürütülmek istendiğinde",
+     "sonuc": "Uygulama süreci yürütülür",
+     "istisna": "",
+     "alinti": "Belirlenen stratejinin uygulanması süreci İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi ve/veya İTÜ 1773 TTO tarafından yürütülür."
+    },
+    {
+     "kime": "Üniversitenin diğer birimleri",
+     "kosul": "Gerekli olması halinde işbirliği içine girilmek istendiğinde",
+     "sonuc": "İşbirliği içine girilir",
+     "istisna": "",
+     "alinti": "Gerekli olması halinde üniversitenin diğer birimleri ile işbirliği içine girilebilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Buluşun ticari olarak nasıl değerlendirileceğine kim karar verir?",
+     "kural": 1
+    },
+    {
+     "soru": "Karar verilen planın uygulanmasından kim sorumludur?",
+     "kural": 2
+    },
+    {
+     "soru": "Diğer birimlerle işbirliği yapmak gerekirse ne olur?",
+     "kural": 3
+    }
+   ]
+  },
+  "fikri-mulkiyet-yonerge_madde_14": {
+   "hash": "f86c012a7ed2",
+   "etiket": "Madde 14",
+   "baslik": "Gelirin Kaydı ve Paylaşım Esasları",
+   "kurallar": [
+    {
+     "kime": "Üniversite Strateji Daire Başkanlığı",
+     "kosul": "Üniversitenin hak sahibi olduğu patent, faydalı model ve tasarımların kullanılması, lisanslanması, devri veya benzeri yollarla ticarileştirilmesinden gelir elde edilmesi",
+     "sonuc": "Gelir, ticarileştirme özelinde açılan proje özel hesabına alınır",
+     "istisna": "",
+     "alinti": "Üniversitenin hak sahibi olduğu patent, faydalı model ve tasarımların kullanılması, lisanslanması, devri veya benzeri yollarla ticarileştirilmesinden elde edilen gelir öncelikle Üniversite Strateji Daire Başkanlığında ticarileştirme özelinde açılan proje özel hesabına alınır."
+    },
+    {
+     "kime": "Üniversite’nin ilgili birimi veya İTÜ 1773 TTO",
+     "kosul": "Elde edilen gelirden ilgili birimi veya İTÜ 1773 TTO tarafından buluş özelinde yapılan patent ve ticarileştirme masrafları düşülmesi",
+     "sonuc": "Masraflar Strateji Daire Başkanlığı tarafından ilgili birime veya İTÜ 1773 TTO’ya aktarılır",
+     "istisna": "",
+     "alinti": "Elde edilen gelirden öncelikle Üniversite’nin ilgili birimi veya İTÜ 1773 TTO tarafından buluş özelinde yapılan patent ve ticarileştirme masrafları düşülür ve Strateji Daire Başkanlığı tarafından Üniversite’nin ilgili birimi veya İTÜ 1773 TTO’ya aktarılır."
+    },
+    {
+     "kime": "SMHDK",
+     "kosul": "Elde edilen gelir patentin satışından kaynaklanıyor ve patent ve ticarileştirme masrafları düşüldükten sonra",
+     "sonuc": "Gelir paylaşımının ne şekilde olacağına karar verilir",
+     "istisna": "",
+     "alinti": "Elde edilen gelir patentin satışından kaynaklanıyorsa patent ve ticarileştirme masrafları düşüldükten sonra gelir paylaşımının ne şekilde olacağına SMHDK tarafından karar verilir."
+    },
+    {
+     "kime": "İlgili taraflar",
+     "kosul": "Gelirin patentin lisanslanması ya da farklı yollarla elde edilmesi",
+     "sonuc": "Paylaşım oranları ayrı bir sözleşme ile şartlara bağlı olarak belirlenir",
+     "istisna": "",
+     "alinti": "Gelirin, patentin lisanslanması ya da farklı yollarla elde edilmesi durumunda paylaşım oranları ayrı bir sözleşme ile şartlara bağlı olarak belirlenecektir."
+    },
+    {
+     "kime": "Üniversite ile buluşu yapanlar",
+     "kosul": "Üniversitenin hak sahibi olduğu patent ve faydalı modelden elde edilen gelir paylaşımı",
+     "sonuc": "Paylaşım, Üniversite ile buluşu yapanlar arasında düzenlenecek sözleşme ile belirlenir; buluşçulara dağıtılacak pay gelirin 1/3'ünden az olamaz",
+     "istisna": "",
+     "alinti": "Üniversitenin hak sahibi olduğu patent ve faydalı modelden elde edilen gelirin paylaşımı Üniversite ile buluşu yapanlar arasında düzenlenecek sözleşme ile belirlenir. Bu sözleşmede buluşçulara dağıtılacak pay gelirin 1/3'ünden az olamaz."
+    },
+    {
+     "kime": "Tasarımcı",
+     "kosul": "Üniversitenin hak sahibi olduğu tasarımlardan elde edilen gelir paylaşımı",
+     "sonuc": "Paylaşım SMHDK tarafından belirlenir ve tasarımcıya en az 1/2’si verilir",
+     "istisna": "",
+     "alinti": "Üniversitenin hak sahibi olduğu tasarımlardan elde edilen gelirin paylaşımı, tasarımcıya en az 1/2 ’si verilecek şekilde SMHDK tarafından belirlenir."
+    },
+    {
+     "kime": "Strateji Daire Başkanlığı",
+     "kosul": "Fikri mülkiyet haklarından elde edilen gelirden buluşu yapanın ve Üniversite’nin ilgili birimi veya İTÜ 1773 TTO’nun masrafları ve payı ayrıldıktan sonra kalan kısım oluşması",
+     "sonuc": "Kalan kısım Bilimsel Araştırma ve Projeler’de kullanılmak üzere ilgili gelir kalemine aktarılır",
+     "istisna": "",
+     "alinti": "Fikri mülkiyet haklarından elde edilen gelirin, buluşu yapanın ve Üniversite’nin ilgili birimi veya İTÜ 1773 TTO’nun masrafları ve payı ayrıldıktan sonra kalan kısmı Strateji Daire Başkanlığı tarafından Bilimsel Araştırma ve Projeler’de kullanılmak üzere ilgili gelir kalemine aktarılır."
+    },
+    {
+     "kime": "Üniversite ile buluşu yapanlar",
+     "kosul": "Üniversitenin hak sahibi olduğu patent ve faydalı modelden elde edilen gelir paylaşımı",
+     "sonuc": "Üniversite ile buluşu yapanlar arasında düzenlenecek sözleşme ile belirlenir",
+     "istisna": "",
+     "alinti": "(4) Üniversitenin hak sahibi olduğu patent ve faydalı modelden elde edilen gelirin paylaşımı Üniversite ile buluşu yapanlar arasında düzenlenecek sözleşme ile belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Patentten para kazanırsak bu para nereye yatırılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Patent masrafları kimden kesilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Patent satışından gelen para nasıl bölüştürülür?",
+     "kural": 3
+    },
+    {
+     "soru": "Lisansla para kazanırsak oranlar nasıl belirlenir?",
+     "kural": 4
+    },
+    {
+     "soru": "Bulmuş olanlara en az ne kadar para verilir?",
+     "kural": 5
+    },
+    {
+     "soru": "Tasarımdan gelen para tasarımcıya ne kadar verilir?",
+     "kural": 6
+    },
+    {
+     "soru": "Kalan para nereye aktarılır?",
+     "kural": 7
+    }
+   ]
+  },
+  "fikri-mulkiyet-yonerge_madde_15": {
+   "hash": "f74a2d46525a",
+   "etiket": "Madde 15",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Senatosu",
+     "kosul": "yönerge kabul edildiği tarihten itibaren",
+     "sonuc": "yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu yönerge İstanbul Teknik Üniversitesi Senatosu tarafından kabul edildiği tarihten itibaren yürürlüğe girer."
+    }
+   ],
+   "sorular": []
+  },
+  "fikri-mulkiyet-yonerge_madde_16": {
+   "hash": "fcc115d3bae2",
+   "etiket": "Madde 16",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörü",
+     "kosul": "",
+     "sonuc": "Bu yönerge hükümlerini yürütür",
+     "istisna": "",
+     "alinti": "Bu yönerge hükümlerini İstanbul Teknik Üniversitesi Rektörü yürütür."
+    }
+   ],
+   "sorular": []
+  },
+  "fikri-mulkiyet-yonerge_madde_17": {
+   "hash": "1c08671fad78",
+   "etiket": "Madde 17",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "yönerge uygulayanlar",
+     "kosul": "bu yönergede hüküm bulunmayan haller",
+     "sonuc": "6769 sayılı Kanun, bu Kanuna dayanarak düzenlenen ilgili yönetmelik hükümleri ve Üniversite Senatosu kararları geçerlidir",
+     "istisna": "",
+     "alinti": "Bu yönergede hüküm bulunmayan hallerde 6769 sayılı Kanun ve bu Kanuna dayanarak düzenlenen ilgili yönetmelik hükümleri ve Üniversite Senatosu kararları geçerlidir."
+    },
+    {
+     "kime": "6769 sayılı Sınai Mülkiyet Kanunu ve ilgili Yönetmeliğinin yürürlüğe girmesi sonrası yapılan tüm başvurular",
+     "kosul": "yönergenin yürürlüğe girdiği tarih itibariyle",
+     "sonuc": "bu yönerge hükümleri uygulanır",
+     "istisna": "",
+     "alinti": "6769 sayılı Sınai Mülkiyet Kanunu ve ilgili Yönetmeliğinin yürürlüğe girmesi sonrası yapılan tüm başvurular için yönergenin yürürlüğe girdiği tarih itibari ile bu yönerge hükümleri uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönergede yoksa ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yeni başvurular için hangi kurallar geçerli?",
+     "kural": 2
+    },
+    {
+     "soru": "Yönerge ne zaman başlar?",
+     "kural": 2
+    }
+   ]
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "genel": true,
+  "grup": "tüm üniversite öğrencileri",
+  "anahtar": [
+   "önlisans",
+   "lisansüstü",
+   "stajyer",
+   "araştırmacı",
+   "buluş",
+   "patent",
+   "tasarım",
+   "gelir paylaşımı",
+   "ticarileştirme",
+   "bildirim süreci",
+   "değerlendirme kurulu"
+  ]
+ }
+}

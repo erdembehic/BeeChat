@@ -828,7 +828,366 @@
    "sorular": []
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "muafiyet-intibak-yonerge_madde_6",
+   "b": "muafiyet-intibak-yonerge_madde_5",
+   "tur": "atif",
+   "alinti": "(10) Daha önce İTÜ’de veya farklı üniversitelerde öğrenim görmüş olan öğrencilerin, öğrenim gördükleri program tarafından muafiyet verilen derslerden muaf olmak istemesi durumunda, bu yönergenin 5. Maddesi yedinci fıkrasındaki süreler dikkate alınarak, ilgili dersleri okudukları yıl ve o üniversited"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_8",
+   "b": "muafiyet-intibak-yonerge_madde_5",
+   "tur": "atif",
+   "alinti": "(4) Muafiyet ve İntibak işlemlerine ilişkin diğer hususlar bu yönergenin 5. ve 6. maddelerinde bulunan ilgili hükümlere göre uygulanır."
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_8",
+   "b": "muafiyet-intibak-yonerge_madde_6",
+   "tur": "atif",
+   "alinti": "(4) Muafiyet ve İntibak işlemlerine ilişkin diğer hususlar bu yönergenin 5. ve 6. maddelerinde bulunan ilgili hükümlere göre uygulanır."
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_4#10",
+   "b": "42444_madde_4#6",
+   "tur": "tanim",
+   "kanit": "öğren işler"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_4#12",
+   "b": "22644_madde_4#2",
+   "tur": "tanim",
+   "kanit": "tarih gibi"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_4#2",
+   "b": "42444_madde_4#7",
+   "tur": "tanim",
+   "kanit": "rektö istan"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_4#3",
+   "b": "42444_madde_4#8",
+   "tur": "tanim",
+   "kanit": "senat istan"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_4#4",
+   "b": "22644_madde_4#16",
+   "tur": "tanim",
+   "kanit": "kurul istan"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_4#5",
+   "b": "42444_madde_4#3",
+   "tur": "tanim",
+   "kanit": "konse ensti"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_4#6",
+   "b": "22644_madde_4#20",
+   "tur": "sonraki",
+   "kanit": "diğer diplo"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_4#7",
+   "b": "22644_madde_4#20",
+   "tur": "sonraki",
+   "kanit": "aynı düzey"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_4#9",
+   "b": "22644_madde_22#3",
+   "tur": "tanim",
+   "kanit": "ünive aldığ"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_5#1",
+   "b": "muafiyet-intibak-yonerge_madde_5#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_5#1",
+   "b": "muafiyet-intibak-yonerge_madde_5#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_5#1",
+   "b": "muafiyet-intibak-yonerge_madde_6#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_5#10",
+   "b": "muafiyet-intibak-yonerge_madde_6#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_5#11",
+   "b": "muafiyet-intibak-yonerge_madde_6#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_5#2",
+   "b": "muafiyet-intibak-yonerge_madde_6#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_5#3",
+   "b": "muafiyet-intibak-yonerge_madde_6#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_5#4",
+   "b": "muafiyet-intibak-yonerge_madde_6#10",
+   "tur": "istisna"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_5#5",
+   "b": "muafiyet-intibak-yonerge_madde_6#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_5#6",
+   "b": "muafiyet-intibak-yonerge_madde_6#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_5#7",
+   "b": "muafiyet-intibak-yonerge_madde_6#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_5#7",
+   "b": "muafiyet-intibak-yonerge_madde_8#4",
+   "tur": "paralel",
+   "kanit": "eğiti sıras"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_5#8",
+   "b": "muafiyet-intibak-yonerge_madde_5#10",
+   "tur": "paralel"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_5#8",
+   "b": "muafiyet-intibak-yonerge_madde_6#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_5#9",
+   "b": "muafiyet-intibak-yonerge_madde_5#11",
+   "tur": "paralel"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_5#9",
+   "b": "muafiyet-intibak-yonerge_madde_6#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_6#1",
+   "b": "muafiyet-intibak-yonerge_madde_6#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_6#12",
+   "b": "muafiyet-intibak-yonerge_madde_6#13",
+   "tur": "istisna"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_6#16",
+   "b": "muafiyet-intibak-yonerge_madde_6#17",
+   "tur": "derece"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_6#17",
+   "b": "muafiyet-intibak-yonerge_madde_6#18",
+   "tur": "sonraki"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_6#19",
+   "b": "muafiyet-intibak-yonerge_madde_6#16",
+   "tur": "istisna"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_6#2",
+   "b": "muafiyet-intibak-yonerge_madde_6#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_6#20",
+   "b": "muafiyet-intibak-yonerge_madde_6#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_6#3",
+   "b": "muafiyet-intibak-yonerge_madde_6#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_6#5",
+   "b": "muafiyet-intibak-yonerge_madde_6#10",
+   "tur": "tanim"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_6#6",
+   "b": "muafiyet-intibak-yonerge_madde_6#8",
+   "tur": "derece"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_7#1",
+   "b": "muafiyet-intibak-yonerge_madde_7#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_7#1",
+   "b": "muafiyet-intibak-yonerge_madde_8#2",
+   "tur": "paralel",
+   "kanit": "geçer puanı"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_7#2",
+   "b": "muafiyet-intibak-yonerge_madde_7#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_8#1",
+   "b": "22644_madde_12#8",
+   "tur": "sonraki",
+   "kanit": "mezun lisan"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_8#3",
+   "b": "muafiyet-intibak-yonerge_madde_7#3",
+   "tur": "sonraki",
+   "kanit": "sınıf devam"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_8#4",
+   "b": "muafiyet-intibak-yonerge_madde_6#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_8#5",
+   "b": "muafiyet-intibak-yonerge_madde_6#10",
+   "tur": "tanim",
+   "kanit": "ekind yer"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_8#6",
+   "b": "muafiyet-intibak-yonerge_madde_6#1",
+   "tur": "sonraki",
+   "kanit": "atıf"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_8#6",
+   "b": "muafiyet-intibak-yonerge_madde_6#11",
+   "tur": "sonraki",
+   "kanit": "atıf"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_8#6",
+   "b": "muafiyet-intibak-yonerge_madde_6#12",
+   "tur": "sonraki",
+   "kanit": "atıf"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_8#6",
+   "b": "muafiyet-intibak-yonerge_madde_6#13",
+   "tur": "sonraki",
+   "kanit": "atıf"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_8#6",
+   "b": "muafiyet-intibak-yonerge_madde_6#14",
+   "tur": "sonraki",
+   "kanit": "atıf"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_8#6",
+   "b": "muafiyet-intibak-yonerge_madde_6#15",
+   "tur": "sonraki",
+   "kanit": "atıf"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_8#6",
+   "b": "muafiyet-intibak-yonerge_madde_6#16",
+   "tur": "sonraki",
+   "kanit": "atıf"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_8#6",
+   "b": "muafiyet-intibak-yonerge_madde_6#17",
+   "tur": "sonraki",
+   "kanit": "atıf"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_8#6",
+   "b": "muafiyet-intibak-yonerge_madde_6#18",
+   "tur": "sonraki",
+   "kanit": "atıf"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_8#6",
+   "b": "muafiyet-intibak-yonerge_madde_6#19",
+   "tur": "sonraki",
+   "kanit": "atıf"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_8#6",
+   "b": "muafiyet-intibak-yonerge_madde_6#2",
+   "tur": "sonraki",
+   "kanit": "atıf"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_8#6",
+   "b": "muafiyet-intibak-yonerge_madde_6#3",
+   "tur": "sonraki",
+   "kanit": "atıf"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_8#6",
+   "b": "muafiyet-intibak-yonerge_madde_6#4",
+   "tur": "sonraki",
+   "kanit": "atıf"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_8#6",
+   "b": "muafiyet-intibak-yonerge_madde_6#5",
+   "tur": "sonraki",
+   "kanit": "atıf"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_8#6",
+   "b": "muafiyet-intibak-yonerge_madde_6#8",
+   "tur": "sonraki",
+   "kanit": "atıf"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_8#6",
+   "b": "muafiyet-intibak-yonerge_madde_6#9",
+   "tur": "sonraki",
+   "kanit": "atıf"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_9#1",
+   "b": "muafiyet-intibak-yonerge_madde_9#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_9#2",
+   "b": "muafiyet-intibak-yonerge_madde_9#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_9#3",
+   "b": "muafiyet-intibak-yonerge_madde_9#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "muafiyet-intibak-yonerge_madde_9#4",
+   "b": "muafiyet-intibak-yonerge_madde_9#5",
+   "tur": "tanim"
+  }
+ ],
  "profil": {
   "genel": true,
   "grup": "tüm lisans ve önlisans öğrencileri",

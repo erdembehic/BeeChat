@@ -1,0 +1,667 @@
+{
+ "baslik": "İTÜ-KKTC EĞİTİM-ARAŞTIRMA YERLEŞKELERİ KAYIT DONDURMA, CEZALI KAYIT VE KAYIT SİLME ESASLARI",
+ "maddeler": {
+  "kktc-kayit-esaslar_madde_b0": {
+   "hash": "2df247af9c97",
+   "etiket": "Giriş",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "üniversiteye kayıt yaptıran her öğrenci",
+     "kosul": "",
+     "sonuc": "İTÜ-KKTC Yönetim Kurulu kararı ile kaydını dondurma hakkına sahiptir",
+     "istisna": "",
+     "alinti": "Üniversiteye kayıt yaptıran her öğrenci, Kayıt dondurma, Cezalı kayıt ve Kayıt silme esasları çerçevesinde İTÜ-KKTC Yönetim Kurulu kararı ile kaydını dondurma hakkına sahiptir."
+    },
+    {
+     "kime": "kayıt donduracak olan öğrenci",
+     "kosul": "",
+     "sonuc": "üniversite kayıt ücretini ve dönemlik (yarıyıl) eğitim-öğretim ücretini ödeyerek üniversiteye kaydını yaptırmış olması ve öğrencilik haklarına sahip olması gerekmektedir",
+     "istisna": "",
+     "alinti": "Kayıt donduracak olan öğrencinin, üniversite kayıt ücretini ve dönemlik (yarıyıl) eğitim- öğretim ücretini ödeyerek üniversiteye kaydını yaptırmış olması ve öğrencilik haklarına sahip olması gerekmektedir."
+    },
+    {
+     "kime": "tüm kayıt dondurma talebi yapan öğrenci",
+     "kosul": "en geç akademik takvimde belirtilen ders ekleme/çıkarma tarihinin son gününe kadar mazeret belgeleri ile birlikte başvurulması",
+     "sonuc": "talepler Yönetim Kurulunca değerlendirilir",
+     "istisna": "",
+     "alinti": "Tüm kayıt dondurma talepleri Yönetim Kurulunca değerlendirilir. Talepler en geç akademik takvimde belirtilen ders ekleme/çıkarma tarihinin son gününe kadar mazeret belgeleri ile birlikte yapılmak zorundadır, (Hazırlık yılı öğrencileri dahil)."
+    },
+    {
+     "kime": "tarih dışındaki başvuru yapan öğrenci",
+     "kosul": "akademik takvimde belirtilen ders ekleme/çıkarma tarihinin son gününün dışında başvuru yapılması",
+     "sonuc": "kabulü İTÜ-KKTC Yönetim Kurulunca yapılır",
+     "istisna": "",
+     "alinti": "Bu tarihler dışındaki başvuruların kabulü İTÜ-KKTC Yönetim Kurulunca yapılır."
+    },
+    {
+     "kime": "Tüm kayıt dondurma talepleri",
+     "kosul": "",
+     "sonuc": "Yönetim Kurulunca değerlendirilir",
+     "istisna": "",
+     "alinti": "Tüm kayıt dondurma talepleri Yönetim Kurulunca değerlendirilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Kaydımı durdurabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Ücreti ödememiş olsam kaydımı durdurabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Kayıt durdurma isteğinde bulunmak için son tarih ne zaman?",
+     "kural": 3
+    },
+    {
+     "soru": "Geç başvuru yaparsam kabul edilir mi?",
+     "kural": 4
+    }
+   ]
+  },
+  "kktc-kayit-esaslar_madde_b2": {
+   "hash": "e76dab1ae0c1",
+   "etiket": "“Kayıt Dondurma Süreleri” bölümü",
+   "baslik": "Kayıt Dondurma Süreleri",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "İTÜ-KKTC Yönetim Kurulu kararı ile",
+     "sonuc": "her defasında bir yarıyıl veya bir akademik yıl süreyle izin verilir",
+     "istisna": "toplam öğrencilik süresince iki akademik yılı (dört yarıyıl) geçemez",
+     "alinti": "İTÜ-KKTC Yönetim Kurulu kararı ile öğrenciye her defasında bir yarıyıl veya bir akademik yıl süreyle izin verilebilir. Bu izin, toplam öğrencilik süresince iki akademik yılı (dört yarıyıl) geçemez."
+    },
+    {
+     "kime": "İngilizce hazırlık eğitimi alacak öğrenci",
+     "kosul": "dönemlik kayıt dondurma talebi",
+     "sonuc": "kabul edilmez",
+     "istisna": "sadece akademik yıl başında (güz döneminde) yıllık (güz-bahar) kayıt dondurma talepleri kabul edilir",
+     "alinti": "İngilizce hazırlık eğitimi alacak öğrenciler için dönemlik kayıt dondurma talebi kabul edilmez, sadece akademik yıl başında (güz döneminde) yıllık (güz-bahar) kayıt dondurma talepleri kabul edilir."
+    },
+    {
+     "kime": "Lisans eğitimine başlamış veya devam etmekte olan öğrenci",
+     "kosul": "yıllık kayıt dondurma talebi",
+     "sonuc": "akademik yıl başında (güz dönemi) yapmak zorundadır",
+     "istisna": "",
+     "alinti": "Lisans eğitimine başlamış veya devam etmekte olan öğrenci, yıllık kayıt dondurma talebini akademik yıl başında (güz dönemi) yapmak zorundadır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "İTÜ-KKTC Yönetim Kurulu kararı ile",
+     "sonuc": "her defasında bir yarıyıl veya bir akademik yıl süreyle izin verilir",
+     "istisna": "",
+     "alinti": "(a) İTÜ-KKTC Yönetim Kurulu kararı ile öğrenciye her defasında bir yarıyıl veya bir akademik yıl süreyle izin verilebilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Kayıtımı ne kadar süreyle dondurabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Toplamda kaç yıl kayıtımı dondurabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Hazırlık sınıfında iken dönemlik kayıt dondurma yapabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Hangi dönemde yıllık kayıt dondurma talebinde bulunabilirim?",
+     "kural": 2
+    },
+    {
+     "soru": "Lisans öğrencisi olarak yıllık kayıt dondurma talebimi ne zaman vermem gerekiyor?",
+     "kural": 3
+    }
+   ]
+  },
+  "kktc-kayit-esaslar_madde_b3": {
+   "hash": "09f89287d706",
+   "etiket": "“Öğrencilik Hakları” bölümü",
+   "baslik": "Öğrencilik Hakları",
+   "kurallar": [
+    {
+     "kime": "Yabancı dil hazırlık sınavına girecek öğrenci",
+     "kosul": "Kaydı dondurulmuş ve dışarıdan sınava girilmesi durumunda öğrenci olarak başvuru yapılmamış",
+     "sonuc": "Sınav sonuçları kabul edilmez",
+     "istisna": "",
+     "alinti": "(Yabancı dil hazırlık sınavları dahil, dışarıdan sınavlara girilmesi durumunda öğrenci olarak başvuru yapılmadığından sınav sonuçları kabul edilmez)"
+    },
+    {
+     "kime": "Kayıt dondurulan yarıyıl/akademik yıl",
+     "kosul": "Öğretim süresinden sayılıp sayılmayacağı (uzun süreli sağlık sorunu, tutukluluk hali vb. gerekçeler)",
+     "sonuc": "İTÜ-KKTC Yönetim Kurulu kararı ile belirlenir",
+     "istisna": "",
+     "alinti": "Kayıt dondurulan yarıyılın/akademik yılın öğretim süresinden sayılıp sayılmayacağı (uzun süreli sağlık sorunu, tutukluluk hali vb. gerekçeler) İTÜ-KKTC Yönetim Kurulu kararı ile belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Kaydım dondurulmuşsa dersi izleyebilir miyim?",
+     "kural": null
+    },
+    {
+     "soru": "Kaydım dondurulmuşken sınava girebilir miyim?",
+     "kural": null
+    },
+    {
+     "soru": "Hazırlık sınıfı sınavına dışarıdan girebilirim mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Dondurulan dönemin süresi sayılacak mı?",
+     "kural": 2
+    },
+    {
+     "soru": "Hastalık sebebiyle kayıt dondurulursa süre sayılır mı?",
+     "kural": 2
+    }
+   ]
+  },
+  "kktc-kayit-esaslar_madde_b4": {
+   "hash": "c6c019b37a82",
+   "etiket": "“Kayıt Dondurma Ücretleri” bölümü",
+   "baslik": "Kayıt Dondurma Ücretleri",
+   "kurallar": [
+    {
+     "kime": "Öğrenci",
+     "kosul": "Kayıt dondurma ile ilgili yazılı ve gerekçeli başvurusu İTÜ-KKTC Yönetim Kurulu tarafından onaylanmış",
+     "sonuc": "Kayıt dondurma işlemi gerçekleşir",
+     "istisna": "",
+     "alinti": "Öğrencinin kayıt dondurma ile ilgili yazılı ve gerekçeli başvurusunun İTÜ-KKTC Yönetim Kurulu tarafından onaylanmasının ardından;"
+    },
+    {
+     "kime": "Tam burslu öğrenci",
+     "kosul": "Dönemlik kayıt dondurma başvurusunu lisans akademik takvimde ilan edilen ders ekleme/çıkarma tarihleri içerisinde veya sonrasında yapması",
+     "sonuc": "Başvurunun yapıldığı akademik yıla ait kayıt ücretinin tamamını öder",
+     "istisna": "",
+     "alinti": "(a.1) Tam burslu öğrenci, kayıt dondurma başvurusunu lisans akademik takvimde ilan edilen ders ekleme/çıkarma tarihleri içerisinde veya sonrasında yapması halinde, başvurunun yapıldığı akademik yıla ait kayıt ücretinin tamamını öder."
+    },
+    {
+     "kime": "Yeni kayıt yapan tam burslu öğrenci",
+     "kosul": "Kayıt ücreti ödememiş",
+     "sonuc": "Ödemiş olduğu kayıt ücreti aynı zamanda kayıt dondurma ücreti olarak kabul edilir",
+     "istisna": "",
+     "alinti": "Yeni kayıt yapan öğrencinin ödemiş olduğu kayıt ücreti, aynı zamanda kayıt dondurma ücreti olarak kabul edilir."
+    },
+    {
+     "kime": "Ücretli veya indirimli (%25, %50, %75 burslu) yeni kayıtlı öğrenci",
+     "kosul": "Dönemlik kayıt dondurma başvurusunu lisans akademik takvimde ilan edilen ders ekleme/çıkarma tarihleri içerisinde veya sonrasında yapması",
+     "sonuc": "Başvurunun yapıldığı akademik yıldaki dönem eğitim-öğretim ücretinin tamamını öder",
+     "istisna": "",
+     "alinti": "(a.2) Ücretli veya indirimli (%25, %50, %75 burslu)- Yeni kayıtlı öğrenci, ödemekle yükümlü olduğu ücret, kayıt dondurma başvurusunu lisans akademik takvimde ilan edilen ders ekleme/çıkarma tarihleri içerisinde veya sonrasında yapması halinde, başvurunun yapıldığı akademik yıldaki dönem eğitim-öğretim ücretinin tamamıdır."
+    },
+    {
+     "kime": "Yeni kayıt yapan ücretli veya indirimli (%25, %50, %75 burslu) öğrenci",
+     "kosul": "Kayıt ücreti ve dönemlik eğitim-öğretim ücreti ödememiş",
+     "sonuc": "Ödemiş olduğu kayıt ücreti ve dönemlik eğitim-öğretim ücreti aynı zamanda kayıt dondurma ücreti olarak kabul edilir",
+     "istisna": "",
+     "alinti": "Yeni kayıt yapan öğrencinin ödemiş olduğu kayıt ücreti ve dönemlik eğitim-öğretim ücreti aynı zamanda kayıt dondurma ücreti olarak kabul edilir."
+    },
+    {
+     "kime": "Ücretli veya indirimli (%25, %50, %75 burslu) eski kayıtlı öğrenci",
+     "kosul": "Dönemlik kayıt dondurma başvurusunu lisans akademik takvimde ilan edilen ders ekleme/çıkarma tarihleri içerisinde yapması",
+     "sonuc": "Bursluluk oranına göre ödemesi gereken güncel dönem eğitim-öğretim ücretinin %25'ini öder",
+     "istisna": "",
+     "alinti": "(b.3) Ücretli veya indirimli (%25, %50, %75 burslu)- Eski kayıtlı öğrenci, başvurusunu lisans akademik takvimde ilan edilen ders ekleme/çıkarma tarihleri içerisinde yapması halinde, bursluluk oranına göre ödemesi gereken güncel yıllık ücretin %25'ini öder."
+    },
+    {
+     "kime": "Ücretli veya indirimli (%25, %50, %75 burslu) eski kayıtlı öğrenci",
+     "kosul": "Dönemlik kayıt dondurma başvurusunu ders ekleme/çıkarma tarihlerinden sonra yapması",
+     "sonuc": "Güncel dönem eğitim-öğretim ücretinin %50'sini öder",
+     "istisna": "",
+     "alinti": "ders ekleme/çıkarma tarihlerinden sonra yapması halinde ise güncel dönem eğitim-öğretim ücretinin %50'sini öder."
+    },
+    {
+     "kime": "Tam burslu öğrenci",
+     "kosul": "Yıllık kayıt dondurma başvurusunu lisans akademik takvimde ilan edilen ders ekleme/çıkarma tarihleri içerisinde veya sonrasında yapması",
+     "sonuc": "Başvurunun yapıldığı akademik yıla ait kayıt ücretini öder",
+     "istisna": "",
+     "alinti": "(b.1) Tam burslu öğrenci, kayıt dondurma başvurusunu lisans akademik takvimde ilan edilen ders ekleme/çıkarma tarihleri içerisinde veya sonrasında yapması halinde, başvurunun yapıldığı akademik yıla ait kayıt ücretini öder."
+    },
+    {
+     "kime": "Yeni kayıt yapan ve yıllık kayıt dondurma talebinde bulunan tam burslu öğrenci",
+     "kosul": "Kayıt ücreti ödememiş",
+     "sonuc": "Ödemiş olduğu kayıt ücreti aynı zamanda kayıt dondurma ücreti olarak kabul edilir",
+     "istisna": "",
+     "alinti": "Yeni kayıt yapan ve yıllık kayıt dondurma talebinde bulunan tam burslu öğrencinin ödemiş olduğu kayıt ücreti, aynı zamanda kayıt dondurma ücreti olarak kabul edilir."
+    },
+    {
+     "kime": "Ücretli veya indirimli (%25, %50, %75 burslu) yeni kayıtlı öğrenci",
+     "kosul": "Kayıt dondurma başvurusu lisans akademik takvimde ilan edilen ders ekleme/çıkarma tarihleri içerisinde veya sonrasında yapması",
+     "sonuc": "Başvurunun yapıldığı akademik yıldaki kayıt ücretine ek olarak yıllık eğitim-öğretim ücretinin tamamını öder",
+     "istisna": "",
+     "alinti": "(b.2) Ücretli veya indirimli (%25, %50, %75 burslu)- Yeni kayıtlı öğrenci, kayıt dondurma başvurusu lisans akademik takvimde ilan edilen ders ekleme/çıkarma tarihleri içerisinde veya sonrasında yapması halinde, başvurunun yapıldığı akademik yıldaki kayıt ücretine ek olarak yıllık eğitim-öğretim ücretinin tamamını öder."
+    },
+    {
+     "kime": "Yeni kayıt yapan ücretli veya indirimli (%25, %50, %75 burslu) öğrenci",
+     "kosul": "Kayıt ücreti ve yıllık eğitim-öğretim ücreti ödememiş",
+     "sonuc": "Ödemiş olduğu kayıt ücreti ve yıllık eğitim-öğretim ücreti aynı zamanda kayıt dondurma ücreti olarak kabul edilir",
+     "istisna": "",
+     "alinti": "Yeni kayıt yapan öğrencinin ödemiş olduğu kayıt ücreti ve yıllık eğitim-öğretim ücreti aynı zamanda kayıt dondurma ücreti olarak kabul edilir."
+    },
+    {
+     "kime": "Ücretli veya indirimli (%25, %50, %75 burslu) eski kayıtlı öğrenci",
+     "kosul": "Yıllık kayıt dondurma başvurusunu lisans akademik takvimde ilan edilen ders ekleme/çıkarma tarihleri içerisinde yapması",
+     "sonuc": "Bursluluk oranına göre ödemesi gereken güncel yıllık ücretin %25'ini öder",
+     "istisna": "",
+     "alinti": "(b.3) Ücretli veya indirimli (%25, %50, %75 burslu)- Eski kayıtlı öğrenci, başvurusunu lisans akademik takvimde ilan edilen ders ekleme/çıkarma tarihleri içerisinde yapması halinde, bursluluk oranına göre ödemesi gereken güncel yıllık ücretin %25'ini öder."
+    },
+    {
+     "kime": "Ücretli veya indirimli (%25, %50, %75 burslu) eski kayıtlı öğrenci",
+     "kosul": "Yıllık kayıt dondurma başvurusunu ders ekleme/çıkarma tarihlerinden sonra yapması",
+     "sonuc": "Güncel yıllık ücretin 950'sini öder",
+     "istisna": "",
+     "alinti": "Ders ekleme/çıkarma tarihlerinden sonra yapması halinde ise güncel yıllık ücretin 950'sini öder."
+    },
+    {
+     "kime": "Eğitim-öğrenim ücretini yatırdıktan sonra kayıt dondurma talebinde bulunan öğrenim gören öğrenci",
+     "kosul": "Kayıt dondurma başvurusu gerçekleştirilmiş",
+     "sonuc": "Madde 6(a) ve (b) hükümleri uygulanır; yatırılan eğitim-öğretim ücretinden gerekli kesintiler yapıldıktan sonra kalan tutar kayıt dondurma süresi sona erdikten sonraki dönemde ödenecek eğitim-öğretim ücretinden düşülür",
+     "istisna": "",
+     "alinti": "(c) Eğitim-öğrenim ücretini yatırdıktan sonra kayıt dondurma talebinde bulunan öğrenim gören öğrencilere kayıt dondurma başvurularını gerçekleştirdikleri tarihe bağlı olarak Madde 6(a) ve (b) hükümleri uygulanır. Yatırılan eğitim-öğretim ücretinden gerekli kesintiler yapıldıktan sonra kalan tutar kayıt dondurma süresi sona erdikten sonraki dönemde ödenecek eğitim-öğretim ücretinden düşülür."
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Maddi yetersizlik nedeniyle kayıt dondurma talebi yapmak istiyorsa",
+     "sonuc": "Resmi bilgi ve belgelere dayandırılmalı; öğrenciden ek belge talep edilebilir; kayıt dondurma talebi İTÜ-KKTC Yönetim Kurulunda değerlendirilir",
+     "istisna": "",
+     "alinti": "(d) Maddi yetersizlik nedeniyle yapılan kayıt dondurma talepleri, resmi bilgi ve belgelere dayandırılmalıdır. Öğrenciden ek belge talep edilebilir. Kayıt dondurma talebi İTÜ-KKTC Yönetim Kurulunda değerlendirilir."
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Kayıt dondurma ücreti ödenmemiş",
+     "sonuc": "Aktif öğrencilik süresi başlamadan önce ödemekle yükümlüdür",
+     "istisna": "",
+     "alinti": "(e) Öğrenci, kayıt dondurma ücretini aktif öğrencilik süresi başlamadan önce ödemekle yükümlüdür."
+    },
+    {
+     "kime": "Ücretli veya indirimli (%25, %50, %75 burslu) eski kayıtlı öğrenci",
+     "kosul": "Kayıt dondurma başvurusunu lisans akademik takvimde ilan edilen ders ekleme/çıkarma tarihleri içerisinde yapması",
+     "sonuc": "Bursluluk oranına göre ödemesi gereken güncel dönem eğitim-öğretim ücretinin %25'ini öder",
+     "istisna": "",
+     "alinti": "(a.3) Ücretli veya indirimli (%25, %50, %75 burslu)- Eski kayıtlı öğrenci, başvurusunu lisans akademik takvimde ilan edilen ders ekleme/çıkarma tarihleri içerisinde yapması halinde, bursluluk oranına göre ödemesi gereken güncel dönem eğitim-öğretim ücretinin %25'ini"
+    },
+    {
+     "kime": "Eğitim-öğrenim ücretini yatırdıktan sonra kayıt dondurma talebinde bulunan öğrenim gören öğrenci",
+     "kosul": "Kayıt dondurma başvurusunu gerçekleştirdiği tarihe bağlı olarak",
+     "sonuc": "Madde 6(a) ve (b) hükümleri uygulanır",
+     "istisna": "",
+     "alinti": "(c) Eğitim-öğrenim ücretini yatırdıktan sonra kayıt dondurma talebinde bulunan öğrenim gören öğrencilere kayıt dondurma başvurularını gerçekleştirdikleri tarihe bağlı olarak Madde 6(a) ve (b) hükümleri uygulanır"
+    },
+    {
+     "kime": "Eğitim-öğrenim ücretini yatırdıktan sonra kayıt dondurma talebinde bulunan öğrenim gören öğrenci",
+     "kosul": "Yatırılan eğitim-öğretim ücretinden gerekli kesintiler yapıldıktan sonra",
+     "sonuc": "Kalan tutar kayıt dondurma süresi sona erdikten sonraki dönemde ödenecek eğitim-öğretim ücretinden düşülür",
+     "istisna": "",
+     "alinti": "Yatırılan eğitim-öğretim ücretinden gerekli kesintiler yapıldıktan sonra kalan tutar kayıt dondurma süresi sona erdikten sonraki dönemde ödenecek eğitim-öğretim ücretinden düşülür"
+    },
+    {
+     "kime": "kayıt dondurma süresi sona eren öğrenciler",
+     "kosul": "takip eden yarıyılın akademik takvimde ilan edilen tarihler içerisinde dönem eğitim-öğretim ücretini ödeyerek ve ders kaydını yapmak",
+     "sonuc": "öğrenimlerine devam ederler",
+     "istisna": "",
+     "alinti": "Kayıt dondurma süresi sona eren öğrenciler, takip eden yarıyılın akademik takvimde ilan edilen tarihler içerisinde dönem eğitim-öğretim ücretini ödeyerek ve ders kaydını yaparak öğrenimlerine devam eder."
+    },
+    {
+     "kime": "İTÜ-KKTC Yönetim Kurulu",
+     "kosul": "kayıt dondurulan dönemin/yılın akademik süreden sayılıp sayılmayacağına karar vermek",
+     "sonuc": "kararı ile belirlenir",
+     "istisna": "",
+     "alinti": "Kaydı dondurulan dönemin/yılın akademik süreden sayılıp sayılmayacağı İTÜ-KKTC Yönetim Kurulu kararı ile belirlenir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "kayıt yenileme ve/veya kayıt dondurma işlemi yaptırmaması",
+     "sonuc": "kaydı silinmez",
+     "istisna": "Hazırlık sınıfında “beklemeli” durumundaki öğrenciler",
+     "alinti": "Hazırlık sınıfında “beklemeli” durumundaki öğrenciler hariç olmak üzere, öğrenci kayıt yenileme ve/veya kayıt dondurma işlemi yaptırmaz ise kaydı silinmez."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "tekrar eğitim-öğretime başlayacağı zaman",
+     "sonuc": "geçmiş dönemlere ait eğitim-öğretim ücretleri Madde II hükümlerine göre tahsil edilir",
+     "istisna": "",
+     "alinti": "Tekrar eğitim-öğretime başlayacağı zaman geçmiş dönemlere ait eğitim-öğretim ücretleri Madde II hükümlerine göre tahsil edilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "kayıt olduğu dönemden itibaren kaydını yenileyerek öğrenimine devam etmek",
+     "sonuc": "öğrenimine devam eder",
+     "istisna": "",
+     "alinti": "Öğrenci, kayıt olduğu dönemden itibaren kaydını yenileyerek öğrenimine devam eder."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Madde 9'da tanımlı bir mazereti var ise yazılı beyan etmesi ve belgeye dayandırması",
+     "sonuc": "İTÜ-KKTC Yönetim Kurulu kararı ile geçmiş eğitim-öğretim ücreti borcu (cezasız) alınabileceği gibi mazeretin gereğine bağlı olarak Madde 11 hükümleri uygulanır",
+     "istisna": "",
+     "alinti": "Öğrencinin, Madde 9'da tanımlı bir mazereti var ise yazılı beyan etmesi ve belgeye dayandırması durumunda, İTÜ-KKTC Yönetim Kurulu kararı ile geçmiş eğitim-öğretim ücreti borcu (cezasız) alınabileceği gibi mazeretin gereğine bağlı olarak Madde 11 hükümleri uygulanır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "kayıt yaptırmadığı dönemler",
+     "sonuc": "eğitim-öğretim süresinden sayılır ve öğrencilik haklarından yararlanamaz",
+     "istisna": "",
+     "alinti": "Öğrencinin kayıt yaptırmadığı dönemler eğitim-öğretim süresinden sayılır ve öğrencilik haklarından yararlanamaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ders ekleme tarihinden sonra kayıt dondururam ne kadar para öderim?",
+     "kural": 7
+    },
+    {
+     "soru": "Bursluysam kayıt dondurma ücreti azalır mı?",
+     "kural": 6
+    },
+    {
+     "soru": "Kayıt dondurma ücretini hangi tarihe kadar ödemem lazım?",
+     "kural": 16
+    },
+    {
+     "soru": "Yıllık kayıt dondururam ne kadar ücret öderim?",
+     "kural": 13
+    },
+    {
+     "soru": "Kayıt dondurma başvuruma belge ekleyebilir miyim?",
+     "kural": 15
+    },
+    {
+     "soru": "Ücreti yatıp sonra kayıt dondurursam para iade edilir mi?",
+     "kural": 14
+    },
+    {
+     "soru": "Yeni kayıt oldum, kayıt dondurursam ne öderim?",
+     "kural": 5
+    },
+    {
+     "soru": "Dondurma süresi bitince ders kaydını nasıl yaparım?",
+     "kural": 20
+    },
+    {
+     "soru": "Dondurma süresi bitince ne zaman ders kaydı yapmalıyım?",
+     "kural": 20
+    },
+    {
+     "soru": "Dondurma süresi bitince ne ödemem lazım?",
+     "kural": 20
+    },
+    {
+     "soru": "Dondurulan dönem akademik süreden sayılabilir mi?",
+     "kural": 21
+    },
+    {
+     "soru": "Kayıt yenilemezsem kaydım silinir mi?",
+     "kural": 22
+    },
+    {
+     "soru": "Hazırlık sınıfında beklemeliysem kaydım silinir mi?",
+     "kural": 22
+    },
+    {
+     "soru": "Geri dönüp ders almaya başladığımda eski dönem ücretleri ödenir mi?",
+     "kural": 23
+    },
+    {
+     "soru": "Eski dönem ücretleri nasıl hesaplanır?",
+     "kural": 23
+    },
+    {
+     "soru": "Kayıt yenileyerek nasıl ders almaya devam ederim?",
+     "kural": 24
+    },
+    {
+     "soru": "Mazeretim varsa eski ücret borcum silinir mi?",
+     "kural": 25
+    }
+   ]
+  },
+  "kktc-kayit-esaslar_madde_b5": {
+   "hash": "18e31755964f",
+   "etiket": "“Mazeretler” bölümü",
+   "baslik": "Mazeretler",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "sağlık kurumlarından alınmış heyet raporuyla belgelenmiş sağlık ile ilgili mazereti olması",
+     "sonuc": "kayıt dondurulabilir",
+     "istisna": "",
+     "alinti": "(a) Öğrencinin, sağlık kurumlarından alınmış heyet raporuyla belgelenmiş olan sağlık ile ilgili mazeretinin olması"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "mahallenin mülki amirliğince belgelenmiş doğal afetler nedeniyle öğrenimine ara vermek zorunda kalması",
+     "sonuc": "kayıt dondurulabilir",
+     "istisna": "",
+     "alinti": "(b) Mahallin mülki amirliğince belgelenmiş olması şartıyla, öğrencinin doğal afetler nedeniyle öğrenimine ara vermek zorunda kalması"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bakmakla yükümlü olduğu birinci derece yakınlarının ağır hastalığı nedeniyle öğrenimine ara vermek zorunda olduğunu belgelendirmesi",
+     "sonuc": "kayıt dondurulabilir",
+     "istisna": "",
+     "alinti": "(c) Öğrencinin, bakmakla yükümlü olduğu birinci derece yakınlarının ağır hastalığı nedeniyle öğrenimine ara vermek zorunda olduğunu belgelendirmesi"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "tecil hakkını kaybetmesi veya tecilinin kaldırılması sureti ile askere alınması",
+     "sonuc": "kayıt dondurulabilir",
+     "istisna": "",
+     "alinti": "(d) Öğrencinin, tecil hakkını kaybetmesi veya tecilinin kaldırılması sureti ile askere alınması"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "İşbu Esasların 6.(d) bendindeki gerekçeli belgeleri sunmak kaydıyla ekonomik nedenlerle öğrenimine devam edememesi",
+     "sonuc": "kayıt dondurulabilir",
+     "istisna": "",
+     "alinti": "(e) İşbu Esasların 6.(d) bendindeki gerekçeli belgeleri sunmak kaydıyla, öğrencinin ekonomik nedenlerle öğrenimine devam edememesi"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yukarıda sayılan haller dışındaki bir sebep ile kaydını dondurmak istemesi ve talebini belgelenmesi",
+     "sonuc": "durumu İTÜ-KKTC Yönetim Kurulunun kararı ile sonuca bağlanır",
+     "istisna": "",
+     "alinti": "(0 Yukarıda sayılan haller dışındaki bir sebep ile kaydını dondurmak isteyen öğrencinin durumu (talebini belgelenmesi kaydıyla) İTÜ-KKTC Yönetim Kurulunun kararı ile sonuca bağlanır."
+    },
+    {
+     "kime": "tutuklu durumda bulunan, hakkında gıyabi tutuklama kararı olan ya da aranmakta olduğu resmi makamlarca bildirilen öğrenci",
+     "kosul": "",
+     "sonuc": "kayıt dondurma hakkı bulunmamaktadır",
+     "istisna": "",
+     "alinti": "(10) Tutuklu durumda bulunan, hakkında gıyabi tutuklama kararı olan ya da aranmakta olduğu resmi makamlarca bildirilen öğrencilerin kayıt dondurma hakkı bulunmamaktadır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "tutukluluk halleri son bulunca eğitim-öğretime devam edemediği süreler",
+     "sonuc": "izinli sayılıp sayılmayacağı İTÜ-KKTC Yönetim Kurulunca karara bağlanır",
+     "istisna": "",
+     "alinti": "Ancak, tutukluluk halleri son bulunca öğrencinin eğitim-öğretime devam edemediği süreler için izinli sayılıp sayılmayacağı İTÜ-KKTC Yönetim Kurulunca karara bağlanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Hastane raporuyla kayıtımı durdurabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Doğal afet olduysa okulumdan ara verebilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Ailemden biri ağır hastaysa kayıtımı durdurabilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Askere gideceksem kayıtımı durdurabilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Para sorunum varsa okulumdan ara verebilir miyim?",
+     "kural": 5
+    },
+    {
+     "soru": "Başka bir nedenle kayıtımı durdurabilir miyim?",
+     "kural": 6
+    },
+    {
+     "soru": "Tutukluyken kayıtımı durdurabilir miyim?",
+     "kural": 7
+    },
+    {
+     "soru": "Tutukluluk bittiği zaman eksik kaldığım dersler için izinli sayılır mıyım?",
+     "kural": 8
+    }
+   ]
+  },
+  "kktc-kayit-esaslar_madde_b6": {
+   "hash": "cbe76b0b93fd",
+   "etiket": "“Cezalı Kayıt” bölümü",
+   "baslik": "Cezalı Kayıt",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "Eğitim-öğretim ücretini ve varsa diğer mali yükümlülüklerini akademik takvimde ilan edilen tarihlerde ödemeyen",
+     "sonuc": "cezalı kayıt ücreti ödemek zorundadır",
+     "istisna": "",
+     "alinti": "Eğitim-öğretim ücretini ve varsa diğer mali yükümlülüklerini akademik takvimde ilan edilen tarihlerde ödemeyen öğrenci, cezalı kayıt ücreti ödemek zorundadır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Eğitim-öğretim ücretinin akademik takvimde ilan edilen kayıt tarihlerinde yapılmaması, ancak lisans akademik takvimde belirtilen ders ekleme/çıkarma tarihinin son gününe kadar yatırılması",
+     "sonuc": "dönem eğitim-öğretim ücretinin 902'si oranında ceza uygulanır",
+     "istisna": "",
+     "alinti": "(a) Eğitim-öğretim ücretinin akademik takvimde ilan edilen kayıt tarihlerinde yapılmaması, ancak lisans akademik takvimde belirtilen ders ekleme/çıkarma tarihinin son gününe kadar yatırılması halinde dönem eğitim-öğretim ücretinin 902'si oranında ceza uygulanır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Eğitim-öğretim ücreti, lisans akademik takvimde ilan edilen ders ekleme/çıkarma tarihinin son gününe kadar yatırılmaz ise",
+     "sonuc": "dönem kaydı yapılmaz",
+     "istisna": "",
+     "alinti": "(b) Eğitim-öğretim ücreti, lisans akademik takvimde ilan edilen ders ekleme/çıkarma tarihinin son gününe kadar yatırılmaz ise dönem kaydı yapılmaz."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Akademik yıl için ilan edilen kayıt tarihlerinde, ders ekleme/çıkarma ve cezalı kayıt yenilenmesi tarihlerinde; uzun deniz stajında yaşanan iletişim sorunları, mücbir sebepler veya olağan dışı şartlar sebebiyle kayıt yenileyememiş",
+     "sonuc": "durumu İTÜ-KKTC Yönetim Kurulunca değerlendirilir",
+     "istisna": "",
+     "alinti": "(12) Akademik yıl için ilan edilen kayıt tarihlerinde, ders ekleme/çiıkarma ve cezalı kayıt yenilenmesi tarihlerinde; uzun deniz stajında yaşanan iletişim sorunları, mücbir sebepler veya olağan dışı şartlar sebebiyle kayıt yenileyememiş öğrencilerin durumu İTÜ-KKTC Yönetim Kurulunca değerlendirilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ücreti zamanında ödemeyen öğrenci ne yapmalı?",
+     "kural": 1
+    },
+    {
+     "soru": "Kayıt tarihini kaçırıp sonra ödeme yapan öğrenci ceza öder mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Ders ekleme son tarihine kadar para yatırmayan öğrencinin kaydı olur mu?",
+     "kural": 3
+    },
+    {
+     "soru": "Stajda sorun yaşayıp kayıt yenileyemeyen öğrenci ne olur?",
+     "kural": 4
+    }
+   ]
+  },
+  "kktc-kayit-esaslar_madde_b7": {
+   "hash": "9504a41325bb",
+   "etiket": "“Kayıt Silme” bölümü",
+   "baslik": "Kayıt Silme",
+   "kurallar": [
+    {
+     "kime": "ücretli ve indirimli (%25, %50, %75) öğrenci",
+     "kosul": "herhangi bir sebeple kayıt sildirmek istiyorsa ve ders ekleme/çıkarma tarihinin son gününe kadar başvuru yapıyorsa",
+     "sonuc": "kayıt sildirme bedeli olarak dönemlik eğitim-öğretim ücretinin %50'ini öder",
+     "istisna": "",
+     "alinti": "Öğrenim görmekte olan ücretli ve indirimli (%25, %50, %75) öğrenci herhangi bir sebeple kayıt sildirmek isterse, ders ekleme/çıkarma tarihinin son gününe kadar kayıt sildirme talep başvurusu yapar. Bu durumda öğrenci, kayıt sildirme bedeli olarak dönemlik eğitim-öğretim ücretinin %50'ini öder."
+    },
+    {
+     "kime": "ücretli ve indirimli (%25, %50, %75) öğrenci",
+     "kosul": "ders ekleme/çıkarma tarihinden sonra kayıt sildirmek isterse",
+     "sonuc": "dönemlik eğitim-öğretim ücretinin tamamını öder",
+     "istisna": "",
+     "alinti": "Ders ekleme/çıkarma tarihinden sonra kayıt sildirmek isterse dönemlik eğitim-öğretim ücretinin tamamını öder."
+    },
+    {
+     "kime": "tam burslu öğrenci",
+     "kosul": "kayıt sildirmek için başvurduğu yıldaki YKS kılavuzunda yer alan Üniversiteye kayıt ücreti kadarı",
+     "sonuc": "kayıt sildirme ücreti olarak bu miktarı öder",
+     "istisna": "",
+     "alinti": "Öğrenim görmekte olan tam burslu öğrenci için kayıt sildirme ücreti, kayıt sildirmek için başvurduğu yıldaki YKS kılavuzunda yer alan Üniversiteye kayıt ücreti kadardır."
+    },
+    {
+     "kime": "yeni kayıt ücretli ve indirimli (%25, %50, %75) öğrenci",
+     "kosul": "kayıt sildirmek istediği takdirde",
+     "sonuc": "ödemiş olduğu kayıt ücreti ve dönem ücreti kayıt sildirme ücreti olarak kabul edilir",
+     "istisna": "",
+     "alinti": "Yeni kayıt, ücretli ve indirimli (%25, %50, %75) öğrenci kayıt sildirmek istediği takdirde ödemiş olduğu kayıt ücreti ve dönem ücreti kayıt sildirme ücreti olarak kabul edilir."
+    },
+    {
+     "kime": "yeni kayıt tam burslu öğrenci",
+     "kosul": "kayıt sildirmek istediği takdirde",
+     "sonuc": "ödemiş olduğu kayıt ücreti kayıt sildirme ücreti olarak kabul edilir ve herhangi bir ücret iadesi yapılmaz",
+     "istisna": "",
+     "alinti": "Yeni kayıt tam burslu öğrenci kayıt sildirmek istediği takdirde, ödemiş olduğu kayıt ücreti kayıt sildirme ücreti olarak kabul edilir ve herhangi bir ücret iadesi yapılmaz."
+    },
+    {
+     "kime": "tüm ilgili taraflar",
+     "kosul": "bu esaslar yürürlüğe girdiği tarih itibariyle",
+     "sonuc": "uygulanır",
+     "istisna": "",
+     "alinti": "Bu esaslar yürürlüğe girdiği tarih itibariyle uygulanır."
+    },
+    {
+     "kime": "Öğrenim görmekte olan ücretli ve indirimli (%25, %50, %75) öğrenci",
+     "kosul": "herhangi bir sebeple kayıt sildirmek istiyorsa",
+     "sonuc": "ders ekleme/çıkarma tarihinin son gününe kadar kayıt sildirme talep başvurusu yapar",
+     "istisna": "",
+     "alinti": "(a) Öğrenim görmekte olan ücretli ve indirimli (%25, %50, %75) öğrenci herhangi bir sebeple kayıt sildirmek isterse, ders ekleme/çıkarma tarihinin son gününe kadar kayıt sildirme talep başvurusu yapar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ders ekleme çıkarma tarihinin son gününe kadar kayıtımı silirse ne kadar para öderim?",
+     "kural": 1
+    },
+    {
+     "soru": "Ders ekleme çıkarma tarihinden sonra kayıtımı silmek istersem ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Tam bursluysam kayıt silme ücreti ne kadar olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Yeni kayıt yaptım ve ücretliyim, kaydımı silmek isterim ne olur?",
+     "kural": 4
+    },
+    {
+     "soru": "Yeni kayıt yaptım ve tam bursluyum, kaydımı silmek isterim para iadesi olur mu?",
+     "kural": 5
+    }
+   ]
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "genel": false,
+  "grup": "İTÜ-KKTC Eğitim Araştırma Yerleşkesi",
+  "anahtar": [
+   "kktc",
+   "yerleşke",
+   "kayıt dondurma",
+   "cezalı kayıt",
+   "kayıt silme",
+   "yönetim kurulu",
+   "akademik takvim",
+   "öğrencilik hakları"
+  ]
+ }
+}

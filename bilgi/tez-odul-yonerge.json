@@ -1,0 +1,607 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ LİSANSÜSTÜ EN BAŞARILI TEZ VE DOKTORA ÖZEL ÖDÜLLERİ YÖNERGESİ",
+ "maddeler": {
+  "tez-odul-yonerge_madde_1": {
+   "hash": "c9fa05f21b32",
+   "etiket": "Madde 1",
+   "baslik": "İTÜ LİSANSÜSTÜ EN BAŞARILI TEZ ve DOKTORA ÖZEL ÖDÜLLERİ YÖNERGESİ Amaç",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Lisansüstü Eğitim ve Araştırma Enstitüleri bünyesinde hazırlanacak lisansüstü tezler",
+     "kosul": "",
+     "sonuc": "Ulusal ve uluslararası bilimsel, teknolojik, sanatsal, sosyal ve kültürel katkıları üst seviyelerde tutulur; rekabet arttırıcı ve kaliteye teşvik edici bir yol izlenir",
+     "istisna": "",
+     "alinti": "İstanbul Teknik Üniversitesi (İTÜ) Lisansüstü Eğitim ve Araştırma Enstitüleri bünyesinde hazırlanacak olan lisansüstü tezlerin, ulusal ve uluslararası bilimsel, teknolojik, sanatsal, sosyal ve kültürel katkılarını üst seviyelerde tutmak için rekabeti arttırıcı ve kaliteye teşvik edici bir yol izlenmesi hedeflenmektedir."
+    },
+    {
+     "kime": "En iyi lisansüstü tezler",
+     "kosul": "Bu yönergenin amacına hizmet edeceği düşünülen",
+     "sonuc": "Ödüller verilir; başvuru ve değerlendirme süreçleri şeffaf ve adil bir biçimde yönetilir",
+     "istisna": "",
+     "alinti": "Bu yönerge, amaca hizmet edeceği düşünülen en iyi lisansüstü tezlere verilecek ödüllerin başvuru ve değerlendirme süreçlerini şeffaf ve adil bir biçimde yönetmek için hazırlanmıştır."
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi (İTÜ) Lisansüstü Eğitim ve Araştırma Enstitüleri bünyesinde hazırlanacak olan lisansüstü tezler",
+     "kosul": "",
+     "sonuc": "Ulusal ve uluslararası bilimsel, teknolojik, sanatsal, sosyal ve kültürel katkılarını üst seviyelerde tutmak için rekabeti arttırıcı ve kaliteye teşvik edici bir yol izlenmesi hedeflenmektedir",
+     "istisna": "",
+     "alinti": "İstanbul Teknik Üniversitesi (İTÜ) Lisansüstü Eğitim ve Araştırma Enstitüleri bünyesinde hazırlanacak olan lisansüstü tezlerin, ulusal ve uluslararası bilimsel, teknolojik, sanatsal, sosyal ve kültürel katkılarını üst seviyelerde tutmak için rekabeti arttırıcı ve kaliteye teşvik edici bir yol izlenmesi hedeflenmektedir."
+    },
+    {
+     "kime": "En iyi lisansüstü tezler",
+     "kosul": "Bu yönerge, amaca hizmet edeceği düşünülen",
+     "sonuc": "Verilecek ödüllerin başvuru ve değerlendirme süreçleri şeffaf ve adil bir biçimde yönetilmektedir",
+     "istisna": "",
+     "alinti": "Bu yönerge, amaca hizmet edeceği düşünülen en iyi lisansüstü tezlere verilecek ödüllerin başvuru ve değerlendirme süreçlerini şeffaf ve adil bir biçimde yönetmek için hazırlanmıştır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Tez ödülü kimler alabilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Ödül başvurusu nasıl yapılır?",
+     "kural": 2
+    },
+    {
+     "soru": "Tez değerlendirmesi nasıl olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Ödül süreci adil mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Hangi tezler ödül alabilir?",
+     "kural": 2
+    }
+   ]
+  },
+  "tez-odul-yonerge_madde_2": {
+   "hash": "0a27a5a351c2",
+   "etiket": "Madde 2",
+   "baslik": "Kapsam",
+   "kurallar": [
+    {
+     "kime": "İTÜ Lisansüstü Eğitim ve Araştırma Enstitüleri",
+     "kosul": "ilişki döneminde hazırlanan doktora ve sanatta yeterlik tezleri",
+     "sonuc": "ödül başvuru, başvuru değerlendirme ve başarılı olanların ödüllendirilmesi süreçlerine ilişkin yöntem ve esasları kapsanır",
+     "istisna": "",
+     "alinti": "Bu yönerge, İTÜ Lisansüstü Eğitim ve Araştırma Enstitüleri bünyesinde ilgili dönem içerisinde hazırlanan doktora ve sanatta yeterlik tezlerinin ödül başvuru, başvuru değerlendirme ve başarılı olanların ödüllendirilmesi süreçlerine ilişkin yöntem ve esasları kapsar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Doktora tezim için ödül alabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Sanatta yeterlik tezim ödül için başvurabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Ödül başvurusu nasıl yapılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Kazananlar nasıl ödüllendirilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Başvurular nasıl değerlendirilir?",
+     "kural": 1
+    }
+   ]
+  },
+  "tez-odul-yonerge_madde_3": {
+   "hash": "de9976f1774b",
+   "etiket": "Madde 3",
+   "baslik": "Tanımlar ve Kısaltmalar",
+   "kurallar": [
+    {
+     "kime": "bu yönergeyi okuyan herkes",
+     "kosul": "",
+     "sonuc": "Üniversite kelimesi İstanbul Teknik Üniversitesi anlamına gelir",
+     "istisna": "",
+     "alinti": "a) Üniversite; İstanbul Teknik Üniversitesini,"
+    },
+    {
+     "kime": "bu yönergeyi okuyan herkes",
+     "kosul": "",
+     "sonuc": "Enstitü kelimesi İstanbul Teknik Üniversitesi bünyesindeki Lisansüstü Eğitim veya Araştırma Enstitüsü anlamına gelir",
+     "istisna": "",
+     "alinti": "b) Enstitü; İstanbul Teknik Üniversitesi bünyesindeki Lisansüstü Eğitim veya Araştırma Enstitüsünü,"
+    },
+    {
+     "kime": "bu yönergeyi okuyan herkes",
+     "kosul": "",
+     "sonuc": "Tez kelimesi Doktora veya Sanatta Yeterlik Tezi Çalışması anlamına gelir",
+     "istisna": "",
+     "alinti": "c) Tez; Doktora veya Sanatta Yeterlik Tezi Çalışmasını, ifade eder."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönergede üniversite demişler neyi kastediyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Enstitü sözcüğü hangi okulu gösteriyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Tez kelimesi burada ne anlama geliyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Bu kurallar hangi üniversite için geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "Doktora tezi çalışması bu yönergede neyle ifade ediliyor?",
+     "kural": 3
+    }
+   ]
+  },
+  "tez-odul-yonerge_madde_4": {
+   "hash": "fe346d003649",
+   "etiket": "Madde 4",
+   "baslik": "Temel İlkeler",
+   "kurallar": [
+    {
+     "kime": "lisansüstü öğrenciler",
+     "kosul": "",
+     "sonuc": "kalite bilinci kazandırılmalı, bilimsel araştırma sürecinde sürekli geliştirme ve iyileştirme sağlanmalı, verimlilik artırılmalı, rekabet ortamı oluşturulmalı, araştırmaların kalitesi ulusal ve uluslararası saygın üniversitelerin seviyesinde tutulmalı ve benzeri akademik hedefler gerçekleştirilmelidir",
+     "istisna": "",
+     "alinti": "Ödül, lisansüstü öğrencilerine kalite bilinci kazandırma, bilimsel araştırma sürecinde sürekli geliştirme ve iyileştirme, verimliliği artırma, rekabet ortamı oluşturma, araştırmaların kalitesini ulusal ve uluslararası saygın üniversitelerin seviyesinde tutma ve benzeri akademik hedeflerinin gerçekleştirilmesine yöneliktir."
+    },
+    {
+     "kime": "hazırlanan tezler",
+     "kosul": "",
+     "sonuc": "en başarılı tez ödülüne ve doktora özel ödülüne aday gösterilebilir",
+     "istisna": "",
+     "alinti": "Bu çerçevede hazırlanan tezler, en başarılı tez ödülüne ve doktora özel ödülüne aday gösterilebilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ödül vermek için hangi amaçlar hedefleniyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Hangi tezler ödül adayı olabilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Doktora ödülü kimler için?",
+     "kural": 2
+    },
+    {
+     "soru": "Tez ödülü almak için ne şartı aranıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Ödüllerle ne tür hedeflere ulaşmak istiyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "tez-odul-yonerge_madde_5": {
+   "hash": "72ba2fd4c4f8",
+   "etiket": "Madde 5",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "tez yazarı",
+     "kosul": "",
+     "sonuc": "En Başarılı Tez Ödülü veya Doktora Özel Ödülü kapsamında plaket ve/veya berattan oluşan ödül verilir",
+     "istisna": "",
+     "alinti": "Ödüller “En Başarılı Tez Ödülü” ve “Doktora Özel Ödülü” olmak üzere iki kategoride verilir."
+    },
+    {
+     "kime": "tez danışmanı/eş danışmanı",
+     "kosul": "",
+     "sonuc": "plaket ve/veya berattan oluşan ödül verilir",
+     "istisna": "",
+     "alinti": "Tezin yazarına ve tez danışmanı/eş danışmanına verilecek plaket ve/veya berattan oluşan ödüllerin niteliği her yıl başvuru sürecinden önce duyurulur."
+    },
+    {
+     "kime": "başvuru sürecinden önce",
+     "kosul": "",
+     "sonuc": "ödüllerin niteliği duyurulur",
+     "istisna": "",
+     "alinti": "Tezin yazarına ve tez danışmanı/eş danışmanına verilecek plaket ve/veya berattan oluşan ödüllerin niteliği her yıl başvuru sürecinden önce duyurulur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Tez ödülü kimler alıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Danışmana da ödül veriliyor mu?",
+     "kural": 2
+    },
+    {
+     "soru": "Ödül ne oluyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Ödül türleri ne zaman açıklanıyor?",
+     "kural": 3
+    },
+    {
+     "soru": "İki tür ödül var mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Eş danışman ödül alabilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Ödül ne zaman belli oluyor?",
+     "kural": 3
+    }
+   ]
+  },
+  "tez-odul-yonerge_madde_6": {
+   "hash": "66330fe350dd",
+   "etiket": "Madde 6",
+   "baslik": "Başvuru süreci",
+   "kurallar": [
+    {
+     "kime": "tezin yazarı ve danışmanı",
+     "kosul": "ödül başvurusu yapmak istemesi",
+     "sonuc": "her yıl Ocak ayı sonuna kadar ilgili enstitüye bizzat başvuru yapılır",
+     "istisna": "",
+     "alinti": "Ödül başvuruları her yıl Ocak ayı sonuna kadar alınır."
+    },
+    {
+     "kime": "tezin yazarı ve danışmanı",
+     "kosul": "başvuru yapmak istemesi",
+     "sonuc": "Madde 4’te belirtilen temel ilkeler doğrultusunda, beraber hazırlayacakları bir dosya ile ilgili enstitüye bizzat başvuru yapılır",
+     "istisna": "",
+     "alinti": "Başvuru için, a) Madde 4’te belirtilen temel ilkeler doğrultusunda, tezin yazarı ve danışmanının beraber hazırlayacakları bir dosya ile ilgili enstitüye bizzat başvuru yapılır."
+    },
+    {
+     "kime": "tezin yazarı ve danışmanı",
+     "kosul": "EK 1’de belirtilen dosya içeriğiyle başvuru yapmak istemesi",
+     "sonuc": "EK 1’de belirtilen dosya ile ilgili enstitüye bizzat başvuru yapılır",
+     "istisna": "",
+     "alinti": "Dosya içeriği EK 1’ de belirtilmiştir."
+    },
+    {
+     "kime": "tezin yazarı ve danışmanı",
+     "kosul": "aday gösterilen tezin bir önceki takvim yılı (1 Ocak - 31 Aralık tarihleri arasında) içerisinde tamamlanmış ve ilgili enstitüden ünvan alınmış olması",
+     "sonuc": "başvuru yapılabilir",
+     "istisna": "",
+     "alinti": "b) Aday gösterilen tezin bir önceki takvim yılı (1 Ocak - 31 Aralık tarihleri arasında) içerisinde tamamlanmış ve ilgili enstitüden ünvan alınmış olması gerekir."
+    },
+    {
+     "kime": "her tez",
+     "kosul": "yalnızca bir başvuru hakkı mevcut olması",
+     "sonuc": "bu başvuru hakkı yukarıda b maddesinde belirtilen zamanda kullanılmadığı takdirde geçerliliğini yitirmiş olur",
+     "istisna": "",
+     "alinti": "c) Her tezin yalnızca bir başvuru hakkı mevcuttur ve bu başvuru hakkı yukarıda b maddesinde belirtilen zamanda kullanılmadığı takdirde geçerliliğini yitirmiş olur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ödül başvurusu hangi ayın sonuna kadar yapılabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Başvuru dosyasını kimler hazırlar?",
+     "kural": 2
+    },
+    {
+     "soru": "Başvuru dosyasının içeriği nerede yazıyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Tez hangi yıl içinde bitmiş olmalı ki ödül için başvurulabilsin?",
+     "kural": 4
+    },
+    {
+     "soru": "Bir tezin kaç kez ödül için başvurulabilir?",
+     "kural": 5
+    },
+    {
+     "soru": "Başvuru süresi geçtiyse başvuru hakkı geçerli mi?",
+     "kural": 5
+    }
+   ]
+  },
+  "tez-odul-yonerge_madde_7": {
+   "hash": "8e0c15514eb5",
+   "etiket": "Madde 7",
+   "baslik": "Başvuruların Değerlendirilmesi",
+   "kurallar": [
+    {
+     "kime": "ilişki Enstitü Yönetim Kurulu",
+     "kosul": "yapılan başvurular",
+     "sonuc": "belirlenen en az üç kişilik jürilere gönderilir",
+     "istisna": "",
+     "alinti": "Yapılan başvurular, ilgili Enstitü Yönetim Kurulu tarafından belirlenen en az üç kişilik jürilere gönderilir."
+    },
+    {
+     "kime": "ilişki Enstitü Yönetim Kurulu",
+     "kosul": "disiplinlere göre oluşturulacak Alt Komisyonlar",
+     "sonuc": "jüri raporlarını değerlendirir",
+     "istisna": "",
+     "alinti": "Jüri raporları, ilgili Enstitü Yönetim Kurulu tarafından disiplinlere göre oluşturulacak Alt Komisyonlar tarafından değerlendirilir."
+    },
+    {
+     "kime": "temel alanlar",
+     "kosul": "birden fazla alt komisyon kurulması gerektiğinde",
+     "sonuc": "birden fazla alt komisyon kurulabilir",
+     "istisna": "",
+     "alinti": "Temel alanlara bağlı olarak birden fazla alt komisyon kurulabilir."
+    },
+    {
+     "kime": "Alt komisyon",
+     "kosul": "değerlendirilen jüri raporları",
+     "sonuc": "en başarılı tez için puana göre bir sıralama yaparak, bu sıralamayı ilgili Enstitü Yönetim Kurulu’na sunar",
+     "istisna": "",
+     "alinti": "Alt komisyon tarafından değerlendirilen jüri raporları, en başarılı tez için puana göre bir sıralama yaparak, bu sıralamayı ilgili Enstitü Yönetim Kurulu’na sunar."
+    },
+    {
+     "kime": "Enstitü Yönetim Kurulu",
+     "kosul": "o yıl için verilecek en başarılı tez ödülleri ve doktora özel ödüllerine layık görülenleri belirler",
+     "sonuc": "onay için üniversite yönetim kuruluna sunar",
+     "istisna": "",
+     "alinti": "Enstitü Yönetim Kurulu, o yıl için verilecek en başarılı tez ödülleri ve doktora özel ödüllerine layık görülenleri belirler ve onay için üniversite yönetim kuruluna sunar."
+    },
+    {
+     "kime": "bir aday",
+     "kosul": "birden fazla ödül türünde ödül almak istediğinde",
+     "sonuc": "sadece bir ödül türünde ödül alabilir",
+     "istisna": "",
+     "alinti": "Bir aday sadece bir ödül türünde ödül alabilir."
+    },
+    {
+     "kime": "En başarılı tez ödülleri ve doktora özel ödülleri",
+     "kosul": "Üniversite Yönetim Kurulu kararı sonrasında",
+     "sonuc": "kesinleşir",
+     "istisna": "",
+     "alinti": "En başarılı tez ödülleri ve doktora özel ödülleri Üniversite Yönetim Kurulu kararı sonrasında kesinleşir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Başvurular kimlere gidiyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Jüri raporları kimler tarafından inceleniyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Birden fazla alt komisyon kurulabilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Alt komisyon ne yapıyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Kimler ödül alıyor?",
+     "kural": 5
+    },
+    {
+     "soru": "Birden fazla ödül alabilir miyim?",
+     "kural": 6
+    },
+    {
+     "soru": "Ödüller ne zaman kesinleşiyor?",
+     "kural": 7
+    }
+   ]
+  },
+  "tez-odul-yonerge_madde_8_dup2": {
+   "hash": "8d63437f8c32",
+   "etiket": "Madde 8",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Mimarlık ve Sosyal Bilimler alanındaki doktora tezi olan adaylar",
+     "kosul": "doktora tezinden, yayımlandığı tarihte Scopus, SCI, SSCI, SCIE indekslerinde taranan Q1 sınıfı, AHCI indeksli dergilerde en az üç adet makale yayımlamış olmaları",
+     "sonuc": "değerlendirme jürisi tarafından Doktora Özel Ödülü aday gösterilir",
+     "istisna": "",
+     "alinti": "Mimarlık ve Sosyal Bilimler alanlarında; doktora tezinden, yayımlandığı tarihte Scopus, SCI, SSCI, SCIE indekslerinde taranan Q1 sınıfı, AHCI indeksli dergilerde yayımlanan en az üç adet makale üreten adaylar değerlendirme jürisi tarafından “Doktora Özel Ödülü”ne aday gösterilir."
+    },
+    {
+     "kime": "doktora tezi yapan adaylar",
+     "kosul": "Mimarlık ve Sosyal Bilimler alanlarında; doktora tezinden, yayımlandığı tarihte Scopus, SCI, SSCI, SCIE indekslerinde taranan Q1 sınıfı, AHCI indeksli dergilerde yayımlanan en az üç adet makale üretmek",
+     "sonuc": "değerlendirme jürisi tarafından “Doktora Özel Ödülü”ne aday gösterilmek",
+     "istisna": "",
+     "alinti": "Mimarlık ve Sosyal Bilimler alanlarında; doktora tezinden, yayımlandığı tarihte Scopus, SCI, SSCI, SCIE indekslerinde taranan Q1 sınıfı, AHCI indeksli dergilerde yayımlanan en az üç adet makale üreten adaylar değerlendirme jürisi tarafından “Doktora Özel Ödülü”ne aday gösterilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Mühendislik alanında doktora ödülü almak için kaç Q1 makale lazım?",
+     "kural": null
+    },
+    {
+     "soru": "Sosyal bilimlerde doktora ödülü için hangi dergilerde makale yayımlamalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Doktora ödülü aday gösterilmek için makaleler ne zaman yayımlanmış olmalı?",
+     "kural": null
+    },
+    {
+     "soru": "Mimarlık alanında doktora ödülü için kaç makale yayımlamalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Doktora ödülü aday gösterilmesi kim tarafından yapılıyor?",
+     "kural": null
+    }
+   ]
+  },
+  "tez-odul-yonerge_madde_9": {
+   "hash": "da2e88d6f33e",
+   "etiket": "Madde 9",
+   "baslik": "Görev ve Sorumluluklar",
+   "kurallar": [
+    {
+     "kime": "enstitü",
+     "kosul": "başvuru dönemi",
+     "sonuc": "ilişkin birimlere ve öğrencilere duyurulur",
+     "istisna": "",
+     "alinti": "Başvuru döneminin ilgili birimlere ve öğrencilere duyurulması"
+    },
+    {
+     "kime": "enstitü",
+     "kosul": "başvuru belgeleri sunulur",
+     "sonuc": "başvuru belgeleri kabul edilir",
+     "istisna": "",
+     "alinti": "Başvuru belgelerinin kabulü"
+    },
+    {
+     "kime": "enstitü",
+     "kosul": "ödül değerlendirme süreci",
+     "sonuc": "alt komisyonlar kurulur",
+     "istisna": "",
+     "alinti": "Alt komisyonların kurulması"
+    },
+    {
+     "kime": "enstitü",
+     "kosul": "alt komisyonlardan gerekçeli rapor gelmişse",
+     "sonuc": "rapor incelenir, ödül kazananların listesi oluşturulur ve enstitü yönetim kuruluna sunulur",
+     "istisna": "",
+     "alinti": "Alt komisyonlardan gelecek gerekçeli raporun incelenip ödül kazananların listesinin oluşturulması ve enstitü yönetim kuruluna sunulması"
+    },
+    {
+     "kime": "enstitü",
+     "kosul": "enstitü yönetim kurulu tarafından karar alınmışsa",
+     "sonuc": "karar onay için üniversite yönetim kuruluna sunulur",
+     "istisna": "",
+     "alinti": "Alınan kararların onay için üniversite yönetim kuruluna sunulması"
+    },
+    {
+     "kime": "enstitü",
+     "kosul": "ödül sürecinde",
+     "sonuc": "diğer sekretarya hizmetleri yerine getirilir",
+     "istisna": "",
+     "alinti": "Diğer sekretarya hizmetleri"
+    },
+    {
+     "kime": "enstitü",
+     "kosul": "değerlendirme süreci",
+     "sonuc": "değerlendirme sürecinin şeffaflığı, adil ve güvenilirliği sağlanır",
+     "istisna": "",
+     "alinti": "Değerlendirme sürecinin şeffaflığı, adil ve güvenilirliğinin sağlanması."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Başvuru dönemi ne zaman başlıyor ve biter?",
+     "kural": 1
+    },
+    {
+     "soru": "Ödül için hangi belgeleri vermek gerekiyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Alt komisyon kimler tarafından kurulur?",
+     "kural": 3
+    },
+    {
+     "soru": "Ödül kazananlar nasıl belirlenir?",
+     "kural": 4
+    },
+    {
+     "soru": "Karar onaylandıktan sonra ne olur?",
+     "kural": 5
+    },
+    {
+     "soru": "Sekreterlik hangi işleri yapıyor?",
+     "kural": 6
+    },
+    {
+     "soru": "Ödül seçiminde adalet nasıl sağlanıyor?",
+     "kural": 7
+    }
+   ]
+  },
+  "tez-odul-yonerge_madde_10": {
+   "hash": "fa372208ddcd",
+   "etiket": "Madde 10",
+   "baslik": "Sonuçların Açıklanması",
+   "kurallar": [
+    {
+     "kime": "ödül alan tezler",
+     "kosul": "",
+     "sonuc": "her yıl İTÜ Günü törenleri başlangıcında üniversite internet sayfasından duyurulur",
+     "istisna": "",
+     "alinti": "Ödül alan tezler, her yıl İTÜ Günü törenleri başlangıcında üniversite internet sayfasından duyurulur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Kazanan tezler nerede duyurulur?",
+     "kural": 1
+    },
+    {
+     "soru": "Ödüllü tezlerin sonucu ne zaman açıklanır?",
+     "kural": 1
+    },
+    {
+     "soru": "Kazanan tezler internet sitesinden mi duyurulur?",
+     "kural": 1
+    },
+    {
+     "soru": "Tez ödülü kimler için duyurulur?",
+     "kural": 1
+    },
+    {
+     "soru": "Ödüllü tezlerin açıklaması hangi törenle başlar?",
+     "kural": 1
+    }
+   ]
+  },
+  "tez-odul-yonerge_madde_11": {
+   "hash": "b2bdd4f21b31",
+   "etiket": "Madde 11",
+   "baslik": "Ödül Töreni",
+   "kurallar": [
+    {
+     "kime": "ödül kazananlar",
+     "kosul": "",
+     "sonuc": "ödülleri, Üniversitenin Lisansüstü Mezuniyet Töreninde verilir",
+     "istisna": "",
+     "alinti": "Ödül kazananlara ödülleri, Üniversitenin Lisansüstü Mezuniyet Töreninde verilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ödül töreni nerede yapılıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Ödüller hangi törende veriliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Ödül kazananlar nerede ödül alıyor?",
+     "kural": 1
+    }
+   ]
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "genel": false,
+  "grup": "lisansüstü",
+  "anahtar": [
+   "doktora",
+   "tez",
+   "sanatta yeterlik",
+   "ödül"
+  ]
+ }
+}

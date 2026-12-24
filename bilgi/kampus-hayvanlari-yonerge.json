@@ -1,0 +1,1495 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ KAMPÜS HAYVANLARI YÖNERGESİ",
+ "maddeler": {
+  "kampus-hayvanlari-yonerge_madde_1": {
+   "hash": "b8cf470e7294",
+   "etiket": "Madde 1",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "kampüste yaşayan/çalışanlar",
+     "kosul": "İstanbul Teknik Üniversitesi (İTÜ) yerleşkelerinde yaşayan köpekler ve diğer hayvanlar",
+     "sonuc": "zarar vermesinin ve her türlü mağduriyetlerinin önlenmesini sağlamak",
+     "istisna": "",
+     "alinti": "bunlarla birlikte kampüsümüzde yaşayan köpekler ve diğer hayvanların, kampüste yaşayanlara/çalışanlara zarar vermesinin ve her türlü mağduriyetlerinin önlenmesini sağlamaktır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Hayvanlar kampüste rahat yaşayabilir mi?",
+     "kural": null
+    },
+    {
+     "soru": "Köpekler kampüsteki insanlara zarar verebilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Hayvanlara iyi muamele mi gösteriliyor?",
+     "kural": null
+    },
+    {
+     "soru": "Kampüsteki hayvanlardan mağduriyet olabilir mi?",
+     "kural": 1
+    }
+   ]
+  },
+  "kampus-hayvanlari-yonerge_madde_2": {
+   "hash": "023d4be41210",
+   "etiket": "Madde 2",
+   "baslik": "Kapsam",
+   "kurallar": [
+    {
+     "kime": "İTÜ yerleşkelerinde yaşayan hayvanlar",
+     "kosul": "",
+     "sonuc": "rahat yaşamaları ve iyi ve uygun muamele görmeleri sağlanır",
+     "istisna": "",
+     "alinti": "Bu Yönerge, İTÜ yerleşkelerinde yaşayan hayvanların rahat yaşamalarını, iyi ve uygun muamele görmelerini"
+    },
+    {
+     "kime": "kampüste yaşayan köpekler ve diğer hayvanlar",
+     "kosul": "",
+     "sonuc": "kampüste yaşayanlara/çalışanlara zarar vermesinin ve her türlü mağduriyetlerinin önlenmesi sağlanır",
+     "istisna": "",
+     "alinti": "bunlarla birlikte kampüsümüzde yaşayan köpekler ve diğer hayvanların, kampüste yaşayanlara/çalışanlara zarar vermesinin ve her türlü mağduriyetlerinin önlenmesini sağlamak için alınacak önlemler, sağlanacak eşgüdüm, denetim, sınırlama ve yükümlülükler ile tabi olunacak cezai hükümleri kapsar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Kampüste yaşayan hayvanlar iyi muamele görüyor mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Hayvanlar kampüsteki insanlara zarar verebilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Kampüsteki hayvanlar için ne tür önlemler alınıyor?",
+     "kural": 2
+    }
+   ]
+  },
+  "kampus-hayvanlari-yonerge_madde_3": {
+   "hash": "997689f2412e",
+   "etiket": "Madde 3",
+   "baslik": "Dayanak",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Kampüs Hayvanları Yönergesi",
+     "kosul": "",
+     "sonuc": "2547 sayılı Yükseköğretim Kanunu, 2860 sayılı Yardım Toplama Kanunu, 2872 sayılı Çevre Kanunu, 5199 sayılı Hayvanları Koruma Kanunu, 5996 sayılı Veteriner Hizmetleri, Bitki Sağlığı, Gıda ve Yem Kanunu, Hayvan Hakları Evrensel Beyannamesi, Hayvanların Korunmasına Dair Uygulama Yönetmeliği, Kedi, Köpek ve Gelinciklerin Kimliklendirilmesi ve Kayıt Altına Alınmasına Dair Yönetmelik hükümlerine dayanarak hazırlanır.",
+     "istisna": "",
+     "alinti": "Bu yönerge, 2547 sayılı Yükseköğretim Kanunu, 2860 sayılı Yardım Toplama Kanunu, 2872 sayılı Çevre Kanunu 5199 sayılı Hayvanları Koruma Kanunu, 5996 sayılı Veteriner Hizmetleri, Bitki Sağlığı, Gıda ve Yem Kanunu Hayvan Hakları Evrensel Beyannamesi Hayvanların Korunmasına Dair Uygulama Yönetmeliği Kedi, Köpek ve Gelinciklerin Kimliklendirilmesi ve Kayıt Altına Alınmasına Dair Yönetmelik hükümlerine dayanılarak hazırlanmıştır."
+    }
+   ],
+   "sorular": []
+  },
+  "kampus-hayvanlari-yonerge_madde_4": {
+   "hash": "e29c208209e0",
+   "etiket": "Madde 4",
+   "baslik": "Tanımlar",
+   "kurallar": [
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "Kanun, 5199 sayılı Hayvanları Koruma Kanunu anlamına gelir.",
+     "istisna": "",
+     "alinti": "Kanun: 5199 sayılı Hayvanları Koruma Kanununu"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "Veteriner İşleri Müdürlüğü, İlçe Veteriner İşleri Müdürlüğü anlamına gelir.",
+     "istisna": "",
+     "alinti": "Veteriner İşleri Müdürlüğü: İlçe Veteriner İşleri Müdürlüğünü"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "İTÜ Veteriner Birimi, Üniversitenin Sağlık Kültür ve Spor Daire Başkanlığına bağlı Veteriner Hekimi ve Hayvan Kontrol Ekibi ile hizmet vermekte olduğu birim anlamına gelir.",
+     "istisna": "",
+     "alinti": "İTÜ Veteriner Birimi: Üniversitemizin Sağlık Kültür ve Spor Daire Başkanlığına bağlı Veteriner Hekimi ve Hayvan Kontrol Ekibi ile hizmet vermekte olduğu birimi"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "Özel Köpek Yaşam Merkezi, İTÜ Ayazağa Yerleşkesi Etiler yolu bölgesinde, yerleşkede yaşamakta olan hayvanların belirli bir süre barındırılması için ayrılan, etrafı sınırlandırılmış ve özel olarak düzenlenmiş alan anlamına gelir.",
+     "istisna": "",
+     "alinti": "Özel Köpek Yaşam Merkezi: İTÜ Ayazağa Yerleşkesi Etiler yolu bölgesinde, yerleşkede yaşamakta olan hayvanların belirli bir süre barındırılması için ayrılan, etrafı sınırlandırılmış ve özel olarak düzenlenmiş alanı"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "Katalog, bu yönerge kapsamında üniversitenin yerleşkelerinde yaşayan hayvanların isimlendirilerek tanımlanmasını ifade eder.",
+     "istisna": "",
+     "alinti": "Katalog: Bu yönerge kapsamında üniversitenin yerleşkelerinde yaşayan hayvanların isimlendirilerek tanımlanmasını"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "Mikroçip, kedi ve köpeklere ilçe veteriner işleri müdürlüğü tarafından derialtı olacak şekilde yerleştirilen, Bakanlık veri sistemine kaydedilen, tekil (unique) numaraya sahip çip anlamına gelir.",
+     "istisna": "",
+     "alinti": "Mikroçip: Kedi ve köpeklere ilçe veteriner işleri müdürlüğü tarafından derialtı olacak şekilde yerleştirilen, Bakanlık veri sistemine kaydedilen, tekil (unique) numaraya sahip çipleri"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "Kayıtlı Olmayan Köpek, kampüse sonradan ve kontrolsüz olarak gelmiş olan, katalog içerisinde yer almayan köpek anlamına gelir.",
+     "istisna": "",
+     "alinti": "Kayıtlı Olmayan Köpek: Kampüse sonradan ve kontrolsüz olarak gelmiş olan, katalog içerisinde yer almayan köpekleri"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "Kontrollü Hayvan, İTÜ Veteriner birimi tarafından tanımlanmış hazırlanan kataloğa dahil olan ve/veya tasmalanmış hayvan anlamına gelir.",
+     "istisna": "",
+     "alinti": "Kontrollü Hayvan: Bu yönerge kapsamında; İTÜ Veteriner birimi tarafından tanımlanmış hazırlanan kataloğa dahil olan ve/veya tasmalanmış hayvanı"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "Kontrolsüz Hayvan, İTÜ Veteriner birimi tarafından kayıt altına alınmamış hayvan anlamına gelir.",
+     "istisna": "",
+     "alinti": "Kontrolsüz Hayvan: İTÜ Veteriner birimi tarafından kayıt altına alınmamış hayvanı"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "Güçten Düşmüş Hayvan, bulaşıcı ve salgın hayvan hastalıkları haricinde yaşlanma, sakatlanma, yaralanma ve hastalanma gibi çeşitli nedenlerle sağlık problemi ve engeli olan hayvan anlamına gelir.",
+     "istisna": "",
+     "alinti": "Güçten Düşmüş Hayvan: Bulaşıcı ve salgın hayvan hastalıkları haricinde yaşlanma, sakatlanma, yaralanma ve hastalanma gibi çeşitli nedenlerle sağlık problemi ve engeli olan hayvanı"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "Yabani Hayvan, kampüste serbest yaşayan evcilleştirilmemiş ve kültüre alınmamış kedi ve köpek hariç omurgalı ve omurgasız hayvanları ifade eder.",
+     "istisna": "",
+     "alinti": "Yabani Hayvan: Kampüste serbest yaşayan evcilleştirilmemiş ve kültüre alınmamış kedi ve köpek hariç omurgalı ve omurgasız hayvanları"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "Beslenme Ünitesi, kedi ve köpek mamalarının konulduğu, üzerinde çatısı olan yemek kabı anlamına gelir.",
+     "istisna": "",
+     "alinti": "Beslenme Ünitesi: Kedi ve köpek mamalarının konulduğu, üzerinde çatısı olan yemek kabını"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "Otomatik Su Kabı, su bağlantı borusuna sahip, şamandıralı sistemle su bittikçe dolan su kabı anlamına gelir.",
+     "istisna": "",
+     "alinti": "Otomatik Su Kabı: Su bağlantı borusuna sahip, şamandıralı sistemle su bittikçe dolan su kabını"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "Dezenfeksiyon, cansız maddeler üzerinde hastalık yapıcı mikroorganizmaların yok edilmesini ifade eder.",
+     "istisna": "",
+     "alinti": "Dezenfeksiyon: Cansız maddeler üzerinde hastalık yapıcı mikroorganizmaların yok edilmesini"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "Bulaşıcı Hastalık, hayvandan insana veya hayvandan hayvana bulaşabilecek her türlü hastalık anlamına gelir.",
+     "istisna": "",
+     "alinti": "Bulaşıcı Hastalık: Hayvandan insana veya hayvandan hayvana bulaşabilecek her türlü hastalığı"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "Sosyalizasyon, günlük hayatta yapılan toplumsallaştırma çalışmalarını ifade eder.",
+     "istisna": "",
+     "alinti": "Sosyalizasyon: Günlük hayatta yapılan toplumsallaştırma çalışmalarını"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "Yuvalandırma, yerleşkedeki hayvanlara kalıcı olarak aile bulma sistemini ifade eder.",
+     "istisna": "",
+     "alinti": "Yuvalandırma: Yerleşkedeki hayvanlara kalıcı olarak aile bulma sistemini"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "Popülasyon, belirli bir hayvan topluluğu için kullanılacak nüfusu ifade eden terim anlamına gelir.",
+     "istisna": "",
+     "alinti": "Popülasyon: Belirli bir hayvan topluluğu için kullanılacak nüfusu ifade eden terimi"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "Rehabilitasyon, sahipsiz hayvanların tedavi ve parazit mücadelesinin yapılmasını, aşılanmasını, kısırlaştırılmasını ve dijital kimliklendirme yöntemleriyle işaretlenmesini ifade eder.",
+     "istisna": "",
+     "alinti": "Rehabilitasyon: Sahipsiz hayvanların tedavi ve parazit mücadelesinin yapılmasını, aşılanmasını, kısırlaştırılmasını ve dijital kimliklendirme yöntemleriyle işaretlenmesini"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "Kanibalizm, grup içi hiyerarşi ve iç dengenin bozulmasını ifade eder.",
+     "istisna": "",
+     "alinti": "Kanibalizm: Grup içi hiyerarşi ve iç dengenin bozulmasını"
+    },
+    {
+     "kime": "Hayvan Bakım Gönüllüsü",
+     "kosul": "besleme ve bakım süreçlerine gönüllü olarak katılmak ve İTÜ Kampüs Hayvanları Yönergesi kurallarına uygun olarak sürece katkı sağlamak",
+     "sonuc": "İTÜ’ye karşı sorumluluğu olan birey anlamına gelir.",
+     "istisna": "",
+     "alinti": "Hayvan Bakım Gönüllüsü: Besleme ve bakım süreçlerine gönüllü olarak iştirak ederken İTÜ’ye karşı sorumluluğu olup İTÜ Kampüs Hayvanları Yönergesi kurallarına uygun olarak sürece katkı sağlayan bireyleri"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "Saldırı Vakası, köpeklerin ısırma vakasının olmadığı kovalama veya ısırmaya teşebbüs ettikleri hareketlerini içeren vakaları ifade eder.",
+     "istisna": "",
+     "alinti": "Saldırı Vakası: Köpeklerin ısırma vakasının olmadığı kovalama veya ısırmaya teşebbüs ettikleri hareketlerini içeren vakaları"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "Isırma ve Tırmalama Vakası, kedi veya köpek tarafından ısırılan/tırmalanan bireyin devlet hastanesinden aldığı rapor ve Sağlık Bakanlığı Kuduz Aşısı Takip kartı ile kanıtlanmış olan vakaydıır.",
+     "istisna": "",
+     "alinti": "Isırma ve Tırmalama Vakası: Kedi veya köpek tarafından ısırılan/tırmalanan bireyin devlet hastanesinden aldığı rapor ve Sağlık Bakanlığı Kuduz Aşısı Takip kartı ile kanıtlanmış olan vakayı"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "Beslenme Haritası, kampüslerde bulunan beslenme noktalarının detaylı bilgisi verilen haritayı ifade eder.",
+     "istisna": "",
+     "alinti": "Beslenme Haritası: Kampüslerde bulunan beslenme noktalarının detaylı bilgisi verilen haritayı"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "Yerleşke, üniversitenin Ayazağa, Taşkışla, Maçka, Tuzla, Gümüşsuyu Prof. Dr. Necmettin Erbakan Yerleşkelerini ifade eder.",
+     "istisna": "",
+     "alinti": "Yerleşke: Üniversitenin; Ayazağa, Taşkışla, Maçka, Tuzla, Gümüşsuyu Prof. Dr. Necmettin Erbakan Yerleşkelerini"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "Üniversite, İstanbul Teknik Üniversitesi anlamına gelir.",
+     "istisna": "",
+     "alinti": "Üniversite :İstanbul Teknik Üniversitesini"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "Rektör, İstanbul Teknik Üniversitesi Rektörünü ifade eder.",
+     "istisna": "",
+     "alinti": "Rektör : İstanbul Teknik Üniversitesi Rektörünü"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "Senato, İstanbul Teknik Üniversitesi Senatosunu ifade eder.",
+     "istisna": "",
+     "alinti": "Senato : İstanbul Teknik Üniversitesi Senatosunu"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "Üniversite Yönetim Kurulu, İstanbul Teknik Üniversitesi Yönetim Kurulunu ifade eder.",
+     "istisna": "",
+     "alinti": "Üniversite Yönetim Kurulu: İstanbul Teknik Üniversitesi Yönetim Kurulunu"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "İlçe Veteriner İşleri Müdürlüğü, yerleşkelerin bulunduğu Belediye Başkanlığı Veteriner İşleri Müdürlüğünü ifade eder.",
+     "istisna": "",
+     "alinti": "İlçe Veteriner İşleri Müdürlüğü: Yerleşkelerin bulunduğu Belediye Başkanlığı Veteriner İşleri Müdürlüğünü İfade eder."
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "Bu yönergede geçen terimler yukarıdaki tanımlara göre anılır.",
+     "istisna": "",
+     "alinti": "Bu yönergede geçen;"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Kampüs kedilerine ve köpeklerine takılan çip ne işe yarar?",
+     "kural": 6
+    },
+    {
+     "soru": "Kampüs hayvanlarına kalıcı ev bulmak ne anlama gelir?",
+     "kural": 17
+    },
+    {
+     "soru": "Hayvan bakım gönüllüsü kimdir?",
+     "kural": 21
+    },
+    {
+     "soru": "Kampüs kedisi veya köpeği birini ısırırsa ne olur?",
+     "kural": 23
+    },
+    {
+     "soru": "Kampüs hayvanları için yemek koyulan yerler nerelerdir?",
+     "kural": 24
+    },
+    {
+     "soru": "Kampüs hayvanları için su koyulan kabın adı nedir?",
+     "kural": 13
+    },
+    {
+     "soru": "Kampüs hayvanları için yemek koyulan kabın adı nedir?",
+     "kural": 12
+    }
+   ]
+  },
+  "kampus-hayvanlari-yonerge_madde_5": {
+   "hash": "9c5b7b33ebd8",
+   "etiket": "Madde 5",
+   "baslik": "Katalog",
+   "kurallar": [
+    {
+     "kime": "köpek",
+     "kosul": "yönerge kapsamında yerleşkelerde bulunuyor",
+     "sonuc": "ismi, mikroçip numarası, ortalama yaşı, aşı karnesi, hastalık geçmişi, fotoğrafı ve varsa şikâyet dilekçesi içeren kataloglama yapılır",
+     "istisna": "",
+     "alinti": "Bu yönerge kapsamında yerleşkelerde her köpeğin ismini, mikroçip numarasını, ortalama yaşını, aşı karnesini, hastalık geçmişini, fotoğrafını ve varsa şikâyet dilekçesini, içeren kataloglama yapılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Köpeğimin ismi ve mikroçip numarası kaydediliyor mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Köpekler için aşı kartı ve hastalık geçmişi toplanıyor mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Köpeğimin fotoğrafı kataloga ekleniyor mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Köpeğe dair şikâyetler katalogda tutuluyor mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Kampüsteki köpeklerin yaşı katalogda yer alıyor mu?",
+     "kural": 1
+    }
+   ]
+  },
+  "kampus-hayvanlari-yonerge_madde_6": {
+   "hash": "0da1ac3d3c4f",
+   "etiket": "Madde 6",
+   "baslik": "Hayvanların Korunması, Beslenme, Bakım ve Temizlik Esasları",
+   "kurallar": [
+    {
+     "kime": "Bu yönerge kapsamındaki hayvanlar",
+     "kosul": "Su ihtiyacı karşılanacak",
+     "sonuc": "Otomatik su kapları ile karşılanır",
+     "istisna": "",
+     "alinti": "Bu yönerge kapsamındaki hayvanlar için su ihtiyacı otomatik su kapları ile karşılanır."
+    },
+    {
+     "kime": "Beslenme ünitesinin ve otomatik su kaplarının",
+     "kosul": "İmkanlar dahilinde",
+     "sonuc": "Özel Köpek Yaşam Merkezi ve yerleşkeler içerisinde dağıtılması esastır",
+     "istisna": "",
+     "alinti": "Beslenme ünitesinin ve otomatik su kaplarının Özel Köpek Yaşam Merkezi ve yerleşkeler içerisinde imkanlar dahilinde dağıtılması esastır."
+    },
+    {
+     "kime": "İTÜ Veteriner Birimi ve Hayvan Bakım Gönüllüleri",
+     "kosul": "İTÜ Ayazağa Yerleşkesinde önceden belirlenen ve yerleştirilen beslenme ünitelerine ve Özel Köpek Yaşam Merkezi içerisinde bulunan beslenme ünitelerine",
+     "sonuc": "Mama bırakılır",
+     "istisna": "",
+     "alinti": "İTÜ Ayazağa Yerleşkesinde önceden belirlenen ve yerleştirilen beslenme ünitelerine ve Özel Köpek Yaşam Merkezi içerisinde bulunan beslenme ünitelerine, İTÜ Veteriner Birimi ve Hayvan Bakım Gönüllüleri tarafından mama bırakılır."
+    },
+    {
+     "kime": "Özel Köpek Yaşam Merkezi",
+     "kosul": "Köpeklerin birbirlerine zarar vermemesi için",
+     "sonuc": "Beslenme ünitesi sayısı olabildiğince uzak noktalara ve çok sayıda yapılır",
+     "istisna": "",
+     "alinti": "Özel Köpek Yaşam Merkezinde köpeklerin birbirlerine zarar vermemesi için; beslenme ünitesi sayısı olabildiğince uzak noktalara ve çok sayıda yapılır."
+    },
+    {
+     "kime": "Diğer yerleşkelerde",
+     "kosul": "İTÜ Ayazağa yerleşkesi dışında",
+     "sonuc": "2. Fıkrada belirtilen esaslar çerçevesinde beslenme faaliyetleri gerçekleştirilir",
+     "istisna": "",
+     "alinti": "İTÜ Ayazağa yerleşkesi dışında diğer yerleşkelerde de 2. Fıkrada belirtilen esaslar çerçevesinde beslenme faaliyetleri gerçekleştirilir."
+    },
+    {
+     "kime": "Özel Köpek Yaşam Merkezi",
+     "kosul": "Temizliği yapılacak",
+     "sonuc": "İTÜ Veteriner Birimi tarafından yapılması esastır",
+     "istisna": "",
+     "alinti": "Özel Köpek Yaşam Merkezinin temizliğinin, İTÜ Veteriner Birimi tarafından yapılması esastır."
+    },
+    {
+     "kime": "Bir veya birden fazla köpeğin bakımını üstlenen hayvan bakım gönüllüleri",
+     "kosul": "Köpeklerin düzenli kontrolleri yapılır ve bu kontroller sırasında olumsuz durumlar karşılaşılır",
+     "sonuc": "İTÜ Veteriner Birimi’ne yardım bileti aracılığı ile bildirmesi gerekir; gerekli durumlarda mesai saatleri içinde transferi yapılacak hayvan ile ilgili Veteriner Birimi ile koordinasyon sağlayarak sürece katkıda bulunur",
+     "istisna": "",
+     "alinti": "Bir veya birden fazla köpeğin bakımını üstlenen hayvan bakım gönüllülerinin, köpeklerin düzenli kontrollerini yapması ve bu kontroller sırasında karşılaşılan olumsuz durumları, İTÜ Veteriner Birimi’ne yardım bileti aracılığı ile bildirmesi gerekir. Gerekli durumlarda mesai saatleri içinde transferi yapılacak hayvan ile ilgili Veteriner Birimi ile koordinasyon sağlayarak sürece katkıda bulunur."
+    },
+    {
+     "kime": "İTÜ Veteriner Birimi ve İlçe Veteriner İşleri Müdürlüğü",
+     "kosul": "Üniversite yerleşkelerinde yaşamakta olan kediler için belirlenecek alanlara kedi evleri konulması, popülasyon kontrolü için düzenli kısırlaştırmalarının yapılması, iç ve dış parazit uygulamaları ile gerekli aşılarının düzenli kontrolü",
+     "sonuc": "İTÜ Veteriner Birimi’nce takip edilip, İlçe Veteriner İşleri Müdürlüğü’nce yürütülür",
+     "istisna": "",
+     "alinti": "Üniversite yerleşkelerinde yaşamakta olan kediler için belirlenecek alanlara kedi evleri konulması, popülasyon kontrolü için düzenli kısırlaştırmalarının yapılması, iç ve dış parazit uygulamaları ile gerekli aşılarının düzenli kontrolü İTÜ Veteriner Birimi’nce takip edilip, İlçe Veteriner İşleri Müdürlüğü’nce yürütülür."
+    },
+    {
+     "kime": "Durumu fark edenlerce",
+     "kosul": "Bu yönerge kapsamındaki canlılar ile ilgili acil durumlar",
+     "sonuc": "İlçe Veteriner İşleri Müdürlüğü ve yabani hayvanlar için de Tarım ve Orman Bakanlığı İstanbul İl Müdürlüğü ve/veya Doğa Koruma ve Milli Parklar İl şube Müdürlüğüne bildirilmesi gerekir",
+     "istisna": "Durumu fark eden İTÜ Mensubu olan veya olmayan herhangi bir kişinin araması esastır",
+     "alinti": "Bu yönerge kapsamındaki canlılar ile ilgili acil durumlarda, durumu fark edenlerce ilçe Veteriner İşleri Müdürlüğü ve yabani hayvanlar için de Tarım ve Orman Bakanlığı İstanbul İl Müdürlüğü ve/veya Doğa Koruma ve Milli Parklar İl şube Müdürlüğüne bildirilmesi gerekir. Durumu fark eden İTÜ Mensubu olan veya olmayan herhangi bir kişinin araması esastır."
+    },
+    {
+     "kime": "Güçten düşmüş (engelli, yaşlı vb.) hayvanlar",
+     "kosul": "Sadece gerekli medikal destek için ve Özel Köpek Yaşam Merkezi Kapasitesi yeterli ve uygun ise",
+     "sonuc": "İTÜ Veteriner Birimince bölgeden alınabilir",
+     "istisna": "",
+     "alinti": "Güçten düşmüş (engelli, yaşlı vb.) hayvanlar sadece gerekli medikal destek için Özel Köpek Yaşam Merkezi Kapasitesi yeterli ve uygun ise İTÜ Veteriner Birimince bölgeden alınabilir."
+    },
+    {
+     "kime": "İlgili birim/bina idari amirleri",
+     "kosul": "Bu maddede belirtilen esasların yerine getirilmesinin gözetim ve denetimi",
+     "sonuc": "Sorumludur",
+     "istisna": "",
+     "alinti": "Bu maddede belirtilen esasların yerine getirilmesin gözetim ve denetiminden ilgili birim/bina idari amirleri sorumludur."
+    },
+    {
+     "kime": "hayvan bakım gönüllüleri",
+     "kosul": "bir veya birden fazla köpeğin bakımını üstlenmişlerse",
+     "sonuc": "köpeklerin düzenli kontrollerini yaparlar ve kontroller sırasında karşılaşılan olumsuz durumları İTÜ Veteriner Birimi’ne yardım bileti aracılığı ile bildirirler",
+     "istisna": "",
+     "alinti": "(2) Bir veya birden fazla köpeğin bakımını üstlenen hayvan bakım gönüllülerinin, köpeklerin düzenli kontrollerini yapması ve bu kontroller sırasında karşılaşılan olumsuz durumları, İTÜ Veteriner Birimi’ne yardım bileti aracılığı ile bildirmesi gerekir."
+    },
+    {
+     "kime": "durumu fark edenlerce",
+     "kosul": "bu yönerge kapsamındaki canlılar ile ilgili acil durumlar oluştuğunda",
+     "sonuc": "ilçe Veteriner İşleri Müdürlüğü ve yabani hayvanlar için de Tarım ve Orman Bakanlığı İstanbul İl Müdürlüğü ve/veya Doğa Koruma ve Milli Parklar İl şube Müdürlüğüne bildirilir",
+     "istisna": "",
+     "alinti": "(4) Bu yönerge kapsamındaki canlılar ile ilgili acil durumlarda, durumu fark edenlerce ilçe Veteriner İşleri Müdürlüğü ve yabani hayvanlar için de Tarım ve Orman Bakanlığı İstanbul İl Müdürlüğü ve/veya Doğa Koruma ve Milli Parklar İl şube Müdürlüğüne bildirilmesi gerekir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Köpeklerin mamasını kim bırakıyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Köpeklerin yemek yerleri birbirinden uzakta mı olmalı?",
+     "kural": 4
+    },
+    {
+     "soru": "Köpek evlerinin temizliği kimle ilgilidir?",
+     "kural": 6
+    },
+    {
+     "soru": "Köpek bakım gönüllüsü bir sorun görürse ne yapmalı?",
+     "kural": 7
+    },
+    {
+     "soru": "Kediler için kedi evi konabilir mi?",
+     "kural": 8
+    },
+    {
+     "soru": "Acil durumda hayvanı kime bildirmeliyim?",
+     "kural": 9
+    },
+    {
+     "soru": "Yaşlı bir köpeği merkeze alabilir miyiz?",
+     "kural": 10
+    }
+   ]
+  },
+  "kampus-hayvanlari-yonerge_madde_7": {
+   "hash": "d322b6d56f58",
+   "etiket": "Madde 7",
+   "baslik": "Tırmalama, Isırma ve Saldırı Vakaları ile ilgili Uygulamalar",
+   "kurallar": [
+    {
+     "kime": "saldırıda bulunan köpek",
+     "kosul": "saldırı vakasında ve İTÜ Veteriner Birimi tarafından gerekli görülmesi",
+     "sonuc": "Özel Köpek Yaşam Merkezine alınması gerekir",
+     "istisna": "",
+     "alinti": "Saldırı vakalarında, saldırıda bulunan köpeğin İTÜ Veteriner Birimince gerekli görülmesi halinde Özel Köpek Yaşam Merkezine, alınması gerekir."
+    },
+    {
+     "kime": "alınan her köpek",
+     "kosul": "",
+     "sonuc": "kendine ait dosyasında ilgili şikâyet dilekçesi kayda alınır",
+     "istisna": "",
+     "alinti": "Alınan her köpeğin kendine ait dosyasında ilgili şikâyet dilekçesi kayda alınır."
+    },
+    {
+     "kime": "kişi",
+     "kosul": "tırmalama ve ısırma vakalarında",
+     "sonuc": "dilekçesi ve/veya varsa aşı karnesi ile ilçe Veteriner İşleri Müdürlüğü’ne başvurur",
+     "istisna": "",
+     "alinti": "Tırmalama ve ısırma vakalarında kişi, dilekçesi ve/veya varsa aşı karnesi ile ilçe Veteriner İşleri Müdürlüğü’ne başvurur."
+    },
+    {
+     "kime": "Veteriner İşleri Müdürlüğü ekipleri",
+     "kosul": "Veteriner İşleri Müdürlüğü'ne başvuru yapıldığında",
+     "sonuc": "şikâyete konu olan hayvan alınır",
+     "istisna": "",
+     "alinti": "Veteriner İşleri Müdürlüğü ekiplerince şikâyete konu olan hayvan alınır."
+    },
+    {
+     "kime": "ilçe Veteriner İşleri Müdürlüğü",
+     "kosul": "ısırma vakasında alınan köpek",
+     "sonuc": "5199 sayılı Hayvanları Koruma kanununa istinaden rehabilitasyon süreci yönetilir",
+     "istisna": "",
+     "alinti": "Isırma vakalarında alınan köpeğin, ilçe Veteriner İşleri Müdürlüğü’nce 5199 sayılı Hayvanları Koruma kanununa istinaden rehabilitasyon süreci yönetilir."
+    },
+    {
+     "kime": "yerel yönetimler",
+     "kosul": "5199 sayılı Hayvanları Koruma kanununa göre",
+     "sonuc": "sorumluluk yerel yönetimlerdedir",
+     "istisna": "",
+     "alinti": "Belirtilen kanuna göre sorumluluk yerel yönetimlerdedir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Köpek birine saldırdıysa nereye götürülür?",
+     "kural": 1
+    },
+    {
+     "soru": "Köpeğin dosyasına ne yazılır?",
+     "kural": 2
+    },
+    {
+     "soru": "Köpek ısırırsa ne yapmalıyım?",
+     "kural": 3
+    },
+    {
+     "soru": "Şikayetle ilgili hayvanı kim alır?",
+     "kural": 4
+    },
+    {
+     "soru": "Köpek ısırırsa rehabilitasyon kimle ilgilenir?",
+     "kural": 5
+    },
+    {
+     "soru": "Hayvanı koruma konusunda kim sorumludur?",
+     "kural": 6
+    }
+   ]
+  },
+  "kampus-hayvanlari-yonerge_madde_8": {
+   "hash": "b2377938a7c2",
+   "etiket": "Madde 8",
+   "baslik": "Özel Köpek Yaşam Merkezine Alım ve Yerleştirme Esasları",
+   "kurallar": [
+    {
+     "kime": "ilçe Veteriner İşleri Müdürlüğü ekipleri",
+     "kosul": "bölgesinde saldırı vakasına neden olan köpekler veya özel durum (yeni doğum, hastalık, araç çarpması vb.) nedeniyle geçici bakıma/gözetime ihtiyaç duyan köpekler",
+     "sonuc": "bulundukları bölgelerden alınarak Özel Köpek Yaşam Merkezine getirilir",
+     "istisna": "",
+     "alinti": "Bölgesinde saldırı vakalarına neden olan köpeklerin veya özel durumu itibariyle geçici bakıma/gözetime ihtiyaç duyan köpeklerin (yeni doğum, hastalık, araç çarpması vb.) ilçe Veteriner İşleri Müdürlüğü ekipleri yardımı ile bulundukları bölgelerden alınarak, Özel Köpek Yaşam Merkezine getirilmesi sürecine dair kuralları içerir."
+    },
+    {
+     "kime": "bölgeye köpek yerleştiren yetkili",
+     "kosul": "köpek yerleştirmesi yapılırken",
+     "sonuc": "güçlü/güçsüz köpek ayrımının doğru yapılması, aynı bölgede yaşamaya alışık köpeklerin bir arada yerleştirilmesi, yaş ve kondisyon durumlarının göz önünde bulundurulması esastır",
+     "istisna": "",
+     "alinti": "Bölgeye köpek yerleştirmesi yapılırken, güçlü/güçsüz köpek ayrımının doğru yapılması, aynı bölgede yaşamaya alışık köpeklerin bir arada yerleştirilmesi, yaş ve kondisyon durumlarının göz önünde bulundurulması esastır."
+    },
+    {
+     "kime": "Özel Köpek Yaşam Merkezine yeni alınan köpekler",
+     "kosul": "gerekli kontroller yapılarak sağlık durumu belirlenir",
+     "sonuc": "1 haftalık izleme süresi tamamlandıktan sonra uygun bölge veya tekli birime alınarak sosyalizasyon aşamasına geçilir",
+     "istisna": "",
+     "alinti": "Özel Köpek Yaşam Merkezine yeni alınan köpekler için, gerekli kontrolleri yapılarak sağlık durumu belirlenerek 1 haftalık izleme süresini takiben uygun bölge veya tekli birime alınarak sosyalizasyon aşamasına geçilir."
+    },
+    {
+     "kime": "anlaşamayan köpekler",
+     "kosul": "Özel Köpek Yaşam Merkezi içinde anlaşamayan köpekler",
+     "sonuc": "ayrı bölümlere alınır",
+     "istisna": "",
+     "alinti": "Özel Köpek Yaşam Merkezi içinde anlaşamayan köpekler ayrı bölümlere alınacaktır."
+    },
+    {
+     "kime": "2. Bölge ve burada bulunan tekli birimler",
+     "kosul": "anlaşamayan köpekler için alternatif olarak kullanılır",
+     "sonuc": "anlaşamayan köpekler için alternatif olarak kullanılır",
+     "istisna": "",
+     "alinti": "2. Bölge ve burada bulunan tekli birimler anlaşamayan köpekler için alternatif olarak kullanılır."
+    },
+    {
+     "kime": "her bölge",
+     "kosul": "gerçekleşen değişiklik",
+     "sonuc": "tarih ve mikroçip numaraları dahil olacak şekilde güncel olarak tutulur",
+     "istisna": "",
+     "alinti": "Her bölgede gerçekleşen değişiklik, mutlaka tarih ve mikroçip numaraları dahil olacak şekilde güncel olarak tutulur."
+    },
+    {
+     "kime": "ziyaretçi",
+     "kosul": "Özel Köpek Yaşam Merkezi ziyareti için talep doğrultusunda",
+     "sonuc": "Üniversite Genel Sekreterliğinden randevu alınır",
+     "istisna": "",
+     "alinti": "Özel Köpek Yaşam Merkezi ziyareti için talep doğrultusunda Üniversite Genel Sekreterliğinden randevu alınır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Saldıran köpeği nasıl alabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Köpekleri aynı bölgeye nasıl koyarız?",
+     "kural": 2
+    },
+    {
+     "soru": "Yeni gelen köpek ne kadar süre izlenir?",
+     "kural": 3
+    },
+    {
+     "soru": "Anlaşmayan köpekler ayrı mı alınır?",
+     "kural": 4
+    },
+    {
+     "soru": "Merkeze nasıl randevu alabilirim?",
+     "kural": 7
+    }
+   ]
+  },
+  "kampus-hayvanlari-yonerge_madde_9": {
+   "hash": "071fce901613",
+   "etiket": "Madde 9",
+   "baslik": "Uyulması Zorunlu Kurallar",
+   "kurallar": [
+    {
+     "kime": "herkes",
+     "kosul": "İTÜ yerleşkelerinde hayvanla ilgili durum",
+     "sonuc": "uyulması zorunlu kurallar uygulanır",
+     "istisna": "",
+     "alinti": "İTÜ yerleşkelerindeki hayvanlarla ilgili uyulması zorunlu kurallar aşağıdaki gibidir:"
+    },
+    {
+     "kime": "herkes",
+     "kosul": "5199 sayılı hayvanları koruma kanununun 14(a) maddesine göre",
+     "sonuc": "hayvanlara kasıtlı olarak kötü davranılamaz",
+     "istisna": "",
+     "alinti": "5199 sayılı hayvanları koruma kanununun 14(a) maddesine göre hayvanlara kasıtlı olarak kötü davranılamaz."
+    },
+    {
+     "kime": "herkes",
+     "kosul": "binalarda ve orta bahçelerde",
+     "sonuc": "hayvan beslenemez",
+     "istisna": "",
+     "alinti": "Binalarda ve orta bahçelerde hayvan beslenemez."
+    },
+    {
+     "kime": "herkes",
+     "kosul": "bina kapılarından",
+     "sonuc": "hayvanların çeşitli yöntemlerle binaya girişleri teşvik edilemez, hayvan girişine izin verilmez",
+     "istisna": "",
+     "alinti": "Bina kapılarından hayvanların çeşitli yöntemlerle binaya girişleri teşvik edilemez, hayvan girişine izin verilmez."
+    },
+    {
+     "kime": "herkes",
+     "kosul": "yerleşkelerde",
+     "sonuc": "çiğ et ve et ürünleri ile kemikleri (et, tavuk, deniz ürünleri vb.) ile besleme yapılması yasaktır",
+     "istisna": "",
+     "alinti": "Yerleşkelerde çiğ et ve et ürünleri ile kemikleri (et, tavuk, deniz ürünleri vb.) ile besleme yapılması yasaktır."
+    },
+    {
+     "kime": "herkes",
+     "kosul": "yerleşkelere dışarıdan",
+     "sonuc": "sahipsiz hayvan getirilemez",
+     "istisna": "",
+     "alinti": "5199 sayılı Hayvanları Koruma Kanununun 6. Maddesi gereğince Yerleşkelere dışarıdan sahipsiz hayvan getirilemez."
+    },
+    {
+     "kime": "herkes",
+     "kosul": "5199 sayılı Hayvanları Koruma Kanununun 5, 6 ve 14(n) Maddesi gereğince",
+     "sonuc": "sahipli veya sahipsiz hayvan getirip yerleşkelere bırakılamaz",
+     "istisna": "",
+     "alinti": "5199 sayılı Hayvanları Koruma Kanununun 5, 6 ve 14(n) Maddesi gereğince sahipli veya sahipsiz hayvan getirip yerleşkelere bırakılamaz."
+    },
+    {
+     "kime": "herkes",
+     "kosul": "Özel Köpek Yaşam Merkezine",
+     "sonuc": "izinsiz hayvan girişi yapılamaz",
+     "istisna": "",
+     "alinti": "Özel Köpek Yaşam Merkezine izinsiz hayvan girişi yapılamaz."
+    },
+    {
+     "kime": "herkes",
+     "kosul": "Özel Köpek Yaşam Merkezinde",
+     "sonuc": "İTÜ Veteriner Birimi’nin bilgisi olmadan giriş ve besleme yapılamaz",
+     "istisna": "",
+     "alinti": "Özel Köpek Yaşam Merkezinde İTÜ Veteriner Birimi’nin bilgisi olmadan giriş ve besleme yapılamaz."
+    },
+    {
+     "kime": "herkes",
+     "kosul": "5199 sayılı Hayvanları Koruma Kanununun 6. ve Ek madde-1 maddeleri gereğince, küpesiz/mikroçipsiz/tasmasız olarak gezen köpekler varsa",
+     "sonuc": "öncelikle İTÜ Veteriner Birimi’ne haber verilerek, belediye ekipleri tarafından kampüs dışına çıkarılmasının sağlanması esastır",
+     "istisna": "",
+     "alinti": "5199 sayılı Hayvanları Koruma Kanununun 6. ve Ek madde-1 maddeleri gereğince, Küpesiz/mikroçipsiz/tasmasız olarak gezen köpeklerin öncelikle İTÜ Veteriner Birimi’ne haber verilerek, belediye ekipleri tarafından kampüs dışına çıkarılmasının sağlanması esastır."
+    },
+    {
+     "kime": "İTÜ yerleşkelerinde beslenen ve barındırılan kedi ve köpekler",
+     "kosul": "kontrolsüz üremeyi önlemek amacıyla",
+     "sonuc": "ilçe Veteriner İşleri Müdürlüğünce kısırlaştırılması esastır",
+     "istisna": "",
+     "alinti": "Kontrolsüz üremeyi önlemek amacıyla, İTÜ yerleşkelerinde beslenen ve barındırılan kedi ve köpeklerin ilçe Veteriner İşleri Müdürlüğünce kısırlaştırılması esastır."
+    },
+    {
+     "kime": "kampüste doğan yavrular ve anne",
+     "kosul": "doğum sonrası yavruların annesiz yaşayabilecek aylığa gelmesine kadar",
+     "sonuc": "kampüste kalmalarına izin verilir",
+     "istisna": "",
+     "alinti": "Kampüste doğan yavrular ve anne için, doğum sonrası yavruların annesiz yaşayabilecek aylığa gelmesine kadar kampüste kalmalarına izin verilir."
+    },
+    {
+     "kime": "yavrular",
+     "kosul": "annesiz yaşayabilecek aya geldiklerinde",
+     "sonuc": "rehabilitasyon süreçleri gerçekleştirilmek üzere, 5199 sayılı Hayvanları Koruma Kanununun 6. ve Ek madde-1 maddeleri gereğince, ilçe Veteriner İşleri Müdürlüğü tarafından alınır",
+     "istisna": "",
+     "alinti": "Yavrular, annesiz yaşayabilecek aya geldiklerinde rehabilitasyon süreçleri gerçekleştirilmek üzere, 5199 sayılı Hayvanları Koruma Kanununun 6. ve Ek madde-1 maddeleri gereğince, ilçe Veteriner İşleri Müdürlüğü tarafından alınır."
+    },
+    {
+     "kime": "sahipli hayvanlar",
+     "kosul": "Kamu konutları mevzuatı saklı olmak üzere, üniversite yerleşkelerinde kamu konutları haricinde",
+     "sonuc": "bakılması ve beslenmesi yasaktır",
+     "istisna": "",
+     "alinti": "Kamu konutları mevzuatı saklı olmak üzere Sahipli hayvanların üniversite yerleşkelerinde kamu konutları haricinde bakılması ve beslenmesi yasaktır."
+    },
+    {
+     "kime": "dışarıdan kendi ev hayvanı ile gelen kişiler",
+     "kosul": "kampüs içerisinde hayvanları ile ilgili yaşayacağı tüm sorun ve durumlar varsa",
+     "sonuc": "kendisinin sorumluluğundadır",
+     "istisna": "",
+     "alinti": "Dışarıdan kendi ev hayvanı ile gelen kişilerin kampüs içerisinde hayvanları ile ilgili yaşayacağı tüm sorun ve durumlar kendisinin sorumluluğundadır."
+    },
+    {
+     "kime": "hayvan sahipleri",
+     "kosul": "5199 sayılı Hayvanları Koruma Kanununun 5. Maddesi gereğince, sahip oldukları hayvanlardan kaynaklanan çevre kirliliğini ve insanlara verilebilecek zarar ve rahatsızlıkları varsa",
+     "sonuc": "önleyici tedbirler almakla yükümlü olup; zamanında ve yeterli seviyede tedbir alınmamasından kaynaklanan zararları tazmin etmek zorundadırlar",
+     "istisna": "",
+     "alinti": "5199 sayılı Hayvanları Koruma Kanununun 5. Maddesi gereğince hayvan sahipleri, sahip oldukları hayvanlardan kaynaklanan çevre kirliliğini ve insanlara verilebilecek zarar ve rahatsızlıkları önleyici tedbirler almakla yükümlü olup; zamanında ve yeterli seviyede tedbir alınmamasından kaynaklanan zararları tazmin etmek zorundadırlar."
+    },
+    {
+     "kime": "yerleşkelerde yaşanan hayvan konulu sorunlar ile ilgili ilk başvuru yapanlar",
+     "kosul": "",
+     "sonuc": "başvuru yerinin rektörlük olması esastır",
+     "istisna": "",
+     "alinti": "Yerleşkelerde yaşanan hayvan konulu sorunlar ile ilgili ilk başvuru yerinin rektörlük olması esastır."
+    },
+    {
+     "kime": "İTÜ Veteriner Birimi",
+     "kosul": "yalnızca medikal desteğe ihtiyacı olan bu yönerge kapsamındaki hayvanlar için",
+     "sonuc": "bakım ve tedavileri yapılır, sahipli ev hayvanları için destek sağlanamaz",
+     "istisna": "",
+     "alinti": "İTÜ Veteriner Biriminde yalnızca medikal desteğe ihtiyacı olan bu yönerge kapsamındaki hayvanların bakım ve tedavileri yapılır, sahipli ev hayvanları için destek sağlanamaz."
+    },
+    {
+     "kime": "herkes",
+     "kosul": "yalınca İTÜ Rektörlüğü tarafından belirlenen ve haritada işaretlenmiş olan beslenme üniteleri kullanılarak",
+     "sonuc": "hayvan besleme faaliyeti yapılır. Beslenme ünitelerinin dışında besleme yapılması yasaktır",
+     "istisna": "",
+     "alinti": "Yalnızca İTÜ Rektörlüğü tarafından belirlenen ve haritada işaretlenmiş olan beslenme üniteleri kullanılarak hayvan besleme faaliyeti yapılır. Beslenme ünitelerinin dışında besleme yapılması yasaktır."
+    },
+    {
+     "kime": "yerleşkelerde yaşanan trafik kazalarında bir hayvana çarpan ve/veya ona zarar veren sürücü",
+     "kosul": "",
+     "sonuc": "hayvanı en yakın veteriner hekim ya da tedavi ünitesine götürmek, götürülmesini sağlamak ve gerekli tedavi sürecini maddi olarak karşılamak zorundadır",
+     "istisna": "",
+     "alinti": "Yerleşkelerde yaşanan trafik kazalarında bir hayvana çarpan ve/veya ona zarar veren sürücü, hayvanı en yakın veteriner hekim ya da tedavi ünitesine götürmek, götürülmesini sağlamak ve gerekli tedavi sürecini maddi olarak karşılamak zorundadır."
+    },
+    {
+     "kime": "İTÜ yerleşkelerindeki hayvanlarla ilgili herkes",
+     "kosul": "5199 sayılı hayvanları koruma kanununun 14(a) maddesine göre",
+     "sonuc": "hayvanlara kasıtlı olarak kötü davranılamaz",
+     "istisna": "",
+     "alinti": "a) 5199 sayılı hayvanları koruma kanununun 14(a) maddesine göre hayvanlara kasıtlı olarak kötü davranılamaz."
+    },
+    {
+     "kime": "İTÜ yerleşkelerindeki herkes",
+     "kosul": "binalarda ve orta bahçelerde",
+     "sonuc": "hayvan beslenemez",
+     "istisna": "",
+     "alinti": "b) Binalarda ve orta bahçelerde hayvan beslenemez."
+    },
+    {
+     "kime": "İTÜ yerleşkelerindeki herkes",
+     "kosul": "bina kapılarından hayvanların çeşitli yöntemlerle binaya girişleri teşvik edilmek veya hayvan girişine izin vermek",
+     "sonuc": "teşvik edilemez, hayvan girişine izin verilmez",
+     "istisna": "",
+     "alinti": "c) Bina kapılarından hayvanların çeşitli yöntemlerle binaya girişleri teşvik edilemez, hayvan girişine izin verilmez."
+    },
+    {
+     "kime": "İTÜ yerleşkelerindeki herkes",
+     "kosul": "yerleşkelerde çiğ et ve et ürünleri ile kemikleri (et, tavuk, deniz ürünleri vb.) ile besleme yapılması",
+     "sonuc": "yasaktır",
+     "istisna": "",
+     "alinti": "d)Yerleşkelerde çiğ et ve et ürünleri ile kemikleri (et, tavuk, deniz ürünleri vb.) ile besleme yapılması yasaktır."
+    },
+    {
+     "kime": "İTÜ yerleşkelerindeki herkes",
+     "kosul": "5199 sayılı Hayvanları Koruma Kanununun 6. Maddesi gereğince yerleşkelere dışarıdan sahipsiz hayvan getirilmek",
+     "sonuc": "getirilemez",
+     "istisna": "",
+     "alinti": "e) 5199 sayılı Hayvanları Koruma Kanununun 6. Maddesi gereğince Yerleşkelere dışarıdan sahipsiz hayvan getirilemez."
+    },
+    {
+     "kime": "İTÜ yerleşkelerindeki herkes",
+     "kosul": "5199 sayılı Hayvanları Koruma Kanununun 5, 6 ve 14(n) Maddesi gereğince sahipli veya sahipsiz hayvan getirip yerleşkelere bırakılmak",
+     "sonuc": "bırakılamaz",
+     "istisna": "",
+     "alinti": "f) 5199 sayılı Hayvanları Koruma Kanununun 5, 6 ve 14(n) Maddesi gereğince sahipli veya sahipsiz hayvan getirip yerleşkelere bırakılamaz."
+    },
+    {
+     "kime": "İTÜ yerleşkelerindeki herkes",
+     "kosul": "Özel Köpek Yaşam Merkezine izinsiz hayvan girişi yapılması",
+     "sonuc": "yapılamaz",
+     "istisna": "",
+     "alinti": "g) Özel Köpek Yaşam Merkezine izinsiz hayvan girişi yapılamaz."
+    },
+    {
+     "kime": "İTÜ yerleşkelerindeki herkes",
+     "kosul": "Özel Köpek Yaşam Merkezinde İTÜ Veteriner Birimi’nin bilgisi olmadan giriş ve besleme yapılması",
+     "sonuc": "yapılamaz",
+     "istisna": "",
+     "alinti": "h) Özel Köpek Yaşam Merkezinde İTÜ Veteriner Birimi’nin bilgisi olmadan giriş ve besleme yapılamaz."
+    },
+    {
+     "kime": "İTÜ yerleşkelerindeki herkes",
+     "kosul": "5199 sayılı Hayvanları Koruma Kanununun 6. ve Ek madde-1 maddeleri gereğince, küpesiz/mikroçipsiz/tasmasız olarak gezen köpeklerin öncelikle İTÜ Veteriner Birimi’ne haber verilmesi",
+     "sonuc": "belediye ekipleri tarafından kampüs dışına çıkarılmasının sağlanması esastır",
+     "istisna": "",
+     "alinti": "i) 5199 sayılı Hayvanları Koruma Kanununun 6. ve Ek madde-1 maddeleri gereğince, Küpesiz/mikroçipsiz/tasmasız olarak gezen köpeklerin öncelikle İTÜ Veteriner Birimi’ne haber verilerek, belediye ekipleri tarafından kampüs dışına çıkarılmasının sağlanması esastır."
+    },
+    {
+     "kime": "İTÜ yerleşkelerinde beslenen ve barındırılan kedi ve köpekler",
+     "kosul": "kontrolsüz üremeyi önlemek amacıyla",
+     "sonuc": "ilçe Veteriner İşleri Müdürlüğünce kısırlaştırılması esastır",
+     "istisna": "",
+     "alinti": "j) Kontrolsüz üremeyi önlemek amacıyla, İTÜ yerleşkelerinde beslenen ve barındırılan kedi ve köpeklerin ilçe Veteriner İşleri Müdürlüğünce kısırlaştırılması esastır."
+    },
+    {
+     "kime": "kampüste doğan yavrular ve anne",
+     "kosul": "doğum sonrası yavruların annesiz yaşayabilecek aylık bir yaşa gelene kadar",
+     "sonuc": "kampüste kalmalarına izin verilir",
+     "istisna": "",
+     "alinti": "k) Kampüste doğan yavrular ve anne için, doğum sonrası yavruların annesiz yaşayabilecek aylığa gelmesine kadar kampüste kalmalarına izin verilir."
+    },
+    {
+     "kime": "yavrular",
+     "kosul": "annesiz yaşayabilecek aya geldiklerinde",
+     "sonuc": "rehabilitasyon süreçleri gerçekleştirilmek üzere, 5199 sayılı Hayvanları Koruma Kanununun 6. ve Ek madde-1 maddeleri gereğince, ilçe Veteriner İşleri Müdürlüğü tarafından alınırlar",
+     "istisna": "",
+     "alinti": "Yavrular, annesiz yaşayabilecek aya geldiklerinde rehabilitasyon süreçleri gerçekleştirilmek üzere, 5199 sayılı Hayvanları Koruma Kanununun 6. ve Ek madde-1 maddeleri gereğince, ilçe Veteriner İşleri Müdürlüğü tarafından alınır."
+    },
+    {
+     "kime": "sahipli hayvanlar",
+     "kosul": "Kamu konutları mevzuatı saklı olmak üzere üniversite yerleşkelerinde kamu konutları haricinde bakılması ve beslenmesi",
+     "sonuc": "yasaktır",
+     "istisna": "",
+     "alinti": "l) Kamu konutları mevzuatı saklı olmak üzere Sahipli hayvanların üniversite yerleşkelerinde kamu konutları haricinde bakılması ve beslenmesi yasaktır."
+    },
+    {
+     "kime": "dışarıdan kendi ev hayvanı ile gelen kişiler",
+     "kosul": "kampüs içerisinde hayvanları ile ilgili yaşayacağı tüm sorun ve durumlar",
+     "sonuc": "kendisinin sorumluluğundadır",
+     "istisna": "",
+     "alinti": "m) Dışarıdan kendi ev hayvanı ile gelen kişilerin kampüs içerisinde hayvanları ile ilgili yaşayacağı tüm sorun ve durumlar kendisinin sorumluluğundadır."
+    },
+    {
+     "kime": "hayvan sahipleri",
+     "kosul": "5199 sayılı Hayvanları Koruma Kanununun 5. Maddesi gereğince, sahip oldukları hayvanlardan kaynaklanan çevre kirliliğini ve insanlara verilebilecek zarar ve rahatsızlıkları önleyici tedbirler alınmaması",
+     "sonuc": "zamanında ve yeterli seviyede tedbir alınmamasından kaynaklanan zararları tazmin etmek zorundadırlar",
+     "istisna": "",
+     "alinti": "n) 5199 sayılı Hayvanları Koruma Kanununun 5. Maddesi gereğince hayvan sahipleri, sahip oldukları hayvanlardan kaynaklanan çevre kirliliğini ve insanlara verilebilecek zarar ve rahatsızlıkları önleyici tedbirler almakla yükümlü olup; zamanında ve yeterli seviyede tedbir alınmamasından kaynaklanan zararları tazmin etmek zorundadırlar."
+    },
+    {
+     "kime": "yerleşkelerde yaşanan hayvan konulu sorunlarla ilgili ilk başvuru yapanlar",
+     "kosul": "",
+     "sonuc": "yerinin rektörlük olması esastır",
+     "istisna": "",
+     "alinti": "o) Yerleşkelerde yaşanan hayvan konulu sorunlar ile ilgili ilk başvuru yerinin rektörlük olması esastır."
+    },
+    {
+     "kime": "İTÜ Veteriner Birimi",
+     "kosul": "yalnızca medikal desteğe ihtiyacı olan bu yönerge kapsamındaki hayvanların bakım ve tedavileri",
+     "sonuc": "yapılır, sahipli ev hayvanları için destek sağlanamaz",
+     "istisna": "",
+     "alinti": "p) İTÜ Veteriner Biriminde yalnızca medikal desteğe ihtiyacı olan bu yönerge kapsamındaki hayvanların bakım ve tedavileri yapılır, sahipli ev hayvanları için destek sağlanamaz."
+    },
+    {
+     "kime": "İTÜ yerleşkelerindeki herkes",
+     "kosul": "yalnızca İTÜ Rektörlüğü tarafından belirlenen ve haritada işaretlenmiş olan beslenme üniteleri kullanılarak hayvan besleme faaliyeti yapılması",
+     "sonuc": "besleme faaliyeti yapılır",
+     "istisna": "",
+     "alinti": "r) Yalnızca İTÜ Rektörlüğü tarafından belirlenen ve haritada işaretlenmiş olan beslenme üniteleri kullanılarak hayvan besleme faaliyeti yapılır."
+    },
+    {
+     "kime": "İTÜ yerleşkelerindeki herkes",
+     "kosul": "beslenme ünitelerinin dışında besleme yapılması",
+     "sonuc": "yasaktır",
+     "istisna": "",
+     "alinti": "Beslenme ünitelerinin dışında besleme yapılması yasaktır."
+    },
+    {
+     "kime": "yerleşkelerde yaşanan trafik kazalarında bir hayvana çarpan ve/veya ona zarar veren sürücü",
+     "kosul": "",
+     "sonuc": "hayvanı en yakın veteriner hekim ya da tedavi ünitesine götürmek, götürülmesini sağlamak ve gerekli tedavi sürecini maddi olarak karşılamak zorundadır",
+     "istisna": "",
+     "alinti": "s) Yerleşkelerde yaşanan trafik kazalarında bir hayvana çarpan ve/veya ona zarar veren sürücü, hayvanı en yakın veteriner hekim ya da tedavi ünitesine götürmek, götürülmesini sağlamak ve gerekli tedavi sürecini maddi olarak karşılamak zorundadır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Kampüste kediyi veya köpeği besleyebilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Sokağından bir kediyi kampüste getirip bırakabilir miyim?",
+     "kural": 7
+    },
+    {
+     "soru": "Kedi veya köpek yavrusu doğarsa ne kadar süre kampüste kalabilir?",
+     "kural": 12
+    },
+    {
+     "soru": "Kampüste hayvan yemeği bırakabilir miyim?",
+     "kural": 19
+    },
+    {
+     "soru": "Kampüste hayvan yaralansa kim sorumludur?",
+     "kural": 20
+    },
+    {
+     "soru": "Ev hayvanımı kampüste götürebilir miyim?",
+     "kural": 15
+    },
+    {
+     "soru": "Hayvanlara kötü davranabilir miyim?",
+     "kural": 2
+    }
+   ]
+  },
+  "kampus-hayvanlari-yonerge_madde_10": {
+   "hash": "1167dcecf344",
+   "etiket": "Madde 10",
+   "baslik": "Kampüs Hayvanları Komisyonu Görevleri",
+   "kurallar": [
+    {
+     "kime": "Üniversite kampüs hayvanları komisyonu",
+     "kosul": "genel sekreterin başkanlığında",
+     "sonuc": "sadece hayvanların korunması ve mevcut sorunlar ile çözümlerine yönelik olmak üzere toplanır",
+     "istisna": "",
+     "alinti": "Üniversite kampüs hayvanları komisyonu, genel sekreterin başkanlığında, sadece hayvanların korunması ve mevcut sorunlar ile çözümlerine yönelik olmak üzere toplanır."
+    },
+    {
+     "kime": "Genel Sekreter Yardımcısı",
+     "kosul": "Kampüs Hayvanları Komisyonu toplantılarına",
+     "sonuc": "katılır",
+     "istisna": "",
+     "alinti": "Bu toplantılara; a) Genel Sekreter Yardımcısı"
+    },
+    {
+     "kime": "Sağlık Kültür ve Spor Daire Başkanı",
+     "kosul": "Kampüs Hayvanları Komisyonu toplantılarına",
+     "sonuc": "katılır",
+     "istisna": "",
+     "alinti": "b) Sağlık Kültür ve Spor Daire Başkanı"
+    },
+    {
+     "kime": "Hukuk Müşaviri",
+     "kosul": "Kampüs Hayvanları Komisyonu toplantılarına",
+     "sonuc": "katılır",
+     "istisna": "",
+     "alinti": "c) Hukuk Müşaviri"
+    },
+    {
+     "kime": "Güvenlik Müdürü",
+     "kosul": "Kampüs Hayvanları Komisyonu toplantılarına",
+     "sonuc": "katılır",
+     "istisna": "",
+     "alinti": "d) Güvenlik Müdürü"
+    },
+    {
+     "kime": "Veteriner Birimi Birim Sorumlusu",
+     "kosul": "Kampüs Hayvanları Komisyonu toplantılarına",
+     "sonuc": "katılır",
+     "istisna": "",
+     "alinti": "e) Veteriner Birimi Birim Sorumlusu"
+    },
+    {
+     "kime": "Biyolojik çeşitlilik ve ekosistemlerin korunması ve sürdürülebilir kullanımı komisyon üyesi 1 akademik personel ve Hayvanları koruma ile ilgili faaliyetlere katılan 1 akademik personel",
+     "kosul": "Kampüs Hayvanları Komisyonu toplantılarına",
+     "sonuc": "toplamda 2 akademik personel olarak katılır",
+     "istisna": "",
+     "alinti": "f) Biyolojik çeşitlilik ve ekosistemlerin korunması ve sürdürülebilir kullanımı komisyon üyesi 1 akademik personel ve Hayvanları koruma ile ilgili faaliyetlere katılan 1 akademik personel olmak üzere toplamda 2 akademik personel"
+    },
+    {
+     "kime": "Sağlık Kültür Spor Daire Başkanlığına bağlı ilgili öğrenci kulübü üyesi veya Veteriner Birimi Yarı zamanlı öğrencilerinden olmak üzere 1 öğrenci",
+     "kosul": "Kampüs Hayvanları Komisyonu toplantılarına",
+     "sonuc": "katılır",
+     "istisna": "",
+     "alinti": "g) Sağlık Kültür Spor Daire Başkanlığına bağlı ilgili öğrenci kulübü üyesi veya Veteriner Birimi Yarı zamanlı öğrencilerinden olmak üzere 1 öğrenci katılır."
+    },
+    {
+     "kime": "Kampüs Hayvanları Komisyonu",
+     "kosul": "Hayvanların korunması, sorunların tespiti ve çözümlerini karara bağlamak üzere",
+     "sonuc": "kampüs hayvanlarının korunması ve barındırılmasında yasal temsilciliği niteliği ile bu yönerge ve 5199 sayılı kanunda belirtilenleri yerine getirir",
+     "istisna": "",
+     "alinti": "a) Kampüs hayvanlarının korunması ve barındırılmasında yasal temsilciliği niteliği ile bu yönerge ve 5199 sayılı kanunda belirtilenleri yerine getirmek,"
+    },
+    {
+     "kime": "Kampüs Hayvanları Komisyonu",
+     "kosul": "Yerleşke sınırları içinde hayvanların korunmasına ilişkin ve sahipsiz hayvanlardan kaynaklı sorunları belirlemek",
+     "sonuc": "sorunların çözüm tekliflerini içeren 3 aylık, 6 aylık, yıllık plan ve projeler yapar",
+     "istisna": "",
+     "alinti": "b) Yerleşke sınırları içinde hayvanların korunmasına ilişkin ve sahipsiz hayvanlardan kaynaklı sorunları belirleyip, sorunların çözüm tekliflerini içeren 3 aylık, 6 aylık, yıllık plan ve projeler yapmak,"
+    },
+    {
+     "kime": "Kampüs Hayvanları Komisyonu",
+     "kosul": "yıllık hedef raporlarını hazırlayıp Rektörlüğün olumlu görüşünü almak",
+     "sonuc": "insan, hayvan ve çevre sağlığına ilişkin her türlü önemi alır",
+     "istisna": "",
+     "alinti": "yıllık hedef raporları hazırlayıp Rektörlüğün olumlu görüşünü alarak insan, hayvan ve çevre sağlığına ilişkin her türlü önlemi almak,"
+    },
+    {
+     "kime": "Kampüs Hayvanları Komisyonu",
+     "kosul": "",
+     "sonuc": "Hayvan sevgisi, korunması ve yaşatılması ile ilgili eğitici faaliyetler düzenlemek ile görevli ve yükümlüdür",
+     "istisna": "",
+     "alinti": "c) Hayvan sevgisi, korunması ve yaşatılması ile ilgili eğitici faaliyetler düzenlemek ile görevli ve yükümlüdür."
+    },
+    {
+     "kime": "Kampüs Hayvanları Komisyonu",
+     "kosul": "Hayvanların korunması, sorunların tespiti ve çözümlerini karara bağlamak üzere",
+     "sonuc": "Komisyonun görevleri yürütülür",
+     "istisna": "",
+     "alinti": "(2) Hayvanların korunması, sorunların tespiti ve çözümlerini karara bağlamak üzere Kampüs Hayvanları Komisyonunun görevleri şunlardır;"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Komisyon toplantısına kimler girebilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Komisyon ne zaman toplanır?",
+     "kural": 1
+    },
+    {
+     "soru": "Komisyonun başkanı kim olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Komisyon ne iş yapar?",
+     "kural": 9
+    },
+    {
+     "soru": "Komisyon hangi planları hazırlar?",
+     "kural": 10
+    },
+    {
+     "soru": "Komisyon raporu kimden onaylanır?",
+     "kural": 11
+    },
+    {
+     "soru": "Komisyon eğitim düzenleyebilir mi?",
+     "kural": 12
+    }
+   ]
+  },
+  "kampus-hayvanlari-yonerge_madde_11": {
+   "hash": "76fb5fc680dc",
+   "etiket": "Madde 11",
+   "baslik": "Hayvan Bakım Gönüllüleri Görev ve Sorumlulukları",
+   "kurallar": [
+    {
+     "kime": "idari ve akademik personel ile öğrenciler",
+     "kosul": "üniversitenin yerleşkelerindeki tüm binalar için",
+     "sonuc": "en az bir hayvan bakım gönüllüsü belirlenmesi; bakım ve beslenmeden sağlık kontrollerine kadar bu kişilerden gönüllülük esasına dayalı yardım alınması sağlanır",
+     "istisna": "",
+     "alinti": "Üniversitenin yerleşkelerindeki tüm binalar için idari ve akademik personel ile öğrencilerden olmak üzere en az bir hayvan bakım gönüllüsü belirlenmesi; bakım ve beslenmeden sağlık kontrollerine kadar bu kişilerden gönüllülük esasına dayalı yardım alınması sağlanır."
+    },
+    {
+     "kime": "talebi onaylanan kişiler",
+     "kosul": "hayvan bakım gönüllüsü olarak onaylanmış olmak",
+     "sonuc": "yönerge ve genel kampüs kurallarına uyacaklarına ilişkin bir taahhütname imzalar ve kendilerine Hayvan Bakım Gönüllüsü kartı verilir",
+     "istisna": "",
+     "alinti": "Talebi onaylanan kişiler yönerge ve genel kampüs kurallarına uyacaklarına ilişkin bir taahhütname imzalar ve kendilerine Hayvan Bakım Gönüllüsü kartı verilir."
+    },
+    {
+     "kime": "Hayvan Bakım Gönüllüleri",
+     "kosul": "yerleşkedeki sahipsiz hayvanların özellikle kedi ve köpeklerin beslenme ve bakım süreçleri, aşılama ve kısırlaştırılma faaliyetlerinin takibi ve sahiplendirme çalışmaları",
+     "sonuc": "Üniversite Veteriner Birimi ile iş birliği içinde çalışmak",
+     "istisna": "",
+     "alinti": "Yerleşkedeki sahipsiz hayvanların özellikle kedi ve köpeklerin beslenme ve bakım süreçleri, aşılama ve kısırlaştırılma faaliyetlerinin takibi ve sahiplendirme çalışmalarında Üniversitemiz Veteriner Birimi ile iş birliği içinde çalışmakla,"
+    },
+    {
+     "kime": "Hayvan Bakım Gönüllüleri",
+     "kosul": "yerleşke içindeki yemekhane, kantin ve benzeri alanlardaki artık gıdalardan sahipsiz hayvanların faydalanmasını sağlamak",
+     "sonuc": "Üniversite Genel Sekreterliği ile koordineli çalışmak",
+     "istisna": "",
+     "alinti": "Yerleşke içindeki yemekhane, kantin ve benzeri alanlardaki artık gıdalardan sahipsiz hayvanların faydalanmasını sağlamak amacıyla Üniversitemiz Genel Sekreterliği ile koordineli çalışmakla,"
+    },
+    {
+     "kime": "Hayvan Bakım Gönüllüleri",
+     "kosul": "bir yıl boyunca yaptıkları çalışmalar",
+     "sonuc": "kasım ayı içerisinde bir rapor ya da dilekçe halinde Üniversite Genel Sekreterliğine vermek",
+     "istisna": "",
+     "alinti": "Bir yıl boyunca yaptıkları çalışmaları kasım ayı içerisinde bir rapor ya da dilekçe halinde Üniversitemiz Genel Sekreterliğine vermekle,"
+    },
+    {
+     "kime": "Hayvan Bakım Gönüllüleri",
+     "kosul": "kampüs içindeki sahipsiz ve güçten düşmüş hayvanlara destek sağlamak amacıyla",
+     "sonuc": "Veteriner Birimi ve Özel Köpek Yaşam Merkezi yararına sosyal etkinlikler düzenlenmesine katkı sunmak",
+     "istisna": "",
+     "alinti": "Kampüs içindeki sahipsiz ve güçten düşmüş hayvanlara destek sağlamak amacıyla Veteriner Birimi ve Özel Köpek Yaşam Merkezi yararına sosyal etkinlikler düzenlenmesine katkı sunmakla,"
+    },
+    {
+     "kime": "Hayvan Bakım Gönüllüleri",
+     "kosul": "kampüste sahipsiz ve yardıma muhtaç hayvanların korunması ile ilgili konularda öğrencileri ve yerleşke sakinlerini bilinçlendirmek",
+     "sonuc": "broşür ve benzeri yayınlar hazırlamak ya da hazırlanmasına katkıda bulunmak",
+     "istisna": "",
+     "alinti": "Kampüste sahipsiz ve yardıma muhtaç hayvanların korunması ile ilgili konularda öğrencileri ve yerleşke sakinlerini bilinçlendirmek amacıyla broşür ve benzeri yayınlar hazırlamak ya da hazırlanmasına katkıda bulunmakla görevlidir."
+    },
+    {
+     "kime": "Hayvan Bakım Gönüllüleri",
+     "kosul": "yıl boyunca görevlerine devam edebilmeleri için",
+     "sonuc": "Yıl içerisinde Üniversite Genel Sekreterlik ve Veteriner Birimi tarafından planlanarak düzenlenen en az bir eğitime katılmaları gerekir",
+     "istisna": "",
+     "alinti": "Yıl içerisinde Üniversite Genel Sekreterlik ve Veteriner Birimi tarafından planlanarak düzenlenen en az bir eğitime katılmaları gerekir."
+    },
+    {
+     "kime": "Hayvan Bakım Gönüllüleri",
+     "kosul": "görevleri süresince",
+     "sonuc": "kendilerine verilen görev kimlik kartlarını yanlarında taşımakla yükümlüdürler",
+     "istisna": "",
+     "alinti": "Hayvan Bakım Gönüllüleri görevleri süresince kendilerine verilen görev kimlik kartlarını yanlarında taşımakla yükümlüdürler."
+    },
+    {
+     "kime": "olumlu katkı ve faaliyetlerde bulunan gönüllüler",
+     "kosul": "görev süresi sonunda",
+     "sonuc": "kimlik kartları her yılın en geç şubat ayında yenilenir",
+     "istisna": "",
+     "alinti": "Görev süresi sonunda sahipsiz hayvanların korunmasına yönelik olumlu katkı ve faaliyetlerde bulunan gönüllülerin kimlik kartları her yılın en geç şubat ayında yenilenir."
+    },
+    {
+     "kime": "hayvanların korunmasına ilişkin görevlerini kötüye kullandıkları tespit edilen kişiler",
+     "kosul": "görevlerini kötüye kullandıkları tespit edilmiş olmak",
+     "sonuc": "görev kimlikleri iptal edilir ve yeniden görevlendirilmezler",
+     "istisna": "",
+     "alinti": "Ancak, hayvanların korunmasına ilişkin görevlerini kötüye kullandıkları tespit edilen kişilerin görev kimlikleri iptal edilir ve yeniden görevlendirilmezler."
+    },
+    {
+     "kime": "Kendi isteğiyle Hayvan Bakım Gönüllüsü olacak kişiler",
+     "kosul": "Hayvan Bakım Gönüllüsü olmak istiyor",
+     "sonuc": "Her yıl en geç şubat ayında bir dilekçe ile bağlı oldukları birim, bölüm ve fakültelere taleplerini iletmeleri gerekir",
+     "istisna": "",
+     "alinti": "(2) Kendi isteğiyle Hayvan Bakım Gönüllüsü olacak kişilerin bu taleplerini her yıl en geç şubat ayında olmak üzere bir dilekçe ile bağlı oldukları birim, bölüm ve fakültelerine iletmeleri gerekir."
+    },
+    {
+     "kime": "Hayvan bakım gönüllüsü olacak kişiler",
+     "kosul": "Taleplerin Sağlık Kültür ve Spor Daire Başkanlığına iletilmesinin ardından",
+     "sonuc": "Genel Sekreterin onayı ile belirlenir ve ilgili birimlere bildirilir",
+     "istisna": "",
+     "alinti": "Taleplerin Sağlık Kültür ve Spor Daire Başkanlığına iletilmesinin ardından hayvan bakım gönüllüsü olacak kişiler genel sekreterin onayı ile belirlenir ve ilgili birimlere bildirilir."
+    },
+    {
+     "kime": "Hayvan Bakım Gönüllüleri",
+     "kosul": "Yıl boyunca görevlerine devam edebilmeleri için",
+     "sonuc": "Sorumlulukları yerine getirmeleri gerekir",
+     "istisna": "",
+     "alinti": "(4) Hayvan Bakım Gönüllülerinin yıl boyunca görevlerine devam edebilmeleri için sorumlulukları şunlardır;"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Gönüllü olmak için ne zaman başvurmalıyım?",
+     "kural": null
+    },
+    {
+     "soru": "Onaylandığında ne imzalamam gerekiyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Kartımı ne zaman yeniletebilirim?",
+     "kural": 10
+    },
+    {
+     "soru": "Eğitime katılmak zorunlu muyu?",
+     "kural": 8
+    },
+    {
+     "soru": "Kartımı her zaman yanımda tutmalı mıyım?",
+     "kural": 9
+    },
+    {
+     "soru": "Raporu hangi ayda verirmişim?",
+     "kural": 5
+    },
+    {
+     "soru": "Kötü kullanırsam ne olur?",
+     "kural": 11
+    }
+   ]
+  },
+  "kampus-hayvanlari-yonerge_madde_12": {
+   "hash": "d6d5644e2e20",
+   "etiket": "Madde 12",
+   "baslik": "Yaptırım",
+   "kurallar": [
+    {
+     "kime": "kurallara uymayanlar",
+     "kosul": "yukarıda belirtilen kurallara uyulmaması durumunda",
+     "sonuc": "geçerli ve tabi oldukları disiplin hükümlerinin yanında bu yönergenin dayanak maddesinde belirtilen mevzuat hükümleri uyarınca idari ve cezai yaptırımlar uygulanacaktır",
+     "istisna": "",
+     "alinti": "Yukarıda belirtilen kurallara uyulmaması durumunda, kurallara uymayanlar hakkında, geçerli ve tabi oldukları disiplin hükümlerinin yanında bu yönergenin dayanak maddesinde belirtilen mevzuat hükümleri uyarınca idari ve cezai yaptırımlar uygulanacaktır."
+    },
+    {
+     "kime": "kampüslere hayvan terk eden veya bırakanlar",
+     "kosul": "kampüslere hayvan terk ettiği veya bıraktığı tespit edilmesi",
+     "sonuc": "Cumhuriyet Savcılıklarına bildirilecektir",
+     "istisna": "",
+     "alinti": "Ayrıca kampüslere hayvan terk ettiği veya bıraktığı tespit edilenler Cumhuriyet Savcılıklarına bildirilecektir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Kampüs kurallarına uymayanlara ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Kampüste hayvanı terk eden kimseye ne yapılır?",
+     "kural": 2
+    },
+    {
+     "soru": "Hayvanı kampüste bırakıp gidenler hakkında ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Kampüs kurallarını bozanlara ceza verilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Hayvanı kampüste bırakıp kaçanlar bildirilir mi?",
+     "kural": 2
+    }
+   ]
+  },
+  "kampus-hayvanlari-yonerge_madde_13": {
+   "hash": "8ea5200a28d8",
+   "etiket": "Madde 13",
+   "baslik": "Rehabilitasyon",
+   "kurallar": [
+    {
+     "kime": "hayvanların rehabilitasyonu için sorumlu olanlar",
+     "kosul": "profil belirlenmesi, sosyalizasyon gibi seçenekler için profesyonel eğitmenlerden yardım alınmak istenildiğinde",
+     "sonuc": "konusunda profesyonel eğitmenlerden yardım alınabilir",
+     "istisna": "",
+     "alinti": "Hayvanların rehabilitasyonu amacıyla, profil belirlenmesi, sosyalizasyon gibi seçenekler için konusunda profesyonel eğitmenlerden yardım alınabilir."
+    },
+    {
+     "kime": "rehabilitasyon hizmeti verenler",
+     "kosul": "çeşitli kurum ve kişilerden sponsorluk bulunduğu takdirde",
+     "sonuc": "rehabilitasyon hizmeti gerçekleşir",
+     "istisna": "",
+     "alinti": "Rehabilitasyon hizmeti, çeşitli kurum ve kişilerden sponsorluk bulunduğu takdirde gerçekleşir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Hayvanların profilini belirlemek için yardım alabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Sosyalizasyon konusunda eğitmen desteği alabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Rehabilitasyon hizmeti nasıl sağlanır?",
+     "kural": 2
+    },
+    {
+     "soru": "Sponsor olursa hayvan rehabilitasyonu olur mu?",
+     "kural": 2
+    }
+   ]
+  },
+  "kampus-hayvanlari-yonerge_madde_14": {
+   "hash": "d117d916975f",
+   "etiket": "Madde 14",
+   "baslik": "Güvenlik",
+   "kurallar": [
+    {
+     "kime": "İTÜ Güvenlik Müdürlüğü ve İTÜ Veteriner Birimi",
+     "kosul": "Özel Köpek Yaşam Merkezi'nde köpeklerin arasında yaşanabilecek kanibalizm, dışarıdan yapılacak müdahaleler, köpeklerin sağlık durumları için beslenmelerinin ve temizlik işlerinin takibi ve acil durumlarda gerekli müdahalenin zamanında yapılması gibi sebeplerle",
+     "sonuc": "24 saat kamera sistemi ile aktif olarak izlenir",
+     "istisna": "",
+     "alinti": "Özel Köpek Yaşam Merkezi, köpeklerin arasında yaşanabilecek kanibalizm, dışarıdan yapılacak müdahaleler, köpeklerin sağlık durumları için beslenmelerinin ve temizlik işlerinin takibi ve acil durumlarda gerekli müdahalenin zamanında yapılması gibi sebeplerle, 24 saat kamera sistemi ile İTÜ Güvenlik Müdürlüğü ve İTÜ Veteriner Birimi tarafından aktif olarak izlenir."
+    }
+   ],
+   "sorular": []
+  },
+  "kampus-hayvanlari-yonerge_madde_15": {
+   "hash": "9cbed21ef3b1",
+   "etiket": "Madde 15",
+   "baslik": "Hüküm bulunmayan haller",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Kampüs Hayvanları Yönergesi kapsamındaki ilgili taraflar",
+     "kosul": "Yönergede hüküm bulunmayan haller",
+     "sonuc": "İlgili diğer mevzuat hükümleri ve Senato kararları uygulanır",
+     "istisna": "",
+     "alinti": "Bu Yönergede hüküm bulunmayan hallerde, ilgili diğer mevzuat hükümleri ve Senato kararları uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönergede yazmadığı bir durum olursa ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Kampüs hayvanlarıyla ilgili bir konuda bu yönergede kural yoksa hangi kurallar geçerli olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönergede yoksa senato kararı mı uygulanır?",
+     "kural": 1
+    }
+   ]
+  },
+  "kampus-hayvanlari-yonerge_madde_16": {
+   "hash": "b1fa81124775",
+   "etiket": "Madde 16",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Kampüs Hayvanları Yönergesi",
+     "kosul": "Üniversite Senatosunun 17.04.2025 tarih ve 879 sayılı toplantısında kabul edilmesi",
+     "sonuc": "Yönerge yürürlüğe girmiştir",
+     "istisna": "",
+     "alinti": "Bu Yönerge, Üniversite Senatosunun 17.04.2025 tarih ve 879 sayılı toplantısında kabul edilerek yürürlüğe girmiştir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu kurallar ne zaman geçerli oldu?",
+     "kural": 1
+    },
+    {
+     "soru": "Kampüs hayvanları yönergesi hangi toplantıda onaylandı?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönerge hangi tarihte yürürlüğe girdi?",
+     "kural": 1
+    },
+    {
+     "soru": "Kampüs hayvanlarıyla ilgili kurallar kim tarafından kabul edildi?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu yönerge artık uygulanıyor mu?",
+     "kural": 1
+    }
+   ]
+  },
+  "kampus-hayvanlari-yonerge_madde_17": {
+   "hash": "f3e1fa15d1af",
+   "etiket": "Madde 17",
+   "baslik": "Yürürlükten Kaldırılan Yönerge",
+   "kurallar": [
+    {
+     "kime": "İTÜ Kampüs Hayvanları Yönergesi",
+     "kosul": "20.06.2019 tarih ve 704 sayılı Üniversitesi Senatosu toplantısında kabul edilerek yürürlüğe girmiş olması",
+     "sonuc": "yürürlükten kaldırılmıştır",
+     "istisna": "",
+     "alinti": "Bu Yönerge ile Üniversite Senatosunun 20.06.2019 tarih ve 704 sayılı toplantısında kabul edilerek yürürlüğe giren İTÜ Kampüs Hayvanları Yönergesi yürürlükten kaldırılmıştır."
+    }
+   ],
+   "sorular": []
+  },
+  "kampus-hayvanlari-yonerge_madde_18": {
+   "hash": "d7d0628408a9",
+   "etiket": "Madde 18",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "Rektör",
+     "kosul": "",
+     "sonuc": "Bu yönerge hükümlerini yürütür.",
+     "istisna": "",
+     "alinti": "Bu yönerge hükümlerini Rektör yürütür."
+    },
+    {
+     "kime": "İnsan, hayvan, çevre sağlığı",
+     "kosul": "İTÜ yerleşkelerinde yaşayan hayvanların refahı, beslenme ve barınma ihtiyaçlarının olanaklar ölçüsünde karşılanması, yerleşke içerisinde bulunan mensuplara zarar vermelerinin önlenmesi ve tüm bu süreçlerinin kontrolünün sağlanması amacıyla",
+     "sonuc": "İTÜ Kampüs Hayvanları Yönergesi yürürlüğe konulmuştur.",
+     "istisna": "",
+     "alinti": "İnsan, hayvan, çevre sağlığı gözetilmek kaydıyla İstanbul Teknik Üniversitesi (İTÜ) yerleşkelerinde yaşayan hayvanların refahı, beslenme ve barınma ihtiyaçlarının olanaklar ölçüsünde karşılanması, yerleşke içerisinde bulunan mensuplara zarar vermelerinin önlenmesi ve tüm bu süreçlerinin kontrolünün sağlanması amacıyla yürürlüğe konulan “İTÜ Kampüs Hayvanları Yönergesi”"
+    },
+    {
+     "kime": "Hayvan Bakım Gönüllüsü olmak isteyen kişi",
+     "kosul": "İlgili maddelerin uyarınca Hayvan Bakım Gönüllüsü olma talebinde bulunması",
+     "sonuc": "Tarafına yüklenecek ve söz konusu yönergede mevcut bulunan tüm görev ve sorumlulukları eksiksiz yerine getireceğini taahhüt eder.",
+     "istisna": "",
+     "alinti": "Bu talebime karşılık; tarafıma yüklenecek ve söz konusu yönergede mevcut bulunan tüm görev ve sorumlulukları eksiksiz yerine getireceğimi"
+    },
+    {
+     "kime": "Hayvan Bakım Gönüllüsü",
+     "kosul": "Aksi durumda (tüm görev ve sorumlulukları eksiksiz yerine getirmemesi)",
+     "sonuc": "Yönergede mevcut cezai yaptırımların tarafına uygulanmasını kabul ve taahhüt eder.",
+     "istisna": "",
+     "alinti": "aksi durumda yine yönergede mevcut cezai yaptırımların tarafıma uygulanmasını kabul ve taahhüt ederim."
+    },
+    {
+     "kime": "gönüllü",
+     "kosul": "",
+     "sonuc": "Adı Soyadı Bağlı Olduğu Birim Tarih İmza bilgilerini belgesinde belirtir",
+     "istisna": "",
+     "alinti": "Adı Soyadı Bağlı Olduğu Birim Tarih İmza"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Kampüs hayvanlarına bakmak için gönüllü olmak istiyorum, ne yapmalıyım?",
+     "kural": 3
+    },
+    {
+     "soru": "Gönüllü olarak hayvanlara bakarken sorumluluklarım neler?",
+     "kural": 3
+    },
+    {
+     "soru": "Görevlerimi yapmazsam ne olur?",
+     "kural": 4
+    },
+    {
+     "soru": "Bu kuralları kim yürütüyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Hayvan bakım gönüllüsü olmak için ne taahhüt ediyorum?",
+     "kural": 3
+    }
+   ]
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "genel": false,
+  "grup": "kampüs hayvanları",
+  "anahtar": [
+   "kampüs",
+   "köpek",
+   "kedi",
+   "veteriner",
+   "komisyon",
+   "gönüllü",
+   "rehabilitasyon",
+   "yaptırım",
+   "mikroçip",
+   "katalog"
+  ]
+ }
+}

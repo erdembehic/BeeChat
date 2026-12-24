@@ -149,7 +149,88 @@
    ]
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "doktora-yayin-tez_madde_b1#1",
+   "b": "doktora-yayin-tez_madde_b1#11",
+   "tur": "istisna"
+  },
+  {
+   "a": "doktora-yayin-tez_madde_b1#1",
+   "b": "doktora-yayin-tez_madde_b1#12",
+   "tur": "sonraki"
+  },
+  {
+   "a": "doktora-yayin-tez_madde_b1#1",
+   "b": "doktora-yayin-tez_madde_b1#13",
+   "tur": "sonraki"
+  },
+  {
+   "a": "doktora-yayin-tez_madde_b1#1",
+   "b": "doktora-yayin-tez_madde_b1#14",
+   "tur": "sonraki"
+  },
+  {
+   "a": "doktora-yayin-tez_madde_b1#1",
+   "b": "doktora-yayin-tez_madde_b1#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "doktora-yayin-tez_madde_b1#1",
+   "b": "doktora-yayin-tez_madde_b1#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "doktora-yayin-tez_madde_b1#1",
+   "b": "doktora-yayin-tez_madde_b1#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "doktora-yayin-tez_madde_b1#1",
+   "b": "doktora-yayin-tez_madde_b1#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "doktora-yayin-tez_madde_b1#1",
+   "b": "doktora-yayin-tez_madde_b1#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "doktora-yayin-tez_madde_b1#1",
+   "b": "doktora-yayin-tez_madde_b1#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "doktora-yayin-tez_madde_b1#1",
+   "b": "doktora-yayin-tez_madde_b1#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "doktora-yayin-tez_madde_b1#1",
+   "b": "doktora-yayin-tez_madde_b1#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "doktora-yayin-tez_madde_b1#10",
+   "b": "doktora-yayin-tez_madde_b1#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "doktora-yayin-tez_madde_b1#3",
+   "b": "doktora-yayin-tez_madde_b1#12",
+   "tur": "derece"
+  },
+  {
+   "a": "doktora-yayin-tez_madde_b1#7",
+   "b": "doktora-yayin-tez_madde_b1#13",
+   "tur": "derece"
+  },
+  {
+   "a": "doktora-yayin-tez_madde_b1#8",
+   "b": "doktora-yayin-tez_madde_b1#14",
+   "tur": "derece"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "doktora",

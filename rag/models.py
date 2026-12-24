@@ -25,6 +25,7 @@ class RetrievedChunk:
     chunk:    Chunk
     score:    float
     source:   str           # "dense" | "ref_expansion"
+    similar: float = 0.0  # maddeye ait öğrenci sorularından sorulana en çok benzeyenin benzerliği
 
 
 @dataclass

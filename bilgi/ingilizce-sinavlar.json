@@ -350,7 +350,185 @@
    ]
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "ingilizce-sinavlar_madde_b1#1",
+   "b": "ingilizce-sinavlar_madde_b1#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b1#2",
+   "b": "ingilizce-sinavlar_madde_b1#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b1#2",
+   "b": "ingilizce-sinavlar_madde_b3#5",
+   "tur": "sonraki",
+   "kanit": "geçer süres"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b2#1",
+   "b": "ingilizce-sinavlar_madde_b2#18",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b2#1",
+   "b": "ingilizce-sinavlar_madde_b2#8",
+   "tur": "tanim"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b2#11",
+   "b": "ingilizce-sinavlar_madde_b2#12",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b2#13",
+   "b": "ingilizce-sinavlar_madde_b2#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b2#14",
+   "b": "ingilizce-sinavlar_madde_b2#16",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b2#17",
+   "b": "ingilizce-sinavlar_madde_b2#18",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b2#19",
+   "b": "ingilizce-sinavlar_madde_b2#20",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b2#2",
+   "b": "ingilizce-sinavlar_madde_b2#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b2#2",
+   "b": "ingilizce-sinavlar_madde_b2#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b2#2",
+   "b": "ingilizce-sinavlar_madde_b2#9",
+   "tur": "tanim"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b2#3",
+   "b": "ingilizce-sinavlar_madde_b2#13",
+   "tur": "tanim"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b2#3",
+   "b": "ingilizce-sinavlar_madde_b2#14",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b2#3",
+   "b": "ingilizce-sinavlar_madde_b2#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b2#3",
+   "b": "ingilizce-sinavlar_madde_b2#16",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b2#4",
+   "b": "ingilizce-sinavlar_madde_b2#17",
+   "tur": "tanim"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b2#4",
+   "b": "ingilizce-sinavlar_madde_b2#18",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b2#5",
+   "b": "ingilizce-sinavlar_madde_b2#19",
+   "tur": "tanim"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b2#5",
+   "b": "ingilizce-sinavlar_madde_b2#20",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b2#6",
+   "b": "ingilizce-sinavlar_madde_b2#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b2#6",
+   "b": "ingilizce-sinavlar_madde_b2#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b2#6",
+   "b": "ingilizce-sinavlar_madde_b2#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b2#6",
+   "b": "ingilizce-sinavlar_madde_b2#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b2#6",
+   "b": "ingilizce-sinavlar_madde_b2#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b3#1",
+   "b": "ingilizce-sinavlar_madde_b3#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b3#2",
+   "b": "ingilizce-sinavlar_madde_b3#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b3#4",
+   "b": "ingilizce-sinavlar_madde_b3#10",
+   "tur": "derece"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b3#4",
+   "b": "ingilizce-sinavlar_madde_b3#11",
+   "tur": "derece"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b3#4",
+   "b": "ingilizce-sinavlar_madde_b3#5",
+   "tur": "derece"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b3#4",
+   "b": "ingilizce-sinavlar_madde_b3#9",
+   "tur": "derece"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b3#5",
+   "b": "ingilizce-sinavlar_madde_b3#6",
+   "tur": "istisna"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b3#7",
+   "b": "ingilizce-sinavlar_madde_b1#2",
+   "tur": "tanim",
+   "kanit": "geçer süres"
+  },
+  {
+   "a": "ingilizce-sinavlar_madde_b3#7",
+   "b": "ingilizce-sinavlar_madde_b3#8",
+   "tur": "istisna"
+  }
+ ],
  "profil": {
   "genel": true,
   "grup": "lisans önlisans lisansüstü hazırlık",

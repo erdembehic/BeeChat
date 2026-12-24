@@ -1328,7 +1328,308 @@
    "sorular": []
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "diploma-yonerge_madde_1#1",
+   "b": "diploma-yonerge_madde_2#1",
+   "tur": "sonraki",
+   "kanit": "yöner istan"
+  },
+  {
+   "a": "diploma-yonerge_madde_10#1",
+   "b": "diploma-yonerge_madde_10#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "diploma-yonerge_madde_10#1",
+   "b": "diploma-yonerge_madde_10#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "diploma-yonerge_madde_10#1",
+   "b": "diploma-yonerge_madde_10#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "diploma-yonerge_madde_11#1",
+   "b": "diploma-yonerge_madde_5#7",
+   "tur": "sonraki",
+   "kanit": "olduğ yanda"
+  },
+  {
+   "a": "diploma-yonerge_madde_11#2",
+   "b": "diploma-yonerge_madde_5#7",
+   "tur": "sonraki",
+   "kanit": "progr yanda"
+  },
+  {
+   "a": "diploma-yonerge_madde_12#4",
+   "b": "diploma-yonerge_madde_12#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "diploma-yonerge_madde_13#9",
+   "b": "diploma-yonerge_madde_6#10",
+   "tur": "tanim",
+   "kanit": "mezun tarih"
+  },
+  {
+   "a": "diploma-yonerge_madde_13#9",
+   "b": "diploma-yonerge_madde_7#5",
+   "tur": "tanim",
+   "kanit": "mezun tarih"
+  },
+  {
+   "a": "diploma-yonerge_madde_13#9",
+   "b": "diploma-yonerge_madde_7#8",
+   "tur": "tanim",
+   "kanit": "mezun tarih"
+  },
+  {
+   "a": "diploma-yonerge_madde_14#1",
+   "b": "diploma-yonerge_madde_14#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "diploma-yonerge_madde_14#1",
+   "b": "diploma-yonerge_madde_14#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "diploma-yonerge_madde_14#2",
+   "b": "diploma-yonerge_madde_7#10",
+   "tur": "derece",
+   "kanit": "şerh düşül"
+  },
+  {
+   "a": "diploma-yonerge_madde_15#1",
+   "b": "diploma-yonerge_madde_15#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "diploma-yonerge_madde_15#1",
+   "b": "diploma-yonerge_madde_15#7",
+   "tur": "paralel"
+  },
+  {
+   "a": "diploma-yonerge_madde_15#2",
+   "b": "diploma-yonerge_madde_15#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "diploma-yonerge_madde_15#3",
+   "b": "diploma-yonerge_madde_15#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "diploma-yonerge_madde_15#4",
+   "b": "diploma-yonerge_madde_15#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "diploma-yonerge_madde_15#6",
+   "b": "diploma-yonerge_madde_15#4",
+   "tur": "istisna"
+  },
+  {
+   "a": "diploma-yonerge_madde_16#1",
+   "b": "diploma-yonerge_madde_16#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "diploma-yonerge_madde_16#2",
+   "b": "diploma-yonerge_madde_16#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "diploma-yonerge_madde_16#3",
+   "b": "diploma-yonerge_madde_16#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "diploma-yonerge_madde_16#4",
+   "b": "diploma-yonerge_madde_16#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "diploma-yonerge_madde_16#5",
+   "b": "diploma-yonerge_madde_15#5",
+   "tur": "paralel",
+   "kanit": "müdür itü"
+  },
+  {
+   "a": "diploma-yonerge_madde_16#5",
+   "b": "diploma-yonerge_madde_16#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "diploma-yonerge_madde_16#7",
+   "b": "diploma-yonerge_madde_16#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "diploma-yonerge_madde_17#1",
+   "b": "diploma-yonerge_madde_17#5",
+   "tur": "paralel"
+  },
+  {
+   "a": "diploma-yonerge_madde_17#2",
+   "b": "diploma-yonerge_madde_17#6",
+   "tur": "paralel"
+  },
+  {
+   "a": "diploma-yonerge_madde_17#4",
+   "b": "diploma-yonerge_madde_6#7",
+   "tur": "tanim",
+   "kanit": "mühen mimar"
+  },
+  {
+   "a": "diploma-yonerge_madde_4#4",
+   "b": "42444_madde_4#5",
+   "tur": "tanim",
+   "kanit": "yükse istan"
+  },
+  {
+   "a": "diploma-yonerge_madde_5#1",
+   "b": "diploma-yonerge_madde_5#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "diploma-yonerge_madde_5#1",
+   "b": "diploma-yonerge_madde_5#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "diploma-yonerge_madde_5#1",
+   "b": "diploma-yonerge_madde_5#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "diploma-yonerge_madde_5#1",
+   "b": "diploma-yonerge_madde_5#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "diploma-yonerge_madde_5#1",
+   "b": "diploma-yonerge_madde_5#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "diploma-yonerge_madde_5#1",
+   "b": "diploma-yonerge_madde_5#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "diploma-yonerge_madde_5#2",
+   "b": "22644_madde_36#1",
+   "tur": "sonraki",
+   "kanit": "ağırl genel"
+  },
+  {
+   "a": "diploma-yonerge_madde_5#2",
+   "b": "2547_madde_44#5",
+   "tur": "derece",
+   "kanit": "yıl sürel"
+  },
+  {
+   "a": "diploma-yonerge_madde_5#3",
+   "b": "2547_madde_44#5",
+   "tur": "derece",
+   "kanit": "yıl sürel"
+  },
+  {
+   "a": "diploma-yonerge_madde_5#5",
+   "b": "2547_madde_44#1",
+   "tur": "sonraki",
+   "kanit": "dokto diplo"
+  },
+  {
+   "a": "diploma-yonerge_madde_5#6",
+   "b": "diploma-yonerge_madde_8#3",
+   "tur": "sonraki",
+   "kanit": "yeter progr"
+  },
+  {
+   "a": "diploma-yonerge_madde_6#10",
+   "b": "diploma-yonerge_madde_7#13",
+   "tur": "sonraki",
+   "kanit": "mezun tarih"
+  },
+  {
+   "a": "diploma-yonerge_madde_6#10",
+   "b": "diploma-yonerge_madde_7#5",
+   "tur": "sonraki",
+   "kanit": "mezun tarih"
+  },
+  {
+   "a": "diploma-yonerge_madde_6#10",
+   "b": "diploma-yonerge_madde_7#7",
+   "tur": "sonraki",
+   "kanit": "mezun tarih"
+  },
+  {
+   "a": "diploma-yonerge_madde_6#10",
+   "b": "diploma-yonerge_madde_7#8",
+   "tur": "sonraki",
+   "kanit": "mezun tarih"
+  },
+  {
+   "a": "diploma-yonerge_madde_6#7",
+   "b": "diploma-yonerge_madde_7#4",
+   "tur": "istisna",
+   "kanit": "mimar progr"
+  },
+  {
+   "a": "diploma-yonerge_madde_7#1",
+   "b": "diploma-yonerge_madde_7#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "diploma-yonerge_madde_7#10",
+   "b": "diploma-yonerge_madde_7#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "diploma-yonerge_madde_7#10",
+   "b": "diploma-yonerge_madde_7#14",
+   "tur": "derece"
+  },
+  {
+   "a": "diploma-yonerge_madde_7#10",
+   "b": "diploma-yonerge_madde_7#15",
+   "tur": "derece"
+  },
+  {
+   "a": "diploma-yonerge_madde_7#12",
+   "b": "diploma-yonerge_madde_7#1",
+   "tur": "istisna"
+  },
+  {
+   "a": "diploma-yonerge_madde_7#12",
+   "b": "diploma-yonerge_madde_7#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "diploma-yonerge_madde_7#5",
+   "b": "diploma-yonerge_madde_7#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "diploma-yonerge_madde_7#5",
+   "b": "diploma-yonerge_madde_7#8",
+   "tur": "derece"
+  },
+  {
+   "a": "diploma-yonerge_madde_7#7",
+   "b": "diploma-yonerge_madde_7#13",
+   "tur": "derece"
+  },
+  {
+   "a": "diploma-yonerge_madde_8#1",
+   "b": "diploma-yonerge_madde_8#2",
+   "tur": "istisna"
+  }
+ ],
  "profil": {
   "genel": true,
   "grup": "ITÜ tüm lisans ve önlisans öğrencileri",

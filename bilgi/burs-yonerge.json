@@ -1,0 +1,1480 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ BURS YÖNERGESİ",
+ "maddeler": {
+  "burs-yonerge_madde_1": {
+   "hash": "2bfe40e9fead",
+   "etiket": "1. bölüm",
+   "baslik": "AMAÇ",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi (İTÜ) öğrencileri",
+     "kosul": "",
+     "sonuc": "burs sağlanması",
+     "istisna": "",
+     "alinti": "Bu yönergenin amacı İstanbul Teknik Üniversitesi (İTÜ) öğrencilerine burs sağlamak"
+    },
+    {
+     "kime": "burs alacak öğrenciler",
+     "kosul": "",
+     "sonuc": "belirlenmesi",
+     "istisna": "",
+     "alinti": "burs alacak öğrencileri belirlemek"
+    },
+    {
+     "kime": "bu öğrenciler",
+     "kosul": "",
+     "sonuc": "başarılarının izlenmesi",
+     "istisna": "",
+     "alinti": "bu öğrencilerin başarılarını izlemek üzere kurulmuş olan Burslar ve Yurtlar Koordinatörlüğü’nün ilke ve işlemlerini düzenlemektir"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Burs almak için kimler başvurabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Burs alacak öğrenciler nasıl seçiliyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Burslu öğrencilerin notları takip ediliyor mu?",
+     "kural": 3
+    }
+   ]
+  },
+  "burs-yonerge_madde_2": {
+   "hash": "6b079cb9a33c",
+   "etiket": "2. bölüm",
+   "baslik": "TANIMLAR",
+   "kurallar": [
+    {
+     "kime": "Burslar ve Yurtlar Koordinatörlüğü",
+     "kosul": "",
+     "sonuc": "Rektörlük kararıyla Rektörlüğe doğrudan bağlı olarak kurulmuştur",
+     "istisna": "",
+     "alinti": "Rektörlük kararıyla burs işlerini yürütmek üzere Rektörlüğe doğrudan bağlı olarak kurulmuştur."
+    },
+    {
+     "kime": "Burslar ve Yurtlar Koordinatörlüğü",
+     "kosul": "",
+     "sonuc": "İTÜ öğrencilerinin burs bilgilerini toplar",
+     "istisna": "",
+     "alinti": "İTÜ öğrencilerinin burs bilgilerini toplayan"
+    },
+    {
+     "kime": "Burslar ve Yurtlar Koordinatörlüğü",
+     "kosul": "",
+     "sonuc": "verilmekte olan ayni ve nakdi yardım burslarının takip ve koordinasyon işlemlerini yürütür",
+     "istisna": "",
+     "alinti": "verilmekte olan ayni ve nakdi yardım burslarının takip ve koordinasyon işlemlerini yürüten"
+    },
+    {
+     "kime": "Burslar ve Yurtlar Koordinatörlüğü",
+     "kosul": "",
+     "sonuc": "burs başvuru formunu hazırlar",
+     "istisna": "",
+     "alinti": "burs başvuru formunu hazırlayan"
+    },
+    {
+     "kime": "Burslar ve Yurtlar Koordinatörlüğü",
+     "kosul": "",
+     "sonuc": "başvurunun kabul ve takibini yapar",
+     "istisna": "",
+     "alinti": "ve başvurunun kabul ve takibini yapan"
+    },
+    {
+     "kime": "Burslar ve Yurtlar Koordinatörlüğü",
+     "kosul": "",
+     "sonuc": "burs veren kurum, kuruluş ve kişilerle bursiyer öğrencileri için iletişim kurar",
+     "istisna": "",
+     "alinti": "burs veren kurum, kuruluş ve kişilerle bursiyer öğrencileri için iletişim kuran"
+    },
+    {
+     "kime": "Burslar ve Yurtlar Koordinatörlüğü",
+     "kosul": "",
+     "sonuc": "öğrencilerin burslarda belirtilen koşullara uygunluğunu denetler",
+     "istisna": "",
+     "alinti": "öğrencilerin burslarda belirtilen koşullara uygunluğunu denetleyen birimdir."
+    },
+    {
+     "kime": "Burslar ve Yurtlar Koordinatörü",
+     "kosul": "Rektör ya da Rektör Yardımcısına bağlı olarak görev yapıyorsa",
+     "sonuc": "Burs Ofisini yönetir",
+     "istisna": "",
+     "alinti": "Rektör ya da Rektör Yardımcısına bağlı olarak görev yapan Burslar ve Yurtlar Koordinatörü, Burs Ofisini yönetir;"
+    },
+    {
+     "kime": "Burslar ve Yurtlar Koordinatörü",
+     "kosul": "",
+     "sonuc": "akademik ve idari birimler, öğrenciler, burs veren kurum, kuruluş ve kişiler arasındaki koordinasyonu sağlar",
+     "istisna": "",
+     "alinti": "akademik ve idari birimler, öğrenciler, burs veren kurum, kuruluş ve kişiler arasındaki koordinasyonu sağlar."
+    },
+    {
+     "kime": "Burslar ve Yurtlar Koordinatörü",
+     "kosul": "",
+     "sonuc": "yeni burs olanaklarını araştırır ve üniversite adına görüşmelerde bulunur",
+     "istisna": "",
+     "alinti": "Yeni burs olanaklarını araştırır ve üniversite adına görüşmelerde bulunur."
+    },
+    {
+     "kime": "Burslar ve Yurtlar Koordinatörü",
+     "kosul": "Fakültelerdeki/Müdürlüklerdeki/Enstitülerdeki Burs Komisyonları ile işbirliği içinde",
+     "sonuc": "görev yapar",
+     "istisna": "",
+     "alinti": "Fakültelerdeki/ Müdürlüklerdeki/Enstitülerdeki Burs Komisyonları ile işbirliği içinde görev yapar."
+    },
+    {
+     "kime": "Burslar ve Yurtlar Koordinatörü",
+     "kosul": "",
+     "sonuc": "Fakültelere/Müdürlüklere/Enstitülere burs kontenjanı dağıtımlarını yapar",
+     "istisna": "",
+     "alinti": "Fakültelere/Müdürlüklere/Enstitülere burs kontenjanı dağıtımlarını yapar"
+    },
+    {
+     "kime": "Burslar ve Yurtlar Koordinatörü",
+     "kosul": "her eğitim-öğretim yılı sonunda",
+     "sonuc": "burs istatistiklerini düzenler",
+     "istisna": "",
+     "alinti": "ve her eğitim- öğretim yılı sonunda burs istatistiklerini düzenler."
+    },
+    {
+     "kime": "Burslar ve Yurtlar Koordinatörü",
+     "kosul": "",
+     "sonuc": "Burs Ofisi’nde çalışanların görev dağılımını yapmakla yükümlüdür",
+     "istisna": "",
+     "alinti": "Burs Ofisi’nde çalışanların görev dağılımını yapmakla yükümlüdür."
+    },
+    {
+     "kime": "Fakültelerde/Müdürlüklerde/Enstitülerde bölüm veya program başına",
+     "kosul": "en az iki öğretim elemanından oluşan ve her akademik yıl başlangıcında yenilenen bir komisyon",
+     "sonuc": "Burs Komisyonu kurulur",
+     "istisna": "",
+     "alinti": "Fakültelerde/Müdürlüklerde/Enstitülerde, bölüm veya program başına en az iki öğretim elemanından oluşan ve her akademik yıl başlangıcında yenilenen bir komisyondur."
+    },
+    {
+     "kime": "Burs Komisyonları",
+     "kosul": "her akademik yılın başında",
+     "sonuc": "Fakülte/Müdürlük/Enstitü, yapılan burs başvurularını öğrenciler ile bire bir görüşerek mülakat yolu ile değerlendirir ve ihtiyaçlı öğrencilerin seçimini gerçekleştirir",
+     "istisna": "",
+     "alinti": "Her akademik yılın başında Fakülte/Müdürlük/Enstitü, yapılan burs başvurularını öğrenciler ile bire bir görüşerek mülakat yolu ile değerlendirmek ve ihtiyaçlı öğrencilerin seçimini gerçekleştirmek,"
+    },
+    {
+     "kime": "Burs Komisyonları",
+     "kosul": "",
+     "sonuc": "Burs duyurularının Fakülte/Müdürlük/Enstitü/Bölüm ilan panolarında duyurulmasını sağlar",
+     "istisna": "",
+     "alinti": "Burs duyurularının Fakülte/Müdürlük/Enstitü/Bölüm ilan panolarında duyurulmasını sağlamak,"
+    },
+    {
+     "kime": "Burs Komisyonları",
+     "kosul": "",
+     "sonuc": "Burs değerlendirme sonuçlarını Burslar ve Yurtlar Koordinatörlüğü’ne bildirir",
+     "istisna": "",
+     "alinti": "Burs değerlendirme sonuçlarını Burslar ve Yurtlar Koordinatörlüğü’ne bildirmek."
+    },
+    {
+     "kime": "Kurum/Kuruluş/İTÜ Vakıfları/İTÜ Mezun Dernekleri/İTÜ Mezunları",
+     "kosul": "",
+     "sonuc": "bu yönergede “Burs Veren Taraf” olarak anılır",
+     "istisna": "",
+     "alinti": "Kurum/Kuruluş/İTÜ Vakıfları/İTÜ Mezun Dernekleri/İTÜ Mezunları bu yönergede “Burs Veren Taraf” olarak anılmaktadır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Burs işlerini kim yapıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Burs başvuru formunu kim hazırlıyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Burs kontenjanı kim dağıtıyor?",
+     "kural": 12
+    },
+    {
+     "soru": "Burs komisyonu kimlerden oluşuyor?",
+     "kural": 15
+    },
+    {
+     "soru": "Burs duyuruları nereye yapıştırılıyor?",
+     "kural": 17
+    },
+    {
+     "soru": "Burs sonucu kimlere bildiriliyor?",
+     "kural": 18
+    },
+    {
+     "soru": "Kimler burs veren taraf sayılıyor?",
+     "kural": 19
+    }
+   ]
+  },
+  "burs-yonerge_madde_3": {
+   "hash": "a4e0493b22a6",
+   "etiket": "3. bölüm",
+   "baslik": "BURSLAR",
+   "kurallar": [
+    {
+     "kime": "Kurum/Kuruluş/İTÜ Vakıfları/İTÜ Mezun Dernekleri/İTÜ Mezunları",
+     "kosul": "",
+     "sonuc": "burs verir",
+     "istisna": "",
+     "alinti": "Burslar Kurum/Kuruluş/İTÜ Vakıfları/İTÜ Mezun Dernekleri/İTÜ Mezunları tarafından verilmektedir."
+    },
+    {
+     "kime": "İTÜ Rektörlüğü",
+     "kosul": "",
+     "sonuc": "İTÜ Başarı Ödülü (Bursu), İhtiyaç Bursu, Sporcu Bursu, Yemek Bursu ve Yurt Bursu adı altında burs verir",
+     "istisna": "",
+     "alinti": "İTÜ Rektörlüğü tarafından verilen burslar, İTÜ Başarı Ödülü (Bursu), İhtiyaç Bursu, Sporcu Bursu, Yemek Bursu ve Yurt Bursu adı altında verilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Kimler burs verebiliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Rektörlük hangi tür bursları veriyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Başarı ödülü bursu kim tarafından veriliyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Yemek bursu kim tarafından veriliyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Mezun dernekleri burs verebiliyor muy?",
+     "kural": 1
+    },
+    {
+     "soru": "İhtiyaç bursu kim tarafından veriliyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Sporcu bursu kim tarafından veriliyor?",
+     "kural": 2
+    }
+   ]
+  },
+  "burs-yonerge_madde_3.1": {
+   "hash": "d67633e09007",
+   "etiket": "3.1. bölüm",
+   "baslik": "İTÜ Başarı Ödülü (Bursu) (BURSLAR)",
+   "kurallar": [
+    {
+     "kime": "İTÜ Başarı Ödülü (Bursu) alacak kişiler",
+     "kosul": "İlgili Yönergeye ek olarak sunulmakta",
+     "sonuc": "İTÜ Başarı Ödülü (Bursu) sunulur",
+     "istisna": "",
+     "alinti": "İTÜ Başarı Ödülü (Bursu) (BURSLAR) İlgili Yönergeye ek olarak sunulmaktadır."
+    },
+    {
+     "kime": "Üniversite Yönetim Kurulu",
+     "kosul": "Başarı Bursu kriterleri her yıl belirlenmek istendiğinde",
+     "sonuc": "Başarı Bursu kriterleri ayni/nakdi olarak belirlenir",
+     "istisna": "",
+     "alinti": "Başarı Bursu kriterleri her yıl ayni/nakdi olarak Üniversite Yönetim Kurulu tarafından belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Başarı bursu kimler alabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Başarı bursu her yıl mı veriliyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Başarı bursu kriterleri kim tarafından belirleniyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Başarı bursu nakit mi yoksa başka bir şey mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Başarı bursu kriterleri her yıl değişiyor mu?",
+     "kural": 2
+    }
+   ]
+  },
+  "burs-yonerge_madde_3.2": {
+   "hash": "d40b284e2782",
+   "etiket": "3.2. bölüm",
+   "baslik": "Sporcu Bursu (BURSLAR)",
+   "kurallar": [
+    {
+     "kime": "Üniversite Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Sporcu Bursu kriterleri her yıl aynı/nakdi olarak belirlenir",
+     "istisna": "",
+     "alinti": "Sporcu Bursu kriterleri her yıl ayni/nakdi olarak Üniversite Yönetim Kurulu tarafından belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Spor bursu kriterleri kim tarafından belirlenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Spor bursu kriterleri her yıl mı değişir?",
+     "kural": 1
+    },
+    {
+     "soru": "Spor bursu kriterleri nasıl belirlenir?",
+     "kural": 1
+    }
+   ]
+  },
+  "burs-yonerge_madde_3.3": {
+   "hash": "b6dce5b75840",
+   "etiket": "3.3. bölüm",
+   "baslik": "İhtiyaç Bursu (BURSLAR)",
+   "kurallar": [
+    {
+     "kime": "ekonomik olarak ihtiyacı olduğu belirlenen öğrenciler",
+     "kosul": "ekonomik olarak ihtiyacı olduğu belirlenmiş olma",
+     "sonuc": "nakit burs verilir",
+     "istisna": "",
+     "alinti": "Ekonomik olarak ihtiyacı olduğu belirlenen öğrencilere verilen nakdi burstur."
+    },
+    {
+     "kime": "Kurum/Kuruluş/İTÜ Vakıfları/İTÜ Mezun Dernekleri ve İTÜ Mezunları",
+     "kosul": "",
+     "sonuc": "İhtiyaç Bursları verirler",
+     "istisna": "",
+     "alinti": "İhtiyaç Bursları, Kurum/Kuruluş/İTÜ Vakıfları/İTÜ Mezun Dernekleri ve İTÜ Mezunları tarafından verilmektedir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Para bursu kimler alabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Bursu kimler veriyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Para bursu almak için ne şartı lazım?",
+     "kural": 1
+    },
+    {
+     "soru": "Bursu veren kurumlar neler?",
+     "kural": 2
+    },
+    {
+     "soru": "İhtiyaç bursu ne tür bir burs?",
+     "kural": 1
+    }
+   ]
+  },
+  "burs-yonerge_madde_3.4": {
+   "hash": "9eff9ee6de43",
+   "etiket": "3.4. bölüm",
+   "baslik": "Yemek Bursu (BURSLAR)",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "üniversite yemekhanelerinde öğle yemeğinde ücretsiz yemek verilir",
+     "istisna": "",
+     "alinti": "Üniversite yemekhanelerinde öğle yemeğinde geçerli olarak verilen ücretsiz yemek bursudur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Öğle yemeklerinde ücretsiz yemek alabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Yemekhanede öğle yemeği ücretsiz mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğle yemeği için ne kadar ödeme yapmam gerekiyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Akşam yemeği de ücretsiz mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Her yemekhanede mi ücretsiz yemek alabilirim?",
+     "kural": 1
+    }
+   ]
+  },
+  "burs-yonerge_madde_3.5": {
+   "hash": "bff05d8397f1",
+   "etiket": "3.5. bölüm",
+   "baslik": "Yurt Bursu (BURSLAR)",
+   "kurallar": [
+    {
+     "kime": "İTÜ öğrencileri",
+     "kosul": "güz ve bahar eğitim dönemleri süresince üniversite yurtlarında kalmak",
+     "sonuc": "ücretsiz veya indirimli olarak kalma",
+     "istisna": "",
+     "alinti": "İTÜ öğrencilerinin, güz ve bahar eğitim dönemleri süresince üniversite yurtlarında ücretsiz veya indirimli olarak kalmaları için tanımlanan burstur."
+    },
+    {
+     "kime": "İTÜ lisans programına kayıt yaptıran öğrenciler",
+     "kosul": "ÖSYM tarafından gerçekleştirilen YKS sonucunda AYT puan türünde yerleştikleri bölümün puanı esas alınarak başarı derecelerine göre",
+     "sonuc": "İTÜ Yurtlarında ücretsiz veya İTÜ Başarı Ödüllerinde tanımlanmış olan yüzdelik dilimlerde indirimli olarak konaklama",
+     "istisna": "",
+     "alinti": "Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından gerçekleştirilen YKS (Yükseköğretim Kurumları Sınavı) sonucunda AYT (Alan Yeterlilik Testi) puan türünde yerleştikleri bölümün puanı esas alınarak, İTÜ lisans programına kayıt yaptıran öğrencilerin başarı derecelerine göre İTÜ Yurtlarında ücretsiz veya İTÜ Başarı Ödüllerinde tanımlanmış olan yüzdelik dilimlerde indirimli olarak konaklamaları için tanımlanan burstur."
+    },
+    {
+     "kime": "İTÜ öğrencileri",
+     "kosul": "",
+     "sonuc": "İTÜ Yurtlarında ücretsiz veya indirimli barınma",
+     "istisna": "",
+     "alinti": "İTÜ öğrencilerinin, İTÜ Yurtlarında ücretsiz veya indirimli barınmaları için tanımlanan burstur."
+    },
+    {
+     "kime": "İTÜ öğrencileri",
+     "kosul": "",
+     "sonuc": "Yurt bursu, “İTÜ’ye Giriş Başarısına Dayalı Yurt Bursu” ve “İhtiyaç ve Akademik Başarıya Dayalı Yurt Bursu” olarak ikiye ayrılır.",
+     "istisna": "",
+     "alinti": "Yurt bursu, “İTÜ’ye Giriş Başarısına Dayalı Yurt Bursu” ve “İhtiyaç ve Akademik Başarıya Dayalı Yurt Bursu” olarak ikiye ayrılır."
+    },
+    {
+     "kime": "İTÜ lisans programına kayıt yaptıran öğrenciler",
+     "kosul": "ÖSYM tarafından gerçekleştirilen YKS sonucunda AYT puan türünde yerleştikleri bölümün puanı esas alınarak başarı derecelerine göre",
+     "sonuc": "İTÜ Yurtlarında ücretsiz veya İTÜ Başarı Ödüllerinde tanımlanmış olan yüzdelik dilimlerde indirimli olarak konaklamak",
+     "istisna": "",
+     "alinti": "Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından gerçekleştirilen YKS (Yükseköğretim Kurumları Sınavı) sonucunda AYT (Alan Yeterlilik Testi) puan türünde yerleştikleri bölümün puanı esas alınarak, İTÜ lisans programına kayıt yaptıran öğrencilerin başarı derecelerine göre İTÜ Yurtlarında ücretsiz veya İTÜ Başarı Ödüllerinde tanımlanmış olan yüzdelik dilimlerde indirimli olarak konaklamaları için tanımlanan burstur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurt bursu ne zaman geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "YKS sonucu neye göre yurt bursu alınır?",
+     "kural": 2
+    },
+    {
+     "soru": "Yurt bursunda ne kadar indirim olabilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Kimler ücretsiz yurtta kalabilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Yurt bursu hangi dönemlerde verilir?",
+     "kural": 1
+    }
+   ]
+  },
+  "burs-yonerge_madde_4.1": {
+   "hash": "fd9fc68ab2fa",
+   "etiket": "4.1. bölüm",
+   "baslik": "Başarı Bursu (GENEL HÜKÜMLER)",
+   "kurallar": [
+    {
+     "kime": "Üniversite Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Başarı Bursu kriterleri her yıl aynı/nakdi olarak belirlenir",
+     "istisna": "",
+     "alinti": "Başarı Bursu kriterleri her yıl ayni/nakdi olarak Üniversite Yönetim Kurulu tarafından belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Başarı bursu kriterleri kim tarafından belirlenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Başarı bursu kriterleri her yıl mı değişir?",
+     "kural": 1
+    },
+    {
+     "soru": "Başarı bursu kriterleri nasıl belirlenir?",
+     "kural": 1
+    }
+   ]
+  },
+  "burs-yonerge_madde_4.2": {
+   "hash": "55c216b6f25e",
+   "etiket": "4.2. bölüm",
+   "baslik": "Sporcu Bursu (GENEL HÜKÜMLER)",
+   "kurallar": [
+    {
+     "kime": "Üniversite Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Sporcu Bursu kriterleri her yıl ayni/nakdi olarak belirlenir",
+     "istisna": "",
+     "alinti": "Sporcu Bursu kriterleri her yıl ayni/nakdi olarak Üniversite Yönetim Kurulu tarafından belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Spor bursu kriterleri kim tarafından belirlenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Spor bursu kriterleri her yıl mı değişir?",
+     "kural": 1
+    },
+    {
+     "soru": "Spor bursu kriterleri para ile mi yoksa başka bir şey ile mi belirlenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Spor bursu kriterleri kim tarafından belirlenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Spor bursu kriterleri her yıl mı güncellenir?",
+     "kural": 1
+    }
+   ]
+  },
+  "burs-yonerge_madde_4.3": {
+   "hash": "6be171322048",
+   "etiket": "4.3. bölüm",
+   "baslik": "İhtiyaç Bursu (GENEL HÜKÜMLER)",
+   "kurallar": [
+    {
+     "kime": "İhtiyaç Bursu almak isteyen öğrenciler",
+     "kosul": "akademik yılı başında İTÜ Burslar ve Yurtlar Koordinatörlüğü tarafından duyurulan başvuru tarihleri aralığında",
+     "sonuc": "Burs Başvuru Formunu internet ortamında doldurarak başvurusunu oluşturur",
+     "istisna": "",
+     "alinti": "İhtiyaç Bursu almak isteyen öğrenciler akademik yılı başında İTÜ Burslar ve Yurtlar Koordinatörlüğü tarafından duyurulan başvuru tarihleri aralığında, Burs Başvuru Formunu internet ortamında doldurarak başvurusunu oluşturur."
+    },
+    {
+     "kime": "İlgili fakülte/müdürlük/enstitü Burs Komisyonları",
+     "kosul": "öğrencilerin burs başvurularına burs otomasyon sistemi üzerinden eriştiğinde",
+     "sonuc": "belirlenen ekonomik ölçütler çerçevesinde ihtiyaç bursu verilip verilmeyeceğini takdir eder",
+     "istisna": "",
+     "alinti": "Öğrencilerin burs başvurularına, ilgili fakülte/müdürlük/enstitü Burs Komisyonları tarafından burs otomasyon sistemi üzerinden erişerek belirlenen ekonomik ölçütler1 çerçevesinde ihtiyaç bursu verilip verilmeyeceğini takdir eder."
+    },
+    {
+     "kime": "Zamanında burs başvurusunda bulunmayan öğrenciler",
+     "kosul": "",
+     "sonuc": "başvuruları değerlendirilmez",
+     "istisna": "",
+     "alinti": "Zamanında burs başvurusunda bulunmayan öğrencilerin başvuruları değerlendirilmez."
+    },
+    {
+     "kime": "Dikey Geçiş Sınavları (DGS) ile üniversiteye ara dönemde yerleşen öğrenciler",
+     "kosul": "",
+     "sonuc": "burs başvuruları, İTÜ Burslar ve Yurtlar Koordinatörlüğü tarafından başvuru tarihleri dışında da kabul edilir",
+     "istisna": "",
+     "alinti": "Dikey Geçiş Sınavları (DGS) ile Üniversitemize ara dönemde yerleşen öğrencilerin burs başvuruları, İTÜ Burslar ve Yurtlar Koordinatörlüğü tarafından başvuru tarihleri dışında da kabul edilir."
+    },
+    {
+     "kime": "Hazırlık eğitimini bir yılda tamamlayamayan öğrenciler",
+     "kosul": "lisans eğitimine başlayıncaya kadar",
+     "sonuc": "Burs Veren Taraf, aksini belirtmedikçe, burs alamazlar",
+     "istisna": "",
+     "alinti": "Hazırlık eğitimini bir yılda tamamlayamayan öğrenciler, lisans eğitimine başlayıncaya kadar Burs Veren Taraf, aksini belirtmedikçe, burs alamazlar."
+    },
+    {
+     "kime": "Hazırlık eğitimini bir yılda tamamlayamayan öğrenciler",
+     "kosul": "lisans eğitimine başlarken",
+     "sonuc": "ihtiyaç bursu için yeniden başvurmak zorundadır",
+     "istisna": "",
+     "alinti": "Bu öğrenciler lisans eğitimine başlarken ihtiyaç bursu için yeniden başvurmak zorundadır."
+    },
+    {
+     "kime": "İlgili fakülte/müdürlük/enstitü tarafından seçilen öğrenciler",
+     "kosul": "Burs Veren Tarafın belirleyeceği başarı ölçütleri doğrultusunda",
+     "sonuc": "İhtiyaç bursları verilmektedir",
+     "istisna": "",
+     "alinti": "İhtiyaç bursları, Burs Veren Tarafın belirleyeceği başarı ölçütleri doğrultusunda ilgili fakülte/müdürlük/enstitü tarafından seçilen öğrencilere verilmektedir."
+    },
+    {
+     "kime": "Burs alan öğrenciler",
+     "kosul": "söz konusu ölçütlerin karşılanması",
+     "sonuc": "bursun devamı sağlanır",
+     "istisna": "",
+     "alinti": "Bursun devamı, söz konusu ölçütlerin karşılanmasına bağlıdır."
+    },
+    {
+     "kime": "İhtiyaç Bursu",
+     "kosul": "",
+     "sonuc": "Burs Veren Tarafın gerek akademik yıl süresince gerekse de tüm yıl süresince belirleyeceği süre doğrultusunda geçerli olacaktır",
+     "istisna": "",
+     "alinti": "İhtiyaç Bursu, Burs Veren Tarafın gerek akademik yıl süresince gerekse de tüm yıl süresince belirleyeceği süre doğrultusunda geçerli olacaktır."
+    },
+    {
+     "kime": "İTÜ Burslar ve Yurtlar Koordinatörlüğü",
+     "kosul": "",
+     "sonuc": "Burs Veren Tarafından verilen bursların Fakültelere/Müdürlüklere/Enstitülere bölüm bazlı kontenjan dağılımları gerçekleştirilir",
+     "istisna": "",
+     "alinti": "Burs Veren Tarafından verilen bursların Fakültelere/Müdürlüklere/Enstitülere bölüm bazlı kontenjan dağılımları, İTÜ Burslar ve Yurtlar Koordinatörlüğü tarafından gerçekleştirilir."
+    },
+    {
+     "kime": "Burs alan öğrenciler ile Burslar Koordinatörlüğü",
+     "kosul": "",
+     "sonuc": "iletişim İTÜ Burslar ve Yurtlar Koordinatörlüğü’nün kurumsal internet sayfası üzerinden sağlanır",
+     "istisna": "",
+     "alinti": "Burs alan öğrenciler ile Burslar Koordinatörlüğü arasındaki iletişim İTÜ Burslar ve Yurtlar Koordinatörlüğü’nün kurumsal internet sayfası üzerinden sağlanır."
+    },
+    {
+     "kime": "Gerekli burs duyuruları ve istenen ölçütler",
+     "kosul": "",
+     "sonuc": "ayrı bir kurumsal internet sayfası üzerinden duyurulmaktadır",
+     "istisna": "",
+     "alinti": "Gerekli burs duyuruları ve istenen ölçütler yine aynı kurumsal internet sayfası üzerinden duyurulmaktadır."
+    },
+    {
+     "kime": "İTÜ Burslar ve Yurtlar Koordinatörlüğünün ilan panoları ve fakülte/müdürlük/enstitü öğrenci işleri büroları tarafından kendi ilan panoları",
+     "kosul": "burs vermek isteyen Kurum/Kuruluş/İTÜ Vakıfları/İTÜ Mezun Derneklerinin basılı afişler şeklindeki burs duyuruları olduğunda",
+     "sonuc": "duyurulmaktadır",
+     "istisna": "",
+     "alinti": "Ayrıca, burs vermek isteyen Kurum/Kuruluş/İTÜ Vakıfları/İTÜ Mezun Derneklerinin basılı afişler şeklindeki burs duyuruları İTÜ Burslar ve Yurtlar Koordinatörlüğünün ilan panolarının yanı sıra, fakülte/müdürlük/enstitü öğrenci işleri büroları tarafından da kendi ilan panolarında duyurulmaktadır."
+    },
+    {
+     "kime": "Burs talep eden veya almakta olan tüm İTÜ öğrencileri",
+     "kosul": "",
+     "sonuc": "internet sayfası ya da basılı duyuruları takip etmekle yükümlüdür",
+     "istisna": "",
+     "alinti": "Burs talep eden veya almakta olan tüm İTÜ öğrencileri, internet sayfası ya da basılı duyuruları takip etmekle yükümlüdür."
+    },
+    {
+     "kime": "fakülte/müdürlük/enstitü Burs Komisyonları",
+     "kosul": "öğrenciler ile görüşmeler yürütülürken",
+     "sonuc": "görüşmeler yürütülür",
+     "istisna": "",
+     "alinti": "Öğrenciler ile görüşmeler fakülte/müdürlük/enstitü Burs Komisyonları tarafından yürütülür."
+    },
+    {
+     "kime": "fakültelerdeki/müdürlüklerdeki/enstitülerdeki Burs Komisyonu",
+     "kosul": "görüşme sonuçları elde edildiğinde",
+     "sonuc": "değerlendirilir ve sonuca bağlanır",
+     "istisna": "",
+     "alinti": "Görüşme sonuçları fakültelerdeki/müdürlüklerdeki/enstitülerdeki Burs Komisyonu tarafından değerlendirilir ve sonuca bağlanır."
+    },
+    {
+     "kime": "Sonuçlar",
+     "kosul": "",
+     "sonuc": "Burslar ve Yurtlar Koordinatörlüğüne bildirilir",
+     "istisna": "",
+     "alinti": "Sonuçlar, Burslar ve Yurtlar Koordinatörlüğüne bildirilir."
+    },
+    {
+     "kime": "İhtiyaç ve Yemek Bursu",
+     "kosul": "Burs Veren Taraf aksini belirtmediği sürece",
+     "sonuc": "öğrencilerin hazırlık eğitiminde okudukları 1 (bir) yıl ve lisans programının normal süresi olan 4 (dört) yıl dahil olmak üzere en fazla 5 (beş) yıl/10 (on) dönem için geçerli olacaktır",
+     "istisna": "",
+     "alinti": "İhtiyaç ve Yemek Bursu, Burs Veren Taraf aksini belirtmedikçe, öğrencilerin hazırlık eğitiminde okudukları 1 (bir) yıl ve lisans programının normal süresi olan 4 (dört) yıl dahil olmak üzere en fazla 5 (beş) yıl/10 (on) dönem için geçerli olacaktır."
+    },
+    {
+     "kime": "Bölümlerine akademik yılın ikinci yarıyılından itibaren “düzensiz” (irregular) başlayan ya da yatay geçiş sebebi ile eğitim süreleri, bölümlerinin normal sürelerini aşacak olan öğrenciler",
+     "kosul": "son yarıyıllarında",
+     "sonuc": "burs başvurusu yapmaları gerekmektedir",
+     "istisna": "",
+     "alinti": "Bölümlerine akademik yılın ikinci yarıyılından itibaren “düzensiz” (irregular) başlayan ya da yatay geçiş sebebi ile eğitim süreleri, bölümlerinin normal sürelerini aşacak olan öğrencilerin, son yarıyıllarında burs başvurusu yapmaları gerekmektedir."
+    },
+    {
+     "kime": "tüm fakültelerin, müdürlüklerin ve enstitülerin burs komisyonları",
+     "kosul": "ihtiyaç bursu değerlendirmeleri yapılırken",
+     "sonuc": "burs otomasyon sistemi tarafından, öğrencilerin burs başvuru formunda beyan ettikleri girdilerin ağırlıklandırılarak ampirik formüller kullanılarak hesaplanması şeklinde gerçekleştirilir",
+     "istisna": "",
+     "alinti": "Öğrencilerin ihtiyaç bursu değerlendirmeleri, objektif ve insan müdahalesine gerek kalmadan, tüm fakültelerin, müdürlüklerin ve enstitülerin burs komisyonlarının da standart olarak değerlendirebileceği bir yöntem ile burs otomasyon sistemi tarafından, öğrencilerin burs başvuru formunda beyan ettikleri girdilerin ağırlıklandırılarak ampirik formüller kullanılarak hesaplanması şeklinde gerçekleştirilmektedir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bursunun devamlılığı değerlendirilecek ve burs kontenjanı yeterli olacak",
+     "sonuc": "Fakülte/müdürlük/enstitü Burs Komisyonları tarafından değerlendirilerek, burs kontenjanının yeterli olmasına bağlı olarak, en fazla bir dönem daha uzatılabilir",
+     "istisna": "",
+     "alinti": "Söz konusu öğrencilerin burslarının devamlılığı, Fakülte/müdürlük/enstitü Burs Komisyonları tarafından değerlendirilerek, burs kontenjanının yeterli olmasına bağlı olarak, en fazla bir dönem daha uzatılabilir."
+    },
+    {
+     "kime": "Çift Anadal Programı’na (ÇAP) kayıtlı öğrenci",
+     "kosul": "son yarıyıllarında burs başvurusu yapacak",
+     "sonuc": "burs başvurusu yapmaları gerekmektedir",
+     "istisna": "",
+     "alinti": "Çift Anadal Programı’na (ÇAP) kayıtlı olan öğrencilerin de son yarıyıllarında burs başvurusu yapmaları gerekmektedir."
+    },
+    {
+     "kime": "Çift Anadal Programı’na (ÇAP) kayıtlı öğrenci",
+     "kosul": "bursunun devamlılığı değerlendirilecek ve burs kontenjanı yeterli olacak",
+     "sonuc": "Fakülte/müdürlük/enstitü Burs Komisyonları tarafından değerlendirilerek, burs kontenjanının yeterli olmasına bağlı olarak, en fazla iki dönem daha uzatılabilir",
+     "istisna": "",
+     "alinti": "Söz konusu öğrencilerin burslarının devamlılığı, Fakülte/müdürlük/enstitü Burs Komisyonları tarafından değerlendirilerek, burs kontenjanının yeterli olmasına bağlı olarak, en fazla iki dönem daha uzatılabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Burs başvurusu yapmak için internetten formu doldurmak mı lazım?",
+     "kural": 1
+    },
+    {
+     "soru": "Burs başvurusunu geç yaparsam değerlendirilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Hazırlığı bir yılda bitiremezsem burs alabilir miyim?",
+     "kural": 5
+    },
+    {
+     "soru": "Lansa geçtiğimde burs için tekrar başvurmak gerekir mi?",
+     "kural": 6
+    },
+    {
+     "soru": "Burs almaya devam etmek için not ortalamam önemli mi?",
+     "kural": 8
+    },
+    {
+     "soru": "Burs duyurularını nereden takip etmeliyim?",
+     "kural": 14
+    },
+    {
+     "soru": "Düzensiz öğrenciysem son yarıyılda başvuru yapmalı mıyım?",
+     "kural": 19
+    },
+    {
+     "soru": "Bursum bir dönem daha uzatılabilir mi?",
+     "kural": 21
+    },
+    {
+     "soru": "Çift anadal öğrencisi olarak son yarıyılımda burs başvurusu yapmalıyım mı?",
+     "kural": 22
+    },
+    {
+     "soru": "Çift anadal bursum iki dönem daha uzatılabilir mi?",
+     "kural": 23
+    }
+   ]
+  },
+  "burs-yonerge_madde_4.4": {
+   "hash": "b97490f1e61c",
+   "etiket": "4.4. bölüm",
+   "baslik": "Yemek Bursu (GENEL HÜKÜMLER)",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "akademik yılı başında İTÜ Burslar ve Yurtlar Koordinatörlüğü tarafından duyurulan başvuru tarihleri aralığında Yemek Bursu almak istiyorsa",
+     "sonuc": "Burs Başvuru Formunu internet ortamında doldurarak Yemek Bursu başvurusunu oluşturur",
+     "istisna": "",
+     "alinti": "Yemek Bursu almak isteyen öğrenciler akademik yılı başında İTÜ Burslar ve Yurtlar Koordinatörlüğü tarafından duyurulan başvuru tarihleri aralığında, Burs Başvuru Formunu internet ortamında doldurarak Yemek Bursu başvurusunu oluşturur."
+    },
+    {
+     "kime": "İlgili Fakülte/müdürlük/enstitü Burs Komisyonları",
+     "kosul": "burs otomasyon sistemi üzerinden erişerek belirlenen ölçütler çerçevesinde",
+     "sonuc": "öğrenciye yemek bursu verilip verilmeyeceğini takdir eder",
+     "istisna": "",
+     "alinti": "İlgili Fakülte/müdürlük/enstitü Burs Komisyonları burs otomasyon sistemi üzerinden erişerek belirlenen ölçütler2 çerçevesinde öğrenciye yemek bursu verilip verilmeyeceğini takdir eder."
+    },
+    {
+     "kime": "zamanında yemek bursu başvurusunda bulunmayan öğrenci",
+     "kosul": "",
+     "sonuc": "başvuruları değerlendirilmez",
+     "istisna": "",
+     "alinti": "Zamanında yemek bursu başvurusunda bulunmayan öğrencilerin başvuruları değerlendirilmez."
+    },
+    {
+     "kime": "yemek bursu",
+     "kosul": "",
+     "sonuc": "bir akademik yıl için geçerlidir",
+     "istisna": "",
+     "alinti": "Yemek Bursu bir akademik yıl için geçerlidir."
+    },
+    {
+     "kime": "hazırlık öğrencisi",
+     "kosul": "derslere devam hakkı olduğu sürece",
+     "sonuc": "yemek bursları sürer",
+     "istisna": "",
+     "alinti": "Hazırlık öğrencilerinin derslere devam hakkı olduğu sürece yemek bursları sürer."
+    },
+    {
+     "kime": "hazırlık eğitimini bir yılda tamamlayamayan öğrenci",
+     "kosul": "lisans eğitimine başlayıncaya kadar",
+     "sonuc": "yemek bursu alamazlar",
+     "istisna": "",
+     "alinti": "Hazırlık eğitimini bir yılda tamamlayamayan öğrenciler lisans eğitimine başlayıncaya kadar yemek bursu alamazlar."
+    },
+    {
+     "kime": "lisans eğitimine başlayan ve hazırlık eğitimini bir yılda tamamlayamayan öğrenci",
+     "kosul": "yemek bursu almak istiyorsa",
+     "sonuc": "yemek bursu için yeniden başvuru yapmak zorundadır",
+     "istisna": "",
+     "alinti": "Söz konusu öğrenciler, lisans eğitimine başlarken yemek bursu için yeniden başvuru yapmak zorundadır."
+    },
+    {
+     "kime": "yemek bursu verilen öğrenci",
+     "kosul": "her yarıyıl sonunda, yemek bursu verilen gün sayısının %35’inden az sayıda burs hakkını kullanmışsa",
+     "sonuc": "yemek bursları, ilerleyen dönemlerde tekrarlanmaz",
+     "istisna": "",
+     "alinti": "Her yarıyıl sonunda, yemek bursu verilen gün sayısının %35’inden az sayıda burs hakkını kullanmış olan öğrencilerin yemek bursları, ilerleyen dönemlerde tekrarlanmaz."
+    },
+    {
+     "kime": "yemek bursu",
+     "kosul": "eğitim-öğretim dönemi boyunca",
+     "sonuc": "9 ay için geçerlidir",
+     "istisna": "",
+     "alinti": "Yemek bursu, her yıl eğitim-öğretim dönemi boyunca 9 ay için geçerlidir."
+    },
+    {
+     "kime": "yaz eğitimi döneminde",
+     "kosul": "",
+     "sonuc": "yemek bursu verilmez",
+     "istisna": "",
+     "alinti": "Yaz eğitimi döneminde yemek bursu verilmez."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yemek bursu değerlendirmesi yapılacak",
+     "sonuc": "öğrencinin burs başvuru formunda beyan ettiği girdilerin ağırlıklandırılmasıyla ampirik formüller kullanılarak burs otomasyon sistemi tarafından hesaplanır",
+     "istisna": "",
+     "alinti": "öğrencilerin burs başvuru formunda beyan ettikleri girdilerin ağırlıklandırılarak ampirik formüller kullanılarak hesaplanması şeklinde gerçekleştirilmektedir"
+    },
+    {
+     "kime": "tüm fakültelerin/müdürlüklerin/enstitülerin burs komisyonları",
+     "kosul": "yemek bursu değerlendirmesi yapılacak",
+     "sonuc": "standart olarak değerlendirebilir",
+     "istisna": "",
+     "alinti": "tüm fakültelerin/müdürlüklerin/enstitülerin burs komisyonlarının da standart olarak değerlendirebileceği bir yöntem ile"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yemek bursu için nasıl başvurabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Başvuru tarihlerini kim duyuruyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yemek bursu kimler tarafından onaylanıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Başvuru tarihini kaçırırsam ne olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Yemek bursu ne kadar süre geçerli?",
+     "kural": 4
+    },
+    {
+     "soru": "Hazırlık sınıfındayken yemek bursu alabilir miyim?",
+     "kural": 5
+    },
+    {
+     "soru": "Hazırlığı bir yılda bitiremezsem bursumu kaybeder miyim?",
+     "kural": 6
+    },
+    {
+     "soru": "Lisans başladığında tekrar başvuru yapmalı mıyım?",
+     "kural": 7
+    },
+    {
+     "soru": "Yemek bursunu az kullanırsam ne olur?",
+     "kural": 8
+    },
+    {
+     "soru": "Yaz döneminde yemek bursu var mı?",
+     "kural": 10
+    }
+   ]
+  },
+  "burs-yonerge_madde_4.5": {
+   "hash": "64db0d37fbbd",
+   "etiket": "4.5. bölüm",
+   "baslik": "Yurt Bursu (GENEL HÜKÜMLER)",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "İTÜ Başarı Ödülleri kapsamında yurt bursu alan öğrenci",
+     "sonuc": "eğitimine ara vermediği sürece yurt bursu geçerlidir",
+     "istisna": "",
+     "alinti": "İTÜ Başarı Ödülleri kapsamında verilen yurt bursu, öğrencilerin eğitimlerine ara vermedikleri sürece geçerlidir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "İTÜ Başarı Ödülleri kapsamında yurt bursu alan öğrenci",
+     "sonuc": "yurt bursu süresi normal öğretim süresi olup, İngilizce hazırlık eğitimini de kapsayacak şekilde en fazla 5 yıldır",
+     "istisna": "",
+     "alinti": "Bu süre normal öğretim süresi olup, İngilizce hazırlık eğitimini de kapsayacak şekilde en fazla 5 yıldır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "her eğitim-öğretim yılı sonunda not ortalaması 4.00 üzerinden 3.00’ın altına düşmediği sürece",
+     "sonuc": "yurt bursu devam eder",
+     "istisna": "",
+     "alinti": "Her eğitim-öğretim yılı sonunda 4.00 üzerinden 3.00’ın altına düşmediği sürece devam eder."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "İTÜ Burslar ve Yurtlar Koordinatörlüğü tarafından ihtiyaç ve akademik başarıya dayalı yurt bursu alan öğrenci",
+     "sonuc": "her yıl eğitim-öğretim dönemi boyunca 9 ay için yurt bursu geçerlidir",
+     "istisna": "",
+     "alinti": "İTÜ Burslar ve Yurtlar Koordinatörlüğü tarafından verilen ihtiyaç ve akademik başarıya dayalı yurt bursu, her yıl eğitim-öğretim dönemi boyunca 9 ay için geçerlidir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yaz eğitimi dönemi",
+     "sonuc": "yurt bursu verilmez",
+     "istisna": "",
+     "alinti": "Yaz eğitimi döneminde yurt bursu verilmez."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Başarı ödülüyle burs alıyorsam, dersime ara verebilirim mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Hazırlık sınıfı da burs süresine girer mi?",
+     "kural": 2
+    },
+    {
+     "soru": "En fazla kaç yıl burs alabilirim?",
+     "kural": 2
+    },
+    {
+     "soru": "Not ortalamam 3'in altına düştüğümde bursum devam eder mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Yaz döneminde burs alabilir miyim?",
+     "kural": 5
+    }
+   ]
+  },
+  "burs-yonerge_madde_5.1": {
+   "hash": "ffdf44ff791f",
+   "etiket": "5.1. bölüm",
+   "baslik": "Disiplin Durumu (DİĞER HÜKÜMLER)",
+   "kurallar": [
+    {
+     "kime": "Yüksek Öğretim Kurumları Öğrenci Disiplin Yönetmeliği’nde belirtilen disiplin cezalarını gerektiren disiplin suçları kapsamında ceza alan öğrenciler",
+     "kosul": "Uyarma, kınama, yükseköğretim kurumundan bir haftadan bir aya kadar uzaklaştırma, bir yarıyıl için uzaklaştırma, iki yarıyıl için uzaklaştırma veya yükseköğretim kurumundan çıkarma cezası almış olmak",
+     "sonuc": "Tüm bursları kesilir",
+     "istisna": "",
+     "alinti": "Yüksek Öğretim Kurumları Öğrenci Disiplin Yönetmeliği’nde belirtilen, Disiplin Cezaları ve Disiplin Cezalarını Gerektiren Disiplin Suçları (Uyarma, Kınama, Yükseköğretim kurumundan bir haftadan bir aya kadar uzaklaştırma/bir yarıyıl için uzaklaştırma/iki yarıyıl için uzaklaştırma/Yükseköğretim kurumundan çıkarma) kapsamında ceza alan öğrencilerin tüm bursları kesilir."
+    },
+    {
+     "kime": "Söz konusu öğrenciler",
+     "kosul": "Disiplin cezası alan öğrenciler",
+     "sonuc": "Tekrar burs başvurusunda bulunamazlar",
+     "istisna": "",
+     "alinti": "Söz konusu öğrenciler, tekrar burs başvurusunda bulunamazlar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ceza yediğimde bursum kesilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Disiplin cezası alan öğrenci tekrar burs başvurusu yapabilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Uyarma cezası alan öğrencinin bursu kesilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Kınama cezası yiyen öğrenci tekrar burs başvurusu yapabilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Burs kesintisi hangi durumlarda olur?",
+     "kural": 1
+    }
+   ]
+  },
+  "burs-yonerge_madde_5.2": {
+   "hash": "54265c9f2e5d",
+   "etiket": "5.2. bölüm",
+   "baslik": "Çeşitli Hükümler (DİĞER HÜKÜMLER)",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "mazereti nedeniyle bağlı bulunduğu Fakülte/müdürlük/enstitü Yönetim Kurulu onayı ile dönem izni alan",
+     "sonuc": "izinli olduğu süre boyunca burs ödemesi yapılmaz",
+     "istisna": "",
+     "alinti": "Mazereti nedeniyle bağlı bulunduğu Fakülte/müdürlük/enstitü Yönetim Kurulu onayı ile dönem izni alan öğrenciye, izinli olduğu süre boyunca burs ödemesi yapılmaz."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "izinli sayıldığı süre içerisinde ödeme yapılmış ise",
+     "sonuc": "bu ödeme, izleyen dönemin burs ödemesi yerine sayılır",
+     "istisna": "",
+     "alinti": "İzinli sayıldığı süre içerisinde ödeme yapılmış ise, bu ödeme, izleyen dönemin burs ödemesi yerine sayılır."
+    },
+    {
+     "kime": "burs alan",
+     "kosul": "Bu Yönergenin yürürlüğe girdiği tarihten önce alınmış",
+     "sonuc": "alındığı koşullarda devam eder",
+     "istisna": "",
+     "alinti": "Bu Yönergenin yürürlüğe girdiği tarihten önce alınmış burslar, alındığı koşullarda devam eder."
+    },
+    {
+     "kime": "İTÜ Burslar ve Yurtlar Koordinatörü",
+     "kosul": "Bu yönergede bulunmayan hususlar ve özel durumlar hakkında karar vermek",
+     "sonuc": "yetkilidir",
+     "istisna": "",
+     "alinti": "Bu yönergede bulunmayan hususlar ve özel durumlar hakkında karar vermeye İTÜ Burslar ve Yurtlar Koordinatörü yetkilidir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "İzinli olduğum sürece burs alabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "İzinliyken burs ödemesi yapılmışsa ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Yeni kurallar önceki burslarımı değiştirir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Yönergede yazmayan bir durumda kim karar verir?",
+     "kural": 4
+    }
+   ]
+  },
+  "burs-yonerge_madde_5.3": {
+   "hash": "21f0e1d2dc83",
+   "etiket": "5.3. bölüm",
+   "baslik": "Yürürlük (DİĞER HÜKÜMLER)",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Senatosu",
+     "kosul": "yönerge kabul edildiği tarihten itibaren",
+     "sonuc": "yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu yönerge, İstanbul Teknik Üniversitesi Senatosu tarafından kabul edildiği tarihten itibaren yürürlüğe girer."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu kurallar ne zaman başlıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Senato onayladıktan sonra ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönerge hangi tarihten itibaren geçerli?",
+     "kural": 1
+    }
+   ]
+  },
+  "burs-yonerge_madde_5.4": {
+   "hash": "143a6a501fc5",
+   "etiket": "5.4. bölüm",
+   "baslik": "Yürütme (DİĞER HÜKÜMLER)",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörü",
+     "kosul": "",
+     "sonuc": "Bu Yönerge hükümlerini yürütür",
+     "istisna": "",
+     "alinti": "Bu Yönerge hükümlerini İstanbul Teknik Üniversitesi Rektörü yürütür."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu kuralları kim uyguluyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Burs yönergesini kim yürütür?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönergeyi kim icra ediyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "burs-yonerge_madde_3.1_dup2": {
+   "hash": "9f1cae13a2e8",
+   "etiket": "3.1. bölüm",
+   "baslik": "İTÜ Başarı Ödülü (Bursu) (BURSLAR)",
+   "kurallar": [
+    {
+     "kime": "ÖSYM sonucunda yerleştikleri bölümün puanı esas alınan öğrenciler",
+     "kosul": "ÖSYM tarafından gerçekleştirilen YKS sonucunda AYT puan türünde yerleştirilmiş olma",
+     "sonuc": "Hazırlık eğitimini de kapsayacak şekilde, 5 yıl süreyle başarı derecelerine göre çeşitli miktarda başarı bursu verilir",
+     "istisna": "",
+     "alinti": "Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından gerçekleştirilen YKS (Yükseköğretim Kurumları Sınavı) sonucunda AYT (Alan Yeterlilik Testi), puan türünde yerleştikleri bölümün puanı esas alınarak, hazırlık eğitimini de kapsayacak şekilde, 5 yıl süreyle başarı derecelerine göre çeşitli miktarda verilir."
+    },
+    {
+     "kime": "Öğrenciler",
+     "kosul": "",
+     "sonuc": "Başarı bursu kriterleri her yıl ayni/nakdi olarak Üniversite Yönetim Kurulu tarafından belirlenir",
+     "istisna": "",
+     "alinti": "Başarı bursu kriterleri her yıl ayni/nakdi olarak Üniversite Yönetim Kurulu tarafından belirlenir."
+    },
+    {
+     "kime": "ÖSYM tarafından YKS sonucunda yerleştirilen öğrenciler",
+     "kosul": "AYT puan türünde yerleştirilmiş olma",
+     "sonuc": "İTÜ Başarı Ödülü (Bursu) verilir",
+     "istisna": "",
+     "alinti": "Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından gerçekleştirilen YKS (Yükseköğretim Kurumları Sınavı) sonucunda AYT (Alan Yeterlilik Testi), puan türünde yerleştikleri bölümün puanı esas alınarak, hazırlık eğitimini de kapsayacak şekilde, 5 yıl süreyle başarı derecelerine göre çeşitli miktarda verilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "YKS sonucu hangi puan türüyle yerleşenler burs alabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Burs kaç yıl boyunca verilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Hazırlık sınıfı da dahil mi burs kapsamına girer?",
+     "kural": 1
+    },
+    {
+     "soru": "Burs miktarı nasıl belirlenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Başarı bursu kriterleri kim tarafından her yıl belirlenir?",
+     "kural": 2
+    }
+   ]
+  },
+  "burs-yonerge_madde_3.1.1": {
+   "hash": "ca71c42e99fb",
+   "etiket": "3.1.1. bölüm",
+   "baslik": "İTÜ MTAL Başarı Bursu (İTÜ Başarı Ödülü (Bursu))",
+   "kurallar": [
+    {
+     "kime": "İTÜ MTAL'den mezun olan öğrenciler",
+     "kosul": "İTÜ’nün ilgili bölümlerine yerleşmeleri",
+     "sonuc": "başarı bursu verilir",
+     "istisna": "",
+     "alinti": "İTÜ MTAL’den mezun olan öğrencilerin İTÜ’nün ilgili bölümlerine yerleşmeleri halinde aşağıda belirtilen koşullarda başarı bursu verilir."
+    },
+    {
+     "kime": "İTÜ MTAL'den mezun olan öğrenciler",
+     "kosul": "İTÜ’nün ilgili bölümlerine yerleşmeleri halinde",
+     "sonuc": "aşağıda belirtilen koşullarda başarı bursu verilir",
+     "istisna": "",
+     "alinti": "İTÜ MTAL’den mezun olan öğrencilerin İTÜ’nün ilgili bölümlerine yerleşmeleri halinde aşağıda belirtilen koşullarda başarı bursu verilir."
+    },
+    {
+     "kime": "Milli Eğitim Bakanlığı ile İstanbul Teknik Üniversitesi",
+     "kosul": "16 Ocak 2019 tarihinde imzalanan Mesleki ve Teknik Eğitim İş birliği Protokolünün 16.maddesi uyarınca",
+     "sonuc": "İTÜ MTAL’den mezun olan öğrencilerin İTÜ’nün ilgili bölümlerine yerleşmeleri halinde başarı bursu verilir",
+     "istisna": "",
+     "alinti": "Milli Eğitim Bakanlığı ile İstanbul Teknik Üniversitesi arasında 16 Ocak 2019 tarihinde imzalanan Mesleki ve Teknik Eğitim İş birliği Protokolünün 16.maddesi uyarınca;"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Mezuniyet belgemle üniversiteye yerleşirsem burs alabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Liseyi bitirdikten sonra ITÜ'ye geçiş yaparsam para kazanabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Başarı bursu kimler için geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "Burs almak için hangi şartı sağlamam lazım?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu bursu almak için ne yapmalıyım?",
+     "kural": 1
+    }
+   ]
+  },
+  "burs-yonerge_madde_3.2_dup2": {
+   "hash": "35a2c8375169",
+   "etiket": "3.2. bölüm",
+   "baslik": "Sporcu Bursu (BURSLAR)",
+   "kurallar": [
+    {
+     "kime": "ÖSYM sonucunda İTÜ’ye yerleşen öğrenciler",
+     "kosul": "Sporcu bursu için seçilmek",
+     "sonuc": "Sporcu bursu verilir",
+     "istisna": "",
+     "alinti": "Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından gerçekleştirilen YKS (Yükseköğretim Kurumları Sınavı) sonucunda İTÜ’ye yerleşen öğrenciler arasından seçilir."
+    },
+    {
+     "kime": "İTÜ’de faaliyet gösteren branşlarda olan öğrenciler",
+     "kosul": "Branşında milli sporcu, milli hazırlık kampına çağrılmış veya takım sporlarında bir takımın yıldız, genç veya A takımı seviyelerinde oynamış olmak",
+     "sonuc": "İTÜ’deki ilgili branş yürütücüsünün öneri doğrultusunda ferdi veya takım sporlarında yer alan öğrencilere sporcu bursu verilir",
+     "istisna": "",
+     "alinti": "İTÜ’de faaliyet gösteren branşlarda olmak üzere, branşında milli sporcu, milli hazırlık kampına çağrılmış veya takım sporlarında bir takımın yıldız, genç veya A takımı seviyelerinde oynamış olan ve İTÜ’deki ilgili branş yürütücüsünün yapacağı öneri doğrultusunda, ferdi veya takım sporlarında yer alan öğrencilere verilecek bursu kapsamaktadır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bursu kimler alabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınav sonucu bursa girer mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Milli sporcu olmalı mı?",
+     "kural": 2
+    },
+    {
+     "soru": "Hangi takımlarda oynayabilirim?",
+     "kural": 2
+    },
+    {
+     "soru": "Kim öneri yapar?",
+     "kural": 2
+    },
+    {
+     "soru": "Hangi branşlar için burs var?",
+     "kural": 2
+    }
+   ]
+  },
+  "burs-yonerge_madde_4": {
+   "hash": "b1aa7df8c0a2",
+   "etiket": "4. bölüm",
+   "baslik": "GENEL HÜKÜMLER",
+   "kurallar": [
+    {
+     "kime": "İTÜ lisans programına kayıt yaptıran öğrenci",
+     "kosul": "ÖSYM YKS sonucunda AYT, yerleştikleri bölümün puanı esas alınarak Türkiye 1. - 100. lüğü arası dereceye girmek",
+     "sonuc": "Öğrenim süresi boyunca (1+4 yıl) 12 ay süreyle ayda 7500 ₺ başarı bursu verilmesi; hazırlık sınıfını yurt dışında okuma imkânı; İTÜ TEKNOPARK'ta şirket açma önceliği; 9 ay öğle yemeği bursu; öğrenim süresince İTÜ'nün yüksek standartlı yurtlarında ücretsiz konaklama olanağı (Tek Kişilik)",
+     "istisna": "Başarı ve yurt ödülü her eğitim-öğretim yılı sonunda öğrencinin genel not ortalamasının 4.00 üzerinden 2.50'nin altına düşmesi durumunda ve Hazırlık sınıfında birinci yılsonunda başarısız olan öğrencinin bursu kesilir.",
+     "alinti": "Türkiye 1. - 100. lüğü arası: • Öğrenim süresi boyunca (1+4 yıl) 12 ay süreyle ayda 7500 ₺ • Hazırlık sınıfını yurt dışında okuma imkânı • İTÜ TEKNOPARK' ta şirket açma önceliği • 9 ay öğle yemeği bursu • Öğrenim süresince, İTÜ'nün yüksek standartlı yurtlarında ücretsiz konaklama olanağı (Tek Kişilik) Koşul: Başarı ve yurt ödülü her eğitim-öğretim yılı sonunda öğrencinin genel not ortalamasının 4.00 üzerinden 2.50'nin altına düşmesi durumunda ve Hazırlık sınıfında birinci yılsonunda başarısız olan öğrencinin bursu kesilir."
+    },
+    {
+     "kime": "İTÜ lisans programına kayıt yaptıran öğrenci",
+     "kosul": "ÖSYM YKS sonucunda AYT, yerleştikleri bölümün puanı esas alınarak Türkiye 101. - 500. lüğü arası dereceye girmek",
+     "sonuc": "Öğrenim süresi boyunca (1+4 yıl) 12 ay süreyle ayda 6250 ₺ başarı bursu verilmesi; İTÜ TEKNOPARK'ta şirket açma önceliği; 9 ay öğle yemeği bursu; öğrenim süresince İTÜ standart yurtlarında ücretsiz konaklama olanağı",
+     "istisna": "Başarı ve yurt ödülü her eğitim-öğretim yılı sonunda öğrencinin genel not ortalamasının 4.00 üzerinden 2.50'nin altına düşmesi durumunda ve Hazırlık sınıfında birinci yılsonunda başarısız olan öğrencinin bursu kesilir.",
+     "alinti": "Türkiye 101. - 500. lüğü arası: • Öğrenim süresi boyunca (1+4 yıl) 12 ay süreyle ayda 6250 ₺ • İTÜ TEKNOPARK ‘ta şirket açma önceliği • 9 ay öğle yemeği bursu • Öğrenim süresince, İTÜ standart yurtlarında ücretsiz konaklama olanağı Koşul: Başarı ve yurt ödülü her eğitim-öğretim yılı sonunda öğrencinin genel not ortalamasının 4.00 üzerinden 2.50'nin altına düşmesi durumunda ve Hazırlık sınıfında birinci yılsonunda başarısız olan öğrencinin bursu kesilir."
+    },
+    {
+     "kime": "İTÜ lisans programına 1. tercihinde yerleşen öğrenci",
+     "kosul": "ÖSYM YKS sonucunda AYT, yerleştikleri bölümün puanı esas alınarak Türkiye 501 - 1000. liği arası dereceye girmek",
+     "sonuc": "Öğrenim süresi boyunca (1+4 yıl) 12 ay süreyle ayda 5000 ₺ başarı bursu verilmesi; 9 ay öğle yemeği bursu; İTÜ TEKNOPARK'ta şirket açma önceliği; öğrenim süresince İTÜ standart yurtlarında %50 indirimli konaklama olanağı",
+     "istisna": "Başarı ve yurt ödülü her eğitim-öğretim yılı sonunda öğrencinin genel not ortalamasının 4.00 üzerinden 2.50'nin altına düşmesi durumunda ve Hazırlık sınıfında birinci yılsonunda başarısız olan öğrencinin bursu kesilir.",
+     "alinti": "Türkiye 501 - 1000. liği arası (İTÜ' de bir lisans programına 1. tercihinde yerleşmek): • Öğrenim süresi boyunca (1+4 yıl) 12 ay süreyle ayda 5000 ₺ • 9 ay öğle yemeği bursu • İTÜ TEKNOPARK ‘ta şirket açma önceliği • Öğrenim süresince, İTÜ standart yurtlarında %50 indirimli konaklama olanağı Koşul: Başarı ve yurt ödülü her eğitim-öğretim yılı sonunda öğrencinin genel not ortalamasının 4.00 üzerinden 2.50'nin altına düşmesi durumunda ve Hazırlık sınıfında birinci yılsonunda başarısız olan öğrencinin bursu kesilir."
+    },
+    {
+     "kime": "İTÜ öğrencisi",
+     "kosul": "Eğitimine ara vermemek",
+     "sonuc": "Başarı Bursu geçerli olması",
+     "istisna": "",
+     "alinti": "Başarı Bursu, İTÜ öğrencilerinin eğitimlerine ara vermedikleri sürece geçerlidir."
+    },
+    {
+     "kime": "İTÜ lisans programına kayıt yaptıran öğrenci",
+     "kosul": "ÖSYM YKS sonucunda AYT, yerleştikleri bölümün puanı esas alınarak derecelere girmek",
+     "sonuc": "Hazırlık dönemini de kapsayacak şekilde, 5 yıl süreyle başarı derecelerine göre çeşitli miktarda başarı bursu verilmesi",
+     "istisna": "",
+     "alinti": "ÖSYM YKS (Yükseköğretim Kurumları Sınavı) sonucunda AYT (Alan Yeterlilik Testi), yerleştikleri bölümün puanı esas alınarak, aşağıda verilen derecelere giren İTÜ lisans programına kayıt yaptıran öğrencilere, hazırlık dönemini de kapsayacak şekilde, 5 yıl süreyle başarı derecelerine göre çeşitli miktarda verilmektedir."
+    },
+    {
+     "kime": "Başarı bursu alan öğrenci",
+     "kosul": "Her yıl öğretim süresi boyunca",
+     "sonuc": "12 ay için başarı bursu geçerli olması",
+     "istisna": "",
+     "alinti": "Başarı Bursu, her yıl öğretim süresi boyunca 12 ay için geçerlidir."
+    },
+    {
+     "kime": "Başarı bursu alan öğrenci",
+     "kosul": "Her akademik yıl başlangıcı",
+     "sonuc": "Başarı bursu miktarlarının güncellenmesi",
+     "istisna": "",
+     "alinti": "Burada belirtilen başarı bursu miktarları her akademik yıl başlangıcında güncellenecektir."
+    },
+    {
+     "kime": "İTÜ lisans programına kayıt yaptıran öğrenci",
+     "kosul": "ÖSYM YKS sonucunda AYT, yerleştikleri bölümün puanı esas alınarak derecelere girmek",
+     "sonuc": "Yerleştirme puanları esas alınarak başarı bursu verilmesi",
+     "istisna": "",
+     "alinti": "Başarı bursları öğrencilerin yerleştirme puanları esas alınarak verilecektir."
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Tercih listesine ilk sırada İTÜ'yü yazmak ve bu tercihindeki bölüme ilk sırada yerleşmek",
+     "sonuc": "Aylık 2500 ₺ burs verilmesi",
+     "istisna": "",
+     "alinti": "Tercih listesine ilk sırada İTÜ'yü yazan ve bu tercihindeki bölüme ilk sırada yerleşen öğrencilere aylık 2500 ₺ Burs verilecektir."
+    },
+    {
+     "kime": "Birden fazla başarı bursuna hak kazanan öğrenci",
+     "kosul": "Birden fazla başarı bursuna hak kazanmak",
+     "sonuc": "Sadece en yüksek tutarda burs verilmesi",
+     "istisna": "",
+     "alinti": "Birden fazla başarı bursuna hak kazanan öğrencilere sadece en yüksek tutarda burs verilir."
+    },
+    {
+     "kime": "İTÜ MTAL'den mezun olan öğrenci",
+     "kosul": "İTÜ MTAL'den mezun olmak ve İTÜ’nün ilgili bölümlerine yerleşmek",
+     "sonuc": "Öğrenim süresi boyunca (1+4 yıl) 12 ay süreyle ayda 2500 ₺ başarı bursu verilmesi",
+     "istisna": "Eğitim-öğretim yılı sonunda öğrencinin genel not ortalamasının 4.00 üzerinden 2.50’nin altına düşmesi veya hazırlık sınıfında birinci yılsonunda başarısız olunması durumlarında başarı bursu kesilir. Birden fazla bursa hak kazanan öğrencilere sadece en yüksek tutarda olan burs verilir.",
+     "alinti": "İTÜ MTAL Başarı Bursu Milli Eğitim Bakanlığı ile İstanbul Teknik Üniversitesi arasında 16 Ocak 2019 tarihinde imzalanan Mesleki ve Teknik Eğitim İş birliği Protokolünün 16.maddesi uyarınca; İTÜ MTAL’den mezun olan öğrencilerin İTÜ’nün ilgili bölümlerine yerleşmeleri halinde aşağıda belirtilen koşullarda başarı bursu verilir. • Öğrenim süresi boyunca (1+4 yıl) 12 ay süreyle ayda 2500 ₺ Koşul: Eğitim-öğretim yılı sonunda öğrencinin genel not ortalamasının 4.00 üzerinden 2.50’nin altına düşmesi veya hazırlık sınıfında birinci yılsonunda başarısız olunması durumlarında başarı bursu kesilir. Birden fazla bursa hak kazanan öğrencilere sadece en yüksek tutarda olan burs verilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bursumu kaç ay alabilirim?",
+     "kural": 6
+    },
+    {
+     "soru": "Notum düşerse bursum kesilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Hazırlık sınıfında başarısız olursam ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurtta ücretsiz kalabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "İki farklı bursa hak kazanırsam hangisini alırım?",
+     "kural": 10
+    },
+    {
+     "soru": "Burs parası her yıl değişir mi?",
+     "kural": 7
+    },
+    {
+     "soru": "Derslere ara verirsem bursum devam eder mi?",
+     "kural": 4
+    }
+   ]
+  },
+  "burs-yonerge_madde_4.2_dup2": {
+   "hash": "30440a9cfa73",
+   "etiket": "4.2. bölüm",
+   "baslik": "Sporcu Bursu (GENEL HÜKÜMLER)",
+   "kurallar": [
+    {
+     "kime": "Sporcu Bursu öğrencileri",
+     "kosul": "eğitimlerine ara vermedikleri sürece",
+     "sonuc": "burs geçerlidir",
+     "istisna": "",
+     "alinti": "Sporcu Bursu öğrencilerin eğitimlerine ara vermedikleri sürece geçerlidir."
+    },
+    {
+     "kime": "Sporcu Bursu",
+     "kosul": "",
+     "sonuc": "normal öğretim süresi olup, İngilizce Hazırlık Eğitimini de kapsayacak şekilde en fazla 5 yıldır",
+     "istisna": "",
+     "alinti": "Bu süre normal öğretim süresi olup, İngilizce Hazırlık Eğitimini de kapsayacak şekilde en fazla 5 yıldır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Sporcu Bursu için ilgili branşta İTÜ'de üniversite takımında yer alarak düzenli faaliyetlere katılmak",
+     "sonuc": "gerekmektedir",
+     "istisna": "",
+     "alinti": "Sporcu Bursu için, öğrencinin ilgili branşta İTÜ'de üniversite takımında yer alarak düzenli faaliyetlere katılması gerekmektedir."
+    },
+    {
+     "kime": "Sporcu Bursu",
+     "kosul": "öğretim süresi boyunca (1 Ekim- 30 Haziran)",
+     "sonuc": "9 ay için geçerlidir",
+     "istisna": "",
+     "alinti": "Sporcu Bursu her yıl öğretim süresi boyunca (1 Ekim- 30 Haziran) 9 ay için geçerlidir."
+    },
+    {
+     "kime": "Sporcu Bursu başvuruları",
+     "kosul": "",
+     "sonuc": "İTÜ Beden Eğitimi Bölüm Başkanlığına yapılır",
+     "istisna": "",
+     "alinti": "Sporcu Bursu başvuruları İTÜ Beden Eğitimi Bölüm Başkanlığına yapılır."
+    },
+    {
+     "kime": "branşlara ayrılan toplam 10 kişilik kontenjan dahilinde",
+     "kosul": "burs verilecek branşlar her yıl Beden Eğitimi Bölüm Başkanlığı tarafından belirlenir",
+     "sonuc": "belirlenir",
+     "istisna": "",
+     "alinti": "Branşlara ayrılan toplam 10 kişilik kontenjan dahilinde, burs verilecek branşlar her yıl Beden Eğitimi Bölüm Başkanlığı tarafından belirlenir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "9 ay süreyle aylık 1500 ₺ burs desteği",
+     "sonuc": "verilir",
+     "istisna": "",
+     "alinti": "• 9 ay süreyle aylık 1500 ₺ burs desteği"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "9 ay öğle yemeği bursu",
+     "sonuc": "verilir",
+     "istisna": "Öğrenci, ilgili branşta İTÜ'de üniversite takımında yer alarak faaliyetlere düzenli olarak katılmalıdır.",
+     "alinti": "• 9 ay öğle yemeği bursu Koşul: Öğrenci, ilgili branşta İTÜ'de üniversite takımında yer alarak faaliyetlere düzenli olarak katılmalıdır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bursu almak için derslere ara verebilirim mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Burs kaç yıl boyunca alınır?",
+     "kural": 2
+    },
+    {
+     "soru": "Takımda oynamak zorunda mıyım?",
+     "kural": 3
+    },
+    {
+     "soru": "Burs kaç ay ödenir?",
+     "kural": 4
+    },
+    {
+     "soru": "Başvuruyu nereye yaparım?",
+     "kural": 5
+    },
+    {
+     "soru": "Hangi branşlarda burs var?",
+     "kural": 6
+    },
+    {
+     "soru": "Ayda ne kadar para alırım?",
+     "kural": 7
+    },
+    {
+     "soru": "Öğle yemeği bursu kimler alır?",
+     "kural": 8
+    }
+   ]
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "genel": true,
+  "grup": "İTÜ lisans ve önlisans öğrencileri",
+  "anahtar": [
+   "burs",
+   "başarı",
+   "ihtiyaç",
+   "sporcu",
+   "yemek",
+   "yurt",
+   "mteal",
+   "koordinatörlük",
+   "yönetim kurulu",
+   "disiplin"
+  ]
+ }
+}

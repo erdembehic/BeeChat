@@ -79,11 +79,15 @@ def test_only_official_links_are_shown():
 
 
 def test_senate_documents_inherit_the_level_of_their_regulation():
-    docs = {"1": {"baslik": "LİSANSÜSTÜ YÖNETMELİĞİ", "profil": {"genel": False, "grup": "lisansüstü", "anahtar": ["doktora"]},
+    docs = {"1": {"baslik": "LİSANSÜSTÜ EĞİTİM VE ÖĞRETİM YÖNETMELİĞİ", "profil": {"genel": False, "grup": "lisansüstü", "anahtar": ["doktora"]},
                   "maddeler": {}}}
     scope = {"1": [("lisansüst",), ("doktor",), ("teslim",)]}
     out = inherit_scope(scope, docs, {"a": {"baslik": "DOKTORA YÖNERGESİ"}, "b": {"baslik": "PROJE TESLİMİ ESASLARI"}})
     assert out == {"a": sorted(scope["1"])}
+    life = {"baslik": "YURT YÖNERGESİ", "profil": {"genel": False, "anahtar": ["barınma"]}}
+    out = inherit_scope(scope, docs, {"yurt": {**life, "yasam": True}, "personel": {**life, "idari": True},
+                                      "kktc": {**life, "yasam": True, "kapsam": ["kktc"]}})
+    assert out == {"personel": [("barınm",)], "kktc": [("kktc",)]}  # yurt yönergesi her soruda aranır
 
 
 def test_undergraduate_documents_step_back_for_graduate_questions():

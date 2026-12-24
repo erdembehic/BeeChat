@@ -378,61 +378,123 @@
   "yükseltme",
   "çalgı"
  ],
+ "anaokulu-yonerge": [
+  "25 66 aylık",
+  "aidat",
+  "anaoku",
+  "beslen",
+  "hastal",
+  "person",
+  "stajye öğrenc",
+  "veli"
+ ],
+ "arastirma-dekanligi-yonerge": [
+  "araştı dekanl",
+  "araştı dekanı",
+  "danışm kurulu"
+ ],
+ "arastirma-gorevlisi-temsil-esaslar": [
+  "araştı görevl",
+  "birim temsil",
+  "bölüm temsil",
+  "üniver temsil"
+ ],
+ "arsiv-yonetmelik": [
+  "arşiv",
+  "dosya",
+  "evrak",
+  "imha",
+  "muhafa",
+  "standa"
+ ],
+ "atama-olcutleri-esaslar": [
+  "atama",
+  "doçent",
+  "eser puanı",
+  "profes"
+ ],
  "azami-sure-esaslar": [
   "yıllık"
+ ],
+ "bap-yonerge": [
+  "ara raporu",
+  "araştı",
+  "bap",
+  "bap komisy",
+  "bap koordi birimi",
+  "bitirmek",
+  "doktor",
+  "düzeltme",
+  "jüride",
+  "lisansa",
+  "lisansla",
+  "lisansüst",
+  "lisansüstü",
+  "proje başvur",
+  "proje bütçes",
+  "proje ekibi",
+  "proje yürütü",
+  "sanatt yeterl",
+  "sonuç raporu",
+  "telif haklar",
+  "teslim",
+  "tez",
+  "tezim",
+  "tezli",
+  "tezsiz",
+  "yönlen",
+  "yüksek lisans",
+  "önerimi"
  ],
  "beklemeli-hazirlik-esaslar": [
   "beklem",
   "düzey belirl sınavı",
   "eğitim öğreti yılı",
-  "eşitli",
   "hazır",
   "hazırl",
   "ingil",
-  "kadın",
-  "uygul",
   "yeterl sınavı",
   "önlis",
   "önlisa"
  ],
+ "bilgi-islem-gorev-yonerge": [
+  "person"
+ ],
+ "butce-performans-yonerge": [
+  "bütçe",
+  "harcam birimi",
+  "perfor",
+  "ödenek"
+ ],
+ "danisma-kurullari-yonerge": [
+  "birim danışm kurulu",
+  "danışm kurulu",
+  "dış paydaş",
+  "ulusal danışm kurulu",
+  "ulusla danışm kurulu"
+ ],
  "doktora-yayin-tez": [
-  "bilim",
   "bitirmek",
-  "cihaz",
-  "davra",
-  "dinam",
-  "dokto",
   "doktor",
   "düzeltme",
   "düzey belirl sınavı",
-  "emin",
   "eğitim öğreti yılı",
-  "faaliy alanı",
   "hazır",
   "hazırl",
   "ilk yazar",
   "ingil",
-  "iş birliğ",
   "jüride",
   "lisansa",
   "lisansla",
   "lisansüst",
   "lisansüstü",
   "makale",
-  "malzem dinami davran",
-  "onat",
-  "profe",
   "sanatt yeterl",
   "teslim",
   "tez",
   "tezim",
   "tezli",
   "tezsiz",
-  "tibbi",
-  "toplu",
-  "turan",
-  "tıbbi",
-  "uygula biriml",
   "yayın",
   "yeterl sınavı",
   "yönlen",
@@ -441,6 +503,11 @@
   "önlis",
   "önlisa"
  ],
+ "ebys-imza-yonerge": [
+  "ebys",
+  "evrak",
+  "yazışm"
+ ],
  "erasmus-esaslar": [
   "erasmu",
   "erasmu ofisi",
@@ -448,6 +515,140 @@
   "not dökümü",
   "staj değişi",
   "öğreni sözleş"
+ ],
+ "erasmus-personel-yonerge": [
+  "ders verme",
+  "erasmu",
+  "hareke",
+  "person"
+ ],
+ "fahri-doktora-esaslar": [
+  "berat",
+  "fahri doktor"
+ ],
+ "guvenlik-sorusturmasi-yonerge": [
+  "arşiv araştı",
+  "gizlil derece",
+  "güvenl soruşt",
+  "person"
+ ],
+ "guvenlik-yonerge": [
+  "giriş kapısı",
+  "güvenl",
+  "irtiba merkez",
+  "kamera izleme",
+  "koruma",
+  "müdürl",
+  "nokta nöbet",
+  "sivil savunm",
+  "trafik güvenl",
+  "vardiy",
+  "özel güvenl"
+ ],
+ "hava-motorlari-komitesi-yonetmelik": [
+  "genel kurul",
+  "isoabe",
+  "milli komite",
+  "sempoz",
+  "tahrik"
+ ],
+ "hizmet-ici-egitim-yonerge": [
+  "aday memur",
+  "eğitim giderl",
+  "eğitim kurulu",
+  "hizmet içi eğitim",
+  "idari çalışa",
+  "izinle",
+  "sınav komisy",
+  "yıllık eğitim planı"
+ ],
+ "ic-denetim-yonerge": [
+  "deneti gözeti",
+  "deneti planı",
+  "deneti raporu",
+  "denetl birim",
+  "iç deneti",
+  "iç denetç",
+  "iç kontro",
+  "kalite güvenc",
+  "meslek güvenc",
+  "üst yöneti"
+ ],
+ "irtifak-hakki-yonerge": [
+  "bedel",
+  "ihale",
+  "irtifa",
+  "komisy",
+  "sözleş",
+  "tapu",
+  "tescil",
+  "yüklen"
+ ],
+ "isci-disiplin-yonerge": [
+  "disipl kurulu",
+  "işçi",
+  "toplu iş sözleş"
+ ],
+ "isg-ic-yonerge": [
+  "birim kurulu",
+  "güvenl",
+  "iş sağlığ",
+  "stajye",
+  "üst kurul"
+ ],
+ "izleme-yonlendirme-yonerge": [
+  "eylem planı",
+  "izleme",
+  "iç kontro",
+  "risk koordi",
+  "standa",
+  "yönlen"
+ ],
+ "kamu-konutlari-esaslar": [
+  "kira",
+  "komisy",
+  "konut",
+  "oturma",
+  "tahsis"
+ ],
+ "kentsel-yeniden-insa-yonerge": [
+  "araştı merkez",
+  "cure",
+  "danışm kurulu",
+  "faaliy sona erdiri",
+  "kentse yenide inşa",
+  "müteve heyeti"
+ ],
+ "kktc-burs-yonerge": [
+  "kktc",
+  "kıbrıs",
+  "lefkoşa",
+  "mağusa"
+ ],
+ "kktc-kayit-esaslar": [
+  "kktc",
+  "kıbrıs",
+  "lefkoşa",
+  "mağusa"
+ ],
+ "kktc-staj-esaslar": [
+  "kktc",
+  "kıbrıs",
+  "lefkoşa",
+  "mağusa"
+ ],
+ "kktc-yaz-ogretimi-yonerge": [
+  "kktc",
+  "kıbrıs",
+  "lefkoşa",
+  "mağusa"
+ ],
+ "lab-isg-yonerge": [
+  "deney",
+  "kimyas",
+  "labor",
+  "radyas",
+  "yangın"
  ],
  "lisansustu-esaslar": [
   "bitirmek",
@@ -475,9 +676,7 @@
   "bütünl",
   "doktor",
   "düzeltme",
-  "eşitli",
   "jüride",
-  "kadın",
   "konten",
   "lisansa",
   "lisansla",
@@ -491,21 +690,76 @@
   "tezli",
   "tezsiz",
   "transk",
-  "uygul",
   "yönlen",
   "yüksek lisans",
   "önerimi"
+ ],
+ "merkezi-lab-yonerge": [
+  "döner sermay",
+  "itümer",
+  "merkez labora"
  ],
  "mezuniyet-staj-kosullar": [
   "derece ilanı",
   "ders kaydı",
   "mezuni tarihi"
  ],
+ "muhasebe-birimi-yonerge": [
+  "ambar",
+  "bütçe",
+  "deneti defter",
+  "kesin hesap",
+  "mali istati",
+  "mizan",
+  "muhase",
+  "raporl",
+  "tahsil",
+  "vezne",
+  "ödeme emri"
+ ],
+ "naklen-tayin-yonerge": [
+  "idari person",
+  "kadro",
+  "naklen tayin",
+  "yöneti pozisy"
+ ],
+ "on-mali-kontrol-yonerge": [
+  "bütçe",
+  "harcam birimi",
+  "kadro",
+  "seyaha",
+  "sözleş"
+ ],
+ "otomatik-kontrol-komitesi-yonetmelik": [
+  "asli üye",
+  "fesih",
+  "genel kurul",
+  "ifac",
+  "mali hüküm",
+  "milli komite",
+  "muhabi üye",
+  "teknik komite",
+  "temsil",
+  "şeref üye"
+ ],
  "ozel-ogrenci-yonerge": [
   "aktarı",
   "kabul şartla",
   "konten",
   "özel öğrenc"
+ ],
+ "performans-yayin-odul-esaslar": [
+  "akadem perfor",
+  "araştı görevl",
+  "doktor sonras",
+  "doktor öncesi",
+  "puanla",
+  "yayın ödülü"
+ ],
+ "personel-servis-yonerge": [
+  "araç muayen komisy",
+  "person servis",
+  "servis soruml"
  ],
  "rehber-basvuru-sss": [
   "bitirmek",
@@ -527,49 +781,33 @@
   "önerimi"
  ],
  "rehber-doktora": [
-  "biliş",
-  "bilişi",
   "bitirmek",
-  "davra",
-  "dinam",
-  "dokto",
   "doktor",
   "düzeltme",
-  "emin",
-  "enstit",
   "jüride",
   "lisansa",
   "lisansla",
   "lisansüst",
   "lisansüstü",
-  "mali hususl",
-  "malzem dinami davran",
-  "onat",
-  "profe",
   "sanatt yeterl",
   "teslim",
   "tez",
   "tezim",
   "tezli",
   "tezsiz",
-  "turan",
   "yönlen",
   "yüksek lisans",
   "önerimi"
  ],
  "rehber-lisansustu-basvuru": [
-  "biliş",
-  "bilişi",
   "bitirmek",
   "doktor",
   "düzeltme",
-  "enstit",
   "jüride",
   "lisansa",
   "lisansla",
   "lisansüst",
   "lisansüstü",
-  "mali hususl",
   "sanatt yeterl",
   "teslim",
   "tez",
@@ -581,18 +819,14 @@
   "önerimi"
  ],
  "rehber-lisansustu-sss": [
-  "biliş",
-  "bilişi",
   "bitirmek",
   "doktor",
   "düzeltme",
-  "enstit",
   "jüride",
   "lisansa",
   "lisansla",
   "lisansüst",
   "lisansüstü",
-  "mali hususl",
   "sanatt yeterl",
   "teslim",
   "tez",
@@ -604,18 +838,14 @@
   "önerimi"
  ],
  "rehber-lisansustu-yatay-gecis": [
-  "biliş",
-  "bilişi",
   "bitirmek",
   "doktor",
   "düzeltme",
-  "enstit",
   "jüride",
   "lisansa",
   "lisansla",
   "lisansüst",
   "lisansüstü",
-  "mali hususl",
   "sanatt yeterl",
   "teslim",
   "tez",
@@ -627,18 +857,14 @@
   "önerimi"
  ],
  "rehber-yuksek-lisans": [
-  "biliş",
-  "bilişi",
   "bitirmek",
   "doktor",
   "düzeltme",
-  "enstit",
   "jüride",
   "lisansa",
   "lisansla",
   "lisansüst",
   "lisansüstü",
-  "mali hususl",
   "sanatt yeterl",
   "teslim",
   "tez",
@@ -649,19 +875,157 @@
   "yüksek lisans",
   "önerimi"
  ],
+ "resmi-tasit-yonerge": [
+  "görevl belges",
+  "hizmet aracı",
+  "makam aracı",
+  "zimmet",
+  "şoför"
+ ],
+ "risk-stratejisi-yonerge": [
+  "idare",
+  "kurums",
+  "risk yöneti",
+  "strate"
+ ],
+ "sem-egitim-yonerge": [
+  "başarı belges",
+  "eğitme",
+  "katılı belges",
+  "kayıt silme",
+  "progra başvur formu",
+  "progra koordi",
+  "sürekl eğitim",
+  "sınav sonucu itiraz"
+ ],
+ "su-kirlenmesi-komitesi-yonetmelik": [
+  "iawprc",
+  "milli komite",
+  "su kirlen",
+  "türk milli komite"
+ ],
+ "surdurulebilirlik-ofisi-yonerge": [
+  "odak çalışm grubu",
+  "ofis",
+  "sürdür",
+  "temati komisy"
+ ],
  "tasarim-projesi-esaslar": [
   "bitirm projes",
-  "elekt",
-  "elektr tasarı",
   "grup projes",
-  "metro",
-  "metrol",
   "mimarl",
-  "proje grubu",
   "sınav komisy",
-  "tasar",
   "yaz dönemi",
   "önşart"
+ ],
+ "tez-odul-yonerge": [
+  "bitirmek",
+  "doktor",
+  "düzeltme",
+  "jüride",
+  "lisansa",
+  "lisansla",
+  "lisansüst",
+  "lisansüstü",
+  "sanatt yeterl",
+  "teslim",
+  "tez",
+  "tezim",
+  "tezli",
+  "tezsiz",
+  "yönlen",
+  "yüksek lisans",
+  "ödül",
+  "önerimi"
+ ],
+ "toplumsal-katki-yonerge": [
+  "birim soruml",
+  "etki izleme",
+  "paydaş katılı",
+  "sürdür ofisi",
+  "sürekl iyileş",
+  "toplum katkı",
+  "veri raporl"
+ ],
+ "uygar-merkezleri-yonerge": [
+  "kapatm",
+  "komisy",
+  "yıllık faaliy raporu"
+ ],
+ "uygar-merkezleri-yonetmelik": [
+  "danışm kurulu",
+  "mali hüküml",
+  "merkez kurulu",
+  "uyg ar",
+  "çalışm alanı"
+ ],
+ "vakif-universitesi-ders-esaslar": [
+  "birinc öğreti",
+  "ders görevl",
+  "vakif üniver"
+ ],
+ "yabanci-ogretim-elemani-yonerge": [
+  "yabanc uyrukl",
+  "ücret belirl"
+ ],
+ "yapi-isleri-yonerge": [
+  "arşiv",
+  "evrak",
+  "person",
+  "teknik daire",
+  "yapı işleri",
+  "özlük"
+ ],
+ "yayin-yonerge": [
+  "dergi",
+  "ders kitabı",
+  "editör",
+  "telif",
+  "yayın",
+  "yayın komisy"
+ ],
+ "yok-lisansustu-yonetmelik": [
+  "bitirmek",
+  "doktor",
+  "düzeltme",
+  "jüride",
+  "lisansa",
+  "lisansla",
+  "lisansüst",
+  "lisansüstü",
+  "sanatt yeterl",
+  "teslim",
+  "tez",
+  "tezim",
+  "tezli",
+  "tezsiz",
+  "yönlen",
+  "yüksek lisans",
+  "önerimi"
+ ],
+ "yok-yatay-gecis-cap-yonetmelik": [
+  "akadem başarı",
+  "düzey belirl sınavı",
+  "eğitim öğreti yılı",
+  "hazır",
+  "hazırl",
+  "ingil",
+  "ortak",
+  "protok",
+  "ulusl",
+  "yeterl sınavı",
+  "çift",
+  "önlis",
+  "önlisa"
+ ],
+ "yurt-komisyonu-yonerge": [
+  "barınm",
+  "defav",
+  "devam durumu",
+  "geliş",
+  "sks",
+  "öğrenc yurdu",
+  "öğreti döneml"
  ],
  "yurtdisi-ogrenci-yonerge": [
   "burs",

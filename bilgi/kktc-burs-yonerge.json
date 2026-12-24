@@ -1,0 +1,830 @@
+{
+ "baslik": "İTÜ-KKTC EĞİTİM-ARAŞTIRMA YERLEŞKELERİ BURS VE YARDIM YÖNERGESİ",
+ "maddeler": {
+  "kktc-burs-yonerge_madde_1": {
+   "hash": "18adeff795a6",
+   "etiket": "Madde 1",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İTÜ-KKTC Eğitim-Araştırma Yerleşkelerinde öğrenim gören öğrenciler",
+     "kosul": "",
+     "sonuc": "burs sağlanması",
+     "istisna": "",
+     "alinti": "Bu yönergenin amacı, İTÜ-KKTC Eğitim-Araştırma Yerleşkelerinde (İTÜ- KKTC) öğrenim gören öğrencilere burs sağlamak"
+    },
+    {
+     "kime": "burs alacak öğrenciler",
+     "kosul": "",
+     "sonuc": "belirlenmesi",
+     "istisna": "",
+     "alinti": "burs alacak öğrencileri belirlemek"
+    },
+    {
+     "kime": "bu öğrenciler",
+     "kosul": "",
+     "sonuc": "başarılarının izlenmesi",
+     "istisna": "",
+     "alinti": "bu öğrencilerin başarılarını izlemek üzere kurulmuş olan Burs ve Yardım Komitesi'nin ilke ve işlemlerini düzenlemektir"
+    },
+    {
+     "kime": "Burs ve Yardım Komitesi",
+     "kosul": "",
+     "sonuc": "ilke ve işlemlerinin düzenlenmesi",
+     "istisna": "",
+     "alinti": "Burs ve Yardım Komitesi'nin ilke ve işlemlerini düzenlemektir"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Burs alabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Kimler burs alıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Notlarımı kim takip ediyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Burs işlemlerini kim yapıyor?",
+     "kural": 4
+    }
+   ]
+  },
+  "kktc-burs-yonerge_madde_2": {
+   "hash": "3cc73defd72d",
+   "etiket": "Madde 2",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İTÜ-KKTC Eğitim Araştırma Yerleşkeleri",
+     "kosul": "Kuzey Kıbrıs Türk Cumhuriyeti Cumhuriyet Meclisince kabul olunan “İTÜ- KKTC Eğitim Araştırma Yerleşkeleri (Kuruluş, Görev, Çalışma ve Denetleme) Yasası” isimli ve 38/2009 sayılı yasanın 9. Maddesinin (2). Bendinin (() ve (k) fıkraları gereğince",
+     "sonuc": "Bu yönerge düzenlenmiştir",
+     "istisna": "",
+     "alinti": "Bu yönerge, Kuzey Kıbrıs Türk Cumhuriyeti Cumhuriyet Meclisince kabul olunan “İTÜ- KKTC Eğitim Araştırma Yerleşkeleri (Kuruluş, Görev, Çalışma ve Denetleme) Yasası” isimli ve 38/2009 sayılı yasanın 9. Maddesinin (2). Bendinin (() ve (k) fıkraları gereğince düzenlenmiştir."
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "Kuzey Kıbrıs Türk Cumhuriyeti Cumhuriyet Meclisince kabul olunan “İTÜ- KKTC Eğitim Araştırma Yerleşkeleri (Kuruluş, Görev, Çalışma ve Denetleme) Yasası” isimli ve 38/2009 sayılı yasanın 9. Maddesinin (2). Bendinin (() ve (k) fıkraları gereğince",
+     "sonuc": "düzenlenmiştir",
+     "istisna": "",
+     "alinti": "Bu yönerge, Kuzey Kıbrıs Türk Cumhuriyeti Cumhuriyet Meclisince kabul olunan “İTÜ- KKTC Eğitim Araştırma Yerleşkeleri (Kuruluş, Görev, Çalışma ve Denetleme) Yasası” isimli ve 38/2009 sayılı yasanın 9. Maddesinin (2). Bendinin (() ve (k) fıkraları gereğince düzenlenmiştir."
+    }
+   ],
+   "sorular": []
+  },
+  "kktc-burs-yonerge_madde_3": {
+   "hash": "5c4fdffb2ca9",
+   "etiket": "Madde 3",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İTÜ-KKTC kaynakları ile burs veren kurum, kuruluş ve kişiler",
+     "kosul": "İTÜ-KKTC öğrencileri arasında denetlenebilir şekilde dağıtılacak burs ve yardım sağlayacakları",
+     "sonuc": "Bu yönergenin düzenlemelerine tabi tutulurlar",
+     "istisna": "",
+     "alinti": "Bu yönerge, İTÜ-KKTC kaynakları ile burs veren kurum, kuruluş ve kişilerin yapacakları bağışlar ile sağlanacak burs ve yardımların, İTÜ-KKTC öğrencileri arasında denetlenebilir şekilde dağıtılmasına ilişkin düzenlemeleri kapsar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Burs kimler verebiliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğrencilere yardım kimler sağlayabiliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Bağışla verilen burslar bu kuralların kapsamına giriyor mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Burs dağıtımı denetlenebilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "KKTC'deki İTÜ öğrencileri burs alabilir mi?",
+     "kural": 1
+    }
+   ]
+  },
+  "kktc-burs-yonerge_madde_4": {
+   "hash": "695f784e5e0d",
+   "etiket": "Madde 4",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Rektörlük",
+     "kosul": "Burs ve yardım iş ve işlemlerini yürütmek üzere",
+     "sonuc": "Sağlık, Kültür ve Spor Müdürlüğü bünyesinde Rektörlüğün yönetsel personeller arasında görevlendireceği biri başkan olmak üzere üç üyeden oluşan Burs ve Yardım Komitesi kurulur",
+     "istisna": "",
+     "alinti": "Burs ve Yardım Komitesi: Burs ve yardım iş ve işlemlerini yürütmek üzere Sağlık, Kültür ve Spor Müdürlüğü bünyesinde Rektörlüğün yönetsel personeller arasında görevlendireceği biri başkan olmak üzere üç üyeden oluşur."
+    },
+    {
+     "kime": "Burs ve Yardım Komitesi",
+     "kosul": "",
+     "sonuc": "Ayni ve nakdi burs ve yardımlarının takip ve koordinasyon işlemlerini yürütür, başvurunun kabul ve takibini yapar, öğrencilerin burs ve yardımlar için yönergede belirtilen koşullara uygunluğunu denetler",
+     "istisna": "",
+     "alinti": "Ayni ve nakdi burs ve yardımlarının takip ve koordinasyon işlemlerini yürütür, başvurunun kabul ve takibini yapar, öğrencilerin burs ve yardımlar için yönergede belirtilen koşullara uygunluğunu denetler."
+    },
+    {
+     "kime": "Burs ve Yardım Komitesi",
+     "kosul": "",
+     "sonuc": "Akademik ve idari birimler, öğrenciler, burs ve yardım veren kurum, kuruluş ve kişiler arasındaki koordinasyonu sağlar",
+     "istisna": "",
+     "alinti": "Akademik ve idari birimler, öğrenciler. burs ve yardım veren kurum, kuruluş ve kişiler arasındaki koordinasyonu sağlar."
+    },
+    {
+     "kime": "Burs ve Yardım Komitesi",
+     "kosul": "Üniversite Yönetim Kurulu'nca onaylanan, burs ve yardım almaya hak kazanacak öğrenci seçim kriterleri",
+     "sonuc": "Akademik Yılın başında açıklar ve başvuruları toplar; öğrencilerin ibraz ettikleri belgeleri değerlendirerek ihtiyaçlı olanların seçimini gerçekleştirir",
+     "istisna": "",
+     "alinti": "Üniversite Yönetim Kurulu'nca onaylanan, burs ve yardım almaya hak kazanacak öğrenci seçim kriterlerini Akademik Yılın başında açıklar ve başvuruları toplar. Öğrencilerin ibraz ettikleri belgeleri değerlendirerek ihtiyaçlı olanların seçimini gerçekleştirir."
+    },
+    {
+     "kime": "Burs ve Yardım Komitesi",
+     "kosul": "",
+     "sonuc": "Burs ve yardım verecek yeni kişi ve kurumları araştırır",
+     "istisna": "",
+     "alinti": "Burs ve yardım verecek yeni kişi ve kurumları araştırır."
+    },
+    {
+     "kime": "Burs ve Yardım Komitesi",
+     "kosul": "Her akademik yılın başında",
+     "sonuc": "Burs ve yardımlar için öngördüğü öğrenci sayısını ve burs miktarını belirleyerek SKSM'ye sunar",
+     "istisna": "",
+     "alinti": "Her akademik yılın başında burs ve yardımlar için öngördüğü öğrenci sayısını ve burs miktarını belirleyerek SKSM\"'ye sunar."
+    },
+    {
+     "kime": "Burs ve Yardım Komitesi",
+     "kosul": "",
+     "sonuc": "Burs ve yardım duyurularının ilan panolarında duyurulmasını sağlar",
+     "istisna": "",
+     "alinti": "Burs ve yardım duyurularının ilan panolarında duyurulmasını sağlar."
+    },
+    {
+     "kime": "Mali İşler Müdürlüğü",
+     "kosul": "Burs ve yardım gelirleri için",
+     "sonuc": "Mali İşler Müdürlüğü bünyesinde bir banka hesabı oluşturulur",
+     "istisna": "",
+     "alinti": "Burs ve yardım gelirleri için, Mali İşler Müdürlüğü bünyesinde bir banka hesabı oluşturulur."
+    },
+    {
+     "kime": "Mali İşler Müdürlüğü",
+     "kosul": "",
+     "sonuc": "Bu hesabın muhasebesi ayrıntılı olarak tutulur",
+     "istisna": "",
+     "alinti": "Bu hesabın muhasebesi ayrıntılı olarak tutulur."
+    },
+    {
+     "kime": "Hesap bakiyesi",
+     "kosul": "",
+     "sonuc": "Bir sonraki yıla aktarılabilir",
+     "istisna": "",
+     "alinti": "Hesap bakiyesi bir sonraki yıla aktarılabilir."
+    },
+    {
+     "kime": "Burs ve Yardım Komitesi",
+     "kosul": "Akademik Yılın başında",
+     "sonuc": "Üniversite Yönetim Kurulu'nca onaylanan burs ve yardım almaya hak kazanacak öğrenci seçim kriterlerini açıklar ve başvuruları toplar",
+     "istisna": "",
+     "alinti": "- Üniversite Yönetim Kurulu'nca onaylanan, burs ve yardım almaya hak kazanacak öğrenci seçim kriterlerini Akademik Yılın başında açıklar ve başvuruları toplar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Burs başvurusu yapmak için hangi belgeleri vermem lazım?",
+     "kural": 4
+    },
+    {
+     "soru": "Burs almak için hangi şartları sağlamalıyım?",
+     "kural": 4
+    },
+    {
+     "soru": "Burs duyuruları nerede yapılıyor?",
+     "kural": 7
+    },
+    {
+     "soru": "Kaç kişilik bir komite burs işlerini hallediyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Burs parası hangi hesaba yatıyor?",
+     "kural": 8
+    },
+    {
+     "soru": "Kalan burs parası sonraki yıla geçebilir mi?",
+     "kural": 10
+    },
+    {
+     "soru": "Burs komitesi ne işe yarar?",
+     "kural": 2
+    }
+   ]
+  },
+  "kktc-burs-yonerge_madde_5": {
+   "hash": "e1a51c21f8e3",
+   "etiket": "Madde 5",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Kurum / Kuruluş ve İTÜ-KKTC Mezunlar Derneği",
+     "kosul": "",
+     "sonuc": "burs verir",
+     "istisna": "",
+     "alinti": "Burslar, Kurum / Kuruluş ve İTÜ-KKTC Mezunlar Derneği tarafından verilmektedir."
+    },
+    {
+     "kime": "İTÜ-KKTC",
+     "kosul": "",
+     "sonuc": "Üstün Başarı Bursu, Akademik Başarı Bursu, 90100 Eğitim-Öğretim Ücreti Bursu, Yemek Bursu adı altında burs verir",
+     "istisna": "",
+     "alinti": "İTÜ- KKTC tarafından verilen burslar; Üstün Başarı Bursu, Akademik Başarı Bursu, 90100 Eğitim- Öğretim Ücreti Bursu, Yemek Bursu adı altında verilir."
+    },
+    {
+     "kime": "İTÜ-KKTC Yönetim Kurulu",
+     "kosul": "her yıl Ağustos ayı içerisinde",
+     "sonuc": "Üstün Başarı Bursu ve Akademik Başarı Bursu aylık tutarlarını günceller",
+     "istisna": "",
+     "alinti": "Üstün Başarı Bursu ve Akademik Başarı Bursu aylık tutarları İTÜ- KKTC Yönetim Kurulunca hey yıl Ağustos ayı içerisinde güncellenir."
+    },
+    {
+     "kime": "Sayısal ve Eşit Ağırlık puan türlerinin her birinde ilk 5.000'e giren ve İTÜ-KKTC'deki bir lisans programına 1. tercihiyle yerleşen öğrenciler",
+     "kosul": "YKS sonucuna göre",
+     "sonuc": "Sayısal puan türünden 1 ve Eşit Ağırlık puan türünden 1 olmak üzere toplamda 2 öğrenciye burs verilir",
+     "istisna": "",
+     "alinti": "Üstün Başarı Bursu YKS sonucuna göre Sayısal ve Eşit Ağırlık puan türlerinin her birinde ilk 5.000'e giren ve İTÜ-KKTC'deki bir lisans programına |. tercihiyle yerleşen öğrenciler arasından; Sayısal puan türünden | (bir) ve Eşit Ağırlık puan türünden | (bir) olmak üzere toplamda 2 (iki) öğrenciye aşağıda belirtilen burslar verilir;"
+    },
+    {
+     "kime": "Üstün Başarı Bursu alan öğrenci",
+     "kosul": "",
+     "sonuc": "9 ay süreyle ayda 6.000 TL burs alır",
+     "istisna": "",
+     "alinti": "- 9 ay süreyle ayda 6.000 TL."
+    },
+    {
+     "kime": "Üstün Başarı Bursu alan öğrenci",
+     "kosul": "",
+     "sonuc": "kafeteryada ücretsiz yemek alır",
+     "istisna": "",
+     "alinti": "- Kafeteryada ücretsiz yemek."
+    },
+    {
+     "kime": "Üstün Başarı Bursu alan öğrenci",
+     "kosul": "hazırlık ve lisans öğrenim süresi boyunca",
+     "sonuc": "toplam 5 yıl 9 ay süreyle burs verilir",
+     "istisna": "",
+     "alinti": "Üstün Başarı Bursu, hazırlık ve lisans öğrenim süresi boyunca, toplam 5 yıl 9 ay süreyle verilir."
+    },
+    {
+     "kime": "Üstün Başarı Bursu alan öğrenci",
+     "kosul": "ağırlıklı genel not ortalaması (CGPA) 3,00'ün altına düşmesi durumunda",
+     "sonuc": "burs kesilir",
+     "istisna": "",
+     "alinti": "Burs, öğrencinin ağırlıklı genel not ortalamasının (CGPA) 3,00'ün altına düşmesi durumunda kesilir."
+    },
+    {
+     "kime": "Lisans programında ilk yılını (Hazırlık sınıfı hariç Güz ve Bahar yarıyılını) tamamlamış ve yerleştiği burslu programa bakılmaksızın ağırlıklı genel not ortalaması (CGPA) en az 3,50 olan öğrenci",
+     "kosul": "",
+     "sonuc": "akademik başarı bursu verilir",
+     "istisna": "",
+     "alinti": "Lisans programında ilk yılını (Hazırlık sınıfı hariç Güz ve Bahar yarıyılını) tamamlamış ve yerleştiği burslu programa bakılmaksızın ağırlıklı genel not ortalaması (CGPA) en az 3,50 olan öğrencilere aşağıda belirtilen koşullarda akademik başarı bursları verilir:"
+    },
+    {
+     "kime": "Dönem ortalaması (GPA) 3.50-3,75 arasında olan öğrenci",
+     "kosul": "not ortalamasına sahip olduğu sürece",
+     "sonuc": "Güz (Ekim, Kasım, Aralık ve Ocak) ve Bahar (Şubat, Mart, Nisan ve Mayıs) dönemlerinde aylık 5.000 TL akademik başarı bursu alır",
+     "istisna": "",
+     "alinti": "- Dönem ortalaması (GPA) 3.50-3,75 arasında olanlara not ortalamasına sahip olduğu sürece, Güz (Ekim, Kasım, Aralık ve Ocak) ve Bahar (Şubat, Mart, Nisan ve Mayıs) dönemlerinde aylık 5.000 TL;"
+    },
+    {
+     "kime": "Dönem ortalaması (GPA) 3,75 ve üzeri olan öğrenci",
+     "kosul": "not ortalamasına sahip olduğu sürece",
+     "sonuc": "Güz (Ekim, Kasım, Aralık ve Ocak) ve Bahar (Şubat, Mart, Nisan ve Mayıs) dönemlerinde aylık 7.000 TL akademik başarı bursu alır",
+     "istisna": "",
+     "alinti": "- Dönem ortalaması (GPA) 3,75 ve üzeri olanlara ise not ortalamasına sahip olduğu sürece, Güz (Ekim, Kasım, Aralık ve Ocak) ve Bahar (Şubat, Mart, Nisan ve Mayıs) dönemlerinde aylık 7.000 TL; “Akademik Başarı Bursu” verilir."
+    },
+    {
+     "kime": "Akademik Başarı Bursu alan öğrenci",
+     "kosul": "disiplin cezası almış olması",
+     "sonuc": "Akademik Başarı Bursu iptal edilir",
+     "istisna": "",
+     "alinti": "(1) Disiplin cezası almış olan,"
+    },
+    {
+     "kime": "Akademik Başarı Bursu alan öğrenci",
+     "kosul": "Dönem not ortalaması (GPA) 3,50'nin altına düşmesi",
+     "sonuc": "Akademik Başarı Bursu iptal edilir",
+     "istisna": "",
+     "alinti": "(4) Oo Dönem not ortalaması (GPA) 3,50'nin altına düşen,"
+    },
+    {
+     "kime": "Akademik Başarı Bursu alan öğrenci",
+     "kosul": "alttan dersi bulunması",
+     "sonuc": "başarı bursu iptal edilir",
+     "istisna": "",
+     "alinti": "(ii) (o Alttan dersi bulunan öğrencilerin başarı bursu iptal edilir."
+    },
+    {
+     "kime": "ÖSYM tarafından YKS sonuçlarına göre İTÜ-KKTC Lisans Programlarına yerleştirilen öğrenci",
+     "kosul": "",
+     "sonuc": "hazırlık sınıfında bir yıl ve lisans programına başladığı yıl itibari ile beş yıl boyunca kesilmez %100 Eğitim-Öğretim Ücreti Bursu sağlanır",
+     "istisna": "",
+     "alinti": "Öğrenci Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından her yıl düzenlenen Yüksek Öğretim Kurumları Sınavı (YKS) sonuçlarına göre İTÜ-KKTC Lisans Programlarına yerleştirilen öğrencilere sağlanan burs, hazırlık sınıfında bir yıl ve lisans programına başladığı yıl itibari ile beş yıl boyunca kesilmez."
+    },
+    {
+     "kime": "Lisans programında bahse konu öğretim süresini aşan öğrenci",
+     "kosul": "%100 Eğitim-Öğretim Ücreti Bursu (ÖSYM Yerleştirme Bursları) statüsünde",
+     "sonuc": "burslu statüsünden çıkarılır ve ücretli program statüsünde eğitimine devam eder",
+     "istisna": "",
+     "alinti": "Lisans programında bahse konu öğretim süresi aşıldığı takdirde öğrenci “burslu” statüsünden çıkarılır ve ücretli? program statüsünde eğitimine devam eder."
+    },
+    {
+     "kime": "son 4 yıl içinde başarılı olduğu belgelendirilen sporcu",
+     "kosul": "T.C. Gençlik ve Spor Bakanlığı ile Üniversite arasında imzalanan ve güncellenen Mutabakat Metni kapsamında belirtilen alanlarda üniversiteye yerleşmesi",
+     "sonuc": "eğitim-öğretim süresiyle sınırlı olmak kaydıyla %100 oranında eğitim-öğretim bursu verilir",
+     "istisna": "",
+     "alinti": "Sporcu Bursu T.C. Gençlik ve Spor Bakanlığı ile Üniversitemiz arasında 12.01.2023 tarihinde imzalanan ve 18 Mayıs 2023 tarihinde güncellenen “Mutabakat Metni” kapsamında aşağıda belirtilen alanlarda son 4 yıl içinde başarılı olduğu belgelendirilen sporculara Üniversitemize yerleşmeleri halinde eğitim-öğretim süresiyle sınırlı olmak kaydıyla %100 oranında eğitim- öğretim bursu verilir."
+    },
+    {
+     "kime": "Olimpiyat, Paralimpik ve Deaflimpik Oyunları, Gençlik Olimpiyatları, Olimpik ve Paralimpik spor dallarının büyükler kategorisindeki Dünya ve Avrupa Şampiyonası Finalleri, Dünya ve Avrupa Şampiyonası yapılmayan spor dallarının büyükler kategorisindeki Dünya ve Avrupa Kupaları Finallerinde madalya kazanan sporcu",
+     "kosul": "1. Grup kapsamında",
+     "sonuc": "%100 oranında eğitim-öğretim bursu verilir",
+     "istisna": "",
+     "alinti": "1. Grup: Olimpiyat, Paralimpik ve Deaflimpik Oyunları, Gençlik Olimpiyatları, Olimpik ve Paralimpik spor dallarının büyükler kategorisindeki Dünya ve Avrupa Şampiyonası Finalleri, Dünya ve Avrupa Şampiyonası yapılmayan spor dallarının büyükler kategorisindeki Dünya ve Avrupa Kupaları Finallerinde madalya kazanan sporcular."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "YKS sonucuna göre Sayısal puan türünde ilk 5.000'e girmiş ve İTÜ-KKTC'deki bir lisans programına birinci tercihiyle yerleşmiş olmak",
+     "sonuc": "Üstün Başarı Bursu verilir",
+     "istisna": "",
+     "alinti": "- Üstün Başarı Bursu YKS sonucuna göre Sayısal ve Eşit Ağırlık puan türlerinin her birinde ilk 5.000'e giren ve İTÜ-KKTC'deki bir lisans programına |. tercihiyle yerleşen öğrenciler arasından;"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "YKS sonucuna göre Eşit Ağırlık puan türünde ilk 5.000'e girmiş ve İTÜ-KKTC'deki bir lisans programına birinci tercihiyle yerleşmiş olmak",
+     "sonuc": "Üstün Başarı Bursu verilir",
+     "istisna": "",
+     "alinti": "- Üstün Başarı Bursu YKS sonucuna göre Sayısal ve Eşit Ağırlık puan türlerinin her birinde ilk 5.000'e giren ve İTÜ-KKTC'deki bir lisans programına |. tercihiyle yerleşen öğrenciler arasından;"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Disiplin cezası almış olmak",
+     "sonuc": "Akademik Başarı Bursu iptal edilir",
+     "istisna": "",
+     "alinti": "Aşağıda belirtilen durumlarda Akademik Başarı Bursu iptal edilir; (1) Disiplin cezası almış olan,"
+    },
+    {
+     "kime": "sporcu öğrenci",
+     "kosul": "2. Grup kapsamındaki şampiyonalar, kupalar, oyunlar veya festivallerde madalya kazanmak",
+     "sonuc": "2. Grup bursuna hak kazanmak",
+     "istisna": "",
+     "alinti": "2. Grup: Olimpik ve Paralimpik spor dallarında Ümitler, Gençler ve Yıldızlar kategorisindeki Dünya ve Avrupa Şampiyonası Finalleri, Dünya ve Avrupa Şampiyonası yapılmayan spor dallarının Ümitler, Gençler ve Yıldızlar kategorisindeki Dünya ve Avrupa Kupaları Finalleri, Avrupa Oyunları, Üniversite Oyunları, Akdeniz Oyunları, İslam Oyunları, Avrupa Olimpik Gençlik Yaz ve Kış Festivalleri, FISU (Uluslararası Üniversite Sporları Federasyonu) tarafından düzenlenen Dünya Şampiyonaları'nda madalya kazanan sporcular ve Olimpiyat, Paralimpik ve Deaflimpik Oyunları ile Gençlik Olimpiyatlarına katılan sporcular."
+    },
+    {
+     "kime": "2. Grup bursuna hak kazanmış öğrenci",
+     "kosul": "ilişki branşta Üniversite takımında yer alarak düzenli faaliyetlere katılmak",
+     "sonuc": "2. Grup bursuna devam edebilmek / hak kazanmak",
+     "istisna": "",
+     "alinti": "Koşul: Öğrenci ilgili branşta Üniversite takımında yer alarak düzenli faaliyetlere katılır."
+    },
+    {
+     "kime": "sporcu öğrenci",
+     "kosul": "ferdi spor dallarında en az 16 ülke sporcusu veya takım sporlarında en az 9 ülke takımının katıldığı uluslararası yarışma ve turmuvalarda madalya kazanmak",
+     "sonuc": "3. Grup bursuna hak kazanmak",
+     "istisna": "",
+     "alinti": "3.Grup: Olimpik ve Paralimpik spor dallarında düzenlenen ve uluslararası federasyonların yarışma takviminde yer alan, ferdi spor dallarında en az 16 ülke sporcusu, takım sporlarında en az 9 ülke takımının katıldığı uluslararası yarışma ve turmuvalarda madalya kazanan sporcular ile..."
+    },
+    {
+     "kime": "sporcu öğrenci",
+     "kosul": "Olimpik ve Paralimpik spor dallarının Büyükler, Ümitler, Gençler ve Yıldızlar kategorilerinde düzenlenen Avrupa ve Dünya Şampiyonası Finalleri ile Dünya ve Avrupa Şampiyonası yapılmayan spor dallarının büyükler, ümitler, gençler ve yıldızlar kategorilerindeki Dünya ve Avrupa Kupaları finallerine katılmak",
+     "sonuc": "3. Grup bursuna hak kazanmak",
+     "istisna": "",
+     "alinti": "...ile Olimpik ve Paralimpik spor dallarının Büyükler, Ümitler, Gençler ve Yıldızlar kategorilerinde düzenlenen Avrupa ve Dünya Şampiyonası Finalleri ile Dünya ve Avrupa Şampiyonası yapılmayan spor dallarının büyükler, ümitler, gençler ve yıldızlar kategorilerindeki Dünya ve Avrupa Kupaları finallerine katılan sporcular."
+    },
+    {
+     "kime": "ihtiyaç sahibi öğrenci",
+     "kosul": "üniversiteye ait yurt bulunmadığı ve kurum/kuruluş veya kişiler tarafından yurt bağışı sağlandığı durumda",
+     "sonuc": "yurt bursu verilebilir",
+     "istisna": "",
+     "alinti": "Yurt Bursu Üniversitemize ait yurt bulunmadığından kurum/kuruluş ve kişiler tarafından yurt bağışı sağlanması durumunda yurt bursu verilebilecektir."
+    },
+    {
+     "kime": "3 öğrenci",
+     "kosul": "Burs ve Yardım Komitesi tarafından her yıl yapılan değerlendirme sonucunda ihtiyaç sahibi olduğu tespit etmek",
+     "sonuc": "üniversite yemekhanesinde 8 ay boyunca, hafta içi günleri olmak üzere günde bir öğün ücretsiz yemek imkânı sağlanması",
+     "istisna": "yemek bursu bir akademik yıl için geçerlidir",
+     "alinti": "Yemek Bursu Burs ve Yardım Komitesi tarafından her yıl yapılan değerlendirme sonucunda, ihtiyaç sahibi olduğu tespit edilen 3 öğrenciye, üniversite yemekhanesinde 8 ay boyunca, hafta içi günleri olmak üzere günde bir öğün ücretsiz yemek imkânı sağlanır. Yemek bursu bir akademik yıl için geçerlidir."
+    },
+    {
+     "kime": "2 KKTC uyruklu öğrenci",
+     "kosul": "I.Komite tarafından ekonomik olarak ihtiyacı olduğu belirlenmek",
+     "sonuc": "Kurum/Kuruluş/İTÜ Mezun Dernekleri/İTÜ Mezunları tarafından verilen nakdi burs almak",
+     "istisna": "miktarı ve kriterleri bursu verecek olan kurum/kuruluş/dernek tarafından belirlenir",
+     "alinti": "Diğer Burslar I.Komite tarafından ekonomik olarak ihtiyacı olduğu belirlenen KKTC uyruklu 2 öğrenciye Kurum/ Kuruluş/ İTÜ Mezun Dernekleri/ İTÜ Mezunları tarafından verilen nakdi burs olup, miktarı ve kriterleri bursu verecek olan kurum/kuruluş/dernek tarafından belirlenmektedir."
+    },
+    {
+     "kime": "KKTC uyruklu öğrenci veya İTÜ-KKTC çalışanının/emeklisinin çocuğu olan öğrenci",
+     "kosul": "tam ücretli programlara yerleşmiş olmak",
+     "sonuc": "yerleştiği programın öğrenim ücretine 610 oranında indirim uygulanır",
+     "istisna": "bu burs sadece tam ücretli programlara yerleşmiş öğrencileri kapsar ve öğrenci kriterlerden birden fazlasına sahip olsa dahi sadece bir burstan yararlanabilir",
+     "alinti": "2.Tam ücretli programlara yerleşmiş olmak şartı ile KKTC uyruklu olan ve/veya İTÜ-KKTC çalışanının/emeklisinin çocuğu olan ve/veya iki kardeş aynı dönemde ve/veya biri mezun olmadan diğer kardeşinin de kayıt olması durumunda kardeşlerden birine yerleştiği programın öğrenim ücretine 610 oranında indirim uygulanır. (Bu burs sadece tam ücretli programlara yerleşmiş öğrencileri kapsar ve öğrenci kriterlerden birden fazlasına sahip olsa dahi sadece bir burstan yararlanabilir)."
+    },
+    {
+     "kime": "iki kardeş aynı dönemde kayıtlı olan veya biri mezun olmadan diğer kardeşinin de kayıt olduğu durumdaki kardeşlerden biri",
+     "kosul": "tam ücretli programlara yerleşmiş olmak ve KKTC uyruklu olmak veya İTÜ-KKTC çalışanının/emeklisinin çocuğu olmak",
+     "sonuc": "yerleştiği programın öğrenim ücretine 610 oranında indirim uygulanır",
+     "istisna": "bu burs sadece tam ücretli programlara yerleşmiş öğrencileri kapsar ve öğrenci kriterlerden birden fazlasına sahip olsa dahi sadece bir burstan yararlanabilir",
+     "alinti": "2.Tam ücretli programlara yerleşmiş olmak şartı ile KKTC uyruklu olan ve/veya İTÜ-KKTC çalışanının/emeklisinin çocuğu olan ve/veya iki kardeş aynı dönemde ve/veya biri mezun olmadan diğer kardeşinin de kayıt olması durumunda kardeşlerden birine yerleştiği programın öğrenim ücretine 610 oranında indirim uygulanır. (Bu burs sadece tam ücretli programlara yerleşmiş öğrencileri kapsar ve öğrenci kriterlerden birden fazlasına sahip olsa dahi sadece bir burstan yararlanabilir)."
+    },
+    {
+     "kime": "İTÜ çalışanının (akademik ve idari) çocuğu olan öğrenci",
+     "kosul": "tam ücretli programlara yerleşmiş olmak",
+     "sonuc": "%10 oranında indirim uygulanır",
+     "istisna": "",
+     "alinti": "3.Tam ücretli programlara yerleşmiş olmak şartı ile İTÜ çalışanının (akademik ve idari) çocuğuna %10 oranında indirim uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Üstün başarı bursu kimler alabilir?",
+     "kural": 4
+    },
+    {
+     "soru": "Üstün başarı bursu ne kadar para verir?",
+     "kural": 5
+    },
+    {
+     "soru": "Üstün başarı bursu ne kadar süre verilir?",
+     "kural": 7
+    },
+    {
+     "soru": "Not ortalamam 3'in altına düşerse bursum kesilir mi?",
+     "kural": 8
+    },
+    {
+     "soru": "Akademik başarı bursu almak için kaç not ortalaması lazım?",
+     "kural": 9
+    },
+    {
+     "soru": "Akademik başarı bursu ne zaman iptal edilir?",
+     "kural": 12
+    },
+    {
+     "soru": "YKS bursu kaç yıl boyunca kesilmez?",
+     "kural": 15
+    },
+    {
+     "soru": "Sporcu bursu kimler alabilir?",
+     "kural": 18
+    },
+    {
+     "soru": "spor bursu alabilir miyim?",
+     "kural": 22
+    },
+    {
+     "soru": "madalla kazanıp burs alabilir miyim?",
+     "kural": 22
+    },
+    {
+     "soru": "yurt bursu nasıl alırım?",
+     "kural": 26
+    },
+    {
+     "soru": "ücretsiz yemek alabilir miyim?",
+     "kural": 27
+    },
+    {
+     "soru": "yemek bursu kaç ay sürer?",
+     "kural": 27
+    },
+    {
+     "soru": "nakit burs alabilir miyim?",
+     "kural": 28
+    },
+    {
+     "soru": "kardeşimle birlikte okuyorsak indirim var mı?",
+     "kural": 29
+    },
+    {
+     "soru": "öğrenim ücretine indirim yapabilir misiniz?",
+     "kural": 29
+    },
+    {
+     "soru": "anne babam üniversitede çalışıyor, indirim alabilir miyim?",
+     "kural": 31
+    }
+   ]
+  },
+  "kktc-burs-yonerge_madde_6": {
+   "hash": "95b78b4f1f8e",
+   "etiket": "Madde 6",
+   "baslik": "BURS BAŞVURULARI",
+   "kurallar": [
+    {
+     "kime": "burs talebinde bulunacak öğrenci",
+     "kosul": "burs talebinde bulunmak istediğinde",
+     "sonuc": "Burs Başvuru Formunu doldurur, Burs ve Yardım Komitesi tarafından istenen diğer belgeleri başvuru dosyasına ekleyerek Sağlık, Kültür ve Spor Müdürlüğü'ne ulaştırır",
+     "istisna": "",
+     "alinti": "Burs talebinde bulunacak öğrenci; “Burs Başvuru Formunu” doldurur, Burs ve Yardım Komitesi tarafından istenen diğer belgeleri de başvuru dosyasına ekleyerek Sağlık, Kültür ve Spor Müdürlüğü'ne ulaştırır."
+    },
+    {
+     "kime": "Sağlık Kültür ve Spor Müdürlüğü",
+     "kosul": "öğrencilerin burs talepleri ve bu taleplere dayanak teşkil eden belge ve bilgiler incelenmek üzere",
+     "sonuc": "Burs ve Yardım Komitesine gönderir",
+     "istisna": "",
+     "alinti": "Sağlık Kültür ve Spor Müdürlüğü, öğrencilerin burs taleplerini ve bu taleplere dayanak teşkil eden belge ve bilgileri incelenmek üzere Burs ve Yardım Komitesine gönderir."
+    },
+    {
+     "kime": "Komite üyeleri",
+     "kosul": "bu başvuruları inceleyerek değerlendirdiğinde",
+     "sonuc": "sonuçlarını rapor halinde İTÜ-KKTC Rektörlüğüne sunar",
+     "istisna": "",
+     "alinti": "Komite üyeleri, bu başvuruları inceleyerek değerlendirir ve sonuçlarını rapor halinde İTÜ-KKTC Rektörlüğüne sunar."
+    },
+    {
+     "kime": "Burs ve Yardım Komitesi kararları",
+     "kosul": "İTÜ-KKTC Rektörlüğü onayı ile",
+     "sonuc": "kesinleşir ve bilgi için Sağlık, Kültür ve Spor Müdürlüğü'ne bildirilir",
+     "istisna": "",
+     "alinti": "Burs ve Yardım Komitesi kararları İTÜ-KKTC Rektörlüğü onayı ile kesinleşir ve bilgi için Sağlık, Kültür ve Spor Müdürlüğü'ne bildirilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Burs almak için hangi formu doldurmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Başvuru dosyamı nereye teslim etmeliyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Burs başvurumu için ek belgeler gerekiyor mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Burs kararı kim onaylıyor?",
+     "kural": 4
+    }
+   ]
+  },
+  "kktc-burs-yonerge_madde_7": {
+   "hash": "8681bf3e3088",
+   "etiket": "Madde 7",
+   "baslik": "BURS VE YARDIMLARIN MİKTARI, ÖDENMESİ, DEVAMI, KESİLMESİ, TEKRAR BAĞLANMASI",
+   "kurallar": [
+    {
+     "kime": "maddi kaynağı sağlayan kişi ya da kurumlar",
+     "kosul": "bursların adet ve miktarları, başlama tarihi, süresi ile ödeme zamanları belirlenirken",
+     "sonuc": "koşullara uygun olarak belirlenir",
+     "istisna": "",
+     "alinti": "Bursların adet ve miktarları, başlama tarihi, süresi ile ödeme zamanları maddi kaynağı sağlayan kişi ya da kurumların koşullarına uygun olarak belirlenir."
+    },
+    {
+     "kime": "burslar",
+     "kosul": "Akademik Takvimde belirtilen Güz ve Bahar dönemlerinin ikinci haftasında",
+     "sonuc": "verilir",
+     "istisna": "",
+     "alinti": "Burslar, Akademik Takvimde belirtilen Güz ve Bahar dönemlerinin ikinci haftasında verilir."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "burs ve yardımlar, hazırlık sınıfı ve lisans eğitimi dahil olmak üzere toplamda 5 yılı aşmazsa",
+     "sonuc": "devam eder",
+     "istisna": "",
+     "alinti": "Burs ve yardımlar, Üniversitenin kaynak durumuna ve öğrencinin akademik başarısına bağlı olarak, hazırlık sınıfı ve lisans eğitimi dahil olmak üzere toplamda 5 yılı aşamaz."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "toplamda 5 yıl süresi sona erer",
+     "sonuc": "burs ve yardımlar sona erer",
+     "istisna": "",
+     "alinti": "Bu süre sonunda burs ve yardımlar sona erer."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "İngilizce hazırlık sınıfında devam hakkını kaybederlerse",
+     "sonuc": "burs ve yardımları kesilir",
+     "istisna": "",
+     "alinti": "1. İngilizce hazırlık sınıfında devam hakkını kaybetmek,"
+    },
+    {
+     "kime": "Madde 5'te yer alan “Diğer Burslar?” kapsamında burs almaya hak kazanan öğrenciler",
+     "kosul": "bursu sağlayan kurum veya kişinin özel bir koşul belirtmemesi durumunda gözetim listesine girerler (ağırlıklı genel not ortalaması (CGPA) 2,50'nin altına düşerler)",
+     "sonuc": "burs ve yardımları kesilir",
+     "istisna": "",
+     "alinti": "2. Madde 5'te yer alan “Diğer Burslar?” kapsamında burs almaya hak kazanan öğrenciler için bursu sağlayan kurum veya kişinin özel bir koşul belirtmemesi durumunda gözetim listesine girmek (ağırlıklı genel not ortalaması (CGPA) 2,50'nin altına düşen öğrenciler),"
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "İTÜ-KKTC'den burs ve/veya yardım aldığı süre içerisinde, Burs ve Yardım Komitesinden onay almadan, başka bir kurumdan maddi destek veya kredi almaya başlarlarsa",
+     "sonuc": "burs ve yardımları kesilir",
+     "istisna": "",
+     "alinti": "3. İTÜ-KKTC'den burs ve/veya yardım aldığı süre içerisinde, Burs ve Yardım Komitesinden onay almadan, başka bir kurumdan maddi destek veya kredi almaya başlamak,"
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "burs ve yardım başvurusu sırasında gerçekdışı ve yanlış beyanda bulunursa",
+     "sonuc": "burs ve yardımları kesilir",
+     "istisna": "",
+     "alinti": "4. Burs ve yardım başvurusu sırasında gerçekdışı ve yanlış beyanda bulunmak,"
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "YÖK Öğrenci Disiplin Yönetmeliği ve Yurtlar Yönetmeliği uyarınca ceza alırsa",
+     "sonuc": "burs ve yardımları kesilir",
+     "istisna": "",
+     "alinti": "5. YÖK Öğrenci Disiplin Yönetmeliği ve Yurtlar Yönetmeliği uyarınca ceza almak,"
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "öğrenciliği sona erer",
+     "sonuc": "burs ve yardımları kesilir",
+     "istisna": "",
+     "alinti": "6. Öğrenciliği sona ermek,"
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "yeni öğrenim yılı için Burs Yenileme Talep Formunu teslim etmezse",
+     "sonuc": "burs ve yardımları kesilir",
+     "istisna": "",
+     "alinti": "7. Yeni öğrenim yılı için Burs Yenileme Talep Formunu teslim etmemek,"
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "gelir düzeyinde artış olup, burs ihtiyacının kalmazsa",
+     "sonuc": "burs ve yardımları kesilir",
+     "istisna": "",
+     "alinti": "8. Gelir düzeyinde artış olup, burs ihtiyacının kalmaması."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "burs ve yardımların yukarıda yazılanlara ek özel koşullar içermesi durumunda",
+     "sonuc": "bilgilendirilir",
+     "istisna": "",
+     "alinti": "Burs ve yardımların yukarıda yazılanlara ek özel koşullar içermesi durumunda öğrenciler bilgilendirilir."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "burs ve yardımın başarısızlık nedeni ile kesilmiş olması durumunda başarısızlık ortadan kalkar",
+     "sonuc": "yeniden başvuru yapılabilir",
+     "istisna": "",
+     "alinti": "1. Burs ve yardımın başarısızlık nedeni ile kesilmiş olması durumunda başarısızlık ortadan kalktığı zaman yeniden başvuru yapılabilir."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "burs ve/veya yardımın disiplin nedeni ile kesilmiş olması durumunda bir yıl geçer",
+     "sonuc": "yeniden başvuru yapılabilir",
+     "istisna": "bir kez daha benzer gerekçelerle burs ve/veya yardımın kesilmesi durumunda bir daha başvuru yapılamaz",
+     "alinti": "2. Burs ve/veya yardımın disiplin nedeni ile kesilmiş olması durumunda bir yıl sonra yeniden başvuru yapılabilir. Bir kez daha benzer gerekçelerle burs ve/veya yardımın kesilmesi durumunda bir daha başvuru yapılamaz."
+    },
+    {
+     "kime": "Burs ve Yardım Komitesi",
+     "kosul": "özel koşullu yardımlar kesildiğinde yönergede belirtilen koşulları sağlar",
+     "sonuc": "yeniden değerlendirme yaparak karar verebilir",
+     "istisna": "",
+     "alinti": "3. Burs ve Yardım Komitesi özel koşullu yardımlar kesildiğinde yönergede belirtilen koşulları sağlamak kaydı ile yeniden değerlendirme yaparak karar verebilir."
+    },
+    {
+     "kime": "burs ve yardım",
+     "kosul": "",
+     "sonuc": "miktarı, başlama tarihi, süresi ile ödeme zamanları maddi kaynağı sağlayan kişi ya da kurumların koşullarına uygun olarak belirlenir",
+     "istisna": "",
+     "alinti": "Bursların adet ve miktarları, başlama tarihi, süresi ile ödeme zamanları maddi kaynağı sağlayan kişi ya da kurumların koşullarına uygun olarak belirlenir."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "Aşağıda belirtilen durumlarda",
+     "sonuc": "burs ve yardımları kesilir",
+     "istisna": "",
+     "alinti": "Aşağıda belirtilen durumlarda öğrencilerin burs ve yardımları kesilir;"
+    },
+    {
+     "kime": "burs ve yardım",
+     "kosul": "yukarıda yazılanlara ek özel koşullar içermesi durumunda",
+     "sonuc": "öğrenciler bilgilendirilir",
+     "istisna": "",
+     "alinti": "Burs ve yardımların yukarıda yazılanlara ek özel koşullar içermesi durumunda öğrenciler bilgilendirilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bursumu ne zaman ödüyorsunuz?",
+     "kural": 2
+    },
+    {
+     "soru": "Kaç yıl burs alabilirim?",
+     "kural": 3
+    },
+    {
+     "soru": "Bursum ne zaman bitecek?",
+     "kural": 4
+    },
+    {
+     "soru": "Hazırlık sınıfından kaldıysam bursum kesilir mi?",
+     "kural": 5
+    },
+    {
+     "soru": "Not ortalamam 2,50'nin altına düştüğünde bursum kesilir mi?",
+     "kural": 6
+    },
+    {
+     "soru": "Başka bir yerden para alıyorsam bursum kesilir mi?",
+     "kural": 7
+    },
+    {
+     "soru": "Başvuru yaparken yanlış bilgi verirsem bursum kesilir mi?",
+     "kural": 8
+    },
+    {
+     "soru": "Disiplin cezası alırsam bursum kesilir mi?",
+     "kural": 9
+    },
+    {
+     "soru": "Öğrenciliğim biterse bursum kesilir mi?",
+     "kural": 10
+    },
+    {
+     "soru": "Yenileme formunu vermemişsem bursum kesilir mi?",
+     "kural": 11
+    }
+   ]
+  },
+  "kktc-burs-yonerge_madde_8": {
+   "hash": "7b1cebe74a11",
+   "etiket": "Madde 8",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İTÜ-KKTC Yönetim Kurulu",
+     "kosul": "Bu esaslarda bulunmayan hususlar ve özel durumlar hakkında karar verilmek istenildiğinde",
+     "sonuc": "Burs ve Yardım Komitesinin önerisi ile İTÜ-KKTC Yönetim Kurulu karar verir",
+     "istisna": "",
+     "alinti": "Bu esaslarda bulunmayan hususlar ve özel durumlar hakkında karar vermeye Burs ve Yardım Komitesinin önerisi ile İTÜ-KKTC Yönetim Kurulu yetkilidir."
+    }
+   ],
+   "sorular": []
+  },
+  "kktc-burs-yonerge_madde_9": {
+   "hash": "0a1d6070747a",
+   "etiket": "Madde 9",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İTÜ-KKTC Eğitim-Araştırma Yerleşkeleri Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "yönergeye öneri sunar",
+     "istisna": "",
+     "alinti": "Bu yönerge İTÜ-KKTC Eğitim-Araştırma Yerleşkeleri Yönetim Kurulunun önerisi ve İTÜ Yönetim Kurulunun onayı ile yürürlüğe girer."
+    },
+    {
+     "kime": "İTÜ Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "yönergeyi onaylar",
+     "istisna": "",
+     "alinti": "Bu yönerge İTÜ-KKTC Eğitim-Araştırma Yerleşkeleri Yönetim Kurulunun önerisi ve İTÜ Yönetim Kurulunun onayı ile yürürlüğe girer."
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "İTÜ-KKTC Eğitim-Araştırma Yerleşkeleri Yönetim Kurulunun önerisi ve İTÜ Yönetim Kurulunun onayı ile",
+     "sonuc": "yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu yönerge İTÜ-KKTC Eğitim-Araştırma Yerleşkeleri Yönetim Kurulunun önerisi ve İTÜ Yönetim Kurulunun onayı ile yürürlüğe girer."
+    }
+   ],
+   "sorular": []
+  },
+  "kktc-burs-yonerge_madde_10": {
+   "hash": "010ab6a71c21",
+   "etiket": "Madde 10",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İTÜ-KKTC Eğitim-Araştırma Yerleşkeleri Yönetim Kurulu Başkanı (İTÜ-KKTC Rektörü)",
+     "kosul": "",
+     "sonuc": "Bu yönerge yürütülür",
+     "istisna": "",
+     "alinti": "Bu yönerge İTÜ-KKTC Eğitim-Araştırma Yerleşkeleri Yönetim Kurulu Başkanı (İTÜ-KKTC Rektörü) tarafından yürütülür."
+    }
+   ],
+   "sorular": []
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "genel": false,
+  "grup": "İTÜ-KKTC yerleşkesi öğrencileri",
+  "anahtar": [
+   "kıbrıs",
+   "yerleşke",
+   "kıbrıslı",
+   "burs",
+   "yardım"
+  ]
+ }
+}

@@ -554,7 +554,123 @@
    ]
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "erasmus-esaslar_madde_12",
+   "b": "erasmus-esaslar_madde_9",
+   "tur": "atif",
+   "alinti": "AKTS bölüm koordinatörü tarafından yenilenmiş Öğrenim Sözleşmesi 6-9. maddelerin tekrar izlenmesi için fakülte dekanlığına iletilir."
+  },
+  {
+   "a": "erasmus-esaslar_madde_11#1",
+   "b": "erasmus-esaslar_madde_11#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "erasmus-esaslar_madde_12#1",
+   "b": "erasmus-esaslar_madde_7#1",
+   "tur": "sonraki",
+   "kanit": "dekan öğren"
+  },
+  {
+   "a": "erasmus-esaslar_madde_13#1",
+   "b": "erasmus-esaslar_madde_14#1",
+   "tur": "sonraki",
+   "kanit": "döküm belge"
+  },
+  {
+   "a": "erasmus-esaslar_madde_13#1",
+   "b": "erasmus-esaslar_madde_9#1",
+   "tur": "sonraki",
+   "kanit": "öğren işler"
+  },
+  {
+   "a": "erasmus-esaslar_madde_2#1",
+   "b": "erasmus-esaslar_madde_2#2",
+   "tur": "paralel"
+  },
+  {
+   "a": "erasmus-esaslar_madde_2#1",
+   "b": "erasmus-esaslar_madde_2#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "erasmus-esaslar_madde_2#2",
+   "b": "erasmus-esaslar_madde_2#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "erasmus-esaslar_madde_4#1",
+   "b": "erasmus-esaslar_madde_4#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "erasmus-esaslar_madde_5#1",
+   "b": "erasmus-esaslar_madde_5#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "erasmus-esaslar_madde_5#1",
+   "b": "erasmus-esaslar_madde_5#4",
+   "tur": "istisna"
+  },
+  {
+   "a": "erasmus-esaslar_madde_5#2",
+   "b": "erasmus-esaslar_madde_5#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "erasmus-esaslar_madde_6#1",
+   "b": "erasmus-esaslar_madde_11#1",
+   "tur": "istisna",
+   "kanit": "karşı kurum"
+  },
+  {
+   "a": "erasmus-esaslar_madde_6#1",
+   "b": "erasmus-esaslar_madde_6#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "erasmus-esaslar_madde_7#1",
+   "b": "erasmus-esaslar_madde_7#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "erasmus-esaslar_madde_7#1",
+   "b": "erasmus-esaslar_madde_8#1",
+   "tur": "sonraki",
+   "kanit": "fakül değiş"
+  },
+  {
+   "a": "erasmus-esaslar_madde_7#2",
+   "b": "erasmus-esaslar_madde_8#1",
+   "tur": "sonraki",
+   "kanit": "fakül değiş"
+  },
+  {
+   "a": "erasmus-esaslar_madde_8#1",
+   "b": "erasmus-esaslar_madde_9#1",
+   "tur": "sonraki",
+   "kanit": "fakül yönet"
+  },
+  {
+   "a": "erasmus-esaslar_madde_9#1",
+   "b": "erasmus-esaslar_madde_14#1",
+   "tur": "sonraki",
+   "kanit": "öğren işler"
+  },
+  {
+   "a": "erasmus-esaslar_madde_9#1",
+   "b": "erasmus-esaslar_madde_9#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "erasmus-esaslar_madde_9#2",
+   "b": "erasmus-esaslar_madde_14#1",
+   "tur": "sonraki",
+   "kanit": "ne ileti"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "Erasmus+ lisans değişim programı",

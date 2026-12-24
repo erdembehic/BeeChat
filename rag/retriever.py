@@ -145,15 +145,18 @@ class Retriever:
 
     # ── Öğrenci soruları ──────────────────────────────────────────────── #
 
-    def _similar_questions(self, vec: list[float]) -> list[str]:
-        """Kendisine ait öğrenci sorularından biri sorulana benzeyen parçalar, benzerlik sırasıyla."""
+    def _similar_questions(self, vec: list[float]) -> dict[str, float]:
+        """Kendisine ait öğrenci sorularından biri sorulana benzeyen parçalar ve benzerlikleri, sırayla."""
         name = questions_name(self.cfg)
         if self._has_questions is None:
             self._has_questions = name in {c.name for c in self.client.get_collections().collections}
         if not self._has_questions:
-            return []
+            return {}
         points = self.client.query_points(name, query=vec, limit=self.cfg.pool // 2, with_payload=True).points
-        return list(dict.fromkeys(p.payload["chunk_id"] for p in points))
+        out: dict[str, float] = {}
+        for p in points:
+            out.setdefault(p.payload["chunk_id"], p.score)
+        return out
 
     # ── Kelime araması ve birleştirme ─────────────────────────────────── #
 
@@ -198,10 +201,12 @@ class Retriever:
             for rank, i in enumerate(top):
                 points[ids[i]] = points.get(ids[i], 0.0) + 1 / (_RRF_K + rank)
             found.update(self._fetch([ids[i] for i in top if ids[i] not in found]))
-        asked = self._similar_questions(vec) if qfilter is None and self.cfg.question_slots_unknown else []
+        asked = self._similar_questions(vec) if qfilter is None and self.cfg.question_slots_unknown else {}
         found.update(self._fetch([cid for cid in asked if cid not in found]))
         for cid in asked:
             points.setdefault(cid, 0.0)
+            if cid in found:
+                found[cid].similar = asked[cid]
         q = _low(text)
         ranked = [(found[cid], p - _RRF_PENALTY * (self._off_program(q, found[cid].chunk)
                                                    + self._other_law(q, found[cid].chunk)
@@ -209,7 +214,7 @@ class Retriever:
                   for cid, p in points.items() if cid in found]
         ranked.sort(key=lambda x: -x[1])
         # Benzer öğrenci sorusu bir maddeyi ek aday yapar (öğrenci dili sözlükte olmasa da madde bulunur);
-        # diğer adayların yerini almaz, sırasını da maddenin kendi metni belirler.
+        # diğer adayların yerini almaz, sırasını maddenin kendi metni belirler (bkz. _asked_before).
         top = ranked[:limit]
         have = {rc.chunk.id for rc, _ in top}
         by_id = {rc.chunk.id: (rc, p) for rc, p in ranked}
@@ -251,8 +256,12 @@ class Retriever:
         return (self.cfg.program_penalty * self._off_program(q, chunk)
                 + self.cfg.other_law_penalty * self._other_law(q, chunk)
                 + self.cfg.level_penalty * knowledge().other_level(q, str(chunk.metadata.get("mevzuatNo", "")))
-                + self.cfg.guide_penalty * (chunk.metadata.get("tur") in ("rehber", "yok"))
+                + self.cfg.guide_penalty * {"rehber": 1, "yok": 2}.get(chunk.metadata.get("tur"), 0)
                 + _GECICI_PENALTY * bool(chunk.metadata.get("gecici")))
+
+    def _asked_before(self, rc: RetrievedChunk) -> float:
+        """Soru, maddeye ait bir öğrenci sorusuyla neredeyse aynıysa (e5 benzerliği 0,92'den sonra anlamlıdır) madde öne geçer."""
+        return self.cfg.question_bonus * min(1.0, max(0.0, (rc.similar - self.cfg.question_floor) / 0.05))
 
     # ── Rerank ────────────────────────────────────────────────────────── #
 
@@ -275,7 +284,7 @@ class Retriever:
                 rc = candidates[idx]
                 rc.score = score
                 order.append((rc, score - self._penalty(q, rc.chunk)
-                              + _RRF_MIX * (prior or {}).get(rc.chunk.id, 0.0)))
+                              + self._asked_before(rc) + _RRF_MIX * (prior or {}).get(rc.chunk.id, 0.0)))
             order.sort(key=lambda x: -x[1])
             n_refs = self.cfg.ref_slots
         main: dict[str, RetrievedChunk] = {}

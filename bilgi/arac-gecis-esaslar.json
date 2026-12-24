@@ -1,0 +1,1010 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ AYAZAĞA VE ŞEHİR KAMPÜSLERİ ARAÇ GEÇİŞ İŞLEMLERİ ESASLARI",
+ "maddeler": {
+  "arac-gecis-esaslar_madde_b0": {
+   "hash": "1ca6a98eebac",
+   "etiket": "Giriş",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İTÜ Kampüslerinden faydalanmak isteyen kişiler",
+     "kosul": "İTÜ Yardım Bileti aracılığıyla başvuru yapmak istedikleri",
+     "sonuc": "İTÜ Yardım Bileti aracılığıyla başvurularını yapmaları gerekmektedir",
+     "istisna": "",
+     "alinti": "İTÜ Kampüslerinden faydalanmak isteyen aşağıdaki kategorilerde yer alan kişilerin İTÜ Yardım Bileti aracılığı ile başvurularını yapmaları gerekmektedir"
+    },
+    {
+     "kime": "Otopark kayıt işlemleri",
+     "kosul": "Özel durumlarda Rektörlükten gelen Elektronik Belge Yönetim Sistemi (EBYS) evrakları doğrultusunda",
+     "sonuc": "Otopark kayıt işlemleri yapılmaktadır",
+     "istisna": "",
+     "alinti": "Özel durumlarda Rektörlükten gelen Elektronik Belge Yönetim Sistemi (EBYS) evrakları doğrultusunda otopark kayıt işlemleri yapılmaktadır"
+    },
+    {
+     "kime": "Otopark kaydı için gerekli belgelere ve gerekli bilgilerin tümüne",
+     "kosul": "",
+     "sonuc": "https://kim.itu.edu.tr/otopark adresi üzerinden veya İTÜ Rektörlüğü’nce duyurusu yapılan diğer kaynaklardan ulaşılabilir",
+     "istisna": "",
+     "alinti": "Otopark kaydı için gerekli belgelere ve gerekli bilgilerin tümüne https://kim.itu.edu.tr/otopark adresi üzerinden veya İTÜ Rektörlüğü’nce duyurusu yapılan diğer kaynaklardan ulaşılabilir"
+    },
+    {
+     "kime": "Yeni eklenecek olan her araç",
+     "kosul": "",
+     "sonuc": "Yeni belgelerin iletilmesi zorunludur",
+     "istisna": "",
+     "alinti": "Yeni eklenecek olan her araç için yeni belgelerin iletilmesi zorunludur"
+    },
+    {
+     "kime": "Abonelik yapacak kişiler",
+     "kosul": "Abonelik Sözleşmesi, Açık Rıza Metni ve Kişisel Verilerin Korunması Kanunu (KVKK) Metinlerini okuyup kabul ettiler",
+     "sonuc": "İşlemleri yapılır",
+     "istisna": "",
+     "alinti": "Abonelik yapacak kişiler Abonelik Sözleşmesi, Açık Rıza Metni ve Kişisel Verilerin Korunması Kanunu (KVKK) Metinlerini okuyup kabul etmeleri doğrultusunda işlemleri yapılır"
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Ayazağa ve Şehir Kampüslerindeki araç giriş- çıkış kapılarında uygulanacak olan kuralların belirlenmesi",
+     "istisna": "",
+     "alinti": "Bu esasların amacı İstanbul Teknik Üniversitesi Ayazağa ve Şehir Kampüslerindeki araç giriş- çıkış kapılarında uygulanacak olan kuralların belirlenmesidir."
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "Uygulanacak olan kurallar aşağıda belirtilen beş kategori çerçevesinde ele alınacaktır",
+     "istisna": "",
+     "alinti": "Bu kapsamda uygulanacak olan kurallar aşağıda belirtilen beş kategori çerçevesinde ele alınacaktır."
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "Ücretsiz Park ve Geçiş",
+     "istisna": "",
+     "alinti": "2. Ücretsiz Park ve Geçiş"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Kampüse araçla girmek için başvuru yapabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Otopark kaydı nasıl yapılır?",
+     "kural": 2
+    },
+    {
+     "soru": "Otopark için hangi belgeleri bulabilirim?",
+     "kural": 3
+    },
+    {
+     "soru": "Yeni araç eklemek için yeni belge lazım mı?",
+     "kural": 4
+    },
+    {
+     "soru": "Abonelik yapmak için neyi onaylamam gerekiyor?",
+     "kural": 5
+    }
+   ]
+  },
+  "arac-gecis-esaslar_madde_1": {
+   "hash": "e165adfcf898",
+   "etiket": "1. bölüm",
+   "baslik": "GEÇİCİ SÜRELİ PARK",
+   "kurallar": [
+    {
+     "kime": "İTÜ Kampüslerinde kısa süreyle kalan ve aylık/yıllık/dönemlik abonelikleri olmayan araç sahipleri",
+     "kosul": "Kampüs içerisinde kalınmış olan süre",
+     "sonuc": "O yıl için İTÜ Rektörlüğü’nce belirlenmiş otopark ücreti kampüs çıkışlarında alınır",
+     "istisna": "",
+     "alinti": "İTÜ Kampüslerinde kısa süreyle kalan ve aylık/yıllık/dönemlik abonelikleri olmayan araçlardan kampüs içerisinde kalınmış olan süreye göre o yıl için İTÜ Rektörlüğü’nce belirlenmiş otopark ücreti kampüs çıkışlarında alınır."
+    },
+    {
+     "kime": "Ayazağa Kampüsü’nde Akademik, 1773 veya Borsa kapılarından giriş yapan araçlar",
+     "kosul": "1773 kapı veya Borsa kapılarından 30 dakikaya kadar çıkış yapılması",
+     "sonuc": "Ücretsiz çıkış yapabilirler",
+     "istisna": "",
+     "alinti": "Ayazağa Kampüsü’nde Akademik, 1773 veya Borsa kapılarının birinden giriş yapılıp, 1773 kapı veya Borsa kapılarının birinden 30 dakikaya kadar çıkış yapan araçlar ücretsiz çıkış yapabilirler."
+    },
+    {
+     "kime": "İTÜ Öğrencileri",
+     "kosul": "",
+     "sonuc": "Dönemlik/yıllık abonelik yaptırabilirler",
+     "istisna": "",
+     "alinti": "İTÜ Öğrencileri dönemlik/yıllık abonelik yaptırabilirler."
+    },
+    {
+     "kime": "Ayazağa Yerleşkesinde bulunan Konuk Evi ve Maçka Kampüsünde yer alan Maçka Sosyal Tesisinde konaklayan misafirler",
+     "kosul": "Konaklama yapılan her gün",
+     "sonuc": "İTÜ Rektörlüğü’nce o yıl belirlenmiş olan fiyat tarifesinden ücretlendirilerek otoparktan faydalanabilirler",
+     "istisna": "",
+     "alinti": "Üniversitemiz Ayazağa Yerleşkesinde bulunan Konuk Evi ve Maçka Kampüsünde yer alan Maçka Sosyal Tesisinde konaklayan misafirler, konaklama yapılan her gün için İTÜ Rektörlüğü’nce o yıl belirlenmiş olan fiyat tarifesinden ücretlendirilerek otoparktan faydalanabilir."
+    },
+    {
+     "kime": "Ayazağa Kampüsü'ndeki Büyükdere Caddesi ve Katar Caddesi üzerindeki araç giriş kapılarından giriş yapan kişiler",
+     "kosul": "Etiler kapısından çıkılması veya Etiler Kapısından girilip Katar Caddesi üzerindeki araç çıkış kapılarından çıkış yapılması (transit geçiş)",
+     "sonuc": "Yasaktır",
+     "istisna": "",
+     "alinti": "Ayazağa Kampüsü'ndeki Büyükdere Caddesi ve Katar Caddesi üzerinde bulunan araç giriş kapılarının birinden giriş yapılıp, Etiler kapısından çıkılması veya Etiler Kapısından girilip Katar Caddesi üzerinde bulunan araç çıkış kapılarından çıkış yapılması (transit geçiş) yasaktır."
+    },
+    {
+     "kime": "Çıkış yapmak isteyen kişiler",
+     "kosul": "Transit geçiş yapmış olmaları",
+     "sonuc": "Transit geçiş ücreti ceza olarak alınır",
+     "istisna": "",
+     "alinti": "Çıkış yapmak isteyen kişilerden transit geçiş ücreti ceza olarak alınır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Kampüste kısa süre kalıp aboneliğim yoksa ne kadar ödemem gerekiyor?",
+     "kural": 1
+    },
+    {
+     "soru": "30 dakikadan kısa sürede çıkarsam ücret ödemem mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Öğrenci olarak aylık park kartı alabilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Konuk evde kalıyorsam park ücreti nasıl hesaplanır?",
+     "kural": 4
+    },
+    {
+     "soru": "Büyükdere Caddesi'nden girip Etiler'den çıkabilir miyim?",
+     "kural": 5
+    },
+    {
+     "soru": "Geçiş yapıp ceza ödemek zorunda kalır mıyım?",
+     "kural": 6
+    }
+   ]
+  },
+  "arac-gecis-esaslar_madde_2": {
+   "hash": "939b867cf3ed",
+   "etiket": "2. bölüm",
+   "baslik": "ÜCRETSİZ PARK VE GEÇİŞ",
+   "kurallar": [
+    {
+     "kime": "ücretsiz geçiş hakkına sahip kişi ve kurumlar",
+     "kosul": "otopark işlemlerini gerçekleştirmek istiyor",
+     "sonuc": "https://yardim.itu.edu.tr adresi aracılığıyla ulaşarak veya Rektörlükten gelen EBYS evrakları uyarınca Rektörlük tarafından belirlenen araç işlemlerini yapan birime başvurur",
+     "istisna": "",
+     "alinti": "Ücretsiz geçiş hakkına sahip olan kişi ve kurumlar Rektörlük tarafından belirlenen araç işlemlerini yapacak olan birime https://yardim.itu.edu.tr adresi aracılığıyla ulaşarak veya Rektörlükten gelen EBYS evrakları uyarınca otopark işlemlerini gerçekleştirebilirler."
+    },
+    {
+     "kime": "otopark kaydı yapılacak olan araçlar",
+     "kosul": "kayıt yaptırılacak",
+     "sonuc": "kaydı yaptıracak olan kullanıcıya ya da birinci ve ikinci derece kan bağı olan kişi ya da eşi ve eşinin birinci derece kan bağı olan kişi üzerine kayıtlı olması gerekmektedir",
+     "istisna": "",
+     "alinti": "Otopark kaydı yapılacak olan araçların, kaydı yaptıracak olan kullanıcıya ya da birinci ve ikinci derece kan bağı olan kişi ya da eşi ve eşinin birinci derece kan bağı olan kişi üzerine kayıtlı olması gerekmektedir."
+    },
+    {
+     "kime": "İTÜ Rektörlüğü tarafından araç işlemlerini yapmak ile sorumlu birim",
+     "kosul": "kayıt yaptırılacak araçlar kişinin kendisi üzerine kayıtlı değilse",
+     "sonuc": "aracın İTÜ ile bağlantısı olacak kişi tarafından kullanılacağını kanıtlar bilgi ve belgeleri ister",
+     "istisna": "",
+     "alinti": "Kayıt yaptırılacak araçlar kişinin kendisi üzerine kayıtlı değilse İTÜ Rektörlüğü tarafından araç işlemlerini yapmak ile sorumlu birim, aracın İTÜ ile bağlantısı olacak kişi tarafından kullanılacağını kanıtlar bilgi ve belgeleri ister."
+    },
+    {
+     "kime": "aşağıda belirtilen kişi ve kurumlar",
+     "kosul": "",
+     "sonuc": "ücretsiz park ve geçiş hakkına sahiptir",
+     "istisna": "",
+     "alinti": "Bu kapsamda aşağıda belirtilen kişi ve kurumların ücretsiz park ve geçiş hakkı bulunmaktadır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ücretsiz park yapmak için nereye başvurabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Arabayı kimin adına kaydırabilirim?",
+     "kural": 2
+    },
+    {
+     "soru": "Araba benim adımda değilse ne yapmalıyım?",
+     "kural": 3
+    },
+    {
+     "soru": "Ücretsiz geçiş hakkı kimler için geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "Araba kaydı için hangi belgeler gerekir?",
+     "kural": 3
+    },
+    {
+     "soru": "EBYS evrağıyla park işlemi yapabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Akraba arabamı ücretsiz park edebilir miyim?",
+     "kural": 2
+    }
+   ]
+  },
+  "arac-gecis-esaslar_madde_2.1": {
+   "hash": "1efa5f31fb50",
+   "etiket": "2.1. bölüm",
+   "baslik": "Tüm İTÜ çalışanları (ÜCRETSİZ PARK VE GEÇİŞ)",
+   "kurallar": [
+    {
+     "kime": "İTÜ akademik ve idari personel",
+     "kosul": "",
+     "sonuc": "iki araç için ücretsiz otopark kullanım hakkına sahiptir",
+     "istisna": "",
+     "alinti": "2.1.1 İTÜ akademik ve idari personeli iki araç için ücretsiz otopark kullanım hakkına sahiptir."
+    },
+    {
+     "kime": "İTÜ akademik ve idari personel",
+     "kosul": "Portal üzerinden davetli konukları için misafir araç eklemek istediğinde",
+     "sonuc": "misafir araç ekleme yetkisine sahiptir",
+     "istisna": "aylık Akademik personel için 10 araç, idari personel için 5 araç ile sınırlıdır",
+     "alinti": "İTÜ akademik ve idari personel davetli konukları için Portal üzerinden misafir araç ekleme yetkisine sahiptir. Misafir araç ekleme kotası aylık Akademik personel için 10 araç, idari personel için 5 araç ile sınırlıdır."
+    },
+    {
+     "kime": "İTÜ ofislerinde çalışan dış kaynaklı personel",
+     "kosul": "",
+     "sonuc": "bir araç için ücretsiz otopark kullanım hakkına sahiptir",
+     "istisna": "",
+     "alinti": "2.1.2 İTÜ ofislerinde çalışan dış kaynaklı personel bir araç için ücretsiz otopark kullanım hakkına sahiptir."
+    },
+    {
+     "kime": "Rektörlük Bilgi İşlem Daire Başkanlığı bünyesinde çalışan yarı zamanlı öğrenciler",
+     "kosul": "çalıştığı süre boyunca",
+     "sonuc": "bir araç için ücretsiz otopark kullanım hakkına sahiptir",
+     "istisna": "",
+     "alinti": "2.2 Rektörlük Bilgi İşlem Daire Başkanlığı bünyesinde çalışan yarı zamanlı öğrenciler çalıştığı süre boyunca bir araç için ücretsiz otopark kullanım hakkına sahiptir."
+    },
+    {
+     "kime": "Projelerde araştırmacı ya da bursiyer olarak çalışan öğrenciler (İTÜ içinden ve dışından)",
+     "kosul": "ücretsiz otopark geçiş hakkı talep etmesi ve ilgili projenin yürütüldüğü birim tarafından hazırlanmış ve onaylanmış belge ile araç kaydını yapacak birime başvurusu yapması",
+     "sonuc": "proje süresince her yıl evrakını yenilemek koşulu ile ücretsiz otopark kullanım hakkına sahiptir",
+     "istisna": "",
+     "alinti": "2.3 Projelerde araştırmacı ya da bursiyer olarak çalışan öğrenciler (İTÜ içinden ve dışından) ücretsiz otopark geçiş hakkı talep etmeleri durumunda ilgili projenin yürütüldüğü birim tarafından hazırlanmış ve onaylanmış belge ile araç kaydını yapacak birime başvurusunu yaptığı takdirde proje süresince her yıl evrakını yenilemek koşulu ile ücretsiz otopark kullanım hakkına sahiptir."
+    },
+    {
+     "kime": "Tüm İTÜ emekli personeli",
+     "kosul": "her yıl abonelik yenilenmesi",
+     "sonuc": "bir araç için ücretsiz geçiş ve iç otopark hakkına sahiptir",
+     "istisna": "",
+     "alinti": "2.4 Tüm İTÜ emekli personeli her yıl abonelik yenilenmesi koşuluyla bir araç için ücretsiz geçiş ve iç otopark hakkına sahiptir."
+    },
+    {
+     "kime": "İTÜ Yönetimi tarafından uygun görülen İTÜ bağışçıları, kişiler ve kuruluşlar",
+     "kosul": "o yıl için",
+     "sonuc": "yıl sonuna kadar ücretsiz otopark kullanım hakkına sahiptir",
+     "istisna": "",
+     "alinti": "2.5 İTÜ Yönetimi tarafından uygun görülen İTÜ bağışçıları, kişiler ve kuruluşlar, o yıl için yıl sonuna kadar ücretsiz otopark kullanım hakkına sahiptir."
+    },
+    {
+     "kime": "İTÜ Kamu Konutlarında kalan aile bireyleri",
+     "kosul": "konutlarda kaldıkları süre boyunca",
+     "sonuc": "ücretsiz otopark kullanım hakkına sahiptir",
+     "istisna": "",
+     "alinti": "2.6 İTÜ Kamu Konutlarında kalan aile bireyleri konutlarda kaldıkları süre boyunca ücretsiz otopark kullanım hakkına sahiptir."
+    },
+    {
+     "kime": "İTÜ Kiracıları",
+     "kosul": "sözleşme gereği",
+     "sonuc": "bir araç için ücretsiz otopark kullanım hakkına sahiptir",
+     "istisna": "",
+     "alinti": "2.7 İTÜ Kiracıları sözleşme gereği bir araç için ücretsiz otopark kullanım hakkına sahiptir."
+    },
+    {
+     "kime": "İLave araç için otopark kullanım hakkı talep eden kiracılar",
+     "kosul": "otoparktan ücretli olarak faydalanmak istediğini belirtir dilekçe ile Rektörlüğe başvuruda bulunur ve onay verildiği takdirde",
+     "sonuc": "Teknokent abonelik ücreti üzerinden abonelik işlemi yapılır",
+     "istisna": "",
+     "alinti": "İlave araç için otopark kullanım hakkı talep eden kiracılar otoparktan ücretli olarak faydalanmak istediğini belirtir dilekçe ile Rektörlüğe başvuruda bulunur. Onay verildiği takdirde Teknokent abonelik ücreti üzerinden abonelik işlemi yapılır."
+    },
+    {
+     "kime": "İTÜ Kampüslerinde Yapı İşleri ve Teknik Daire Başkanlığı’nın kontrol ve denetiminde tüm kampüslerde iş yapan yüklenici veya taşeron firmalar",
+     "kosul": "sözleşmede belirtilen araç sayısı kadar",
+     "sonuc": "ücretsiz otopark kullanım hakkına sahiptir",
+     "istisna": "",
+     "alinti": "2.8 İTÜ Kampüslerinde Yapı İşleri ve Teknik Daire Başkanlığı’nın kontrol ve denetiminde tüm kampüslerde iş yapan yüklenici veya taşeron firmalar sözleşmede belirtilen araç sayısı kadar ücretsiz otopark kullanım hakkına sahiptir."
+    },
+    {
+     "kime": "İTÜ Geliştirme Vakfı Okulları (GVO) Velileri",
+     "kosul": "",
+     "sonuc": "1 saat ücretsiz otopark kullanım hakkına sahiptir",
+     "istisna": "Bir saatin aşılması durumunda kullanım saati kadar otopark ücreti tahsil edilir",
+     "alinti": "2.9 İTÜ Geliştirme Vakfı Okulları (GVO) Velileri 1 saat ücretsiz otopark kullanım hakkına sahiptir. Bir saatin aşılması durumunda kullanım saati kadar otopark ücreti tahsil edilir."
+    },
+    {
+     "kime": "Sağlık Kurulu Kararı ile en az %40 ve üzeri engel durumunu heyet raporu ile belgeleyen öğrenciler, Teknokent ve işletme çalışanları",
+     "kosul": "her sene yenilenmek koşuluyla",
+     "sonuc": "ücretsiz otopark kullanım hakkına sahiptir (İç otopark kullanım hakkı ile birlikte)",
+     "istisna": "",
+     "alinti": "2.10 Sağlık Kurulu Kararı ile en az %40 ve üzeri engel durumunu heyet raporu ile belgeleyen öğrenciler, Teknokent ve işletme çalışanları (İç otopark kullanım hakkı ile birlikte) her sene yenilenmek koşuluyla ücretsiz otopark kullanım hakkına sahiptir."
+    },
+    {
+     "kime": "Sarı Basın Kartı sahibi basın mensupları",
+     "kosul": "",
+     "sonuc": "ücretsiz otopark kullanım hakkına sahiptir",
+     "istisna": "",
+     "alinti": "2.11 Sarı Basın Kartı sahibi basın mensupları ücretsiz otopark kullanım hakkına sahiptir."
+    },
+    {
+     "kime": "Resmi davetli konuklar ve resmi plakalı araçları",
+     "kosul": "",
+     "sonuc": "ücretsiz park ve geçiş hakları vardır",
+     "istisna": "Resmî kurumlarda çalışan asker, polis, emniyet mensupları vb. özel araçları ile bu haktan yararlanamazlar",
+     "alinti": "2.12.1 Resmi davetli konuklar ve resmi plakalı araçları (Resmî kurumlarda çalışan asker, polis, emniyet mensupları vb. özel araçları ile bu haktan yararlanamazlar*)"
+    },
+    {
+     "kime": "Seminer, ders vermek ve sınav yapmak üzere İTÜ’ye gelen kişiler",
+     "kosul": "",
+     "sonuc": "ücretsiz park ve geçiş hakları vardır",
+     "istisna": "",
+     "alinti": "2.12.2 Seminer, ders vermek ve sınav yapmak üzere İTÜ’ye gelen kişiler"
+    },
+    {
+     "kime": "Üniversitenin bir birimine bakım/onarım amacı ile gelen kişiler/firmalar",
+     "kosul": "",
+     "sonuc": "ücretsiz park ve geçiş hakları vardır",
+     "istisna": "",
+     "alinti": "2.12.3 Üniversitenin bir birimine bakım/onarım amacı ile gelen kişiler/firmalar"
+    },
+    {
+     "kime": "Rektörlükten izin alınarak İTÜ’ye tanıtım amaçlı gelen öğrencileri taşıyan araçlar",
+     "kosul": "",
+     "sonuc": "ücretsiz park ve geçiş hakları vardır",
+     "istisna": "",
+     "alinti": "2.12.4 Rektörlükten izin alınarak İTÜ’ye tanıtım amaçlı gelen öğrencileri taşıyan araçlar"
+    },
+    {
+     "kime": "İTÜ’ye hizmet amacı ile gelen ticari servis araçları (su servisi yapan araçlar, kurye, giydirilmiş araçlar vb.)",
+     "kosul": "",
+     "sonuc": "ücretsiz park ve geçiş hakları vardır",
+     "istisna": "",
+     "alinti": "2.12.5 İTÜ’ye hizmet amacı ile gelen ticari servis araçları (su servisi yapan araçlar, kurye, giydirilmiş araçlar vb.)"
+    },
+    {
+     "kime": "Kampüs içindeki anaokulu/kreş/ilkokul/liselerde öğrenim gören öğrencileri taşıyan servis araçları",
+     "kosul": "Ayazağa Kampüsü'nde 60 dakikaya, Maçka Kampüsü'nde 20 dakikaya kadar çıkış yapan",
+     "sonuc": "ücretsiz park ve geçiş hakları vardır",
+     "istisna": "",
+     "alinti": "2.12.6 Kampüs içindeki anaokulu/kreş/ilkokul/liselerde öğrenim gören öğrencileri taşıyan Ayazağa Kampüsü'nde 60 dakikaya, Maçka Kampüsü'nde 20 dakikaya kadar çıkış yapan servis araçları"
+    },
+    {
+     "kime": "İTÜ Kampüslerinde T.C. Millî Eğitim Bakanlığı'na bağlı olan kreşlerde çalışan eğitmenler",
+     "kosul": "",
+     "sonuc": "ücretsiz park ve geçiş hakları vardır",
+     "istisna": "",
+     "alinti": "2.12.7 İTÜ Kampüslerinde T.C. Millî Eğitim Bakanlığı'na bağlı olan kreşlerde çalışan eğitmenler"
+    },
+    {
+     "kime": "Tüm İTÜ çalışanları",
+     "kosul": "",
+     "sonuc": "Ücretsiz park ve geçiş hakkına sahiptir",
+     "istisna": "",
+     "alinti": "Tüm İTÜ çalışanları (ÜCRETSİZ PARK VE GEÇİŞ)"
+    },
+    {
+     "kime": "Aşağıda belirtilen kişi ve kurumlara ait araçlar",
+     "kosul": "",
+     "sonuc": "Ücretsiz park ve geçiş hakları vardır",
+     "istisna": "",
+     "alinti": "2.12 Aşağıda belirtilen kişi ve kurumlara ait araçların ücretsiz park ve geçiş hakları vardır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ücretsiz park hakkım kaç araç için geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "Misafir arabamı nasıl ekleyebilirim?",
+     "kural": 2
+    },
+    {
+     "soru": "Aylık kaç tane konuk arabası ekleyebilirim?",
+     "kural": 2
+    },
+    {
+     "soru": "Dışarıdan gelen personel ücretsiz park edebilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Yarı zamanlı öğrenci olarak park hakkım var mı?",
+     "kural": 4
+    },
+    {
+     "soru": "Bursiyer olarak ücretsiz park edebilir miyim?",
+     "kural": 5
+    },
+    {
+     "soru": "Emekli oldum, park hakkım devam eder mi?",
+     "kural": 6
+    },
+    {
+     "soru": "Bağışçı olarak ücretsiz park edebilir miyim?",
+     "kural": 7
+    },
+    {
+     "soru": "Kamu konutunda yaşıyorum, park ücreti ödemem gerekir mi?",
+     "kural": 8
+    },
+    {
+     "soru": "Kiracı olarak ücretsiz park edebilir miyim?",
+     "kural": 9
+    }
+   ]
+  },
+  "arac-gecis-esaslar_madde_2.12.8": {
+   "hash": "4e98f11d703b",
+   "etiket": "2.12.8. bölüm",
+   "baslik": "İTÜ Personel Servisleri",
+   "kurallar": [
+    {
+     "kime": "Teknokent Firmalarında çalışan kişileri taşıyan Personel Servisleri",
+     "kosul": "Ayazağa Kampüsü'nde çıkış yapmak",
+     "sonuc": "60 dakikaya kadar çıkış yapabilirler",
+     "istisna": "",
+     "alinti": "Kampüs içindeki Teknokent Firmalarında çalışan kişileri taşıyan Personel Servisleri Ayazağa Kampüsü'nde 60 dakikaya kadar çıkış yapmak koşulu ile"
+    },
+    {
+     "kime": "Diğer üniversitelerden gelen akademik personeller",
+     "kosul": "Kimlik kartını ibraz etmek ve kampüse girdiği kapıdan çıkmak",
+     "sonuc": "Çıkış yapabilirler",
+     "istisna": "",
+     "alinti": "Kimlik kartını ibraz etmek ve kampüse girdiği kapıdan çıkmak şartı ile diğer üniversitelerden gelen akademik personeller"
+    },
+    {
+     "kime": "İTÜ Kamu Konutları sakinleri misafirleri",
+     "kosul": "portal.itu.edu.tr'den “misafir araç ekleme” işlemi yaparak misafir araçlarına kayıt yapmak",
+     "sonuc": "Ücretsiz çıkış sağlayabilirler",
+     "istisna": "",
+     "alinti": "İTÜ Kamu Konutları sakinleri misafirleri için portal.itu.edu.tr ‘den “misafir araç ekleme” işlemi yaparak misafir araçlarına ücretsiz çıkış sağlayabilirler"
+    },
+    {
+     "kime": "Fakülteler/Enstitüler/Daire Başkanlıkları ve diğer birimlerin davetli konukları",
+     "kosul": "İlgili birimin yetkili kişisi tarafından İTÜ Portal üzerinden misafir araç olarak sisteme giriş yapılması",
+     "sonuc": "Ekleme itibariyle bir saat içinde ücretsiz geçiş hakkına sahiptir",
+     "istisna": "",
+     "alinti": "2.13.1 Fakültelerde yetkili kişi, 2.13.2 Enstitülerde yetkili kişi, 2.13.3 Genel Sekreterlikte yetkili kişi, 2.13.4 Daire Başkanlıklarında yetkili kişi, 2.13.5 Birimlerde yetkili kişi tarafından İTÜ Portal üzerinden misafir araç olarak sisteme giriş yapılması durumunda, ekleme itibariyle bir saat içinde ücretsiz geçiş hakkına sahiptir."
+    },
+    {
+     "kime": "Hizmet amacı ile gelen kişiler",
+     "kosul": "Resmi kurum ve kuruluş aracıyla giriş yapmıyor ise",
+     "sonuc": "Aracın girişte güvenlik personeli tarafından kontrol edilmesi ve beyan edilen servis/hizmet amacı ile geldiğinin tespit edilmesi gerekir",
+     "istisna": "",
+     "alinti": "Hizmet amacı ile gelen kişiler, resmi kurum ve kuruluş aracıyla giriş yapmıyor ise aracın girişte güvenlik personeli tarafından kontrol edilerek, beyan edilen servis/hizmet amacı ile geldiğinin tespit edilmesi gereklidir"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Teknokent'te çalışanları servisle getiren şoför Ayazağa kampüsünden kaç dakika içinde çıkabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Başka üniversitedeki öğretim elemanı kampüste nasıl çıkış yapabilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Kamu konutunda oturan birinin misafiri araçla kampüste nasıl ücretsiz girebilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Bölümümün davetli konuğunun araçla kampüste girmesi için ne yapmalıyım?",
+     "kural": 4
+    },
+    {
+     "soru": "Servis aracıyla kampüste gelen ama resmi kurum aracıyla gelmeyen birinin aracı nasıl kontrol edilir?",
+     "kural": 5
+    }
+   ]
+  },
+  "arac-gecis-esaslar_madde_3": {
+   "hash": "7361dbafebd7",
+   "etiket": "3. bölüm",
+   "baslik": "ABONE OLARAK YARARLANMA",
+   "kurallar": [
+    {
+     "kime": "İTÜ Öğrencileri",
+     "kosul": "o yıl için belirlenmiş Dönemlik (1 Eylül - 30 Ocak / 1 Şubat - 30 Haziran / 1 Temmuz - 30 Ağustos) veya 1 Yıllık Öğrenci Abonelik ücretini öderse",
+     "sonuc": "abonelik yaptırabilir ve ilgili kampüslerin otoparklarından yararlanabilir",
+     "istisna": "",
+     "alinti": "3.1 İTÜ Öğrencileri o yıl için belirlenmiş Dönemlik (1 Eylül - 30 Ocak / 1 Şubat - 30 Haziran / 1 Temmuz - 30 Ağustos ) veya 1 Yıllık Öğrenci Abonelik ücretini ödeyip abonelik yaptırabilirler."
+    },
+    {
+     "kime": "İTÜ Kampüsleri işletme sahipleri (İTÜ Kiracıları)",
+     "kosul": "kira sözleşmesinde yer alıyorsa",
+     "sonuc": "bir araç için ücretsiz otopark kullanım hakkına sahiptir",
+     "istisna": "",
+     "alinti": "3.2 İTÜ Kampüsleri işletme sahipleri ve çalışanları: İTÜ Kampüsleri işletme sahipleri (İTÜ Kiracıları) kira sözleşmesinde yer alması durumunda bir araç için ücretsiz otopark kullanım hakkına sahiptir."
+    },
+    {
+     "kime": "İTÜ Yönetimi’nin uygun göreceği kişi veya kuruluşlar",
+     "kosul": "ücretli otopark aboneliği istiyorsa",
+     "sonuc": "Teknokent otopark abonelik ücreti ödeyerek otoparktan faydalanabilirler",
+     "istisna": "",
+     "alinti": "3.3 İTÜ Yönetimi’nin uygun göreceği kişi veya kuruluşlar ücretli otopark aboneliği istediği takdirde Teknokent otopark abonelik ücreti ödeyerek otoparktan faydalanabilirler."
+    },
+    {
+     "kime": "ARI Teknokent Proje Geliştirme Planlama A.Ş. İdari Personeli (Ayazağa Kampüsü)",
+     "kosul": "Teknokent abonelik ücret tarifesi üzerinden ödeme yapıyorsa",
+     "sonuc": "Ayazağa kampüsü otoparkından yararlanabilir",
+     "istisna": "",
+     "alinti": "3.4 ARI Teknokent Proje Geliştirme Planlama A.Ş. İdari Personeli (Ayazağa Kampüsü) Teknokent abonelik ücret tarifesi üzerinden ödeme yaparak Ayazağa kampüsü otoparkından yararlanabilir."
+    },
+    {
+     "kime": "Tüm ARI Teknokent çalışanları",
+     "kosul": "Ayazağa Kampüsü’nde ofisi olmak ve Teknokent abonelik ücreti ödemek",
+     "sonuc": "Ayazağa Kampüsü otoparkını kullanma hakkına sahiptir",
+     "istisna": "",
+     "alinti": "3.5 Tüm ARI Teknokent çalışanları Ayazağa Kampüsü’nde ofisi olmak koşulu ile Teknokent abonelik ücreti ödeyerek Ayazağa Kampüsü otoparkını kullanma hakkına sahiptir."
+    },
+    {
+     "kime": "Teknokent firmalarının alt şirketleri olan ve Ayazağa Kampüsü dışında ikamet edip Ayazağa Kampüsü ile bağlantılı olan firmalar",
+     "kosul": "sorumluluğu Teknokent firmalarının alması durumunda",
+     "sonuc": "Teknokent ücreti üzerinden abonelik yaptırabilir",
+     "istisna": "",
+     "alinti": "3.6 Teknokent firmalarının alt şirketleri olan ve Ayazağa Kampüsü dışında ikamet edip Ayazağa Kampüsü ile bağlantılı olan firmaların sorumluluğu Teknokent firmalarının alması durumunda Teknokent ücreti üzerinden abonelik yaptırabilir."
+    },
+    {
+     "kime": "İTÜ Kampüsü içinde faaliyet gösteren ve İTÜ Yönetimi tarafından onaylanan kurumlar",
+     "kosul": "kendileri için belirtilen abonelik ücreti tarifesi üzerinden",
+     "sonuc": "abonelik yaptırma hakkına sahiptir",
+     "istisna": "",
+     "alinti": "3.7 İTÜ Kampüsü içinde faaliyet gösteren ve İTÜ Yönetimi tarafından onaylanan kurumlar, kendileri için belirtilen abonelik ücreti tarifesi üzerinden abonelik yaptırma hakkına sahiptir."
+    },
+    {
+     "kime": "İTÜ Geliştirme Vakfı Okulları (GVO) Velileri",
+     "kosul": "Ayazağa yerleşkesi otoparkını o yıl için belirlenmiş ücret üzerinden abonelik yaptırıp kullanmak istiyorsa",
+     "sonuc": "abonelik yaptırıp kullanabilirler",
+     "istisna": "araç kaydı için gerekli olan evraklara ek olarak güncel veli kartını ibraz etmesi zorunludur",
+     "alinti": "3.8 İTÜ Geliştirme Vakfı Okulları (GVO) Velileri Ayazağa yerleşkesi otoparkını o yıl için belirlenmiş ücret üzerinden abonelik yaptırıp kullanabilirler. Velilerin araç kaydı için gerekli olan evraklara ek olarak güncel veli kartını ibraz etmesi zorunludur."
+    },
+    {
+     "kime": "İTÜ Spor Tesislerinden (Olimpik Yüzme Havuzu, Halı Saha vb.) yararlanan kullanıcılar, tesislere çocuklarını getiren veliler",
+     "kosul": "kullandıkları tesise abone olmak",
+     "sonuc": "İTÜ Yönetimi'nin belirlediği ücret ve süre üzerinden abonelik yaptırma hakkına sahip olabilirler",
+     "istisna": "",
+     "alinti": "3.9 İTÜ Spor Tesislerinden (Olimpik Yüzme Havuzu, Halı Saha vb.) yararlanan kullanıcılar, tesislere çocuklarını getiren veliler kullandıkları tesise abone olmak koşulu ile İTÜ Yönetimi'nin belirlediği ücret ve süre üzerinden abonelik yaptırma hakkına sahip olabilirler."
+    },
+    {
+     "kime": "abone yapılmak istenilen aracın kullanıcısı",
+     "kosul": "araç kullanıcıya ya da birinci ve ikinci derece kan bağı olan kişi ya da eşi ve eşinin birinci derece kan bağı olan kişi üzerine kayıtlı değilse",
+     "sonuc": "araç şirkete kayıtlı veya kiralık ise İTÜ Rektörlüğü tarafından araç işlemlerini yapmak ile sorumlu birimin, aracın İTÜ ile bağlantısı olacak kişi tarafından kullanılacağını kanıtlar bilgi ve belgeleri ister",
+     "istisna": "",
+     "alinti": "*Abone yapılmak istenilen araçların kullanıcıya ya da birinci ve ikinci derece kan bağı olan kişi ya da eşi ve eşinin birinci derece kan bağı olan kişi üzerine kayıtlı olması gerekmektedir. Eğer araç şirkete kayıtlı veya kiralık ise İTÜ Rektörlüğü tarafından araç işlemlerini yapmak ile sorumlu birimin, aracın İTÜ ile bağlantısı olacak kişi tarafından kullanılacağını kanıtlar bilgi ve belgeleri ister."
+    },
+    {
+     "kime": "İTÜ Kampüsleri işletme sahipleri (kiracılar)",
+     "kosul": "İlave araç için otopark kullanım hakkı talep etmek ve otoparktan ücretli olarak faydalanmak istemek",
+     "sonuc": "Ücretli faydalanmak istediğini belirtir dilekçe ile Rektörlüğe başvuruda bulunur",
+     "istisna": "",
+     "alinti": "İlave araç için otopark kullanım hakkı talep eden kiracılar otoparktan ücretli olarak faydalanmak istediğini belirtir dilekçe ile Rektörlüğe başvuruda bulunur."
+    },
+    {
+     "kime": "İTÜ Kampüsleri işletme sahipleri (kiracılar)",
+     "kosul": "İlave araç için ücretli otopark kullanım hakkı talebi",
+     "sonuc": "Uygun görüldüğü takdirde Teknokent abonelik ücreti üzerinden abonelik işlemi yapılır",
+     "istisna": "",
+     "alinti": "Uygun görüldüğü takdirde Teknokent abonelik ücreti üzerinden abonelik işlemi yapılır."
+    },
+    {
+     "kime": "Abonelik yapılacak kişi",
+     "kosul": "Abonelik işleminin yapılabilmesi",
+     "sonuc": "Personel Otomasyon Sistemi’ne dahil olması gerekmektedir",
+     "istisna": "",
+     "alinti": "Abonelik işleminin yapılabilmesi için abonelik yapılacak kişinin Personel Otomasyon Sistemi’ne dahil olması gerekmektedir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Öğrenci olarak otoparka abone olabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğrenci aboneliği kaç ay sürer?",
+     "kural": 1
+    },
+    {
+     "soru": "Kiracı olarak ücretsiz park edebilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "İkinci bir araç için nasıl abone olabilirim?",
+     "kural": null
+    },
+    {
+     "soru": "Diğer kurumlar da ücretli abone olabilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Teknokent idari personeli Ayazağa otoparkını kullanabilir mi?",
+     "kural": 4
+    },
+    {
+     "soru": "ARI Teknokent çalışanı ofisim Ayazağa’da ise park hakkım olur mu?",
+     "kural": 5
+    },
+    {
+     "soru": "Alt şirketim Ayazağa dışında mı? Abone olabilir miyim?",
+     "kural": 6
+    },
+    {
+     "soru": "Onaylanmış bir kurum olarak nasıl abone olurum?",
+     "kural": 7
+    },
+    {
+     "soru": "Veli olarak okul otoparkına abone olabilir miyim?",
+     "kural": 8
+    }
+   ]
+  },
+  "arac-gecis-esaslar_madde_4": {
+   "hash": "a4c6822b9507",
+   "etiket": "4. bölüm",
+   "baslik": "DİĞER HUSUSLAR",
+   "kurallar": [
+    {
+     "kime": "Teknokent aboneleri ve ilgili kampüste faaliyeti olmayan kurum ve kiracılar",
+     "kosul": "Tuzla, Taşkışla, Gümüşsuyu ve Maçka kampüslerinin otoparkını kullanmak istediklerinde",
+     "sonuc": "Kullanamazlar",
+     "istisna": "",
+     "alinti": "Tuzla, Taşkışla, Gümüşsuyu ve Maçka kampüslerinin otoparkını, Teknokent aboneleri ve ilgili kampüste faaliyeti olmayan kurum ve kiracılar kullanamaz."
+    },
+    {
+     "kime": "Şehir içi kampüslerinde faaliyet gösteren kiracılar",
+     "kosul": "Bağlı oldukları kampüs dışındaki kampüsleri kullanmak istediklerinde",
+     "sonuc": "Kullanmazlar",
+     "istisna": "",
+     "alinti": "Benzer Şekilde şehir içi kampüslerinde faaliyet gösteren kiracılar bağlı oldukları kampüs dışındaki kampüsleri kullanmaz."
+    },
+    {
+     "kime": "Öğrenciler",
+     "kosul": "İçin yapılan abonelikler ve araç geçiş hakkı tanımlanırken",
+     "sonuc": "İlgili kişi bazında tanımlanır",
+     "istisna": "",
+     "alinti": "Öğrenciler için yapılan abonelikler ve araç geçiş hakkı ilgili kişi bazında tanımlanmıştır."
+    },
+    {
+     "kime": "Abonelik sahibi",
+     "kosul": "Abonelik başkasına devredilmek veya başkası tarafından kullanılması istenildiğinde",
+     "sonuc": "Devredilemez veya başkası tarafından kullanılamaz",
+     "istisna": "",
+     "alinti": "Yapılan abonelik başkasına devredilemez veya başkası tarafından kullanılamaz."
+    },
+    {
+     "kime": "Bu şekildeki kullanımları tespit edilen araçlar",
+     "kosul": "Abonelik başkasına devredilmiş veya başkası tarafından kullanılmışsa",
+     "sonuc": "Kampüse girişten men edilirler",
+     "istisna": "",
+     "alinti": "Bu şekildeki kullanımları tespit edilen araçlar kampüse girişten men edilir."
+    },
+    {
+     "kime": "Abonelik sahibi",
+     "kosul": "Aboneliklerin erken sonlandırılması durumunda",
+     "sonuc": "Kalan bakiye iade edilmez",
+     "istisna": "",
+     "alinti": "Aboneliklerin erken sonlandırılması durumunda kalan bakiye iade edilmez."
+    },
+    {
+     "kime": "Abonelik süresi bitmeyen fakat mezun olan öğrenciler",
+     "kosul": "Mezun oldukları anda",
+     "sonuc": "Abonmanlık süresi bitene kadar İTÜ kampüslerini kullanabilirler",
+     "istisna": "",
+     "alinti": "Otopark abonelik süresi bitmeyen fakat mezun olan öğrenciler abonmanlık süresi bitene kadar İTÜ kampüslerini kullanabilirler."
+    },
+    {
+     "kime": "Aboneliği olan kişiler",
+     "kosul": "Kaza yapmaları veya araçlarını bakıma götürmeleri durumunda",
+     "sonuc": "İkame araç ekleme hakkına sahiptirler",
+     "istisna": "",
+     "alinti": "İkame Araç: Aboneliği olan kişiler kaza yapmaları veya araçlarını bakıma götürmeleri durumunda İkame araç ekleme hakkına sahiptir."
+    },
+    {
+     "kime": "İkame araç ekleme işlemi yapılamayan araçlar",
+     "kosul": "Portal üzerinden işlem yapılamadığı durumda",
+     "sonuc": "Aracın bırakıldığı servisten alınacak yazı ve ikame araç formu ile araç işlemlerinin yapıldığı platform üzerinden İkame Araç Ekleme talebinde bulunulur",
+     "istisna": "",
+     "alinti": "Portal üzerinden İkame araç tanımlama işlemi yapılamayan araçlar için aracın bırakıldığı servisten alınacak yazı ve ikame araç formu ile araç işlemlerinin yapıldığı platform (https://yardim.itu.edu.tr) üzerinden İkame Araç Ekleme talebinde bulunulur."
+    },
+    {
+     "kime": "Evrakları tam olan aboneler",
+     "kosul": "İkame araç tanımlaması yapmak istediklerinde",
+     "sonuc": "1 ay için İkame Araç tanımlaması yapılır",
+     "istisna": "",
+     "alinti": "Evrakları tam olan abonelerin 1 ay için İkame Araç tanımlaması yapılır."
+    },
+    {
+     "kime": "Servis yazısı olmayan aboneler",
+     "kosul": "Otoparkı kullanmak istediklerinde",
+     "sonuc": "Günlük ücret ödeyerek otoparkı kullanabilirler",
+     "istisna": "",
+     "alinti": "Servis yazısı olmayan aboneler günlük ücret ödeyerek otoparkı kullanabilirler."
+    },
+    {
+     "kime": "Araçların servis işlemlerinin uzaması durumunda",
+     "kosul": "Tekrar yazı alınması ve yardım bileti üzerinden bildirim yapılması durumunda",
+     "sonuc": "Süre uzatılır",
+     "istisna": "",
+     "alinti": "Araçların servis işlemlerinin uzaması durumunda tekrar yazı alınarak yardım bileti üzerinden bildirim yapılır ve süre uzatılır."
+    },
+    {
+     "kime": "İkame araç süresi",
+     "kosul": "Tanımlandığında",
+     "sonuc": "1 ay olarak tanımlanır",
+     "istisna": "",
+     "alinti": "İkame araç süresi 1 ay olarak tanımlanır."
+    },
+    {
+     "kime": "İkame Araç aboneliği",
+     "kosul": "Bir ay sonunda",
+     "sonuc": "Biter",
+     "istisna": "",
+     "alinti": "Bir ay sonunda İkame Araç aboneliği biter."
+    },
+    {
+     "kime": "İkame araç süresi bittikten sonra",
+     "kosul": "1 ay içinde ikinci İkame Araç eklemesi yapmak istenildiğinde",
+     "sonuc": "Yapılamaz",
+     "istisna": "",
+     "alinti": "İkame araç süresi bittikten sonra 1 ay içinde ikinci İkame Araç eklemesi yapılamaz."
+    },
+    {
+     "kime": "Abonelik dondurmak isteyen kişiler",
+     "kosul": "Doğum, askerlik ve kanuni kısıtlama durumlarında",
+     "sonuc": "Resmi süre boyunca dondurma hakkına sahiptirler",
+     "istisna": "",
+     "alinti": "Abonelik dondurmak isteyen kişiler; doğum, askerlik ve kanuni kısıtlama durumlarında resmi süre boyunca"
+    },
+    {
+     "kime": "Abonelik dondurmak isteyen kişiler",
+     "kosul": "Diğer durumlarda",
+     "sonuc": "Yılda bir sefere mahsus olmak üzere bir ay dondurma hakkına sahiptirler",
+     "istisna": "",
+     "alinti": "diğer durumlarda ise yılda bir sefere mahsus olmak üzere bir ay dondurma hakkına sahiptir."
+    },
+    {
+     "kime": "İTÜ öğrencileri",
+     "kosul": "Erasmus için resmi görevlendirilme süreleri boyunca ve bir aydan az olmamak koşulu ile",
+     "sonuc": "Abonelik dondurma hakkına sahiptirler",
+     "istisna": "",
+     "alinti": "İTÜ öğrencileri Erasmus için bir aydan az olmamak koşulu ile resmi görevlendirilme süreleri boyunca abonelik dondurma hakkına sahiptir."
+    },
+    {
+     "kime": "İTÜ Kiracıları ve Teknokent Firmalarına ait olan ücretli abonelikler",
+     "kosul": "Kendi firmaları içerisinde çalışan kişiler olmak kaydıyla (kişinin işten ayrılması, araç satışı, kira sözleşme süresinin bitmesi durumu vb.)",
+     "sonuc": "Abonelik devir hakkına sahiptirler",
+     "istisna": "",
+     "alinti": "İTÜ Kiracıları ve Teknokent Firmalarına ait olan ücretli abonelikler kendi firmaları içerisinde çalışan kişiler olmak kaydıyla abonelik devir hakkına sahiptir (Kişinin işten ayrılması, araç satışı, kira sözleşme süresinin bitmesi durumu vb.)."
+    },
+    {
+     "kime": "Bu durumlar dışında kalan İTÜ Kiracıları ve Teknokent Firmalarına ait olan ücretli abonelikler",
+     "kosul": "İlk araç kaydı yapıldıktan sonra",
+     "sonuc": "İki kez devir hakkına sahip olurlar",
+     "istisna": "",
+     "alinti": "Bu durumlar dışında kalan İTÜ Kiracıları ve Teknokent Firmalarına ait olan ücretli abonelikler ilk araç kaydı yapıldıktan sonra iki kez devir hakkına sahip olur."
+    },
+    {
+     "kime": "Aracın sisteme ilk kaydı yapıldıktan sonra abonelik devri talebi geldiğinde",
+     "kosul": "Birinci devir yapıldığında",
+     "sonuc": "Birinci devir yapılır",
+     "istisna": "",
+     "alinti": "Aracın sisteme ilk kaydı yapıldıktan sonra abonelik devri talebi geldiğinde birinci devir yapılır."
+    },
+    {
+     "kime": "İlerleyen süreçlerde tekrar devir talebi olan kişi",
+     "kosul": "İkinci devir talebi geldiğinde",
+     "sonuc": "İkinci devir gerçekleşir ve kişinin devir hakkı sonlanmış olur",
+     "istisna": "",
+     "alinti": "İlerleyen süreçlerde tekrar devir talebi olursa ikinci devir de gerçekleşir ve kişinin devir hakkı sonlanmış olur."
+    },
+    {
+     "kime": "Otopark kullanım hakkına sahip olan kişiler",
+     "kosul": "Araç değişikliği yaptığında",
+     "sonuc": "Plaka değiştirme hakkına sahiptirler",
+     "istisna": "",
+     "alinti": "Otopark kullanım hakkına sahip olan kişiler araç değişikliği yaptığında plaka değiştirme hakkına sahiptir."
+    },
+    {
+     "kime": "Plaka değişikliği yapmak isteyen kişiler",
+     "kosul": "Yeni plakaya ait evrakları iletmek istediklerinde",
+     "sonuc": "https://kim.itu.edu.tr/otopark adresi üzerinden veya İTÜ Rektörlüğü’nce duyurusu yapılan diğer kaynaklardan bulunan yeni plakaya ait evrakları https://yardim.itu.edu.tr üzerinden iletmelidirler",
+     "istisna": "",
+     "alinti": "Plaka değişikliği için kişi https://kim.itu.edu.tr/otopark adresi üzerinden veya İTÜ Rektörlüğü’nce duyurusu yapılan diğer kaynaklardan bulunan yeni plakaya ait evrakları https://yardim.itu.edu.tr üzerinden iletmelidir."
+    },
+    {
+     "kime": "Aboneliği olan kişiler",
+     "kosul": "İkame araç eklemek istedikleri durumda",
+     "sonuc": "İkame araç ekleme işlemi İTÜ Portal (https://portal.itu.edu.tr) üzerinden yapılır",
+     "istisna": "",
+     "alinti": "İkame araç ekleme İTÜ Portal (https://portal.itu.edu.tr) üzerinden yapılmaktadır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Otoparka başkasının aracını girebilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Aboneliğimi arkadaşuma verebilirim mi?",
+     "kural": 4
+    },
+    {
+     "soru": "Aboneliğimi iptal edersem para iade olur mu?",
+     "kural": 6
+    },
+    {
+     "soru": "Mezun oldum ama aboneliğim bitmedi, hala otoparkı kullanabilir miyim?",
+     "kural": 7
+    },
+    {
+     "soru": "Arabam kırıldı, geçici olarak başka bir aracı otoparka girebilir miyim?",
+     "kural": 8
+    },
+    {
+     "soru": "Servis yazısı yoksa otoparka girebilirim mi?",
+     "kural": 11
+    },
+    {
+     "soru": "Aboneliğimi bir ay dondurabilir miyim?",
+     "kural": 17
+    },
+    {
+     "soru": "Erasmus'a gidiyorsam aboneliğimi durdurabilir miyim?",
+     "kural": 18
+    },
+    {
+     "soru": "Araç değiştirdim, plakayı güncelleyebilir miyim?",
+     "kural": 23
+    }
+   ]
+  },
+  "arac-gecis-esaslar_madde_4.7": {
+   "hash": "a075c99fad99",
+   "etiket": "4.7. bölüm",
+   "baslik": "Ayazağa Kampüsü İç Otopark (DİĞER HUSUSLAR)",
+   "kurallar": [
+    {
+     "kime": "akademik ve idari personel",
+     "kosul": "Kampüs içi bariyer bulunan Rektörlük/Fakülte/Enstitü otoparklarının kullanımı",
+     "sonuc": "kullanımı akademik ve idari personele aittir",
+     "istisna": "",
+     "alinti": "4.7.1 Kampüs içi bariyer bulunan Rektörlük/Fakülte/Enstitü otoparklarının kullanımı akademik ve idari personele aittir."
+    },
+    {
+     "kime": "Öğrenciler ve üniversiteyi ziyarete gelen kişiler",
+     "kosul": "akademik ve idari personel kullanımı için ayrılan otopark alanları dışında kalan otopark alanlarını kullanmak istedikleri durumda",
+     "sonuc": "kullanabilirler",
+     "istisna": "",
+     "alinti": "4.7.2 Öğrenciler ve üniversiteyi ziyarete gelen kişiler akademik ve idari personel kullanımı için ayrılan otopark alanları dışında kalan otopark alanlarını kullanabilirler."
+    },
+    {
+     "kime": "Sağlık Kurulu Kararı ile en az %40 ve üzeri engel durumunu heyet raporu ile belgeleyen öğrenciler",
+     "kosul": "her sene yenilenmek koşulu ile",
+     "sonuc": "iç otopark kullanım hakkına sahiptir",
+     "istisna": "",
+     "alinti": "4.7.3 Sağlık Kurulu Kararı ile en az %40 ve üzeri engel durumunu heyet raporu ile belgeleyen öğrenciler her sene yenilenmek koşulu ile iç otopark kullanım hakkına sahiptir."
+    },
+    {
+     "kime": "İTÜ Kiracısı Firmalar",
+     "kosul": "kampüs içi fakülte otoparklarını kullanmak istedikleri durumda ve kiracı oldukları fakültelerin otoparklarını kullanmak istedikleri durumda",
+     "sonuc": "kiracı oldukları fakültelerin otoparklarını kullanabilirler",
+     "istisna": "",
+     "alinti": "4.7.4 Kampüs içi fakülte otoparklarını kullanmak isteyen İTÜ Kiracısı Firmalar kiracı oldukları fakültelerin otoparklarını kullanabilirler."
+    },
+    {
+     "kime": "Taşımacılık şirketleri (kargo)",
+     "kosul": "İTÜ Rektörlüğü izni dahilinde",
+     "sonuc": "iç otoparkı kullanabilirler",
+     "istisna": "",
+     "alinti": "4.7.5 Taşımacılık şirketleri (kargo) Rektörlük izni dahilinde iç otoparkı kullanabilirler."
+    },
+    {
+     "kime": "Üniversite Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Otopark ücretleri belirlenir",
+     "istisna": "",
+     "alinti": "4.8 Otopark ücretleri Üniversite Yönetim Kurulu tarafından belirlenir."
+    },
+    {
+     "kime": "İTÜ Rektörlüğü",
+     "kosul": "Burada belirtilen kişi, kurum ve durumların dışındaki hususlarda",
+     "sonuc": "alacağı kararlar uygulanır",
+     "istisna": "",
+     "alinti": "4.9 Burada belirtilen kişi, kurum ve durumların dışındaki hususlarda, İTÜ Rektörlüğü’nün alacağı kararlar uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Otoparka kimler girebilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğrenci otoparka mı park edebilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Engelli öğrenci otoparka mı girebilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Kiracı firma otoparka mı girebilir?",
+     "kural": 4
+    },
+    {
+     "soru": "Kargo arabası otoparka mı girebilir?",
+     "kural": 5
+    },
+    {
+     "soru": "Otopark ücreti kim belirler?",
+     "kural": 6
+    },
+    {
+     "soru": "Diğer durumlarda kim karar verir?",
+     "kural": 7
+    }
+   ]
+  },
+  "arac-gecis-esaslar_madde_5": {
+   "hash": "cd5f17e27c6d",
+   "etiket": "5. bölüm",
+   "baslik": "YÜRÜRLÜK VE YÜRÜTME",
+   "kurallar": [
+    {
+     "kime": "İTÜ Rektörlüğü tarafından yetkilendirilen birim",
+     "kosul": "",
+     "sonuc": "Bu esasları yürütür",
+     "istisna": "",
+     "alinti": "İTÜ Rektörlüğü tarafından yetkilendirilen birimce yürütülür."
+    },
+    {
+     "kime": "",
+     "kosul": "Üniversite Yönetimi’nin kabul ettiği tarih",
+     "sonuc": "Bu esaslar yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu esaslar Üniversite Yönetimi’nin kabul ettiği tarihte yürürlüğe girer"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu kurallar ne zaman başlıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Kuralları kim uyguluyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Rektörlük hangi birimi yetkilendiriyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönetim onayladıktan sonra ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Bu esaslar kim tarafından çalıştırılıyor?",
+     "kural": 1
+    }
+   ]
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "genel": false,
+  "grup": "ITÜ çalışanları ve misafirleri",
+  "anahtar": [
+   "ayazağa",
+   "şehir kampüsü",
+   "otopark",
+   "abonelik",
+   "ücretsiz park",
+   "geçiş",
+   "yardım bileti",
+   "ebys",
+   "personel servisi",
+   "iç otopark"
+  ]
+ }
+}

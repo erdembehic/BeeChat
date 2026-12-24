@@ -2570,7 +2570,1061 @@
    ]
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "staj-esaslar_madde_28",
+   "b": "staj-esaslar_madde_30",
+   "tur": "atif",
+   "alinti": "Staj raporu madde 30’da verilen formata uygun hazırlanmalıdır"
+  },
+  {
+   "a": "staj-esaslar_madde_30",
+   "b": "staj-esaslar_madde_26",
+   "tur": "atif",
+   "alinti": "Staj raporu madde 26’daki bölümleri kapsamalıdır"
+  },
+  {
+   "a": "staj-esaslar_madde_11#1",
+   "b": "staj-esaslar_madde_11#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_11#1",
+   "b": "staj-esaslar_madde_11#4",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_11#3",
+   "b": "staj-esaslar_madde_11#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "staj-esaslar_madde_11#4",
+   "b": "staj-esaslar_madde_11#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_11#5",
+   "b": "staj-esaslar_madde_18#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_11#5",
+   "b": "staj-esaslar_madde_18#2",
+   "tur": "derece",
+   "kanit": "gönül staj"
+  },
+  {
+   "a": "staj-esaslar_madde_11#5",
+   "b": "staj-esaslar_madde_18#3",
+   "tur": "derece",
+   "kanit": "gönül staj"
+  },
+  {
+   "a": "staj-esaslar_madde_11#6",
+   "b": "staj-esaslar_madde_11#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_12#1",
+   "b": "staj-esaslar_madde_12#4",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_12#1",
+   "b": "staj-esaslar_madde_12#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "staj-esaslar_madde_13#1",
+   "b": "staj-esaslar_madde_11#3",
+   "tur": "derece",
+   "kanit": "çalış takvi"
+  },
+  {
+   "a": "staj-esaslar_madde_14#1",
+   "b": "staj-esaslar_madde_14#2",
+   "tur": "derece"
+  },
+  {
+   "a": "staj-esaslar_madde_15#1",
+   "b": "staj-esaslar_madde_16#1",
+   "tur": "sonraki",
+   "kanit": "dönem staj"
+  },
+  {
+   "a": "staj-esaslar_madde_15#1",
+   "b": "staj-esaslar_madde_16#4",
+   "tur": "tanim",
+   "kanit": "dönem staj"
+  },
+  {
+   "a": "staj-esaslar_madde_15#1",
+   "b": "staj-esaslar_madde_16#7",
+   "tur": "sonraki",
+   "kanit": "uzun dönem"
+  },
+  {
+   "a": "staj-esaslar_madde_15#3",
+   "b": "staj-esaslar_madde_16#2",
+   "tur": "sonraki",
+   "kanit": "yükse okulu"
+  },
+  {
+   "a": "staj-esaslar_madde_15#4",
+   "b": "staj-esaslar_madde_15#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_16#1",
+   "b": "staj-esaslar_madde_16#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "staj-esaslar_madde_16#1",
+   "b": "staj-esaslar_madde_16#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_16#1",
+   "b": "staj-esaslar_madde_16#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_16#1",
+   "b": "staj-esaslar_madde_16#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_16#1",
+   "b": "staj-esaslar_madde_16#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_16#2",
+   "b": "staj-esaslar_madde_16#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_16#4",
+   "b": "staj-esaslar_madde_16#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_16#4",
+   "b": "staj-esaslar_madde_16#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_16#4",
+   "b": "staj-esaslar_madde_16#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_16#4",
+   "b": "staj-esaslar_madde_16#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_16#5",
+   "b": "staj-esaslar_madde_16#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_16#5",
+   "b": "staj-esaslar_madde_16#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_16#5",
+   "b": "staj-esaslar_madde_16#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_16#6",
+   "b": "staj-esaslar_madde_16#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_16#6",
+   "b": "staj-esaslar_madde_16#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_16#6",
+   "b": "staj-esaslar_madde_31#1",
+   "tur": "sonraki",
+   "kanit": "staj rapor"
+  },
+  {
+   "a": "staj-esaslar_madde_16#6",
+   "b": "staj-esaslar_madde_47#3",
+   "tur": "sonraki",
+   "kanit": "öğren zorun"
+  },
+  {
+   "a": "staj-esaslar_madde_16#7",
+   "b": "staj-esaslar_madde_16#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_16#8",
+   "b": "staj-esaslar_madde_31#1",
+   "tur": "sonraki",
+   "kanit": "staj rapor"
+  },
+  {
+   "a": "staj-esaslar_madde_16#8",
+   "b": "staj-esaslar_madde_47#3",
+   "tur": "sonraki",
+   "kanit": "öğren zorun"
+  },
+  {
+   "a": "staj-esaslar_madde_17#1",
+   "b": "staj-esaslar_madde_17#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_17#1",
+   "b": "staj-esaslar_madde_17#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_17#1",
+   "b": "staj-esaslar_madde_17#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_17#1",
+   "b": "staj-esaslar_madde_17#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_17#1",
+   "b": "staj-esaslar_madde_17#6",
+   "tur": "paralel"
+  },
+  {
+   "a": "staj-esaslar_madde_17#1",
+   "b": "staj-esaslar_madde_5#1",
+   "tur": "tanim",
+   "kanit": "yükse okulu"
+  },
+  {
+   "a": "staj-esaslar_madde_17#1",
+   "b": "staj-esaslar_madde_5#5",
+   "tur": "tanim",
+   "kanit": "okulu yönet"
+  },
+  {
+   "a": "staj-esaslar_madde_17#2",
+   "b": "staj-esaslar_madde_17#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_17#2",
+   "b": "staj-esaslar_madde_17#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_17#3",
+   "b": "staj-esaslar_madde_17#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_17#3",
+   "b": "staj-esaslar_madde_17#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_17#3",
+   "b": "staj-esaslar_madde_17#7",
+   "tur": "paralel"
+  },
+  {
+   "a": "staj-esaslar_madde_17#4",
+   "b": "staj-esaslar_madde_17#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_17#5",
+   "b": "staj-esaslar_madde_5#1",
+   "tur": "tanim",
+   "kanit": "fakül staj"
+  },
+  {
+   "a": "staj-esaslar_madde_17#5",
+   "b": "staj-esaslar_madde_5#5",
+   "tur": "tanim",
+   "kanit": "yükse okulu"
+  },
+  {
+   "a": "staj-esaslar_madde_18#1",
+   "b": "staj-esaslar_madde_18#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_18#1",
+   "b": "staj-esaslar_madde_18#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_18#1",
+   "b": "staj-esaslar_madde_18#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_18#1",
+   "b": "staj-esaslar_madde_18#8",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_18#13",
+   "b": "staj-esaslar_madde_11#5",
+   "tur": "sonraki",
+   "kanit": "gönül staj"
+  },
+  {
+   "a": "staj-esaslar_madde_18#13",
+   "b": "staj-esaslar_madde_18#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "staj-esaslar_madde_18#2",
+   "b": "staj-esaslar_madde_18#3",
+   "tur": "paralel",
+   "kanit": "gönül staj"
+  },
+  {
+   "a": "staj-esaslar_madde_18#2",
+   "b": "staj-esaslar_madde_18#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_18#4",
+   "b": "staj-esaslar_madde_18#13",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_18#4",
+   "b": "staj-esaslar_madde_18#5",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_18#6",
+   "b": "staj-esaslar_madde_18#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_19#1",
+   "b": "staj-esaslar_madde_39#2",
+   "tur": "istisna",
+   "kanit": "uygun bulun"
+  },
+  {
+   "a": "staj-esaslar_madde_19#1",
+   "b": "staj-esaslar_madde_6#2",
+   "tur": "paralel",
+   "kanit": "yerle öğren"
+  },
+  {
+   "a": "staj-esaslar_madde_2#2",
+   "b": "staj-esaslar_madde_19#1",
+   "tur": "sonraki",
+   "kanit": "yurtd kamu"
+  },
+  {
+   "a": "staj-esaslar_madde_2#2",
+   "b": "staj-esaslar_madde_6#2",
+   "tur": "sonraki",
+   "kanit": "özel sektö"
+  },
+  {
+   "a": "staj-esaslar_madde_2#3",
+   "b": "staj-esaslar_madde_18#9",
+   "tur": "derece",
+   "kanit": "iş kazas"
+  },
+  {
+   "a": "staj-esaslar_madde_2#3",
+   "b": "staj-esaslar_madde_23#1",
+   "tur": "sonraki",
+   "kanit": "işlem kariy"
+  },
+  {
+   "a": "staj-esaslar_madde_2#3",
+   "b": "staj-esaslar_madde_8#1",
+   "tur": "sonraki",
+   "kanit": "kanun madde"
+  },
+  {
+   "a": "staj-esaslar_madde_23#1",
+   "b": "staj-esaslar_madde_23#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_24#1",
+   "b": "staj-esaslar_madde_24#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_25#1",
+   "b": "staj-esaslar_madde_26#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_25#1",
+   "b": "staj-esaslar_madde_32#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_25#1",
+   "b": "staj-esaslar_madde_47#6",
+   "tur": "istisna",
+   "kanit": "rapor hazır"
+  },
+  {
+   "a": "staj-esaslar_madde_25#1",
+   "b": "staj-esaslar_madde_47#7",
+   "tur": "istisna",
+   "kanit": "rapor hazır"
+  },
+  {
+   "a": "staj-esaslar_madde_26#1",
+   "b": "staj-esaslar_madde_26#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_26#1",
+   "b": "staj-esaslar_madde_30#10",
+   "tur": "tanim",
+   "kanit": "atıf"
+  },
+  {
+   "a": "staj-esaslar_madde_26#3",
+   "b": "staj-esaslar_madde_26#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_26#3",
+   "b": "staj-esaslar_madde_27#1",
+   "tur": "sonraki",
+   "kanit": "rapor tesli"
+  },
+  {
+   "a": "staj-esaslar_madde_26#3",
+   "b": "staj-esaslar_madde_32#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_26#4",
+   "b": "staj-esaslar_madde_26#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_26#4",
+   "b": "staj-esaslar_madde_32#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_28#1",
+   "b": "staj-esaslar_madde_30#11",
+   "tur": "istisna",
+   "kanit": "atıf"
+  },
+  {
+   "a": "staj-esaslar_madde_29#1",
+   "b": "staj-esaslar_madde_29#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_29#1",
+   "b": "staj-esaslar_madde_29#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_30#11",
+   "b": "staj-esaslar_madde_30#1",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_30#11",
+   "b": "staj-esaslar_madde_30#13",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_30#11",
+   "b": "staj-esaslar_madde_30#14",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_30#11",
+   "b": "staj-esaslar_madde_30#15",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_30#11",
+   "b": "staj-esaslar_madde_30#16",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_30#11",
+   "b": "staj-esaslar_madde_30#17",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_30#11",
+   "b": "staj-esaslar_madde_30#18",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_30#11",
+   "b": "staj-esaslar_madde_30#19",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_30#11",
+   "b": "staj-esaslar_madde_30#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_30#11",
+   "b": "staj-esaslar_madde_30#20",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_30#11",
+   "b": "staj-esaslar_madde_30#21",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_30#11",
+   "b": "staj-esaslar_madde_30#22",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_30#11",
+   "b": "staj-esaslar_madde_30#23",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_30#11",
+   "b": "staj-esaslar_madde_30#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_30#11",
+   "b": "staj-esaslar_madde_30#4",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_30#11",
+   "b": "staj-esaslar_madde_30#5",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_30#11",
+   "b": "staj-esaslar_madde_30#6",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_30#11",
+   "b": "staj-esaslar_madde_30#7",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_30#11",
+   "b": "staj-esaslar_madde_30#8",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_30#11",
+   "b": "staj-esaslar_madde_30#9",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_30#16",
+   "b": "staj-esaslar_madde_30#22",
+   "tur": "paralel"
+  },
+  {
+   "a": "staj-esaslar_madde_30#19",
+   "b": "staj-esaslar_madde_30#23",
+   "tur": "paralel"
+  },
+  {
+   "a": "staj-esaslar_madde_32#1",
+   "b": "staj-esaslar_madde_35#2",
+   "tur": "derece",
+   "kanit": "staj rapor"
+  },
+  {
+   "a": "staj-esaslar_madde_32#2",
+   "b": "staj-esaslar_madde_32#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_35#1",
+   "b": "staj-esaslar_madde_32#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_36#1",
+   "b": "staj-esaslar_madde_32#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_36#1",
+   "b": "staj-esaslar_madde_36#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_37#1",
+   "b": "staj-esaslar_madde_37#2",
+   "tur": "derece"
+  },
+  {
+   "a": "staj-esaslar_madde_38#1",
+   "b": "staj-esaslar_madde_9#5",
+   "tur": "istisna",
+   "kanit": "zorun neden"
+  },
+  {
+   "a": "staj-esaslar_madde_39#1",
+   "b": "staj-esaslar_madde_39#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_39#1",
+   "b": "staj-esaslar_madde_40#1",
+   "tur": "paralel",
+   "kanit": "içeri uygun"
+  },
+  {
+   "a": "staj-esaslar_madde_40#1",
+   "b": "staj-esaslar_madde_40#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "staj-esaslar_madde_42#1",
+   "b": "staj-esaslar_madde_44#1",
+   "tur": "paralel",
+   "kanit": "gerek işlem"
+  },
+  {
+   "a": "staj-esaslar_madde_43#1",
+   "b": "staj-esaslar_madde_43#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_43#1",
+   "b": "staj-esaslar_madde_43#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_45#1",
+   "b": "2547_madde_54#22",
+   "tur": "sonraki",
+   "kanit": "uzakl cezas"
+  },
+  {
+   "a": "staj-esaslar_madde_45#2",
+   "b": "2547_madde_54#22",
+   "tur": "sonraki",
+   "kanit": "uzakl cezas"
+  },
+  {
+   "a": "staj-esaslar_madde_47#1",
+   "b": "staj-esaslar_madde_16#6",
+   "tur": "istisna",
+   "kanit": "öğren zorun"
+  },
+  {
+   "a": "staj-esaslar_madde_47#1",
+   "b": "staj-esaslar_madde_16#8",
+   "tur": "istisna",
+   "kanit": "öğren zorun"
+  },
+  {
+   "a": "staj-esaslar_madde_47#1",
+   "b": "staj-esaslar_madde_47#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "staj-esaslar_madde_47#1",
+   "b": "staj-esaslar_madde_47#3",
+   "tur": "sonraki",
+   "kanit": "öğren zorun"
+  },
+  {
+   "a": "staj-esaslar_madde_47#1",
+   "b": "staj-esaslar_madde_47#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_47#1",
+   "b": "staj-esaslar_madde_47#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_47#1",
+   "b": "staj-esaslar_madde_47#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_47#1",
+   "b": "staj-esaslar_madde_47#7",
+   "tur": "sonraki",
+   "kanit": "başvu bulun"
+  },
+  {
+   "a": "staj-esaslar_madde_47#2",
+   "b": "staj-esaslar_madde_47#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_47#2",
+   "b": "staj-esaslar_madde_47#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_47#2",
+   "b": "staj-esaslar_madde_47#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_47#2",
+   "b": "staj-esaslar_madde_47#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_47#2",
+   "b": "staj-esaslar_madde_47#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_47#3",
+   "b": "staj-esaslar_madde_47#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_47#3",
+   "b": "staj-esaslar_madde_47#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_47#3",
+   "b": "staj-esaslar_madde_47#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_47#4",
+   "b": "staj-esaslar_madde_47#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_47#4",
+   "b": "staj-esaslar_madde_47#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_47#4",
+   "b": "staj-esaslar_madde_47#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_47#5",
+   "b": "staj-esaslar_madde_47#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_47#5",
+   "b": "staj-esaslar_madde_47#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_47#6",
+   "b": "staj-esaslar_madde_47#3",
+   "tur": "sonraki",
+   "kanit": "zorun staj"
+  },
+  {
+   "a": "staj-esaslar_madde_47#6",
+   "b": "staj-esaslar_madde_47#7",
+   "tur": "sonraki",
+   "kanit": "muafi ilişk"
+  },
+  {
+   "a": "staj-esaslar_madde_48#1",
+   "b": "staj-esaslar_madde_9#4",
+   "tur": "derece",
+   "kanit": "staj komis"
+  },
+  {
+   "a": "staj-esaslar_madde_48#1",
+   "b": "staj-esaslar_madde_9#9",
+   "tur": "derece",
+   "kanit": "staj komis"
+  },
+  {
+   "a": "staj-esaslar_madde_5#1",
+   "b": "staj-esaslar_madde_5#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_5#1",
+   "b": "staj-esaslar_madde_5#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_5#1",
+   "b": "staj-esaslar_madde_5#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_5#2",
+   "b": "staj-esaslar_madde_5#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_5#2",
+   "b": "staj-esaslar_madde_5#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_5#3",
+   "b": "staj-esaslar_madde_5#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_5#4",
+   "b": "staj-esaslar_madde_5#5",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_5#6",
+   "b": "2547_madde_53#93",
+   "tur": "paralel",
+   "kanit": "seçil mümkü"
+  },
+  {
+   "a": "staj-esaslar_madde_5#6",
+   "b": "2547_madde_66#31",
+   "tur": "paralel",
+   "kanit": "yenid seçil"
+  },
+  {
+   "a": "staj-esaslar_madde_5#6",
+   "b": "2547_madde_8#10",
+   "tur": "paralel",
+   "kanit": "yenid seçil"
+  },
+  {
+   "a": "staj-esaslar_madde_5#7",
+   "b": "2547_madde_21#5",
+   "tur": "paralel",
+   "kanit": "kalan sürey"
+  },
+  {
+   "a": "staj-esaslar_madde_9#1",
+   "b": "staj-esaslar_madde_11#2",
+   "tur": "istisna",
+   "kanit": "iş günüd"
+  },
+  {
+   "a": "staj-esaslar_madde_9#1",
+   "b": "staj-esaslar_madde_9#2",
+   "tur": "derece",
+   "kanit": "topla zorun"
+  },
+  {
+   "a": "staj-esaslar_madde_9#1",
+   "b": "staj-esaslar_madde_9#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_9#1",
+   "b": "staj-esaslar_madde_9#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_9#1",
+   "b": "staj-esaslar_madde_9#5",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_9#1",
+   "b": "staj-esaslar_madde_9#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_9#1",
+   "b": "staj-esaslar_madde_9#7",
+   "tur": "paralel",
+   "kanit": "topla zorun"
+  },
+  {
+   "a": "staj-esaslar_madde_9#2",
+   "b": "staj-esaslar_madde_11#2",
+   "tur": "istisna",
+   "kanit": "iş günüd"
+  },
+  {
+   "a": "staj-esaslar_madde_9#2",
+   "b": "staj-esaslar_madde_9#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_9#2",
+   "b": "staj-esaslar_madde_9#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_9#2",
+   "b": "staj-esaslar_madde_9#5",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_9#2",
+   "b": "staj-esaslar_madde_9#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_9#2",
+   "b": "staj-esaslar_madde_9#7",
+   "tur": "paralel",
+   "kanit": "topla zorun"
+  },
+  {
+   "a": "staj-esaslar_madde_9#3",
+   "b": "staj-esaslar_madde_11#2",
+   "tur": "tanim",
+   "kanit": "iş günüd"
+  },
+  {
+   "a": "staj-esaslar_madde_9#3",
+   "b": "staj-esaslar_madde_9#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_9#3",
+   "b": "staj-esaslar_madde_9#5",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_9#3",
+   "b": "staj-esaslar_madde_9#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_9#3",
+   "b": "staj-esaslar_madde_9#8",
+   "tur": "paralel",
+   "kanit": "nde zorun"
+  },
+  {
+   "a": "staj-esaslar_madde_9#4",
+   "b": "staj-esaslar_madde_9#5",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_9#4",
+   "b": "staj-esaslar_madde_9#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_9#5",
+   "b": "staj-esaslar_madde_9#6",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_9#7",
+   "b": "staj-esaslar_madde_11#2",
+   "tur": "istisna",
+   "kanit": "iş günüd"
+  },
+  {
+   "a": "staj-esaslar_madde_9#7",
+   "b": "staj-esaslar_madde_9#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_9#7",
+   "b": "staj-esaslar_madde_9#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_9#7",
+   "b": "staj-esaslar_madde_9#5",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_9#7",
+   "b": "staj-esaslar_madde_9#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_9#8",
+   "b": "staj-esaslar_madde_11#2",
+   "tur": "tanim",
+   "kanit": "iş günüd"
+  },
+  {
+   "a": "staj-esaslar_madde_9#8",
+   "b": "staj-esaslar_madde_9#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "staj-esaslar_madde_9#8",
+   "b": "staj-esaslar_madde_9#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "staj-esaslar_madde_9#8",
+   "b": "staj-esaslar_madde_9#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_9#8",
+   "b": "staj-esaslar_madde_9#5",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_9#8",
+   "b": "staj-esaslar_madde_9#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "staj-esaslar_madde_9#9",
+   "b": "staj-esaslar_madde_9#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "staj-esaslar_madde_9#9",
+   "b": "staj-esaslar_madde_9#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "staj-esaslar_madde_9#9",
+   "b": "staj-esaslar_madde_9#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_9#9",
+   "b": "staj-esaslar_madde_9#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "staj-esaslar_madde_9#9",
+   "b": "staj-esaslar_madde_9#5",
+   "tur": "istisna"
+  },
+  {
+   "a": "staj-esaslar_madde_9#9",
+   "b": "staj-esaslar_madde_9#6",
+   "tur": "sonraki"
+  }
+ ],
  "profil": {
   "genel": true,
   "grup": "ITÜ lisans ve önlisans öğrencileri",

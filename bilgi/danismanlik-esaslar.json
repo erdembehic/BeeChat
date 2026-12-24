@@ -506,7 +506,36 @@
    ]
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "danismanlik-esaslar_madde_2#2",
+   "b": "22644_madde_9#2",
+   "tur": "paralel",
+   "kanit": "öğren almas"
+  },
+  {
+   "a": "danismanlik-esaslar_madde_3#1",
+   "b": "danismanlik-esaslar_madde_3#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "danismanlik-esaslar_madde_4#1",
+   "b": "22644_madde_9#5",
+   "tur": "paralel",
+   "kanit": "neden ünive"
+  },
+  {
+   "a": "danismanlik-esaslar_madde_4#2",
+   "b": "22644_madde_9#6",
+   "tur": "paralel",
+   "kanit": "yerin geçic"
+  },
+  {
+   "a": "danismanlik-esaslar_madde_7#1",
+   "b": "danismanlik-esaslar_madde_7#2",
+   "tur": "sonraki"
+  }
+ ],
  "profil": {
   "genel": true,
   "grup": "İTÜ lisans fakülteler ve konservatuar",

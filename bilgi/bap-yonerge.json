@@ -1,0 +1,2916 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ BİLİMSEL ARAŞTIRMA PROJELERİ UYGULAMA YÖNERGESİ",
+ "maddeler": {
+  "bap-yonerge_madde_1": {
+   "hash": "c566e9358a43",
+   "etiket": "Madde 1",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Öğretim üyeleri ile doktora ya da sanatta yeterlik eğitimini tamamlamış araştırmacılar",
+     "kosul": "",
+     "sonuc": "Bilimsel araştırma projesi tekliflerinin değerlendirilmesi, kabulü, desteklenmesi, bunlara ilişkin hizmetlerin yürütülmesi, izlenmesi ve sonuçlarının değerlendirilmesi ile ulusal veya uluslararası kuruluşlar tarafından desteklenen projelere kaynak aktarımının yapılmasıyla ilgili usul ve esasları düzenlemek",
+     "istisna": "",
+     "alinti": "Bu yönerge; İstanbul Teknik Üniversitesi’nin öğretim üyeleri ile doktora ya da sanatta yeterlik eğitimini tamamlamış araştırmacıları tarafından yönetilen bilimsel araştırma projesi tekliflerinin değerlendirilmesi, kabulü, desteklenmesi, bunlara ilişkin hizmetlerin yürütülmesi, izlenmesi ve sonuçlarının değerlendirilmesi ile ulusal veya uluslararası kuruluşlar tarafından desteklenen projelere kaynak aktarımının yapılmasıyla ilgili usul ve esasları düzenlemek amacıyla hazırlanmıştır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Proje teklifini kim verebilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu kurallar hangi projeler için geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "Proje onaylandıktan sonra ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Dışarıdan destek alan projeler bu kapsama girer mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Proje işlemleri kim tarafından yürütülür?",
+     "kural": 1
+    }
+   ]
+  },
+  "bap-yonerge_madde_2": {
+   "hash": "83deb7caac2b",
+   "etiket": "Madde 2",
+   "baslik": "Dayanak",
+   "kurallar": [
+    {
+     "kime": "Bu yönerge",
+     "kosul": "",
+     "sonuc": "“2547 Sayılı Yükseköğretim Kanunu’nun 4684 Sayılı Kanun’la değişik 58.maddesi” ile “Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmelik” hükümlerine dayanılarak düzenlenir",
+     "istisna": "",
+     "alinti": "Bu yönerge; “2547 Sayılı Yükseköğretim Kanunu’nun 4684 Sayılı Kanun’la değişik 58.maddesi” ile “Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmelik” hükümlerine dayanılarak düzenlenmiştir."
+    }
+   ],
+   "sorular": []
+  },
+  "bap-yonerge_madde_3": {
+   "hash": "714edefea9ae",
+   "etiket": "Madde 3",
+   "baslik": "TANIMLAR",
+   "kurallar": [
+    {
+     "kime": "proje yürütücüsü",
+     "kosul": "bilimsel araştırma projesinin yürütülebilmesi için proje ekibinde yer verilmek isteniyorsa",
+     "sonuc": "öğretim üyeleri ve öğretim elemanları, proje konusu ile ilgili lisans ve/veya lisansüstü öğrenim görmekte olan öğrenciler ile eğitimlerini tamamlamış olup uzmanlığı nedeniyle projede görev verilen kişiler proje ekibinde yer alabilir",
+     "istisna": "",
+     "alinti": "a. Araştırmacı: Bilimsel araştırma projesinin yürütülebilmesi için proje yürütücüsü tarafından proje ekibinde yer verilen; öğretim üyeleri ve öğretim elemanları, proje konusu ile ilgili lisans ve/veya lisansüstü öğrenim görmekte olan öğrenciler ile eğitimlerini tamamlamış olup uzmanlığı nedeniyle projede görev verilen kişilerdir."
+    },
+    {
+     "kime": "Bilimsel Araştırma Projesi",
+     "kosul": "tamamlandığında sonuçları ile alanında bilime katkı yapması, ülkenin teknolojik, ekonomik, sosyal ve kültürel kalkınmasına katkı sağlaması bekleniyorsa",
+     "sonuc": "bilimsel içerikli, yükseköğretim kurumu içi ve/veya dışı, ulusal ve/veya uluslararası kurum ya da kuruluşların katılımlarıyla da yapılabilecek projeler ile bilim insanı yetiştirme ve araştırma altyapısı kurma ve geliştirme projeleridir",
+     "istisna": "",
+     "alinti": "b. Bilimsel Araştırma Projesi: Tamamlandığında sonuçları ile alanında bilime katkı yapması, ülkenin teknolojik, ekonomik, sosyal ve kültürel kalkınmasına katkı sağlaması beklenen bilimsel içerikli, yükseköğretim kurumu içi ve/veya dışı, ulusal ve/veya uluslararası kurum ya da kuruluşların katılımlarıyla da yapılabilecek projeler ile bilim insanı yetiştirme ve araştırma altyapısı kurma ve geliştirme projeleridir."
+    },
+    {
+     "kime": "Bilimsel Araştırma Projeleri (BAP) Koordinasyon Birimi",
+     "kosul": "Bilimsel Araştırma Projeleri Komisyonu’nun sekretarya hizmetlerinin yürütülmesi, bütçe ödeneklerinin özel hesaba aktarılması, özel hesaba ilişkin iş ve işlemlerin yürütülmesi ve yükseköğretim kurumu araştırmacılarının görev aldığı ulusal ve uluslararası organizasyonlarca desteklenen projelerin ilgili mevzuatla belirlenen süreçlerinin yürütülmesi, izlenmesi ve üst yöneticinin bilimsel araştırma projeleri ile ilgili olarak vereceği diğer görevleri ilgili birimlerle koordine halinde yürütmek isteniyorsa",
+     "sonuc": "sorumlu birimdir",
+     "istisna": "",
+     "alinti": "Bilimsel Araştırma Projeleri (BAP) Koordinasyon Birimi: Bilimsel Araştırma Projeleri Komisyonu’nun sekretarya hizmetlerinin yürütülmesi, bütçe ödeneklerinin özel hesaba aktarılması, özel hesaba ilişkin iş ve işlemlerin yürütülmesi ve yükseköğretim kurumu araştırmacılarının görev aldığı ulusal ve uluslararası organizasyonlarca desteklenen projelerin ilgili mevzuatla belirlenen süreçlerinin yürütülmesi, izlenmesi ve üst yöneticinin bilimsel araştırma projeleri ile ilgili olarak vereceği diğer görevleri ilgili birimlerle koordine halinde yürütmekle sorumlu birimdir."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "bilimsel araştırma projelerinin değerlendirilmesi, kabulü, desteklenmesi, teşvik ve koordine edilmesi, yükseköğretim kurumu araştırma performansının artırılması için tedbirler alınması ile araştırma performansının ölçülmesi, değerlendirilmesi ve araştırma politikalarının belirlenmesiyle ilgili faaliyetlerin yürütülmesi ve üst yöneticinin bilimsel araştırmalarla ilgili olarak vereceği diğer görevleri yürütmek amacıyla oluşturuluyorsa",
+     "sonuc": "komisyondur",
+     "istisna": "",
+     "alinti": "ç. BAP Komisyonu: Bilimsel araştırma projelerinin değerlendirilmesi, kabulü, desteklenmesi, teşvik ve koordine edilmesi, yükseköğretim kurumu araştırma performansının artırılması için tedbirler alınması ile araştırma performansının ölçülmesi, değerlendirilmesi ve araştırma politikalarının belirlenmesiyle ilgili faaliyetlerin yürütülmesi ve üst yöneticinin bilimsel araştırmalarla ilgili olarak vereceği diğer görevleri yürütmek amacıyla oluşturulan komisyondur."
+    },
+    {
+     "kime": "BAP Komisyonu Başkanı",
+     "kosul": "üst yönetici tarafından öğretim üyeleri arasından görevlendiriliyorsa",
+     "sonuc": "komisyona yükseköğretim kurumu adına başkanlık etmekten ve komisyon faaliyetlerinin yürütülmesinden sorumludur ve üst yöneticiye karşı sorumludur",
+     "istisna": "",
+     "alinti": "d. BAP Komisyonu Başkanı: Komisyona yükseköğretim kurumu adına başkanlık etmekten ve komisyon faaliyetlerinin yürütülmesinden sorumlu, üst yönetici tarafından öğretim üyeleri arasından görevlendirilen ve üst yöneticiye karşı sorumlu olan öğretim üyesidir."
+    },
+    {
+     "kime": "BAP Koordinasyon Birimi Koordinatörü",
+     "kosul": "üst yönetici tarafından memuriyet veya çalışma unvanına bağlı kalmaksızın, bilimsel araştırma projelerine ait faaliyetleri, ilgili Yönetmelikte belirtilen usule uygun şekilde yapabilecek bilgi ve niteliklere sahip personel arasından görevlendiriliyorsa",
+     "sonuc": "Bilimsel Araştırma Projeleri Koordinasyon Birimi’nin faaliyetlerinin yükseköğretim kurumu adına yürütülmesinden sorumludur ve üst yöneticiye karşı sorumludur",
+     "istisna": "",
+     "alinti": "e. BAP Koordinasyon Birimi Koordinatörü: Bilimsel Araştırma Projeleri Koordinasyon Birimi’nin faaliyetlerinin yükseköğretim kurumu adına yürütülmesinden sorumlu, üst yönetici tarafından memuriyet veya çalışma unvanına bağlı kalmaksızın, bilimsel araştırma projelerine ait faaliyetleri, ilgili Yönetmelikte belirtilen usule uygun şekilde yapabilecek bilgi ve niteliklere sahip personel arasından görevlendirilen ve üst yöneticiye karşı sorumlu kişidir."
+    },
+    {
+     "kime": "tezli yüksek lisans veya doktora programlarındaki öğrenci",
+     "kosul": "İstanbul Teknik Üniversitesi’nde yürütülen bilimsel araştırma projelerinde burslu görevlendirilecekse",
+     "sonuc": "bursiyerdir",
+     "istisna": "",
+     "alinti": "f. Bursiyer: İstanbul Teknik Üniversitesi’nde yürütülen bilimsel araştırma projelerinde burslu görevlendirilecek tezli yüksek lisans veya doktora programlarındaki öğrencidir."
+    },
+    {
+     "kime": "doktora unvanına sahip araştırmacı",
+     "kosul": "Devlet yükseköğretim kurumlarının uygulama/araştırma merkezlerinde ve araştırma enstitülerinde sadece Ar-Ge faaliyetlerinde bulunmak veya öğretim üyelerinin yürüttükleri Ar-Ge kapsamındaki projelere yardımcı olmak üzere görevlendiriliyorsa",
+     "sonuc": "Doktora Sonrası Araştırmacıdır",
+     "istisna": "",
+     "alinti": "g. Doktora Sonrası Araştırmacı: Devlet yükseköğretim kurumlarının uygulama/araştırma merkezlerinde ve araştırma enstitülerinde sadece Ar-Ge faaliyetlerinde bulunmak veya öğretim üyelerinin yürüttükleri Ar-Ge kapsamındaki projelere yardımcı olmak üzere görevlendirilen doktora unvanına sahip araştırmacılardır."
+    },
+    {
+     "kime": "harcama yetkilisi tarafından görevlendirilen kişi",
+     "kosul": "Özel hesap kapsamında yapılacak harcamalarda harcama yetkilisinin talimatı üzerine işin yaptırılması, mal veya hizmetin alınması, teslim almaya ilişkin işlemlerin yapılması, belgelendirilmesi ve ödeme için gerekli belgelerin hazırlanması ve kontrolü görevlerini yürütmek isteniyorsa",
+     "sonuc": "Gerçekleştirme görevlisidir",
+     "istisna": "",
+     "alinti": "ğ. Gerçekleştirme görevlisi: Özel hesap kapsamında yapılacak harcamalarda harcama yetkilisinin talimatı üzerine işin yaptırılması, mal veya hizmetin alınması, teslim almaya ilişkin işlemlerin yapılması, belgelendirilmesi ve ödeme için gerekli belgelerin hazırlanması ve kontrolü görevlerini yürütmek üzere harcama yetkilisi tarafından görevlendirilen kişilerdir."
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "geçen tanımlar aşağıda belirtilir",
+     "istisna": "",
+     "alinti": "Bu yönergede geçen tanımlar aşağıda belirtilmiştir."
+    },
+    {
+     "kime": "bilimsel araştırma projeleri koordinasyon birimi koordinatörü",
+     "kosul": "",
+     "sonuc": "özel hesaptan harcama yetki ve sorumluluğuna sahiptir",
+     "istisna": "",
+     "alinti": "Harcama Yetkilisi: Özel hesaptan harcama yetki ve sorumluluğuna sahip bilimsel araştırma projeleri koordinasyon birimi koordinatörüdür."
+    },
+    {
+     "kime": "ulusal veya uluslararası kurum ve kuruluşlar tarafından desteklenen bilimsel araştırma projeleri",
+     "kosul": "proje bedelinin yüzde otuzunu aşmaması",
+     "sonuc": "komisyon tarafından önerilen ve üst yönetici tarafından onaylanan nakdi veya ayni katkı kaynak aktarımıdır",
+     "istisna": "",
+     "alinti": "Kaynak Aktarımı: Ulusal veya uluslararası kurum ve kuruluşlar tarafından desteklenen bilimsel araştırma projelerinde kullanılmak üzere, proje bedelinin yüzde otuzunu aşmaması kaydıyla komisyon tarafından önerilen ve üst yönetici tarafından onaylanan nakdi veya ayni katkıdır."
+    },
+    {
+     "kime": "Rektör",
+     "kosul": "Bilim, Teknoloji ve Yenilik Kurulu, İstanbul Teknik Üniversitesi Yönetim Kurulu ve BAP Komisyonu’nun önerileri dikkate alınarak",
+     "sonuc": "öncelikli araştırma alanları belirler",
+     "istisna": "",
+     "alinti": "Öncelikli Araştırma Alanları: Bilim, Teknoloji ve Yenilik Kurulu, İstanbul Teknik Üniversitesi Yönetim Kurulu ve BAP Komisyonu’nun önerileri de dikkate alınarak Rektör tarafından belirlenecek öncelikli araştırma alanlarıdır."
+    },
+    {
+     "kime": "muhasebe birimi",
+     "kosul": "7/3/2019 tarihli ve 810 sayılı Cumhurbaşkanı Kararıyla yürürlüğe konulan Kamu Haznedarlığı Yönetmeliği hükümleri çerçevesinde",
+     "sonuc": "Yükseköğretim kurumları bütçelerinde bilimsel ve teknolojik araştırma hizmetleri için öz gelir ve hazine yardımı karşılığı olarak tefrik edilen bilimsel araştırma projelerine ilişkin ödeneklerin, ilgisine göre cari veya sermaye ekonomik kodlarından tahakkuka bağlanmak suretiyle aktarıldığı banka hesabı açılır",
+     "istisna": "",
+     "alinti": "Özel Hesap: Yükseköğretim kurumları bütçelerinde bilimsel ve teknolojik araştırma hizmetleri için öz gelir ve hazine yardımı karşılığı olarak tefrik edilen bilimsel araştırma projelerine ilişkin ödeneklerin, ilgisine göre cari veya sermaye ekonomik kodlarından tahakkuka bağlanmak suretiyle aktarıldığı 7/3/2019 tarihli ve 810 sayılı Cumhurbaşkanı Kararıyla yürürlüğe konulan Kamu Haznedarlığı Yönetmeliği hükümleri çerçevesinde muhasebe birimi adına açtırılan banka hesabıdır."
+    },
+    {
+     "kime": "Yükseköğretim kurumu içinden veya dışından ilgili bilimsel araştırma projesi alanında uzman ve en az doktora derecesine sahip hakem",
+     "kosul": "",
+     "sonuc": "proje değerlendirmesi yapacak uzmandır",
+     "istisna": "",
+     "alinti": "Proje Değerlendirmesi Yapacak Uzman: Yükseköğretim kurumu içinden veya dışından, ilgili bilimsel araştırma projesi alanında uzman ve en az doktora derecesine sahip hakemdir."
+    },
+    {
+     "kime": "proje yürütücüsü ve araştırmacılar",
+     "kosul": "",
+     "sonuc": "proje ekibidir",
+     "istisna": "",
+     "alinti": "Proje Ekibi: Proje yürütücüsü ve araştırmacılarıdır."
+    },
+    {
+     "kime": "Rektör veya görevlendireceği Rektör Yardımcısı ile proje ekibi",
+     "kosul": "desteklenmesine karar verilen projeler için",
+     "sonuc": "projelerin yürütülmesi, sonuçlandırılması ve proje sonuçlarının yayımlanması gibi hususlarda uyulacak ilke, usul ve sorumlulukların belirtildiği sözleşme protokolü imzalanır",
+     "istisna": "",
+     "alinti": "Proje Protokolü: Desteklenmesine karar verilen projeler için Rektör veya görevlendireceği Rektör Yardımcısı ile proje ekibi tarafından imzalanan, projelerin yürütülmesi, sonuçlandırılması ve proje sonuçlarının yayımlanması gibi hususlarda uyulacak ilke, usul ve sorumlulukların belirtildiği sözleşme protokolüdür."
+    },
+    {
+     "kime": "üniversite-kamu-sanayi-özel sektör iş birliği projesi tarafları",
+     "kosul": "",
+     "sonuc": "proje detaylarının yer aldığı ve üniversite adına üst yöneticinin imzaladığı proje sözleşmesi imzalanır",
+     "istisna": "",
+     "alinti": "Proje Sözleşmesi: Üniversite-Kamu-Sanayi-Özel Sektör İş Birliği Projesi taraflar arasında imzalanan, proje detaylarının yer aldığı ve üniversite adına üst yöneticinin imzaladığı sözleşmedir."
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi öğretim üyeleri ile doktora ya da sanatta yeterlik eğitimini tamamlamış olan kurum mensubu araştırmacılar",
+     "kosul": "projeyi teklif eden, hazırlanmasından ve yürütülmesinden sorumlu olan",
+     "sonuc": "proje yürütücüsüdür",
+     "istisna": "",
+     "alinti": "Proje Yürütücüsü: Projeyi teklif eden, hazırlanmasından ve yürütülmesinden sorumlu olan İstanbul Teknik Üniversitesi öğretim üyeleri ile doktora ya da sanatta yeterlik eğitimini tamamlamış olan kurum mensubu araştırmacılardır."
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Senatosu’dur",
+     "istisna": "",
+     "alinti": "Senato: İstanbul Teknik Üniversitesi Senatosu’dur."
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "yükseköğretim kurumu rektörüdür",
+     "istisna": "",
+     "alinti": "Üst Yönetici: Yükseköğretim kurumu rektörüdür."
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "Yükseköğretim Kurulu Başkanlığı ortak veri tabanıdır",
+     "istisna": "",
+     "alinti": "YÖKSİS: Yükseköğretim Kurulu Başkanlığı ortak veri tabanıdır."
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi’dir",
+     "istisna": "",
+     "alinti": "Yükseköğretim Kurumu: İstanbul Teknik Üniversitesi’dir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Araştırmacı kim olabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Bilimsel araştırma projesi nedir?",
+     "kural": 2
+    },
+    {
+     "soru": "BAP Koordinasyon Birimi ne iş yapar?",
+     "kural": 3
+    },
+    {
+     "soru": "BAP Komisyonu ne işe yarar?",
+     "kural": 4
+    },
+    {
+     "soru": "BAP Komisyonu Başkanı kim olur?",
+     "kural": 5
+    },
+    {
+     "soru": "BAP Koordinatörü kim olur?",
+     "kural": 6
+    },
+    {
+     "soru": "Bursiyer kim olabilir?",
+     "kural": 7
+    },
+    {
+     "soru": "Doktora sonrası araştırmacı kimdir?",
+     "kural": 8
+    },
+    {
+     "soru": "Gerçekleştirme görevlisi kim olur?",
+     "kural": 9
+    },
+    {
+     "soru": "Özel hesaptan para harcamaya kim yetkili?",
+     "kural": 11
+    },
+    {
+     "soru": "Projeye gelen yardım en fazla proje bedelinin yüzde kaçı olabilir?",
+     "kural": 12
+    },
+    {
+     "soru": "Öncelikli araştırma alanlarını kim belirler?",
+     "kural": 13
+    },
+    {
+     "soru": "Özel hesap ne işe yarar?",
+     "kural": 14
+    },
+    {
+     "soru": "Projeyi değerlendirecek uzman kim olabilir?",
+     "kural": 15
+    },
+    {
+     "soru": "Proje ekibi kimlerden oluşur?",
+     "kural": 16
+    },
+    {
+     "soru": "Proje protokolünü kimler imzalar?",
+     "kural": 17
+    },
+    {
+     "soru": "Proje sözleşmesini kim imzalar?",
+     "kural": 18
+    },
+    {
+     "soru": "Proje yürütücüsü kim olabilir?",
+     "kural": 19
+    },
+    {
+     "soru": "Senato nedir?",
+     "kural": 20
+    }
+   ]
+  },
+  "bap-yonerge_madde_4": {
+   "hash": "685d83fcdbff",
+   "etiket": "Madde 4",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "",
+     "sonuc": "Üst yönetici tarafından görevlendirilen bir komisyon başkanının başkanlığında, senatonun önerisiyle üst yönetici tarafından görevlendirilen on bir öğretim üyesinden oluşur.",
+     "istisna": "",
+     "alinti": "BAP Komisyonu, üst yönetici tarafından görevlendirilen bir komisyon başkanının başkanlığında, senatonun önerisiyle üst yönetici tarafından görevlendirilen on bir öğretim üyesinden oluşur."
+    },
+    {
+     "kime": "BAP Komisyonu üyeleri",
+     "kosul": "Üniversitenin var olan bilim dalları arasında denge gözetilmek suretiyle seçilmek",
+     "sonuc": "Görev süresi 4 yıldır.",
+     "istisna": "",
+     "alinti": "Üniversitenin var olan bilim dalları arasında denge gözetilmek suretiyle seçilen BAP Komisyonu üyelerinin görev süresi 4 yıldır."
+    },
+    {
+     "kime": "Başkan ve komisyon üyesi",
+     "kosul": "Görev süresi bitmek",
+     "sonuc": "Aynı usulle yeniden görevlendirilebilir.",
+     "istisna": "",
+     "alinti": "Görev süresi biten başkan ve komisyon üyesi aynı usulle yeniden görevlendirilebilir."
+    },
+    {
+     "kime": "BAP Komisyonu üyeleri",
+     "kosul": "Görev, yetki ve sorumluklarını yerine getirmediklerinin tespit edilmesi halinde",
+     "sonuc": "Senato’nun önerisi üzerine Rektör tarafından görev süreleri dolmadan görevden alınabilirler.",
+     "istisna": "",
+     "alinti": "BAP Komisyonu üyeleri; görev, yetki ve sorumluluklarını yerine getirmediklerinin tespit edilmesi halinde, Senato’nun önerisi üzerine Rektör tarafından görev süreleri dolmadan görevden alınabilirler."
+    },
+    {
+     "kime": "Görevinden ayrılan komisyon üyesi",
+     "kosul": "Herhangi bir nedenle görevinden ayrılmak",
+     "sonuc": "Yerine aynı usul ile yeni bir üye görevlendirilir.",
+     "istisna": "",
+     "alinti": "Herhangi bir nedenle görevinden ayrılan komisyon üyesinin yerine aynı usul ile yeni bir üye görevlendirilir."
+    },
+    {
+     "kime": "Komisyon Üyeleri",
+     "kosul": "Başvurusu yapılan ve değerlendirilen projeler kapsamındaki tüm bilgilerle ilgili olarak",
+     "sonuc": "Gizliliği, etik ilkelere uygun olarak hareket edilmesi ve ilgili mevzuatın gerektirdiği hususlara uygun olarak görevlerini yürütmekle sorumludurlar.",
+     "istisna": "",
+     "alinti": "Komisyon Üyeleri başvurusu yapılan ve değerlendirilen projeler kapsamındaki tüm bilgilerin gizliliği, etik ilkelere uygun olarak hareket edilmesi ve ilgili mevzuatın gerektirdiği hususlara uygun olarak görevlerini yürütmekle sorumludur."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "İhtiyaç olması halinde",
+     "sonuc": "Belirleyeceği görevler kapsamında çalışmak üzere alt komisyonlar oluşturabilir.",
+     "istisna": "",
+     "alinti": "BAP Komisyonu ihtiyaç olması halinde belirleyeceği görevler kapsamında çalışmak üzere alt komisyonlar oluşturabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Komisyon kimlerden oluşuyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Üye olarak kaç yıl görev alıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Süre bitince tekrar görev alabilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "İşimi yapmazsam ne olur?",
+     "kural": 4
+    },
+    {
+     "soru": "Üye ayrılırsa yerine kim girer?",
+     "kural": 5
+    },
+    {
+     "soru": "Projeler hakkında gizlilik gerekli mi?",
+     "kural": 6
+    },
+    {
+     "soru": "Alt komite açılabilir mi?",
+     "kural": 7
+    }
+   ]
+  },
+  "bap-yonerge_madde_5": {
+   "hash": "310620eb59fe",
+   "etiket": "Madde 5",
+   "baslik": "BAP Komisyonu’nun Toplantı ve Karar Yeter Sayısı",
+   "kurallar": [
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "Komisyon Başkanı’nın çağrısı üzerine",
+     "sonuc": "toplanır",
+     "istisna": "",
+     "alinti": "BAP Komisyonu, Komisyon Başkanı’nın çağrısı üzerine toplanır."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "",
+     "sonuc": "salt çoğunlukla toplanır",
+     "istisna": "",
+     "alinti": "BAP Komisyonu salt çoğunlukla toplanır ve kararlar açık oylama ve oy çokluğu ile alınır."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "",
+     "sonuc": "kararlar açık oylama ve oy çokluğu ile alınır",
+     "istisna": "",
+     "alinti": "BAP Komisyonu salt çoğunlukla toplanır ve kararlar açık oylama ve oy çokluğu ile alınır."
+    },
+    {
+     "kime": "BAP Komisyonu Başkanı",
+     "kosul": "Oyların eşit olması halinde",
+     "sonuc": "kullandığı oy belirleyicidir",
+     "istisna": "",
+     "alinti": "Oyların eşit olması halinde, BAP Komisyonu Başkanı’nın kullandığı oy belirleyicidir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Komisyon toplantısı nasıl başlatılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Toplantıya kaç kişi gelmesi gerekir?",
+     "kural": 2
+    },
+    {
+     "soru": "Kararlar nasıl alınır?",
+     "kural": 3
+    },
+    {
+     "soru": "Oy eşitleşirse kim oyunu sayar?",
+     "kural": 4
+    },
+    {
+     "soru": "Oylama gizli mi açık mı?",
+     "kural": 3
+    },
+    {
+     "soru": "Başkan oyunu iki kez sayılır mı?",
+     "kural": 4
+    }
+   ]
+  },
+  "bap-yonerge_madde_6": {
+   "hash": "c7a6ca330a53",
+   "etiket": "Madde 6",
+   "baslik": "BAP Komisyonunun Yetki, Görev ve Sorumlulukları",
+   "kurallar": [
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "",
+     "sonuc": "Desteklenecek proje türlerini ve uygulama esaslarını belirler; proje sonuçlarının yüksek katma değerli çıktılar oluşturmasını teşvik eden ve kaynakların verimli ve etkinli bir şekilde kullanılmasını destekleyen politikaları göz önünde bulundurur.",
+     "istisna": "",
+     "alinti": "a. Proje sonuçlarının yüksek katma değerli çıktılar oluşturmasını teşvik edecek ve kaynakların verimli ve etkinli bir şekilde kullanılmasını destekleyecek politikaları da göz önünde bulundurarak desteklenecek proje türlerini ve uygulama esaslarını belirler."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "",
+     "sonuc": "Proje başvuru takvimini hazırlar.",
+     "istisna": "",
+     "alinti": "b. Proje başvuru takvimini hazırlar."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "",
+     "sonuc": "Desteklenecek proje türlerini ve uygulama esaslarını belirler.",
+     "istisna": "",
+     "alinti": "c. Desteklenecek proje türlerini ve uygulama esaslarını belirler."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "",
+     "sonuc": "Projelerle ilgili kullanılacak formları hazırlar.",
+     "istisna": "",
+     "alinti": "ç. Projelerle ilgili kullanılacak formları hazırlar."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "",
+     "sonuc": "Projeler için sağlanacak destek limitlerini belirler.",
+     "istisna": "",
+     "alinti": "d. Projeler için sağlanacak destek limitlerini belirler."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "",
+     "sonuc": "Desteklenmesine karar verilen projeler için kullanılacak proje protokolünü hazırlar.",
+     "istisna": "",
+     "alinti": "e. Desteklenmesine karar verilen projeler için kullanılacak proje protokolünü hazırlar."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "",
+     "sonuc": "Proje başvurularının gerçekleştirilmesi, değerlendirilmesi, projelerin yürütülmesi, izlenmesi ve sonuçlandırılması ile ilgili uygulama usul ve esaslarını belirler.",
+     "istisna": "",
+     "alinti": "f. Proje başvurularının gerçekleştirilmesi, değerlendirilmesi, projelerin yürütülmesi, izlenmesi ve sonuçlandırılması ile ilgili uygulama usul ve esaslarını belirler."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "Proje başvuruları değerlendirilecektir",
+     "sonuc": "Karara bağlar; gerekli gördüğü proje önerilerini uzmanlara gönderir ve gelen raporları da değerlendirerek projenin desteklenip desteklenmeyeceğine karar verir.",
+     "istisna": "",
+     "alinti": "g. Proje başvurularını değerlendirerek karara bağlar. Gerekli gördüğü proje önerilerini uzmanlara gönderir ve gelen raporları da değerlendirerek projenin desteklenip desteklenmeyeceğine karar verir."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "Yürütülmekte olan projelerin yürütücülerinden alınan ve projelerin ilgili dönemini kapsayan ara raporları değerlendirilecektir",
+     "sonuc": "Değerlendirir.",
+     "istisna": "",
+     "alinti": "ğ. Yürütülmekte olan projelerin yürütücülerinden alınan ve projelerin ilgili dönemini kapsayan ara raporları değerlendirir."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "Proje yürütücülerinden gelen ek süre, ek bütçe ve diğer tüm talepler değerlendirilecektir",
+     "sonuc": "Karara bağlar.",
+     "istisna": "",
+     "alinti": "h. Proje yürütücülerinden gelen ek süre, ek bütçe ve diğer tüm talepleri değerlendirerek karara bağlar."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "Gerekli gördüğü hallerde",
+     "sonuc": "Proje çalışmalarını yerinde inceleyebilir ve/veya konunun uzmanlarına inceletebilir, proje yürütücülerini değiştirebilir, projeyi yürürlükten kaldırabilir.",
+     "istisna": "",
+     "alinti": "ı. Gerekli gördüğü hallerde proje çalışmalarını yerinde inceleyebilir ve/veya konunun uzmanlarına inceletebilir, proje yürütücülerini değiştirebilir, projeyi yürürlükten kaldırabilir."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "Sözleşme ve yönerge maddelerine aykırı durumlarda",
+     "sonuc": "Gerekli yaptırımlara karar verir.",
+     "istisna": "",
+     "alinti": "i. Sözleşme ve yönerge maddelerine aykırı durumlarda gerekli yaptırımlara karar verir."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "Bilim, Teknoloji ve Yenilik Kurulu ile İstanbul Teknik Üniversitesi Yönetim Kurulu önerileri dikkate alınacaktır",
+     "sonuc": "Önceliği araştırma alanlarını ve konularını belirler ve Rektör’e önerir.",
+     "istisna": "",
+     "alinti": "j. Bilim, Teknoloji ve Yenilik Kurulu ile İstanbul Teknik Üniversitesi Yönetim Kurulu önerilerini dikkate alarak öncelikli araştırma alanlarını ve konularını belirler ve Rektör’e önerir."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "Her yılın sonunda",
+     "sonuc": "Desteklenen, incelemeye alınan, devam eden ve tamamlanan projeler hakkında Rektörlük’e rapor sunar.",
+     "istisna": "",
+     "alinti": "k. Her yılın sonunda desteklenen, incelemeye alınan, devam eden ve tamamlanan projeler hakkında Rektörlük’e rapor sunar."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "İstanbul Teknik Üniversitesi araştırma performansının artırılması için",
+     "sonuc": "Tedbirler alınması ile araştırma performansının ölçülmesi, değerlendirilmesi ve araştırma politikalarının belirlenmesiyle ilgili faaliyetleri yürütür.",
+     "istisna": "",
+     "alinti": "l. İstanbul Teknik Üniversitesi araştırma performansının artırılması için tedbirler alınması ile araştırma performansının ölçülmesi, değerlendirilmesi ve araştırma politikalarının belirlenmesiyle ilgili faaliyetleri yürütür."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmelik kapsamında, Rektör tarafından diğer görevler verildiğinde",
+     "sonuc": "Bu görevleri yerine getirir.",
+     "istisna": "",
+     "alinti": "m. Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmelik kapsamında, Rektör tarafından verilen diğer görevleri yerine getirir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Projeye ne kadar para verileceğine kim karar veriyor?",
+     "kural": 5
+    },
+    {
+     "soru": "Proje başvuruları nasıl değerlendiriliyor?",
+     "kural": 8
+    },
+    {
+     "soru": "Projeye ek süre talep edebilir miyim?",
+     "kural": 10
+    },
+    {
+     "soru": "Proje raporlarını kim incelemiyor?",
+     "kural": 9
+    },
+    {
+     "soru": "Projeyi durdurabilen kim?",
+     "kural": 11
+    },
+    {
+     "soru": "Yıllık proje raporu kimden geliyor?",
+     "kural": 14
+    },
+    {
+     "soru": "Proje formlarını kim hazırlıyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Proje başvuru tarihleri kim belirliyor?",
+     "kural": 2
+    }
+   ]
+  },
+  "bap-yonerge_madde_7": {
+   "hash": "7cbbc034844b",
+   "etiket": "Madde 7",
+   "baslik": "BAP Koordinasyon Birimi Koordinatörü",
+   "kurallar": [
+    {
+     "kime": "BAP Koordinasyon Birimi Koordinatörü",
+     "kosul": "",
+     "sonuc": "üst yöneticiye karşı sorumludur",
+     "istisna": "",
+     "alinti": "BAP Koordinasyon Birimi Koordinatörü, üst yöneticiye karşı sorumludur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "BAP Koordinasyon Birimi Koordinatörü kimden sorumlu?",
+     "kural": 1
+    },
+    {
+     "soru": "BAP Koordinasyon Birimi Koordinatörü kime rapor verir?",
+     "kural": 1
+    },
+    {
+     "soru": "BAP Koordinasyon Birimi Koordinatörü kimin üstünde çalışıyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "bap-yonerge_madde_8": {
+   "hash": "1173b455a7c3",
+   "etiket": "Madde 8",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Koordinatör",
+     "kosul": "",
+     "sonuc": "BAP Koordinasyon Birimi’nin program ve faaliyetlerini ilgili mevzuat, yönerge ve BAP Komisyonu kararları doğrultusunda düzenler ve yürütür.",
+     "istisna": "",
+     "alinti": "a. BAP Koordinasyon Birimi’nin program ve faaliyetlerini ilgili mevzuat, yönerge ve BAP Komisyonu kararları doğrultusunda düzenlemek ve yürütmek."
+    },
+    {
+     "kime": "Koordinatör",
+     "kosul": "",
+     "sonuc": "Projelerle ilgili duyuruları hazırlar ve yazışmaları yapar.",
+     "istisna": "",
+     "alinti": "b. Projelerle ilgili duyuruları hazırlamak, yazışmaları yapmak."
+    },
+    {
+     "kime": "Koordinatör",
+     "kosul": "",
+     "sonuc": "BAP Komisyonu toplantıları için gündemi hazırlar.",
+     "istisna": "",
+     "alinti": "c. BAP Komisyonu toplantıları için gündemi hazırlamak."
+    },
+    {
+     "kime": "Koordinatör",
+     "kosul": "",
+     "sonuc": "BAP Komisyonu toplantılarında raportörlük yapar.",
+     "istisna": "",
+     "alinti": "ç. BAP Komisyonu toplantılarında raportörlük yapmak."
+    },
+    {
+     "kime": "Koordinatör",
+     "kosul": "",
+     "sonuc": "BAP Koordinasyon Birimi ve BAP Komisyonu faaliyetlerinde iletişim ve koordinasyonu sağlar.",
+     "istisna": "",
+     "alinti": "d. BAP Koordinasyon Birimi ve BAP Komisyonu faaliyetlerinde iletişim ve koordinasyonu sağlamak."
+    },
+    {
+     "kime": "Koordinatör",
+     "kosul": "Proje satın alma işlemleri ile ilgili olarak",
+     "sonuc": "gerçekleştirme görevlisi atar.",
+     "istisna": "",
+     "alinti": "e. Proje satın alma işlemleri ile ilgili olarak gerçekleştirme görevlisi atamak."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Koordinatörün projelerle ilgili duyuruları kim hazırlar?",
+     "kural": 2
+    },
+    {
+     "soru": "BAP Komisyonu toplantılarında rapor kim yazıyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Proje alışverişleri için kim görevli atanır?",
+     "kural": 6
+    },
+    {
+     "soru": "Koordinatörün toplantı gündemini kim hazırlar?",
+     "kural": 3
+    },
+    {
+     "soru": "Koordinatörün BAP birimiyle ilgili ne işi var?",
+     "kural": 1
+    }
+   ]
+  },
+  "bap-yonerge_madde_9": {
+   "hash": "f482e76e58d5",
+   "etiket": "Madde 9",
+   "baslik": "PROJE TÜRLERİ VE KAYNAK AKTARIMI",
+   "kurallar": [
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "",
+     "sonuc": "BAP Koordinasyon Birimi tarafından desteklenen proje türleri için başvuru koşulları, başvuruların değerlendirilmesi, projelerin yürütülmesi ve sonuçlandırılmasına yönelik ilkeler belirlenir ve duyurulur",
+     "istisna": "",
+     "alinti": "Bu proje türleri için başvuru koşulları, başvuruların değerlendirilmesi, projelerin yürütülmesi ve sonuçlandırılmasına yönelik ilkeler BAP Komisyonu tarafından belirlenerek duyurulur."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "",
+     "sonuc": "Belirtilen projelerin kapsamında ve uygulama ilkelerinde değişiklik yapabilir, gerekli gördüklerini uygulamadan kaldırabilir, yeni proje türleri oluşturabilir",
+     "istisna": "",
+     "alinti": "BAP Komisyonu belirtilen bu projelerin kapsamında ve uygulama ilkelerinde değişiklik yapabilir, gerekli gördüklerini uygulamadan kaldırabilir, yeni proje türleri oluşturabilir."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "İTÜ’nün işbirliği yaptığı üniversiteler ve araştırma enstitüleri ile ortak araştırma projeleri yapılmak isteniyorsa",
+     "sonuc": "Yeni proje tipleri oluşturulabilir",
+     "istisna": "",
+     "alinti": "İTÜ’nün işbirliği yaptığı üniversiteler ve araştırma enstitüleri ile ortak araştırma projeleri yapabilmek amacıyla BAP Komisyonu yeni proje tipleri oluşturabilir."
+    },
+    {
+     "kime": "Son bir yıl içerisinde ilk defa atanmış bulunan öğretim üyeleri",
+     "kosul": "",
+     "sonuc": "Araştırma Başlangıç Destek Projesi (ABP) yürütülür",
+     "istisna": "",
+     "alinti": "a. Araştırma Başlangıç Destek Projesi (ABP): Üniversitemize son bir yıl içerisinde ilk defa atanmış bulunan öğretim üyelerinin yürütecekleri araştırmaların desteklenmesine yönelik projelerdir."
+    },
+    {
+     "kime": "Farklı disiplinlerden en az üç bölüm veya anabilim dalından öğretim üyeleri",
+     "kosul": "Birlikte hazırlayacak ve yürütecek araştırma projesi",
+     "sonuc": "Disiplinler Arası Araştırma Projesi (DAP) yürütülür",
+     "istisna": "",
+     "alinti": "b. Disiplinler Arası Araştırma Projesi (DAP): Üniversitemizde farklı disiplinlerden en az üç bölüm veya anabilim dalından öğretim üyelerinin birlikte hazırlayacağı ve yürüteceği araştırma projeleridir."
+    },
+    {
+     "kime": "Disiplinler Arası Araştırma Projesi",
+     "kosul": "",
+     "sonuc": "Bir proje yürütücüsü belirlenir",
+     "istisna": "",
+     "alinti": "Disiplinler Arası Araştırma Projeleri’nde bir proje yürütücüsü belirlenir."
+    },
+    {
+     "kime": "Disiplinler Arası Araştırma Projesi",
+     "kosul": "",
+     "sonuc": "Üniversitemiz bünyesinde farklı disiplinlerde çalışan araştırmacıların iş birliği yaparak disiplinler arası ortak çalışmaların sayısının ve kalitesinin artırılması amaçlanır",
+     "istisna": "",
+     "alinti": "Bu proje türünde üniversitemiz bünyesinde farklı disiplinlerde çalışan araştırmacıların iş birliği yaparak disiplinler arası ortak çalışmaların sayısının ve kalitesinin artırılması amaçlanmaktadır."
+    },
+    {
+     "kime": "Katma değeri yüksek ürün/sanat eseri/tasarım elde etme potansiyeli yüksek olan projeler",
+     "kosul": "Disiplinler Arası Araştırma Projesi",
+     "sonuc": "Öncelikle desteklenir",
+     "istisna": "",
+     "alinti": "Disiplinler Arası Araştırma Projesi’nde katma değeri yüksek ürün/sanat eseri/tasarım elde etme potansiyeli yüksek olan projeler öncelikli olarak desteklenecektir."
+    },
+    {
+     "kime": "Doktora unvanına sahip araştırmacılar",
+     "kosul": "Üniversitemiz mensubu öğretim üyelerinin gerçekleştirecekleri bilimsel araştırmalarda görev yapmak isteniyorsa",
+     "sonuc": "Doktora Sonrası Araştırmacı Projesi (DOSAP) desteklenir",
+     "istisna": "",
+     "alinti": "Doktora Sonrası Araştırmacı Projesi (DOSAP): Üniversitemiz mensubu öğretim üyelerinin gerçekleştirecekleri bilimsel araştırmalarda görev yapmak üzere, doktora unvanına sahip araştırmacıların desteklenmesi için sunulan projelerdir."
+    },
+    {
+     "kime": "Yüksek nitelikli araştırmacılar",
+     "kosul": "Yaptığı çalışmalarla bilime gelecekte uluslararası düzeyde önemli katkılarda bulunabileceğini kanıtlamışsa",
+     "sonuc": "Doktora Sonrası Araştırmacı Projesi (DOSAP) kapsamında desteklenir",
+     "istisna": "",
+     "alinti": "Bu proje türünde, yaptığı çalışmalarla bilime gelecekte uluslararası düzeyde önemli katkılarda bulunabileceğini kanıtlamış yüksek nitelikli araştırmacıların desteklenmesi amaçlanmaktadır."
+    },
+    {
+     "kime": "TÜBİTAK tarafından desteklenen projelere 500.000 TL ve üstü bütçe ile başvuru yapmış fakat orta ve üzeri puan almasına rağmen kabul edilmeyen projelerin başvuru sahipleri",
+     "kosul": "",
+     "sonuc": "Eşik Üstü Destek Projesi (EÜDEP) önerilebilir",
+     "istisna": "",
+     "alinti": "ç. Eşik Üstü Destek Projesi (EÜDEP): TÜBİTAK tarafından desteklenen projelere, 500.000 TL ve üstü bütçe ile başvuru yapmış fakat orta ve üzeri puan almasına rağmen kabul edilmeyen projelerin başvuru sahiplerinin önerebileceği proje türüdür."
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi öğretim üyeleri ile doktora ya da sanatta yeterlik eğitimini tamamlamış araştırmacılar",
+     "kosul": "Eşik Üstü Destek Projesi (EÜDEP) başvurusu",
+     "sonuc": "Başvuru yapılabilir",
+     "istisna": "",
+     "alinti": "Bu tür projelere İstanbul Teknik Üniversitesi öğretim üyeleri ile doktora ya da sanatta yeterlik eğitimini tamamlamış araştırmacıları başvurabilir."
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi öğretim üyeleri ile doktora ya da sanatta yeterlik eğitimini tamamlamış araştırmacılar",
+     "kosul": "Bilimsel araştırma ve geliştirme faaliyetleri içeren proje",
+     "sonuc": "Genel Araştırma Projesi (GAP) yürütülür",
+     "istisna": "",
+     "alinti": "d. Genel Araştırma Projeleri (GAP): İstanbul Teknik Üniversitesi öğretim üyeleri ile doktora ya da sanatta yeterlik eğitimini tamamlamış araştırmacıların bilimsel araştırma ve geliştirme faaliyetlerini içeren projelerdir."
+    },
+    {
+     "kime": "Genel Araştırma Projeleri",
+     "kosul": "",
+     "sonuc": "Mühendislik-Mimarlık, Temel Bilimler, Sosyal ve Beşeri Bilimler olmak üzere üç ayrı grupta değerlendirilir",
+     "istisna": "",
+     "alinti": "Genel Araştırma Projeleri; • Mühendislik-Mimarlık • Temel Bilimler • Sosyal ve Beşeri Bilimler olmak üzere üç ayrı grupta değerlendirilir."
+    },
+    {
+     "kime": "Üniversitemiz mensupu araştırmacılar",
+     "kosul": "Kamu ve/veya sanayi/özel sektör kurum/kuruluşlarının katılımı ile birlikte araştırma projesi hazırlanacaksa",
+     "sonuc": "Üniversite-Kamu-Sanayi-Özel Sektör İş birliği Projesi (ÜKSÖS) yürütülür",
+     "istisna": "",
+     "alinti": "Üniversite-Kamu-Sanayi-Özel Sektör İş birliği Projesi (ÜKSÖS): Üniversitemiz mensubu araştırmacıların kamu ve/veya sanayi/özel sektör kurum/kuruluşlarının katılımı ile birlikte hazırlayacakları araştırma projeleridir."
+    },
+    {
+     "kime": "Üniversite-Kamu-Sanayi-Özel Sektör İş birliği Projesi (ÜKSÖS)",
+     "kosul": "",
+     "sonuc": "En az bir kamu ve/veya bir sanayi/özel sektör kurum/kuruluşu projede yer alır",
+     "istisna": "",
+     "alinti": "Bu tür projelerde, en az bir kamu ve/veya bir sanayi/özel sektör kurum/kuruluşunun projede yer alması gerekmektedir."
+    },
+    {
+     "kime": "İş birliği yapılan kamu ve/veya sanayi/özel sektör kurum/kuruluşları",
+     "kosul": "Üniversite-Kamu-Sanayi-Özel Sektör İş birliği Projesi (ÜKSÖS)",
+     "sonuc": "Proje bütçesine katkıda bulunur ve/veya insan kaynağı desteği sağlar ve/veya üniversitemizde bulunmayan araştırma altyapılarını proje kapsamında kullanılarak ayni veya nakdi katkı sağlar",
+     "istisna": "",
+     "alinti": "İş birliği yapılan kamu ve/veya sanayi/özel sektör kurum/kuruluşlarının proje bütçesine katkıda bulunması ve/veya insan kaynağı desteği sağlaması ve/veya üniversitemizde bulunmayan araştırma altyapılarını proje kapsamında kullandırması gibi ayni veya nakdi katkı sağlaması gerekmektedir."
+    },
+    {
+     "kime": "Katma değeri yüksek ürün ve/veya sınai hak elde etme potansiyeli yüksek olan projeler",
+     "kosul": "Üniversite-Kamu-Sanayi-Özel Sektör İş birliği Projesi (ÜKSÖS)",
+     "sonuc": "Desteklenir",
+     "istisna": "",
+     "alinti": "Bu tür projelerde katma değeri yüksek ürün ve/veya sınai hak elde etme potansiyeli yüksek olan projeler desteklenecektir."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "BAP Koordinasyon Birimi tarafından desteklenen proje türleri için",
+     "sonuc": "başvuru koşulları, başvuruların değerlendirilmesi, projelerin yürütülmesi ve sonuçlandırılmasına yönelik ilkeler belirlenerek duyurulur",
+     "istisna": "",
+     "alinti": "Bu proje türleri için başvuru koşulları, başvuruların değerlendirilmesi, projelerin yürütülmesi ve sonuçlandırılmasına yönelik ilkeler BAP Komisyonu tarafından belirlenerek duyurulur."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "belirtilen projelerin kapsamında ve uygulama ilkelerinde",
+     "sonuc": "değişiklik yapabilir, gerekli gördüklerini uygulamadan kaldırabilir, yeni proje türleri oluşturabilir",
+     "istisna": "",
+     "alinti": "BAP Komisyonu belirtilen bu projelerin kapsamında ve uygulama ilkelerinde değişiklik yapabilir, gerekli gördüklerini uygulamadan kaldırabilir, yeni proje türleri oluşturabilir."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "İTÜ’nün işbirliği yaptığı üniversiteler ve araştırma enstitüleri ile ortak araştırma projeleri yapabilmek amacıyla",
+     "sonuc": "yeni proje tipleri oluşturabilir",
+     "istisna": "",
+     "alinti": "İTÜ’nün işbirliği yaptığı üniversiteler ve araştırma enstitüleri ile ortak araştırma projeleri yapabilmek amacıyla BAP Komisyonu yeni proje tipleri oluşturabilir."
+    },
+    {
+     "kime": "proje başvuruları",
+     "kosul": "3-6 Teknoloji Hazırlık Seviyesi’ne (THS) sahip sınai hak tescili veya olumlu araştırma raporu gelmiş",
+     "sonuc": "ÜKSÖS-A proje türü olarak değerlendirilir",
+     "istisna": "",
+     "alinti": "ÜKSÖS-A: 3-6 Teknoloji Hazırlık Seviyesi’ne (THS) sahip sınai hak tescili veya olumlu araştırma raporu gelmiş proje başvuruları."
+    },
+    {
+     "kime": "proje başvuruları",
+     "kosul": "7-9 THS’ye sahip sınai hak tescili ve yüksek teknoloji alanlarını içeren",
+     "sonuc": "ÜKSÖS-B proje türü olarak değerlendirilir",
+     "istisna": "",
+     "alinti": "ÜKSÖS-B: 7-9 THS’ye sahip sınai hak tescili ve yüksek teknoloji alanlarını içeren proje başvuruları"
+    },
+    {
+     "kime": "üniversitemizin lisans düzeyinde eğitim verilen birimlerinin örgün öğretim programlarına kayıtlı olan öğrenciler",
+     "kosul": "araştırma faaliyetlerine özendirilmesi ve araştırma yapmaya teşvik edilmesi amacıyla proje takımları oluşturulur",
+     "sonuc": "Lisans Öğrencisi Katılımlı Araştırma Projesi (LÖKAP) olarak tanımlanır",
+     "istisna": "",
+     "alinti": "f. Lisans Öğrencisi Katılımlı Araştırma Projesi (LÖKAP): Üniversitemizin lisans düzeyinde eğitim verilen birimlerinin örgün öğretim programlarına kayıtlı olan öğrencilerinin araştırma faaliyetlerine özendirilmesi ve araştırma yapmaya teşvik edilmesi amacıyla, proje takımlarına yönelik oluşturulmuş araştırma projeleridir."
+    },
+    {
+     "kime": "proje takım danışmanı",
+     "kosul": "LÖKAP başvurusu yapılacak",
+     "sonuc": "başvuru proje takım danışmanı tarafından yapılır",
+     "istisna": "",
+     "alinti": "Bu proje türüne başvuru, proje takım danışmanı tarafından yapılır."
+    },
+    {
+     "kime": "LÖKAP başvuruda bulunacak takım",
+     "kosul": "proje süresi içerisinde üniversiteyi uluslararası bir organizasyonda temsil etmesi",
+     "sonuc": "başvuru yapılabilir",
+     "istisna": "",
+     "alinti": "Bu proje türüne başvuru yapılabilmesi için başvuruda bulunacak takımın proje süresi içerisinde üniversitemizi uluslararası bir organizasyonda temsil etmesi zorunludur."
+    },
+    {
+     "kime": "LÖKAP proje ekibi",
+     "kosul": "araştırmacı olarak yer almak",
+     "sonuc": "en az üç lisans öğrencisi olmak zorundadır",
+     "istisna": "",
+     "alinti": "Bu proje türünde en az üç lisans öğrencisi araştırmacı olarak yer almak zorundadır."
+    },
+    {
+     "kime": "lisansüstü tezlerini kapsayan ve tez danışmanı olan öğretim üyesinin öğrencileri",
+     "kosul": "araştırma projeleri yürütülür",
+     "sonuc": "Lisansüstü Tez Projesi (LTP) olarak tanımlanır",
+     "istisna": "",
+     "alinti": "g. Lisansüstü Tez Projesi (LTP): Lisansüstü tezlerini kapsayan ve tez danışmanı olan öğretim üyesinin öğrencileri ile yürüttüğü araştırma projeleridir."
+    },
+    {
+     "kime": "doktora tez projeleri ve yüksek lisans tez projeleri",
+     "kosul": "LTP kapsamında destek verilmektedir",
+     "sonuc": "iki ayrı destek verilmektedir",
+     "istisna": "",
+     "alinti": "Bu kapsamda doktora tez projeleri ve yüksek lisans tez projeleri için iki ayrı destek verilmektedir."
+    },
+    {
+     "kime": "proje yürütücüsü olan öğretim üyesi",
+     "kosul": "kurumdan ayrılması durumunda ve/veya eş danışmanın İTÜ mensubu olmaması durumunda",
+     "sonuc": "kurumdan ayrılmadan önce yerine bir proje yürütücüsü önermesi ve önerinin BAP Komisyonu tarafından kabul edilmesi gerekmektedir",
+     "istisna": "",
+     "alinti": "Lisansüstü Tez Projesi’nde; proje yürütücüsünün kurumdan ayrılması durumunda ve/veya eş danışmanın İTÜ mensubu olmaması durumunda, kurumdan ayrılmadan önce yerine bir proje yürütücüsü önermesi ve önerinin BAP Komisyonu tarafından kabul edilmesi gerekmektedir."
+    },
+    {
+     "kime": "lisansüstü proje kotaları",
+     "kosul": "proje yürütücüsü olan öğretim üyeleri bu projeler hariç",
+     "sonuc": "hesaplanır",
+     "istisna": "",
+     "alinti": "Bu yolla proje yürütücüsü olan öğretim üyelerinin; lisansüstü proje kotaları, bu projeler hariç hesaplanır."
+    },
+    {
+     "kime": "araştırmacılar",
+     "kosul": "Bilim, Teknoloji ve Yenilik Kurulu ile İstanbul Teknik Üniversitesi Yönetim Kurulu önerileri dikkate alınarak BAP Komisyonu tarafından her yıl önerilen ve Rektör tarafından onaylanan beş öncelikli alanda desteklenen araştırma projeleri",
+     "sonuc": "Öncelikli Alan Araştırma Projesi (ÖNAP) olarak tanımlanır",
+     "istisna": "",
+     "alinti": "ğ. Öncelikli Alan Araştırma Projesi (ÖNAP): Bilim, Teknoloji ve Yenilik Kurulu ile İstanbul Teknik Üniversitesi Yönetim Kurulu önerileri dikkate alınarak BAP Komisyonu tarafından her yıl önerilen ve Rektör tarafından onaylanan beş öncelikli alanda desteklenen araştırma projeleridir."
+    },
+    {
+     "kime": "ÖNAP başvuru yapacak araştırmacı",
+     "kosul": "daha önce en az bir büyük ölçekli projeyi (TÜBİTAK 1001, 1003, AB destekli araştırma projesi veya dengi) yürütmüş ve başarıyla kapatmış olması",
+     "sonuc": "bu destek programı için başvuru yapılabilir",
+     "istisna": "",
+     "alinti": "Bu destek programı için başvuru yapacak araştırmacının daha önce en az bir büyük ölçekli projeyi (TÜBİTAK 1001, 1003, AB destekli araştırma projesi veya dengi) yürütmüş ve başarıyla kapatmış olması zorunludur."
+    },
+    {
+     "kime": "ÖNAP projeleri",
+     "kosul": "ilişki öncelikli alanda bilimsel yenilikler getirilmesi ve proje konusunu kapsayan alana uluslararası seviyede bilimsel katkı sağlaması",
+     "sonuc": "amaçlanmaktadır",
+     "istisna": "",
+     "alinti": "Öncelikli Alan Araştırma Projesi’nde, ilgili öncelikli alanda bilimsel yenilikler getirilmesi ve proje konusunu kapsayan alana uluslararası seviyede bilimsel katkı sağlaması amaçlanmaktadır."
+    },
+    {
+     "kime": "Üniversitemizin yetkin olduğu alanlarda desteklenen araştırma projeleri",
+     "kosul": "Yükseköğretim Kurulu (YÖK) Başkanlığı tarafından yürütülmekte olan Araştırma Odaklı Misyon Farklılaşması ve İhtisaslaşma Programı kapsamında yapılan alan eşleştirmesi neticesinde belirlenir",
+     "sonuc": "Yetkin Alan Araştırma Projesi (YAP) olarak tanımlanır",
+     "istisna": "",
+     "alinti": "h. Yetkin Alan Araştırma Projesi (YAP): Yükseköğretim Kurulu (YÖK) Başkanlığı tarafından yürütülmekte olan Araştırma Odaklı Misyon Farklılaşması ve İhtisaslaşma Programı kapsamında yapılan alan eşleştirmesi neticesinde belirlenen, Üniversitemizin yetkin olduğu alanlarda desteklenen araştırma projeleridir."
+    },
+    {
+     "kime": "üniversitemizde görev yapan öğretim üyelerimiz",
+     "kosul": "akademik performansları dikkate alınarak hesaplanacak bir performans puanı üzerinden",
+     "sonuc": "performans desteği projesi (PEDAP) verilecektir",
+     "istisna": "",
+     "alinti": "ı. Performansa Dayalı Araştırma Projesi (PEDAP): Öğretim üyelerimizin akademik performansları dikkate alınarak hesaplanacak bir performans puanı üzerinden öğretim üyelerimize verilecek performans desteği projesidir."
+    },
+    {
+     "kime": "üniversitemizde görev yapan öğretim üyelerimizin bireysel performansları",
+     "kosul": "PEDAP projesiyle",
+     "sonuc": "yükselmesi ve üniversite içi rekabetçiliğin en üst düzeyde sürdürülmesi amaçlanmaktadır",
+     "istisna": "",
+     "alinti": "Bu proje türüyle, üniversitemizde görev yapan öğretim üyelerimizin bireysel performanslarının yükselmesi ve üniversite içi rekabetçiliğin en üst düzeyde sürdürülmesi amaçlanmaktadır."
+    },
+    {
+     "kime": "Üniversitemiz mensubu öğretim üyeleri",
+     "kosul": "Uluslararası Araştırma İş Birliği Projesi (UAİP) yürütmek istiyor",
+     "sonuc": "BAP Komisyonu tarafından belirlenecek uluslararası derecelendirme kuruluşları tarafından ilan edilen dünyanın önde gelen üniversitelerine mensup araştırmacılarla iş birliği içerisinde araştırma projesi yürütürler",
+     "istisna": "",
+     "alinti": "Uluslararası Araştırma İş Birliği Projesi (UAİP): Üniversitemiz mensubu öğretim üyelerinin, BAP Komisyonu tarafından belirlenecek uluslararası derecelendirme kuruluşları tarafından ilan edilen dünyanın önde gelen üniversitelerine mensup araştırmacılarla iş birliği içerisinde yürütecekleri araştırma projeleridir."
+    },
+    {
+     "kime": "Araştırma iş birliği projesi",
+     "kosul": "Belirlenen uluslararası derecelendirme listesine göre genel dünya sıralamasında ilk 200’de veya projenin konusunu kapsayan araştırma alanında ilk 100’de yer alan üniversitelerle yapılacak (proje başvuru tarihinde en güncel liste dikkate alınır)",
+     "sonuc": "Desteklenir",
+     "istisna": "",
+     "alinti": "Bu proje türünde, belirlenecek uluslararası derecelendirme listesine göre genel dünya sıralamasında ilk 200’de (proje başvuru tarihinde en güncel liste dikkate alınır) veya projenin konusunu kapsayan araştırma alanında ilk 100’de (proje başvuru tarihinde en güncel liste dikkate alınır) yer alan üniversiteler ile yapılacak araştırma iş birliği projeleri desteklenir."
+    },
+    {
+     "kime": "İş birliği yapılan üniversite",
+     "kosul": "Desteklenecek proje bütçesinin en az %25’i kadar ilave bütçe ile projeye destek sağlamak",
+     "sonuc": "Gerekli",
+     "istisna": "",
+     "alinti": "İş birliği yapılan üniversitenin, desteklenecek proje bütçesinin en az %25’i kadar ilave bütçe ile projeye destek olması gerekir."
+    },
+    {
+     "kime": "Üstün nitelikli akademisyenler",
+     "kosul": "Üniversitemizde üstün nitelikli akademisyenlerin desteklenmesi, bilimsel olarak ulusal öncülüğünü muhafaza etmesi ve uluslararası alanda tanınırlığını artıracak araştırmacıların yetiştirilmesi hedefleniyor",
+     "sonuc": "Üstün Başarılı Bilim İnsanı Destek Projesi (ÜBİD) ile desteklenirler",
+     "istisna": "",
+     "alinti": "Üstün Başarılı Bilim İnsanı Destek Projesi (ÜBİD): Üniversitemizde üstün nitelikli akademisyenlerin desteklenmesini, bilimsel olarak ulusal öncülüğünü muhafaza etmesini ve uluslararası alanda tanınırlığını artıracak araştırmacıların yetiştirilmesini hedefleyen projelerdir."
+    },
+    {
+     "kime": "Akademisyenler",
+     "kosul": "TÜBA ve TÜBİTAK tarafından verilen Bilim, Teşvik ve Genç Bilim İnsanı ödüllerinden birini almış",
+     "sonuc": "Üstün Başarılı Bilim İnsanı Destek Projesi (ÜBİD) projelerine başvurabilirler",
+     "istisna": "",
+     "alinti": "Bu projelere; TÜBA ve TÜBİTAK tarafından verilen Bilim, Teşvik ve Genç Bilim İnsanı ödüllerinden birini almış akademisyenler başvurabilir."
+    },
+    {
+     "kime": "Üstün Başarılı Bilim İnsanı Destek Projesi (ÜBİD) kapsamındaki projeler",
+     "kosul": "",
+     "sonuc": "Teçhizat, sarf malzemesi, hizmet, doktora öğrencisine burs ve seyahat gibi harcama kalemlerine destek sağlanacaktır",
+     "istisna": "",
+     "alinti": "Bu proje kapsamında; teçhizat, sarf malzemesi, hizmet, doktora öğrencisine burs ve seyahat gibi harcama kalemlerine destek sağlanacaktır."
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi öğretim üyeleri ile doktora ya da sanatta yeterlik eğitimini tamamlamış araştırmacılar",
+     "kosul": "Acil, kısa süreli, küçük bütçeli araştırma ve geliştirme projeleri yürütmek istiyor",
+     "sonuc": "Hızlı Destek Projesi (HIZDEP) ile yürütürler",
+     "istisna": "",
+     "alinti": "Hızlı Destek Projesi (HIZDEP): İstanbul Teknik Üniversitesi öğretim üyeleri ile doktora ya da sanatta yeterlik eğitimini tamamlamış araştırmacıların yürütecekleri acil, kısa süreli, küçük bütçeli araştırma ve geliştirme projeleridir."
+    },
+    {
+     "kime": "Üniversitemiz öğretim üyelerinin yürütücüsü olduğu kurum dışı araştırma projeleri",
+     "kosul": "Nakdi eş finansman desteğinin zorunlu tutulduğu ve kaynak aktarımı sağlanmak istenen",
+     "sonuc": "Eş Finansmanlı Bilimsel Araştırma Projesi (EFAP) ile desteklenir",
+     "istisna": "",
+     "alinti": "Eş Finansmanlı Bilimsel Araştırma Projesi (EFAP): Üniversitemiz öğretim üyelerinin yürütücü olarak görev aldığı ve nakdi eş finansman desteğinin zorunlu tutulduğu kurum dışı araştırma projeleri için kaynak aktarımı sağlanabilmesine yönelik destek projesidir."
+    },
+    {
+     "kime": "Desteklenecek projeler",
+     "kosul": "Eş Finansmanlı Bilimsel Araştırma Projesi (EFAP) kapsamında",
+     "sonuc": "Bilimsel araştırma projesi niteliğinde olması zorunludur",
+     "istisna": "",
+     "alinti": "Bu kapsamda desteklenecek projelerin bilimsel araştırma projesi niteliğinde olması zorunludur."
+    },
+    {
+     "kime": "Araştırma altyapısı oluşturulması, girişimcilik, araştırmacıların ve öğrencilerin araştırma kültürünün desteklenmesine yönelik projeler, yerel kalkınma, topluma hizmet, mesleki eğitim, sosyal sorumluk ve benzeri amaçlara yönelik projeler, Avrupa Birliği katılım öncesi mali yardım vb. projeler",
+     "kosul": "Eş Finansmanlı Bilimsel Araştırma Projesi (EFAP) kapsamında aktarım isteniyor",
+     "sonuc": "Aktarım yapılamaz",
+     "istisna": "",
+     "alinti": "Araştırma altyapısı oluşturulması, girişimcilik, araştırmacıların ve öğrencilerin araştırma kültürünün desteklenmesine yönelik projeler, yerel kalkınma, topluma hizmet, mesleki eğitim, sosyal sorumluluk ve benzeri amaçlara yönelik projeler, Avrupa Birliği katılım öncesi mali yardım vb."
+    },
+    {
+     "kime": "Eş Finansmanlı Bilimsel Araştırma Projesi (EFAP)",
+     "kosul": "Desteklenmek istiyor",
+     "sonuc": "BAP Komisyonu’nun olumlu görüşüne ve bu görüşün Rektör tarafından onaylanmasına bağlıdır",
+     "istisna": "",
+     "alinti": "Mevzuat gereğince EFAP’ın desteklenmesi BAP Komisyonu’nun olumlu görüşüne ve bu görüşün Rektör tarafından onaylanmasına bağlıdır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "ABP projesine kimler başvurabilir?",
+     "kural": 4
+    },
+    {
+     "soru": "DAP projesi için kaç bölümden akademisyen lazım?",
+     "kural": 5
+    },
+    {
+     "soru": "DAP projede kim proje yürütücüsü olur?",
+     "kural": 6
+    },
+    {
+     "soru": "EÜDEP projesine başvurmak için minimum bütçe ne kadar olmalı?",
+     "kural": 11
+    },
+    {
+     "soru": "GAP projeleri hangi alanlara göre değerlendirilir?",
+     "kural": 14
+    },
+    {
+     "soru": "ÜKSÖS projesi için dış kurumdan kimler katılmalı?",
+     "kural": 16
+    },
+    {
+     "soru": "ÜKSÖS projede dış kurum ne tür destek verebilir?",
+     "kural": 17
+    },
+    {
+     "soru": "ÜKSÖS-A projesine başvurabilir miyim?",
+     "kural": 22
+    },
+    {
+     "soru": "ÜKSÖS-B için hangi THS seviyesi lazım?",
+     "kural": 23
+    },
+    {
+     "soru": "LÖKAP başvurusunu kim yapıyor?",
+     "kural": 25
+    },
+    {
+     "soru": "LÖKAP ekibinde kaç öğrenci olmalı?",
+     "kural": 27
+    },
+    {
+     "soru": "LÖKAP başvurusu için uluslararası organizasyonda temsil etmek zorunlu mu?",
+     "kural": 26
+    },
+    {
+     "soru": "LTP'de ne kadar destek var?",
+     "kural": 29
+    },
+    {
+     "soru": "Proje sahibi üniversiteden ayrılırsa ne olur?",
+     "kural": 30
+    },
+    {
+     "soru": "ÖNAP başvurusu için önceki proje deneyimi gerekli mi?",
+     "kural": 33
+    },
+    {
+     "soru": "PEDAP neye göre veriliyor?",
+     "kural": 36
+    },
+    {
+     "soru": "Dünyadaki iyi üniversitelerle ortak proje yapabilir miyim?",
+     "kural": 39
+    },
+    {
+     "soru": "Ortak üniversite bütçeden para vermesi gerekir mi?",
+     "kural": 40
+    },
+    {
+     "soru": "Ödül kazanan hocalar bu projeye başvurabilir mi?",
+     "kural": 42
+    },
+    {
+     "soru": "Hangi masraflar desteklenir?",
+     "kural": 43
+    },
+    {
+     "soru": "Acil ve küçük bütçeli proje yapabilir miyim?",
+     "kural": 44
+    },
+    {
+     "soru": "Dışarıdan gelen projeye para aktarılabilir mi?",
+     "kural": 45
+    },
+    {
+     "soru": "Her türlü projeye para aktarılabilir mi?",
+     "kural": 47
+    },
+    {
+     "soru": "Proje onaylanır mı kim onaylar?",
+     "kural": 48
+    }
+   ]
+  },
+  "bap-yonerge_madde_10": {
+   "hash": "0add275093d6",
+   "etiket": "Madde 10",
+   "baslik": "BAŞVURU VE DEĞERLENDİRME Proje Başvurusu",
+   "kurallar": [
+    {
+     "kime": "proje başvurusu yapanlar",
+     "kosul": "proje başvurusu yapmak istediğinde",
+     "sonuc": "İstanbul Teknik Üniversitesi BAP Koordinasyon Birimi Proje Süreçleri Yönetim Sistemi kullanılarak başvuru gerçekleştirilir",
+     "istisna": "",
+     "alinti": "Proje başvuruları İstanbul Teknik Üniversitesi BAP Koordinasyon Birimi Proje Süreçleri Yönetim Sistemi kullanılarak gerçekleştirilir."
+    },
+    {
+     "kime": "BAP Koordinatörü",
+     "kosul": "BAP Komisyonu kararları doğrultusunda",
+     "sonuc": "başvuru koşulları ile başvuruda uyulacak usul ve esasları içeren duyuruları hazırlar ve ilan eder",
+     "istisna": "",
+     "alinti": "Başvuru koşulları ile başvuruda uyulacak usul ve esaslar BAP Koordinatörü’nün BAP Komisyonu kararları doğrultusunda hazırlayacağı duyurular ile ilan edilir."
+    },
+    {
+     "kime": "süresi bitmesine rağmen sonuçlandırılmamış projesi bulunan proje yürütücüleri",
+     "kosul": "ilişki projelerini başarıyla sonuçlandırmadan",
+     "sonuc": "herhangi bir türde yeni bir proje başvurusu gerçekleştiremez ve yeni projelerde araştırmacı olarak görev almazlar",
+     "istisna": "",
+     "alinti": "Süresi bitmesine rağmen sonuçlandırılmamış projesi bulunan proje yürütücüleri, ilgili projelerini başarıyla sonuçlandırmadan, herhangi bir türde yeni bir proje başvurusu gerçekleştiremez ve yeni projelerde araştırmacı olarak görev alamazlar."
+    },
+    {
+     "kime": "araştırmacılar",
+     "kosul": "eş zamanlı olarak yürütücü veya araştırmacı olarak görev almak istediklerinde",
+     "sonuc": "proje sayıları uygulama usul ve esaslarında belirlenir",
+     "istisna": "",
+     "alinti": "Araştırmacıların eş zamanlı olarak yürütücü veya araştırmacı olarak görev alabileceği proje sayıları uygulama usul ve esaslarında belirlenir."
+    },
+    {
+     "kime": "normal sürelerini aşmış tez çalışmaları ile tezsiz yüksek lisans çalışmaları",
+     "kosul": "",
+     "sonuc": "destek kapsamı dışındadır",
+     "istisna": "",
+     "alinti": "Normal sürelerini aşmış tez çalışmaları ile tezsiz yüksek lisans çalışmaları destek kapsamı dışındadır."
+    },
+    {
+     "kime": "Lisans Öğrencisi Katılımlı Araştırma Projesi’nde araştırmacı olarak görev alacak öğrenciler",
+     "kosul": "en az 2,00 not ortalamasına sahip olmak",
+     "sonuc": "araştırmacı olarak görev alabilirler",
+     "istisna": "",
+     "alinti": "Lisans Öğrencisi Katılımlı Araştırma Projesi’nde araştırmacı olarak görev alacak öğrencilerin en az 2,00 not ortalamasına sahip olmaları zorunludur."
+    },
+    {
+     "kime": "Lisans Öğrencisi Katılımlı Araştırma Projesi",
+     "kosul": "",
+     "sonuc": "proje süresi en az 6 ay, en fazla 12 ay olmalıdır",
+     "istisna": "",
+     "alinti": "Proje süresi en az 6 ay, en fazla 12 ay olmalıdır."
+    },
+    {
+     "kime": "proje yürütücüsü",
+     "kosul": "etik kurul ve/veya yetkili mercilerden yasal izin alınması zorunlu olan projeler için",
+     "sonuc": "gerekli onay ve izin belgelerinin alınması sorumluluğundadır",
+     "istisna": "",
+     "alinti": "Etik kurul ve/veya yetkili mercilerden yasal izin alınması zorunlu olan projeler için gerekli onay ve izin belgelerinin alınması proje yürütücüsünün sorumluluğundadır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Projeye başvuru yaparken hangi sistemi kullanmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Başvuru kuralları nereden öğrenebilirim?",
+     "kural": 2
+    },
+    {
+     "soru": "Bitmemiş projem varsa yeni projeye başvurabilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Aynı anda kaç tane projeye katılabilirim?",
+     "kural": 4
+    },
+    {
+     "soru": "Süresi geçmiş tez çalışmaları destek alabilir mi?",
+     "kural": 5
+    },
+    {
+     "soru": "Lisans öğrencisi olarak projeye katılabilir miyim?",
+     "kural": 6
+    },
+    {
+     "soru": "Öğrenci projesi ne kadar sürebilir?",
+     "kural": 7
+    },
+    {
+     "soru": "Etik onay almak kimden sorumludur?",
+     "kural": 8
+    }
+   ]
+  },
+  "bap-yonerge_madde_11": {
+   "hash": "89f186694c24",
+   "etiket": "Madde 11",
+   "baslik": "Projelerin Değerlendirilmesi",
+   "kurallar": [
+    {
+     "kime": "BAP Koordinasyon Birimi",
+     "kosul": "BAP Koordinasyon Birimi’ne sunulan proje önerileri",
+     "sonuc": "gerekli koşulları sağlayıp sağlamadığının incelenmesi amacıyla ön değerlendirmeye alınır",
+     "istisna": "",
+     "alinti": "BAP Koordinasyon Birimi’ne sunulan proje önerileri, gerekli koşulları sağlayıp sağlamadığının incelenmesi amacıyla ön değerlendirmeye alınır."
+    },
+    {
+     "kime": "Koordinatör",
+     "kosul": "Ön değerlendirme aşamasında şartları sağlayan proje önerileri",
+     "sonuc": "Koordinatör tarafından BAP Komisyonu değerlendirmesine sunulur",
+     "istisna": "",
+     "alinti": "Ön değerlendirme aşamasında şartları sağlayan proje önerileri, Koordinatör tarafından BAP Komisyonu değerlendirmesine sunulur."
+    },
+    {
+     "kime": "ilişki başvuru sahibi",
+     "kosul": "Gerekli koşulları sağlamayan proje önerileri",
+     "sonuc": "gerekçesi belirtilmek suretiyle ilgili başvuru sahibine iade edilir",
+     "istisna": "",
+     "alinti": "Gerekli koşulları sağlamayan proje önerileri ise gerekçesi belirtilmek suretiyle ilgili başvuru sahibine iade edilir."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "Değerlendirmeye alınan proje önerileri",
+     "sonuc": "proje türü dikkate alınarak BAP Komisyonu tarafından doğrudan karara bağlanabilir veya gerekli görülen projeler için sayı ve nitelikleri BAP Komisyonu tarafından belirlenen uzmanlara gönderilir",
+     "istisna": "",
+     "alinti": "Değerlendirmeye alınan proje önerileri, proje türü dikkate alınarak BAP Komisyonu tarafından doğrudan karara bağlanabilir veya gerekli görülen projeler için sayı ve nitelikleri BAP Komisyonu tarafından belirlenen uzmanlara gönderilir."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "BAP Komisyonu gerekli gördüğü hallerde",
+     "sonuc": "proje ekibinden sözlü sunumda bulunmalarını isteyebilir ve/veya panel düzenleyebilir",
+     "istisna": "",
+     "alinti": "BAP Komisyonu, gerekli gördüğü hallerde proje ekibinden sözlü sunumda bulunmalarını isteyebilir ve/veya panel düzenleyebilir."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "varsa uzman ve panel raporları dikkate alınarak",
+     "sonuc": "projenin desteklenip desteklenmeyeceğine karar verir",
+     "istisna": "",
+     "alinti": "BAP Komisyonu, varsa uzman ve panel raporlarını, dikkate alarak projenin desteklenip desteklenmeyeceğine karar verir."
+    },
+    {
+     "kime": "BAP Komisyonu üyeleri",
+     "kosul": "kendilerinin görev aldığı projeler görüşülürken",
+     "sonuc": "komisyon toplantısında yer alamazlar",
+     "istisna": "",
+     "alinti": "BAP Komisyonu üyeleri, kendilerinin görev aldığı projeler görüşülürken komisyon toplantısında yer alamazlar."
+    },
+    {
+     "kime": "çıkar ilişkisi veya çıkar çatışması olan komisyon üyesi",
+     "kosul": "ilişkin proje görüşülürken",
+     "sonuc": "komisyon toplantısında yer alamaz",
+     "istisna": "",
+     "alinti": "Ayrıca önerilen projede yer alan proje ekibiyle çıkar ilişkisi veya çıkar çatışması olan komisyon üyesi, ilgili proje görüşülürken komisyon toplantısında yer alamaz."
+    },
+    {
+     "kime": "proje yürütücüsü ve Komisyon",
+     "kosul": "BAP Komisyonu tarafından desteklenmesine karar verilen projeler için",
+     "sonuc": "proje ile ilgili ayrıntıların belirlendiği bir protokol hazırlanır",
+     "istisna": "",
+     "alinti": "BAP Komisyonu tarafından desteklenmesine karar verilen projeler için, proje yürütücüsü ve Komisyon tarafından proje ile ilgili ayrıntıların belirlendiği bir protokol hazırlanır."
+    },
+    {
+     "kime": "projenin uygulamaya geçirilmesi",
+     "kosul": "hazırlanan protokolün üst yönetici veya yazılı olarak yetki devri yapacağı BAP Komisyonu Başkanı tarafından onaylanması",
+     "sonuc": "bağlıdır",
+     "istisna": "",
+     "alinti": "Projenin uygulamaya geçirilmesi, hazırlanan protokolün üst yönetici veya yazılı olarak yetki devri yapacağı BAP Komisyonu Başkanı tarafından onaylanmasına bağlıdır."
+    },
+    {
+     "kime": "temel bilimler içerikli, sonuçları uygulamaya dönük, kaynakları ve faaliyetleri bakımından çok katılımlı, çok merkezli, kurumlar arası, uluslararası ve disiplinler arası nitelikteki projeler",
+     "kosul": "Bilimsel araştırma projelerinin seçimi ve desteklenmesinde; yükseköğretim kurumları tarafından YÖKSİS’te duyulanan, yapılmış ve yapılmakta olan projeler de dikkate alınarak",
+     "sonuc": "öncelik verilebilir",
+     "istisna": "",
+     "alinti": "Bilimsel araştırma projelerinin seçimi ve desteklenmesinde; yükseköğretim kurumları tarafından YÖKSİS’te duyurulan, yapılmış ve yapılmakta olan projeler de dikkate alınarak, temel bilimler içerikli, sonuçları uygulamaya dönük, kaynakları ve faaliyetleri bakımından çok katılımlı, çok merkezli, kurumlar arası, uluslararası ve disiplinler arası nitelikteki projelere öncelik verilebilir."
+    },
+    {
+     "kime": "proje değerlendirmesinde görevlendirilen uzman",
+     "kosul": "Bilimsel araştırma projelerinin kabulü öncesinde",
+     "sonuc": "proje bazında 10.000 gösterge rakamının görevlendirmenin yapıldığı tarihteki memur aylık katsayısı ile çarpımı sonucu bulunacak tutarı geçmemek üzere, Komisyon tarafından projelerin nitelikleri de dikkate alınarak belirlenen tutarda ücret ödenir",
+     "istisna": "",
+     "alinti": "Bilimsel araştırma projelerinin kabulü öncesinde, proje değerlendirmesinde görevlendirilen uzmana, proje bazında 10.000 gösterge rakamının görevlendirmenin yapıldığı tarihteki memur aylık katsayısı ile çarpımı sonucu bulunacak tutarı geçmemek üzere, Komisyon tarafından projelerin nitelikleri de dikkate alınarak belirlenen tutarda ücret ödenir."
+    },
+    {
+     "kime": "Bu madde kapsamında ödeme yapılacak uzman ücreti sayısı",
+     "kosul": "bir takvim yılında",
+     "sonuc": "altıyı geçemez",
+     "istisna": "",
+     "alinti": "Bu madde kapsamında ödeme yapılacak uzman ücreti sayısı bir takvim yılında altıyı geçemez."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Proje önerim iade edilirse nedenini öğrenebilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Projem direkt onaylanacak mı yoksa uzmana mı gidecek?",
+     "kural": 4
+    },
+    {
+     "soru": "Projemi sunmak zorunda mıyım?",
+     "kural": 5
+    },
+    {
+     "soru": "Projem desteklenip desteklenmeyeceğine kim karar veriyor?",
+     "kural": 6
+    },
+    {
+     "soru": "Projeme çalışan üye komisyonda olabilir mi?",
+     "kural": 7
+    },
+    {
+     "soru": "Projeme çıkar çakışması olan komisyon üyesi toplantıya katılır mı?",
+     "kural": 8
+    },
+    {
+     "soru": "Proje onaylandıktan sonra ne yapmalıyım?",
+     "kural": 9
+    },
+    {
+     "soru": "Projeye başlayabilmek için protokol onaylı mı olmalı?",
+     "kural": 10
+    },
+    {
+     "soru": "Uzmana ödenen ücretin üst sınırı var mı?",
+     "kural": 12
+    },
+    {
+     "soru": "Bir yılda en fazla kaç kez uzmanlık ücreti alınabilir?",
+     "kural": 13
+    }
+   ]
+  },
+  "bap-yonerge_madde_12": {
+   "hash": "5725111ef33a",
+   "etiket": "Madde 12",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "üst yönetici veya yazılı olarak yetki devri yapacağı BAP Komisyonu Başkanı ile proje ekibi",
+     "kosul": "desteklenmesine karar verilen projeler için",
+     "sonuc": "proje protokolü imzalanır",
+     "istisna": "",
+     "alinti": "Desteklenmesine karar verilen projeler için üst yönetici veya yazılı olarak yetki devri yapacağı BAP Komisyonu Başkanı ile proje ekibi tarafından proje protokolü imzalanır."
+    },
+    {
+     "kime": "ÜKSÖS türünde desteklenen projeler",
+     "kosul": "",
+     "sonuc": "protokol yerine proje sözleşmesi imzalanır",
+     "istisna": "",
+     "alinti": "ÜKSÖS türünde desteklenen projelerde protokol yerine proje sözleşmesi imzalanır."
+    },
+    {
+     "kime": "üst yönetici",
+     "kosul": "ÜKSÖS projelerinde",
+     "sonuc": "sözleşme üniversite adına imzalanır",
+     "istisna": "",
+     "alinti": "ÜKSÖS projelerinde sözleşme üniversite adına üst yönetici tarafından imzalanır."
+    },
+    {
+     "kime": "Proje yürütücüleri",
+     "kosul": "",
+     "sonuc": "protokolde/sözleşmede belirtilen tüm hususlara uymakla yükümlüdürler",
+     "istisna": "",
+     "alinti": "Proje yürütücüleri protokolde/sözleşmede belirtilen tüm hususlara uymakla yükümlüdür."
+    },
+    {
+     "kime": "projeler",
+     "kosul": "",
+     "sonuc": "başlama tarihi olarak protokolün/sözleşmenin imzalandığı tarih kabul edilir",
+     "istisna": "",
+     "alinti": "Projelerin başlama tarihi olarak protokolün/sözleşmenin imzalandığı tarih kabul edilir."
+    },
+    {
+     "kime": "Projesi kabul edilen yürütücüler",
+     "kosul": "proje türüne göre belirlenerek duyurulan belgeleri ve dokümanları BAP Koordinasyon Birimi’ne teslim etmek zorunda",
+     "sonuc": "belgeleri ve dokümanları BAP Koordinasyon Birimi’ne teslim etmek zorunludur",
+     "istisna": "",
+     "alinti": "Projesi kabul edilen yürütücülerin, proje türüne göre belirlenerek duyurulan belgeleri ve dokümanları BAP Koordinasyon Birimi’ne teslim etmeleri zorunludur."
+    },
+    {
+     "kime": "Evrakları teslim edilmeyen projeler",
+     "kosul": "",
+     "sonuc": "BAP Koordinasyon Birimi tarafından herhangi bir harcama gerçekleştirilmez",
+     "istisna": "",
+     "alinti": "Evrakları teslim edilmeyen projeler için BAP Koordinasyon Birimi tarafından herhangi bir harcama gerçekleştirilmez."
+    },
+    {
+     "kime": "projeler",
+     "kosul": "onaylanmasından sonra yasal bir mazereti olmaksızın 1 ay içerisinde proje protokolü/sözleşmesi imzalanmayan",
+     "sonuc": "iptal edilir",
+     "istisna": "",
+     "alinti": "Projelerin onaylanmasından sonra yasal bir mazereti olmaksızın 1 ay içerisinde proje protokolü/sözleşmesi imzalamayan ve en geç altı ay içerisinde çalışmaları başlatılmayan projeler iptal edilir."
+    },
+    {
+     "kime": "projeler",
+     "kosul": "onaylanmasından sonra en geç altı ay içerisinde çalışmaları başlatılmayan",
+     "sonuc": "iptal edilir",
+     "istisna": "",
+     "alinti": "Projelerin onaylanmasından sonra yasal bir mazereti olmaksızın 1 ay içerisinde proje protokolü/sözleşmesi imzalamayan ve en geç altı ay içerisinde çalışmaları başlatılmayan projeler iptal edilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Proje onaylandıktan sonra ne zaman imza atmalıyım?",
+     "kural": 8
+    },
+    {
+     "soru": "İşe ne zaman başlayabilirim?",
+     "kural": 5
+    },
+    {
+     "soru": "Ne zaman işe başlamam gerekiyor?",
+     "kural": 9
+    },
+    {
+     "soru": "Kagıtları vermemekle olur mu?",
+     "kural": 7
+    },
+    {
+     "soru": "ÜKSÖS projelerinde ne imzalanır?",
+     "kural": 2
+    },
+    {
+     "soru": "Kimi imzalıyor sözleşmeyi?",
+     "kural": 3
+    },
+    {
+     "soru": "Protokolü kimler imzalıyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "bap-yonerge_madde_13": {
+   "hash": "f2d0e266862c",
+   "etiket": "Madde 13",
+   "baslik": "Ara Raporlar",
+   "kurallar": [
+    {
+     "kime": "proje yürütücüleri",
+     "kosul": "sözleşme tarihinden itibaren altı aylık dönemlerde",
+     "sonuc": "proje kapsamında yapılan çalışmaları ve gelişmeleri içeren ara raporları, duyurulacak formata uygun olarak BAP Koordinasyon Birimine sunmak",
+     "istisna": "",
+     "alinti": "Proje yürütücüleri, proje kapsamında yapılan çalışmaları ve gelişmeleri içeren ara raporları, sözleşme tarihinden itibaren altı aylık dönemlerde, duyurulacak formata uygun olarak BAP Koordinasyon Birimine sunmakla yükümlüdür."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "projenin türüne ve özelliğine göre",
+     "sonuc": "ara rapor sunma sürelerini ve koşullarını değiştirebilir",
+     "istisna": "",
+     "alinti": "BAP Komisyonu projenin türüne ve özelliğine göre ara rapor sunma sürelerini ve koşullarını değiştirebilir."
+    },
+    {
+     "kime": "ara raporlar",
+     "kosul": "",
+     "sonuc": "BAP Komisyonu tarafından değerlendirilir",
+     "istisna": "",
+     "alinti": "Ara raporlar BAP Komisyonu tarafından değerlendirilir."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "gerekli gördüğü hallerde",
+     "sonuc": "konunun uzmanlarının görüşlerine başvurarak değerlendirme sürecini tamamlayabilir",
+     "istisna": "",
+     "alinti": "BAP Komisyonu gerekli gördüğü hallerde konunun uzmanlarının görüşlerine başvurarak değerlendirme sürecini tamamlayabilir."
+    },
+    {
+     "kime": "projelerin maddi desteğinin devamı",
+     "kosul": "",
+     "sonuc": "BAP Komisyonu’nun olumlu görüşüne tabidir",
+     "istisna": "",
+     "alinti": "Projelerin maddi desteğinin devamı BAP Komisyonu’nun olumlu görüşüne tabidir."
+    },
+    {
+     "kime": "Yüksek Lisans Tez Projesi",
+     "kosul": "",
+     "sonuc": "ara rapor hazırlanmasına gerek yoktur",
+     "istisna": "",
+     "alinti": "Yüksek Lisans Tez Projesi’nde ara rapor hazırlanmasına gerek yoktur."
+    },
+    {
+     "kime": "Doktora Tez Projesi",
+     "kosul": "her altı ayda bir",
+     "sonuc": "Lisansüstü Eğitim Enstitüsü’nden alınmış Tez İzleme Komitesi raporu Proje Süreçleri Yönetim Sistemi aracılığı ile BAP Koordinasyon Birimi’ne sunulur",
+     "istisna": "",
+     "alinti": "Doktora Tez Projesi’nde her altı ayda bir ara rapor olarak, Lisansüstü Eğitim Enstitüsü’nden alınmış Tez İzleme Komitesi raporu Proje Süreçleri Yönetim Sistemi aracılığı ile BAP Koordinasyon Birimi’ne sunulur."
+    },
+    {
+     "kime": "Doktora Tez Projesi’nin ara rapor değerlendirmesi",
+     "kosul": "",
+     "sonuc": "Tez İzleme Komitesi raporu dikkate alınarak yapılır",
+     "istisna": "",
+     "alinti": "Doktora Tez Projesi’nin ara rapor değerlendirmesi Tez İzleme Komitesi raporu dikkate alınarak yapılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ara raporu ne zaman vermek lazım?",
+     "kural": 1
+    },
+    {
+     "soru": "Ara raporu kime vermek gerekiyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yüksek lisans tezi için ara rapor gerekli mi?",
+     "kural": 6
+    },
+    {
+     "soru": "Doktora tezi için ara raporu nasıl vermek lazım?",
+     "kural": 7
+    },
+    {
+     "soru": "Ara raporu kimler inceliyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Projeye para desteği devam eder mi?",
+     "kural": 5
+    }
+   ]
+  },
+  "bap-yonerge_madde_14": {
+   "hash": "3b925a966813",
+   "etiket": "Madde 14",
+   "baslik": "Sonuç Raporu",
+   "kurallar": [
+    {
+     "kime": "Proje yürütücüsü",
+     "kosul": "Protokolde/sözleşmede belirtilen bitiş tarihini izleyen en geç 3 ay içerisinde",
+     "sonuc": "Araştırma sonuçlarını içeren ve BAP Komisyonu tarafından belirlenen formata uygun olarak hazırlanmış Proje Sonuç Raporu’nu, Proje Süreçleri Yönetim Sistemi aracılığı ile BAP Koordinasyon Birimi’ne sunar",
+     "istisna": "",
+     "alinti": "Proje yürütücüsü, protokolde/sözleşmede belirtilen bitiş tarihini izleyen en geç 3 ay içerisinde, araştırma sonuçlarını içeren ve BAP Komisyonu tarafından belirlenen formata uygun olarak hazırlanmış Proje Sonuç Raporu’nu, Proje Süreçleri Yönetim Sistemi aracılığı ile BAP Koordinasyon Birimi’ne sunar."
+    },
+    {
+     "kime": "Lisansüstü Tez Projesi yürütücüleri",
+     "kosul": "Birime sunmaları zorunludur",
+     "sonuc": "Tezin başarılı bulunarak tamamlandığına dair Lisansüstü Eğitim Enstitüsü’nden alınmış belge ve ilgili birimlerce onaylanmış tezin elektronik ortamdaki nüshası (sonuç raporu yerine geçmektedir)",
+     "istisna": "",
+     "alinti": "Lisansüstü Tez Projesi yürütücülerinin aşağıdaki iki dokümanı birime sunmaları zorunludur: a. Tezin başarılı bulunarak tamamlandığına dair Lisansüstü Eğitim Enstitüsü’nden alınmış belge. b. İlgili birimlerce onaylanmış tezin elektronik ortamdaki nüshası (sonuç raporu yerine geçmektedir)."
+    },
+    {
+     "kime": "Proje yürütücüsü",
+     "kosul": "Proje kapsamında var ise gerçekleştirilmiş yayınlar",
+     "sonuc": "Proje Süreçleri Yönetim Sistemi üzerinden Birime sunulur",
+     "istisna": "",
+     "alinti": "Ayrıca, var ise proje kapsamında gerçekleştirilmiş yayınlar da Proje Süreçleri Yönetim Sistemi üzerinden Birime sunulur."
+    },
+    {
+     "kime": "Rapor ve tezler",
+     "kosul": "Çalışmanın BAP Koordinasyon Birimi tarafından desteklendiğine dair bir ibareye (Madde 16’da belirtildiği şekilde) yer verilmeyen",
+     "sonuc": "Madde 33’te yer alan yaptırımlar uygulanır",
+     "istisna": "",
+     "alinti": "Çalışmanın BAP Koordinasyon Birimi tarafından desteklendiğine dair bir ibareye (Madde 16’da belirtildiği şekilde) yer verilmeyen rapor ve tezler için Madde 33’te yer alan yaptırımlar uygulanır."
+    },
+    {
+     "kime": "Lisansüstü Tez Projesi kapsamında yapılan yayınlar",
+     "kosul": "BAP Koordinasyon Birimi tarafından desteklendiğine dair bir ibareye yer verilmesi yeterlidir",
+     "sonuc": "BAP Koordinasyon Birimi tarafından desteklendiğine dair bir ibareye yer verilmesi yeterlidir",
+     "istisna": "",
+     "alinti": "Lisansüstü Tez Projesi kapsamında yapılan yayınlarda BAP Koordinasyon Birimi tarafından desteklendiğine dair bir ibareye yer verilmesi yeterlidir."
+    },
+    {
+     "kime": "Sonuç raporları",
+     "kosul": "BAP Komisyonu tarafından değerlendirilerek",
+     "sonuc": "Projenin başarılı sayılıp sayılmayacağına karar verilir",
+     "istisna": "",
+     "alinti": "Sonuç raporları BAP Komisyonu tarafından değerlendirilerek projenin başarılı sayılıp sayılmayacağına karar verilir."
+    },
+    {
+     "kime": "Komisyon",
+     "kosul": "Gerekli gördüğü hallerde konunun uzmanlarının görüşlerine başvurarak",
+     "sonuc": "Değerlendirme sürecini tamamlayabilir",
+     "istisna": "",
+     "alinti": "Komisyon gerekli gördüğü hallerde konunun uzmanlarının görüşlerine başvurarak değerlendirme sürecini tamamlayabilir."
+    },
+    {
+     "kime": "Ulusal veya uluslararası kuruluşlar tarafından desteklenen projeler (EFAP)",
+     "kosul": "Kaynak aktarımının yapılması durumunda",
+     "sonuc": "Ara raporların ve sonuç raporlarının verilme dönemleri ve süreleri proje sözleşmeleri dikkate alınarak BAP Komisyonu tarafından belirlenir",
+     "istisna": "",
+     "alinti": "Ulusal veya uluslararası kuruluşlar tarafından desteklenen projelere (EFAP) kaynak aktarımının yapılması durumunda, ara raporların ve sonuç raporlarının verilme dönemleri ve süreleri proje sözleşmeleri dikkate alınarak BAP Komisyonu tarafından belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Proje bittiği sonra en geç kaç ay içinde sonuç raporunu vermem lazım?",
+     "kural": 1
+    },
+    {
+     "soru": "Lisansüstü tez projesi için sonuç raporu yerine ne sunmam gerekiyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Proje sırasında çıkardığım yayını da sisteme yüklemem mi gerekir?",
+     "kural": 3
+    },
+    {
+     "soru": "Raporuma destek ibaresi koymasam ne olur?",
+     "kural": 4
+    },
+    {
+     "soru": "Tezimle ilgili yayın için destek ibaresi yeterli mi?",
+     "kural": 5
+    },
+    {
+     "soru": "Sonuç raporu kim tarafından onaylanıyor ve başarılı mı diye nasıl karar veriliyor?",
+     "kural": 6
+    },
+    {
+     "soru": "Komisyon değerlendirmeyi uzmanlardan görüş alarak mı yapabilir?",
+     "kural": 7
+    },
+    {
+     "soru": "Uluslararası destekli projelerde rapor tarihleri nasıl belirlenir?",
+     "kural": 8
+    }
+   ]
+  },
+  "bap-yonerge_madde_15": {
+   "hash": "452107f1e7de",
+   "etiket": "Madde 15",
+   "baslik": "Proje Sonuçlarının Yayınlanması",
+   "kurallar": [
+    {
+     "kime": "BAP destekli projelerden sonuç elde edenler",
+     "kosul": "",
+     "sonuc": "Proje sonuçlarının uluslararası seviyede yüksek kalitede yayınlanması ve katma değeri yüksek çıktılara dönüştürülmesi esastır",
+     "istisna": "",
+     "alinti": "BAP destekli projelerden elde edilen sonuçların uluslararası seviyede yüksek kalitede yayınlanması ve katma değeri yüksek çıktılara dönüştürülmesi esastır."
+    },
+    {
+     "kime": "Proje sonuçlarının yayınlanmasında uygulama esaslarında belirtilen ilkeler uygulayanlar",
+     "kosul": "",
+     "sonuc": "Uygulama esaslarında belirtilen ilkeler uygulanır",
+     "istisna": "",
+     "alinti": "Proje sonuçlarının yayınlanmasında uygulama esaslarında belirtilen ilkeler uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Projemin sonuçlarını nasıl yayımlayabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Projeden çıkan sonuçları uluslararası platformlarda paylaşmak zorunlu mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Proje sonuçlarını nasıl değerli çıkarlabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Proje sonuçlarını yayımlarken hangi kuralları takip etmem lazım?",
+     "kural": 2
+    },
+    {
+     "soru": "Proje sonuçlarını yayımlarken nelere dikkat etmem gerekiyor?",
+     "kural": 2
+    }
+   ]
+  },
+  "bap-yonerge_madde_16": {
+   "hash": "2521131fae36",
+   "etiket": "Madde 16",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "BAP Koordinasyon Birimi tarafından desteklenen projeler kapsamında (HIZDEP projeleri hariç) yayın yapanlar",
+     "kosul": "her türlü yayında",
+     "sonuc": "“Bu çalışma İstanbul Teknik Üniversitesi Bilimsel Araştırma Projeleri Koordinasyon Birimince Desteklenmiştir. Proje Numarası: ….” (“This work was supported by Scientific Research Projects Department of Istanbul Technical University. Project Number: ….”) şeklinde veya benzer anlama gelecek bir ibarenin bulunması zorunludur",
+     "istisna": "HIZDEP projeleri",
+     "alinti": "a. BAP Koordinasyon Birimi tarafından desteklenen projeler kapsamında (HIZDEP projeleri hariç) gerçekleştirilen her türlü yayında, “Bu çalışma İstanbul Teknik Üniversitesi Bilimsel Araştırma Projeleri Koordinasyon Birimince Desteklenmiştir. Proje Numarası: ….” (“This work was supported by Scientific Research Projects Department of Istanbul Technical University. Project Number: ….”) şeklinde veya benzer anlama gelecek bir ibarenin bulunması zorunludur."
+    },
+    {
+     "kime": "BAP Koordinasyon Birimi tarafından desteklenen projeler kapsamında yayın yapanlar",
+     "kosul": "yayınların bir nüshası",
+     "sonuc": "Proje Süreçleri Yönetim Sistemi üzerinden BAP Komisyonu’na sunulması zorunludur",
+     "istisna": "",
+     "alinti": "b. BAP Koordinasyon Birimi tarafından desteklenen projeler kapsamında gerçekleştirilen yayınların bir nüshasının Proje Süreçleri Yönetim Sistemi üzerinden BAP Komisyonu’na sunulması zorunludur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Projem BAP tarafından destekleniyorsa, makalemde destek ibaresi yazmak zorunlu mu?",
+     "kural": 1
+    },
+    {
+     "soru": "HIZDEP projesi için de destek ibaresi yazmam gerekir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Yayınımı nereye yüklemeliyim ki BAP Komisyonu görebilsin?",
+     "kural": 2
+    },
+    {
+     "soru": "Makalenin bir kopyasını BAP'a sunmak zorunlu mu?",
+     "kural": 2
+    },
+    {
+     "soru": "Proje numarasını yayın içinde belirtmem gerekir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Destek ibaresini İngilizce de yazabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Yayını BAP Komisyonu'na nasıl ulaştırabilirim?",
+     "kural": 2
+    }
+   ]
+  },
+  "bap-yonerge_madde_17": {
+   "hash": "bf82b4e8ca44",
+   "etiket": "Madde 17",
+   "baslik": "Telif Hakları ve Proje Çıktıları",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "",
+     "sonuc": "Projelerden elde edilen bilimsel sonuçların telif ve fikri mülkiyet hakları aittir.",
+     "istisna": "ÜKSÖS kapsamında desteklenen projelerde telif ve fikri mülkiyet hakları proje sözleşmesi ile belirlenir.",
+     "alinti": "Projelerden elde edilen bilimsel sonuçların telif ve fikri mülkiyet hakları İstanbul Teknik Üniversitesi’ne aittir. ÜKSÖS kapsamında desteklenen projelerde telif ve fikri mülkiyet hakları proje sözleşmesi ile belirlenir."
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörlüğü",
+     "kosul": "Proje sonuçlarından yapılacak gelir getirici herhangi bir yayın veya uygulama",
+     "sonuc": "İzin alınması zorunludur.",
+     "istisna": "",
+     "alinti": "Proje sonuçlarından yapılacak gelir getirici herhangi bir yayın veya uygulama için İstanbul Teknik Üniversitesi Rektörlüğü’nden izin alınması zorunludur."
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi Yönetim Kurulu",
+     "kosul": "Gelir getirici, patent, buluş veya ürün ortaya çıkması durumunda ortaya çıkacak gelirin dağılımı",
+     "sonuc": "Belirlenen ilkelere uygun olarak gerçekleştirilir.",
+     "istisna": "Konuyla ilgili mevzuatta hak sahiplerine ödenmesi öngörülen oranlar hakkında bir düzenleme bulunması halinde ilgili mevzuat hükümleri uygulanır.",
+     "alinti": "Gelir getirici, patent, buluş veya ürün ortaya çıkması durumunda ortaya çıkacak gelirin dağılımı İstanbul Teknik Üniversitesi Yönetim Kurulu tarafından belirlenen ilkelere uygun olarak gerçekleştirilir. Konuyla ilgili mevzuatta hak sahiplerine ödenmesi öngörülen oranlar hakkında bir düzenleme bulunması halinde ise ilgili mevzuat hükümleri uygulanır."
+    },
+    {
+     "kime": "Proje yürütücüsü",
+     "kosul": "Proje süresince ve tamamlandıktan sonra",
+     "sonuc": "Veri ve kayıtları saklamakla yükümlüdür ve BAP Komisyonu’nun talep etmesi durumunda; araştırma sürecinde/sonucunda elde edilen/geliştirilen veri, bilgi, belge, yazılım, materyal, örnek, numune, sonuç vb. tüm unsurları BAP Komisyonu’na teslim etmek zorundadır.",
+     "istisna": "",
+     "alinti": "Proje yürütücüsü, proje süresince ve tamamlandıktan sonra veri ve kayıtları saklamakla yükümlüdür ve bu verileri BAP Komisyonu’nun talep etmesi durumunda; araştırma sürecinde/sonucunda elde edilen/geliştirilen veri, bilgi, belge, yazılım, materyal, örnek, numune, sonuç vb. tüm unsurları BAP Komisyonu’na teslim etmek zorundadır."
+    },
+    {
+     "kime": "BAP Koordinasyon Birimi tarafından desteklenen projeler kapsamında çalışanlar",
+     "kosul": "Çalışmaların sonuçlarından üretilen/elde edilen patent, faydalı model, buluş, ürün, tasarım, lisans, tasarım, şirket oluşumu veya yayın gibi her türlü çıktı",
+     "sonuc": "BAP Koordinasyon Birimi’ne bildirilmesi zorunludur.",
+     "istisna": "",
+     "alinti": "BAP Koordinasyon Birimi tarafından desteklenen projeler kapsamında yürütülen çalışmaların sonuçlarından üretilen/elde edilen patent, faydalı model, buluş, ürün, tasarım, lisans, tasarım, şirket oluşumu veya yayın gibi her türlü çıktının BAP Koordinasyon Birimi’ne bildirilmesi zorunludur."
+    },
+    {
+     "kime": "BAP Koordinasyon Birimi",
+     "kosul": "tamamlanan projelere ait her türlü bilgi, sonuç, veri, rapor ve proje ekibine yönelik bilgi mevcut olduğunda",
+     "sonuc": "BAP Komisyonunun yürürlükteki mevzuatları dikkate alarak belirleyeceği ilkelere uygun olarak, kısmen veya tümüyle, basılı olarak veya elektronik ortamda yayımlayabilir/yayımlatabilir ve diğer kurum ve kuruluşlarla paylaşabilir",
+     "istisna": "",
+     "alinti": "BAP Koordinasyon Birimi, tamamlanan projelere ait her türlü bilgiyi, sonuçları, verileri, raporları ve proje ekibine yönelik bilgileri BAP Komisyonunun yürürlükteki mevzuatları da dikkate alarak belirleyeceği ilkelere uygun olarak, kısmen veya tümüyle, basılı olarak veya elektronik ortamda yayımlayabilir/yayımlatabilir ve diğer kurum ve kuruluşlarla paylaşabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Projeden çıkan sonuçların hakkı kimindir?",
+     "kural": 1
+    },
+    {
+     "soru": "Proje sonucu para kazandırmaya yarayan bir şey çıkarsa izin almak gerekir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Proje bittiğinde verileri kimle paylaşmak zorundasın?",
+     "kural": 4
+    },
+    {
+     "soru": "Projeden çıkan bir buluşu bildirmek gerekir mi?",
+     "kural": 5
+    },
+    {
+     "soru": "Proje sonucu para gelirse bu para nasıl dağıtılır?",
+     "kural": 3
+    },
+    {
+     "soru": "Proje sonuçları internetten yayınlanabilir mi?",
+     "kural": null
+    }
+   ]
+  },
+  "bap-yonerge_madde_18": {
+   "hash": "2d49f633ba4c",
+   "etiket": "Madde 18",
+   "baslik": "Projelerin Süresi ve Sonuçlandırılması",
+   "kurallar": [
+    {
+     "kime": "Bilimsel araştırma projeleri",
+     "kosul": "",
+     "sonuc": "Ek süreler de dahil olmak üzere en fazla otuz altı ay içerisinde tamamlanır.",
+     "istisna": "",
+     "alinti": "Bilimsel araştırma projeleri ek süreler de dahil olmak üzere en fazla otuz altı ay içerisinde tamamlanır."
+    },
+    {
+     "kime": "Proje yürütücüleri",
+     "kosul": "Gerekçeli talebi üzerine ve BAP Komisyonu kararı ile, projeler için otuz altı aylık süre aşılmamak koşuluyla",
+     "sonuc": "Ek süre verilebilir.",
+     "istisna": "",
+     "alinti": "Proje yürütücülerinin gerekçeli talebi üzerine, BAP Komisyonu kararı ile projeler için otuz altı aylık süre aşılmamak koşuluyla ek süre verilebilir."
+    },
+    {
+     "kime": "Lisansüstü Tez Projeleri",
+     "kosul": "Öğrencinin mezun olmaması durumunda, proje bitiş tarihi geçmiş olsa dahi",
+     "sonuc": "Ek süre talebinde bulunulabilir.",
+     "istisna": "",
+     "alinti": "Ancak Lisansüstü Tez Projeleri’nde öğrencinin mezun olmaması durumunda, proje bitiş tarihi geçmiş olsa dahi ek süre talebinde bulunulabilir."
+    },
+    {
+     "kime": "Lisansüstü Tez Projesi için verilen süreler",
+     "kosul": "Yetkili birimler tarafından tezler için verilen yasal ek süreleri kapsayacak şekilde",
+     "sonuc": "Uzatılabilir.",
+     "istisna": "",
+     "alinti": "Lisansüstü Tez Projesi için verilen süreler, yetkili birimler tarafından tezler için verilen yasal ek süreleri kapsayacak şekilde uzatılabilir."
+    },
+    {
+     "kime": "Lisansüstü tez projeleri için sağlanacak mali destekler",
+     "kosul": "İlgili lisansüstü eğitim ve öğretim mevzuatında belirlenen normal öğrenim süreleri ile",
+     "sonuc": "Sınırlıdır.",
+     "istisna": "",
+     "alinti": "Ancak lisansüstü tez projeleri için sağlanacak mali destekler, ilgili lisansüstü eğitim ve öğretim mevzuatında belirlenen normal öğrenim süreleri ile sınırlıdır."
+    },
+    {
+     "kime": "Doktora tez projeleri",
+     "kosul": "Tez izleme komitesinin onayıyla",
+     "sonuc": "Süre uzatımı verilen tez projeleri için sağlanacak mali destekler en fazla altı aya kadar devam ettirilir.",
+     "istisna": "",
+     "alinti": "Süre uzatımı verilen tez projeleri için sağlanacak mali destekler, doktora tez projelerinde tez izleme komitesinin onayıyla, yüksek lisans tez projelerinde ise yürütücünün talebiyle ve BAP Komisyonu’nun uygun bulması halinde en fazla altı aya kadar devam ettirilir."
+    },
+    {
+     "kime": "Yüksek lisans tez projeleri",
+     "kosul": "Yürütücünün talebiyle ve BAP Komisyonu’nun uygun bulması halinde",
+     "sonuc": "Süre uzatımı verilen tez projeleri için sağlanacak mali destekler en fazla altı aya kadar devam ettirilir.",
+     "istisna": "",
+     "alinti": "Süre uzatımı verilen tez projeleri için sağlanacak mali destekler, doktora tez projelerinde tez izleme komitesinin onayıyla, yüksek lisans tez projelerinde ise yürütücünün talebiyle ve BAP Komisyonu’nun uygun bulması halinde en fazla altı aya kadar devam ettirilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Projemin süresi en fazla ne kadar olabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Projemin süresini uzatabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Bitme tarihi geçtiyse yine süre uzatabilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Tez projesi süresi nasıl uzatılır?",
+     "kural": 4
+    },
+    {
+     "soru": "Tez projesi için para desteği ne kadar süre verilir?",
+     "kural": 5
+    },
+    {
+     "soru": "Doktora tezim için para desteğini uzatabilir miyim?",
+     "kural": 6
+    },
+    {
+     "soru": "Yüksek lisans tezim için para desteğini uzatabilir miyim?",
+     "kural": 7
+    }
+   ]
+  },
+  "bap-yonerge_madde_19": {
+   "hash": "14e4fac99af0",
+   "etiket": "Madde 19",
+   "baslik": "Projelerin Bütçesi ve Uygulama Esasları",
+   "kurallar": [
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "",
+     "sonuc": "Proje türlerine göre sağlanacak destek miktarlarını belirler ve ilan eder",
+     "istisna": "",
+     "alinti": "Proje türlerine göre sağlanacak destek miktarları BAP Komisyonu tarafından belirlenerek ilan edilir."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "bilgisayar, yazıcı, kırtasiye, fotokopi, seyahat, hizmet alımı ve benzeri yaygın olarak gerçekleştirilen talepler için",
+     "sonuc": "sınırlama getirebilir",
+     "istisna": "",
+     "alinti": "BAP Komisyonu, bilgisayar, yazıcı, kırtasiye, fotokopi, seyahat, hizmet alımı ve benzeri yaygın olarak gerçekleştirilen talepler için sınırlama getirebilir."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "Proje türlerine göre destek miktarları belirlenmek istendiğinde",
+     "sonuc": "Destek miktarları belirlenerek ilan edilir",
+     "istisna": "",
+     "alinti": "Proje türlerine göre sağlanacak destek miktarları BAP Komisyonu tarafından belirlenerek ilan edilir."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "Bilgisayar, yazıcı, kırtasiye, fotokopi, seyahat, hizmet alımı ve benzeri yaygın olarak gerçekleştirilen talepler için",
+     "sonuc": "Sınırlama getirilebilir",
+     "istisna": "",
+     "alinti": "BAP Komisyonu, bilgisayar, yazıcı, kırtasiye, fotokopi, seyahat, hizmet alımı ve benzeri yaygın olarak gerçekleştirilen talepler için sınırlama getirebilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Projeye ne kadar para verilecek?",
+     "kural": 1
+    },
+    {
+     "soru": "Bilgisayar almak için bir sınır var mı?",
+     "kural": 2
+    },
+    {
+     "soru": "Seyahat masrafları kısıtlanabilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Kaç tür proje için destek miktarı belli olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Kırtasiye talebi için sınır koyabilirler mi?",
+     "kural": 2
+    }
+   ]
+  },
+  "bap-yonerge_madde_20": {
+   "hash": "e2aac04e5a15",
+   "etiket": "Madde 20",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "universite",
+     "kosul": "universitemizde gerceklestirilebilen test, analiz ve hizmetler",
+     "sonuc": "oncelikle kurum icerisinden karsilanir",
+     "istisna": "",
+     "alinti": "Üniversitemizde gerçekleştirilebilen test, analiz ve hizmetler öncelikle kurum içerisinden karşılanır."
+    },
+    {
+     "kime": "ilgili bütçe kalemlerinin sahipleri / başvuru yapanlar",
+     "kosul": "universitemiz disindan karsilanmasi gozlenen test, hizmet ve analizler icin",
+     "sonuc": "basvuru asamasinda gerekcinin kapsamli olarak izah edilmesi ve BAP Komisyonu tarafindan gerekcinin yerinde gorulmesi zorunludur",
+     "istisna": "",
+     "alinti": "Üniversitemiz dışından karşılanması öngörülen test, hizmet ve analizler için ilgili bütçe kalemlerinin kurum dışından karşılanmasına yönelik gerekçenin başvuru aşamasında kapsamlı olarak izah edilmesi ve BAP Komisyonu tarafından gerekçenin yerinde görülmesi zorunludur."
+    },
+    {
+     "kime": "proje yürütücüleri",
+     "kosul": "devam eden projeler kapsaminda bu tur zorunluluklarin ortaya cikmasi durumunda",
+     "sonuc": "soz konusu alimlarin gerceklestirilebilmesi icin proje yürütücülerinin gerekcesi ile birlikte BAP Komisyonuna basvuru yapmasi ve gerekcelerin BAP Komisyonu tarafindan yerinde gorulmesi zorunludur",
+     "istisna": "",
+     "alinti": "Devam eden projeler kapsamında bu tür zorunlulukların ortaya çıkması durumunda ise, söz konusu alımların gerçekleştirilebilmesi için proje yürütücülerinin gerekçesi ile birlikte BAP Komisyonuna başvuru yapması ve gerekçelerinin BAP Komisyonu tarafından yerinde görülmesi zorunludur."
+    },
+    {
+     "kime": "alim yapanlar",
+     "kosul": "bu kosullara uygun olarak gerceklestirilmemeyen alimlar",
+     "sonuc": "herhangi bir odeme yapilmaz",
+     "istisna": "",
+     "alinti": "Bu koşullara uygun olarak gerçekleştirilmeyen alımlar için herhangi bir ödeme yapılmaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Okulumda yapılabilecek bir testi dışarıdan yaptırabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Dışarıdan hizmet almak için ne yapmalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "Projem devam ederken dışarıdan analiz yaptırmak istiyorsam ne olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Kurallara uygun alım yapmazsam para ödenir mi?",
+     "kural": 4
+    }
+   ]
+  },
+  "bap-yonerge_madde_21": {
+   "hash": "c5cc1661dd6b",
+   "etiket": "Madde 21",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "projeler",
+     "kosul": "",
+     "sonuc": "esas olarak BAP Komisyonu tarafından kabul edilen bütçe ve harcama planına göre tamamlanır",
+     "istisna": "",
+     "alinti": "Projeler esas olarak BAP Komisyonu tarafından kabul edilen bütçe ve harcama planına göre tamamlanır."
+    },
+    {
+     "kime": "proje yürütücüsü",
+     "kosul": "gerekçeli talebi üzerine",
+     "sonuc": "BAP Komisyonu kararı ile projeler için ilgili yönetmelikte belirtilen oranları aşmamak üzere ek bütçe sağlanabilir",
+     "istisna": "ilişki yönetmelikte belirtilen oranları aşmamak üzere",
+     "alinti": "Proje yürütücüsünün gerekçeli talebi üzerine, BAP Komisyonu kararı ile projeler için ilgili yönetmelikte belirtilen oranları aşmamak üzere ek bütçe sağlanabilir."
+    },
+    {
+     "kime": "ek bütçe miktarı",
+     "kosul": "proje türlerine göre",
+     "sonuc": "uygulama esaslarında belirlenir",
+     "istisna": "",
+     "alinti": "Proje türlerine göre sağlanabilecek ek bütçe miktarı uygulama esaslarında belirlenir."
+    },
+    {
+     "kime": "ek bütçe talepleri",
+     "kosul": "sözleşmede belirtilen bitiş tarihinden en geç 1 ay önce",
+     "sonuc": "gerçekleştirilmesi gerekir",
+     "istisna": "",
+     "alinti": "Ek bütçe taleplerinin sözleşmede belirtilen bitiş tarihinden en geç 1 ay önce gerçekleştirilmesi gerekir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Projemin bütçesini artırabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Ek para talep etmek için ne zaman başvurmalıyım?",
+     "kural": 4
+    },
+    {
+     "soru": "Ek bütçenin üst sınırı ne kadar?",
+     "kural": 3
+    },
+    {
+     "soru": "Proje bütçesi kim tarafından onaylanır?",
+     "kural": 1
+    }
+   ]
+  },
+  "bap-yonerge_madde_22": {
+   "hash": "1e867716ce7c",
+   "etiket": "Madde 22",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "proje yürütücüsü",
+     "kosul": "proje başvurusunda ilgili seyahat bütçesinin öngörülmüş ve BAP Komisyonu tarafından onaylanmış olması",
+     "sonuc": "projeden elde edilen sonuçlarla üretilmiş ve sunulması kabul edilmiş bir bildirinin ulusal/uluslararası olarak düzenlenen bir kongre veya sempozyumda sunulması için gerekli olan seyahat ve katılım giderleri BAP Komisyonu tarafından belirlenecek uygulama esaslarına uygun olarak karşılanabilir",
+     "istisna": "",
+     "alinti": "a. Projeden elde edilen sonuçlarla üretilmiş ve sunulması kabul edilmiş bir bildirinin ulusal/uluslararası olarak düzenlenen bir kongre veya sempozyumda sunulması için gerekli olan seyahat ve katılım giderleri BAP Komisyonu tarafından belirlenecek uygulama esaslarına uygun olarak karşılanabilir. Araştırma veya kongre/sempozyum katılımı amacına yönelik seyahat giderlerinin karşılanabilmesi için, proje başvurusunda ilgili seyahat bütçesinin öngörülmüş ve BAP Komisyonu tarafından onaylanmış olması zorunludur."
+    },
+    {
+     "kime": "proje yürütücüsü",
+     "kosul": "yürütülen proje kapsamında gerçekleştirilen çalışmalardan üretilmemiş olan bildirilerin sunulması amacıyla",
+     "sonuc": "iliştiği projeden kongre/sempozyum katılımına yönelik seyahat desteği kullanılamaz",
+     "istisna": "",
+     "alinti": "b. Yürütülen proje kapsamında gerçekleştirilen çalışmalardan üretilmemiş olan bildirilerin sunulması amacıyla ilgili projeden kongre/sempozyum katılımına yönelik seyahat desteği kullanılamaz."
+    },
+    {
+     "kime": "proje yürütücüsü",
+     "kosul": "proje başvuru aşamasında belirlenen bütçe kalemlerine sadık kalınması beklenir",
+     "sonuc": "gerekçesini belirtmek kaydıyla kalemler arası bütçe aktarımı talebinde bulunabilir",
+     "istisna": "",
+     "alinti": "c. Proje başvuru aşamasında belirlenen bütçe kalemlerine sadık kalınması beklenir. Proje yürütücüsü gerekçesini belirtmek kaydıyla kalemler arası bütçe aktarımı talebinde bulunabilir."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "talebin ilgili komisyon üyesi tarafından değerlendirilmesi sonucunda",
+     "sonuc": "BAP Komisyonu toplantısında görüşülerek karara bağlanır",
+     "istisna": "",
+     "alinti": "Talebin ilgili komisyon üyesi tarafından değerlendirilmesi sonucunda, BAP Komisyonu toplantısında görüşülerek karara bağlanır."
+    },
+    {
+     "kime": "proje yürütücüsü",
+     "kosul": "yürütülen proje kapsamında gerçekleştirilen çalışmalardan üretilmemiş olan bildirilerin sunulması amacıyla ilgili projeden kongre/sempozyum katılımına yönelik seyahat desteği kullanılması",
+     "sonuc": "etik ihlal olarak kabul edilir",
+     "istisna": "",
+     "alinti": "Bu kapsamdaki davranışlar etik ihlal olarak kabul edilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Kongreye gitmek için proje bütçesinden para alabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Başvuru yaparken seyahat bütçesini eklememişsem, sonradan kongre gideri talep edebilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Projeyle alakalı olmayan bir bildiriyi sunmak için proje parasıyla kongreye gidebilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Proje bütçesindeki para kalemlerini birbirinden aktarabilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Bütçe aktarımı istediğimde kim karar verir?",
+     "kural": 4
+    },
+    {
+     "soru": "Projeyle alakalı olmayan bir kongreye proje parasıyla gitmek etik ihlali olur mu?",
+     "kural": 5
+    }
+   ]
+  },
+  "bap-yonerge_madde_23": {
+   "hash": "368e67ec6518",
+   "etiket": "Madde 23",
+   "baslik": "GENEL HÜKÜMLER VE YAPTIRIMLAR Genel Hükümler",
+   "kurallar": [
+    {
+     "kime": "BAP Koordinasyon Birimi",
+     "kosul": "",
+     "sonuc": "Projeler için sağlanan makine, teçhizat ve donanımların mülkiyeti Birime aittir.",
+     "istisna": "",
+     "alinti": "Projeler için BAP Koordinasyon Birimi'nce sağlanan makine, teçhizat ve donanımların mülkiyeti Birime aittir."
+    },
+    {
+     "kime": "proje yürütücüleri",
+     "kosul": "Söz konusu makine-teçhizatlar, ilgili proje tamamlanıncaya kadar",
+     "sonuc": "proje yürütücülerinin kontrol ve kullanımındadırlar.",
+     "istisna": "",
+     "alinti": "Söz konusu makine-teçhizatlar, ilgili proje tamamlanıncaya kadar proje yürütücülerinin kontrol ve kullanımındadır;"
+    },
+    {
+     "kime": "proje yürütücüleri",
+     "kosul": "",
+     "sonuc": "makine ve teçhizatların korunmasından, bakım ve onarımından sorumludurlar.",
+     "istisna": "",
+     "alinti": "bunların korunmasından, bakım ve onarımından proje yürütücüleri sorumludur."
+    },
+    {
+     "kime": "üniversitemiz araştırmacılarının",
+     "kosul": "Tamamlanan projelere ait, özellik arz eden makine ve teçhizatlar ise",
+     "sonuc": "ihtiyaç duyan üniversitemiz araştırmacılarının kullanımına açıktır.",
+     "istisna": "",
+     "alinti": "Tamamlanan projelere ait, özellik arz eden makine ve teçhizatlar ise ihtiyaç duyan üniversitemiz araştırmacılarının kullanımına açıktır."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "bu tür makine ve teçhizatlar ile ilgili olarak",
+     "sonuc": "ortak bir alanda kullanıma sunulmaları, başka projelerde kullanılmak üzere geri alınmaları veya gerekli göreceği diğer tasarruflarda bulunmaya yetkilidir.",
+     "istisna": "",
+     "alinti": "BAP Komisyonu, bu tür makine ve teçhizatlar ile ilgili olarak, ortak bir alanda kullanıma sunulmaları, başka projelerde kullanılmak üzere geri alınmaları veya gerekli göreceği diğer tasarruflarda bulunmaya yetkilidir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Proje bittiği zaman makineler kimden alınır?",
+     "kural": 5
+    },
+    {
+     "soru": "Proje bitene kadar cihazı kim kullanabilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Proje bittiği zaman cihazı kim kullanabilir?",
+     "kural": 4
+    },
+    {
+     "soru": "Makinenin bakımını kim yapar?",
+     "kural": 3
+    },
+    {
+     "soru": "Projeye verilen donanımın sahibi kimdir?",
+     "kural": 1
+    }
+   ]
+  },
+  "bap-yonerge_madde_24": {
+   "hash": "0d4bd95e9180",
+   "etiket": "Madde 24",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Proje yürütücüsü",
+     "kosul": "Projeye ait tüm kayıt ve veriler",
+     "sonuc": "Projenin sonuçlandığı tarihten itibaren 5 yıl süreyle saklamak zorundadır",
+     "istisna": "",
+     "alinti": "Proje yürütücüsü, projeye ait tüm kayıt ve verileri projenin sonuçlandığı tarihten itibaren 5 yıl süreyle saklamak zorundadır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Proje bittiği tarihten sonra kayıtları kaç yıl tutmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Proje bitince verileri ne kadar süreyle saklamam lazım?",
+     "kural": 1
+    },
+    {
+     "soru": "Projeye ait belgeleri ne kadar süreyle elime almalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Proje sona erdiğinde kayıtları ne kadar süreyle korumam gerekir?",
+     "kural": 1
+    }
+   ]
+  },
+  "bap-yonerge_madde_25": {
+   "hash": "9ea70c1a818c",
+   "etiket": "Madde 25",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "gerekli gördüğü hallerde veya proje yürütücüsünün gerekçeli talebini yerinde bulması durumunda",
+     "sonuc": "proje ekibinde değişiklik yapabilir",
+     "istisna": "",
+     "alinti": "BAP Komisyonu, gerekli gördüğü hallerde veya proje yürütücüsünün gerekçeli talebini yerinde bulması durumunda proje ekibinde değişiklik yapabilir."
+    },
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "sağlık sorunu veya önceden öngörülmeyen zorunlu haller",
+     "sonuc": "projenin normal süresinden sayılmamak üzere çalışmayı toplamda en fazla 6 aya kadar askıya alabilir",
+     "istisna": "",
+     "alinti": "Sağlık sorunu veya önceden öngörülmeyen zorunlu hallerde BAP Komisyonu, projenin normal süresinden sayılmamak üzere çalışmayı toplamda en fazla 6 aya kadar askıya alabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Proje ekibi değişebilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Projeyi durdurup sonra devam edebilir miyiz?",
+     "kural": 2
+    },
+    {
+     "soru": "Projeyi ne kadar süreyle askıya alabilirler?",
+     "kural": 2
+    },
+    {
+     "soru": "Projeyi askıya almak için gerekli bir neden mi lazım?",
+     "kural": 2
+    },
+    {
+     "soru": "Proje ekibini kim değiştirebilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Projeyi askıya almak için kim karar verir?",
+     "kural": 2
+    },
+    {
+     "soru": "Proje ekibi değişimi için gerekçeli talep gerekir mi?",
+     "kural": 1
+    }
+   ]
+  },
+  "bap-yonerge_madde_26": {
+   "hash": "74552795bd1d",
+   "etiket": "Madde 26",
+   "baslik": "Yaptırımlar",
+   "kurallar": [
+    {
+     "kime": "proje yürütücü",
+     "kosul": "üniversite etik kurulu tarafından bilimsel etiğe aykırılık saptanması",
+     "sonuc": "yürütülmekte olan proje BAP Komisyonu kararı ile iptal edilir",
+     "istisna": "",
+     "alinti": "a. Yürütülmekte olan proje BAP Komisyonu kararı ile iptal edilir."
+    },
+    {
+     "kime": "proje yürütücü",
+     "kosul": "BAP Komisyonu tarafından mali kaynakların etik ilkelere aykırı kullanıldığının saptanması",
+     "sonuc": "proje kapsamında satın alınan demirbaşlardan bir problemi veya arızası olmayan ve kullanılabilir durumda olanlar geri alınır",
+     "istisna": "",
+     "alinti": "b. Proje kapsamında satın alınan demirbaşlardan bir problemi veya arızası olmayan ve kullanılabilir durumda olanlar geri alınır."
+    },
+    {
+     "kime": "proje yürütücü",
+     "kosul": "proje kapsamında satın alınan demirbaşların problemi veya arızası olması veya kullanılabilir durumda olmaması",
+     "sonuc": "bu demirbaşların bedelleri dahil olmak üzere, gerçekleştirilen tüm harcamaların bedelleri yasal faizi ile birlikte proje yürütücüsünden geri alınır",
+     "istisna": "",
+     "alinti": "Aksi takdirde bu demirbaşların bedelleri dahil olmak üzere, gerçekleştirilen tüm harcamaların bedelleri yasal faizi ile birlikte proje yürütücüsünden geri alınır."
+    },
+    {
+     "kime": "proje ekibindeki etik kurallara aykırı durumları gerçekleştiren kişi veya kişiler",
+     "kosul": "etik kurallara aykırı durumları gerçekleştirmek",
+     "sonuc": "5 yıla kadar herhangi bir proje desteğinden yararlanmama cezası BAP komisyonu tarafından verilir",
+     "istisna": "",
+     "alinti": "c. Proje ekibindeki, etik kurallara aykırı durumları gerçekleştiren kişi veya kişilere 5 yıla kadar herhangi bir proje desteğinden yararlanmama cezası BAP komisyonu tarafından verilir."
+    },
+    {
+     "kime": "Rektör",
+     "kosul": "yasal işlem yapılması hususunda",
+     "sonuc": "BAP Komisyonu, Rektör’e görüş bildirebilir",
+     "istisna": "",
+     "alinti": "ç. BAP Komisyonu, yasal işlem yapılması hususunda Rektör’e görüş bildirebilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Projem iptal edilebilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Eşya geri istenebilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Para ödemem gerekebilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Proje desteği yok sayılabilir mi?",
+     "kural": 4
+    },
+    {
+     "soru": "Yasal işlem başlatılabilir mi?",
+     "kural": 5
+    }
+   ]
+  },
+  "bap-yonerge_madde_27": {
+   "hash": "f551a048c90b",
+   "etiket": "Madde 27",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "gerekli gördüğü hallerde",
+     "sonuc": "proje çalışmasını doğrudan inceleyebilir veya konunun uzmanlarına inceletebilir",
+     "istisna": "",
+     "alinti": "BAP Komisyonu gerekli gördüğü hallerde proje çalışmasını doğrudan inceleyebilir veya konunun uzmanlarına inceletebilir."
+    },
+    {
+     "kime": "proje yürütücüsü",
+     "kosul": "proje ekibinin ihmali veya kusuru nedeniyle, onaylanan projenin proje önerisinde belirtilen amacına uygun olarak yürütülmemesi",
+     "sonuc": "proje BAP Komisyonu kararı ile iptal edilir; proje kapsamında satın alınan demirbaşlardan bir problemi veya arızası olmayan ve kullanılabilir durumda olanlar geri alınır; aksi takdirde bu demirbaşların da bedelleri dahil olmak üzere, gerçekleştirilen tüm harcamaların bedelleri yasal faizi ile birlikte proje yürütücüsünden geri alınır; ilgili proje yürütücüsü 3 yıl süre ile BAP Birimi desteklerinden faydalandırılmaz",
+     "istisna": "",
+     "alinti": "Aşağıdaki durumlarda, projeler BAP Komisyonu kararı ile iptal edilerek, proje kapsamında satın alınan demirbaşlardan bir problemi veya arızası olmayan ve kullanılabilir durumda olanlar geri alınır. Aksi takdirde bu demirbaşların da bedelleri dahil olmak üzere, gerçekleştirilen tüm harcamaların bedelleri yasal faizi ile birlikte proje yürütücüsünden geri alınır. Ayrıca ilgili proje yürütücüsü 3 yıl süre ile BAP Birimi desteklerinden faydalandırılmaz. a. Proje ekibinin ihmali veya kusuru nedeniyle, onaylanan projenin proje önerisinde belirtilen amacına uygun olarak yürütülmemesi."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Projeyi bozup çalıştırmamak için ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Seyahatler projeye uygun değilse ne olur?",
+     "kural": null
+    },
+    {
+     "soru": "Proje ekibini onay olmadan değiştirmek için ne olur?",
+     "kural": null
+    },
+    {
+     "soru": "Para ve eşya geri alınmazsa ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "3 yıl destekten nasıl men edilir?",
+     "kural": 2
+    },
+    {
+     "soru": "BAP Komisyonu projeyi nasıl denetler?",
+     "kural": 1
+    },
+    {
+     "soru": "Eşya arızalıysa geri alınır mı?",
+     "kural": 2
+    },
+    {
+     "soru": "Faizle beraber para geri ödenir mi?",
+     "kural": 2
+    }
+   ]
+  },
+  "bap-yonerge_madde_28": {
+   "hash": "4d6d8559ae92",
+   "etiket": "Madde 28",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "BAP Komisyonu",
+     "kosul": "projenin içeriğinde düzeltme yapılmasına, proje ekibinde değişiklik yapılmasına veya projenin iptal edilmesine karar vermek istediği durumlarda",
+     "sonuc": "projenin içeriğinde düzeltme yapılmasına, proje ekibinde değişiklik yapılmasına veya projenin iptal edilmesine karar verebilir",
+     "istisna": "",
+     "alinti": "BAP Komisyonu, aşağıdaki durumlarda projenin içeriğinde düzeltme yapılmasına, proje ekibinde değişiklik yapılmasına veya projenin iptal edilmesine karar verebilir."
+    },
+    {
+     "kime": "BAP Koordinasyon Birimi",
+     "kosul": "aşağıdaki nedenlerle projenin iptal edilmesi durumunda",
+     "sonuc": "satın alınan tüm mal ve malzemeler BAP Koordinasyon Birimi’ne iade edilir",
+     "istisna": "",
+     "alinti": "Aşağıdaki nedenlerle projenin iptal edilmesi durumunda satın alınan tüm mal ve malzemeler BAP Koordinasyon Birimi’ne iade edilir."
+    },
+    {
+     "kime": "iliştiği araştırmacılara veya uygun görülecek birim veya bölümlere",
+     "kosul": "iade edilen malzemelerin diğer araştırmalarda kullanılmak üzere tahsis edilmesi",
+     "sonuc": "BAP Komisyonu tarafından ilgili araştırmacılara veya uygun görülecek birim veya bölümlere tahsis edilebilir",
+     "istisna": "",
+     "alinti": "Bu malzemeler diğer araştırmalarda kullanılmak üzere BAP Komisyonu tarafından ilgili araştırmacılara veya uygun görülecek birim veya bölümlere tahsis edilebilir."
+    },
+    {
+     "kime": "proje ekibi",
+     "kosul": "sağlık sorunları veya yasal zorunluluklar nedeniyle projenin yürütülemez hale gelmesi",
+     "sonuc": "projenin iptal edilmesine karar verilebilir",
+     "istisna": "",
+     "alinti": "a. Proje ekibinin sağlık sorunları veya yasal zorunluluklar nedeniyle projenin yürütülemez hale gelmesi."
+    },
+    {
+     "kime": "ilgili lisansüstü öğrencisi",
+     "kosul": "Lisansüstü Tez Projeleri için eğitimini bırakması nedeniyle çalışmanın yürütülemez hale gelmesi",
+     "sonuc": "projenin iptal edilmesine karar verilebilir",
+     "istisna": "",
+     "alinti": "b. Lisansüstü Tez Projeleri için ilgili lisansüstü öğrencisinin eğitimini bırakması nedeniyle çalışmanın yürütülemez hale gelmesi."
+    },
+    {
+     "kime": "proje ekibi",
+     "kosul": "çoğunluğunun üniversite ile ilişkinin kesilmesi nedeniyle çalışmanın yürütülemez hale gelmesi",
+     "sonuc": "projenin iptal edilmesine karar verilebilir",
+     "istisna": "",
+     "alinti": "Proje ekibinin çoğunluğunun üniversite ile ilişiğinin kesilmesi nedeniyle çalışmanın yürütülemez hale gelmesi."
+    },
+    {
+     "kime": "proje ekibi",
+     "kosul": "ihmalı olmaksızın ortaya çıkan ve BAP Komisyonu tarafından uygun görülen diğer zorunlu nedenlerle çalışmanın yürütülemez hale gelmesi",
+     "sonuc": "projenin iptal edilmesine karar verilebilir",
+     "istisna": "",
+     "alinti": "ç. Proje ekibinin ihmali olmaksızın ortaya çıkan ve BAP Komisyonu tarafından uygun görülen diğer zorunlu nedenlerle çalışmanın yürütülemez hale gelmesi."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Projeyi iptal edebilir miyiz?",
+     "kural": 4
+    },
+    {
+     "soru": "Öğrenci okulu bırakırsa ne olur?",
+     "kural": 5
+    },
+    {
+     "soru": "Ekipteki çoğu kişi üniversiteden ayrılırsa proje durur mu?",
+     "kural": 6
+    },
+    {
+     "soru": "Kendi hatamız olmadan projeyi durdurabilir miyiz?",
+     "kural": 7
+    },
+    {
+     "soru": "Proje iptal edilirse eşyalar nereye gider?",
+     "kural": 2
+    },
+    {
+     "soru": "İade edilen malzemeler başka projede kullanılabilir mi?",
+     "kural": 3
+    }
+   ]
+  },
+  "bap-yonerge_madde_29": {
+   "hash": "2fd991da1df1",
+   "etiket": "Madde 29",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "lisansüstü öğrenciler",
+     "kosul": "başarısızlıkları nedeniyle projenin iptal edilmesi veya projenin yürütücüsü tarafından çalışmanın tamamlanmaması",
+     "sonuc": "süresiz olarak BAP Koordinasyon Birimi desteklerinden faydalandırılamazlar",
+     "istisna": "",
+     "alinti": "Başarısızlıkları nedeniyle projenin iptal edilmesine veya projenin yürütücüsü tarafından çalışmanın tamamlanmamasına neden olan lisansüstü öğrencileri, süresiz olarak BAP Koordinasyon Birimi desteklerinden faydalandırılmazlar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Projem iptal edilirse BAP desteği alabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Çalışmayı bitirmezsem ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "BAP desteği ne kadar süreyle kesilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Hangi öğrenciler BAP desteği alamaz?",
+     "kural": 1
+    },
+    {
+     "soru": "Proje başarısız olursa destekten mı çıkarılırız?",
+     "kural": 1
+    }
+   ]
+  },
+  "bap-yonerge_madde_30": {
+   "hash": "b8d00d9a8382",
+   "etiket": "Madde 30",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "proje yürütücüleri",
+     "kosul": "BAP Komisyonu tarafından kabul edilen bir mazeret gösterilmeden proje ara raporunun 1 aydan fazla geciktirilmesi",
+     "sonuc": "rapor teslim edilinceye kadar yürütmekte olduğu tüm projelere ait işlemler durdurulur",
+     "istisna": "BAP Komisyonu tarafından kabul edilen bir mazeret gösterilmesi",
+     "alinti": "Proje ara raporunun, BAP Komisyonu tarafından kabul edilen bir mazeret gösterilmeden 1 aydan fazla geciktirilmesi durumunda, rapor teslim edilinceye kadar proje yürütücülerinin yürütmekte olduğu tüm projelere ait işlemler durdurulur."
+    },
+    {
+     "kime": "proje yürütücüleri",
+     "kosul": "yapılan uyarıya rağmen ara raporun teslim edilmemesi",
+     "sonuc": "BAP Komisyonu proje çalışmasının iptal edilmesine karar verebilir",
+     "istisna": "",
+     "alinti": "Yapılan uyarıya rağmen ara raporun teslim edilmemesi durumunda, BAP Komisyonu proje çalışmasının iptal edilmesine karar verebilir."
+    },
+    {
+     "kime": "proje yürütücüsü",
+     "kosul": "projenin iptal edilmesi",
+     "sonuc": "proje kapsamında satın alınan demirbaşlar geri alınır ve proje yürütücüsü 2 yıl süre ile BAP Koordinasyon Birimi desteklerinden faydalandırılmaz",
+     "istisna": "",
+     "alinti": "Projenin iptal edilmesi durumunda, proje kapsamında satın alınan demirbaşlar geri alınır ve proje yürütücüsü 2 yıl süre ile BAP Koordinasyon Birimi desteklerinden faydalandırılmaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ara raporumu bir ay geç teslim edersem ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Uyarıma rağmen raporu vermemekle beraber projem iptal olur mu?",
+     "kural": 2
+    },
+    {
+     "soru": "Projem iptal edilirse aldığım eşyalar geri alınır mı?",
+     "kural": 3
+    },
+    {
+     "soru": "Projem iptal edilirse iki yıl destek alamam mı?",
+     "kural": 3
+    },
+    {
+     "soru": "Mazeretim varsa raporumu geç teslim edebilir miyim?",
+     "kural": 1
+    }
+   ]
+  },
+  "bap-yonerge_madde_31": {
+   "hash": "58f53fef12ed",
+   "etiket": "Madde 31",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "proje yürütücüleri",
+     "kosul": "proje sonuç raporunu süresi içinde sunmayan",
+     "sonuc": "yürütmekte olduğu tüm projelere ait işlemler rapor teslim edilip BAP Komisyonu tarafından karara bağlanıncaya kadar durdurulur",
+     "istisna": "",
+     "alinti": "Proje sonuç raporunu süresi içinde sunmayan proje yürütücülerinin yürütmekte olduğu tüm projelere ait işlemler rapor teslim edilip BAP Komisyonu tarafından karara bağlanıncaya kadar durdurulur."
+    },
+    {
+     "kime": "proje yürütücüleri",
+     "kosul": "yapılan uyarıya rağmen sonuç raporunun teslim edilmemesi",
+     "sonuc": "BAP Komisyonu proje çalışmasının iptal edilmesine karar verebilir",
+     "istisna": "",
+     "alinti": "Yapılan uyarıya rağmen sonuç raporunun teslim edilmemesi durumunda, BAP Komisyonu proje çalışmasının iptal edilmesine karar verebilir."
+    },
+    {
+     "kime": "proje yürütücüsü",
+     "kosul": "projenin iptal edilmesi",
+     "sonuc": "proje kapsamında satın alınan demirbaşlar geri alınır ve proje yürütücüsü 2 yıl süre ile BAP Koordinasyon Birimi desteklerinden faydalandırılmaz",
+     "istisna": "",
+     "alinti": "Projenin iptal edilmesi durumunda, proje kapsamında satın alınan demirbaşlar geri alınır ve proje yürütücüsü 2 yıl süre ile BAP Koordinasyon Birimi desteklerinden faydalandırılmaz."
+    },
+    {
+     "kime": "sonuç raporu yetersiz bulunan ve başarısız sonuçlanan projenin yürütücüsü",
+     "kosul": "sonuç raporu yetersiz bulunan ve başarısız sonuçlanan proje",
+     "sonuc": "2 yıl süre ile herhangi bir türde yeni bir proje desteği verilmez",
+     "istisna": "",
+     "alinti": "Sonuç raporu yetersiz bulunan ve başarısız sonuçlanan projenin yürütücüsüne ise 2 yıl süre ile herhangi bir türde yeni bir proje desteği verilmez."
+    },
+    {
+     "kime": "sonuç raporu yetersiz bulunan projelerin proje yürütücüleri",
+     "kosul": "proje yürütücülerinin talepte bulunması ve BAP Komisyonu’nun uygun bulması",
+     "sonuc": "bazı çalışmaların yeniden yapılabilmesi veya sonuç raporun yeniden düzenlenmesi için ek süre verilebilir",
+     "istisna": "verilecek ek süre ile proje için kullanılmış önceki sürelerin toplamı 36 aydan fazla olamaz",
+     "alinti": "Ancak, sonuç raporu yetersiz bulunan projeler için, proje yürütücülerinin talepte bulunması ve BAP Komisyonu’nun uygun bulması durumunda, bazı çalışmaların yeniden yapılabilmesi veya sonuç raporun yeniden düzenlenmesi için ek süre verilebilir. Ancak, verilecek ek süre ile proje için kullanılmış önceki sürelerin toplamı 36 aydan fazla olamaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Raporu zamanında teslim etmezsem ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Uyarıma rağmen raporu vermemektense ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Projem iptal edilirse demirbaşlarım ne olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Raporum yetersiz çıkarsa yeni proje alabilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Raporumu tekrar düzenlemek için ek süre alabilir miyim?",
+     "kural": 5
+    },
+    {
+     "soru": "Ek süreyle toplam süre 36 ayı geçebilir mi?",
+     "kural": 5
+    }
+   ]
+  },
+  "bap-yonerge_madde_32": {
+   "hash": "68c5f3e553e2",
+   "etiket": "Madde 32",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "proje yürütücü",
+     "kosul": "Öngörülen süre dolmasına rağmen usul ve esaslarda belirtilen yayın (Madde 16’da belirtilen ibareyi içerecek şekilde) ve/veya diğer çıktı şartlarını yerine getirmeyen",
+     "sonuc": "3 yıl süreyle herhangi bir türde yeni bir proje desteği verilmez",
+     "istisna": "",
+     "alinti": "Öngörülen süre dolmasına rağmen usul ve esaslarda belirtilen yayın (Madde 16’da belirtilen ibareyi içerecek şekilde) ve/veya diğer çıktı şartlarını yerine getirmeyen proje yürütücülerine 3 yıl süreyle herhangi bir türde yeni bir proje desteği verilmez."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Proje süresi bittikten sonra makale veya raporu vermemek için ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Çıktı şartlarını yerine getirmeyen proje sahibi yeni proje alabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Yayın vermemekten dolayı kaç yıl yeni proje desteği alınmaz?",
+     "kural": 1
+    },
+    {
+     "soru": "Proje süresi dolduktan sonra çıktı vermemek ne anlama gelir?",
+     "kural": 1
+    },
+    {
+     "soru": "Yeni proje desteği verilmezse ne kadar süre geçmesi gerekir?",
+     "kural": 1
+    }
+   ]
+  },
+  "bap-yonerge_madde_33": {
+   "hash": "ee1dc9b17dcf",
+   "etiket": "Madde 33",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "proje yürütücüsü",
+     "kosul": "Lisansüstü Tez Projesi desteği kapsamında yapılan tezde Madde 16’da belirtilen ibarenin bulunmaması",
+     "sonuc": "1 yıl süre ile herhangi bir türde BAP projesi desteğinden faydalanamaz",
+     "istisna": "",
+     "alinti": "Lisansüstü Tez Projesi desteği kapsamında yapılan tezlerde Madde 16’da belirtilen ibarenin bulunmaması halinde, proje yürütücüsü 1 yıl süre ile herhangi bir türde BAP projesi desteğinden faydalanamaz."
+    },
+    {
+     "kime": "proje yürütücüsü",
+     "kosul": "Madde 16’da belirtilen ibarenin bulunmadığı bir lisansüstü tezden çıkan uluslararası yayında (yayının GAP proje türü yayın şartını sağlayacak özellikte olması gereklidir) ilgili ibarenin bulunması",
+     "sonuc": "yaptırım uygulanmaz",
+     "istisna": "yayının GAP proje türü yayın şartını sağlayacak özellikte olması",
+     "alinti": "Madde 16’da belirtilen ibarenin bulunmadığı bir lisansüstü tezden çıkan uluslararası yayında (yayının GAP proje türü yayın şartını sağlayacak özellikte olması gereklidir) ilgili ibarenin bulunması halinde proje yürütücüsüne yaptırım uygulanmaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Tezimin içinde gerekli cümle yoksa ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Kaç yıl destek alamam?",
+     "kural": 1
+    },
+    {
+     "soru": "Yayınımda cümle varsa ceza uygulanır mı?",
+     "kural": 2
+    },
+    {
+     "soru": "Yayınımın ne gibi özellikte olması lazım?",
+     "kural": 2
+    },
+    {
+     "soru": "Hangi projelerden destek alamam?",
+     "kural": 1
+    }
+   ]
+  },
+  "bap-yonerge_madde_34": {
+   "hash": "6c73b0a08789",
+   "etiket": "Madde 34",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "araştırmacı",
+     "kosul": "Madde 27 ve/veya Madde 28’de belirtilen durumlar nedeniyle BAP Komisyonu tarafından ikinci kez yaptırım uygulanmış olması",
+     "sonuc": "BAP Koordinasyon Birimi’nin sağladığı desteklerden süresiz olarak yararlanamazlar",
+     "istisna": "",
+     "alinti": "Madde 27 ve/veya Madde 28’de belirtilen durumlar nedeniyle BAP Komisyonu tarafından ikinci kez yaptırım uygulanan araştırmacılar BAP Koordinasyon Birimi’nin sağladığı desteklerden süresiz olarak yararlanamazlar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Araştırma projelerinden nasıl yasaklanabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Ceza yediysem destek alabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "İkinci kez yaptırım alınırsa ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Destekten süresiz men edilmek ne demek?",
+     "kural": 1
+    },
+    {
+     "soru": "BAP Komisyonu beni cezalandırırsa destekten mı çıkarılırım?",
+     "kural": 1
+    }
+   ]
+  },
+  "bap-yonerge_madde_35": {
+   "hash": "e437831e306e",
+   "etiket": "Madde 35",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "proje yürütücüsü",
+     "kosul": "proje yürütülürken",
+     "sonuc": "projeyi bilimsel, teknik, idari, hukuki ve mali yönlerden, bu Yönetmelik ve ilgili diğer mevzuata uygun bir şekilde yürütmekten sorumludur",
+     "istisna": "",
+     "alinti": "Proje yürütücüsü, projeyi bilimsel, teknik, idari, hukuki ve mali yönlerden, bu Yönetmelik ve ilgili diğer mevzuata uygun bir şekilde yürütmekten sorumludur."
+    },
+    {
+     "kime": "yürütücü ve diğer proje görevlileri",
+     "kosul": "proje ödeneğinin proje amaçlarına uygun, etkin ve verimli olarak kullanılmaması sonucu her türlü zarar doğarsa",
+     "sonuc": "zararı kusuru ölçüsünde gidermekle yükümlüdür",
+     "istisna": "",
+     "alinti": "Yürütücü ve diğer proje görevlileri proje ödeneğinin proje amaçlarına uygun, etkin ve verimli olarak kullanılmamasından doğacak her türlü zararı kusuru ölçüsünde gidermekle yükümlüdür."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Projeyi nasıl yürütmem lazım?",
+     "kural": 1
+    },
+    {
+     "soru": "Proje parasıyla ne yapabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Proje bütçesini yanlış kullanırsam ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Projeye çalışan herkes mi sorumludur?",
+     "kural": 2
+    },
+    {
+     "soru": "Hata yaparsam ne kadar öderim?",
+     "kural": 2
+    }
+   ]
+  },
+  "bap-yonerge_madde_36": {
+   "hash": "0633e675d6c1",
+   "etiket": "Madde 36",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "yönergeye tabi herkes",
+     "kosul": "yönergede belirtilmeyen hususlar söz konusu olduğunda",
+     "sonuc": "“Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmelik” hükümleri ile genel mevzuat hükümleri uygulanır",
+     "istisna": "",
+     "alinti": "Yönergede belirtilmeyen hususlarda “Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmelik” hükümleri ile genel mevzuat hükümleri uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönergede yazmayan bir konu için ne yaparız?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönergede yoksa hangi kurallar geçerli olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Eksik bir konu varsa hangi yönetmelikle çözülür?",
+     "kural": 1
+    }
+   ]
+  },
+  "bap-yonerge_madde_37": {
+   "hash": "9757c0eb23ca",
+   "etiket": "Madde 37",
+   "baslik": "Yürürlükten Kaldırma",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Bilimsel Araştırma Projeleri Uygulama Yönergesi",
+     "kosul": "",
+     "sonuc": "yürürlükten kaldırılmıştır",
+     "istisna": "",
+     "alinti": "İstanbul Teknik Üniversitesi Senatosunun 15.06.2017 Tarih ve 654 sayılı toplantı kararı ile kabul edilen “İstanbul Teknik Üniversitesi Bilimsel Araştırma Projeleri Uygulama Yönergesi” ve ilgili değişiklikleri yürürlükten kaldırılmıştır."
+    }
+   ],
+   "sorular": []
+  },
+  "bap-yonerge_madde_38": {
+   "hash": "8163d5f07182",
+   "etiket": "Madde 38",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Senatosu",
+     "kosul": "yönergenin onaylanması",
+     "sonuc": "onaylandığı tarihte yürürlüğe girer",
+     "istisna": "",
+     "alinti": "İstanbul Teknik Üniversitesi Senatosu’nun onayladığı tarihte yürürlüğe girer."
+    }
+   ],
+   "sorular": []
+  },
+  "bap-yonerge_madde_39": {
+   "hash": "e3dcfcd4ecf1",
+   "etiket": "Madde 39",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörü",
+     "kosul": "",
+     "sonuc": "Bu yönergenin hükümleri yürütülür",
+     "istisna": "",
+     "alinti": "Bu yönerge hükümleri İstanbul Teknik Üniversitesi Rektörü tarafından yürütülür."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu kuralları kim uyguluyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Rektörün bu yönergeye ne göreci var?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönergeyi kim yürütür?",
+     "kural": 1
+    }
+   ]
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "genel": false,
+  "grup": "doktora araştırmacıları ve BAP projeleri",
+  "anahtar": [
+   "doktora",
+   "araştırmacı",
+   "bap",
+   "proje yürütücüsü",
+   "proje ekibi",
+   "bap komisyonu",
+   "bap koordinasyon birimi",
+   "proje başvurusu",
+   "ara raporu",
+   "sonuç raporu",
+   "proje bütçesi",
+   "telif hakları"
+  ]
+ }
+}

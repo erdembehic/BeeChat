@@ -169,7 +169,83 @@
    ]
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "derece-esaslar_madde_b1#1",
+   "b": "derece-esaslar_madde_b1#13",
+   "tur": "paralel"
+  },
+  {
+   "a": "derece-esaslar_madde_b1#1",
+   "b": "derece-esaslar_madde_b1#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "derece-esaslar_madde_b1#10",
+   "b": "derece-esaslar_madde_b1#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "derece-esaslar_madde_b1#10",
+   "b": "derece-esaslar_madde_b1#17",
+   "tur": "paralel"
+  },
+  {
+   "a": "derece-esaslar_madde_b1#11",
+   "b": "derece-esaslar_madde_b1#12",
+   "tur": "sonraki"
+  },
+  {
+   "a": "derece-esaslar_madde_b1#11",
+   "b": "derece-esaslar_madde_b1#17",
+   "tur": "paralel"
+  },
+  {
+   "a": "derece-esaslar_madde_b1#12",
+   "b": "derece-esaslar_madde_b1#17",
+   "tur": "paralel"
+  },
+  {
+   "a": "derece-esaslar_madde_b1#2",
+   "b": "derece-esaslar_madde_b1#14",
+   "tur": "paralel"
+  },
+  {
+   "a": "derece-esaslar_madde_b1#2",
+   "b": "derece-esaslar_madde_b1#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "derece-esaslar_madde_b1#4",
+   "b": "derece-esaslar_madde_b1#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "derece-esaslar_madde_b1#6",
+   "b": "derece-esaslar_madde_b1#15",
+   "tur": "istisna"
+  },
+  {
+   "a": "derece-esaslar_madde_b1#6",
+   "b": "derece-esaslar_madde_b1#7",
+   "tur": "derece"
+  },
+  {
+   "a": "derece-esaslar_madde_b1#6",
+   "b": "derece-esaslar_madde_b1#8",
+   "tur": "tanim"
+  },
+  {
+   "a": "derece-esaslar_madde_b1#7",
+   "b": "derece-esaslar_madde_b1#16",
+   "tur": "paralel"
+  },
+  {
+   "a": "derece-esaslar_madde_b1#7",
+   "b": "derece-esaslar_madde_b1#8",
+   "tur": "tanim"
+  }
+ ],
  "profil": {
   "genel": true,
   "grup": "önlisans ve lisans mezunları",

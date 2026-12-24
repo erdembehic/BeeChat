@@ -191,7 +191,97 @@
    ]
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "beklemeli-hazirlik-esaslar_madde_b1#1",
+   "b": "beklemeli-hazirlik-esaslar_madde_b1#11",
+   "tur": "paralel"
+  },
+  {
+   "a": "beklemeli-hazirlik-esaslar_madde_b1#1",
+   "b": "beklemeli-hazirlik-esaslar_madde_b1#12",
+   "tur": "tanim"
+  },
+  {
+   "a": "beklemeli-hazirlik-esaslar_madde_b1#1",
+   "b": "beklemeli-hazirlik-esaslar_madde_b1#18",
+   "tur": "sonraki"
+  },
+  {
+   "a": "beklemeli-hazirlik-esaslar_madde_b1#18",
+   "b": "beklemeli-hazirlik-esaslar_madde_b1#19",
+   "tur": "sonraki"
+  },
+  {
+   "a": "beklemeli-hazirlik-esaslar_madde_b1#19",
+   "b": "42634_madde_10#17",
+   "tur": "paralel",
+   "kanit": "olmad ünive"
+  },
+  {
+   "a": "beklemeli-hazirlik-esaslar_madde_b1#3",
+   "b": "42634_madde_10#10",
+   "tur": "istisna",
+   "kanit": "yarıy sonun"
+  },
+  {
+   "a": "beklemeli-hazirlik-esaslar_madde_b1#3",
+   "b": "42634_madde_10#11",
+   "tur": "tanim",
+   "kanit": "not ortal"
+  },
+  {
+   "a": "beklemeli-hazirlik-esaslar_madde_b1#3",
+   "b": "42634_madde_10#12",
+   "tur": "tanim",
+   "kanit": "koşul yerin"
+  },
+  {
+   "a": "beklemeli-hazirlik-esaslar_madde_b1#3",
+   "b": "42634_madde_10#3",
+   "tur": "tanim",
+   "kanit": "koşul yerin"
+  },
+  {
+   "a": "beklemeli-hazirlik-esaslar_madde_b1#3",
+   "b": "42634_madde_10#6",
+   "tur": "tanim",
+   "kanit": "koşul yerin"
+  },
+  {
+   "a": "beklemeli-hazirlik-esaslar_madde_b1#3",
+   "b": "42634_madde_10#8",
+   "tur": "tanim",
+   "kanit": "koşul yerin"
+  },
+  {
+   "a": "beklemeli-hazirlik-esaslar_madde_b1#3",
+   "b": "42634_madde_12#4",
+   "tur": "istisna",
+   "kanit": "yarıy sonun"
+  },
+  {
+   "a": "beklemeli-hazirlik-esaslar_madde_b1#3",
+   "b": "42634_madde_9#5",
+   "tur": "istisna",
+   "kanit": "yarıy sonun"
+  },
+  {
+   "a": "beklemeli-hazirlik-esaslar_madde_b1#3",
+   "b": "beklemeli-hazirlik-esaslar_madde_b1#13",
+   "tur": "paralel"
+  },
+  {
+   "a": "beklemeli-hazirlik-esaslar_madde_b1#4",
+   "b": "beklemeli-hazirlik-esaslar_madde_b1#14",
+   "tur": "paralel"
+  },
+  {
+   "a": "beklemeli-hazirlik-esaslar_madde_b1#5",
+   "b": "beklemeli-hazirlik-esaslar_madde_b1#17",
+   "tur": "paralel"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "beklemeli öğrenciler 2. yıl İngilizce hazırlık",

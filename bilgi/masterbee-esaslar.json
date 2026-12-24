@@ -1109,7 +1109,362 @@
    ]
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "masterbee-esaslar_madde_1#1",
+   "b": "masterbee-esaslar_madde_10#1",
+   "tur": "sonraki",
+   "kanit": "öğren ilişk"
+  },
+  {
+   "a": "masterbee-esaslar_madde_1#1",
+   "b": "masterbee-esaslar_madde_10#4",
+   "tur": "sonraki",
+   "kanit": "lisan öğren"
+  },
+  {
+   "a": "masterbee-esaslar_madde_1#1",
+   "b": "masterbee-esaslar_madde_12#1",
+   "tur": "sonraki",
+   "kanit": "progr kapsa"
+  },
+  {
+   "a": "masterbee-esaslar_madde_1#1",
+   "b": "masterbee-esaslar_madde_15#1",
+   "tur": "sonraki",
+   "kanit": "bütün progr"
+  },
+  {
+   "a": "masterbee-esaslar_madde_1#1",
+   "b": "masterbee-esaslar_madde_21#1",
+   "tur": "sonraki",
+   "kanit": "bütün progr"
+  },
+  {
+   "a": "masterbee-esaslar_madde_10#1",
+   "b": "masterbee-esaslar_madde_20#1",
+   "tur": "tanim",
+   "kanit": "mezun hak"
+  },
+  {
+   "a": "masterbee-esaslar_madde_10#2",
+   "b": "masterbee-esaslar_madde_10#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "masterbee-esaslar_madde_10#3",
+   "b": "masterbee-esaslar_madde_9#2",
+   "tur": "paralel",
+   "kanit": "progr çıkar"
+  },
+  {
+   "a": "masterbee-esaslar_madde_10#4",
+   "b": "masterbee-esaslar_madde_21#1",
+   "tur": "sonraki",
+   "kanit": "öğren tamam"
+  },
+  {
+   "a": "masterbee-esaslar_madde_10#4",
+   "b": "masterbee-esaslar_madde_9#2",
+   "tur": "derece",
+   "kanit": "progr çıkar"
+  },
+  {
+   "a": "masterbee-esaslar_madde_10#5",
+   "b": "masterbee-esaslar_madde_12#2",
+   "tur": "paralel",
+   "kanit": "kapsa aldığ"
+  },
+  {
+   "a": "masterbee-esaslar_madde_10#5",
+   "b": "masterbee-esaslar_madde_9#5",
+   "tur": "paralel",
+   "kanit": "trans kredi"
+  },
+  {
+   "a": "masterbee-esaslar_madde_11#1",
+   "b": "masterbee-esaslar_madde_11#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "masterbee-esaslar_madde_11#1",
+   "b": "masterbee-esaslar_madde_11#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "masterbee-esaslar_madde_11#1",
+   "b": "masterbee-esaslar_madde_11#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "masterbee-esaslar_madde_11#1",
+   "b": "masterbee-esaslar_madde_11#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "masterbee-esaslar_madde_11#2",
+   "b": "masterbee-esaslar_madde_11#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "masterbee-esaslar_madde_11#3",
+   "b": "masterbee-esaslar_madde_11#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "masterbee-esaslar_madde_11#4",
+   "b": "masterbee-esaslar_madde_11#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "masterbee-esaslar_madde_12#1",
+   "b": "masterbee-esaslar_madde_11#5",
+   "tur": "istisna",
+   "kanit": "progr kapsa"
+  },
+  {
+   "a": "masterbee-esaslar_madde_12#1",
+   "b": "masterbee-esaslar_madde_12#2",
+   "tur": "derece"
+  },
+  {
+   "a": "masterbee-esaslar_madde_12#2",
+   "b": "masterbee-esaslar_madde_9#5",
+   "tur": "tanim",
+   "kanit": "ortal katıl"
+  },
+  {
+   "a": "masterbee-esaslar_madde_13#1",
+   "b": "masterbee-esaslar_madde_11#5",
+   "tur": "istisna",
+   "kanit": "progr kaydı"
+  },
+  {
+   "a": "masterbee-esaslar_madde_14#1",
+   "b": "masterbee-esaslar_madde_14#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "masterbee-esaslar_madde_14#1",
+   "b": "masterbee-esaslar_madde_14#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "masterbee-esaslar_madde_14#1",
+   "b": "masterbee-esaslar_madde_14#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "masterbee-esaslar_madde_15#1",
+   "b": "masterbee-esaslar_madde_10#4",
+   "tur": "istisna",
+   "kanit": "ilk yarıy"
+  },
+  {
+   "a": "masterbee-esaslar_madde_15#1",
+   "b": "masterbee-esaslar_madde_15#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "masterbee-esaslar_madde_15#1",
+   "b": "masterbee-esaslar_madde_15#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "masterbee-esaslar_madde_15#2",
+   "b": "23368_madde_6#4",
+   "tur": "derece",
+   "kanit": "çalış kaydo"
+  },
+  {
+   "a": "masterbee-esaslar_madde_15#2",
+   "b": "masterbee-esaslar_madde_15#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "masterbee-esaslar_madde_15#3",
+   "b": "23368_madde_6#4",
+   "tur": "derece",
+   "kanit": "eş zaman"
+  },
+  {
+   "a": "masterbee-esaslar_madde_15#3",
+   "b": "masterbee-esaslar_madde_15#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "masterbee-esaslar_madde_15#4",
+   "b": "masterbee-esaslar_madde_22#1",
+   "tur": "sonraki",
+   "kanit": "tüm süreç"
+  },
+  {
+   "a": "masterbee-esaslar_madde_15#4",
+   "b": "masterbee-esaslar_madde_23#1",
+   "tur": "tanim",
+   "kanit": "tüm yeter"
+  },
+  {
+   "a": "masterbee-esaslar_madde_16#1",
+   "b": "masterbee-esaslar_madde_10#5",
+   "tur": "sonraki",
+   "kanit": "kayıt yaptı"
+  },
+  {
+   "a": "masterbee-esaslar_madde_17#2",
+   "b": "masterbee-esaslar_madde_17#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "masterbee-esaslar_madde_17#4",
+   "b": "masterbee-esaslar_madde_17#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "masterbee-esaslar_madde_17#4",
+   "b": "masterbee-esaslar_madde_17#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "masterbee-esaslar_madde_17#6",
+   "b": "masterbee-esaslar_madde_17#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "masterbee-esaslar_madde_19#1",
+   "b": "masterbee-esaslar_madde_15#4",
+   "tur": "sonraki",
+   "kanit": "tüm süreç"
+  },
+  {
+   "a": "masterbee-esaslar_madde_19#1",
+   "b": "masterbee-esaslar_madde_21#1",
+   "tur": "sonraki",
+   "kanit": "öğren işler"
+  },
+  {
+   "a": "masterbee-esaslar_madde_2#1",
+   "b": "23368_madde_19#3",
+   "tur": "derece",
+   "kanit": "yedin yarıy"
+  },
+  {
+   "a": "masterbee-esaslar_madde_2#1",
+   "b": "23368_madde_19#4",
+   "tur": "derece",
+   "kanit": "yedin yarıy"
+  },
+  {
+   "a": "masterbee-esaslar_madde_2#1",
+   "b": "masterbee-esaslar_madde_2#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "masterbee-esaslar_madde_2#1",
+   "b": "masterbee-esaslar_madde_2#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "masterbee-esaslar_madde_2#2",
+   "b": "masterbee-esaslar_madde_2#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "masterbee-esaslar_madde_22#1",
+   "b": "masterbee-esaslar_madde_19#1",
+   "tur": "sonraki",
+   "kanit": "elde edene"
+  },
+  {
+   "a": "masterbee-esaslar_madde_23#1",
+   "b": "masterbee-esaslar_madde_11#4",
+   "tur": "tanim",
+   "kanit": "senat esasl"
+  },
+  {
+   "a": "masterbee-esaslar_madde_24#1",
+   "b": "masterbee-esaslar_madde_24#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "masterbee-esaslar_madde_24#2",
+   "b": "masterbee-esaslar_madde_10#5",
+   "tur": "paralel",
+   "kanit": "öğren madde"
+  },
+  {
+   "a": "masterbee-esaslar_madde_25#1",
+   "b": "masterbee-esaslar_madde_25#2",
+   "tur": "derece"
+  },
+  {
+   "a": "masterbee-esaslar_madde_3#1",
+   "b": "masterbee-esaslar_madde_1#1",
+   "tur": "tanim",
+   "kanit": "bütün progr"
+  },
+  {
+   "a": "masterbee-esaslar_madde_3#1",
+   "b": "masterbee-esaslar_madde_11#5",
+   "tur": "sonraki",
+   "kanit": "bütün progr"
+  },
+  {
+   "a": "masterbee-esaslar_madde_3#1",
+   "b": "masterbee-esaslar_madde_13#1",
+   "tur": "sonraki",
+   "kanit": "bütün progr"
+  },
+  {
+   "a": "masterbee-esaslar_madde_3#1",
+   "b": "masterbee-esaslar_madde_21#1",
+   "tur": "sonraki",
+   "kanit": "bütün progr"
+  },
+  {
+   "a": "masterbee-esaslar_madde_3#1",
+   "b": "masterbee-esaslar_madde_3#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "masterbee-esaslar_madde_3#1",
+   "b": "masterbee-esaslar_madde_3#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "masterbee-esaslar_madde_3#1",
+   "b": "masterbee-esaslar_madde_5#1",
+   "tur": "sonraki",
+   "kanit": "olduk lisan"
+  },
+  {
+   "a": "masterbee-esaslar_madde_4#1",
+   "b": "23368_madde_33#2",
+   "tur": "tanim",
+   "kanit": "progr konte"
+  },
+  {
+   "a": "masterbee-esaslar_madde_5#1",
+   "b": "masterbee-esaslar_madde_5#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "masterbee-esaslar_madde_8#1",
+   "b": "masterbee-esaslar_madde_8#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "masterbee-esaslar_madde_9#1",
+   "b": "masterbee-esaslar_madde_9#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "masterbee-esaslar_madde_9#5",
+   "b": "masterbee-esaslar_madde_24#2",
+   "tur": "paralel",
+   "kanit": "trans kredi"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "bütünleşik yüksek lisans (masterbee)",

@@ -152,21 +152,30 @@ def parents(doc: dict, docs: dict[str, dict], scope: dict[str, list[tuple[str, .
     if doc.get("profil", {}).get("genel"):
         return [no for no, d in docs.items() if d.get("profil", {}).get("genel")]
     name = _words(f"{doc['baslik']} {doc.get('profil', {}).get('grup', '')}")
-    return [no for no, keys in scope.items() if any(_has(name, k) for k in level_keys(docs[no], keys))]
+    name = [w for w in name if w not in ("birim", "birimi", "birimleri", "personel", "personeli")]
+    return [no for no, keys in scope.items() if "ÖĞRETİM" in docs[no]["baslik"]
+            and any(_has(name, k) for k in level_keys(docs[no], keys))]
 
 
 def inherit_scope(scope: dict[str, list[tuple[str, ...]]], docs: dict[str, dict],
                   children: dict[str, dict]) -> dict[str, list[tuple[str, ...]]]:
     """Senato esasları ve rehberler: adı ya da grubu bir yönetmeliğin düzeyini anıyorsa ("lisansüstü", "hazırlık") onun
-    kelimelerini devralır; kendi önerilen kelimeleri de eklenir. Genel belgeler ve hiç kelimesi olmayanlar listelenmez."""
+    kelimelerini devralır; kendi önerilen kelimeleri de eklenir. Genel belgeler ve hiç kelimesi olmayanlar listelenmez.
+    `kapsam`: belge listesinde elle verilen kelimeler (KKTC yerleşkesi, laboratuvar); `yasam`: yurt, burs gibi herkese açık
+    öğrenci yaşamı belgesi, bir düzeye bağlı değilse sınırlanmaz; `idari`: düzey devralmaz."""
     usual = [_words(" ".join(r["alinti"] for r in a["kurallar"])) for no, d in docs.items()
              if d.get("profil", {}).get("genel") for a in d["maddeler"].values()]
     out = {}
     for no, d in children.items():
         p = d.get("profil", {})
-        if p.get("genel"):
+        if p.get("genel") and not d.get("kapsam"):
             continue
-        keys = {k for parent in parents(d, docs, scope) for k in scope[parent]}
+        if d.get("kapsam"):
+            out[no] = sorted((w,) for w in d["kapsam"])
+            continue
+        keys = set() if d.get("idari") else {k for parent in parents(d, docs, scope) for k in scope[parent]}
+        if d.get("yasam") and not keys:
+            continue
         for x in p.get("anahtar", []):
             k = tuple(w[:6] for w in _words(x))
             if k and sum(_has(t, k) for t in usual) <= 0.03 * len(usual):

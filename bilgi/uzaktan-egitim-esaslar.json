@@ -787,7 +787,191 @@
    "sorular": []
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "uzaktan-egitim-esaslar_madde_1#2",
+   "b": "uzaktan-egitim-esaslar_madde_2#2",
+   "tur": "tanim",
+   "kanit": "dersl uzakt"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_11#1",
+   "b": "uzaktan-egitim-esaslar_madde_11#4",
+   "tur": "istisna"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_11#2",
+   "b": "uzaktan-egitim-esaslar_madde_11#4",
+   "tur": "istisna"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_11#3",
+   "b": "uzaktan-egitim-esaslar_madde_11#4",
+   "tur": "istisna"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_13#1",
+   "b": "22644_madde_14#10",
+   "tur": "istisna",
+   "kanit": "içi çalış"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_13#1",
+   "b": "22644_madde_14#16",
+   "tur": "istisna",
+   "kanit": "içi çalış"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_13#1",
+   "b": "22644_madde_20#2",
+   "tur": "tanim",
+   "kanit": "içi çalış"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_13#1",
+   "b": "22644_madde_23#18",
+   "tur": "tanim",
+   "kanit": "yarıy içi"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_13#2",
+   "b": "22644_madde_23#19",
+   "tur": "tanim",
+   "kanit": "notun katkı"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_13#3",
+   "b": "22644_madde_23#17",
+   "tur": "tanim",
+   "kanit": "sınav kısa"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_13#4",
+   "b": "uzaktan-egitim-esaslar_madde_13#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_13#5",
+   "b": "uzaktan-egitim-esaslar_madde_13#1",
+   "tur": "derece"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_15#1",
+   "b": "22644_madde_24#1",
+   "tur": "sonraki",
+   "kanit": "mazer sınav"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_15#1",
+   "b": "22644_madde_24#3",
+   "tur": "sonraki",
+   "kanit": "öğren mazer"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_15#1",
+   "b": "22644_madde_24#4",
+   "tur": "tanim",
+   "kanit": "mazer sınav"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_15#1",
+   "b": "uzaktan-egitim-esaslar_madde_15#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_2#4",
+   "b": "2547_madde_44#44",
+   "tur": "tanim",
+   "kanit": "mater hazır"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_3#1",
+   "b": "2547_madde_44#44",
+   "tur": "sonraki",
+   "kanit": "öğret ilişk"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_5#1",
+   "b": "uzaktan-egitim-esaslar_madde_1#2",
+   "tur": "paralel",
+   "kanit": "progr bazı"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_5#1",
+   "b": "uzaktan-egitim-esaslar_madde_5#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_5#1",
+   "b": "uzaktan-egitim-esaslar_madde_6#1",
+   "tur": "paralel",
+   "kanit": "örgün eğiti"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_5#1",
+   "b": "uzaktan-egitim-esaslar_madde_6#2",
+   "tur": "paralel",
+   "kanit": "dersi topla"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_5#2",
+   "b": "uzaktan-egitim-esaslar_madde_1#2",
+   "tur": "paralel",
+   "kanit": "progr bazı"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_5#2",
+   "b": "uzaktan-egitim-esaslar_madde_5#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_5#2",
+   "b": "uzaktan-egitim-esaslar_madde_6#1",
+   "tur": "paralel",
+   "kanit": "örgün eğiti"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_5#2",
+   "b": "uzaktan-egitim-esaslar_madde_6#2",
+   "tur": "paralel",
+   "kanit": "dersi topla"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_5#3",
+   "b": "uzaktan-egitim-esaslar_madde_5#4",
+   "tur": "istisna"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_5#3",
+   "b": "uzaktan-egitim-esaslar_madde_5#6",
+   "tur": "istisna"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_5#4",
+   "b": "uzaktan-egitim-esaslar_madde_5#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_7#1",
+   "b": "uzaktan-egitim-esaslar_madde_7#2",
+   "tur": "derece"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_7#1",
+   "b": "uzaktan-egitim-esaslar_madde_7#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_7#2",
+   "b": "uzaktan-egitim-esaslar_madde_7#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "uzaktan-egitim-esaslar_madde_9#3",
+   "b": "uzaktan-egitim-esaslar_madde_9#4",
+   "tur": "sonraki"
+  }
+ ],
  "profil": {
   "genel": true,
   "grup": "lisans ve lisansüstü uzaktan eğitim",

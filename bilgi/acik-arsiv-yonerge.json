@@ -1,0 +1,1201 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ AKADEMİK AÇIK ARŞİV YÖNERGESİ",
+ "maddeler": {
+  "acik-arsiv-yonerge_madde_1": {
+   "hash": "068f0d80aa18",
+   "etiket": "Madde 1",
+   "baslik": "Başlangıç Hükümleri Amaç",
+   "kurallar": [
+    {
+     "kime": "İTÜ mensupları",
+     "kosul": "bilim ve teknolojiyi üretme ve geliştirme odaklı bilgi birikimine ait çıktılar",
+     "sonuc": "çıktıların erişilebilirliği, görünürlüğü, kullanımı ve etkisi arttırılmak",
+     "istisna": "",
+     "alinti": "a. İstanbul Teknik Üniversitesi (İTÜ) mensuplarının bilim ve teknolojiyi üretme ve geliştirme odaklı bilgi birikimine ait çıktıların erişilebilirliğini, görünürlüğünü, kullanımını ve etkisini arttırmak"
+    },
+    {
+     "kime": "İTÜ",
+     "kosul": "İTÜ adresli bilimsel çıktılar",
+     "sonuc": "çıktılar korunmak, arşivlemek ve telifine uygun olarak açık erişime sunmak ve toplumla paylaşarak bilginin etkinliğinin artırılmak",
+     "istisna": "",
+     "alinti": "b. İTÜ adresli bilimsel çıktıları korumak, arşivlemek ve telifine uygun olarak açık erişime sunmak ve toplumla paylaşarak bilginin etkinliğinin artırmak"
+    },
+    {
+     "kime": "İTÜ",
+     "kosul": "Açık Arşivler Girişimi Üst Veri Harmanlama Protokolü (OAI-PMH) standartlarına uygun olarak",
+     "sonuc": "ulusal ve uluslararası harmanlama sistemlerine üst veri sağlamak",
+     "istisna": "",
+     "alinti": "c. Açık Arşivler Girişimi Üst Veri Harmanlama Protokolü (Protocol for Metadata Harvesting (OAI-PMH)) standartlarına uygun olarak ulusal ve uluslararası harmanlama sistemlerine üst veri sağlamak amaçlanmaktadır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Benim yazdığım makaleyi herkes okuyabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaptığım araştırmayı internetten erişilebilir hale getirebilir misiniz?",
+     "kural": 1
+    },
+    {
+     "soru": "Çalışmalarımın görünürlüğünü nasıl artırabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Üniversiteye ait çalışmalarınızı saklayabilir misiniz?",
+     "kural": 2
+    },
+    {
+     "soru": "Araştırma çıktılarımı gizli tutabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Diğer sistemlerle çalışmalarımı paylaşabilir misiniz?",
+     "kural": 3
+    }
+   ]
+  },
+  "acik-arsiv-yonerge_madde_2": {
+   "hash": "8c485fae004c",
+   "etiket": "Madde 2",
+   "baslik": "Kapsam",
+   "kurallar": [
+    {
+     "kime": "üniversite mensupları",
+     "kosul": "üniversitede çalıştıkları süre içinde ürettikleri ve üniversite tarafından doğrudan veya dolaylı olarak desteklenen akademik çalışmaları ve veriler",
+     "sonuc": "İTÜ Akademik Açık Arşiv kapsamına girer",
+     "istisna": "",
+     "alinti": "İTÜ Akademik Açık Arşiv, üniversite mensuplarının, üniversitede çalıştıkları süre içinde ürettikleri, üniversitemizce doğrudan veya dolaylı olarak desteklenen tüm akademik çalışmaları ve verilerini kapsar."
+    },
+    {
+     "kime": "İTÜ Akademik Açık Arşiv içeriği",
+     "kosul": "bilimsel dergilerde yayımlanmış makaleler",
+     "sonuc": "kapsamda yer alır",
+     "istisna": "",
+     "alinti": "a. Bilimsel dergilerde yayımlanmış makaleler,"
+    },
+    {
+     "kime": "İTÜ Akademik Açık Arşiv içeriği",
+     "kosul": "yayımlanma aşamasında olan makaleler",
+     "sonuc": "kapsamda yer alır",
+     "istisna": "",
+     "alinti": "b. Yayımlanma aşamasında olan makaleler,"
+    },
+    {
+     "kime": "İTÜ Akademik Açık Arşiv içeriği",
+     "kosul": "tezler (yüksek lisans, doktora)",
+     "sonuc": "kapsamda yer alır",
+     "istisna": "",
+     "alinti": "c. Tezler (yüksek lisans, doktora),"
+    },
+    {
+     "kime": "İTÜ Akademik Açık Arşiv içeriği",
+     "kosul": "konferans bildirisi ve sunumlar",
+     "sonuc": "kapsamda yer alır",
+     "istisna": "",
+     "alinti": "d. Konferans bildirisi ve sunumlar,"
+    },
+    {
+     "kime": "İTÜ Akademik Açık Arşiv içeriği",
+     "kosul": "kitap bölümleri",
+     "sonuc": "kapsamda yer alır",
+     "istisna": "",
+     "alinti": "f. Kitap bölümleri,"
+    },
+    {
+     "kime": "İTÜ Akademik Açık Arşiv içeriği",
+     "kosul": "seminer metinleri",
+     "sonuc": "kapsamda yer alır",
+     "istisna": "",
+     "alinti": "g. Seminer metinleri,"
+    },
+    {
+     "kime": "İTÜ Akademik Açık Arşiv içeriği",
+     "kosul": "araştırma raporları",
+     "sonuc": "kapsamda yer alır",
+     "istisna": "",
+     "alinti": "h. Araştırma raporları,"
+    },
+    {
+     "kime": "İTÜ Akademik Açık Arşiv içeriği",
+     "kosul": "proje raporları",
+     "sonuc": "kapsamda yer alır",
+     "istisna": "",
+     "alinti": "i. Proje raporları,"
+    },
+    {
+     "kime": "İTÜ Akademik Açık Arşiv içeriği",
+     "kosul": "teknik dokümanlar",
+     "sonuc": "kapsamda yer alır",
+     "istisna": "",
+     "alinti": "j. Teknik dokümanlar,"
+    },
+    {
+     "kime": "İTÜ Akademik Açık Arşiv içeriği",
+     "kosul": "araştırma verileri ve setleri",
+     "sonuc": "kapsamda yer alır",
+     "istisna": "",
+     "alinti": "k. Araştırma verileri ve setleri,"
+    },
+    {
+     "kime": "İTÜ Akademik Açık Arşiv içeriği",
+     "kosul": "patent belgeleri",
+     "sonuc": "kapsamda yer alır",
+     "istisna": "",
+     "alinti": "l. Patent belgeleri,"
+    },
+    {
+     "kime": "İTÜ Akademik Açık Arşiv içeriği",
+     "kosul": "açık ders materyalleri",
+     "sonuc": "kapsamda yer alır",
+     "istisna": "",
+     "alinti": "m. Açık ders materyalleri,"
+    },
+    {
+     "kime": "İTÜ Akademik Açık Arşiv içeriği",
+     "kosul": "video ve ses kayıtları",
+     "sonuc": "kapsamda yer alır",
+     "istisna": "",
+     "alinti": "n. Video ve ses kayıtları,"
+    },
+    {
+     "kime": "İTÜ Akademik Açık Arşiv içeriği",
+     "kosul": "yaratıcı çalışmaların görselleri",
+     "sonuc": "kapsamda yer alır",
+     "istisna": "",
+     "alinti": "o. Yaratıcı çalışmaların görselleri,"
+    },
+    {
+     "kime": "İTÜ Akademik Açık Arşiv içeriği",
+     "kosul": "kurumsal resim, haber, etkinlik afişi ve fotoğrafları",
+     "sonuc": "kapsamda yer alır",
+     "istisna": "",
+     "alinti": "p. Kurumsal resim, haber, etkinlik afişi ve fotoğrafları,"
+    },
+    {
+     "kime": "İTÜ Akademik Açık Arşiv içeriği",
+     "kosul": "müzik materyalleri",
+     "sonuc": "kapsamda yer alır",
+     "istisna": "",
+     "alinti": "q. Müzik materyalleri,"
+    },
+    {
+     "kime": "İTÜ Akademik Açık Arşiv içeriği",
+     "kosul": "tasarım çalışmaları",
+     "sonuc": "kapsamda yer alır",
+     "istisna": "",
+     "alinti": "r. Tasarım çalışmalarından oluşmaktadır."
+    },
+    {
+     "kime": "İTÜ Akademik Açık Arşiv",
+     "kosul": "İçeriği",
+     "sonuc": "İTÜ Akademik Açık Arşiv içeriği;",
+     "istisna": "",
+     "alinti": "İTÜ Akademik Açık Arşiv içeriği;"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Benim çalışmalarımı açık arşive koyabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Tezim buraya yüklenebilir mi?",
+     "kural": 4
+    },
+    {
+     "soru": "Ders notlarımı buraya ekleyebilir miyim?",
+     "kural": 13
+    },
+    {
+     "soru": "Proje raporumu buraya koyabilir miyim?",
+     "kural": 9
+    },
+    {
+     "soru": "Makalemi buraya yükleyebilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Patentim buraya girer mi?",
+     "kural": 12
+    },
+    {
+     "soru": "Sunumumu buraya ekleyebilir miyim?",
+     "kural": 5
+    }
+   ]
+  },
+  "acik-arsiv-yonerge_madde_3": {
+   "hash": "023bdc65abb3",
+   "etiket": "Madde 3",
+   "baslik": "Dayanak",
+   "kurallar": [
+    {
+     "kime": "Yükseköğretim kurumları",
+     "kosul": "",
+     "sonuc": "Yüksek düzeyde bilimsel çalışma ve araştırma yapmak, bilgi ve teknoloji üretmek, bilim verilerini yaymak, ulusal alanda gelişme ve kalkınmaya destek olmak, yurt içi ve yurt dışı kurumlarla iş birliği yapmak suretiyle bilim dünyasının seçkin bir üyesi haline gelmek, evrensel ve çağdaş gelişmeye katkıda bulunmak",
+     "istisna": "",
+     "alinti": "Yükseköğretim kurumları olarak yüksek düzeyde bilimsel çalışma ve araştırma yapmak, bilgi ve teknoloji üretmek, bilim verilerini yaymak, ulusal alanda gelişme ve kalkınmaya destek olmak, yurt içi ve yurt dışı kurumlarla iş birliği yapmak suretiyle bilim dünyasının seçkin bir üyesi haline gelmek, evrensel ve çağdaş gelişmeye katkıda bulunmaktır."
+    },
+    {
+     "kime": "Yükseköğretim kurumları",
+     "kosul": "",
+     "sonuc": "Türk toplumunun yaşam düzeyini yükseltici ve kamuoyunu aydınlatıcı bilim verilerini söz, yazı ve diğer araçlarla yaymak",
+     "istisna": "",
+     "alinti": "Türk toplumunun yaşam düzeyini yükseltici ve kamuoyunu aydınlatıcı bilim verilerini söz, yazı ve diğer araçlarla yaymak."
+    },
+    {
+     "kime": "Öğretim elemanları",
+     "kosul": "Bilimsel yayınları için",
+     "sonuc": "Üniversitelerde ve Yükseköğretim Kurulu'nda özel arşiv tutulur",
+     "istisna": "",
+     "alinti": "Öğretim elemanlarının bilimsel yayınları için üniversitelerde ve Yükseköğretim Kurulu'nda özel arşiv tutulur."
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "2547 sayılı Yükseköğretim Kanunu'nun 4/c, 12/c, 42/c ve 42/d maddeleri ile Yüksek Öğretim Kurulu (YÖK) Açık Bilim Politikası ile dayanmak",
+     "sonuc": "yönerge hazırlanmıştır",
+     "istisna": "",
+     "alinti": "Bu yönerge, 2547 sayılı Yükseköğretim Kanunu'nun 4/c, 12/c, 42/c ve 42/d maddeleri ile Yüksek Öğretim Kurulu (YÖK) Açık Bilim Politikasına dayanılarak hazırlanmıştır."
+    },
+    {
+     "kime": "her öğretim elemanı",
+     "kosul": "bilimsel araştırmalarının, yayınlarının ve verdiği dersleriyle yönettiği seminerlerin ve uygulamaların listesi; yurt içinde ve dışında yapılan bilimsel kongrelerdeki tebliğlerin birer örneği",
+     "sonuc": "bağlı bulunduğu birim yöneticisinin aracılığıyla rektörlüğe sunmak zorundadır",
+     "istisna": "",
+     "alinti": "Her öğretim elemanı, bilimsel araştırmalarının, yayınlarının ve verdiği dersleriyl yönettiği seminerlerin ve uygulamaların listesini, yurt içinde ve dışında yapılan bilimsel kongrelerdeki tebliğlerin birer örneğini, bağlı bulunduğu birim yöneticisinin aracılığıyla rektörlüğe sunmak zorundadır."
+    },
+    {
+     "kime": "yayımlanmayan eserler",
+     "kosul": "yayımlanmayan eserler",
+     "sonuc": "daktilo ile yazılmış birer kopyası verilir",
+     "istisna": "",
+     "alinti": "Yayımlanmayan eserlerin daktilo ile yazılmış birer kopyası verilir."
+    },
+    {
+     "kime": "eser sahibi",
+     "kosul": "5846 sayılı Fikir ve Sanat Eserleri Kanunu",
+     "sonuc": "eser sahibine tanıdığı haklar saklıdır",
+     "istisna": "",
+     "alinti": "5846 sayılı Fikir ve Sanat Eserleri Kanununun eser sahibine tanıdığı haklar saklıdır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Araştırmalarımı ve yayınlarımı nerede saklatabilirim?",
+     "kural": 3
+    },
+    {
+     "soru": "Derslerim ve seminerlerimin listesiyle ilgili ne yapmalıyım?",
+     "kural": null
+    },
+    {
+     "soru": "Yayımlanmamış makalemi daktilo ile yazıp vermek zorunlu mu?",
+     "kural": null
+    },
+    {
+     "soru": "Üniversite bilim verilerini nasıl paylaşabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Kamuoyunu bilimle nasıl aydınlatabilir?",
+     "kural": 2
+    }
+   ]
+  },
+  "acik-arsiv-yonerge_madde_4": {
+   "hash": "0a71d8996498",
+   "etiket": "Madde 4",
+   "baslik": "Tanımlar",
+   "kurallar": [
+    {
+     "kime": "İTÜ Akademik Açık Arşivi",
+     "kosul": "",
+     "sonuc": "Açık arşiv olarak tanımlanır",
+     "istisna": "",
+     "alinti": "a. Açık arşiv: İTÜ Akademik Açık Arşivi,"
+    },
+    {
+     "kime": "araştırmacılar",
+     "kosul": "kamu kaynakları ile üretilmiş bilimsel yayınların tam metinlerine erişmek istediklerinde",
+     "sonuc": "finansal, yasal ve teknik engeller olmaksızın kamuya açık internet aracılığıyla ücretsiz erişebilirler",
+     "istisna": "",
+     "alinti": "b. Açık erişim: Genel anlamda araştırmacıların, kamu kaynakları ile üretilmiş bilimsel yayınların tam metinlerine finansal, yasal ve teknik engeller olmaksızın kamuya açık internet aracılığıyla ücretsiz erişebilmelerini ifade eder."
+    },
+    {
+     "kime": "üniversite mensubu tarafından üretilmiş akademik çalışmaların dijital kopyaları",
+     "kosul": "İTÜ açık erişim arşivi kapsamında",
+     "sonuc": "herhangi bir ücret ödemeden, engelsiz bir biçimde erişime açılır",
+     "istisna": "",
+     "alinti": "İTÜ açık erişim arşivi ise üniversite mensubu tarafından üretilmiş akademik çalışmaların dijital kopyalarına herhangi bir ücret ödemeden, engelsiz bir biçimde erişimi ifade eder."
+    },
+    {
+     "kime": "İlgili çalışmalar",
+     "kosul": "öncelikle hakem değerlendirmesinden geçerek yayımlama hakkı kazanmışsa",
+     "sonuc": "makaleleri, konferans bildirilerini, proje çıktılarını, açık ders materyallerini vb. kapsar",
+     "istisna": "",
+     "alinti": "İlgili çalışmalar öncelikle hakem değerlendirmesinden geçerek yayımlanma hakkı kazanmış makaleleri, konferans bildirilerini, proje çıktılarını, açık ders materyallerini vb.,"
+    },
+    {
+     "kime": "Bir üniversite mensubunun araştırma faaliyetleri sonucu ortaya çıkan tüm çalışmaları",
+     "kosul": "",
+     "sonuc": "Akademik çalışmalar olarak tanımlanır",
+     "istisna": "",
+     "alinti": "c. Akademik çalışmalar: Bir üniversite mensubunun araştırma faaliyetleri sonucu ortaya çıkan tüm çalışmalarını,"
+    },
+    {
+     "kime": "İTÜ'nün Daire Başkanlıkları ve Genel Sekreterliğe bağlı birimleri",
+     "kosul": "",
+     "sonuc": "İdari birimler olarak tanımlanır",
+     "istisna": "",
+     "alinti": "d. İdari birimler: İTÜ'nün Daire Başkanlıkları ve Genel Sekreterliğe bağlı birimleri,"
+    },
+    {
+     "kime": "İTÜ'nün ürettiği, bilimsel çıktılar",
+     "kosul": "elektronik ortamda toplanmak, saklanmak, indekslenmek, uzun dönem korunmak ve telifine uygun olarak dağıtımının sağlanmak üzere",
+     "sonuc": "İTÜ Akademik Açık Arşiv hizmetler bütününü oluşturur",
+     "istisna": "",
+     "alinti": "e. İTÜ Akademik Açık Arşiv: İTÜ'nün ürettiği, bilimsel çıktıların elektronik ortamda toplandığı, saklandığı, indekslendiği, uzun dönem korunduğu ve telifine uygun olarak dağıtımının sağlandığı hizmetler bütününü,"
+    },
+    {
+     "kime": "İTÜ Kütüphane ve Dokümantasyon Daire Başkanlığı",
+     "kosul": "",
+     "sonuc": "Kütüphane olarak tanımlanır",
+     "istisna": "",
+     "alinti": "f. Kütüphane: İTÜ Kütüphane ve Dokümantasyon Daire Başkanlığını,"
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "",
+     "sonuc": "Üniversite olarak tanımlanır",
+     "istisna": "",
+     "alinti": "g. Üniversite: İstanbul Teknik Üniversitesini,"
+    },
+    {
+     "kime": "İTÜ akademik ve idari personeli, doktora, yüksek lisans ve lisans öğrencileri",
+     "kosul": "",
+     "sonuc": "Üniversite mensubu olarak tanımlanır",
+     "istisna": "",
+     "alinti": "h. Üniversite mensubu: İTÜ akademik ve idari personelini, doktora, yüksek lisans ve lisans öğrencileri,"
+    },
+    {
+     "kime": "araştırmacılar",
+     "kosul": "kamu kaynakları ile üretilmiş eğitim ve bilimsel yayınların tam metinlerine erişmek istediklerinde",
+     "sonuc": "finansal, yasal ve teknik engeller olmaksızın kamuya açık internet aracılığıyla ücretsiz erişebilirler",
+     "istisna": "",
+     "alinti": "i. Açık erişim: Genel anlamda araştırmacıların, kamu kaynakları ile üretilmiş eğitim ve bilimsel yayınların tam metinlerine finansal, yasal ve teknik engeller olmaksızın kamuya açık internet aracılığıyla ücretsiz erişebilmelerini ifade eder."
+    },
+    {
+     "kime": "üniversite mensubu tarafından üretilmiş akademik çalışmaların dijital kopyaları",
+     "kosul": "İTÜ açık erişim arşivi kapsamında",
+     "sonuc": "herhangi bir ücret ödemeden, engelsiz bir biçimde erişime açılır",
+     "istisna": "",
+     "alinti": "İTÜ açık erişim arşivi ise üniversite mensubu tarafından üretilmiş akademik çalışmaların dijital kopyalarına herhangi bir ücret ödemeden, engelsiz bir biçimde erişimi ifade eder."
+    },
+    {
+     "kime": "Bir üniversite mensubunun araştırma faaliyetleri sonucu ortaya çıkan tüm çalışmaları",
+     "kosul": "",
+     "sonuc": "Akademik çalışmalar olarak tanımlanır",
+     "istisna": "",
+     "alinti": "j. Akademik çalışmalar: Bir üniversite mensubunun araştırma faaliyetleri sonucu ortaya çıkan tüm çalışmalarını,"
+    },
+    {
+     "kime": "Bir üniversite mensubunun bilimsel katkı sağladığı akademik çalışması",
+     "kosul": "Akademik Açık Arşiv'de depolanmak üzere",
+     "sonuc": "Arşivleme süreci ifade edilir",
+     "istisna": "",
+     "alinti": "k. Arşivleme: Bir üniversite mensubunun bilimsel katkı sağladığı akademik çalışmasının Akademik Açık Arşiv'de depolanması sürecini ifade etmektedir."
+    },
+    {
+     "kime": "Akademik çalışmaların hakem denetiminden geçmiş biçimleri",
+     "kosul": "ivedi arşivleme kapsamında",
+     "sonuc": "ivedilikle depolanır ve depolanan bu akademik çalışmanın ambargo yoksa hemen, ambargo varsa ambargo süresinin bitiminden sonra otomatik olarak erişime açılır",
+     "istisna": "ambargo süresi altı [6] ayı geçmeyecektir",
+     "alinti": "1. İvedi arşivleme: Akademik çalışmaların hakem denetiminden geçmiş biçimlerinin ivedilikle depolamasını ve depolanan bu akademik çalışmanın ambargo yoksa hemen, ambargo varsa ambargo süresinin bitiminden sonra otomatik olarak erişime açılmasını ifade eder (ambargo süresi altı [6] ayı geçmeyecektir)."
+    },
+    {
+     "kime": "Üniversite mensubu",
+     "kosul": "bilimsel dergilerde yayımladığı, kongre-konferans gibi farklı etkinliklerde sunduğu çalışmalarının birer kopyasını Akademik Açık Arşiv'e koymak ve açık erişime açmak istediğinde",
+     "sonuc": "Kişisel arşivleme süreci ifade edilir",
+     "istisna": "",
+     "alinti": "2. Kişisel arşivleme: Üniversite mensubunun, bilimsel dergilerde yayımladığı, kongre- konferans gibi farklı etkinliklerde sunduğu çalışmalarının birer kopyasını Akademik Açık Arşiv'e koyması ve açık erişime açması sürecini ifade eder."
+    },
+    {
+     "kime": "Araştırma sonuçları",
+     "kosul": "telif ve ulusal güvenlik gibi gerekçelerle belli bir süre erişime kapalı tutulmak istenildiğinde",
+     "sonuc": "Ambargo uygulanır",
+     "istisna": "",
+     "alinti": "3. Ambargo: Araştırma sonuçlarının telif ve ulusal güvenlik gibi gerekçelerle belli bir süre erişime kapalı olmasıdır"
+    },
+    {
+     "kime": "Eserlerin tam metinleri",
+     "kosul": "üniversite tarafından kabul edilen nedenlerle belli sürelerle Akademik Açık Arşiv'de erişime açılmaktan muaf tutulmak istenildiğinde",
+     "sonuc": "en az 6, en çok 36 aya kadar erişime açılmaktan muaf tutulur",
+     "istisna": "",
+     "alinti": "Eserlerin tam metinlerinin üniversite tarafından kabul edilen nedenlerle belli sürelerle (en az 6, en çok 36 aya kadar) Akademik Açık Arşiv'de erişime açılmaktan muaf tutulmasını ifade eder."
+    },
+    {
+     "kime": "meta veri ve tam metin",
+     "kosul": "Açık Erişimde",
+     "sonuc": "web ortamında görünür ve erişilebilir",
+     "istisna": "",
+     "alinti": "Açık Erişimde; meta veri ve tam metin, web ortamında görünür ve erişilebilir."
+    },
+    {
+     "kime": "meta veriler",
+     "kosul": "Ambargolu erişimde",
+     "sonuc": "görünür ve erişilebilir, ancak tam metin ambargo sürecinin sonuna kadar erişilebilir değildir",
+     "istisna": "",
+     "alinti": "Ambargolu erişimde; meta veriler görünür, erişilebilir, ancak tam metin ambargo sürecinin sonuna kadar erişilebilir değildir."
+    },
+    {
+     "kime": "Avrupa Komisyonu",
+     "kosul": "Nisan 2018'de ayrıntılarını açıkladığı",
+     "sonuc": "Avrupa Açık Bilim Bulutu (European Open Science Cloud – EOSC) projesi hedefler",
+     "istisna": "",
+     "alinti": "l. Avrupa Açık Bilim Bulutu (European Open Science Cloud – EOSC): Avrupa Komisyonu’nun Nisan 2018’de ayrıntılarını açıkladığı, Avrupa Birliği’ndeki araştırmacılar ve bilim-teknoloji uzmanlarının akademik dergi ve kitaplarda “gömülü” verisinin toplanmasını ve bu verilerin herkesin kullanımına açılmasını hedefleyen bir projedir."
+    },
+    {
+     "kime": "araştırma verisi yönetimi veya Avrupa Açık Bilim Bulutu ile ilgili girişimlerde yer alanlar",
+     "kosul": "",
+     "sonuc": "FAIR prensipleri, verinin Findable (bulunabilir), Accessible (erişilebilir), Interoperable (birlikte çalışabilir) ve Reusable (yeniden kullanılabilir) olması prensiplerine dayanır",
+     "istisna": "",
+     "alinti": "m. FAIR prensipleri: Araştırma verisi yönetiminde veya Avrupa Açık Bilim Bulutu ile ilgili girişimlerde yer alan bir kısaltmadır. Verinin Findable (bulunabilir), Accessible (erişilebilir), Interoperable (birlikte çalışabilir) ve Reusable (yeniden kullanılabilir) olması prensiplerine dayanmaktadır."
+    },
+    {
+     "kime": "Open Policy Finder",
+     "kosul": "",
+     "sonuc": "açık erişim arşivleme ve uyumluluk bilgileri konusunda güvenilir bir kaynaktır; dergi ve kitaplar için yayıncı politikalarının ve arşivleme ve yayınlama için fon sağlayıcı gereksinimlerinin net ve doğru özetlerini sunar",
+     "istisna": "",
+     "alinti": "n. Open Policy Finder: Açık Politika Bulucu, açık erişim arşivleme ve uyumluluk bilgileri konusunda güvenilir bir kaynaktır. Dergi ve kitaplar için yayıncı politikalarının ve arşivleme ve yayınlama için fon sağlayıcı gereksinimlerinin net ve doğru özetlerini sunar."
+    },
+    {
+     "kime": "bilim insanları ve akademik otoriteleri",
+     "kosul": "",
+     "sonuc": "ORCID (Open Researcher and Contributor ID) tescilsiz alfa numerik kod ile benzersiz olarak tanımlanır; ORCID açık, kâr amacı olmayan, topluluk temelli bir araştırmacı kimlik sağlayıcısıdır",
+     "istisna": "",
+     "alinti": "o. ORCID (Open Researcher and Contributor ID): Bilim insanları ve akademik otoriteleri benzersiz olarak tanımlamak için kullanılan tescilsiz alfa nümerik koddur. ORCID açık, kâr amacı olmayan, topluluk temelli bir araştırmacı kimlik sağlayıcısıdır."
+    },
+    {
+     "kime": "araştırmacılar",
+     "kosul": "",
+     "sonuc": "farklı veritabanlarında ve kaynaklarda bulunan tüm bilimsel araştırma yayınları ve aktiviteleri bir kimlik altında birleştirilir",
+     "istisna": "",
+     "alinti": "Araştırmacıların farklı veritabanlarında ve kaynaklarda bulunan tüm bilimsel araştırma yayınlarını ve aktivitelerini bir kimlik altında birleştirmesine yarar."
+    },
+    {
+     "kime": "Scopus Author ID'sinde (ya da ID'lerinde) bulunan tüm bilimsel yayınlar",
+     "kosul": "ORCID oluşturulur",
+     "sonuc": "bu ID altında birleştirilebilmektedir",
+     "istisna": "",
+     "alinti": "Scopus Author ID'sinde (ya da ID'lerinde) bulunan tüm bilimsel yayınlar ORCID oluşturularak bu ID altında birleştirilebilmektedir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Açık arşiv nedir?",
+     "kural": 1
+    },
+    {
+     "soru": "Ücretsiz makale okuyabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Üniversite çalışmalarına ücretsiz erişebilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Hangi makaleler arşive girer?",
+     "kural": 4
+    },
+    {
+     "soru": "Akademik çalışma ne demek?",
+     "kural": 5
+    },
+    {
+     "soru": "İdari birimler hangileridir?",
+     "kural": 6
+    },
+    {
+     "soru": "Akademik Açık Arşiv ne işe yarar?",
+     "kural": 7
+    },
+    {
+     "soru": "Kütüphane kimdir?",
+     "kural": 8
+    },
+    {
+     "soru": "Üniversite kimdir?",
+     "kural": 9
+    },
+    {
+     "soru": "Üniversite mensubu kimlerdir?",
+     "kural": 10
+    },
+    {
+     "soru": "FAIR prensipleri ne demek?",
+     "kural": 22
+    },
+    {
+     "soru": "Open Policy Finder ne işe yarar?",
+     "kural": 23
+    },
+    {
+     "soru": "ORCID kodu nedir?",
+     "kural": 24
+    },
+    {
+     "soru": "Yayınlarımı tek bir kimlik altında birleştirebilir miyim?",
+     "kural": 25
+    },
+    {
+     "soru": "Scopus ID'm var, ORCID açabilir miyim?",
+     "kural": 26
+    }
+   ]
+  },
+  "acik-arsiv-yonerge_madde_5": {
+   "hash": "31e2f0015d7f",
+   "etiket": "Madde 5",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "üniversite mensupları",
+     "kosul": "",
+     "sonuc": "yayınlarının telif hakları korunur",
+     "istisna": "",
+     "alinti": "a. Üniversite, mensuplarının yayınlarının telif haklarını korur."
+    },
+    {
+     "kime": "İTÜ",
+     "kosul": "",
+     "sonuc": "Açık Arşiv’de arşivlenen araştırma sonuçlarının derlenmesini, düzenlenmesini ve korunmasını güvence altına alır",
+     "istisna": "",
+     "alinti": "b. İTÜ, Açık Arşiv’de arşivlenen araştırma sonuçlarının derlenmesini, düzenlenmesini ve korunmasını güvence altına alır."
+    },
+    {
+     "kime": "üniversite mensupları",
+     "kosul": "İTÜ'de görev yaptığı süre içerisinde baş yazar veya yardımcı yazar olduğu bütün akademik çalışmaları",
+     "sonuc": "yönergeye uygulanır",
+     "istisna": "",
+     "alinti": "c. Yönerge üniversite mensuplarının İTÜ'de görev yaptığı süre içerisinde baş yazar veya yardımcı yazar olduğu bütün akademik çalışmalarına uygulanır."
+    },
+    {
+     "kime": "yayına kabul edilen hakemli dergi makaleleri ve yayımlanmış konferans bildirileri",
+     "kosul": "",
+     "sonuc": "ait üst veriler (başlık, yazarlar, kurumsal bağlantı, makaleyi kabul eden derginin adı vb.) Açık Arşiv’de telife uygun olarak arşivlenir",
+     "istisna": "",
+     "alinti": "d. Yayına kabul edilen hakemli dergi makalelerine ve yayımlanmış konferans bildirilerine ait üst veriler (başlık, yazarlar, kurumsal bağlantı, makaleyi kabul eden derginin adı vb.) Açık Arşiv’de telife uygun olarak arşivlenir."
+    },
+    {
+     "kime": "İTÜ yüksek lisans ve doktora öğrencilerinin tezleri",
+     "kosul": "YÖK Tez’de yayımlandıktan sonra",
+     "sonuc": "Açık Arşiv’de arşivlenir",
+     "istisna": "",
+     "alinti": "e. İTÜ yüksek lisans ve doktora öğrencilerinin tezleri YÖK Tez’de yayımlandıktan sonra Açık Arşiv’de arşivlenir."
+    },
+    {
+     "kime": "İTÜ",
+     "kosul": "üniversite mensuplarının kamuya açık araştırma raporlarında kanıt işlevi gören ve/veya hakemli yayınlarda referans verilen tüm araştırma veri setleri",
+     "sonuc": "Açık Arşiv’de depolanmasını sağlar",
+     "istisna": "",
+     "alinti": "f. İTÜ, Üniversite mensuplarının kamuya açık araştırma raporlarında kanıt işlevi gören ve/veya hakemli yayınlarda referans verilen tüm araştırma veri setlerinin Açık Arşiv’de depolanmasını sağlar."
+    },
+    {
+     "kime": "üniversite mensupları",
+     "kosul": "yayınlarının Açık Arşiv’de arşivlenebilmesi için",
+     "sonuc": "telif hakkı sahipliğini koruyabilir ve sadece yayınlama için gerekli olan haklar konusunda yayıncılara lisans verebilir ya da yayınlarına en geniş erişim hakkı sağlayacak lisansları üniversiteye teklif edebilir",
+     "istisna": "",
+     "alinti": "g. Üniversite mensupları, yayınlarının Açık Arşiv’de arşivlenebilmesi için telif hakkı sahipliğini koruyabilir ve sadece yayınlama için gerekli olan haklar konusunda yayıncılara lisans verebilir ya da yayınlarına en geniş erişim hakkı sağlayacak lisansları üniversiteye teklif edebilir."
+    },
+    {
+     "kime": "üniversite mensupları",
+     "kosul": "yayınlarının gerekçelerini (örneğin; patent alma, ulusal güvenlik vb. gibi) belgelemek kaydıyla belirlenen süreler dahilinde",
+     "sonuc": "yayınlarının tam metinlerinin Açık Arşiv aracılığıyla yayınına ambargo uygulatabilirler",
+     "istisna": "",
+     "alinti": "i. Üniversite mensupları yayınlarının tam metinlerinin, gerekçelerini (örneğin; patent alma, ulusal güvenlik vb. gibi) belgelemek kaydıyla belirlenen süreler dahilinde Açık Arşiv aracılığıyla yayınına ambargo uygulatabilirler."
+    },
+    {
+     "kime": "yayınlar",
+     "kosul": "ambargo süresi bittiğinde",
+     "sonuc": "otomatik olarak erişime açılır",
+     "istisna": "",
+     "alinti": "Süre bittiğinde yayınlar otomatik olarak erişime açılır."
+    },
+    {
+     "kime": "üniversite mensupları",
+     "kosul": "birden fazla kurumdan birden fazla yazarın iş birliği ile yaptıkları çalışmalar",
+     "sonuc": "Açık Arşiv’de arşivlenir",
+     "istisna": "",
+     "alinti": "j. Üniversite mensuplarının birden fazla kurumdan birden fazla yazarın iş birliği ile yaptıkları çalışmalar Açık Arşiv’de arşivlenir."
+    },
+    {
+     "kime": "üniversite mensupları",
+     "kosul": "akademik çalışmalarının son sürümleri ambargo ve benzeri koşullar nedeniyle sınırlandırılmış veya tamamen engellenmiş değilse",
+     "sonuc": "Açık Arşiv’de arşivlenmesini kabul eder",
+     "istisna": "ambargo ve benzeri koşullar nedeniyle sınırlandırılmış veya tamamen engellenmiş",
+     "alinti": "k. Üniversite mensupları akademik çalışmalarının son sürümlerini, ambargo ve benzeri koşullar nedeniyle sınırlandırılmış veya tamamen engellenmiş olmadığı sürece Açık Arşiv’de arşivlenmesini kabul eder."
+    },
+    {
+     "kime": "yayınlar",
+     "kosul": "yayıncı ambargosu olduğu durumlarda",
+     "sonuc": "görünürlüklerini artırmak amacıyla yayının üst verilerinin açık bir şekilde erişilebilir olması gerekir",
+     "istisna": "",
+     "alinti": "l. Yayıncı ambargosu olduğu durumlarda, yayınların görünürlüklerini artırmak amacıyla yayının üst verilerinin açık bir şekilde erişilebilir olması gerekir."
+    },
+    {
+     "kime": "yayınların tam metinleri",
+     "kosul": "yayıncı ambargosu olduğu durumlarda ve yayıncıların koşulları izin verirse",
+     "sonuc": "akademik açık arşivde erişime açılır",
+     "istisna": "yayıncıların koşulları izin vermezse",
+     "alinti": "Bununla birlikte, yayıncıların koşulları izin verir vermez yayınların tam metinleri akademik açık arşivde erişime açılır."
+    },
+    {
+     "kime": "kitap, kitap bölümü, rapor, çalışma belgesi vb. gibi İTÜ adresli tüm yayınlar ve araştırma çıktıları",
+     "kosul": "yayın yılına bakılmaksızın",
+     "sonuc": "Açık Arşiv’de arşivlenir",
+     "istisna": "",
+     "alinti": "m. Yayın yılına bakılmaksızın kitap, kitap bölümü, rapor, çalışma belgesi vb. gibi İTÜ adresli tüm yayınlar ve araştırma çıktıları Açık Arşiv’de arşivlenir."
+    },
+    {
+     "kime": "yayınlar",
+     "kosul": "arşivlenirken",
+     "sonuc": "mümkün olan en kısa zamanda erişime açılır",
+     "istisna": "",
+     "alinti": "n. Yayınlar arşivlenirken mümkün olan en kısa zamanda erişime açılır."
+    },
+    {
+     "kime": "yayının yazarı",
+     "kosul": "",
+     "sonuc": "Açık Arşiv’deki sınırlı erişim ve yayınlara erişim izni verme hakkına sahiptir",
+     "istisna": "",
+     "alinti": "Açık Arşiv’deki sınırlı erişim ve yayınlara erişim izni verme hakkı yayının yazarına aittir."
+    },
+    {
+     "kime": "yazar/üniversite mensupları",
+     "kosul": "",
+     "sonuc": "yayınların Açık Arşiv’de arşivlenmesini sağlama işine aittir",
+     "istisna": "",
+     "alinti": "o. Yayınların Açık Arşiv’de arşivlenmesini sağlama işi yazara/üniversite mensuplarına aittir."
+    },
+    {
+     "kime": "başyazar",
+     "kosul": "birden fazla üniversite mensubu tarafından gerçekleştirilmiş çok yazarlı çalışmalarda",
+     "sonuc": "kaynağın arşivlenmesi sorumluluğuna sahiptir",
+     "istisna": "",
+     "alinti": "p. Birden fazla üniversite mensubu tarafından gerçekleştirilmiş çok yazarlı çalışmalarda kaynağın arşivlenmesi sorumluluğu başyazara aittir."
+    },
+    {
+     "kime": "araştırmacılar",
+     "kosul": "mevcut yönergenin yürürlüğe girdiği tarihten önce yazdıkları yayınları",
+     "sonuc": "akademik açık arşive koymaya ve bu yayınları mümkün olan en kısa sürede açık bir şekilde erişilebilir kılmaya zorunlu tutulur",
+     "istisna": "",
+     "alinti": "q. Üniversite, araştırmacıları mevcut yönergenin yürürlüğe girdiği tarihten önce yazdıkları yayınları akademik açık arşive koymaya ve bu yayınları mümkün olan en kısa sürede açık bir şekilde erişilebilir kılmaya zorunlu tutar."
+    },
+    {
+     "kime": "Kütüphane ve Dokümantasyon Daire Başkanlığı (KDDB)",
+     "kosul": "",
+     "sonuc": "Açık Arşiv’in yürütülmesinden ve yönetiminden sorumludur.",
+     "istisna": "",
+     "alinti": "Açık Arşiv’in yürütülmesinden ve yönetiminden Kütüphane ve Dokümantasyon Daire Başkanlığı (KDDB); teknolojik alt yapı hizmetlerinden Bilgi İşlem Daire Başkanlığı (BİDB) sorumludur."
+    },
+    {
+     "kime": "Bilgi İşlem Daire Başkanlığı (BİDB)",
+     "kosul": "",
+     "sonuc": "Teknolojik alt yapı hizmetlerinden sorumludur.",
+     "istisna": "",
+     "alinti": "Açık Arşiv’in yürütülmesinden ve yönetiminden Kütüphane ve Dokümantasyon Daire Başkanlığı (KDDB); teknolojik alt yapı hizmetlerinden Bilgi İşlem Daire Başkanlığı (BİDB) sorumludur."
+    },
+    {
+     "kime": "Üniversite mensupları",
+     "kosul": "tüm hakemli dergi makaleleri ve konferans bildirileri",
+     "sonuc": "bir kopyası yayına kabul edilir edilmez Açık Arşiv’de arşivlenir.",
+     "istisna": "",
+     "alinti": "Üniversite mensuplarının tüm hakemli dergi makalelerinin ve konferans bildirilerinin bir kopyası yayına kabul edilir edilmez; tezlerinin, araştırma raporlarının, çalışma belgelerinin ve akademik nitelikli diğer eserlerinin ise bir kopyası kabul edilince veya yayımlanınca Açık Arşiv’de arşivlenir."
+    },
+    {
+     "kime": "Üniversite mensupları",
+     "kosul": "tezleri, araştırma raporları, çalışma belgeleri ve akademik nitelikli diğer eserler",
+     "sonuc": "bir kopyası kabul edilince veya yayımlanınca Açık Arşiv’de arşivlenir.",
+     "istisna": "",
+     "alinti": "Üniversite mensuplarının tüm hakemli dergi makalelerinin ve konferans bildirilerinin bir kopyası yayına kabul edilir edilmez; tezlerinin, araştırma raporlarının, çalışma belgelerinin ve akademik nitelikli diğer eserlerinin ise bir kopyası kabul edilince veya yayımlanınca Açık Arşiv’de arşivlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yayınlarımın telif hakkı kimde kalır?",
+     "kural": 1
+    },
+    {
+     "soru": "Açık Arşiv’de araştırma sonuçları kim tarafından düzenlenir ve korunur?",
+     "kural": 2
+    },
+    {
+     "soru": "Açık Arşiv’i kim yönetir?",
+     "kural": null
+    },
+    {
+     "soru": "Açık Arşiv’in altyapı hizmetlerinden kim sorumludur?",
+     "kural": null
+    },
+    {
+     "soru": "Hangi çalışmalar bu yönergeye girer?",
+     "kural": 3
+    },
+    {
+     "soru": "Makale kabul edildiğinde ne Açık Arşiv’e yüklenir?",
+     "kural": 4
+    },
+    {
+     "soru": "Tezler ne zaman Açık Arşiv’e kaydedilir?",
+     "kural": 5
+    },
+    {
+     "soru": "Araştırma veri setleri nerede depolanır?",
+     "kural": 6
+    },
+    {
+     "soru": "Yayıncılara hangi hakları verebilirim?",
+     "kural": 7
+    },
+    {
+     "soru": "Makale kabul edildiği anda mı Açık Arşiv’e yüklenir?",
+     "kural": null
+    }
+   ]
+  },
+  "acik-arsiv-yonerge_madde_6": {
+   "hash": "5b7dc9eab1ef",
+   "etiket": "Madde 6",
+   "baslik": "Yürütme Esasları",
+   "kurallar": [
+    {
+     "kime": "İTÜ Açık Bilim Komisyonu",
+     "kosul": "",
+     "sonuc": "Bu yönerge yürütülür.",
+     "istisna": "",
+     "alinti": "Bu yönerge İTÜ Açık Bilim Komisyonu tarafından yürütülür."
+    },
+    {
+     "kime": "Rektörlük tarafından görevlendirilecek personel",
+     "kosul": "Konu ile ilgili işlerin yürütülmesi",
+     "sonuc": "Karşılanır.",
+     "istisna": "",
+     "alinti": "Konu ile ilgili işlerin yürütülmesi, Rektörlük tarafından görevlendirilecek personelle karşılanır."
+    }
+   ],
+   "sorular": []
+  },
+  "acik-arsiv-yonerge_madde_7": {
+   "hash": "22b6ab1c5f5d",
+   "etiket": "Madde 7",
+   "baslik": "Sorumluluk, Görevler ve Yükümlülükler Üniversite",
+   "kurallar": [
+    {
+     "kime": "Üniversite",
+     "kosul": "",
+     "sonuc": "Açık Arşiv’in yönetilmesi için gerekli olan yazılım ve donanım altyapısını sağlar.",
+     "istisna": "",
+     "alinti": "a. Açık Arşiv’in yönetilmesi için gerekli olan yazılım ve donanım altyapısını sağlar."
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "",
+     "sonuc": "Üniversite mensuplarını içeren eğitim, öğretim programları ve bilinçlendirme faaliyetleri yoluyla açık bilim/açık erişim anlayışını benimser ve iyileştirme projelerine destek verir.",
+     "istisna": "",
+     "alinti": "b. Üniversite mensuplarını içeren eğitim, öğretim programları ve bilinçlendirme faaliyetleri yoluyla açık bilim/açık erişim anlayışını benimser ve iyileştirme projelerine destek verir."
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "Hedeflenen anlayışı gerçekleştirmek amacıyla",
+     "sonuc": "Kütüphane ve Dokümantasyon Daire Başkanlığı (KDDB) altında açık bilim uygulamalarını koordine edecek ve sürdürülebilirliğini sağlayacak en az bir (1) veri yöneticisi, bir (1) akademik açık arşiv sistemi yöneticisi ve bir (1) açık bilim ve bilimsel iletişim sorumlusundan oluşacak ekip oluşturur.",
+     "istisna": "",
+     "alinti": "c. Hedeflenen anlayışı gerçekleştirmek amacıyla Kütüphane ve Dokümantasyon Daire Başkanlığı (KDDB) altında açık bilim uygulamalarını koordine edecek ve sürdürülebilirliğini sağlayacak en az bir (1) veri yöneticisi, bir (1) akademik açık arşiv sistemi yöneticisi ve bir (1) açık bilim ve bilimsel iletişim sorumlusundan oluşacak ekip oluşturur."
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "",
+     "sonuc": "Benzersiz tanımlayıcıların (DOI, ORCID veya diğerleri gibi) kullanımının zorunluluğunu sağlar.",
+     "istisna": "",
+     "alinti": "d. Benzersiz tanımlayıcıların (DOI, ORCID veya diğerleri gibi) kullanımının zorunluluğunu sağlar."
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "",
+     "sonuc": "Açık Arşiv’in yönetilmesi için gerekli olan yazılım ve donanım altyapısını sağlar",
+     "istisna": "",
+     "alinti": "Açık Arşiv’in yönetilmesi için gerekli olan yazılım ve donanım altyapısını sağlar."
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "",
+     "sonuc": "Üniversite mensuplarını içeren eğitim, öğretim programları ve bilinçlendirme faaliyetleri yoluyla açık bilim/açık erişim anlayışını benimser ve iyileştirme projelerine destek verir",
+     "istisna": "",
+     "alinti": "Üniversite mensuplarını içeren eğitim, öğretim programları ve bilinçlendirme faaliyetleri yoluyla açık bilim/açık erişim anlayışını benimser ve iyileştirme projelerine destek verir."
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "Hedeflenen anlayışı gerçekleştirmek amacıyla",
+     "sonuc": "Kütüphane ve Dokümantasyon Daire Başkanlığı (KDDB) altında açık bilim uygulamalarını koordine edecek ve sürdürülebilirliğini sağlayacak en az bir (1) veri yöneticisi, bir (1) akademik açık arşiv sistemi yöneticisi ve bir (1) açık bilim ve bilimsel iletişim sorumlusundan oluşacak ekip oluşturur",
+     "istisna": "",
+     "alinti": "Hedeflenen anlayışı gerçekleştirmek amacıyla Kütüphane ve Dokümantasyon Daire Başkanlığı (KDDB) altında açık bilim uygulamalarını koordine edecek ve sürdürülebilirliğini sağlayacak en az bir (1) veri yöneticisi, bir (1) akademik açık arşiv sistemi yöneticisi ve bir (1) açık bilim ve bilimsel iletişim sorumlusundan oluşacak ekip oluşturur."
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "",
+     "sonuc": "Benzersiz tanımlayıcıların (DOI, ORCID veya diğerleri gibi) kullanımının zorunluluğunu sağlar",
+     "istisna": "",
+     "alinti": "Benzersiz tanımlayıcıların (DOI, ORCID veya diğerleri gibi) kullanımının zorunluluğunu sağlar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Açık Arşiv'i yönetmek için hangi donanıma ve yazılıma ihtiyaç var?",
+     "kural": 1
+    },
+    {
+     "soru": "Açık bilim anlayışını benimsemek için ne tür eğitimler düzenlenir?",
+     "kural": 2
+    },
+    {
+     "soru": "Açık bilim ekibi kimlerden oluşur?",
+     "kural": 3
+    },
+    {
+     "soru": "DOI ve ORCID gibi tanımlayıcıları kullanmak zorunlu mu?",
+     "kural": 4
+    }
+   ]
+  },
+  "acik-arsiv-yonerge_madde_8": {
+   "hash": "7488361aea50",
+   "etiket": "Madde 8",
+   "baslik": "Açık Bilim Komisyonu",
+   "kurallar": [
+    {
+     "kime": "Açık Bilim Komisyonu",
+     "kosul": "",
+     "sonuc": "Yönergenin yürütülmesini sağlamak, komisyon toplantıları ile gerekli kararları almak ve yönergede revizyon sağlamaktan sorumludur.",
+     "istisna": "",
+     "alinti": "Yönergenin yürütülmesini sağlamak, komisyon toplantıları ile gerekli kararları almak ve yönergede revizyon sağlamaktan sorumludur."
+    },
+    {
+     "kime": "Açık Bilim Komisyonu",
+     "kosul": "",
+     "sonuc": "Yönergenin doğru ve etkin bir şekilde uygulanmasından Rektöre karşı sorumludur.",
+     "istisna": "",
+     "alinti": "Yönergenin doğru ve etkin bir şekilde uygulanmasından Rektöre karşı sorumludur."
+    },
+    {
+     "kime": "Açık Bilim Komisyonu",
+     "kosul": "Rektörlük Makamından yetki alındığında",
+     "sonuc": "Bu sorumluluğu yerine getirir.",
+     "istisna": "",
+     "alinti": "Komisyon, bu sorumluluğu, Rektörlük Makamından aldığı yetkiyle yerine getirir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Komisyon ne iş yapıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Komisyon kimden sorumlu?",
+     "kural": 2
+    },
+    {
+     "soru": "Komisyon neyle çalışıyor?",
+     "kural": 3
+    }
+   ]
+  },
+  "acik-arsiv-yonerge_madde_9": {
+   "hash": "dc31978ac434",
+   "etiket": "Madde 9",
+   "baslik": "Lisansüstü Eğitim Enstitüleri",
+   "kurallar": [
+    {
+     "kime": "Enstitüler",
+     "kosul": "",
+     "sonuc": "Lisansüstü tezlerinin Açık Arşiv'de depolanması ve telif hakkına uygun olarak açık erişime sunulması için tez müelliflerini teşvik etmek",
+     "istisna": "",
+     "alinti": "Enstitülerin görevi, lisansüstü tezlerinin Açık Arşiv'de depolanması ve telif hakkına uygun olarak açık erişime sunulması için tez müelliflerini teşvik etmek olarak belirlenmiştir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Enstitüler tez sahibini nasıl teşvik edebilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Tezleri arşivde saklamak ve herkesin erişebilmesi için kimle ilgilenmeli?",
+     "kural": 1
+    },
+    {
+     "soru": "Tez sahibini teşvik etmek enstitülerin görevi mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Tezleri açık erişime açarken nelere dikkat edilmeli?",
+     "kural": 1
+    },
+    {
+     "soru": "Enstitüler lisansüstü tezi yazan öğrenciyi nasıl motive edebilir?",
+     "kural": 1
+    }
+   ]
+  },
+  "acik-arsiv-yonerge_madde_10": {
+   "hash": "cb5c7f361054",
+   "etiket": "Madde 10",
+   "baslik": "Kütüphane",
+   "kurallar": [
+    {
+     "kime": "Kütüphane",
+     "kosul": "",
+     "sonuc": "Açık Arşiv sürecinin oluşturulması ve yönetilmesinden sorumludur",
+     "istisna": "",
+     "alinti": "a. Kütüphane, Açık Arşiv sürecinin oluşturulması ve yönetilmesinden sorumludur."
+    },
+    {
+     "kime": "Kütüphane",
+     "kosul": "",
+     "sonuc": "Açık Arşiv’in uluslararası standartlara sahip uygun arşivlerle OpenAIRE Üst Veri Şeması aracılığıyla birlikte çalışabilir olmasını sağlar",
+     "istisna": "",
+     "alinti": "b. Kütüphane, Açık Arşiv’in uluslararası standartlara sahip uygun arşivlerle OpenAIRE Üst Veri Şeması aracılığıyla birlikte çalışabilir olmasını, FAIR prensipleri ve Avrupa Açık Bilim Bulutu teknik özellikleriyle ilgili sertifika gerekliliklerine uygunluğunu sağlar."
+    },
+    {
+     "kime": "Kütüphane",
+     "kosul": "",
+     "sonuc": "FAIR prensipleri ve Avrupa Açık Bilim Bulutu teknik özellikleriyle ilgili sertifika gerekliliklerine uygunluğu sağlar",
+     "istisna": "",
+     "alinti": "b. Kütüphane, Açık Arşiv’in uluslararası standartlara sahip uygun arşivlerle OpenAIRE Üst Veri Şeması aracılığıyla birlikte çalışabilir olmasını, FAIR prensipleri ve Avrupa Açık Bilim Bulutu teknik özellikleriyle ilgili sertifika gerekliliklerine uygunluğunu sağlar."
+    },
+    {
+     "kime": "Kütüphane",
+     "kosul": "üniversite mensuplarını Açık Arşiv’den haberdar etmek amacıyla",
+     "sonuc": "bilgilendirme kılavuzları hazırlar, videolar, sosyal medya tanıtım içerikleri vb. gerekli tanıtım ve bilgilendirme çalışmalarını yapar",
+     "istisna": "",
+     "alinti": "c. Kütüphane, üniversite mensuplarını Açık Arşiv’den haberdar etmek amacıyla, bilgilendirme kılavuzları hazırlar, videolar, sosyal medya tanıtım içerikleri vb. gerekli tanıtım ve bilgilendirme çalışmalarını yapar."
+    },
+    {
+     "kime": "Kütüphane",
+     "kosul": "üniversite bölümleri ve diğer ilgili kurumlarla iş birliği içerisinde",
+     "sonuc": "açık bilimin benimsenmesini kolaylaştırmak ve üniversite mensuplarına gerekli beceri ve uzmanlığı sağlamak için eğitim programları koordine eder",
+     "istisna": "",
+     "alinti": "d. Kütüphane, üniversite bölümleri ve diğer ilgili kurumlarla iş birliği içerisinde, açık bilimin benimsenmesini kolaylaştırmak ve üniversite mensuplarına gerekli beceri ve uzmanlığı sağlamak için eğitim programları koordine eder."
+    },
+    {
+     "kime": "Kütüphane",
+     "kosul": "Açık arşiv çalışmalarına yönelik olarak",
+     "sonuc": "diğer üniversite ve ilgili kurumlarla yapılacak anlaşma ve iş birliği çalışmaları yürütülür",
+     "istisna": "",
+     "alinti": "e. Açık arşiv çalışmalarına yönelik olarak diğer üniversite ve ilgili kurumlarla yapılacak anlaşma ve iş birliği çalışmaları Kütüphane tarafından yürütülür."
+    },
+    {
+     "kime": "Kütüphane",
+     "kosul": "üniversite mensuplarının Açık Arşiv’e aktardıkları bilimsel çalışmaların üst verileri",
+     "sonuc": "Açık Arşivler Girişimi Üst Veri Harmanlama Protokolü standartlarına göre kontrol edilir; gerekli durumlarda düzeltme için yazarlarla birlikte çalışılır",
+     "istisna": "",
+     "alinti": "f. Kütüphane, üniversite mensuplarının Açık Arşiv’e aktardıkları bilimsel çalışmaların üst verilerini Açık Arşivler Girişimi Üst Veri Harmanlama Protokolü standartlarına göre kontrol eder. Gerekli durumlarda düzeltme için yazarlarla birlikte çalışır."
+    },
+    {
+     "kime": "Kütüphane",
+     "kosul": "",
+     "sonuc": "Açık Arşiv’in içeriğini sistem tarafından sağlanan istatistiklerce izler, İTÜ Açık Bilim Politikası ve ilgili yönerge ile uyumluluğunu takip eder",
+     "istisna": "",
+     "alinti": "g. Kütüphane, Açık Arşiv’in içeriğini sistem tarafından sağlanan istatistiklerce izler, İTÜ Açık Bilim Politikası ve ilgili yönerge ile uyumluluğunu takip eder."
+    },
+    {
+     "kime": "üniversite mensupları",
+     "kosul": "eğitim programlarına katıldığında",
+     "sonuc": "açık erişim yayıncılığı, açık veri, veri yönetimi, araştırma verisi ve araştırma etiği için gerekli beceriler sağlanır",
+     "istisna": "",
+     "alinti": "Bu tür eğitimler, açık erişim yayıncılığı, açık veri, veri yönetimi, araştırma verisi ve araştırma etiği için gerekli becerileri içerir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Kütüphane açık arşiv sürecini nasıl oluşturuyor ve yönetiyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Kütüphane hangi standartlara göre üst verileri kontrol ediyor?",
+     "kural": 7
+    },
+    {
+     "soru": "Kütüphane öğrencilere açık arşiv hakkında nasıl bilgi veriyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Kütüphane hangi konularda eğitim programı düzenliyor?",
+     "kural": 5
+    },
+    {
+     "soru": "Kütüphane açık arşiv içeriğini nasıl izliyor?",
+     "kural": 8
+    }
+   ]
+  },
+  "acik-arsiv-yonerge_madde_11": {
+   "hash": "a6b0e3f66694",
+   "etiket": "Madde 11",
+   "baslik": "Bilgi İşlem Daire Başkanlığı",
+   "kurallar": [
+    {
+     "kime": "Bilgi İşlem Daire Başkanlığı",
+     "kosul": "",
+     "sonuc": "Açık Arşiv yazılımının kurulumunu yürütür",
+     "istisna": "",
+     "alinti": "Açık Arşiv yazılımının kurulumu, güncellenmesi, yedeklenmesi, uzun dönem korunarak saklanması, güvenliğinin sağlanması ve ulusal ve uluslararası harmanlama sistemlerine veri sağlanması süreçlerini yürütür."
+    },
+    {
+     "kime": "Bilgi İşlem Daire Başkanlığı",
+     "kosul": "",
+     "sonuc": "Açık Arşiv yazılımının güncellenmesini yürütür",
+     "istisna": "",
+     "alinti": "Açık Arşiv yazılımının kurulumu, güncellenmesi, yedeklenmesi, uzun dönem korunarak saklanması, güvenliğinin sağlanması ve ulusal ve uluslararası harmanlama sistemlerine veri sağlanması süreçlerini yürütür."
+    },
+    {
+     "kime": "Bilgi İşlem Daire Başkanlığı",
+     "kosul": "",
+     "sonuc": "Açık Arşiv yazılımının yedeklenmesini yürütür",
+     "istisna": "",
+     "alinti": "Açık Arşiv yazılımının kurulumu, güncellenmesi, yedeklenmesi, uzun dönem korunarak saklanması, güvenliğinin sağlanması ve ulusal ve uluslararası harmanlama sistemlerine veri sağlanması süreçlerini yürütür."
+    },
+    {
+     "kime": "Bilgi İşlem Daire Başkanlığı",
+     "kosul": "",
+     "sonuc": "Açık Arşiv yazılımının uzun dönem korunarak saklanmasını yürütür",
+     "istisna": "",
+     "alinti": "Açık Arşiv yazılımının kurulumu, güncellenmesi, yedeklenmesi, uzun dönem korunarak saklanması, güvenliğinin sağlanması ve ulusal ve uluslararası harmanlama sistemlerine veri sağlanması süreçlerini yürütür."
+    },
+    {
+     "kime": "Bilgi İşlem Daire Başkanlığı",
+     "kosul": "",
+     "sonuc": "Açık Arşiv yazılımının güvenliğinin sağlanmasını yürütür",
+     "istisna": "",
+     "alinti": "Açık Arşiv yazılımının kurulumu, güncellenmesi, yedeklenmesi, uzun dönem korunarak saklanması, güvenliğinin sağlanması ve ulusal ve uluslararası harmanlama sistemlerine veri sağlanması süreçlerini yürütür."
+    },
+    {
+     "kime": "Bilgi İşlem Daire Başkanlığı",
+     "kosul": "",
+     "sonuc": "Ulusal ve uluslararası harmanlama sistemlerine veri sağlanma sürecini yürütür",
+     "istisna": "",
+     "alinti": "Açık Arşiv yazılımının kurulumu, güncellenmesi, yedeklenmesi, uzun dönem korunarak saklanması, güvenliğinin sağlanması ve ulusal ve uluslararası harmanlama sistemlerine veri sağlanması süreçlerini yürütür."
+    }
+   ],
+   "sorular": []
+  },
+  "acik-arsiv-yonerge_madde_12": {
+   "hash": "e0d302bff296",
+   "etiket": "Madde 12",
+   "baslik": "Yayımlama ve Yararlanma Hakkı",
+   "kurallar": [
+    {
+     "kime": "yazar",
+     "kosul": "Açık Arşiv’deki çalışmaların tam metinlerine erişim sağlanmak istenildiğinde",
+     "sonuc": "erişim, yazarın kararına ve yayının telif hakkı durumuna bağlıdır",
+     "istisna": "",
+     "alinti": "Açık Arşiv’deki çalışmaların tam metinlerine serbest erişim, yazarın kararına ve yayının telif hakkı durumuna bağlıdır."
+    },
+    {
+     "kime": "herhangi bir dergide yayımlanmış veya yayımlanma kararı alınmış çalışmalar",
+     "kosul": "telif hakları doğrultusunda ve dergideki biçimi dışında Açık Arşiv’de arşivlenmek istenildiğinde",
+     "sonuc": "Açık Arşiv’de arşivlenebilir",
+     "istisna": "",
+     "alinti": "Herhangi bir dergide yayımlanmış veya yayımlanma kararı alınmış çalışmalar, telif hakları doğrultusunda, dergideki biçimi dışında Açık Arşiv’de arşivlenebilir."
+    },
+    {
+     "kime": "telif hakkı üçüncü kişi veya kurumlarda olan İTÜ adresli yayınlar",
+     "kosul": "telif hakkı koşullarına göre Açık Arşiv’de arşivlenmek istenildiğinde",
+     "sonuc": "Açık Arşiv’de arşivlenir",
+     "istisna": "",
+     "alinti": "Telif hakkı üçüncü kişi veya kurumlarda olan İTÜ adresli yayınlar, telif hakkı koşullarına göre Açık Arşiv’de arşivlenir."
+    },
+    {
+     "kime": "uluslararası yayınlar",
+     "kosul": "telif koşulları belirlenmek istenildiğinde",
+     "sonuc": "“Open Policy Finder” referans alınır",
+     "istisna": "",
+     "alinti": "Uluslararası yayınların telif koşulları için “Open Policy Finder” referans alınır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Makalemin tamamını herkes okuyabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Dergide yayımlanan bir çalışmayı arşivleyebilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Başka bir kurumun telif hakkı olan yayınımı koyabilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Yabancı bir derginin telif kurallarına nasıl bakabilirim?",
+     "kural": 4
+    }
+   ]
+  },
+  "acik-arsiv-yonerge_madde_13": {
+   "hash": "98cb0df7ebac",
+   "etiket": "Madde 13",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "yönerge",
+     "kosul": "Üniversite Senatosu tarafından kabul edildiği tarihte",
+     "sonuc": "yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu yönerge, Üniversite Senatosu tarafından kabul edildiği tarihte yürürlüğe girer."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu kural ne zaman başlar?",
+     "kural": 1
+    },
+    {
+     "soru": "Kimin onayıyla geçerli olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yürürlük tarihi nasıl belirlenir?",
+     "kural": 1
+    }
+   ]
+  },
+  "acik-arsiv-yonerge_madde_14": {
+   "hash": "9e4138408af3",
+   "etiket": "Madde 14",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "Rektör",
+     "kosul": "",
+     "sonuc": "Bu yönerge hükümlerini yürütür",
+     "istisna": "",
+     "alinti": "Bu yönerge hükümlerini Rektör yürütür."
+    }
+   ],
+   "sorular": []
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "genel": false,
+  "grup": "İTÜ akademik personel",
+  "anahtar": [
+   "açık arşiv",
+   "akademik çalışma",
+   "yüksek lisans",
+   "doktora",
+   "tez",
+   "yayın",
+   "araştırma verisi"
+  ]
+ }
+}

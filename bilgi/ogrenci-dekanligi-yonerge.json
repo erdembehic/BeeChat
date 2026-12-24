@@ -1502,7 +1502,212 @@
    "sorular": []
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_1#1",
+   "b": "ogrenci-dekanligi-yonerge_madde_2#1",
+   "tur": "tanim",
+   "kanit": "yapıs görev"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_11#3",
+   "b": "ogrenci-dekanligi-yonerge_madde_9#2",
+   "tur": "derece",
+   "kanit": "sürey görev"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_11#4",
+   "b": "ogrenci-dekanligi-yonerge_madde_10#5",
+   "tur": "paralel",
+   "kanit": "üzeri topla"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_11#4",
+   "b": "ogrenci-dekanligi-yonerge_madde_11#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_11#5",
+   "b": "ogrenci-dekanligi-yonerge_madde_10#5",
+   "tur": "paralel",
+   "kanit": "üzeri topla"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_13#2",
+   "b": "ogrenci-dekanligi-yonerge_madde_1#2",
+   "tur": "tanim",
+   "kanit": "faali kaydı"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_14#1",
+   "b": "ogrenci-dekanligi-yonerge_madde_14#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_14#1",
+   "b": "ogrenci-dekanligi-yonerge_madde_14#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_14#2",
+   "b": "ogrenci-dekanligi-yonerge_madde_14#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_14#3",
+   "b": "ogrenci-dekanligi-yonerge_madde_14#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_14#4",
+   "b": "ogrenci-dekanligi-yonerge_madde_14#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_14#5",
+   "b": "ogrenci-dekanligi-yonerge_madde_14#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_14#6",
+   "b": "ogrenci-dekanligi-yonerge_madde_14#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_14#7",
+   "b": "ogrenci-dekanligi-yonerge_madde_14#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_17#1",
+   "b": "ogrenci-dekanligi-yonerge_madde_1#2",
+   "tur": "tanim",
+   "kanit": "dışı faali"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_17#1",
+   "b": "ogrenci-dekanligi-yonerge_madde_13#2",
+   "tur": "sonraki",
+   "kanit": "ünive genel"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_17#2",
+   "b": "ogrenci-dekanligi-yonerge_madde_11#8",
+   "tur": "sonraki",
+   "kanit": "stand geliş"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_17#4",
+   "b": "ogrenci-dekanligi-yonerge_madde_10#6",
+   "tur": "sonraki",
+   "kanit": "faali kaydı"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_17#7",
+   "b": "ogrenci-dekanligi-yonerge_madde_13#4",
+   "tur": "paralel",
+   "kanit": "konul öğren"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_17#7",
+   "b": "ogrenci-dekanligi-yonerge_madde_14#4",
+   "tur": "paralel",
+   "kanit": "başka akade"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_17#7",
+   "b": "ogrenci-dekanligi-yonerge_madde_16#6",
+   "tur": "paralel",
+   "kanit": "başka akade"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_6#2",
+   "b": "ogrenci-dekanligi-yonerge_madde_4#8",
+   "tur": "tanim",
+   "kanit": "ofisi mikro"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_7#1",
+   "b": "ogrenci-dekanligi-yonerge_madde_11#3",
+   "tur": "paralel",
+   "kanit": "sürey görev"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_7#1",
+   "b": "ogrenci-dekanligi-yonerge_madde_7#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_7#1",
+   "b": "ogrenci-dekanligi-yonerge_madde_7#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_7#1",
+   "b": "ogrenci-dekanligi-yonerge_madde_7#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_7#1",
+   "b": "ogrenci-dekanligi-yonerge_madde_9#2",
+   "tur": "paralel",
+   "kanit": "sürey görev"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_7#2",
+   "b": "2547_madde_8#17",
+   "tur": "paralel",
+   "kanit": "yenid görev"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_7#3",
+   "b": "2547_madde_66#18",
+   "tur": "paralel",
+   "kanit": "görev alına"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_7#3",
+   "b": "ogrenci-dekanligi-yonerge_madde_7#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_7#5",
+   "b": "ogrenci-dekanligi-yonerge_madde_14#8",
+   "tur": "tanim",
+   "kanit": "faali koord"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_8#1",
+   "b": "ogrenci-dekanligi-yonerge_madde_8#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_8#1",
+   "b": "ogrenci-dekanligi-yonerge_madde_8#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_8#2",
+   "b": "ogrenci-dekanligi-yonerge_madde_8#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_8#2",
+   "b": "ogrenci-dekanligi-yonerge_madde_8#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_8#4",
+   "b": "ogrenci-dekanligi-yonerge_madde_8#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ogrenci-dekanligi-yonerge_madde_9#1",
+   "b": "ogrenci-dekanligi-yonerge_madde_4#9",
+   "tur": "tanim",
+   "kanit": "ofis koord"
+  }
+ ],
  "profil": {
   "genel": true,
   "grup": "tüm lisans ve önlisans öğrencileri",

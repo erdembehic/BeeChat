@@ -456,7 +456,129 @@
    ]
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "azami-sure-esaslar_madde_b1#1",
+   "b": "azami-sure-esaslar_madde_b2#3",
+   "tur": "sonraki",
+   "kanit": "öğren azami"
+  },
+  {
+   "a": "azami-sure-esaslar_madde_b2#10",
+   "b": "2547_madde_44#37",
+   "tur": "istisna",
+   "kanit": "süres sayıl"
+  },
+  {
+   "a": "azami-sure-esaslar_madde_b2#13",
+   "b": "2547_madde_44#7",
+   "tur": "tanim",
+   "kanit": "öğren ilişi"
+  },
+  {
+   "a": "azami-sure-esaslar_madde_b2#14",
+   "b": "2547_madde_44#8",
+   "tur": "tanim",
+   "kanit": "neden öğren"
+  },
+  {
+   "a": "azami-sure-esaslar_madde_b3#1",
+   "b": "azami-sure-esaslar_madde_b3#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "azami-sure-esaslar_madde_b3#1",
+   "b": "azami-sure-esaslar_madde_b3#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "azami-sure-esaslar_madde_b3#14",
+   "b": "2547_madde_44#27",
+   "tur": "paralel",
+   "kanit": "ders başın"
+  },
+  {
+   "a": "azami-sure-esaslar_madde_b3#14",
+   "b": "azami-sure-esaslar_madde_b3#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "azami-sure-esaslar_madde_b3#15",
+   "b": "2547_madde_44#26",
+   "tur": "paralel",
+   "kanit": "üç eğiti"
+  },
+  {
+   "a": "azami-sure-esaslar_madde_b3#16",
+   "b": "azami-sure-esaslar_madde_b3#17",
+   "tur": "sonraki"
+  },
+  {
+   "a": "azami-sure-esaslar_madde_b3#16",
+   "b": "azami-sure-esaslar_madde_b3#18",
+   "tur": "sonraki"
+  },
+  {
+   "a": "azami-sure-esaslar_madde_b3#17",
+   "b": "azami-sure-esaslar_madde_b3#18",
+   "tur": "sonraki"
+  },
+  {
+   "a": "azami-sure-esaslar_madde_b3#2",
+   "b": "azami-sure-esaslar_madde_b3#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "azami-sure-esaslar_madde_b3#20",
+   "b": "azami-sure-esaslar_madde_b3#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "azami-sure-esaslar_madde_b3#20",
+   "b": "azami-sure-esaslar_madde_b3#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "azami-sure-esaslar_madde_b3#3",
+   "b": "azami-sure-esaslar_madde_b3#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "azami-sure-esaslar_madde_b3#4",
+   "b": "azami-sure-esaslar_madde_b3#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "azami-sure-esaslar_madde_b3#4",
+   "b": "azami-sure-esaslar_madde_b3#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "azami-sure-esaslar_madde_b3#4",
+   "b": "azami-sure-esaslar_madde_b3#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "azami-sure-esaslar_madde_b3#5",
+   "b": "azami-sure-esaslar_madde_b3#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "azami-sure-esaslar_madde_b3#6",
+   "b": "azami-sure-esaslar_madde_b3#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "azami-sure-esaslar_madde_b3#6",
+   "b": "azami-sure-esaslar_madde_b3#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "azami-sure-esaslar_madde_b3#7",
+   "b": "azami-sure-esaslar_madde_b3#14",
+   "tur": "sonraki"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "lisans son sınıf öğrencileri",

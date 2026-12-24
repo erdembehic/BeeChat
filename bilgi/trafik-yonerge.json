@@ -1,0 +1,75 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ KORUMA VE GÜVENLİK MÜDÜRLÜĞÜ TRAFİK YÖNERGESİ",
+ "maddeler": {
+  "trafik-yonerge_madde_1": {
+   "hash": "5d116506dd06",
+   "etiket": "Madde 1",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi yönetimi altındaki alanlar",
+     "kosul": "",
+     "sonuc": "Can ve mal güvenliği yönünden trafik düzeninin sağlanması ve trafik güvenliğini ilgilendiren konularda alınacak tedbirler ile ilgili olarak düzenlenmesi işaret edilen ve gerekli görülen diğer hükümler ile bunların uygulanmasına ait esas ve usullerin belirlenmesi",
+     "istisna": "",
+     "alinti": "Bu yönergenin amacı, İstanbul Teknik Üniversitesinin yönetimi altındaki alanlar içinde can ve mal güvenliği yönünden, trafik düzeninin sağlanması ve trafik güvenliğini ilgilendiren konularda alınacak tedbirler ile ilgili olarak, düzenlenmesi işaret edilen ve gerekli görülen diğer hükümleri ve bunların uygulanmasına ait esas ve usulleri belirlemektir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu kural hangi alanlar için geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "Trafik düzeni nasıl sağlanıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Trafik güvenliği için ne yapılıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu yönerge ne için hazırlanmış?",
+     "kural": 1
+    },
+    {
+     "soru": "Trafikle ilgili esaslar kim tarafından belirleniyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "trafik-yonerge_madde_2": {
+   "hash": "7ebd7e6ebefb",
+   "etiket": "Madde 2",
+   "baslik": "Hukuki Dayanak",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Koruma ve Güvenlik Müdürlüğü",
+     "kosul": "",
+     "sonuc": "04.11.1998 tarihli 2547 sayılı Yükseköğretim Kanununun 13 üncü maddesi b fıkrası ve 14 üncü maddesinin b-3 bendine dayanılarak bu yönerge hazırlanır",
+     "istisna": "",
+     "alinti": "Bu yönerge 04.11.1998 tarihli 2547 sayılı Yükseköğretim Kanununun 13 üncü maddesi b fıkrası ve 14 üncü maddesinin b-3 bendine dayanılarak hazırlanmıştır."
+    }
+   ],
+   "sorular": []
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "genel": false,
+  "grup": "tüm üniversite personeli ve öğrencileri",
+  "anahtar": [
+   "koruma",
+   "güvenlik",
+   "trafik",
+   "yönerge",
+   "araç",
+   "otopark",
+   "trafik kurulu",
+   "trafik görevlisi",
+   "kural ihlali",
+   "ceza puanı",
+   "çağrı belgesi",
+   "yürürlük"
+  ]
+ }
+}

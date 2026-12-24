@@ -5457,7 +5457,2909 @@
    ]
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "lisansustu-esaslar_madde_24",
+   "b": "lisansustu-esaslar_madde_32",
+   "tur": "atif",
+   "alinti": "b) (Değişik: Üniversite Senatosu 26/03/2026 - 908) İngilizce verilen derslere kayıt yaptırmak isteyen öğrenci, Madde 32’de belirtilen İngilizce yeterliğini gösterir belgelerden birine sahip olmalıdır"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_30",
+   "b": "lisansustu-esaslar_madde_32",
+   "tur": "atif",
+   "alinti": "c) Madde 32’de tanımlı yabancı dil şartının sağlandığını gösterir sınav sonuç belgesi ile yapılır."
+  },
+  {
+   "a": "lisansustu-esaslar_madde_33",
+   "b": "lisansustu-esaslar_madde_32",
+   "tur": "atif",
+   "alinti": "Yüksek lisans programına kayıt hakkı elde ettiği halde kayıt tarihine kadar Madde 32’de belirtilen İngilizce yeterlik koşullarını yerine getiremeyen öğrencilere, öğrencilik haklarından yararlanabilecekleri en çok bir takvim yılı süre verilir"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_34",
+   "b": "lisansustu-esaslar_madde_33",
+   "tur": "atif",
+   "alinti": "Bu maddede belirtilen adaylar, talepleri halinde MADDE 33 hükümlerinden de yararlanabilirler"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_51",
+   "b": "lisansustu-esaslar_madde_50",
+   "tur": "atif",
+   "alinti": "2547 Sayılı Yükseköğretim Kanununun 50/d maddesine göre Araştırma Görevlisi kadrosunda bulunan lisansüstü öğrencilerine bu esasların 50. maddesinde belirtilen haller dışındaki bir sebeple verilen izinler öğretim süresinden sayılır."
+  },
+  {
+   "a": "23368_madde_15#3",
+   "b": "23368_madde_15#4",
+   "tur": "sonraki",
+   "kanit": "tezli yükse"
+  },
+  {
+   "a": "23368_madde_15#3",
+   "b": "lisansustu-esaslar_madde_11#4",
+   "tur": "paralel",
+   "kanit": "progr geçiş"
+  },
+  {
+   "a": "23368_madde_15#3",
+   "b": "lisansustu-esaslar_madde_19#4",
+   "tur": "paralel",
+   "kanit": "progr geçiş"
+  },
+  {
+   "a": "23368_madde_15#4",
+   "b": "lisansustu-esaslar_madde_11#4",
+   "tur": "paralel",
+   "kanit": "tezli yükse"
+  },
+  {
+   "a": "23368_madde_15#4",
+   "b": "lisansustu-esaslar_madde_19#4",
+   "tur": "paralel",
+   "kanit": "tezli yükse"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_1#1",
+   "b": "lisansustu-esaslar_madde_34#11",
+   "tur": "sonraki",
+   "kanit": "progr başvu"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_10#1",
+   "b": "23368_madde_15#3",
+   "tur": "paralel",
+   "kanit": "getir kaydı"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_10#1",
+   "b": "23368_madde_15#4",
+   "tur": "paralel",
+   "kanit": "tezli yükse"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_10#1",
+   "b": "lisansustu-esaslar_madde_10#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_10#1",
+   "b": "lisansustu-esaslar_madde_10#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_10#1",
+   "b": "lisansustu-esaslar_madde_10#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_10#1",
+   "b": "lisansustu-esaslar_madde_10#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_10#1",
+   "b": "lisansustu-esaslar_madde_10#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_10#2",
+   "b": "lisansustu-esaslar_madde_10#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_10#2",
+   "b": "lisansustu-esaslar_madde_10#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_10#2",
+   "b": "lisansustu-esaslar_madde_10#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_10#2",
+   "b": "lisansustu-esaslar_madde_10#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_10#3",
+   "b": "lisansustu-esaslar_madde_10#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_10#4",
+   "b": "lisansustu-esaslar_madde_10#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_10#5",
+   "b": "23368_madde_15#4",
+   "tur": "paralel",
+   "kanit": "progr alına"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_11#4",
+   "b": "lisansustu-esaslar_madde_36#6",
+   "tur": "sonraki",
+   "kanit": "kurul karar"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_11#6",
+   "b": "lisansustu-esaslar_madde_19#2",
+   "tur": "paralel",
+   "kanit": "iki ders"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_12#1",
+   "b": "lisansustu-esaslar_madde_12#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_12#1",
+   "b": "lisansustu-esaslar_madde_20#1",
+   "tur": "paralel",
+   "kanit": "atanm ders"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_12#2",
+   "b": "lisansustu-esaslar_madde_20#2",
+   "tur": "paralel",
+   "kanit": "arası seçil"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_12#3",
+   "b": "lisansustu-esaslar_madde_4#5",
+   "tur": "paralel",
+   "kanit": "kişil diğer"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_12#4",
+   "b": "lisansustu-esaslar_madde_20#4",
+   "tur": "paralel",
+   "kanit": "edile yarıy"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_12#6",
+   "b": "lisansustu-esaslar_madde_20#3",
+   "tur": "paralel",
+   "kanit": "yapan öğret"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_13#1",
+   "b": "lisansustu-esaslar_madde_13#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_13#11",
+   "b": "lisansustu-esaslar_madde_13#14",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_13#2",
+   "b": "lisansustu-esaslar_madde_13#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_13#2",
+   "b": "lisansustu-esaslar_madde_13#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_13#3",
+   "b": "lisansustu-esaslar_madde_13#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_13#3",
+   "b": "lisansustu-esaslar_madde_13#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_13#5",
+   "b": "lisansustu-esaslar_madde_13#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_13#5",
+   "b": "lisansustu-esaslar_madde_13#8",
+   "tur": "paralel"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_13#6",
+   "b": "lisansustu-esaslar_madde_13#12",
+   "tur": "paralel"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_13#6",
+   "b": "lisansustu-esaslar_madde_13#7",
+   "tur": "istisna"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_13#7",
+   "b": "lisansustu-esaslar_madde_13#13",
+   "tur": "paralel"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_13#8",
+   "b": "lisansustu-esaslar_madde_13#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_13#9",
+   "b": "23368_madde_28#9",
+   "tur": "paralel",
+   "kanit": "dahil beş"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_13#9",
+   "b": "lisansustu-esaslar_madde_13#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_14#1",
+   "b": "lisansustu-esaslar_madde_14#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_14#12",
+   "b": "lisansustu-esaslar_madde_14#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_14#13",
+   "b": "lisansustu-esaslar_madde_14#14",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_14#14",
+   "b": "lisansustu-esaslar_madde_14#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_14#16",
+   "b": "lisansustu-esaslar_madde_14#17",
+   "tur": "derece"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_14#16",
+   "b": "lisansustu-esaslar_madde_14#19",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_14#17",
+   "b": "lisansustu-esaslar_madde_14#18",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_14#2",
+   "b": "lisansustu-esaslar_madde_14#24",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_14#2",
+   "b": "lisansustu-esaslar_madde_14#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_14#20",
+   "b": "lisansustu-esaslar_madde_14#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_14#22",
+   "b": "lisansustu-esaslar_madde_14#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_14#22",
+   "b": "lisansustu-esaslar_madde_14#24",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_14#23",
+   "b": "lisansustu-esaslar_madde_14#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_14#3",
+   "b": "lisansustu-esaslar_madde_14#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_14#4",
+   "b": "lisansustu-esaslar_madde_14#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_14#7",
+   "b": "lisansustu-esaslar_madde_14#10",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_14#7",
+   "b": "lisansustu-esaslar_madde_14#11",
+   "tur": "derece"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_14#7",
+   "b": "lisansustu-esaslar_madde_14#8",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_14#7",
+   "b": "lisansustu-esaslar_madde_14#9",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_15#1",
+   "b": "lisansustu-esaslar_madde_15#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_15#2",
+   "b": "lisansustu-esaslar_madde_20#3",
+   "tur": "paralel",
+   "kanit": "dokto unvan"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_15#2",
+   "b": "lisansustu-esaslar_madde_4#10",
+   "tur": "paralel",
+   "kanit": "yapan dokto"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_15#4",
+   "b": "lisansustu-esaslar_madde_15#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_15#4",
+   "b": "lisansustu-esaslar_madde_15#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_15#5",
+   "b": "lisansustu-esaslar_madde_15#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_16#2",
+   "b": "lisansustu-esaslar_madde_16#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_16#5",
+   "b": "lisansustu-esaslar_madde_16#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_16#6",
+   "b": "23368_madde_21#10",
+   "tur": "paralel",
+   "kanit": "üste başar"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_17#1",
+   "b": "23368_madde_22#1",
+   "tur": "paralel",
+   "kanit": "aralı aylar"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_17#4",
+   "b": "lisansustu-esaslar_madde_17#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_17#4",
+   "b": "lisansustu-esaslar_madde_17#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_17#5",
+   "b": "lisansustu-esaslar_madde_17#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_17#6",
+   "b": "23368_madde_21#10",
+   "tur": "paralel",
+   "kanit": "üst üste"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_17#6",
+   "b": "lisansustu-esaslar_madde_16#6",
+   "tur": "paralel",
+   "kanit": "üst üste"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_17#6",
+   "b": "lisansustu-esaslar_madde_17#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_17#6",
+   "b": "lisansustu-esaslar_madde_17#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_17#7",
+   "b": "lisansustu-esaslar_madde_17#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_17#7",
+   "b": "lisansustu-esaslar_madde_17#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_18#1",
+   "b": "lisansustu-esaslar_madde_18#17",
+   "tur": "derece"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_18#1",
+   "b": "lisansustu-esaslar_madde_18#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_18#10",
+   "b": "lisansustu-esaslar_madde_18#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_18#13",
+   "b": "lisansustu-esaslar_madde_18#14",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_18#13",
+   "b": "lisansustu-esaslar_madde_18#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_18#13",
+   "b": "lisansustu-esaslar_madde_6#8",
+   "tur": "paralel",
+   "kanit": "dakik arası"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_18#14",
+   "b": "lisansustu-esaslar_madde_18#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_18#15",
+   "b": "lisansustu-esaslar_madde_6#10",
+   "tur": "paralel",
+   "kanit": "aşama dinle"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_18#16",
+   "b": "lisansustu-esaslar_madde_18#17",
+   "tur": "derece"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_18#16",
+   "b": "lisansustu-esaslar_madde_18#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_18#18",
+   "b": "lisansustu-esaslar_madde_18#19",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_18#3",
+   "b": "lisansustu-esaslar_madde_18#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_18#5",
+   "b": "lisansustu-esaslar_madde_6#6",
+   "tur": "paralel",
+   "kanit": "yarıy herha"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_18#6",
+   "b": "lisansustu-esaslar_madde_6#7",
+   "tur": "paralel",
+   "kanit": "tez tesli"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_18#7",
+   "b": "lisansustu-esaslar_madde_21#5",
+   "tur": "paralel",
+   "kanit": "üzeri yayın"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_18#8",
+   "b": "lisansustu-esaslar_madde_18#12",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_18#8",
+   "b": "lisansustu-esaslar_madde_6#11",
+   "tur": "paralel",
+   "kanit": "sonun tezi"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_18#8",
+   "b": "lisansustu-esaslar_madde_6#15",
+   "tur": "paralel",
+   "kanit": "savun sınav"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_18#9",
+   "b": "lisansustu-esaslar_madde_18#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_18#9",
+   "b": "lisansustu-esaslar_madde_18#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_19#1",
+   "b": "lisansustu-esaslar_madde_5#4",
+   "tur": "derece",
+   "kanit": "bünye diğer"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_19#1",
+   "b": "lisansustu-esaslar_madde_8#5",
+   "tur": "derece",
+   "kanit": "bünye diğer"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_19#2",
+   "b": "lisansustu-esaslar_madde_11#7",
+   "tur": "tanim",
+   "kanit": "dersl ünive"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_19#2",
+   "b": "lisansustu-esaslar_madde_5#5",
+   "tur": "derece",
+   "kanit": "dersl ünive"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_19#2",
+   "b": "lisansustu-esaslar_madde_8#6",
+   "tur": "derece",
+   "kanit": "alına diğer"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_19#3",
+   "b": "lisansustu-esaslar_madde_11#2",
+   "tur": "derece",
+   "kanit": "öneri kredi"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_19#4",
+   "b": "lisansustu-esaslar_madde_11#4",
+   "tur": "paralel",
+   "kanit": "geçiş ensti"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_19#4",
+   "b": "lisansustu-esaslar_madde_36#6",
+   "tur": "sonraki",
+   "kanit": "kurul karar"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_19#5",
+   "b": "lisansustu-esaslar_madde_11#5",
+   "tur": "derece",
+   "kanit": "ilişk işlem"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_19#5",
+   "b": "lisansustu-esaslar_madde_3#3",
+   "tur": "derece",
+   "kanit": "ilişk işlem"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_19#5",
+   "b": "lisansustu-esaslar_madde_8#8",
+   "tur": "derece",
+   "kanit": "ilişk işlem"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_2#10",
+   "b": "23368_madde_4#10",
+   "tur": "tanim",
+   "kanit": "başka ensti"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_2#19",
+   "b": "23368_madde_10#5",
+   "tur": "tanim",
+   "kanit": "anasa dalın"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_2#25",
+   "b": "lisansustu-esaslar_madde_2#26",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_2#25",
+   "b": "lisansustu-esaslar_madde_2#27",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_2#25",
+   "b": "lisansustu-esaslar_madde_2#28",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_2#6",
+   "b": "23368_madde_4#7",
+   "tur": "tanim",
+   "kanit": "bağlı lisan"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_2#9",
+   "b": "23368_madde_4#8",
+   "tur": "tanim",
+   "kanit": "dalı ensti"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_20#3",
+   "b": "lisansustu-esaslar_madde_12#3",
+   "tur": "paralel",
+   "kanit": "diğer ünive"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_20#3",
+   "b": "lisansustu-esaslar_madde_4#10",
+   "tur": "paralel",
+   "kanit": "atana eş"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_21#1",
+   "b": "lisansustu-esaslar_madde_21#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_21#3",
+   "b": "lisansustu-esaslar_madde_18#7",
+   "tur": "paralel",
+   "kanit": "tutan ensti"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_21#3",
+   "b": "lisansustu-esaslar_madde_21#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_21#5",
+   "b": "lisansustu-esaslar_madde_21#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_22#10",
+   "b": "lisansustu-esaslar_madde_18#15",
+   "tur": "paralel",
+   "kanit": "aşama dinle"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_22#10",
+   "b": "lisansustu-esaslar_madde_6#10",
+   "tur": "paralel",
+   "kanit": "aşama dinle"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_22#11",
+   "b": "23368_madde_23#24",
+   "tur": "paralel",
+   "kanit": "dokto kabul"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_22#11",
+   "b": "23368_madde_9#16",
+   "tur": "paralel",
+   "kanit": "proje gerek"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_22#11",
+   "b": "lisansustu-esaslar_madde_18#18",
+   "tur": "paralel",
+   "kanit": "imzas taşıy"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_22#12",
+   "b": "lisansustu-esaslar_madde_18#19",
+   "tur": "paralel",
+   "kanit": "başvu tez"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_22#2",
+   "b": "lisansustu-esaslar_madde_18#12",
+   "tur": "paralel",
+   "kanit": "savun sınav"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_22#2",
+   "b": "lisansustu-esaslar_madde_18#8",
+   "tur": "paralel",
+   "kanit": "sonun tezi"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_22#2",
+   "b": "lisansustu-esaslar_madde_6#11",
+   "tur": "paralel",
+   "kanit": "sonun tezi"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_22#2",
+   "b": "lisansustu-esaslar_madde_6#15",
+   "tur": "paralel",
+   "kanit": "savun sınav"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_22#3",
+   "b": "lisansustu-esaslar_madde_18#9",
+   "tur": "paralel",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_22#4",
+   "b": "lisansustu-esaslar_madde_18#10",
+   "tur": "paralel",
+   "kanit": "tezin gerek"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_22#5",
+   "b": "lisansustu-esaslar_madde_18#11",
+   "tur": "paralel",
+   "kanit": "sonun danış"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_22#6",
+   "b": "lisansustu-esaslar_madde_18#12",
+   "tur": "paralel",
+   "kanit": "sınav tezi"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_22#6",
+   "b": "lisansustu-esaslar_madde_18#8",
+   "tur": "paralel",
+   "kanit": "savun sınav"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_22#6",
+   "b": "lisansustu-esaslar_madde_6#11",
+   "tur": "paralel",
+   "kanit": "savun sınav"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_22#7",
+   "b": "lisansustu-esaslar_madde_18#13",
+   "tur": "paralel",
+   "kanit": "dakik arası"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_22#7",
+   "b": "lisansustu-esaslar_madde_6#8",
+   "tur": "paralel",
+   "kanit": "dakik arası"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_22#9",
+   "b": "lisansustu-esaslar_madde_6#9",
+   "tur": "paralel",
+   "kanit": "öğren jüri"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#1",
+   "b": "lisansustu-esaslar_madde_23#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#1",
+   "b": "lisansustu-esaslar_madde_23#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#1",
+   "b": "lisansustu-esaslar_madde_23#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#1",
+   "b": "lisansustu-esaslar_madde_23#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#1",
+   "b": "lisansustu-esaslar_madde_23#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#1",
+   "b": "lisansustu-esaslar_madde_23#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#1",
+   "b": "lisansustu-esaslar_madde_23#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#1",
+   "b": "lisansustu-esaslar_madde_23#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#1",
+   "b": "lisansustu-esaslar_madde_23#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#10",
+   "b": "lisansustu-esaslar_madde_23#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#2",
+   "b": "lisansustu-esaslar_madde_23#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#2",
+   "b": "lisansustu-esaslar_madde_23#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#2",
+   "b": "lisansustu-esaslar_madde_23#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#2",
+   "b": "lisansustu-esaslar_madde_23#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#2",
+   "b": "lisansustu-esaslar_madde_23#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#2",
+   "b": "lisansustu-esaslar_madde_23#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#2",
+   "b": "lisansustu-esaslar_madde_23#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#2",
+   "b": "lisansustu-esaslar_madde_23#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#3",
+   "b": "lisansustu-esaslar_madde_23#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#3",
+   "b": "lisansustu-esaslar_madde_23#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#3",
+   "b": "lisansustu-esaslar_madde_23#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#3",
+   "b": "lisansustu-esaslar_madde_23#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#3",
+   "b": "lisansustu-esaslar_madde_23#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#3",
+   "b": "lisansustu-esaslar_madde_23#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#3",
+   "b": "lisansustu-esaslar_madde_23#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#4",
+   "b": "lisansustu-esaslar_madde_23#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#4",
+   "b": "lisansustu-esaslar_madde_23#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#4",
+   "b": "lisansustu-esaslar_madde_23#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#4",
+   "b": "lisansustu-esaslar_madde_23#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#4",
+   "b": "lisansustu-esaslar_madde_23#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#4",
+   "b": "lisansustu-esaslar_madde_23#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#5",
+   "b": "lisansustu-esaslar_madde_23#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#5",
+   "b": "lisansustu-esaslar_madde_23#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#5",
+   "b": "lisansustu-esaslar_madde_23#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#5",
+   "b": "lisansustu-esaslar_madde_23#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#5",
+   "b": "lisansustu-esaslar_madde_23#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#6",
+   "b": "lisansustu-esaslar_madde_23#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#6",
+   "b": "lisansustu-esaslar_madde_23#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#6",
+   "b": "lisansustu-esaslar_madde_23#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#6",
+   "b": "lisansustu-esaslar_madde_23#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#7",
+   "b": "lisansustu-esaslar_madde_23#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#7",
+   "b": "lisansustu-esaslar_madde_23#11",
+   "tur": "paralel"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#7",
+   "b": "lisansustu-esaslar_madde_23#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#7",
+   "b": "lisansustu-esaslar_madde_23#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#8",
+   "b": "23368_madde_17#5",
+   "tur": "paralel",
+   "kanit": "tamam öğren"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#8",
+   "b": "lisansustu-esaslar_madde_38#7",
+   "tur": "paralel",
+   "kanit": "tamam öğren"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#9",
+   "b": "lisansustu-esaslar_madde_23#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_23#9",
+   "b": "lisansustu-esaslar_madde_23#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_24#1",
+   "b": "lisansustu-esaslar_madde_24#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_24#1",
+   "b": "lisansustu-esaslar_madde_24#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_24#1",
+   "b": "lisansustu-esaslar_madde_24#4",
+   "tur": "istisna"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_24#1",
+   "b": "lisansustu-esaslar_madde_24#6",
+   "tur": "istisna"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_24#1",
+   "b": "lisansustu-esaslar_madde_24#7",
+   "tur": "istisna"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_24#1",
+   "b": "lisansustu-esaslar_madde_24#8",
+   "tur": "istisna"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_24#1",
+   "b": "lisansustu-esaslar_madde_24#9",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_24#2",
+   "b": "lisansustu-esaslar_madde_32#1",
+   "tur": "tanim",
+   "kanit": "atıf"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_24#2",
+   "b": "lisansustu-esaslar_madde_32#2",
+   "tur": "tanim",
+   "kanit": "atıf"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_24#5",
+   "b": "lisansustu-esaslar_madde_24#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_26#1",
+   "b": "23368_madde_19#2",
+   "tur": "paralel",
+   "kanit": "bahar yarıy"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_28#13",
+   "b": "lisansustu-esaslar_madde_28#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_28#18",
+   "b": "lisansustu-esaslar_madde_28#19",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_28#19",
+   "b": "lisansustu-esaslar_madde_28#20",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_28#2",
+   "b": "lisansustu-esaslar_madde_28#10",
+   "tur": "derece"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_28#2",
+   "b": "lisansustu-esaslar_madde_28#11",
+   "tur": "derece"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_28#2",
+   "b": "lisansustu-esaslar_madde_28#14",
+   "tur": "istisna"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_28#2",
+   "b": "lisansustu-esaslar_madde_28#15",
+   "tur": "istisna"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_28#2",
+   "b": "lisansustu-esaslar_madde_28#16",
+   "tur": "istisna"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_28#2",
+   "b": "lisansustu-esaslar_madde_28#17",
+   "tur": "istisna"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_28#2",
+   "b": "lisansustu-esaslar_madde_28#18",
+   "tur": "istisna"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_28#2",
+   "b": "lisansustu-esaslar_madde_28#6",
+   "tur": "istisna"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_28#2",
+   "b": "lisansustu-esaslar_madde_28#9",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_28#20",
+   "b": "lisansustu-esaslar_madde_28#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_28#4",
+   "b": "lisansustu-esaslar_madde_28#12",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_28#4",
+   "b": "lisansustu-esaslar_madde_28#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_29#1",
+   "b": "lisansustu-esaslar_madde_29#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_29#1",
+   "b": "lisansustu-esaslar_madde_34#2",
+   "tur": "sonraki",
+   "kanit": "öğren kabul"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_3#1",
+   "b": "lisansustu-esaslar_madde_3#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_3#1",
+   "b": "lisansustu-esaslar_madde_8#7",
+   "tur": "tanim",
+   "kanit": "tamam gerek"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_3#1",
+   "b": "lisansustu-esaslar_madde_9#2",
+   "tur": "tanim",
+   "kanit": "tamam gerek"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_30#1",
+   "b": "lisansustu-esaslar_madde_26#2",
+   "tur": "sonraki",
+   "kanit": "sites ilan"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_30#1",
+   "b": "lisansustu-esaslar_madde_35#8",
+   "tur": "sonraki",
+   "kanit": "sites ilan"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_30#3",
+   "b": "lisansustu-esaslar_madde_32#1",
+   "tur": "tanim",
+   "kanit": "atıf"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_30#3",
+   "b": "lisansustu-esaslar_madde_32#2",
+   "tur": "tanim",
+   "kanit": "atıf"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_30#3",
+   "b": "lisansustu-esaslar_madde_34#14",
+   "tur": "istisna",
+   "kanit": "sonuç belge"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_32#1",
+   "b": "lisansustu-esaslar_madde_41#5",
+   "tur": "tanim",
+   "kanit": "ulusl sınav"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_32#2",
+   "b": "lisansustu-esaslar_madde_41#5",
+   "tur": "tanim",
+   "kanit": "ulusl sınav"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_33#1",
+   "b": "lisansustu-esaslar_madde_32#1",
+   "tur": "tanim",
+   "kanit": "atıf"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_33#1",
+   "b": "lisansustu-esaslar_madde_32#2",
+   "tur": "tanim",
+   "kanit": "atıf"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_33#1",
+   "b": "lisansustu-esaslar_madde_33#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_33#1",
+   "b": "lisansustu-esaslar_madde_33#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_33#2",
+   "b": "lisansustu-esaslar_madde_33#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_34#1",
+   "b": "lisansustu-esaslar_madde_34#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_34#12",
+   "b": "lisansustu-esaslar_madde_6#16",
+   "tur": "paralel",
+   "kanit": "husus uyarl"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_34#14",
+   "b": "lisansustu-esaslar_madde_34#20",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_34#14",
+   "b": "lisansustu-esaslar_madde_34#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_34#16",
+   "b": "lisansustu-esaslar_madde_34#17",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_34#16",
+   "b": "lisansustu-esaslar_madde_34#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_34#17",
+   "b": "lisansustu-esaslar_madde_34#6",
+   "tur": "paralel"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_34#18",
+   "b": "lisansustu-esaslar_madde_34#6",
+   "tur": "paralel"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_34#19",
+   "b": "lisansustu-esaslar_madde_34#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_34#2",
+   "b": "lisansustu-esaslar_madde_34#15",
+   "tur": "paralel"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_34#22",
+   "b": "lisansustu-esaslar_madde_34#13",
+   "tur": "istisna"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_34#4",
+   "b": "lisansustu-esaslar_madde_34#15",
+   "tur": "paralel"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_34#4",
+   "b": "lisansustu-esaslar_madde_34#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_34#8",
+   "b": "lisansustu-esaslar_madde_34#20",
+   "tur": "paralel"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_34#8",
+   "b": "lisansustu-esaslar_madde_34#21",
+   "tur": "paralel"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_35#1",
+   "b": "lisansustu-esaslar_madde_35#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_35#2",
+   "b": "lisansustu-esaslar_madde_26#2",
+   "tur": "paralel",
+   "kanit": "sites ilan"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_35#2",
+   "b": "lisansustu-esaslar_madde_28#12",
+   "tur": "paralel",
+   "kanit": "kurul onayl"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_35#2",
+   "b": "lisansustu-esaslar_madde_35#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_35#3",
+   "b": "lisansustu-esaslar_madde_35#9",
+   "tur": "paralel"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_35#4",
+   "b": "lisansustu-esaslar_madde_35#5",
+   "tur": "paralel"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_35#7",
+   "b": "lisansustu-esaslar_madde_35#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_36#1",
+   "b": "lisansustu-esaslar_madde_36#10",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_36#1",
+   "b": "lisansustu-esaslar_madde_36#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_36#1",
+   "b": "lisansustu-esaslar_madde_36#9",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_36#1",
+   "b": "lisansustu-esaslar_madde_37#10",
+   "tur": "paralel",
+   "kanit": "progr yatay"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_36#2",
+   "b": "lisansustu-esaslar_madde_36#10",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_36#2",
+   "b": "lisansustu-esaslar_madde_36#9",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_36#3",
+   "b": "lisansustu-esaslar_madde_36#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_36#3",
+   "b": "lisansustu-esaslar_madde_36#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_36#4",
+   "b": "lisansustu-esaslar_madde_36#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_36#5",
+   "b": "lisansustu-esaslar_madde_36#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_36#7",
+   "b": "lisansustu-esaslar_madde_36#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_36#9",
+   "b": "lisansustu-esaslar_madde_36#10",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_37#1",
+   "b": "lisansustu-esaslar_madde_36#1",
+   "tur": "derece",
+   "kanit": "genel ağırl"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_37#1",
+   "b": "lisansustu-esaslar_madde_37#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_37#1",
+   "b": "lisansustu-esaslar_madde_37#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_37#2",
+   "b": "lisansustu-esaslar_madde_37#7",
+   "tur": "paralel"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_37#3",
+   "b": "lisansustu-esaslar_madde_37#8",
+   "tur": "paralel"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_37#5",
+   "b": "lisansustu-esaslar_madde_37#9",
+   "tur": "paralel"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_37#6",
+   "b": "lisansustu-esaslar_madde_37#10",
+   "tur": "paralel"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_38#1",
+   "b": "23368_madde_23#24",
+   "tur": "istisna",
+   "kanit": "tezsi yükse"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_38#1",
+   "b": "23368_madde_29#27",
+   "tur": "istisna",
+   "kanit": "tezsi yükse"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_38#1",
+   "b": "23368_madde_5#3",
+   "tur": "tanim",
+   "kanit": "tezsi yükse"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_38#1",
+   "b": "23368_madde_9#16",
+   "tur": "istisna",
+   "kanit": "öğren talep"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_38#1",
+   "b": "lisansustu-esaslar_madde_10#1",
+   "tur": "sonraki",
+   "kanit": "tezli yükse"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_38#1",
+   "b": "lisansustu-esaslar_madde_38#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_38#1",
+   "b": "lisansustu-esaslar_madde_38#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_38#1",
+   "b": "lisansustu-esaslar_madde_38#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_38#1",
+   "b": "lisansustu-esaslar_madde_38#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_38#1",
+   "b": "lisansustu-esaslar_madde_38#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_38#1",
+   "b": "lisansustu-esaslar_madde_38#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_38#2",
+   "b": "lisansustu-esaslar_madde_11#4",
+   "tur": "tanim",
+   "kanit": "progr geçiş"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_38#2",
+   "b": "lisansustu-esaslar_madde_19#4",
+   "tur": "tanim",
+   "kanit": "progr geçiş"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_38#4",
+   "b": "23368_madde_12#3",
+   "tur": "tanim",
+   "kanit": "tezsi yükse"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_38#4",
+   "b": "23368_madde_15#3",
+   "tur": "tanim",
+   "kanit": "tezsi yükse"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_38#4",
+   "b": "lisansustu-esaslar_madde_10#1",
+   "tur": "tanim",
+   "kanit": "tezsi yükse"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_38#7",
+   "b": "23368_madde_28#17",
+   "tur": "derece",
+   "kanit": "çalış başar"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_39#1",
+   "b": "lisansustu-esaslar_madde_39#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_39#2",
+   "b": "lisansustu-esaslar_madde_39#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_39#3",
+   "b": "lisansustu-esaslar_madde_39#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_39#4",
+   "b": "lisansustu-esaslar_madde_39#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_39#5",
+   "b": "lisansustu-esaslar_madde_39#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_39#6",
+   "b": "23368_madde_12#2",
+   "tur": "paralel",
+   "kanit": "tamam öğren"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_39#6",
+   "b": "23368_madde_17#5",
+   "tur": "paralel",
+   "kanit": "tamam öğren"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_39#6",
+   "b": "lisansustu-esaslar_madde_33#3",
+   "tur": "paralel",
+   "kanit": "süre sonun"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_4#1",
+   "b": "lisansustu-esaslar_madde_4#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_4#10",
+   "b": "lisansustu-esaslar_madde_12#3",
+   "tur": "paralel",
+   "kanit": "kişil diğer"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_4#2",
+   "b": "lisansustu-esaslar_madde_4#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_4#3",
+   "b": "lisansustu-esaslar_madde_4#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_4#4",
+   "b": "lisansustu-esaslar_madde_4#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_4#6",
+   "b": "lisansustu-esaslar_madde_12#4",
+   "tur": "paralel",
+   "kanit": "edile yarıy"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_4#6",
+   "b": "lisansustu-esaslar_madde_20#4",
+   "tur": "paralel",
+   "kanit": "edile yarıy"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_4#7",
+   "b": "lisansustu-esaslar_madde_12#5",
+   "tur": "paralel",
+   "kanit": "öğren ikinc"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_4#8",
+   "b": "lisansustu-esaslar_madde_12#2",
+   "tur": "paralel",
+   "kanit": "ünive görev"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_4#9",
+   "b": "23368_madde_18#5",
+   "tur": "tanim",
+   "kanit": "çalış nitel"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_4#9",
+   "b": "lisansustu-esaslar_madde_12#6",
+   "tur": "paralel",
+   "kanit": "kurul tekli"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_4#9",
+   "b": "lisansustu-esaslar_madde_20#3",
+   "tur": "istisna",
+   "kanit": "yapan öğret"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_40#1",
+   "b": "23368_madde_16#4",
+   "tur": "paralel",
+   "kanit": "kredi dersi"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_40#1",
+   "b": "23368_madde_25#4",
+   "tur": "paralel",
+   "kanit": "kredi dersi"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_40#1",
+   "b": "lisansustu-esaslar_madde_28#3",
+   "tur": "tanim",
+   "kanit": "ağırl genel"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_40#1",
+   "b": "lisansustu-esaslar_madde_38#2",
+   "tur": "tanim",
+   "kanit": "progr geçiş"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_40#1",
+   "b": "lisansustu-esaslar_madde_40#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_41#1",
+   "b": "23368_madde_33#1",
+   "tur": "tanim",
+   "kanit": "başvu koşul"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_41#1",
+   "b": "23368_madde_33#2",
+   "tur": "tanim",
+   "kanit": "başvu koşul"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_42#1",
+   "b": "lisansustu-esaslar_madde_42#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_43#1",
+   "b": "23368_madde_36#4",
+   "tur": "paralel",
+   "kanit": "kayıt yenil"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_45#1",
+   "b": "lisansustu-esaslar_madde_45#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_45#1",
+   "b": "lisansustu-esaslar_madde_45#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_45#1",
+   "b": "lisansustu-esaslar_madde_45#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_46#4",
+   "b": "23368_madde_8#5",
+   "tur": "paralel",
+   "kanit": "anasa dalı"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_47#1",
+   "b": "23368_madde_39#2",
+   "tur": "paralel",
+   "kanit": "ulusa kredi"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_47#1",
+   "b": "23368_madde_4#15",
+   "tur": "paralel",
+   "kanit": "labor saati"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_47#1",
+   "b": "lisansustu-esaslar_madde_2#18",
+   "tur": "tanim",
+   "kanit": "labor saati"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_47#2",
+   "b": "23368_madde_18#5",
+   "tur": "paralel",
+   "kanit": "başka uygun"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_47#2",
+   "b": "23368_madde_21#7",
+   "tur": "paralel",
+   "kanit": "anabi dalı"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_47#2",
+   "b": "23368_madde_27#8",
+   "tur": "paralel",
+   "kanit": "anabi dalı"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_47#2",
+   "b": "23368_madde_28#8",
+   "tur": "paralel",
+   "kanit": "dalı başka"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_47#2",
+   "b": "23368_madde_29#7",
+   "tur": "paralel",
+   "kanit": "kurul öneri"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_47#2",
+   "b": "23368_madde_8#5",
+   "tur": "paralel",
+   "kanit": "yürüt kurul"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_47#2",
+   "b": "23368_madde_9#7",
+   "tur": "paralel",
+   "kanit": "öneri anabi"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_47#2",
+   "b": "lisansustu-esaslar_madde_10#2",
+   "tur": "paralel",
+   "kanit": "öneri anabi"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_47#2",
+   "b": "lisansustu-esaslar_madde_13#3",
+   "tur": "paralel",
+   "kanit": "başka uygun"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_47#2",
+   "b": "lisansustu-esaslar_madde_15#2",
+   "tur": "paralel",
+   "kanit": "başka uygun"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_47#2",
+   "b": "lisansustu-esaslar_madde_20#3",
+   "tur": "paralel",
+   "kanit": "başka uygun"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_47#2",
+   "b": "lisansustu-esaslar_madde_24#1",
+   "tur": "paralel",
+   "kanit": "kurul öneri"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_47#2",
+   "b": "lisansustu-esaslar_madde_28#12",
+   "tur": "paralel",
+   "kanit": "dalı başka"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_47#2",
+   "b": "lisansustu-esaslar_madde_36#6",
+   "tur": "paralel",
+   "kanit": "yürüt kurul"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_47#2",
+   "b": "lisansustu-esaslar_madde_37#7",
+   "tur": "paralel",
+   "kanit": "yürüt kurul"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_47#2",
+   "b": "lisansustu-esaslar_madde_39#3",
+   "tur": "paralel",
+   "kanit": "kurul öneri"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_47#2",
+   "b": "lisansustu-esaslar_madde_4#10",
+   "tur": "paralel",
+   "kanit": "başka uygun"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_47#2",
+   "b": "lisansustu-esaslar_madde_46#4",
+   "tur": "paralel",
+   "kanit": "başka uygun"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_47#2",
+   "b": "lisansustu-esaslar_madde_48#2",
+   "tur": "paralel",
+   "kanit": "anabi dalı"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_47#2",
+   "b": "lisansustu-esaslar_madde_61#1",
+   "tur": "paralel",
+   "kanit": "uygun görüş"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_48#3",
+   "b": "lisansustu-esaslar_madde_48#4",
+   "tur": "derece"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_48#3",
+   "b": "lisansustu-esaslar_madde_48#5",
+   "tur": "derece"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_48#3",
+   "b": "lisansustu-esaslar_madde_48#6",
+   "tur": "derece"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_48#4",
+   "b": "lisansustu-esaslar_madde_48#5",
+   "tur": "derece"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_48#4",
+   "b": "lisansustu-esaslar_madde_48#6",
+   "tur": "derece"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_48#5",
+   "b": "lisansustu-esaslar_madde_48#6",
+   "tur": "derece"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_49#1",
+   "b": "lisansustu-esaslar_madde_49#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_49#1",
+   "b": "lisansustu-esaslar_madde_49#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_49#1",
+   "b": "lisansustu-esaslar_madde_49#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_49#1",
+   "b": "lisansustu-esaslar_madde_51#2",
+   "tur": "istisna",
+   "kanit": "geçer neden"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_49#2",
+   "b": "lisansustu-esaslar_madde_49#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_49#5",
+   "b": "lisansustu-esaslar_madde_49#3",
+   "tur": "istisna",
+   "kanit": "dört yarıy"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_5#5",
+   "b": "lisansustu-esaslar_madde_8#6",
+   "tur": "paralel",
+   "kanit": "izlen progr"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_50#1",
+   "b": "lisansustu-esaslar_madde_50#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_50#1",
+   "b": "lisansustu-esaslar_madde_50#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_50#1",
+   "b": "lisansustu-esaslar_madde_50#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_51#1",
+   "b": "lisansustu-esaslar_madde_51#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_51#3",
+   "b": "lisansustu-esaslar_madde_51#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_52#1",
+   "b": "lisansustu-esaslar_madde_52#4",
+   "tur": "derece"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_52#2",
+   "b": "lisansustu-esaslar_madde_52#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_52#3",
+   "b": "lisansustu-esaslar_madde_53#4",
+   "tur": "paralel",
+   "kanit": "kariy geliş"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_52#3",
+   "b": "lisansustu-esaslar_madde_53#6",
+   "tur": "paralel",
+   "kanit": "kariy geliş"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_52#4",
+   "b": "lisansustu-esaslar_madde_53#2",
+   "tur": "paralel",
+   "kanit": "ingil dersl"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_53#1",
+   "b": "lisansustu-esaslar_madde_53#2",
+   "tur": "paralel"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_53#1",
+   "b": "lisansustu-esaslar_madde_53#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_53#3",
+   "b": "lisansustu-esaslar_madde_28#3",
+   "tur": "paralel",
+   "kanit": "yeter progr"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_53#4",
+   "b": "lisansustu-esaslar_madde_53#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_53#4",
+   "b": "lisansustu-esaslar_madde_53#6",
+   "tur": "paralel"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_53#6",
+   "b": "lisansustu-esaslar_madde_53#7",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_54#1",
+   "b": "lisansustu-esaslar_madde_54#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_54#2",
+   "b": "lisansustu-esaslar_madde_54#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_54#2",
+   "b": "lisansustu-esaslar_madde_54#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_54#3",
+   "b": "lisansustu-esaslar_madde_54#5",
+   "tur": "paralel"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_54#3",
+   "b": "lisansustu-esaslar_madde_54#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_54#4",
+   "b": "lisansustu-esaslar_madde_54#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_54#5",
+   "b": "lisansustu-esaslar_madde_54#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_54#6",
+   "b": "lisansustu-esaslar_madde_54#10",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_54#6",
+   "b": "lisansustu-esaslar_madde_54#7",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_54#6",
+   "b": "lisansustu-esaslar_madde_54#8",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_54#6",
+   "b": "lisansustu-esaslar_madde_54#9",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_54#8",
+   "b": "lisansustu-esaslar_madde_54#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_54#9",
+   "b": "lisansustu-esaslar_madde_54#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_54#9",
+   "b": "lisansustu-esaslar_madde_54#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_55#1",
+   "b": "lisansustu-esaslar_madde_55#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_55#2",
+   "b": "lisansustu-esaslar_madde_55#3",
+   "tur": "derece"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_55#2",
+   "b": "lisansustu-esaslar_madde_55#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_55#4",
+   "b": "23368_madde_37#3",
+   "tur": "paralel",
+   "kanit": "yaptı zorun"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_56#1",
+   "b": "lisansustu-esaslar_madde_56#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_56#1",
+   "b": "lisansustu-esaslar_madde_56#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_56#2",
+   "b": "lisansustu-esaslar_madde_56#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_57#1",
+   "b": "lisansustu-esaslar_madde_57#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_57#1",
+   "b": "lisansustu-esaslar_madde_57#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_57#2",
+   "b": "lisansustu-esaslar_madde_57#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_58#1",
+   "b": "lisansustu-esaslar_madde_58#10",
+   "tur": "istisna"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_58#1",
+   "b": "lisansustu-esaslar_madde_58#11",
+   "tur": "istisna"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_58#1",
+   "b": "lisansustu-esaslar_madde_58#2",
+   "tur": "derece"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_58#10",
+   "b": "lisansustu-esaslar_madde_58#11",
+   "tur": "derece"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_58#12",
+   "b": "lisansustu-esaslar_madde_58#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_58#12",
+   "b": "lisansustu-esaslar_madde_58#10",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_58#12",
+   "b": "lisansustu-esaslar_madde_58#11",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_58#12",
+   "b": "lisansustu-esaslar_madde_58#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_58#12",
+   "b": "lisansustu-esaslar_madde_58#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_58#12",
+   "b": "lisansustu-esaslar_madde_58#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_58#12",
+   "b": "lisansustu-esaslar_madde_58#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_58#12",
+   "b": "lisansustu-esaslar_madde_58#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_58#12",
+   "b": "lisansustu-esaslar_madde_58#7",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_58#12",
+   "b": "lisansustu-esaslar_madde_58#8",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_58#12",
+   "b": "lisansustu-esaslar_madde_58#9",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_58#2",
+   "b": "lisansustu-esaslar_madde_58#10",
+   "tur": "istisna"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_58#2",
+   "b": "lisansustu-esaslar_madde_58#11",
+   "tur": "istisna"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_58#2",
+   "b": "lisansustu-esaslar_madde_58#3",
+   "tur": "derece"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_58#3",
+   "b": "lisansustu-esaslar_madde_58#4",
+   "tur": "derece"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_58#4",
+   "b": "lisansustu-esaslar_madde_58#5",
+   "tur": "derece"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_58#5",
+   "b": "lisansustu-esaslar_madde_58#6",
+   "tur": "derece"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_58#6",
+   "b": "lisansustu-esaslar_madde_58#7",
+   "tur": "derece"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_58#7",
+   "b": "lisansustu-esaslar_madde_58#8",
+   "tur": "derece"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_58#8",
+   "b": "lisansustu-esaslar_madde_58#9",
+   "tur": "derece"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_58#9",
+   "b": "lisansustu-esaslar_madde_58#10",
+   "tur": "derece"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_59#1",
+   "b": "lisansustu-esaslar_madde_59#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_6#1",
+   "b": "lisansustu-esaslar_madde_6#18",
+   "tur": "istisna"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_6#11",
+   "b": "lisansustu-esaslar_madde_6#12",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_6#12",
+   "b": "lisansustu-esaslar_madde_18#9",
+   "tur": "paralel",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_6#12",
+   "b": "lisansustu-esaslar_madde_22#3",
+   "tur": "paralel",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_6#12",
+   "b": "lisansustu-esaslar_madde_6#13",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_6#13",
+   "b": "lisansustu-esaslar_madde_18#10",
+   "tur": "paralel",
+   "kanit": "tezin gerek"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_6#13",
+   "b": "lisansustu-esaslar_madde_22#4",
+   "tur": "paralel",
+   "kanit": "tezin gerek"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_6#13",
+   "b": "lisansustu-esaslar_madde_6#14",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_6#14",
+   "b": "lisansustu-esaslar_madde_18#11",
+   "tur": "paralel",
+   "kanit": "sonun danış"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_6#14",
+   "b": "lisansustu-esaslar_madde_22#5",
+   "tur": "paralel",
+   "kanit": "sonun danış"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_6#14",
+   "b": "lisansustu-esaslar_madde_6#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_6#15",
+   "b": "lisansustu-esaslar_madde_18#12",
+   "tur": "paralel",
+   "kanit": "sınav tezi"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_6#15",
+   "b": "lisansustu-esaslar_madde_22#6",
+   "tur": "paralel",
+   "kanit": "sınav tezi"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_6#17",
+   "b": "lisansustu-esaslar_madde_6#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_6#18",
+   "b": "lisansustu-esaslar_madde_18#18",
+   "tur": "paralel",
+   "kanit": "imzas taşıy"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_6#18",
+   "b": "lisansustu-esaslar_madde_22#11",
+   "tur": "paralel",
+   "kanit": "imzas taşıy"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_6#18",
+   "b": "lisansustu-esaslar_madde_6#19",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_6#19",
+   "b": "lisansustu-esaslar_madde_18#18",
+   "tur": "paralel",
+   "kanit": "imzas taşıy"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_6#19",
+   "b": "lisansustu-esaslar_madde_22#11",
+   "tur": "paralel",
+   "kanit": "imzas taşıy"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_6#2",
+   "b": "lisansustu-esaslar_madde_18#3",
+   "tur": "paralel",
+   "kanit": "kayna hariç"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_6#3",
+   "b": "23368_madde_23#15",
+   "tur": "paralel",
+   "kanit": "sınav alır"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_6#4",
+   "b": "lisansustu-esaslar_madde_6#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_6#6",
+   "b": "lisansustu-esaslar_madde_6#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_60#1",
+   "b": "lisansustu-esaslar_madde_60#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_60#10",
+   "b": "23368_madde_27#8",
+   "tur": "paralel",
+   "kanit": "başka görüş"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_60#10",
+   "b": "23368_madde_28#8",
+   "tur": "paralel",
+   "kanit": "kurul onayı"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_60#10",
+   "b": "23368_madde_29#7",
+   "tur": "paralel",
+   "kanit": "başka görüş"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_60#10",
+   "b": "23368_madde_4#10",
+   "tur": "tanim",
+   "kanit": "anasa dalı"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_60#10",
+   "b": "23368_madde_8#5",
+   "tur": "paralel",
+   "kanit": "başka görüş"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_60#10",
+   "b": "lisansustu-esaslar_madde_13#4",
+   "tur": "paralel",
+   "kanit": "sürey görev"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_60#10",
+   "b": "lisansustu-esaslar_madde_2#24",
+   "tur": "sonraki",
+   "kanit": "ünive öğret"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_60#10",
+   "b": "lisansustu-esaslar_madde_2#26",
+   "tur": "paralel",
+   "kanit": "sürey görev"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_60#10",
+   "b": "lisansustu-esaslar_madde_60#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_60#2",
+   "b": "23368_madde_27#4",
+   "tur": "paralel",
+   "kanit": "ensti anabi"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_60#2",
+   "b": "lisansustu-esaslar_madde_60#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_60#3",
+   "b": "lisansustu-esaslar_madde_60#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_60#4",
+   "b": "2547_madde_8#6",
+   "tur": "paralel",
+   "kanit": "süres üç"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_60#4",
+   "b": "lisansustu-esaslar_madde_60#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_60#5",
+   "b": "23368_madde_20#2",
+   "tur": "paralel",
+   "kanit": "anabi dalı"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_60#6",
+   "b": "lisansustu-esaslar_madde_60#7",
+   "tur": "derece"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_60#6",
+   "b": "lisansustu-esaslar_madde_60#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_60#7",
+   "b": "23368_madde_4#20",
+   "tur": "paralel",
+   "kanit": "koord progr"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_60#7",
+   "b": "lisansustu-esaslar_madde_60#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_60#8",
+   "b": "lisansustu-esaslar_madde_28#12",
+   "tur": "sonraki",
+   "kanit": "anasa dalı"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_60#8",
+   "b": "lisansustu-esaslar_madde_60#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_61#1",
+   "b": "23368_madde_18#3",
+   "tur": "derece",
+   "kanit": "yürüt kurul"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_61#1",
+   "b": "23368_madde_27#8",
+   "tur": "derece",
+   "kanit": "öğret üyele"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_61#1",
+   "b": "23368_madde_28#8",
+   "tur": "derece",
+   "kanit": "kurul onayı"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_61#1",
+   "b": "23368_madde_38#3",
+   "tur": "derece",
+   "kanit": "verec öğret"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_61#1",
+   "b": "23368_madde_8#5",
+   "tur": "derece",
+   "kanit": "anasa dalı"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_61#1",
+   "b": "lisansustu-esaslar_madde_10#2",
+   "tur": "derece",
+   "kanit": "uygun görüş"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_61#1",
+   "b": "lisansustu-esaslar_madde_12#2",
+   "tur": "derece",
+   "kanit": "kurul onayı"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_61#1",
+   "b": "lisansustu-esaslar_madde_13#3",
+   "tur": "derece",
+   "kanit": "öneri ensti"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_61#1",
+   "b": "lisansustu-esaslar_madde_15#2",
+   "tur": "derece",
+   "kanit": "uygun görüş"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_61#1",
+   "b": "lisansustu-esaslar_madde_19#2",
+   "tur": "tanim",
+   "kanit": "öneri ensti"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_61#1",
+   "b": "lisansustu-esaslar_madde_2#24",
+   "tur": "derece",
+   "kanit": "öğret üyele"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_61#1",
+   "b": "lisansustu-esaslar_madde_2#7",
+   "tur": "tanim",
+   "kanit": "anasa dalı"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_61#1",
+   "b": "lisansustu-esaslar_madde_20#3",
+   "tur": "derece",
+   "kanit": "öğret üyele"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_61#1",
+   "b": "lisansustu-esaslar_madde_24#1",
+   "tur": "derece",
+   "kanit": "kurul onayı"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_61#1",
+   "b": "lisansustu-esaslar_madde_39#3",
+   "tur": "derece",
+   "kanit": "öneri ensti"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_61#1",
+   "b": "lisansustu-esaslar_madde_4#10",
+   "tur": "paralel",
+   "kanit": "öğret üyele"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_61#1",
+   "b": "lisansustu-esaslar_madde_4#5",
+   "tur": "paralel",
+   "kanit": "öğret üyele"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_61#1",
+   "b": "lisansustu-esaslar_madde_46#4",
+   "tur": "derece",
+   "kanit": "uygun görüş"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_61#1",
+   "b": "lisansustu-esaslar_madde_63#1",
+   "tur": "sonraki",
+   "kanit": "verec öğret"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_62#1",
+   "b": "lisansustu-esaslar_madde_62#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_62#1",
+   "b": "lisansustu-esaslar_madde_62#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_62#1",
+   "b": "lisansustu-esaslar_madde_62#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_62#1",
+   "b": "lisansustu-esaslar_madde_62#5",
+   "tur": "paralel"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_62#2",
+   "b": "lisansustu-esaslar_madde_62#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_62#3",
+   "b": "lisansustu-esaslar_madde_62#5",
+   "tur": "paralel"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_62#4",
+   "b": "lisansustu-esaslar_madde_62#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_63#2",
+   "b": "23368_madde_18#5",
+   "tur": "sonraki",
+   "kanit": "danış öneri"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_63#2",
+   "b": "23368_madde_8#5",
+   "tur": "sonraki",
+   "kanit": "anasa dalı"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_64#8",
+   "b": "lisansustu-esaslar_madde_64#9",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_7#1",
+   "b": "23368_madde_11#2",
+   "tur": "paralel",
+   "kanit": "otuz kredi"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_7#1",
+   "b": "23368_madde_11#3",
+   "tur": "paralel",
+   "kanit": "on adet"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_7#2",
+   "b": "lisansustu-esaslar_madde_28#7",
+   "tur": "paralel",
+   "kanit": "aranı aranm"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_7#3",
+   "b": "23368_madde_11#7",
+   "tur": "paralel",
+   "kanit": "ikinc öğret"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_8#1",
+   "b": "lisansustu-esaslar_madde_8#7",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_8#1",
+   "b": "lisansustu-esaslar_madde_8#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_8#4",
+   "b": "lisansustu-esaslar_madde_8#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_9#1",
+   "b": "lisansustu-esaslar_madde_8#1",
+   "tur": "paralel",
+   "kanit": "mezun olabi"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_9#1",
+   "b": "lisansustu-esaslar_madde_8#7",
+   "tur": "paralel",
+   "kanit": "proje dersi"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_9#1",
+   "b": "lisansustu-esaslar_madde_8#9",
+   "tur": "paralel",
+   "kanit": "mezun olabi"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_9#1",
+   "b": "lisansustu-esaslar_madde_9#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_9#10",
+   "b": "lisansustu-esaslar_madde_8#2",
+   "tur": "paralel",
+   "kanit": "olup progr"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_9#2",
+   "b": "lisansustu-esaslar_madde_8#7",
+   "tur": "paralel",
+   "kanit": "proje dersi"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_9#4",
+   "b": "lisansustu-esaslar_madde_8#2",
+   "tur": "paralel",
+   "kanit": "olup progr"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_9#4",
+   "b": "lisansustu-esaslar_madde_8#3",
+   "tur": "paralel",
+   "kanit": "etmek zorun"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_9#4",
+   "b": "lisansustu-esaslar_madde_9#10",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_9#5",
+   "b": "23368_madde_23#21",
+   "tur": "paralel",
+   "kanit": "redde öğren"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_9#5",
+   "b": "23368_madde_29#24",
+   "tur": "paralel",
+   "kanit": "redde öğren"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_9#5",
+   "b": "lisansustu-esaslar_madde_8#4",
+   "tur": "paralel",
+   "kanit": "proje redde"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_9#5",
+   "b": "lisansustu-esaslar_madde_9#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_9#6",
+   "b": "lisansustu-esaslar_madde_11#5",
+   "tur": "paralel",
+   "kanit": "ilişk işlem"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_9#6",
+   "b": "lisansustu-esaslar_madde_19#5",
+   "tur": "paralel",
+   "kanit": "ilişk işlem"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_9#6",
+   "b": "lisansustu-esaslar_madde_3#3",
+   "tur": "paralel",
+   "kanit": "ilişk işlem"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_9#6",
+   "b": "lisansustu-esaslar_madde_8#8",
+   "tur": "paralel",
+   "kanit": "ilişk işlem"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_9#7",
+   "b": "lisansustu-esaslar_madde_9#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_9#7",
+   "b": "lisansustu-esaslar_madde_9#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_9#7",
+   "b": "lisansustu-esaslar_madde_9#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_9#8",
+   "b": "lisansustu-esaslar_madde_9#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_9#8",
+   "b": "lisansustu-esaslar_madde_9#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "lisansustu-esaslar_madde_9#9",
+   "b": "lisansustu-esaslar_madde_9#3",
+   "tur": "tanim"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "lisansüstü",

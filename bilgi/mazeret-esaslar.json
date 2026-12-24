@@ -604,7 +604,281 @@
    "sorular": []
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "mazeret-esaslar_madde_8",
+   "b": "mazeret-esaslar_madde_5",
+   "tur": "atif",
+   "alinti": "(2) Madde 5'de belirtilen hususların ders devamsızlığına sayılma durumu ilgili birimler tarafından değerlendirilir."
+  },
+  {
+   "a": "mazeret-esaslar_madde_4#1",
+   "b": "42444_madde_4#1",
+   "tur": "paralel",
+   "kanit": "yapan ensti"
+  },
+  {
+   "a": "mazeret-esaslar_madde_4#11",
+   "b": "42444_madde_4#8",
+   "tur": "paralel",
+   "kanit": "senat istan"
+  },
+  {
+   "a": "mazeret-esaslar_madde_4#12",
+   "b": "42444_madde_4#9",
+   "tur": "paralel",
+   "kanit": "ünive istan"
+  },
+  {
+   "a": "mazeret-esaslar_madde_4#14",
+   "b": "mazeret-esaslar_madde_7#1",
+   "tur": "sonraki",
+   "kanit": "içi sınav"
+  },
+  {
+   "a": "mazeret-esaslar_madde_4#15",
+   "b": "mazeret-esaslar_madde_7#2",
+   "tur": "sonraki",
+   "kanit": "sınav akade"
+  },
+  {
+   "a": "mazeret-esaslar_madde_4#16",
+   "b": "42444_madde_4#10",
+   "tur": "paralel",
+   "kanit": "yükse yaban"
+  },
+  {
+   "a": "mazeret-esaslar_madde_4#2",
+   "b": "42444_madde_4#2",
+   "tur": "paralel",
+   "kanit": "fakül istan"
+  },
+  {
+   "a": "mazeret-esaslar_madde_4#3",
+   "b": "42444_madde_4#3",
+   "tur": "paralel",
+   "kanit": "ensti yönet"
+  },
+  {
+   "a": "mazeret-esaslar_madde_4#5",
+   "b": "42444_madde_4#4",
+   "tur": "paralel",
+   "kanit": "konse istan"
+  },
+  {
+   "a": "mazeret-esaslar_madde_4#6",
+   "b": "mazeret-esaslar_madde_7#1",
+   "tur": "sonraki",
+   "kanit": "yarıy içi"
+  },
+  {
+   "a": "mazeret-esaslar_madde_4#6",
+   "b": "mazeret-esaslar_madde_7#2",
+   "tur": "sonraki",
+   "kanit": "mazer sınav"
+  },
+  {
+   "a": "mazeret-esaslar_madde_4#7",
+   "b": "42444_madde_4#5",
+   "tur": "paralel",
+   "kanit": "siber güven"
+  },
+  {
+   "a": "mazeret-esaslar_madde_4#8",
+   "b": "42444_madde_4#7",
+   "tur": "paralel",
+   "kanit": "rektö istan"
+  },
+  {
+   "a": "mazeret-esaslar_madde_5#1",
+   "b": "mazeret-esaslar_madde_5#12",
+   "tur": "istisna"
+  },
+  {
+   "a": "mazeret-esaslar_madde_5#1",
+   "b": "mazeret-esaslar_madde_5#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "mazeret-esaslar_madde_5#10",
+   "b": "mazeret-esaslar_madde_5#19",
+   "tur": "paralel"
+  },
+  {
+   "a": "mazeret-esaslar_madde_5#11",
+   "b": "mazeret-esaslar_madde_5#20",
+   "tur": "paralel"
+  },
+  {
+   "a": "mazeret-esaslar_madde_5#12",
+   "b": "22644_madde_24#1",
+   "tur": "istisna",
+   "kanit": "mazer neden"
+  },
+  {
+   "a": "mazeret-esaslar_madde_5#12",
+   "b": "mazeret-esaslar_madde_5#21",
+   "tur": "paralel"
+  },
+  {
+   "a": "mazeret-esaslar_madde_5#13",
+   "b": "mazeret-esaslar_madde_5#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "mazeret-esaslar_madde_5#14",
+   "b": "mazeret-esaslar_madde_5#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "mazeret-esaslar_madde_5#16",
+   "b": "mazeret-esaslar_madde_5#19",
+   "tur": "sonraki"
+  },
+  {
+   "a": "mazeret-esaslar_madde_5#17",
+   "b": "mazeret-esaslar_madde_5#19",
+   "tur": "sonraki"
+  },
+  {
+   "a": "mazeret-esaslar_madde_5#18",
+   "b": "mazeret-esaslar_madde_5#19",
+   "tur": "sonraki"
+  },
+  {
+   "a": "mazeret-esaslar_madde_5#2",
+   "b": "22644_madde_24#3",
+   "tur": "paralel",
+   "kanit": "mazer bitim"
+  },
+  {
+   "a": "mazeret-esaslar_madde_5#2",
+   "b": "mazeret-esaslar_madde_5#12",
+   "tur": "derece"
+  },
+  {
+   "a": "mazeret-esaslar_madde_5#20",
+   "b": "mazeret-esaslar_madde_5#21",
+   "tur": "derece"
+  },
+  {
+   "a": "mazeret-esaslar_madde_5#3",
+   "b": "mazeret-esaslar_madde_5#12",
+   "tur": "istisna"
+  },
+  {
+   "a": "mazeret-esaslar_madde_5#4",
+   "b": "mazeret-esaslar_madde_5#13",
+   "tur": "paralel"
+  },
+  {
+   "a": "mazeret-esaslar_madde_5#4",
+   "b": "mazeret-esaslar_madde_5#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "mazeret-esaslar_madde_5#5",
+   "b": "mazeret-esaslar_madde_5#14",
+   "tur": "paralel"
+  },
+  {
+   "a": "mazeret-esaslar_madde_5#5",
+   "b": "mazeret-esaslar_madde_5#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "mazeret-esaslar_madde_5#6",
+   "b": "mazeret-esaslar_madde_5#15",
+   "tur": "paralel"
+  },
+  {
+   "a": "mazeret-esaslar_madde_5#7",
+   "b": "mazeret-esaslar_madde_5#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "mazeret-esaslar_madde_5#7",
+   "b": "mazeret-esaslar_madde_5#16",
+   "tur": "paralel"
+  },
+  {
+   "a": "mazeret-esaslar_madde_5#8",
+   "b": "mazeret-esaslar_madde_5#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "mazeret-esaslar_madde_5#8",
+   "b": "mazeret-esaslar_madde_5#17",
+   "tur": "paralel"
+  },
+  {
+   "a": "mazeret-esaslar_madde_5#9",
+   "b": "mazeret-esaslar_madde_5#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "mazeret-esaslar_madde_5#9",
+   "b": "mazeret-esaslar_madde_5#18",
+   "tur": "paralel"
+  },
+  {
+   "a": "mazeret-esaslar_madde_6#1",
+   "b": "22644_madde_24#3",
+   "tur": "sonraki",
+   "kanit": "öğren mazer"
+  },
+  {
+   "a": "mazeret-esaslar_madde_6#1",
+   "b": "mazeret-esaslar_madde_5#21",
+   "tur": "tanim",
+   "kanit": "sayıl mazer"
+  },
+  {
+   "a": "mazeret-esaslar_madde_6#2",
+   "b": "22644_madde_24#1",
+   "tur": "istisna",
+   "kanit": "mazer kabul"
+  },
+  {
+   "a": "mazeret-esaslar_madde_6#2",
+   "b": "mazeret-esaslar_madde_6#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "mazeret-esaslar_madde_7#1",
+   "b": "22644_madde_24#1",
+   "tur": "tanim",
+   "kanit": "içi sınav"
+  },
+  {
+   "a": "mazeret-esaslar_madde_7#2",
+   "b": "22644_madde_24#4",
+   "tur": "tanim",
+   "kanit": "mazer sınav"
+  },
+  {
+   "a": "mazeret-esaslar_madde_7#3",
+   "b": "mazeret-esaslar_madde_7#1",
+   "tur": "istisna"
+  },
+  {
+   "a": "mazeret-esaslar_madde_7#3",
+   "b": "mazeret-esaslar_madde_7#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "mazeret-esaslar_madde_8#1",
+   "b": "22644_madde_23#1",
+   "tur": "derece",
+   "kanit": "gibi bağım"
+  },
+  {
+   "a": "mazeret-esaslar_madde_8#2",
+   "b": "22644_madde_23#2",
+   "tur": "derece",
+   "kanit": "gibi bağım"
+  }
+ ],
  "profil": {
   "genel": true,
   "grup": "tüm lisans ve lisansüstü birimler",

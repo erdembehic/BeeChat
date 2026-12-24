@@ -91,12 +91,14 @@ class Config:
     ref_law_hits:   int  = 2    # her atıf yapılan kanundan alınacak en alakalı madde sayısı
     refs_without_rerank: int = 3  # rerank kapalıyken bağlama eklenecek en fazla atıf maddesi
     question_slots: int  = 3    # benzer öğrenci sorusuyla eklenen en fazla aday
+    question_bonus: float = float(os.environ.get("QUESTION_BONUS", "3.0"))  # neredeyse aynı öğrenci sorusu (rerank skoru biriminde)
+    question_floor: float = float(os.environ.get("QUESTION_FLOOR", "0.92"))
     question_slots_unknown: int = 10  # sorudaki kelimeler sözlükte yoksa
     pool:           int  = 60   # vektör ve kelime aramasının her birinden alınan sonuç
     other_law_penalty: float = float(os.environ.get("OTHER_LAW_PENALTY", "3.0"))  # 2547 dışındaki kanunlar
     article_chars:  int  = 6000  # LLM'e giden madde metninin üst sınırı
     level_penalty: float = float(os.environ.get("LEVEL_PENALTY", "1.5"))  # lisansüstü sorusunda lisans belgesi
-    guide_penalty: float = float(os.environ.get("GUIDE_PENALTY", "1.5"))  # web rehberi: mevzuat metni önce gelsin
+    guide_penalty: float = float(os.environ.get("GUIDE_PENALTY", "1.5"))  # web rehberi (YÖK çerçeve metni için iki katı): İTÜ mevzuatı önce gelsin
     program_penalty: float = float(os.environ.get("PROGRAM_PENALTY", "3.0"))  # rerank skoru biriminde
 
     # LLM (LLM_MODEL ortam değişkeni önceliklidir)

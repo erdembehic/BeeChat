@@ -1,0 +1,885 @@
+{
+ "baslik": "İTÜ-KKTC YAZ ÖĞRETİMİ YÖNERGESİ",
+ "maddeler": {
+  "kktc-yaz-ogretimi-yonerge_madde_1": {
+   "hash": "68d452eca754",
+   "etiket": "Madde 1",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "güz ve bahar yarıyılları dışında kalan yaz tatili aylarında",
+     "sonuc": "üniversitenin eğitim-öğretim olanaklarının yaz aylarında da değerlendirilerek, eğitim öğretim verimliliğini artırmayı amaçlayan, öğrencilerin daha kısa sürede mezun olabilmelerine olanak sağlayan ve çift anadal yapmalarını destekleyen bir eğitim-öğretim programı olarak yaz öğretimi uygulanır",
+     "istisna": "",
+     "alinti": "Yaz öğretimi, güz ve bahar yarıyılları dışında kalan, yaz tatili ayları içerisinde uygulanan ve üniversitenin eğitim-öğretim olanaklarının yaz aylarında da değerlendirilerek, eğitim öğretim verimliliğini artırmayı amaçlayan, öğrencilerin daha kısa sürede mezun olabilmelerine olanak sağlayan ve çift anadal yapmalarını destekleyen bir eğitim-öğretim programıdır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yaz dersleri hangi aylarda yapılıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz dersine girmek için ne zaman beklemem lazım?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz dersleri mezuniyeti kısaltır mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz dersleri iki anadal yapmaya yardımcı olur mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz dersleri ne için açılıyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "kktc-yaz-ogretimi-yonerge_madde_2": {
+   "hash": "dbed4882fe74",
+   "etiket": "Madde 2",
+   "baslik": "Yaz Öğretimi ile ilgili Esaslar",
+   "kurallar": [
+    {
+     "kime": "TU-KKTC lisans programlarında yer alan tüm dersler",
+     "kosul": "verilmeleri gereken güz ve bahar yarıyıllarında",
+     "sonuc": "açılması zorunludur",
+     "istisna": "",
+     "alinti": "TU-KKTC lisans programlarında yer alan tüm derslerin, verilmeleri gereken güz ve bahar yarıyıllarında açılması zorunludur."
+    },
+    {
+     "kime": "TU-KKTC lisans programlarında yer alan tüm dersler",
+     "kosul": "verilmeleri gereken güz ve bahar yarıyıllarında",
+     "sonuc": "yaz öğretimi programına ertelenemez",
+     "istisna": "",
+     "alinti": "Bu derslerin açılması yaz öğretimi programına ertelenemez."
+    },
+    {
+     "kime": "TU-KKTC lisans programları",
+     "kosul": "verilmeleri gereken güz ve bahar yarıyıllarında",
+     "sonuc": "tüm derslerin açılması zorunludur",
+     "istisna": "",
+     "alinti": "TU-KKTC lisans programlarında yer alan tüm derslerin, verilmeleri gereken güz ve bahar yarıyıllarında açılması zorunludur."
+    },
+    {
+     "kime": "TU-KKTC lisans programları",
+     "kosul": "yaz öğretimi programına ertelenmek istenildiğinde",
+     "sonuc": "bu derslerin açılması ertelenemez",
+     "istisna": "",
+     "alinti": "Bu derslerin açılması yaz öğretimi programına ertelenemez."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Güz ve bahar dönemlerinde açılması gereken dersler yaz dönemine ertelenebilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Tüm lisans dersleri güz ve bahar dönemlerinde mi açılmalı?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz dersine erteleme yapmak mümkün mü?",
+     "kural": 2
+    },
+    {
+     "soru": "Güz ve bahar yarıyıllarında ders açılma zorunluluğu var mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Dersleri yaz dönemine bırakabilir miyim?",
+     "kural": 2
+    }
+   ]
+  },
+  "kktc-yaz-ogretimi-yonerge_madde_3": {
+   "hash": "1441fe18c2ef",
+   "etiket": "Madde 3",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İTÜ-KKTC Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Yaz öğretimi takvimi (kayıt, öğretim ve sınav tarihleri) ve öğretim ücretlerini belirler.",
+     "istisna": "",
+     "alinti": "Yaz öğretimi takvimi (kayıt, öğretim ve sınav tarihleri) ve öğretim ücretleri İTÜ- KKTC Yönetim Kurulu tarafından belirlenir."
+    },
+    {
+     "kime": "İTÜ Yönetim Kurulu",
+     "kosul": "Öğretim ücretleri için",
+     "sonuc": "Onay kararı ile kesinleşir.",
+     "istisna": "",
+     "alinti": "... öğretim ücretleri İTÜ Yönetim Kurulu onay kararı ile kesinleşir."
+    },
+    {
+     "kime": "Yaz öğretimi",
+     "kosul": "Mücbir sebepler olmadıkça",
+     "sonuc": "Öğrenim süresi en az 7 haftadır.",
+     "istisna": "Mücbir sebepler",
+     "alinti": "Yaz öğretiminin öğrenim süresi mücbir sebepler olmadıkça en az 7 haftadır."
+    },
+    {
+     "kime": "Yaz öğretiminde açılan her ders",
+     "kosul": "",
+     "sonuc": "Normal güz veya bahar yarıyılında yapılan toplam ders saati kadar ders yapılır.",
+     "istisna": "",
+     "alinti": "Yaz öğretiminde açılan her ders için, normal güz veya bahar yarıyılında yapılan toplam ders saati kadar ders yapılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yaz dersleri ne zaman başlar ve biter?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz dersleri için ne kadar ödeme yapmam gerekiyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz dönemi kaç hafta sürüyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Yaz derslerinde ders saati normal dönemle aynı mı?",
+     "kural": 4
+    }
+   ]
+  },
+  "kktc-yaz-ogretimi-yonerge_madde_4": {
+   "hash": "4ba308a617af",
+   "etiket": "Madde 4",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İTÜ-KKTC Yerleşkeleri Yönetim Kurulu",
+     "kosul": "her yıl",
+     "sonuc": "üç öğretim üyesinden oluşan Yaz Öğretimi Koordinasyon Kurulu seçilir",
+     "istisna": "",
+     "alinti": "Yaz öğretimi, her yıl İTÜ-KKTC Yerleşkeleri Yönetim Kurulu tarafından seçilen ve üç öğretim üyesinden oluşan Yaz Öğretimi Koordinasyon Kurulu taralından organize edilir."
+    },
+    {
+     "kime": "Yaz Öğretimi Koordinasyon Kurulu",
+     "kosul": "",
+     "sonuc": "yaz öğretimini organize eder",
+     "istisna": "",
+     "alinti": "Yaz öğretimi, her yıl İTÜ-KKTC Yerleşkeleri Yönetim Kurulu tarafından seçilen ve üç öğretim üyesinden oluşan Yaz Öğretimi Koordinasyon Kurulu taralından organize edilir."
+    },
+    {
+     "kime": "Yaz Öğretimi Koordinasyon Kurulu",
+     "kosul": "",
+     "sonuc": "İTÜ Yaz Öğretimi Koordinasyon Kurulu ile koordinasyon içinde çalışır",
+     "istisna": "",
+     "alinti": "Bu kurul İTU Yaz Öğretimi Koordinasyon Kurulu ile koordinasyon içinde çalışır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "yaz dersini kimler düzenliyor?",
+     "kural": 2
+    },
+    {
+     "soru": "yaz dersini kimler seçiyor?",
+     "kural": 1
+    },
+    {
+     "soru": "yaz dersini kimler koordine ediyor?",
+     "kural": 3
+    }
+   ]
+  },
+  "kktc-yaz-ogretimi-yonerge_madde_5": {
+   "hash": "7bab8e0583fd",
+   "etiket": "Madde 5",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İTÜ-KKTC Yerleşkeleri Yönetim Kurulu",
+     "kosul": "Yaz öğretiminde bir dersin açılıp açılmaması ve açılma koşullarının tespiti",
+     "sonuc": "Karar verir",
+     "istisna": "",
+     "alinti": "Yaz öğretiminde bir dersin açılıp açılmamasına ve açılma koşullarının tespitine İTÜ- KKTC Yerleşkeleri Yönetim Kurulu karar verir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yaz dersinin açılıp açılmayacağını kim belirliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz dersinin açılma şartlarını kim koyuyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz dersinin açılışına karar veren kim?",
+     "kural": 1
+    }
+   ]
+  },
+  "kktc-yaz-ogretimi-yonerge_madde_6": {
+   "hash": "a56778fa210d",
+   "etiket": "Madde 6",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Program Koordinatörleri",
+     "kosul": "Yaz öğretiminde açılacak dersler için",
+     "sonuc": "olumlu görüş vermek",
+     "istisna": "",
+     "alinti": "Yaz öğretiminde açılacak dersler, İTÜ-KKTC'de açılan bölümlerin Program Koordinatörlerinin olumlu görüşü ile"
+    },
+    {
+     "kime": "İTÜ-KKTC Yerleşkeleri",
+     "kosul": "Yaz öğretiminde açılacak dersler belirlenmiş olması",
+     "sonuc": "resmi web sayfalarında ilan etmek",
+     "istisna": "",
+     "alinti": "ve İTÜ-KKTC Yerleşkeleri resmi web sayfalarında ilan edilir."
+    },
+    {
+     "kime": "Öğrenciler",
+     "kosul": "akademik takvimde ilan edilen yaz öğretimi kayıt haftası içerisinde olmak",
+     "sonuc": "bu derslere kaydolmak",
+     "istisna": "",
+     "alinti": "Öğrenciler akademik takvimde ilan edilen yaz öğretimi kayıt haftası içerisinde bu derslere kaydolurlar."
+    },
+    {
+     "kime": "İTÜ-KKTC Yönetim Kurulu",
+     "kosul": "gerekli koşullar oluşmuş olması",
+     "sonuc": "kararı ile ders açmak",
+     "istisna": "",
+     "alinti": "Gerekli koşullar oluştuğu takdirde İTÜ-KKTC Yönetim Kurulu kararı ile ders açılır."
+    },
+    {
+     "kime": "İTÜ-KKTC Yönetim Kurulu",
+     "kosul": "daha önce açılacağı ilan edilmemiş ve yeterli öğrenci sayısına ulaşmış olması",
+     "sonuc": "kararı ile ders açmak",
+     "istisna": "",
+     "alinti": "Daha önce açılacağı ilan edilmediği halde, yeterli öğrenci sayısına ulaşmış dersler İTÜ-KKTC Yönetim Kurulu kararı ile açılabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Hangi dersler yaz okulunda açılacak?",
+     "kural": null
+    },
+    {
+     "soru": "Yaz derslerine nereden kayıt olabilirim?",
+     "kural": 3
+    },
+    {
+     "soru": "Yaz dersleri için kayıt yapma sürem ne zaman?",
+     "kural": 3
+    },
+    {
+     "soru": "İlan edilmeyen bir ders açılabilir mi?",
+     "kural": 5
+    },
+    {
+     "soru": "Yaz dersleri web sitesinde mi yayınlanıyor?",
+     "kural": 2
+    }
+   ]
+  },
+  "kktc-yaz-ogretimi-yonerge_madde_7": {
+   "hash": "d5f8d3b597f6",
+   "etiket": "Madde 7",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "yaz öğretiminde ön koşulsuz ders almak istiyorsa",
+     "sonuc": "ön koşulsuz ders alabilir",
+     "istisna": "",
+     "alinti": "Yaz öğretiminde öğrenci ön koşulsuz ve ön koşulunu sağladığı dersleri (bitirme çalışması hariç) alabilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yaz öğretiminde ön koşulunu sağladığı ders almak istiyorsa",
+     "sonuc": "ön koşulunu sağladığı dersi alabilir",
+     "istisna": "bitirme çalışması",
+     "alinti": "Yaz öğretiminde öğrenci ön koşulsuz ve ön koşulunu sağladığı dersleri (bitirme çalışması hariç) alabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yaz okulunda şartı olmayan dersi alabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Dersin şartını sağladıysam yaz döneminde o dersi alabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Yaz okulunda bitirme çalışmasını alabilir miyim?",
+     "kural": 2
+    }
+   ]
+  },
+  "kktc-yaz-ogretimi-yonerge_madde_8": {
+   "hash": "9ac5eebcf28e",
+   "etiket": "Madde 8",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "Yaz öğretiminde",
+     "sonuc": "İTÜ-KKTC'den, İTÜ'den ve dışarıdan en fazla 12 kredilik ders alabilir",
+     "istisna": "",
+     "alinti": "Yaz öğretiminde öğrenci İTÜ-KKTC'den, İTÜ'den ve dışarıdan en fazla 12 kredilik ders alabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yaz derslerinde en fazla kaç kredi alabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz döneminde toplam kaç ders kredisi alabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz öğretiminde ders kredi limitim ne kadar?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz döneminde kaç kredilik ders alabilirim?",
+     "kural": 1
+    }
+   ]
+  },
+  "kktc-yaz-ogretimi-yonerge_madde_9": {
+   "hash": "719b70475bff",
+   "etiket": "Madde 9",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "yaz öğretiminde açılan dersler",
+     "kosul": "",
+     "sonuc": "değerlendirilmesi ve başarı durumunun tespiti İTÜ Lisans Eğitim ve Öğretim Yönetmeliği çerçevesinde yapılır",
+     "istisna": "",
+     "alinti": "Yaz öğretiminde açılan derslerin değerlendirilmesi ve başarı durumunun tespiti İTÜ Lisans Eğitim ve Öğretim Yönetmeliği çerçevesinde yapılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yaz derslerinin notları nasıl hesaplanır?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz derslerinde başarı nasıl belirlenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz derslerinin sınavları nasıl yapılır?",
+     "kural": 1
+    }
+   ]
+  },
+  "kktc-yaz-ogretimi-yonerge_madde_10": {
+   "hash": "a6a9aa704574",
+   "etiket": "Madde 10",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "yaz öğretimi sınav döneminde",
+     "sonuc": "ek sınav ve ek sınav 11 hakları kullanılamaz",
+     "istisna": "",
+     "alinti": "Yaz öğretimi sınav döneminde; ek sınav |, ek sınav 11 hakları kullanılamaz."
+    },
+    {
+     "kime": "sınırsız sınav hakkı kullanma durumunda olan öğrenciler",
+     "kosul": "yaz öğretimi için kayıt yaptırmak",
+     "sonuc": "yaz öğretimi sonu sınavına girebilirler",
+     "istisna": "",
+     "alinti": "Sınırsız sınav hakkı kullanma durumunda olan öğrenciler yaz öğretimi için kayıt yaptırmak koşulu ile yaz öğretimi sonu sınavına girebilirler."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yaz dersleri sınavında ek sınav hakkını kullanabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Ek sınav 11 hakkını yaz öğretimi döneminde kullanabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınırsız sınav hakkım varsa yaz dersine kayıt olursa sınava girebilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Yaz dersine kayıt olmadan sınırsız sınav hakkıyla sınava girebilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Yaz öğretimi sınavında hangi sınav hakları yok sayılıyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "kktc-yaz-ogretimi-yonerge_madde_11": {
+   "hash": "b02a5ed99f7f",
+   "etiket": "Madde 11",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "11/07/2016 tarihli ve 29767 sayılı Resmi Gazetede yayımlanan İTÜ Lisans Eğilim ve Öğretim Yönetmeliğinin “Üniversiteden ayrılma” başlığı alunda düzenlenen madde 33. (1).. (2). ve (3'üncü fıkraları çerçevesinde ayrılmamış veya ilişki kesilmemiş olmak",
+     "sonuc": "yaz öğretiminden yararlanırlar",
+     "istisna": "11/07/2016 tarihli ve 29767 sayılı Resmi Gazetede yayımlanan İTÜ Lisans Eğilim ve Öğretim Yönetmeliğinin “Üniversiteden ayrılma” başlığı alunda düzenlenen madde 33. (1).. (2). ve (3'üncü fıkraları çerçevesinde ayrılan veya ilişikleri kesilen öğrenciler",
+     "alinti": "Yaz öğretiminden, 11/07/2016 tarihli ve 29767 sayılı Resmi Gazetede yayımlanan İTÜ Lisans Eğilim ve Öğretim Yönetmeliğinin “Üniversiteden ayrılma” başlığı alunda düzenlenen madde 33. (1).. (2). ve (3'üncü fıkraları çerçevesinde ayrılan veya ilişikleri kesilen öğrenciler dışındaki öğrenciler de yararlanırlar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yaz dersine kimler girebilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Üniversiteden ayrılmış öğrenci yaz dersine katılabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "İlişki kesilen öğrenci yaz öğretimine katılır mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz dersine kimler katılamaz?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz dersine girebilmek için ne şartı aranır?",
+     "kural": 1
+    }
+   ]
+  },
+  "kktc-yaz-ogretimi-yonerge_madde_12": {
+   "hash": "50f9969851aa",
+   "etiket": "Madde 12",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "yaz öğretiminde ders alınmışsa",
+     "sonuc": "bunu takip eden güz yarıyılı başında ağırlıklı genel not ortalamasında dikkate alınır",
+     "istisna": "",
+     "alinti": "Yaz öğretiminde alınan dersler bunu takip eden güz yarıyılı başında ağırlıklı genel not ortalamasında dikkate alınır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yaz dersinden aldığım not, sonraki güz dönemde ortalamama dahil mi olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz öğretimi dersleri, ilk güz yarıyılında not ortalamama girer mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz dersleri, güz yarıyılı başında genel not ortalamama etkiler mi?",
+     "kural": 1
+    }
+   ]
+  },
+  "kktc-yaz-ogretimi-yonerge_madde_13": {
+   "hash": "e7ad2c1197d8",
+   "etiket": "Madde 13",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "yaz öğretimi sonunda mezuniyet durumuna gelen öğrenciler",
+     "kosul": "yaz öğretimi sonunda mezuniyet durumuna gelmek",
+     "sonuc": "çıkış belgeleri verilir",
+     "istisna": "",
+     "alinti": "Yaz öğretimi sonunda mezuniyet durumuna gelen öğrencilere çıkış belgeleri verilir."
+    },
+    {
+     "kime": "yaz öğretimi sonunda mezuniyet durumuna gelen öğrenciler",
+     "kosul": "yaz öğretimi dönemi belirtilmek suretiyle",
+     "sonuc": "mezuniyet sıralaması yapılır",
+     "istisna": "",
+     "alinti": "Bu öğrencilerin mezuniyet sıralaması, yaz öğretimi dönemi belirtilmek suretiyle yapılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yaz dersini bitirip mezun olursam belgem alabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Mezuniyet sıralamasında yaz dönemi yazılı mı?",
+     "kural": 2
+    },
+    {
+     "soru": "Yaz öğretimi bittiğinde çıkış belgesi verilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Sıralamada yaz dönemi belirtilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Mezun olursam belgem hazırlanır mı?",
+     "kural": 1
+    }
+   ]
+  },
+  "kktc-yaz-ogretimi-yonerge_madde_14": {
+   "hash": "0261958634f4",
+   "etiket": "Madde 14",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "yaz öğretiminde ders veren öğretim elemanları",
+     "kosul": "",
+     "sonuc": "İTÜ-KKTC Akademik Personel Kadro ve Görev Yönetmeliği ekinde yer alan C Cetveli hükümleri uyarınca ödeme yapılır",
+     "istisna": "",
+     "alinti": "Yaz öğretiminde ders veren öğretim elemanlarına İTÜ-KKTC Akademik Personel Kadro ve Görev Yönetmeliği ekinde yer alan C Cetveli “Zam Zamanlı Akademik Personele Ödenecek Ek Ders Ücretleri ve Yarı Zamanlı Akademik Personele Ödenecek Saat Başı Ders Ücretleri ” hükümlerince ödeme yapılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yaz dersinden para alacak öğretim elemanı kim?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz öğretimi ücreti hangi cetvele göre hesaplanır?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz ders ücreti kim tarafından ödenir?",
+     "kural": 1
+    }
+   ]
+  },
+  "kktc-yaz-ogretimi-yonerge_madde_15": {
+   "hash": "a5f24a4377af",
+   "etiket": "Madde 15",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İTÜ ön lisans, lisans ve lisansüstü öğretim",
+     "kosul": "Bu Yönetmelikte belirtilmeyen hususlarda",
+     "sonuc": "İTÜ ön lisans, lisans ve lisansüstü öğretim yönetmelikleri hükümleri uygulanır",
+     "istisna": "",
+     "alinti": "Bu Yönetmelikte belirtilmeyen hususlarda, İTÜ ön lisans, lisans ve lisansüstü öğretim yönetmelikleri hükümleri uygulanır"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönergede yazılmayan bir konuda hangi kurallar geçerli olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Ön lisans dersleri için bu yönergede yoksa hangi yönetmelik bakılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Lisansüstü öğrenciler bu yönergede bulunmayan bir durumda ne yapar?",
+     "kural": 1
+    }
+   ]
+  },
+  "kktc-yaz-ogretimi-yonerge_madde_16": {
+   "hash": "d61481548636",
+   "etiket": "Madde 16",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Başka üniversitelerden, İTÜ-KKTC yaz öğretimine kayıt yaptıran öğrenciler",
+     "kosul": "",
+     "sonuc": "Yaz öğretiminin süresini, alıp başardıkları derslerin adını, kredisini ve başarı notunu gösteren bir belge verilir.",
+     "istisna": "",
+     "alinti": "Başka üniversitelerden, İTÜ-KKTC yaz öğretimine kayıt yaptıran öğrencilere, yaz öğreliminin süresini, alıp başardıkları derslerin adını, kredisini ve başarı notunu gösteren bir belge verilir."
+    },
+    {
+     "kime": "İVÜ-KKTC Yaz Öğretimi Koordinasyon Kurulu",
+     "kosul": "",
+     "sonuc": "Belgeyi imzalar.",
+     "istisna": "",
+     "alinti": "Bu belge İVÜ-KKTC Yaz Öğretimi Koordinasyon Kurulu tarafından imzalanır"
+    },
+    {
+     "kime": "Öğrenci İşleri Birimi",
+     "kosul": "",
+     "sonuc": "Belgenin bir kopyası arşivinde muhafaza edilir.",
+     "istisna": "",
+     "alinti": "ve bir kopyası Öğrenci İşleri Birimi arşivinde muhafaza edilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yaz okulunda aldığım dersleri gösteren bir belge alabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Diğer üniversiteden yaz dersine kayıt olanlar için belge veriliyor mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Ders notum ve kredim belgedeki mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Belgeyi kim imzalıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Belgenin bir kopyası nerede tutuluyor?",
+     "kural": 3
+    }
+   ]
+  },
+  "kktc-yaz-ogretimi-yonerge_madde_17": {
+   "hash": "8fa68430040f",
+   "etiket": "Madde 17",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İTÜ-KKTC öğrencileri",
+     "kosul": "İTÜ-KKTC ve İTÜ dışında bir üniversitede açılan yaz öğretimi dersini almak istiyorlar",
+     "sonuc": "İTÜ-KKTC Yaz Öğretimi Koordinasyon Kurulu onayı ve İTÜ-KKTC Yönetim Kurulu kararı ile alabilirler",
+     "istisna": "kredisi eşit veya daha fazla ve içeriği eşdeğer olmak kaydı ile",
+     "alinti": "İTÜ-KKTC öğrencileri, İTÜ-KKTC ve İTÜ dışında bir üniversitede açılan yaz öğretimi dersini, kredisi eşit veya daha fazla, içeriği eşdeğer olmak kaydı ile İTÜ-KKTC Yaz Öğretimi Koordinasyon Kurulu onayı ve İTÜ-KKTC Yönetim Kurulu kararı ile alabilirler."
+    },
+    {
+     "kime": "İTÜ-KKTC öğrencileri",
+     "kosul": "İTÜ-KKTC eğitim öğretim dili İngilizce olan bir ders almak istiyorlar",
+     "sonuc": "farklı bir dilde alınamaz",
+     "istisna": "",
+     "alinti": "Ancak İTÜ-KKTC eğitim öğretim dili İngilizce olan bir ders farklı bir dilde alınamaz."
+    },
+    {
+     "kime": "Ders alınacak olan İTÜ-KKTC ve İTÜ dışındaki üniversitenin programı",
+     "kosul": "",
+     "sonuc": "YKS yerleştirme taban puanının, öğrencinin İTÜ-KKTC'de yerleştiği programın taban puanından daha yüksek olması şartı aranır",
+     "istisna": "",
+     "alinti": "a) YKS yerleştirme taban puanının, öğrencinin İTÜ-KKTC'de yerleştiği programın taban puanından daha yüksek olması,"
+    },
+    {
+     "kime": "Ders alınacak olan İTÜ-KKTC ve İTÜ dışındaki üniversitenin programı",
+     "kosul": "",
+     "sonuc": "Ulusal ve Uluslararası kurumlar tarafından akredite edilmiş olması şartı aranır",
+     "istisna": "",
+     "alinti": "b) Ulusal ve Uluslararası kurumlar tarafından akredite edilmiş olması, şartları aranır."
+    },
+    {
+     "kime": "Bir öğrenci",
+     "kosul": "öğrenimi boyunca",
+     "sonuc": "en fazla 9 kredilik dersi başka üniversiteden alabilir",
+     "istisna": "",
+     "alinti": "Bir öğrenci öğrenimi boyunca en fazla 9 kredilik dersi başka üniversiteden alabilir."
+    },
+    {
+     "kime": "Diğer üniversitelerden alınan derslerden CC altındaki notlar",
+     "kosul": "",
+     "sonuc": "İTÜ-KKTC Yerleşkelerinde kabul edilmez",
+     "istisna": "",
+     "alinti": "Diğer üniversitelerden alınan derslerden CC altındaki notlar İTÜ-KKTC Yerleşkelerinde kabul edilmez."
+    },
+    {
+     "kime": "İTÜ-KKTC öğrencileri",
+     "kosul": "İTÜ-KKTC ve İTÜ dışındaki üniversitenin programının YKS yerleştirme taban puanının, öğrencinin İTÜ-KKTC'de yerleştiği programın taban puanından daha yüksek olması",
+     "sonuc": "Ders alınabilir",
+     "istisna": "",
+     "alinti": "a) YKS yerleştirme taban puanının, öğrencinin İTÜ-KKTC'de yerleştiği programın taban puanından daha yüksek olması"
+    },
+    {
+     "kime": "İTÜ-KKTC öğrencileri",
+     "kosul": "İTÜ-KKTC ve İTÜ dışındaki üniversitenin programının Ulusal ve Uluslararası kurumlar tarafından akredite edilmiş olması",
+     "sonuc": "Ders alınabilir",
+     "istisna": "",
+     "alinti": "b) Ulusal ve Uluslararası kurumlar tarafından akredite edilmiş olması"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Başka bir üniversitedeki yaz dersini alabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Başka üniversitedeki dersin kredisi ne kadar olmalı?",
+     "kural": 1
+    },
+    {
+     "soru": "İngilizce dersini başka bir dilde alabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Başka üniversite hangi şartları sağlamalı?",
+     "kural": 3
+    },
+    {
+     "soru": "Başka üniversite akredite edilmiş olmalı mı?",
+     "kural": 4
+    },
+    {
+     "soru": "Başka üniversiteden en fazla kaç kredi alabilirim?",
+     "kural": 5
+    },
+    {
+     "soru": "CC altındaki notlar kabul edilir mi?",
+     "kural": 6
+    }
+   ]
+  },
+  "kktc-yaz-ogretimi-yonerge_madde_18": {
+   "hash": "51011582ac87",
+   "etiket": "Madde 18",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İTÜ-KKTC Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Karar alır",
+     "istisna": "",
+     "alinti": "Bu yönetmelik, İTÜ-KKTC Yönetim Kurulu kararı ve bu kararın İTÜ Senatosunda onaylanması ile yürürlüğe girer."
+    },
+    {
+     "kime": "İTÜ Senato",
+     "kosul": "",
+     "sonuc": "Kararı onaylar",
+     "istisna": "",
+     "alinti": "Bu yönetmelik, İTÜ-KKTC Yönetim Kurulu kararı ve bu kararın İTÜ Senatosunda onaylanması ile yürürlüğe girer."
+    },
+    {
+     "kime": "Yönetmelik",
+     "kosul": "İTÜ-KKTC Yönetim Kurulu kararı ve İTÜ Senatosunda onaylanması",
+     "sonuc": "Yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu yönetmelik, İTÜ-KKTC Yönetim Kurulu kararı ve bu kararın İTÜ Senatosunda onaylanması ile yürürlüğe girer."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu kurallar ne zaman geçerli olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Kimin onayı lazım ki bu yönetmelik başlasın?",
+     "kural": 2
+    },
+    {
+     "soru": "Kim bu kararı alır?",
+     "kural": 1
+    }
+   ]
+  },
+  "kktc-yaz-ogretimi-yonerge_madde_19": {
+   "hash": "b882e2072639",
+   "etiket": "Madde 19",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İTÜ-KKTC Rektörü",
+     "kosul": "",
+     "sonuc": "Bu Yönetmeliği yürütür.",
+     "istisna": "",
+     "alinti": "Bu Yönetmeliği İTÜ-KKTC Rektörü yürütür."
+    },
+    {
+     "kime": "İTÜ-KKTC Yerleşkeleri",
+     "kosul": "Ders kayıtları, ders programları ve ücretleri ile ilgili esaslar Yaz okulu programı kapsamında her yaz dönemi için belirlenmişse",
+     "sonuc": "Belirlenen ders ücretleri İTÜ-KKTC Yerleşkeleri resmi web sayfasında duyurulur.",
+     "istisna": "",
+     "alinti": "Ders kayıtları, ders programları ve ücretleri ile ilgili esaslar Yaz okulu programı kapsamında her yaz dönemi için belirlenen ders ücretleri İTÜ-KKTC Yerleşkeleri resmi web sayfasında duyurulmaktadır."
+    },
+    {
+     "kime": "Öğrenciler",
+     "kosul": "Akademik takvimde belirlenen tarih aralığında",
+     "sonuc": "İSTANBUL TEKNİK ÜNİVERSİTESİ İTÜ -KKTC EĞİTİM-ARAŞTIRMA YERLEŞKELERİ'nin Türkiye Halk Bankası A.Ş. nezdindeki 10260285 numaralı hesabına (IBAN No: TR950001200989900010260285) ödeme yapılabilir.",
+     "istisna": "",
+     "alinti": "Akadcımik takvimde belirlenen tarih aralığında! İSTANBUL TEKNİK ÜNİVERSİTESİ İTÜ -KKTC EĞİTİM-ARAŞTIRMA YERLEŞKELERİ'nin Türkiye Halk Bankası A.Ş. nezdindeki o 10260285 numaralı hesabına (IBAN No: TR950001200989900010260285) ödeme yapılabilecektir."
+    },
+    {
+     "kime": "Ücretlerini akademik takvimde ilan edilen tarihe kadar yatırmayan öğrenciler",
+     "kosul": "",
+     "sonuc": "Yaz okulu kaydı silinir.",
+     "istisna": "",
+     "alinti": "Ücretlerini akademik takvimde ilan edilen tarihe kadar yatırmayan öğrencilerin yaz okulu kaydı silinecektir."
+    },
+    {
+     "kime": "Tüm öğrenciler (üniversiteye ilk kez kayıt yaptıracak öğrenciler de dahil)",
+     "kosul": "Yaz okulu için belirlenen ders ücretini ödeyerek",
+     "sonuc": "Kayıt hakkı kazanır.",
+     "istisna": "",
+     "alinti": "Üniversiteye ilk kez kayıt yaptıracak öğrenciler de dahil tüm öğrenciler yaz okulu için belirlenen ders ücretini ödeyerek “kayıt hakkı” kazanır."
+    },
+    {
+     "kime": "Yaz öğretiminde öğrenim görecek İTÜ-KKTC programlarına kayıtlı öğrenciler",
+     "kosul": "",
+     "sonuc": "Aşağıda belirtilen oranlarda yaz öğretimi ücretleri alınacaktır.",
+     "istisna": "",
+     "alinti": "Yaz öğretiminde öğrenim görecek İTÜ-KKTC programlarına kayıtlı öğrencilerden aşağıda belirtilen oranlarda yaz öğretimi ücretleri alınacaktır."
+    },
+    {
+     "kime": "Üniversite Senatosu",
+     "kosul": "Kararı doğrultusunda",
+     "sonuc": "Belirtilen tarihlerde değişiklik yapılabilir.",
+     "istisna": "",
+     "alinti": "Üniversite Senatosunun kararı doğrultusunda belirtilen tarihlerde değişiklik yapılabilir."
+    },
+    {
+     "kime": "Yaz Dönemi eğitimi",
+     "kosul": "",
+     "sonuc": "İTÜ'nün Türkiye'deki kampüslerinde verilecektir.",
+     "istisna": "",
+     "alinti": "Yaz Dönemi eğitimi İTÜ'nün Türkiye'deki kampüslerinde verilecektir."
+    },
+    {
+     "kime": "İTÜ-KKTC Programlarına kayıtlı öğrenciler",
+     "kosul": "yaz döneminde eğitim görmek istiyorlarsa",
+     "sonuc": "belirtilen oranlarda yaz öğretimi ücreti ödenecektir",
+     "istisna": "",
+     "alinti": "Yaz öğretiminde öğrenim görecek İTÜ-KKTC programlarına kayıtlı öğrencilerden aşağıda belirtilen oranlarda yaz öğretimi ücretleri alınacaktır."
+    },
+    {
+     "kime": "İTÜ-KKTC Programlarına kayıtlı öğrenciler",
+     "kosul": "yaz dönemi eğitimi İTÜ’nün Türkiye'deki kampüslerinde verilecekse",
+     "sonuc": "bu kapsamda eğitim verilecektir",
+     "istisna": "",
+     "alinti": "* Yaz Dönemi eğitimi İTÜ'nün Türkiye'deki kampüslerinde verilecektir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yaz okulu ücretini nereye yatıracağım?",
+     "kural": 3
+    },
+    {
+     "soru": "Ücreti zamanında yatırmamakla beraber yaz okulu kaydım silinir mi?",
+     "kural": 4
+    },
+    {
+     "soru": "Yaz okulu için kayıt hakkı nasıl kazanırım?",
+     "kural": 5
+    },
+    {
+     "soru": "Yaz dersleri Türkiye'deki kampüslerde mi veriliyor?",
+     "kural": 8
+    },
+    {
+     "soru": "Yaz okulu ücretleri web sayfasında mı duyuruluyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Yaz okulu ücretlerinde değişiklik yapabilir mi?",
+     "kural": 7
+    }
+   ]
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "genel": false,
+  "grup": "İTÜ-KKTC lisans",
+  "anahtar": [
+   "kktc",
+   "yaz",
+   "ücret",
+   "koordinasyon"
+  ]
+ }
+}
