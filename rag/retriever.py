@@ -305,8 +305,9 @@ class Retriever:
             pid = rc.chunk.metadata.get("parent_id", rc.chunk.id)
             if pid in linked and pid not in main and rc.source != "ref_expansion" and pid not in refs:
                 refs[pid] = replace(rc, source="ref_expansion")
-        # Herkese uygulanan genel kanun en iyi sonuç olsa da öğrenciye özgü hükümlerin arkasında durur
-        hits = sorted(main.values(), key=lambda rc: self._other_law(q, rc.chunk))
+        # Herkese uygulanan genel kanun en iyi sonuç olsa da öğrenciye özgü hükümlerin arkasında durur; sorunun anmadığı
+        # programın belgesi de öyle (model ilk kaynağın kuralını öteki belgenin adıyla yazabiliyor)
+        hits = sorted(main.values(), key=lambda rc: (self._other_law(q, rc.chunk), self._off_program(q, rc.chunk)))
         return hits + [rc for pid, rc in refs.items() if pid not in main][:n_refs]
 
     # ── Maddeyi tamamlama ─────────────────────────────────────────────── #

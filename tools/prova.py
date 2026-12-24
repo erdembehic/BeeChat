@@ -26,7 +26,8 @@ GRUPLAR = {
     "engel": "Yanıtlamaması gerekenler", "bilinmeyen": "Mevzuatta cevabı olmayanlar",
 }
 BELGE = {"22644": "Lisans Yönetmeliği", "23368": "Lisansüstü Yönetmeliği", "42444": "Yaz Öğretimi Yönetmeliği",
-         "42634": "İngilizce Hazırlık Yönetmeliği", "2547": "2547 sayılı Kanun"}
+         "42634": "İngilizce Hazırlık Yönetmeliği", "2547": "2547 sayılı Kanun",
+         "yatay-cap-yandal-yonerge": "Yatay Geçiş, ÇAP ve Yandal Yönergesi"}
 
 
 def sorular() -> list[dict]:
@@ -88,8 +89,8 @@ def degerlendir(s: dict, y: dict) -> tuple[str, str]:
 
 def eslesir(no: str, belge: str) -> bool:
     ad = belge.replace("İ", "i").replace("I", "ı").lower()
-    return {"22644": "üniversitesi lisans eğitim" in ad, "23368": "lisansüstü" in ad, "42444": "yaz öğretimi" in ad,
-            "42634": "hazırlık" in ad, "2547": "yükseköğretim kanunu" in ad}[no]
+    return {"22644": "üniversitesi lisans eğitim" in ad, "23368": "lisansüstü eğitim ve öğretim yönetmeliği" in ad and "esas" not in ad, "42444": "yaz öğretimi" in ad,
+            "42634": "hazırlık" in ad, "2547": "yükseköğretim kanunu" in ad, "yatay-cap-yandal-yonerge": "yandal programı yönergesi" in ad}[no]
 
 
 def belge_uret() -> str:

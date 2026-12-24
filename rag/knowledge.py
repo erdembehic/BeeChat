@@ -33,6 +33,7 @@ class Knowledge:
     quotes: dict[str, list[tuple[str, str]]] = field(default_factory=dict)    # madde → [(kural, sadeleştirilmiş alıntı)]
 
     programs: dict[str, list[tuple[str, ...]]] = field(default_factory=dict)  # özel belge → onu andıran kelime kökleri
+    groups: dict[str, str] = field(default_factory=dict)                      # özel belge → uygulandığı grup ("lisansüstü")
     undergrad: set[str] = field(default_factory=set)                          # adında "lisans" geçen genel belgeler
     graduate: list[tuple[str, ...]] = field(default_factory=list)             # lisansüstü düzeyinin kendi adları
 
@@ -200,6 +201,8 @@ def load(path: Path = DIR) -> Knowledge:
         k.programs = {no: [tuple(x.split()) for x in v] for no, v in json.loads(scope.read_text(encoding="utf-8")).items()}
     for no, d in by_no.items():
         title = _words(d["baslik"])
+        if no in k.programs and (group := d.get("profil", {}).get("grup")):
+            k.groups[no] = group
         if no not in k.programs and "lisans" in title:
             k.undergrad.add(no)
         if no.isdigit() and "lisansüstü" in title:

@@ -9,7 +9,7 @@ Yanıtlar yönetmelik metinlerinden alındı. Sayılar, süreler ve gösterilen 
 ## Lisans
 
 1. **Lisansta azami öğrenim süresi kaç yıl?**  
-   7 yıl. İngilizce hazırlıkta geçen süre bu 7 yıla dahil değil. *(Lisans Yönetmeliği m.14)*
+   7 yıl. İngilizce hazırlıkta geçen süre bu 7 yıla dahil değil. *(Lisans Yönetmeliği m.14 / 2547 sayılı Kanun m.44)*
 2. **Ders notuma nasıl itiraz edebilirim, kaç gün içinde?**  
    Liste ilan edildikten sonra 5 iş günü içinde, fakülte dekanlığına yazılı başvuruyla. İtiraz iki hafta içinde karara bağlanır. *(Lisans Yönetmeliği m.28)*
 3. **Derslere devam zorunluluğu yüzde kaç?**  
@@ -19,7 +19,7 @@ Yanıtlar yönetmelik metinlerinden alındı. Sayılar, süreler ve gösterilen 
 5. **Gözetim listesine hangi öğrenciler alınır?**  
    GNO'su 1. ve 2. sınıfta 1,80'in, 3. sınıfta 1,90'ın, 4. sınıfta 2,00'ın altında olanlar. Bu öğrenciler yarıyılda en fazla 18 kredi alabilir. *(Lisans Yönetmeliği m.21)*
 6. **Çift anadal programına başvurmak için ortalamam kaç olmalı?**  
-   En az 3,00 ve sınıfında ilk %20. Ayrıca birinci yıl sonunda en az 30, ikinci yıl sonunda en az 60 kredi tamamlanmış olmalı. *(Lisans Yönetmeliği m.15)*
+   En az 3,00 ve sınıfında ilk %20. Ayrıca birinci yıl sonunda en az 30, ikinci yıl sonunda en az 60 kredi tamamlanmış olmalı. *(Lisans Yönetmeliği m.15 / Yatay Geçiş, ÇAP ve Yandal Yönergesi m.15)*
 7. **Bir dersten ne zamana kadar çekilebilirim, kaç kez hakkım var?**  
    Yarıyıl başından itibaren iki hafta içinde. Bir yarıyılda en fazla 1 ders (ilk yarıyıl hariç), lisans boyunca en fazla 7 ders. *(Lisans Yönetmeliği m.17)*
 8. **Kaydımı en fazla kaç dönem dondurabilirim?**  
