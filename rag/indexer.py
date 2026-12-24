@@ -68,15 +68,20 @@ def index_chunks(client: QdrantClient, cfg: Config, chunks: list[Chunk]) -> None
         client.upsert(collection_name=cfg.collection_name, points=points)
 
 
-def _missing(client: QdrantClient, cfg: Config, chunks: list[Chunk]) -> list[Chunk]:
-    """Koleksiyonda henüz olmayan chunk'lar (yarıda kalan indekslemeyi sürdürmek için)."""
-    out: list[Chunk] = []
-    for i in range(0, len(chunks), 256):
-        batch = chunks[i : i + 256]
-        have = {str(r.id) for r in client.retrieve(cfg.collection_name, [point_id(c.id) for c in batch],
-                                                   with_payload=False, with_vectors=False)}
-        out += [c for c in batch if point_id(c.id) not in have]
-    return out
+_WATCHED = ("raw_text", "aramaBasligi", "kaynak", "tur")  # biri değişirse kayıt yeniden yazılır
+
+
+def _compare(client: QdrantClient, cfg: Config, chunks: list[Chunk]) -> tuple[list[Chunk], list[str]]:
+    """(koleksiyonda olmayan ya da metni değişen chunk'lar, artık belgelerde bulunmayan kayıtlar)."""
+    have, offset = {}, None
+    while True:
+        points, offset = client.scroll(cfg.collection_name, limit=2000, offset=offset, with_vectors=False,
+                                       with_payload=list(_WATCHED))
+        have |= {str(p.id): tuple(p.payload.get(k) for k in _WATCHED) for p in points}
+        if offset is None:
+            break
+    todo = [c for c in chunks if have.pop(point_id(c.id), None) != tuple(c.metadata.get(k) for k in _WATCHED)]
+    return todo, sorted(have)
 
 
 def questions_name(cfg: Config) -> str:
@@ -132,7 +137,8 @@ def index_status(cfg: Config = default_cfg, client: QdrantClient | None = None) 
         return len(chunks), len(chunks)
     questions = len({r["key"] for r in _question_points(knowledge(), chunks)})
     have = client.count(questions_name(cfg)).count if questions_name(cfg) in names else 0
-    return len(_missing(client, cfg, chunks)) + abs(questions - have), len(chunks) + questions
+    todo, stale = _compare(client, cfg, chunks)
+    return len(todo) + len(stale) + abs(questions - have), len(chunks) + questions
 
 
 def build_index(cfg: Config = default_cfg, recreate: bool = False,
@@ -142,7 +148,9 @@ def build_index(cfg: Config = default_cfg, recreate: bool = False,
     chunks = load_all_chunks(cfg)
     ids = [c.id for c in chunks]
     assert len(ids) == len(set(ids)), "Chunk ID'leri benzersiz olmalı"
-    todo = chunks if recreate else _missing(client, cfg, chunks)
+    todo, stale = _compare(client, cfg, chunks)
+    if stale:
+        client.delete(cfg.collection_name, points_selector=stale)
     if len(todo) < len(chunks):
         print(f"{len(chunks) - len(todo)} chunk zaten indekste; {len(todo)} chunk eklenecek.")
     index_chunks(client, cfg, todo)

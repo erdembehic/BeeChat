@@ -97,8 +97,11 @@ def test_index_resume_only_adds_missing():
         indexer.embed_documents = lambda texts: [[1.0, 0.0, 0.0, 0.0] for _ in texts]
         indexer._ensure_collection(c, cfg, recreate=False)
         indexer.index_chunks(c, cfg, chunks[:2])
-        assert [x.id for x in indexer._missing(c, cfg, chunks)] == [f"1_madde_{i}" for i in (2, 3, 4)]
-        indexer.index_chunks(c, cfg, indexer._missing(c, cfg, chunks))
-        assert indexer._missing(c, cfg, chunks) == []
+        assert [x.id for x in indexer._compare(c, cfg, chunks)[0]] == [f"1_madde_{i}" for i in (2, 3, 4)]
+        indexer.index_chunks(c, cfg, indexer._compare(c, cfg, chunks)[0])
+        assert indexer._compare(c, cfg, chunks) == ([], [])
+        chunks[0].metadata["raw_text"] = "yeni metin"  # metni değişen yeniden yazılır, belgeden çıkan silinir
+        todo, stale = indexer._compare(c, cfg, chunks[:-1])
+        assert [x.id for x in todo] == [chunks[0].id] and stale == [indexer.point_id(chunks[-1].id)]
     finally:
         indexer.DIM, indexer.embed_documents = orig_dim, orig_embed
