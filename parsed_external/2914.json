@@ -457,7 +457,64 @@
           "fikralar": [
             {
               "no": 1,
-              "metin": "25/6/1973 tarih ve 1765 sayılı Üniversite Personel Kanunu ile bu Kanunda değişiklik yapan diğer kanun hükümleri yürürlükten kaldırılmıştır.\nEğitim Öğretim Ödeneği:\nEk Madde 1 – (Ek: 24/11/1994 - 4048/4 md.; Değişik: 20/3/1997 - KHK-570/6 md.)\n4.11.1981 tarih ve 2547 sayılı Kanunun 33 üncü maddesi ve 39 uncu maddesinin ikinci fıkrası uyarınca yurtdışına gönderilenler ile anılan Kanunun 38 inci maddesine göre diğer kurum ve kuruluşlarda görevlendirilenlerden yüksek öğretim kurumlarındaki kadro görevini yapmayanlar hariç olmak üzere Yükseköğretim Kurumlarında görevli öğretim elemanlarına en yüksek Devlet memuru aylığı (ek gösterge dahil) brüt tutarının on ikide biri, her ay aylıklarla birlikte Eğitim Öğretim Ödeneği olarak ödenir. Bu ödenek damga vergisi hariç herhangi bir vergi ve kesintiye tabi tutulmaz.\nMakam Tazminatı:\nEk Madde 2 – (Ek: 20/3/1997 - KHK - 570/7 md.)\nBu Kanuna ekli Makam Tazminatı Cetvelinde yazılı kadro ve görev unvanlarına atananlara hizalarında belirtilen gösterge rakamlarının memur aylıklarına uygulanan katsayı ile çarpımı sonucu bulunan miktarda Makam Tazminatı ödenir. Makam Tazminatı damga vergisi hariç herhangi bir vergiye tabi tutulmaz. Makam tazminatının hakedilmesinde ve ödenmesinde aylıklara ilişkin hükümler uygulanır. Bu tazminattan yararlananlara ayrıca diğer kanunlarda belirtilen Yüksek Hakimlik Tazminatı ve Makam Tazminatı ödenmez.\nYükseköğretim tazminatı:[9][10]\nEk Madde 3 – (Ek: 5/11/2014-6564/1 md.)\nDevlet Memurları Kanununa tabi en yüksek Devlet memuru brüt aylık (ek gösterge dâhil) tutarının;",
+              "metin": "25/6/1973 tarih ve 1765 sayılı Üniversite Personel Kanunu ile bu Kanunda değişiklik yapan diğer kanun hükümleri yürürlükten kaldırılmıştır.\nEğitim Öğretim Ödeneği:",
+              "bentler": []
+            }
+          ],
+          "atiflar": [
+            {
+              "tip": "sayili",
+              "ham": "1765 sayılı Üniversite Personel Kanunu",
+              "no": "1765",
+              "ad": "Üniversite Personel Kanunu",
+              "kaynakMadde": 21
+            }
+          ]
+        },
+        {
+          "no": "ek1",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 24/11/1994 - 4048/4 md.; Değişik: 20/3/1997 - KHK-570/6 md.)\n4.11.1981 tarih ve 2547 sayılı Kanunun 33 üncü maddesi ve 39 uncu maddesinin ikinci fıkrası uyarınca yurtdışına gönderilenler ile anılan Kanunun 38 inci maddesine göre diğer kurum ve kuruluşlarda görevlendirilenlerden yüksek öğretim kurumlarındaki kadro görevini yapmayanlar hariç olmak üzere Yükseköğretim Kurumlarında görevli öğretim elemanlarına en yüksek Devlet memuru aylığı (ek gösterge dahil) brüt tutarının on ikide biri, her ay aylıklarla birlikte Eğitim Öğretim Ödeneği olarak ödenir. Bu ödenek damga vergisi hariç herhangi bir vergi ve kesintiye tabi tutulmaz.\nMakam Tazminatı:",
+              "bentler": []
+            }
+          ],
+          "atiflar": [
+            {
+              "tip": "sayili",
+              "ham": "2547 sayılı Kanunun 33 üncü maddesi ve 39 uncu maddesinin ikinci fıkrası uyarınca yurtdışına gönderilenler ile anılan Kanunu",
+              "no": "2547",
+              "ad": "Kanunun 33 üncü maddesi ve 39 uncu maddesinin ikinci fıkrası uyarınca yurtdışına gönderilenler ile anılan Kanunu",
+              "kaynakMadde": "ek1"
+            }
+          ],
+          "etiket": "Ek Madde 1"
+        },
+        {
+          "no": "ek2",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 20/3/1997 - KHK - 570/7 md.)\nBu Kanuna ekli Makam Tazminatı Cetvelinde yazılı kadro ve görev unvanlarına atananlara hizalarında belirtilen gösterge rakamlarının memur aylıklarına uygulanan katsayı ile çarpımı sonucu bulunan miktarda Makam Tazminatı ödenir. Makam Tazminatı damga vergisi hariç herhangi bir vergiye tabi tutulmaz. Makam tazminatının hakedilmesinde ve ödenmesinde aylıklara ilişkin hükümler uygulanır. Bu tazminattan yararlananlara ayrıca diğer kanunlarda belirtilen Yüksek Hakimlik Tazminatı ve Makam Tazminatı ödenmez.\nYükseköğretim tazminatı:[9][10]",
+              "bentler": []
+            }
+          ],
+          "atiflar": [],
+          "etiket": "Ek Madde 2"
+        },
+        {
+          "no": "ek3",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 5/11/2014-6564/1 md.)\nDevlet Memurları Kanununa tabi en yüksek Devlet memuru brüt aylık (ek gösterge dâhil) tutarının;",
               "bentler": [
                 {
                   "harf": "a",
@@ -481,8 +538,23 @@
                 },
                 {
                   "harf": "f",
-                  "metin": "(Mülga: 22/2/2018-7100/15 md.)\noranında her ay yükseköğretim tazminatı ödenir.\nBu tazminata hak kazanılmasında ve ödenmesinde aylıklara ilişkin hükümler uygulanır. Bu maddeye göre ödenecek tazminat, damga vergisi hariç herhangi bir vergiye tabi tutulmaz ve ilgili mevzuatı uyarınca ödenmekte olan zam, tazminat, ödenek, döner sermaye ek ödemesi, ikramiye, ücret ve her ne ad altında olursa olsun yapılan benzeri ödemelerin hesabında dikkate alınmaz.\nAkademik teşvik ödeneği:[11]\nEk Madde 4 – (Ek: 5/11/2014-6564/2 md.)\nHer bir takvim yılı için, bir önceki yıl, bilim, teknoloji ve sanata katkı sağlayıcı nitelikte yurt içinde veya yurt dışında sonuçlandırılan proje, araştırma, yayın, tasarım, sergi, patent ile çalışmalarına yapılan atıflar, bilim kurulu bulunan uluslararası düzeydeki toplantılarda tebliğ sunma ve almış olduğu akademik ödüller esas alınarak öğretim elemanları için yüz puan üzerinden yıllık akademik teşvik puanı hesaplanır.\nAkademik teşvik puanı otuz ve üzerinde olanlara, Devlet Memurları Kanununa tabi en yüksek Devlet memuru brüt aylık (ek gösterge dâhil) tutarının;[12]"
-                },
+                  "metin": "(Mülga: 22/2/2018-7100/15 md.)\noranında her ay yükseköğretim tazminatı ödenir.\nBu tazminata hak kazanılmasında ve ödenmesinde aylıklara ilişkin hükümler uygulanır. Bu maddeye göre ödenecek tazminat, damga vergisi hariç herhangi bir vergiye tabi tutulmaz ve ilgili mevzuatı uyarınca ödenmekte olan zam, tazminat, ödenek, döner sermaye ek ödemesi, ikramiye, ücret ve her ne ad altında olursa olsun yapılan benzeri ödemelerin hesabında dikkate alınmaz.\nAkademik teşvik ödeneği:[11]"
+                }
+              ]
+            }
+          ],
+          "atiflar": [],
+          "etiket": "Ek Madde 3"
+        },
+        {
+          "no": "ek4",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 5/11/2014-6564/2 md.)\nHer bir takvim yılı için, bir önceki yıl, bilim, teknoloji ve sanata katkı sağlayıcı nitelikte yurt içinde veya yurt dışında sonuçlandırılan proje, araştırma, yayın, tasarım, sergi, patent ile çalışmalarına yapılan atıflar, bilim kurulu bulunan uluslararası düzeydeki toplantılarda tebliğ sunma ve almış olduğu akademik ödüller esas alınarak öğretim elemanları için yüz puan üzerinden yıllık akademik teşvik puanı hesaplanır.\nAkademik teşvik puanı otuz ve üzerinde olanlara, Devlet Memurları Kanununa tabi en yüksek Devlet memuru brüt aylık (ek gösterge dâhil) tutarının;[12]",
+              "bentler": [
                 {
                   "harf": "a",
                   "metin": "Profesör kadrosunda bulunanlar için %100’üne,"
@@ -510,22 +582,8 @@
               ]
             }
           ],
-          "atiflar": [
-            {
-              "tip": "sayili",
-              "ham": "1765 sayılı Üniversite Personel Kanunu",
-              "no": "1765",
-              "ad": "Üniversite Personel Kanunu",
-              "kaynakMadde": 21
-            },
-            {
-              "tip": "sayili",
-              "ham": "2547 sayılı Kanunun 33 üncü maddesi ve 39 uncu maddesinin ikinci fıkrası uyarınca yurtdışına gönderilenler ile anılan Kanunu",
-              "no": "2547",
-              "ad": "Kanunun 33 üncü maddesi ve 39 uncu maddesinin ikinci fıkrası uyarınca yurtdışına gönderilenler ile anılan Kanunu",
-              "kaynakMadde": 21
-            }
-          ]
+          "atiflar": [],
+          "etiket": "Ek Madde 4"
         },
         {
           "no": 1,
@@ -1091,7 +1149,7 @@
       "ham": "2547 sayılı Kanunun 33 üncü maddesi ve 39 uncu maddesinin ikinci fıkrası uyarınca yurtdışına gönderilenler ile anılan Kanunu",
       "no": "2547",
       "ad": "Kanunun 33 üncü maddesi ve 39 uncu maddesinin ikinci fıkrası uyarınca yurtdışına gönderilenler ile anılan Kanunu",
-      "kaynakMadde": 21
+      "kaynakMadde": "ek1"
     },
     {
       "tip": "sayili",

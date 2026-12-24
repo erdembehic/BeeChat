@@ -171,9 +171,12 @@ def parse_file(filepath):
         r'(?:[IVX]+\.\s+[A-ZÇĞİÖŞÜ][A-ZÇĞİÖŞÜa-zçğışöü\s]+))\s*$'
     )
     # Madde kalıbı (büyük/küçük harf, tire veya em-dash)
-    madde_re = re.compile(r'^(?:MADDE|Madde)\s*(\d+)\s*[-–—]\s*(.*)')
+    madde_re = re.compile(r'^(?:MADDE|Madde)\s*(\d+|I(?=\s))\s*(?:\.?\s*[-–—]|(?<=I)\s)\s*(.*)')
+    # Kanunlara sonradan eklenen maddeler kendi numaralarıyla durur; yoksa metinleri önceki maddenin sanılır
+    ozel_re = re.compile(r'^((?:EK|Ek|MÜKERRER|Mükerrer)\s+(?:GEÇİCİ|Geçici)?\s*(?:MADDE|Madde)|(?:MADDE|Madde)(?=\s*\d+\s*/))'
+                         r'\s*(\d+(?:\s*/\s*[A-Za-zÇĞİÖŞÜçğıöşü0-9]+)?)\s*\.?\s*[-–—]\s*(.*)')
     # Geçici madde kalıbı
-    gecici_re = re.compile(r'^GEÇİCİ MADDE\s*(\d+)\s*[-–—]\s*(.*)')
+    gecici_re = re.compile(r'^(?:GEÇİCİ MADDE|Geçici Madde)\s*(\d+)\s*[-–—]\s*(.*)')
     # Fıkra kalıbı
     fikra_re = re.compile(r'^\((\d+)\)\s+(.*)')
     # Bent kalıbı
@@ -262,6 +265,9 @@ def parse_file(filepath):
             gecici = True
         else:
             gecici = False
+        ozel = None if mm else ozel_re.match(stripped)
+        if ozel:
+            mm, gecici = ozel, "geçici" in ozel.group(1).replace("Ç", "ç").replace("İ", "i").lower()
 
         if mm:
             kaydet_fikra()
@@ -278,8 +284,14 @@ def parse_file(filepath):
                 }
                 bolumler.append(mevcut_bolum)
 
-            madde_no = int(mm.group(1))
-            devam = temizle(mm.group(2))
+            if ozel:
+                sayi = re.sub(r"\s", "", ozel.group(2))
+                tur = ozel.group(1).split()[0].replace("Ü", "ü").replace("İ", "i").lower()
+                madde_no = {"ek": "ek", "mükerrer": "mukerrer"}.get(tur, "") + sayi.replace("/", "-").lower()
+                etiket = " ".join(x[:1] + x[1:].replace("I", "ı").replace("İ", "i").lower() for x in ozel.group(1).split()) + " " + sayi
+            else:
+                madde_no, etiket = 1 if mm.group(1) == "I" else int(mm.group(1)), None
+            devam = temizle(mm.group(3 if ozel else 2))
 
             # Madde başlığı bekleniyorsa al
             madde_baslik = " ".join(pending_baslik).strip() if pending_baslik else ""
@@ -293,6 +305,8 @@ def parse_file(filepath):
                 "_ham": devam,
                 "atiflar": []
             }
+            if etiket:
+                mevcut_madde["etiket"] = etiket
 
             # Aynı satırda fıkra başlıyorsa
             if devam:
@@ -339,6 +353,7 @@ def parse_file(filepath):
             pending_baslik.append(stripped)
         elif mevcut_bolum and mevcut_madde and not mevcut_fikra:
             # Maddenin devam metnini mevcut maddeye ekle
+            mevcut_fikra = {"no": 1, "metin": temizle(stripped), "bentler": []}
             mevcut_madde["_ham"] = mevcut_madde.get("_ham", "") + " " + stripped
         elif not mevcut_bolum:
             # Henüz bölüm yoksa, madde başlığı tutuyoruz

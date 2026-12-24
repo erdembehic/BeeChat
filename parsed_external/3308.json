@@ -956,7 +956,7 @@
               "bentler": [
                 {
                   "harf": "b",
-                  "metin": "17/6/1938 tarih ve 3457 sayılı Sınai Müesseselerde ve Maden Ocaklarında Mesleki Kurslar Açılmasına dair Kanun;\nYürürlükten kaldırılmıştır.\nMesleki ve teknik eğitim merkezlerinin kuruluşu\nEk Madde 1 – (Ek : 29/6/2001-4702/21 md.)\nÖncelikle, Bakanlıkça belirlenecek küçük yerleşim birimlerinde olmak üzere, mesleki ve teknik eğitim merkezleri kurulur. Bu merkezlerde, mesleki ve teknik eğitim alanında orta öğretim diploması, sertifika ve belge veren programlar uygulanır.\nMesleki ve teknik eğitim merkezlerinin kurulmasına, eğitim, öğretim, yönetim ve üretim ile ilgili her türlü iş ve işlemlere ilişkin esas ve usuller Bakanlıkça çıkarılacak yönetmelikle düzenlenir.\nEk Madde 2 – (Ek: 2/7/2018-KHK-703/193 md.)\nMevzuatta Mesleki Eğitim Kuruluna yapılmış olan atıflar, Cumhurbaşkanınca belirlenen kurul veya mercie yapılmış sayılır.\nKalfalık ve ustalık belgesi verilmesi"
+                  "metin": "17/6/1938 tarih ve 3457 sayılı Sınai Müesseselerde ve Maden Ocaklarında Mesleki Kurslar Açılmasına dair Kanun;\nYürürlükten kaldırılmıştır.\nMesleki ve teknik eğitim merkezlerinin kuruluşu"
                 }
               ]
             }
@@ -970,6 +970,34 @@
               "kaynakMadde": 44
             }
           ]
+        },
+        {
+          "no": "ek1",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek : 29/6/2001-4702/21 md.)\nÖncelikle, Bakanlıkça belirlenecek küçük yerleşim birimlerinde olmak üzere, mesleki ve teknik eğitim merkezleri kurulur. Bu merkezlerde, mesleki ve teknik eğitim alanında orta öğretim diploması, sertifika ve belge veren programlar uygulanır.\nMesleki ve teknik eğitim merkezlerinin kurulmasına, eğitim, öğretim, yönetim ve üretim ile ilgili her türlü iş ve işlemlere ilişkin esas ve usuller Bakanlıkça çıkarılacak yönetmelikle düzenlenir.",
+              "bentler": []
+            }
+          ],
+          "atiflar": [],
+          "etiket": "Ek Madde 1"
+        },
+        {
+          "no": "ek2",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 2/7/2018-KHK-703/193 md.)\nMevzuatta Mesleki Eğitim Kuruluna yapılmış olan atıflar, Cumhurbaşkanınca belirlenen kurul veya mercie yapılmış sayılır.\nKalfalık ve ustalık belgesi verilmesi",
+              "bentler": []
+            }
+          ],
+          "atiflar": [],
+          "etiket": "Ek Madde 2"
         },
         {
           "no": 1,

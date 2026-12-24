@@ -178,7 +178,20 @@
             },
             {
               "no": 4,
-              "metin": "(Değişik: 26/6/2012-6335/2 md.) Asliye ticaret mahkemesi bulunmayan yargı çevresindeki bir ticari davada görev kuralına dayanılmamış olması, görevsizlik kararı verilmesini gerektirmez; asliye hukuk mahkemesi, davaya devam eder.\n3. Dava şartı olarak arabuluculuk\nMADDE 5/A- (Ek:6/12/2018-7155/20 md.)",
+              "metin": "(Değişik: 26/6/2012-6335/2 md.) Asliye ticaret mahkemesi bulunmayan yargı çevresindeki bir ticari davada görev kuralına dayanılmamış olması, görevsizlik kararı verilmesini gerektirmez; asliye hukuk mahkemesi, davaya devam eder.\n3. Dava şartı olarak arabuluculuk",
+              "bentler": []
+            }
+          ],
+          "atiflar": []
+        },
+        {
+          "no": "5-a",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek:6/12/2018-7155/20 md.)",
               "bentler": []
             },
             {
@@ -197,9 +210,10 @@
               "tip": "ic_atif",
               "ham": "Bu Kanunun 4 üncü madde",
               "hedefMadde": "4",
-              "kaynakMadde": 5
+              "kaynakMadde": "5-a"
             }
-          ]
+          ],
+          "etiket": "Madde 5/A"
         },
         {
           "no": 6,
@@ -35495,7 +35509,7 @@
       "tip": "ic_atif",
       "ham": "Bu Kanunun 4 üncü madde",
       "hedefMadde": "4",
-      "kaynakMadde": 5
+      "kaynakMadde": "5-a"
     },
     {
       "tip": "tarihli_sayili",

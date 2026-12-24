@@ -20659,7 +20659,7 @@
           "fikralar": [
             {
               "no": 1,
-              "metin": "29/5/1926 gün ve 865 sayılı Ticaret Kanunu, 29/5/1926 gün ve 866 sayılı Ticaret Kanununun sureti tatbikı hakkında Kanun, 13/V/1929 gün ve 1440 sayılı Ticaret Kanunu (İkinci kitap - Deniz Ticaret Kanunu), Ticaret Kanununun 386 ncı maddesini değiştiren 12/11/1931 gün ve 1749 sayılı kanun ve Ticaret Kanununun bazı maddelerini değiştiren 17/XII/1954 günlü ve 6442 sayılı kanun ile 22/III/1303 tarihli Murabaha Nizamnamesinin ticari işlere ait olan hükümleri ve hususi mahiyette olan kanun hükümleri mahfuz olmak kaydiyle diğer kanunların bu kanuna aykırı hükümleri kaldırılmıştır.\n3032\nEk Madde 1 – (Ek: 24/6/1995 - KHK - 559/14 md.) 6762 sayılı Kanunun 35 ve 36 ncı maddelerinde geçen \"sicilin bağlı olduğu mahkeme\" ibareleri \"sicilin bulunduğu yerde ticari davalara bakmakla görevli Asliye Hukuk Mahkemesi\" olarak değiştirilmiştir.\nÇevrimiçi işlemler\nEk Madde 2 – (Ek: 29/3/2011-6215/16 md.)\nPoliçe, bono, çek, makbuz senedi, varant ve kambiyo senetlerine benzeyen senetler güvenli elektronik imza ile düzenlenemez. Bu senetlere ilişkin kabul, aval ve ciro gibi senet üzerinde gerçekleştirilen işlemler güvenli elektronik imza ile yapılamaz.\nKonşimentonun, taşıma senedinin ve sigorta poliçesinin imzası elle, faksimile baskı, zımba, ıstampa, sembol şeklinde mekanik veya elektronik herhangi bir araçla da atılabilir. Düzenlendikleri ülke kanunlarının izin verdiği ölçüde bu senetlerde yer alacak kayıtlar el yazısı, telgraf, teleks, faks ve elektronik diğer araçlarla yazılabilir, oluşturulabilir, gönderilebilir.\nTicaret şirketleri ile gerçek ve tüzel kişi diğer tacirlere ilişkin olarak, bu Kanunun zorunlu tuttuğu bütün işlemler elektronik ortamda güvenli elektronik imza ile de yapılabilir. Bu işlemlerin dayanağı olan belgeler de aynı usulle elektronik ortamda düzenlenebilir. Zaman unsurunun belirlenmesi gereken ve yönetmelikte düzenlenen hallerde güvenli elektronik imzaya eklenen zaman damgasının tarihi, diğer hâllerde merkezî veri tabanı sistemindeki tarih esas alınır.\nŞirket adına imza yetkisini haiz kişiler şirket namına kendi adlarına üretilen güvenli elektronik imzayla imza atabilirler. Bu durumda, kullanılacak nitelikli elektronik sertifikalarda sertifika sahibi alanı içerisine, sertifika sahibinin ismiyle birlikte temsil ettiği tüzel kişinin de ismi yazılır. Bu husus tescil ve ilan edilir.\nBu maddenin uygulanmasına dair usul ve esaslar Sanayi ve Ticaret Bakanlığınca çıkarılacak yönetmelikle düzenlenir.",
+              "metin": "29/5/1926 gün ve 865 sayılı Ticaret Kanunu, 29/5/1926 gün ve 866 sayılı Ticaret Kanununun sureti tatbikı hakkında Kanun, 13/V/1929 gün ve 1440 sayılı Ticaret Kanunu (İkinci kitap - Deniz Ticaret Kanunu), Ticaret Kanununun 386 ncı maddesini değiştiren 12/11/1931 gün ve 1749 sayılı kanun ve Ticaret Kanununun bazı maddelerini değiştiren 17/XII/1954 günlü ve 6442 sayılı kanun ile 22/III/1303 tarihli Murabaha Nizamnamesinin ticari işlere ait olan hükümleri ve hususi mahiyette olan kanun hükümleri mahfuz olmak kaydiyle diğer kanunların bu kanuna aykırı hükümleri kaldırılmıştır.\n3032",
               "bentler": []
             }
           ],
@@ -20693,6 +20693,34 @@
               "kaynakMadde": 1473
             }
           ]
+        },
+        {
+          "no": "ek1",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 24/6/1995 - KHK - 559/14 md.) 6762 sayılı Kanunun 35 ve 36 ncı maddelerinde geçen \"sicilin bağlı olduğu mahkeme\" ibareleri \"sicilin bulunduğu yerde ticari davalara bakmakla görevli Asliye Hukuk Mahkemesi\" olarak değiştirilmiştir.\nÇevrimiçi işlemler",
+              "bentler": []
+            }
+          ],
+          "atiflar": [],
+          "etiket": "Ek Madde 1"
+        },
+        {
+          "no": "ek2",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 29/3/2011-6215/16 md.)\nPoliçe, bono, çek, makbuz senedi, varant ve kambiyo senetlerine benzeyen senetler güvenli elektronik imza ile düzenlenemez. Bu senetlere ilişkin kabul, aval ve ciro gibi senet üzerinde gerçekleştirilen işlemler güvenli elektronik imza ile yapılamaz.\nKonşimentonun, taşıma senedinin ve sigorta poliçesinin imzası elle, faksimile baskı, zımba, ıstampa, sembol şeklinde mekanik veya elektronik herhangi bir araçla da atılabilir. Düzenlendikleri ülke kanunlarının izin verdiği ölçüde bu senetlerde yer alacak kayıtlar el yazısı, telgraf, teleks, faks ve elektronik diğer araçlarla yazılabilir, oluşturulabilir, gönderilebilir.\nTicaret şirketleri ile gerçek ve tüzel kişi diğer tacirlere ilişkin olarak, bu Kanunun zorunlu tuttuğu bütün işlemler elektronik ortamda güvenli elektronik imza ile de yapılabilir. Bu işlemlerin dayanağı olan belgeler de aynı usulle elektronik ortamda düzenlenebilir. Zaman unsurunun belirlenmesi gereken ve yönetmelikte düzenlenen hallerde güvenli elektronik imzaya eklenen zaman damgasının tarihi, diğer hâllerde merkezî veri tabanı sistemindeki tarih esas alınır.\nŞirket adına imza yetkisini haiz kişiler şirket namına kendi adlarına üretilen güvenli elektronik imzayla imza atabilirler. Bu durumda, kullanılacak nitelikli elektronik sertifikalarda sertifika sahibi alanı içerisine, sertifika sahibinin ismiyle birlikte temsil ettiği tüzel kişinin de ismi yazılır. Bu husus tescil ve ilan edilir.\nBu maddenin uygulanmasına dair usul ve esaslar Sanayi ve Ticaret Bakanlığınca çıkarılacak yönetmelikle düzenlenir.",
+              "bentler": []
+            }
+          ],
+          "atiflar": [],
+          "etiket": "Ek Madde 2"
         },
         {
           "no": 1,

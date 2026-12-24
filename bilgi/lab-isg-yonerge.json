@@ -337,6 +337,196 @@
    ],
    "soru_tam": true
   },
+  "lab-isg-yonerge_madde_5": {
+   "hash": "5ab13f853139",
+   "etiket": "Madde 5",
+   "baslik": "Laboratuvar Sorumlusunun Yetki ve Sorumlulukları",
+   "kurallar": [
+    {
+     "kime": "Laboratuvar Sorumlusu",
+     "kosul": "6331 sayılı İş Sağlığı ve Güvenliği Kanununa göre",
+     "sonuc": "İş sağlığı ve güvenliği önlemlerinin alınmasını sağlamak, söz konusu önlemleri uygulamak ve bu doğrultuda tespit ettiği eksiklikleri şartlar dahilinde gidermek, gerektiğinde üst makamlara yazılı bildirimde bulunmak",
+     "istisna": "",
+     "alinti": "(1) 6331 sayılı İş Sağlığı ve Güvenliği Kanununa göre, iş sağlığı ve güvenliği önlemlerinin alınmasını sağlamak, söz konusu önlemleri uygulamak ve bu doğrultuda tespit ettiği eksiklikleri şartlar dahilinde gidermek, gerektiğinde üst makamlara yazılı bildirimde bulunmak,"
+    },
+    {
+     "kime": "Laboratuvar Sorumlusu",
+     "kosul": "",
+     "sonuc": "Laboratuvar kullanıcılarının iş sağlığı ve güvenliği eğitimini organize etmek, almış olduğunu denetlemek, bu konuda kullanıcıların sunduğu evrakların arşivini tutmak",
+     "istisna": "",
+     "alinti": "(2) Laboratuvar kullanıcılarının iş sağlığı ve güvenliği eğitimini organize etmek, almış olduğunu denetlemek, bu konuda kullanıcıların sunduğu evrakların arşivini tutmak,"
+    },
+    {
+     "kime": "Laboratuvar Sorumlusu",
+     "kosul": "",
+     "sonuc": "Laboratuvarda bulunan makine, cihaz vb. teçhizatın kullanım talimatlarını tedarikçi firma tarafından gönderilen kullanma kılavuzuna uygun olarak oluşturmak",
+     "istisna": "",
+     "alinti": "(3) Laboratuvarda bulunan makine, cihaz vb. teçhizatın kullanım talimatlarını tedarikçi firma tarafından gönderilen kullanma kılavuzuna uygun olarak oluşturmak,"
+    },
+    {
+     "kime": "Laboratuvar Sorumlusu",
+     "kosul": "",
+     "sonuc": "Laboratuvar ortamında bulunan biyolojik, tıbbi, radyoaktif ve kimyasal maddeler için malzeme güvenlik bilgi formunu (MGBF, MSDS) veya eşdeğerini bulundurmak",
+     "istisna": "",
+     "alinti": "(4) Laboratuvar ortamında bulunan biyolojik, tıbbi, radyoaktif ve kimyasal maddeler için malzeme güvenlik bilgi formunu (MGBF, MSDS) veya eşdeğerini bulundurmak,"
+    },
+    {
+     "kime": "Laboratuvar Sorumlusu",
+     "kosul": "Laboratuvar personeli, sorumlu iş güvenliği uzmanı ve iş yeri hekimi ile birlikte",
+     "sonuc": "Laboratuvar ortamında iş sağlığı ve güvenliği açısından mevcut olan ve ortaya çıkabilecek riskleri (kimyasal, biyolojik, fiziksel riskler gibi) belirlemek ve önlemlerin alınmasını sağlamak",
+     "istisna": "",
+     "alinti": "(5) Laboratuvar ortamında iş sağlığı ve güvenliği açısından mevcut olan ve ortaya çıkabilecek riskleri (kimyasal, biyolojik, fiziksel riskler gibi) laboratuvar personeli, sorumlu iş güvenliği uzmanı ve iş yeri hekimi ile birlikte belirlemek ve önlemlerin alınmasını sağlamak,"
+    },
+    {
+     "kime": "Laboratuvar Sorumlusu",
+     "kosul": "",
+     "sonuc": "Laboratuvardaki iş ekipmanlarının periyodik bakım ve kalibrasyonlarının takibini sağlamak",
+     "istisna": "",
+     "alinti": "(6) Laboratuvardaki iş ekipmanlarının periyodik bakım ve kalibrasyonlarının takibini sağlamak,"
+    },
+    {
+     "kime": "Laboratuvar Sorumlusu",
+     "kosul": "İş sağlığı ve güvenliği açısından kullanıma uygun olmayan iş ekipmanları",
+     "sonuc": "Kullanılmamasına dair gerekli tedbirlerin alınmasını sağlamak ve gerektiğinde hurdaya çıkarılmasını sağlamak",
+     "istisna": "",
+     "alinti": "(7) İş sağlığı ve güvenliği açısından kullanıma uygun olmayan iş ekipmanlarının kullanılmamasına dair gerekli tedbirlerin alınmasını sağlamak ve gerektiğinde hurdaya çıkarılmasını sağlamak,"
+    },
+    {
+     "kime": "Laboratuvar Sorumlusu",
+     "kosul": "Laboratuvarda bulunan cihazlarda tehlike görüldüğünde",
+     "sonuc": "Önlem almak ve gerektiğinde faaliyetleri durdurmak, bu konularla ilgili talimat vermek",
+     "istisna": "",
+     "alinti": "(8) Laboratuvarda bulunan cihazlarda tehlike görüldüğünde önlem almak ve gerektiğinde faaliyetleri durdurmak, bu konularla ilgili talimat vermek,"
+    },
+    {
+     "kime": "Laboratuvar Sorumlusu",
+     "kosul": "Laboratuvarda geçici teknik ve bakım hizmeti verecek kişiler",
+     "sonuc": "Yetkinliğini sorgulamak, yetkin olmayan kişilerin laboratuvarda iş yapmasını engellemek, aksine davrananları bir üst makama rapor etmek",
+     "istisna": "",
+     "alinti": "(10) Laboratuvarda geçici teknik ve bakım hizmeti verecek kişilerin yetkinliğini sorgulamak, yetkin olmayan kişilerin laboratuvarda iş yapmasını engellemek, aksine davrananları bir üst makama rapor etmek,"
+    },
+    {
+     "kime": "Laboratuvar Sorumlusu",
+     "kosul": "",
+     "sonuc": "Kişisel koruyucu donanımların “Kişisel Koruyucu Donanımların İşyerinde Kullanılması Hakkında Yönetmeliğe” uygun bir şekilde kullanılmasını sağlamak",
+     "istisna": "",
+     "alinti": "(11) Kişisel koruyucu donanımların “Kişisel Koruyucu Donanımların İşyerinde Kullanılması Hakkında Yönetmeliğe” uygun bir şekilde kullanılmasını sağlamak,"
+    },
+    {
+     "kime": "Laboratuvar Sorumlusu",
+     "kosul": "",
+     "sonuc": "Sağlık ve güvenlik işaret ve levhalarının uygun yerlere asılmasını sağlamak",
+     "istisna": "",
+     "alinti": "(12) Sağlık ve güvenlik işaret ve levhalarının uygun yerlere asılmasını sağlamak,"
+    },
+    {
+     "kime": "Laboratuvar Sorumlusu",
+     "kosul": "Laboratuvarda iş sağlığı ve güvenliği açısından kabul edilemez seviyede risk oluştuğu durumlarda",
+     "sonuc": "İlgili faaliyeti durdurmak, gerektiğinde laboratuvarın kısmen veya tamamen boşaltılmasını sağlamak",
+     "istisna": "",
+     "alinti": "(13) Laboratuvarda iş sağlığı ve güvenliği açısından kabul edilemez seviyede risk oluştuğu durumlarda ilgili faaliyeti durdurmak, gerektiğinde laboratuvarın kısmen veya tamamen boşaltılmasını sağlamak,"
+    },
+    {
+     "kime": "Laboratuvar Sorumlusu",
+     "kosul": "Mesai saatleri dışında laboratuvarda yapılan çalışmalar",
+     "sonuc": "Birim üst yönetimine iletmek",
+     "istisna": "",
+     "alinti": "(14)Mesai saatleri dışında laboratuvarda yapılan çalışmaları birim üst yönetimine iletmek,"
+    },
+    {
+     "kime": "Laboratuvar Sorumlusu",
+     "kosul": "Laboratuvarlarda tek kişinin çalışmasına izin verilmeyeceği durumlarda bunun mümkün olmadığı durumlar",
+     "sonuc": "Bina güvenlik görevlisine yalnız olduğu konusunda yazılı bilgi vermesi gerektiği ve kişinin yakınındaki laboratuvarlarda çalışanlara sözlü bildirimde bulunması gerektiği konularında uymak",
+     "istisna": "",
+     "alinti": "(15)Laboratuvarlarda tek kişinin çalışmasına izin vermemek, bunun mümkün olmadığı durumlarda bina güvenlik görevlisine yalnız olduğu konusunda yazılı bilgi vermesi gerektiği ve kişinin yakınındaki laboratuvarlarda çalışanlara sözlü bildirimde bulunması gerektiği konularında uyarmak,"
+    },
+    {
+     "kime": "Laboratuvar Sorumlusu",
+     "kosul": "Laboratuvarda deney yaparken ve cihazları kullanırken",
+     "sonuc": "Uzun saçların toplanmasını ve kolye, fular, atkı, bol giysi, sarkan ve sallanan cisimleri kullanılmamasını, sağlık ve güvenlik işaretlerinde bu hususun yer almasını sağlamak, tüm kullanıcıların bu kurala uyduğunu denetlemek",
+     "istisna": "",
+     "alinti": "(16) Laboratuvarda deney yaparken ve cihazları kullanırken uzun saçların toplanmasını ve kolye, fular, atkı, bol giysi, sarkan ve sallanan cisimleri kullanılmamasını, sağlık ve güvenlik işaretlerinde bu hususun yer almasını sağlamak, tüm kullanıcıların bu kurala uyduğunu denetlemek,"
+    },
+    {
+     "kime": "Laboratuvar Sorumlusu",
+     "kosul": "Laboratuvarda yapılacak her bir çalışmaya ait bir risk değerlendirmesi raporu",
+     "sonuc": "İlgili kişiden almak ve gerekli tedbirlerin alınıp alınmadığının denetimini yapmak, gerektiğinde işi durdurmak",
+     "istisna": "",
+     "alinti": "(17)Laboratuvarda yapılacak her bir çalışmaya ait bir risk değerlendirmesi raporunu ilgili kişiden almak ve gerekli tedbirlerin alınıp alınmadığının denetimini yapmak, gerektiğinde işi durdurmak,"
+    },
+    {
+     "kime": "Laboratuvar Sorumlusu",
+     "kosul": "",
+     "sonuc": "Laboratuvarda oluşan atıklar için İTÜ Atık Yönetimi Yönergesi ve İTÜ Atık Yönetimi Yönergesi Uygulama Esaslarının uygulanmasını sağlamak",
+     "istisna": "",
+     "alinti": "(18) Laboratuvarda oluşan atıklar için İTÜ Atık Yönetimi Yönergesi ve İTÜ Atık Yönetimi Yönergesi Uygulama Esaslarının uygulanmasını sağlamak,"
+    },
+    {
+     "kime": "teknik ogezi yapan öğrenciler",
+     "kosul": "",
+     "sonuc": "İTÜ Laboratuvar ve Uygulamalı Eğitim Çalışmaları Yönergesini imzalar ve birim işveren vekiline teslim eder",
+     "istisna": "",
+     "alinti": "(20)“İTÜ Laboratuvar ve Uygulamalı Eğitim Çalışmaları Yönergesini”, “okudum, anladım, kabul ediyorum\" ad, soyad ve tarih bilgilerini içerecek şekilde imzalamalı ve birim işveren vekiline teslim etmelidir."
+    },
+    {
+     "kime": "laboratuvar sorumlusu",
+     "kosul": "teknik gezide bulunan öğrenci/toplu grubun laboratuvar gezisine başlamadan önce",
+     "sonuc": "öğrencileri/topluluğun başında bulunan sorumlu/yetkili kişiye ve ekibine laboratuvar gezisi esnasında uyulacak kurallara dahil bilgilendirme yapmak ve bu bilgilendirmenin kayıt altına alınmasını sağlamak",
+     "istisna": "",
+     "alinti": "(19) Teknik oOgezi yapan oöğrencilerimMtopluluğun, laboratuvar (Ogezisi (öncesinde öğrencileri/topluluğun başında bulunan sorumlu/yetkili kişiye ve ekibine laboratuvar gezisi esnasında uyulacak kurallara dahil bilgilendirme yapılarak, bu bilgilendirmenin kayıt altına alınmasını sağlamak,"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Lab sorumlusu, labdaki herkesin eğitimini alıp almadığını nasıl kontrol ediyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Makine ve cihazların kullanım kılavuzlarını kim hazırlıyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Kimyasal maddeler için ne tür bilgi formu laboratuvarda bulunmalı?",
+     "kural": 4
+    },
+    {
+     "soru": "Cihaz tehlikeli göründüğünde lab sorumlusu ne yapabilir?",
+     "kural": 8
+    },
+    {
+     "soru": "Yetkisiz kişilerin cihazı kullanmasını kim engellemelidir?",
+     "kural": null
+    },
+    {
+     "soru": "Tek başına labda çalışmak yasak mı?",
+     "kural": 14
+    },
+    {
+     "soru": "Labda uzun saçlı kişiler ne yapmalı?",
+     "kural": 15
+    },
+    {
+     "soru": "Laboratuvar gezisine gitmeden önce ne öğrenmem lazım?",
+     "kural": null
+    },
+    {
+     "soru": "Geziden önce bilgi alıştırmamı kim kaydetmeli?",
+     "kural": null
+    },
+    {
+     "soru": "Yönergeye onay veren kâğıdı kimler imzalıyor?",
+     "kural": 18
+    },
+    {
+     "soru": "İmzalı kâğıdı kime vermek gerekiyor?",
+     "kural": 18
+    },
+    {
+     "soru": "Onay formunda hangi bilgiler olmalı?",
+     "kural": 18
+    }
+   ]
+  },
   "lab-isg-yonerge_madde_6": {
    "hash": "b8ad2fcde669",
    "etiket": "Madde 6",

@@ -869,20 +869,12 @@
                 },
                 {
                   "harf": "c",
-                  "metin": "(Ek: 30/7/2003-4964/49 md.) 2985 sayılı Toplu Konut Kanunu kapsamında yapılacak sözleşmelerde, cezaî yaptırımlar ve katılma yasakları bu Kanuna tâbi olmak kaydıyla, özel sözleşme usul ve esasları belirlemeye Cumhurbaşkanı yetkilidir.[9]\nYüksek Fen Kurulu Başkanlığı\nEk Madde 1 – (Ek:14/2/2020-7221/30 md.)\nBu Kanuna göre düzenlenecek yapım ve yapım ile ilgili danışmanlık hizmet işlerine ilişkin sözleşmelerin uygulanmasında; sözleşmede bulunmayan veya fiyatı belirli olmayan işlerin fiyatının tespiti, ihale dokümanını oluşturan belgeler arasındaki uyumsuzluk, iş programı ihtilafları, fiyat farkı ödenmesi ve hesaplanması, sürenin uzatılması ve ödenek aktarılması, geçici ve kesin kabul işlemleri, gecikme halinde uygulanacak cezalar, yaptırılabilecek ilave işler ve iş eksilişlerinde sözleşme anlaşmazlıklarını incelemede Çevre ve Şehircilik Bakanlığı bünyesinde yer alan Yüksek Fen Kurulu Başkanlığı görevli ve yetkilidir.\nSözleşme uygulamalarına yönelik itiraz başvuruları ve anlaşmazlıkların çözümü\nEk Madde 2 – (Ek:14/2/2020-7221/31 md.)\nYüklenici veya idareler, sözleşmenin uygulanmasından kaynaklanan anlaşmazlıklar nedeniyle yargılama veya Sayıştay incelemesine konu edilmemiş olmak şartıyla anlaşmazlığın çözümü için Yüksek Fen Kuruluna başvurabilirler.\nYüklenici itirazları, sözleşmeyi düzenleyen idarelere, kesin kabul aşaması tamamlanıncaya kadar yazılı olarak yapılır. Bu itirazlar, ilgili idareler tarafından en geç otuz gün içinde Yüksek Fen Kuruluna gönderilir. Yüksek Fen Kurulu, itirazları en geç altmış gün içinde bu Kanun ve ilgili mevzuat hükümlerine göre inceleyerek karara bağlar ve bu kararlar ilgili idarece uygulanır.\n(Ek fıkra:7/5/2026-7579/25 md.) Anlaşmazlığın çözümü için verilen bu kararın ilgili idarece uygulanmasından kaynaklı davalar sözleşmenin tarafları arasında adli yargı mercilerinde görülür.\n(Ek fıkra:7/5/2026-7579/25 md.) Yüksek Fen Kurulu Başkan ve üyeleri hakkında 19/10/2005 tarihli ve 5411 sayılı Bankacılık Kanununun 104 üncü maddesi hükümleri kıyasen uygulanır.\n(Ek fıkra:7/5/2026-7579/25 md.) Bu maddenin birinci ve ikinci fıkralarının uygulanmasına ilişkin usul ve esaslar Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca çıkarılacak yönetmelikle belirlenir.\nTip sözleşmelerin hazırlanması"
+                  "metin": "(Ek: 30/7/2003-4964/49 md.) 2985 sayılı Toplu Konut Kanunu kapsamında yapılacak sözleşmelerde, cezaî yaptırımlar ve katılma yasakları bu Kanuna tâbi olmak kaydıyla, özel sözleşme usul ve esasları belirlemeye Cumhurbaşkanı yetkilidir.[9]\nYüksek Fen Kurulu Başkanlığı"
                 }
               ]
             }
           ],
           "atiflar": [
-            {
-              "tip": "tarihli_sayili",
-              "ham": "19/10/2005 tarihli ve 5411 sayılı Bankacılık Kanunu",
-              "tarih": "19/10/2005",
-              "no": "5411",
-              "ad": "Bankacılık Kanunu",
-              "kaynakMadde": 39
-            },
             {
               "tip": "sayili",
               "ham": "2886 sayılı Devlet İhale Kanunu",
@@ -896,15 +888,52 @@
               "no": "2985",
               "ad": "Toplu Konut Kanunu",
               "kaynakMadde": 39
+            }
+          ]
+        },
+        {
+          "no": "ek1",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek:14/2/2020-7221/30 md.)\nBu Kanuna göre düzenlenecek yapım ve yapım ile ilgili danışmanlık hizmet işlerine ilişkin sözleşmelerin uygulanmasında; sözleşmede bulunmayan veya fiyatı belirli olmayan işlerin fiyatının tespiti, ihale dokümanını oluşturan belgeler arasındaki uyumsuzluk, iş programı ihtilafları, fiyat farkı ödenmesi ve hesaplanması, sürenin uzatılması ve ödenek aktarılması, geçici ve kesin kabul işlemleri, gecikme halinde uygulanacak cezalar, yaptırılabilecek ilave işler ve iş eksilişlerinde sözleşme anlaşmazlıklarını incelemede Çevre ve Şehircilik Bakanlığı bünyesinde yer alan Yüksek Fen Kurulu Başkanlığı görevli ve yetkilidir.\nSözleşme uygulamalarına yönelik itiraz başvuruları ve anlaşmazlıkların çözümü",
+              "bentler": []
+            }
+          ],
+          "atiflar": [],
+          "etiket": "Ek Madde 1"
+        },
+        {
+          "no": "ek2",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek:14/2/2020-7221/31 md.)\nYüklenici veya idareler, sözleşmenin uygulanmasından kaynaklanan anlaşmazlıklar nedeniyle yargılama veya Sayıştay incelemesine konu edilmemiş olmak şartıyla anlaşmazlığın çözümü için Yüksek Fen Kuruluna başvurabilirler.\nYüklenici itirazları, sözleşmeyi düzenleyen idarelere, kesin kabul aşaması tamamlanıncaya kadar yazılı olarak yapılır. Bu itirazlar, ilgili idareler tarafından en geç otuz gün içinde Yüksek Fen Kuruluna gönderilir. Yüksek Fen Kurulu, itirazları en geç altmış gün içinde bu Kanun ve ilgili mevzuat hükümlerine göre inceleyerek karara bağlar ve bu kararlar ilgili idarece uygulanır.\n(Ek fıkra:7/5/2026-7579/25 md.) Anlaşmazlığın çözümü için verilen bu kararın ilgili idarece uygulanmasından kaynaklı davalar sözleşmenin tarafları arasında adli yargı mercilerinde görülür.\n(Ek fıkra:7/5/2026-7579/25 md.) Yüksek Fen Kurulu Başkan ve üyeleri hakkında 19/10/2005 tarihli ve 5411 sayılı Bankacılık Kanununun 104 üncü maddesi hükümleri kıyasen uygulanır.\n(Ek fıkra:7/5/2026-7579/25 md.) Bu maddenin birinci ve ikinci fıkralarının uygulanmasına ilişkin usul ve esaslar Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca çıkarılacak yönetmelikle belirlenir.\nTip sözleşmelerin hazırlanması",
+              "bentler": []
+            }
+          ],
+          "atiflar": [
+            {
+              "tip": "tarihli_sayili",
+              "ham": "19/10/2005 tarihli ve 5411 sayılı Bankacılık Kanunu",
+              "tarih": "19/10/2005",
+              "no": "5411",
+              "ad": "Bankacılık Kanunu",
+              "kaynakMadde": "ek2"
             },
             {
               "tip": "sayili",
               "ham": "5411 sayılı Bankacılık Kanunu",
               "no": "5411",
               "ad": "Bankacılık Kanunu",
-              "kaynakMadde": 39
+              "kaynakMadde": "ek2"
             }
-          ]
+          ],
+          "etiket": "Ek Madde 2"
         },
         {
           "no": 1,
@@ -1215,14 +1244,6 @@
       "kaynakMadde": 26
     },
     {
-      "tip": "tarihli_sayili",
-      "ham": "19/10/2005 tarihli ve 5411 sayılı Bankacılık Kanunu",
-      "tarih": "19/10/2005",
-      "no": "5411",
-      "ad": "Bankacılık Kanunu",
-      "kaynakMadde": 39
-    },
-    {
       "tip": "sayili",
       "ham": "2886 sayılı Devlet İhale Kanunu",
       "no": "2886",
@@ -1237,11 +1258,19 @@
       "kaynakMadde": 39
     },
     {
+      "tip": "tarihli_sayili",
+      "ham": "19/10/2005 tarihli ve 5411 sayılı Bankacılık Kanunu",
+      "tarih": "19/10/2005",
+      "no": "5411",
+      "ad": "Bankacılık Kanunu",
+      "kaynakMadde": "ek2"
+    },
+    {
       "tip": "sayili",
       "ham": "5411 sayılı Bankacılık Kanunu",
       "no": "5411",
       "ad": "Bankacılık Kanunu",
-      "kaynakMadde": 39
+      "kaynakMadde": "ek2"
     },
     {
       "tip": "sayili",

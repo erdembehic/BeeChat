@@ -37,6 +37,202 @@
     }
    ]
   },
+  "7164_madde_2": {
+   "hash": "bbc181161309",
+   "etiket": "Madde 2",
+   "baslik": "Diploma Düzenleme Esasları",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "sınav dönemi sonunda öğrenimini başarıyla tamamlaması ve mezuniyetine karar verilmesi",
+     "sonuc": "Rektörlük tarafından birer diploma düzenlenir",
+     "istisna": "",
+     "alinti": "a) Her sınav dönemi sonunda öğretim kurumu yönetim kurulunca öğrenimlerini başarı ile tamamlamaları sonucu mezuniyetlerine karar verilen ve bir liste halinde Rektörlüğe bildirilen öğrenciler için Rektörlük tarafından birer diploma düzenlenir."
+    },
+    {
+     "kime": "mezun",
+     "kosul": "diploması henüz düzenlenmemişse",
+     "sonuc": "öğrenim gördüğü kurumca mezuniyet belgesi verilir",
+     "istisna": "",
+     "alinti": "Diploması henüz düzenlenmemiş mezunlara öğrenim gördükleri kurumca mezuniyet belgesi verilir."
+    },
+    {
+     "kime": "mezun",
+     "kosul": "diploma teslim edilirken",
+     "sonuc": "mezuniyet belgesinin iadesi gerekmez",
+     "istisna": "",
+     "alinti": "Diploma teslim edilirken mezuniyet belgesinin iadesi gerekmez."
+    },
+    {
+     "kime": "mezuniyet belgesini kaybeden mezun",
+     "kosul": "belgesini kaybetmesi",
+     "sonuc": "dosyasındaki ikinci nüshasının bir fotokopisi, üzerine kaybolma nedeniyle verildiğini gösteren bir kayıt konularak verilir",
+     "istisna": "",
+     "alinti": "Mezuniyet belgesini kaybedenlere dosyasındaki ikinci nüshasının bir fotokopisi, üzerine kaybolma nedeniyle verildiğini gösteren bir kayıt konularak verilir."
+    },
+    {
+     "kime": "diploma",
+     "kosul": "diploma defterindeki bilgiler esas alınmak üzere düzenlenir",
+     "sonuc": "ilişki yükseköğretim kurumundan gelen mezuniyet listelerindeki sıralamaya göre hazırlanır",
+     "istisna": "",
+     "alinti": "Diplomalar, ilgili yükseköğretim kurumundan gelen mezuniyet listelerindeki sıralamaya göre hazırlanan diploma defterindeki bilgiler esas alınmak üzere düzenlenir."
+    },
+    {
+     "kime": "mezuniyet listeleri",
+     "kosul": "yarıyıl sonu sınav dönemi mezunlarına öncelik verilir",
+     "sonuc": "hazırlanır",
+     "istisna": "",
+     "alinti": "Mezuniyet listeleri yarıyıl sonu sınav dönemi mezunlarına öncelik verilerek hazırlanır."
+    },
+    {
+     "kime": "diplomanın ön yüzü",
+     "kosul": "",
+     "sonuc": "ana adı ve baba adı, öğrencinin adı soyadı, doğum yeri ve tarihi, eğitim-öğretim yılı ve diploma numarası yazılır",
+     "istisna": "Sınav dönemi ve derece yazılmaz",
+     "alinti": "Diplomaların ön yüzüne; ana adı ve baba adı, öğrencinin adı soyadı, doğum yeri ve tarihi, eğitim-öğretim yılı ve diploma numarası yazılır. Sınav dönemi ve derece yazılmaz."
+    },
+    {
+     "kime": "sınav dönemi",
+     "kosul": "güz ve bahar yarıyılları ile yaz öğretimi",
+     "sonuc": "diploma defterine yazılır",
+     "istisna": "",
+     "alinti": "Sınav dönemi (güz ve bahar yarıyılları ile yaz öğretimi) diploma defterine yazılır."
+    },
+    {
+     "kime": "diplomanın arka yüzü",
+     "kosul": "",
+     "sonuc": "mezuniyet tarihi yazılır",
+     "istisna": "",
+     "alinti": "Arka yüzüne mezuniyet tarihi yazılır."
+    },
+    {
+     "kime": "Lisans diploması",
+     "kosul": "fakülte yönetim kurulu mezuniyet hakkında karar verdiği toplantı tarihi",
+     "sonuc": "diplomaya yazılacak mezuniyet tarihi budur",
+     "istisna": "",
+     "alinti": "Diplomaya yazılacak mezuniyet tarihi, Lisans diplomalarında fakülte yönetim kurulunun mezuniyet hakkında karar verdiği toplantı tarihi,"
+    },
+    {
+     "kime": "Yüksek lisans diploması",
+     "kosul": "enstitü yönetim kurulu mezuniyet hakkında karar verdiği toplantı tarihi",
+     "sonuc": "diplomaya yazılacak mezuniyet tarihi budur",
+     "istisna": "",
+     "alinti": "Lisans diplomalarında fakülte yönetim kurulunun mezuniyet hakkında karar verdiği toplantı tarihi,"
+    },
+    {
+     "kime": "doktora ve sanatta yeterlik diploması",
+     "kosul": "senatonun Unvanı verdiği toplantı tarihi",
+     "sonuc": "diplomaya yazılacak mezuniyet tarihi budur",
+     "istisna": "",
+     "alinti": "doktora ve sanatta yeterlik diplomalarında senatonun Unvanı verdiği toplantı tarihidir."
+    },
+    {
+     "kime": "Ön lisans diploması",
+     "kosul": "fakültece diplomanın düzenlendiği tarih",
+     "sonuc": "diplomaya yazılacak mezuniyet tarihi budur",
+     "istisna": "",
+     "alinti": "Ön lisans diplomalarının tarihi, fakültece diplomanın düzenlendiği tarihtir."
+    },
+    {
+     "kime": "Yüksekokul diploması",
+     "kosul": "yüksekokul yönetim kurulu mezuniyet hakkında karar verdiği toplantı tarihi",
+     "sonuc": "diplomaya yazılacak mezuniyet tarihi budur",
+     "istisna": "",
+     "alinti": "Yüksekokul diplomalarında mezuniyet tarihi, yüksekokul yönetim kurulunun mezuniyet hakkında karar verdiği toplantı tarihidir."
+    },
+    {
+     "kime": "Fakültelerde Dekan ve Rektör, Enstitülerde Enstitü Müdürü ve Rektör, Rektörlüğe bağlı Yüksekokullarda Müdür ve Rektör, Fakülteye bağlı Yüksekokullarda Müdür, Dekan ve Rektör",
+     "kosul": "diplomada isimleri yazılmak sureti ile bizzat imzalanır ve fotokopileri çekilmek suretiyle",
+     "sonuc": "Rektörlük Arşivinde saklanır",
+     "istisna": "",
+     "alinti": "Diplomalar Fakültelerde Dekan ve Rektör, Enstitülerde Enstitü Müdürü ve Rektör, Rektörlüğe bağlı Yüksekokullarda Müdür ve Rektör, Fakülteye bağlı Yüksekokullarda Müdür, Dekan ve Rektör tarafından diplomada isimleri yazılmak sureti ile bizzat imzalanır ve fotokopileri çekilmek suretiyle Rektörlük Arşivinde saklanır."
+    },
+    {
+     "kime": "diploma",
+     "kosul": "Nüfus hüviyet cüzdanında mezuniyetten sonra mahkeme kararı ile yapılan değişiklikler ve Üniversite Yönetim Kurulu'nda alınacak karar üzerinden Rektörlükçe onaylanırsa",
+     "sonuc": "diplomanın arkasına daktilo ile şerh ve tarih konularak belirtilir",
+     "istisna": "",
+     "alinti": "Nüfus hüviyet cüzdanında mezuniyetten sonra, mahkeme karan ile yapılan değişiklikler Üniversite Yönetim Kurulu'nda alınacak karar üzerin Rektörlükçe diplomanın arkasına daktilo ile şerh ve tarih konularak belirtilir."
+    },
+    {
+     "kime": "diploma defteri",
+     "kosul": "Nüfus hüviyet cüzdanında mezuniyetten sonra mahkeme kararı ile yapılan değişiklikler ve Üniversite Yönetim Kurulu'nda alınacak karar üzerinden Rektörlükçe onaylanırsa",
+     "sonuc": "Rektörlükçe gerekli düzeltme yapılır",
+     "istisna": "",
+     "alinti": "Gerekli düzeltme diploma defterlerinde de Rektörlükçe yapılır."
+    },
+    {
+     "kime": "diploma",
+     "kosul": "idarece bir hata yapıldığında",
+     "sonuc": "yeniden diploma düzenlenir ve Rektörlük onayına sunulur",
+     "istisna": "",
+     "alinti": "Diplomada idarece bir hata yapıldığında yeniden diploma düzenlenir ve Rektörlük onayına sunulur."
+    },
+    {
+     "kime": "hatalı diploma",
+     "kosul": "idarece hata yapıldığında",
+     "sonuc": "iptal edilerek Rektörlükçe saklanır",
+     "istisna": "",
+     "alinti": "Hatalı diploma iptal edilerek Rektörlükçe saklanır."
+    },
+    {
+     "kime": "diploma defteri",
+     "kosul": "idarece hata yapıldığında",
+     "sonuc": "Rektörlük gerekli düzeltmeyi yapar",
+     "istisna": "",
+     "alinti": "Rektörlük gerekli düzeltmeyi diploma defterinde de yapar."
+    },
+    {
+     "kime": "diploma",
+     "kosul": "",
+     "sonuc": "ön yüzüne ana adı ve baba adı, öğrencinin adı soyadı, doğum yeri ve tarihi, eğitim-öğretim yılı ve diploma numarası yazılır",
+     "istisna": "",
+     "alinti": "Diplomaların ön yüzüne; ana adı ve baba adı, öğrencinin adı soyadı, doğum yeri ve tarihi, eğitim-öğretim yılı ve diploma numarası yazılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Diplomamı kim hazırlıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Diplomam hazır değilse ne oluyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Belgem kaybolursa yeni bir tane alabilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Diplomada hangi bilgiler yer alıyor?",
+     "kural": 7
+    },
+    {
+     "soru": "Diplomada sınav dönemi yazılıyor mu?",
+     "kural": 7
+    },
+    {
+     "soru": "Diplomada mezuniyet tarihi nerede yazılıyor?",
+     "kural": 9
+    },
+    {
+     "soru": "Lisans diplomasında mezuniyet tarihi nasıl belirlenir?",
+     "kural": 10
+    },
+    {
+     "soru": "Diplomayı kim imzalıyor?",
+     "kural": 15
+    },
+    {
+     "soru": "Diplomada hata varsa ne olur?",
+     "kural": 18
+    },
+    {
+     "soru": "Kimliklerim değişirse diploması güncellenir mi?",
+     "kural": 16
+    }
+   ]
+  },
   "7164_madde_3": {
    "hash": "a4c9c8cc51c5",
    "etiket": "Madde 3",

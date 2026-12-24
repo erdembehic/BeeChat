@@ -1,15 +1,15 @@
 {
  "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ DENİZCİLİK FAKÜLTESİ LİSANS İNGİLİZCE GELİŞTİRME EĞİTİM VE ÖĞRETİM YÖNETMELİĞİ",
  "maddeler": {
-  "10336_madde_2": {
-   "hash": "c76fac5ba6ac",
-   "etiket": "Madde 2",
+  "10336_madde_1": {
+   "hash": "61e0404fb9b0",
+   "etiket": "Madde 1",
    "baslik": "",
    "kurallar": [
     {
      "kime": "öğrenci",
-     "kosul": "",
-     "sonuc": "kayıtlı olduğu lisans programında İngilizce okuduğunu ve duyduğunu anlayabilme, kavrayabilme, metinleri İngilizce'den Türkçeye ve Türkçe'den İngilizce'ye çevirebilme, lisans programlarındaki İngilizce dersleri takip edebilme, İngilizce yazı ve söz ile kendilerini ifade edebilme yeteneğini kazanmalarını sağlayacak düzeye getirilmesi",
+     "kosul": "İstanbul Teknik Üniversitesi Denizcilik Fakültesi'nde kayıtlı olan lisans öğrencisi",
+     "sonuc": "İngilizce okuduğunu ve duyduğunu anlayabilme, kavrayabilme, metinleri İngilizce'den Türkçeye ve Türkçe'den İngilizce'ye çevirebilme, lisans programlarındaki İngilizce dersleri takip edebilme, İngilizce yazı ve söz ile kendilerini ifade edebilme yeteneğini kazanmalarını sağlayacak düzeye getirilmesi",
      "istisna": "",
      "alinti": "İstanbul Teknik Üniversitesi (İTÜ) Denizcilik Fakültesi'nde Lisans İngilizce Geliştirme Eğitim ve Öğretiminin amacı; öğrencilerin kayıtlı oldukları lisans programında, İngilizce okuduğunu ve duyduğunu anlayabilme, kavrayabilme, metinleri İngilizce'den Türkçeye Türkçe'den İngilizce'ye çevirebilme, lisans programlarındaki İngilizce dersleri takip edebilme, İngilizce yazı ve söz ile kendilerini ifade edebilme yeteneğini kazanmalarını sağlayacak düzeye getirmektir."
     },
@@ -19,35 +19,67 @@
      "sonuc": "Lisans İngilizce Geliştirme Eğitim ve Öğretim programını yürütmek",
      "istisna": "",
      "alinti": "Bu eğitim ve öğretim programı, İTÜ Denizcilik Fa­kültesi Temel Bilimler Bölümü tarafından yürütülür."
-    },
-    {
-     "kime": "İTÜ Denizcilik Fakültesi",
-     "kosul": "lisans İngilizce geliştirme öğretimi",
-     "sonuc": "Bu Yönetmelik kapsamına girmek",
-     "istisna": "",
-     "alinti": "Bu Yönetmelik, \"Yüksek Öğretim Kurumlarında Yabancı Dil Eğitim-Öğretimi ve Yabancı Dille Eğitim-Öğretim Yapılmasında Uygulanacak Esaslara İlişkin Yönetmelik\" ile \"İstanbul Teknik Üniversitesi Denizcilik Fakültesi Lisans Eğitim ve. Öğretim Yönetmeliği\" çerçevesinde, İTÜ Denizcilik Fakültesinde lisans İngilizce geliştirme öğretimini kapsar."
     }
    ],
    "sorular": [
     {
-     "soru": "İngilizce derslerinde ne yapmayı öğreneceğim?",
+     "soru": "İngilizce dersinde ne öğreneceğim?",
      "kural": 1
     },
     {
-     "soru": "İngilizce kitapları nasıl çevireceğimi öğrenebilir miyim?",
+     "soru": "İngilizce'yi nasıl kullanmayı öğreneceğim?",
      "kural": 1
     },
     {
-     "soru": "İngilizce konuştuğumda kendimi ifade edebilir miyim?",
-     "kural": 1
-    },
-    {
-     "soru": "İngilizce eğitimi kim veriyor?",
+     "soru": "İngilizce dersini kim veriyor?",
      "kural": 2
     },
     {
-     "soru": "Bu eğitim hangi fakülte için geçerli?",
-     "kural": 3
+     "soru": "İngilizce eğitimi hangi bölümle ilgili?",
+     "kural": 2
+    }
+   ]
+  },
+  "10336_madde_2": {
+   "hash": "4a8d0e262737",
+   "etiket": "Madde 2",
+   "baslik": "Kapsam",
+   "kurallar": [
+    {
+     "kime": "İTÜ Denizcilik Fakültesi",
+     "kosul": "",
+     "sonuc": "Lisans İngilizce geliştirme öğretimini kapsar",
+     "istisna": "",
+     "alinti": "İTÜ Denizcilik Fakültesinde lisans İngilizce geliştirme öğretimini kapsar."
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "\"Yüksek Öğretim Kurumlarında Yabancı Dil Eğitim-Öğretimi ve Yabancı Dille Eğitim-Öğretim Yapılmasında Uygulanacak Esaslara İlişkin Yönetmelik\" ile \"İstanbul Teknik Üniversitesi Denizcilik Fakültesi Lisans Eğitim ve Öğretim Yönetmeliği\" çerçevesinde uygulanır",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik, \"Yüksek Öğretim Kurumlarında Yabancı Dil Eğitim-Öğretimi ve Yabancı Dille Eğitim-Öğretim Yapılmasında Uygulanacak Esaslara İlişkin Yönetmelik\" ile \"İstanbul Teknik Üniversitesi Denizcilik Fakültesi Lisans Eğitim ve."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönetmelik hangi fakülte için geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "İngilizce dersleri hangi seviyede veriliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu kurallar hangi dili kapsıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Diğer hangi yönetmelikler bu kuralı etkiliyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Bu yönetmelik ne için hazırlanmış?",
+     "kural": 2
     }
    ]
   },

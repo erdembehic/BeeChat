@@ -2495,7 +2495,28 @@
           "fikralar": [
             {
               "no": 1,
-              "metin": "25.8.1971 tarihli ve 1475 sayılı İş Kanununun 14 üncü maddesi hariç diğer maddeleri yürürlükten kaldırılmıştır.\nKorumalı işyerlerinde çalışan engellilerin ücretleri\nEk Madde 1 – (Ek: 6/2/2014-6518/59 md.)\nKorumalı işyerlerinde çalıştırılan ve iş gücü piyasasına kazandırılmaları güç olan zihinsel veya ruhsal engellilere işverenlerince zamanında ödenmiş olan ücretlerinin;",
+              "metin": "25.8.1971 tarihli ve 1475 sayılı İş Kanununun 14 üncü maddesi hariç diğer maddeleri yürürlükten kaldırılmıştır.\nKorumalı işyerlerinde çalışan engellilerin ücretleri",
+              "bentler": []
+            }
+          ],
+          "atiflar": [
+            {
+              "tip": "sayili",
+              "ham": "1475 sayılı İş Kanunu",
+              "no": "1475",
+              "ad": "İş Kanunu",
+              "kaynakMadde": 120
+            }
+          ]
+        },
+        {
+          "no": "ek1",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 6/2/2014-6518/59 md.)\nKorumalı işyerlerinde çalıştırılan ve iş gücü piyasasına kazandırılmaları güç olan zihinsel veya ruhsal engellilere işverenlerince zamanında ödenmiş olan ücretlerinin;",
               "bentler": [
                 {
                   "harf": "a",
@@ -2507,8 +2528,53 @@
                 },
                 {
                   "harf": "c",
-                  "metin": "Korumalı işyeri statüsü almak için ilgili mevzuatla çalıştırılması zorunlu olan sayıdan daha fazla engelli çalıştıran işyerlerinde, zorunlu sayının üstünde çalıştırılan her engelli için ilaveten (a) bendi ile belirlenen tutarın yüzde yirmisi,\nbu ücretlere ilişkin yasal yükümlülüklerin de tam ve zamanında karşılanmış olması kaydıyla, Hazine tarafından işverene ödenir.\nBirinci fıkrada belirlenen ücret kısımlarının ödenmesine ilişkin usul ve esaslar, Maliye Bakanlığı ile Çalışma ve Sosyal Güvenlik Bakanlığı ve Hazine Müsteşarlığının uygun görüşü alınmak suretiyle Aile ve Sosyal Politikalar Bakanlığı tarafından çıkarılan yönetmelikle belirlenir.\nMazeret izni\nEk Madde 2 – (Ek: 4/4/2015-6645/35 md.)\nİşçiye; evlenmesi veya evlat edinmesi ya da ana veya babasının, eşinin, kardeşinin, çocuğunun ölümü hâlinde üç gün, eşinin doğum yapması hâlinde ise on gün ücretli izin verilir.[39]\nİşçilerin en az yüzde yetmiş oranında engelli veya süreğen hastalığı olan çocuğunun tedavisinde, hastalık raporuna dayalı olarak ve çalışan ebeveynden sadece biri tarafından kullanılması kaydıyla, bir yıl içinde toptan veya bölümler hâlinde on güne kadar ücretli izin verilir.\nZamanaşımı süresi\nEk Madde 3- (Ek: 12/10/2017-7036/15 md.)\nİş sözleşmesinden kaynaklanmak kaydıyla hangi kanuna tabi olursa olsun, yıllık izin ücreti ve aşağıda belirtilen tazminatların zamanaşımı süresi beş yıldır."
-                },
+                  "metin": "Korumalı işyeri statüsü almak için ilgili mevzuatla çalıştırılması zorunlu olan sayıdan daha fazla engelli çalıştıran işyerlerinde, zorunlu sayının üstünde çalıştırılan her engelli için ilaveten (a) bendi ile belirlenen tutarın yüzde yirmisi,\nbu ücretlere ilişkin yasal yükümlülüklerin de tam ve zamanında karşılanmış olması kaydıyla, Hazine tarafından işverene ödenir.\nBirinci fıkrada belirlenen ücret kısımlarının ödenmesine ilişkin usul ve esaslar, Maliye Bakanlığı ile Çalışma ve Sosyal Güvenlik Bakanlığı ve Hazine Müsteşarlığının uygun görüşü alınmak suretiyle Aile ve Sosyal Politikalar Bakanlığı tarafından çıkarılan yönetmelikle belirlenir.\nMazeret izni"
+                }
+              ]
+            }
+          ],
+          "atiflar": [
+            {
+              "tip": "tarihli_sayili",
+              "ham": "29/1/2004 tarihli ve 5084 sayılı Yatırımların ve İstihdamın Teşviki ile Bazı Kanunla",
+              "tarih": "29/1/2004",
+              "no": "5084",
+              "ad": "Yatırımların ve İstihdamın Teşviki ile Bazı Kanunla",
+              "kaynakMadde": "ek1"
+            },
+            {
+              "tip": "sayili",
+              "ham": "5084 sayılı Yatırımların ve İstihdamın Teşviki ile Bazı Kanunla",
+              "no": "5084",
+              "ad": "Yatırımların ve İstihdamın Teşviki ile Bazı Kanunla",
+              "kaynakMadde": "ek1"
+            }
+          ],
+          "etiket": "Ek Madde 1"
+        },
+        {
+          "no": "ek2",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 4/4/2015-6645/35 md.)\nİşçiye; evlenmesi veya evlat edinmesi ya da ana veya babasının, eşinin, kardeşinin, çocuğunun ölümü hâlinde üç gün, eşinin doğum yapması hâlinde ise on gün ücretli izin verilir.[39]\nİşçilerin en az yüzde yetmiş oranında engelli veya süreğen hastalığı olan çocuğunun tedavisinde, hastalık raporuna dayalı olarak ve çalışan ebeveynden sadece biri tarafından kullanılması kaydıyla, bir yıl içinde toptan veya bölümler hâlinde on güne kadar ücretli izin verilir.\nZamanaşımı süresi",
+              "bentler": []
+            }
+          ],
+          "atiflar": [],
+          "etiket": "Ek Madde 2"
+        },
+        {
+          "no": "ek3",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 12/10/2017-7036/15 md.)\nİş sözleşmesinden kaynaklanmak kaydıyla hangi kanuna tabi olursa olsun, yıllık izin ücreti ve aşağıda belirtilen tazminatların zamanaşımı süresi beş yıldır.",
+              "bentler": [
                 {
                   "harf": "a",
                   "metin": "Kıdem tazminatı."
@@ -2528,30 +2594,8 @@
               ]
             }
           ],
-          "atiflar": [
-            {
-              "tip": "tarihli_sayili",
-              "ham": "29/1/2004 tarihli ve 5084 sayılı Yatırımların ve İstihdamın Teşviki ile Bazı Kanunla",
-              "tarih": "29/1/2004",
-              "no": "5084",
-              "ad": "Yatırımların ve İstihdamın Teşviki ile Bazı Kanunla",
-              "kaynakMadde": 120
-            },
-            {
-              "tip": "sayili",
-              "ham": "1475 sayılı İş Kanunu",
-              "no": "1475",
-              "ad": "İş Kanunu",
-              "kaynakMadde": 120
-            },
-            {
-              "tip": "sayili",
-              "ham": "5084 sayılı Yatırımların ve İstihdamın Teşviki ile Bazı Kanunla",
-              "no": "5084",
-              "ad": "Yatırımların ve İstihdamın Teşviki ile Bazı Kanunla",
-              "kaynakMadde": 120
-            }
-          ]
+          "atiflar": [],
+          "etiket": "Ek Madde 3"
         },
         {
           "no": 1,
@@ -3240,14 +3284,6 @@
       "kaynakMadde": 118
     },
     {
-      "tip": "tarihli_sayili",
-      "ham": "29/1/2004 tarihli ve 5084 sayılı Yatırımların ve İstihdamın Teşviki ile Bazı Kanunla",
-      "tarih": "29/1/2004",
-      "no": "5084",
-      "ad": "Yatırımların ve İstihdamın Teşviki ile Bazı Kanunla",
-      "kaynakMadde": 120
-    },
-    {
       "tip": "sayili",
       "ham": "1475 sayılı İş Kanunu",
       "no": "1475",
@@ -3255,11 +3291,19 @@
       "kaynakMadde": 120
     },
     {
+      "tip": "tarihli_sayili",
+      "ham": "29/1/2004 tarihli ve 5084 sayılı Yatırımların ve İstihdamın Teşviki ile Bazı Kanunla",
+      "tarih": "29/1/2004",
+      "no": "5084",
+      "ad": "Yatırımların ve İstihdamın Teşviki ile Bazı Kanunla",
+      "kaynakMadde": "ek1"
+    },
+    {
       "tip": "sayili",
       "ham": "5084 sayılı Yatırımların ve İstihdamın Teşviki ile Bazı Kanunla",
       "no": "5084",
       "ad": "Yatırımların ve İstihdamın Teşviki ile Bazı Kanunla",
-      "kaynakMadde": 120
+      "kaynakMadde": "ek1"
     },
     {
       "tip": "sayili",

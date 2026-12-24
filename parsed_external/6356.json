@@ -2804,7 +2804,72 @@
             },
             {
               "no": 2,
-              "metin": "Diğer mevzuatta 2821 ve 2822 sayılı kanunlara yapılan atıflar bu Kanuna yapılmış sayılır.\nEK MADDE 1 – (Ek: 10/9/2014-6552/21 md.; İptal: Anayasa Mahkemesi’nin 14/5/2015 tarihli ve E.: 2014/177, K.: 2015/49 sayılı Kararı ile.)\nEK MADDE 2- (Ek: 20/11/2017-KHK-696/112 md.; Aynen kabul: 1/2/2018-7079/105 md.)[15]",
+              "metin": "Diğer mevzuatta 2821 ve 2822 sayılı kanunlara yapılan atıflar bu Kanuna yapılmış sayılır.",
+              "bentler": []
+            }
+          ],
+          "atiflar": [
+            {
+              "tip": "tarihli_sayili",
+              "ham": "5/5/1983 tarihli ve 2821 sayılı Sendikalar Kanunu",
+              "tarih": "5/5/1983",
+              "no": "2821",
+              "ad": "Sendikalar Kanunu",
+              "kaynakMadde": 81
+            },
+            {
+              "tip": "tarihli_sayili",
+              "ham": "30/1/1950 tarihli ve 5521 sayılı İş Mahkemeleri Kanunu",
+              "tarih": "30/1/1950",
+              "no": "5521",
+              "ad": "İş Mahkemeleri Kanunu",
+              "kaynakMadde": 81
+            },
+            {
+              "tip": "sayili",
+              "ham": "2821 sayılı Sendikalar Kanunu",
+              "no": "2821",
+              "ad": "Sendikalar Kanunu",
+              "kaynakMadde": 81
+            },
+            {
+              "tip": "sayili",
+              "ham": "5521 sayılı İş Mahkemeleri Kanunu",
+              "no": "5521",
+              "ad": "İş Mahkemeleri Kanunu",
+              "kaynakMadde": 81
+            },
+            {
+              "tip": "sayili",
+              "ham": "2822 sayılı kanunlara yapılan atıflar bu Kanuna",
+              "no": "2822",
+              "ad": "kanunlara yapılan atıflar bu Kanuna",
+              "kaynakMadde": 81
+            }
+          ]
+        },
+        {
+          "no": "ek1",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 10/9/2014-6552/21 md.; İptal: Anayasa Mahkemesi’nin 14/5/2015 tarihli ve E.: 2014/177, K.: 2015/49 sayılı Kararı ile.)",
+              "bentler": []
+            }
+          ],
+          "atiflar": [],
+          "etiket": "Ek Madde 1"
+        },
+        {
+          "no": "ek2",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 20/11/2017-KHK-696/112 md.; Aynen kabul: 1/2/2018-7079/105 md.)[15]",
               "bentler": []
             },
             {
@@ -2829,27 +2894,11 @@
           "atiflar": [
             {
               "tip": "tarihli_sayili",
-              "ham": "5/5/1983 tarihli ve 2821 sayılı Sendikalar Kanunu",
-              "tarih": "5/5/1983",
-              "no": "2821",
-              "ad": "Sendikalar Kanunu",
-              "kaynakMadde": 81
-            },
-            {
-              "tip": "tarihli_sayili",
-              "ham": "30/1/1950 tarihli ve 5521 sayılı İş Mahkemeleri Kanunu",
-              "tarih": "30/1/1950",
-              "no": "5521",
-              "ad": "İş Mahkemeleri Kanunu",
-              "kaynakMadde": 81
-            },
-            {
-              "tip": "tarihli_sayili",
               "ham": "10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
               "tarih": "10/12/2003",
               "no": "5018",
               "ad": "Kamu Malî Yönetimi ve Kontrol Kanunu",
-              "kaynakMadde": 81
+              "kaynakMadde": "ek2"
             },
             {
               "tip": "tarihli_sayili",
@@ -2857,44 +2906,24 @@
               "tarih": "24/11/1994",
               "no": "4046",
               "ad": "Özelleştirme Uygulamaları Hakkında Kanun",
-              "kaynakMadde": 81
-            },
-            {
-              "tip": "sayili",
-              "ham": "2821 sayılı Sendikalar Kanunu",
-              "no": "2821",
-              "ad": "Sendikalar Kanunu",
-              "kaynakMadde": 81
-            },
-            {
-              "tip": "sayili",
-              "ham": "5521 sayılı İş Mahkemeleri Kanunu",
-              "no": "5521",
-              "ad": "İş Mahkemeleri Kanunu",
-              "kaynakMadde": 81
-            },
-            {
-              "tip": "sayili",
-              "ham": "2822 sayılı kanunlara yapılan atıflar bu Kanuna",
-              "no": "2822",
-              "ad": "kanunlara yapılan atıflar bu Kanuna",
-              "kaynakMadde": 81
+              "kaynakMadde": "ek2"
             },
             {
               "tip": "sayili",
               "ham": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
               "no": "5018",
               "ad": "Kamu Malî Yönetimi ve Kontrol Kanunu",
-              "kaynakMadde": 81
+              "kaynakMadde": "ek2"
             },
             {
               "tip": "sayili",
               "ham": "4046 sayılı Özelleştirme Uygulamaları Hakkında Kanun",
               "no": "4046",
               "ad": "Özelleştirme Uygulamaları Hakkında Kanun",
-              "kaynakMadde": 81
+              "kaynakMadde": "ek2"
             }
-          ]
+          ],
+          "etiket": "Ek Madde 2"
         },
         {
           "no": 1,
@@ -3393,22 +3422,6 @@
       "kaynakMadde": 81
     },
     {
-      "tip": "tarihli_sayili",
-      "ham": "10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
-      "tarih": "10/12/2003",
-      "no": "5018",
-      "ad": "Kamu Malî Yönetimi ve Kontrol Kanunu",
-      "kaynakMadde": 81
-    },
-    {
-      "tip": "tarihli_sayili",
-      "ham": "24/11/1994 tarihli ve 4046 sayılı Özelleştirme Uygulamaları Hakkında Kanun",
-      "tarih": "24/11/1994",
-      "no": "4046",
-      "ad": "Özelleştirme Uygulamaları Hakkında Kanun",
-      "kaynakMadde": 81
-    },
-    {
       "tip": "sayili",
       "ham": "2821 sayılı Sendikalar Kanunu",
       "no": "2821",
@@ -3430,18 +3443,34 @@
       "kaynakMadde": 81
     },
     {
+      "tip": "tarihli_sayili",
+      "ham": "10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+      "tarih": "10/12/2003",
+      "no": "5018",
+      "ad": "Kamu Malî Yönetimi ve Kontrol Kanunu",
+      "kaynakMadde": "ek2"
+    },
+    {
+      "tip": "tarihli_sayili",
+      "ham": "24/11/1994 tarihli ve 4046 sayılı Özelleştirme Uygulamaları Hakkında Kanun",
+      "tarih": "24/11/1994",
+      "no": "4046",
+      "ad": "Özelleştirme Uygulamaları Hakkında Kanun",
+      "kaynakMadde": "ek2"
+    },
+    {
       "tip": "sayili",
       "ham": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
       "no": "5018",
       "ad": "Kamu Malî Yönetimi ve Kontrol Kanunu",
-      "kaynakMadde": 81
+      "kaynakMadde": "ek2"
     },
     {
       "tip": "sayili",
       "ham": "4046 sayılı Özelleştirme Uygulamaları Hakkında Kanun",
       "no": "4046",
       "ad": "Özelleştirme Uygulamaları Hakkında Kanun",
-      "kaynakMadde": 81
+      "kaynakMadde": "ek2"
     },
     {
       "tip": "ic_atif",

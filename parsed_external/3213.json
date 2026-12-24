@@ -32,41 +32,69 @@
           "fikralar": [
             {
               "no": 1,
-              "metin": "(Değişik: 26/5/2004 – 5177/1 md.)\nYer kabuğunda ve su kaynaklarında tabii olarak bulunan, ekonomik ve ticarî değeri olan petrol, doğal gaz, jeotermal ve su kaynakları dışında kalan her türlü madde bu Kanuna göre madendir.\nMadenler aşağıda sıralanan gruplara göre ruhsatlandırılır:",
-              "bentler": []
+              "metin": "(Değişik: 26/5/2004 – 5177/1 md.)\nYer kabuğunda ve su kaynaklarında tabii olarak bulunan, ekonomik ve ticarî değeri olan petrol, doğal gaz, jeotermal ve su kaynakları dışında kalan her türlü madde bu Kanuna göre madendir.\nMadenler aşağıda sıralanan gruplara göre ruhsatlandırılır:\nI. Grup madenler",
+              "bentler": [
+                {
+                  "harf": "a",
+                  "metin": "İnşaat ile yol yapımında kullanılan ve tabiatta doğal olarak bulunan kum ve çakıl."
+                },
+                {
+                  "harf": "b",
+                  "metin": "Tuğla-kiremit kili, Çimento kili, Marn, Puzolanik kayaç (Tras) ile çimento ve seramik sanayilerinde kullanılan ve diğer gruplarda yer almayan kayaçlar.\nII. (Değişik: 10/6/2010-5995/1 md.) Grup madenler"
+                },
+                {
+                  "harf": "a",
+                  "metin": "(Değişik: 4/2/2015-6592/1 md.) Kalsit, Dolomit, Kalker, Granit, Andezit, Bazalt gibi kayaçlardan agrega, hazır beton ve asfalt yapılarak kullanılan kayaçlar."
+                },
+                {
+                  "harf": "b",
+                  "metin": "Mermer, Traverten, Granit, Andezit, Bazalt gibi blok olarak üretilen taşlar ile dekoratif amaçla kullanılan doğal taşlar."
+                },
+                {
+                  "harf": "c",
+                  "metin": "(Ek: 4/2/2015-6592/1 md.) Kalsit, Dolomit, Kalker, Granit, Andezit, Bazalt gibi kayaçlardan entegre çimento, kireç ve kalsit öğütme tesisinde kullanılan kayaçlar.\nIII. Grup madenler\nDeniz, göl, kaynak suyundan elde edilecek eriyik halde bulunan tuzlar, karbondioksit (CO2) gazı (jeotermal, doğal gaz ve petrollü alanlar hariç) Hidrojen Sülfür (7/3/1954 tarihli ve 6326 sayılı Petrol Kanunu hükümleri mahfuz kalmak kaydıyla).\nIV. Grup madenler"
+                },
+                {
+                  "harf": "a",
+                  "metin": "Kaolen, Dikit, Nakrit, Halloysit, Endellit, Anaksit, Bentonit, Montmorillonit, Baydilit, Nontronit, Saponit, Hektorit, İllit, Vermikülit, Allofan, İmalogit, Klorit, Sepiyolit, Paligorskit (Atapuljit), Loglinit ve bunların karışımı killer, Refrakter killer, Jips, Anhidrit, Alünit (Şap), Halit, Sodyum, Potasyum, Lityum, Kalsiyum, Magnezyum, Klor, Nitrat, İyot, Flor, Brom ve diğer tuzlar, Bor tuzları (Kolemanit, Uleksit, Borasit, Tinkal, Pandermit veya bünyesinde en az %10 B2O3 içeren diğer Bor mineralleri), Stronsiyum tuzları (Selestin, Stronsiyanit), Barit, Vollastonit,\nTalk, Steattit, Pirofillit, Diatomit, Olivin, Dunit, Sillimanit, Andaluzit, Dumortiorit, Disten (Kyanit), Fosfat, Apatit, Asbest (Amyant), Manyezit, Huntit, Tabiî Soda mineralleri (Trona, Nakolit, Davsonit), Zeolit, Pomza, Pekştayn, Perlit, Obsidyen, Grafit, Kükürt, Flüorit, Kriyolit, Zımpara Taşı, Korundum, Diyasporit, Kuvars, Kuvarsit ve bileşiminde en az %80 SiO2 ihtiva eden Kuvars kumu, Feldispat (Feldispat ve Feldispatoid grubu mineraller), Mika (Biyotit, Muskovit, Serisit, Lepidolit, Flogopit), Nefelinli Siyenit, Kalsedon (Sileks, Çört)."
+                },
+                {
+                  "harf": "b",
+                  "metin": "Turba, Linyit, Taşkömürü, (…)[3] Antrasit, Asfaltit, Bitümlü Şist, Bitümlü Şeyl, (…)2 Kokolit ve Sapropel (Petrol Kanunu hükümleri mahfuz kalmak kaydıyla)."
+                },
+                {
+                  "harf": "c",
+                  "metin": "Altın, Gümüş, Platin, Bakır, Kurşun, Çinko, Demir, Pirit, Manganez, Krom, Civa, Antimuan, Kalay, Vanadyum, Arsenik, Molibden, Tungsten (Volframit, Şelit), Kobalt, Nikel, Kadmiyum, Bizmut, Titan (İlmenit, Rutil), Alüminyum (Boksit, Gipsit, Böhmit), Nadir toprak elementleri (Seryum Grubu, Yitriyum Grubu) ve Nadir toprak mineralleri (Bastnazit, Monazit, Ksenotim, Serit, Oyksenit, Samarskit, Fergusonit), Sezyum, Rubidyum, Berilyum, İndiyum, Galyum, Talyum, Zirkonyum, Hafniyum, Germanyum, Niobyum, Tantalyum, Selenyum, Telluryum, Renyum.[4]"
+                },
+                {
+                  "harf": "ç",
+                  "metin": "(Ek: 4/2/2015-6592/1 md.) Uranyum, Toryum, Radyum gibi elementleri içeren radyoaktif mineraller ve diğer radyoaktif maddeler.\nV. Grup madenler\nElmas, Safir, Yakut, Beril, Zümrüt, Morganit, Akuvamarin, Heliodor, Aleksandirit, Agat, Oniks, Sardoniks, Jasp, Karnolin, Heliotrop, Kantaşı, Krizopras, Opal (İrize Opal, Kırmızı Opal, Siyah Opal, Ağaç Opal), Kuvars kristalleri (Ametist, Sitrin, Neceftaşı (Dağ kristali), Dumanlı Kuvars, Kedigözü, Avanturin, Venüstaşı, Gül Kuvars), Turmalin (Rubellit, Vardelit, İndigolit), Topaz, Aytaşı, Turkuaz (Firuze), Spodümen, Kehribar, Lazurit (Lapislazuli), Oltutaşı, Diopsit, Amozonit, Lületaşı, Labrodorit, Epidot (Zeosit, Tanzonit), Spinel, Jadeit, Yeşim veya Jad, Rodonit, Rodokrozit, Granat Minarelleri (Spesartin, Grosüllar Hessanit, Dermontoit, Uvarovit, Pirop, Almandin), Diaspor Kristalleri, Kemererit.\nVI. (Ek: 10/6/2010-5995/1 md.; Mülga: 4/2/2015-6592/1 md. )\nBu gruplarda yer alan madenlerin özellikleri ile bu maddede yer almayan bir madenin grubunun tespitine ait esas ve usuller Bakanlıkça çıkarılacak yönetmelikle düzenlenir.\nBu Kanuna göre verilen ruhsatlar başka amaçla kullanılmaz.\nTanımlar :"
+                }
+              ]
             }
           ],
-          "atiflar": []
-        }
-      ]
-    },
-    {
-      "sira": 99,
-      "baslik": "I. Grup madenler",
-      "altBaslik": "a) İnşaat ile yol yapımında kullanılan ve tabiatta doğal olarak bulunan kum ve çakıl.",
-      "maddeler": []
-    },
-    {
-      "sira": 99,
-      "baslik": "III. Grup madenler",
-      "altBaslik": "Deniz, göl, kaynak suyundan elde edilecek eriyik halde bulunan tuzlar, karbondioksit (CO2) gazı (jeotermal, doğal gaz ve petrollü alanlar hariç) Hidrojen Sülfür (7/3/1954 tarihli ve 6326 sayılı Petrol Kanunu hükümleri mahfuz kalmak kaydıyla).",
-      "maddeler": []
-    },
-    {
-      "sira": 99,
-      "baslik": "IV. Grup madenler",
-      "altBaslik": "a) Kaolen, Dikit, Nakrit, Halloysit, Endellit, Anaksit, Bentonit, Montmorillonit, Baydilit, Nontronit, Saponit, Hektorit, İllit, Vermikülit, Allofan, İmalogit, Klorit, Sepiyolit, Paligorskit (Atapuljit), Loglinit ve bunların karışımı killer, Refrakter killer, Jips, Anhidrit, Alünit (Şap), Halit, Sodyum, Potasyum, Lityum, Kalsiyum, Magnezyum, Klor, Nitrat, İyot, Flor, Brom ve diğer tuzlar, Bor tuzları (Kolemanit, Uleksit, Borasit, Tinkal, Pandermit veya bünyesinde en az %10 B2O3 içeren diğer Bor mineralleri), Stronsiyum tuzları (Selestin, Stronsiyanit), Barit, Vollastonit,",
-      "maddeler": []
-    },
-    {
-      "sira": 99,
-      "baslik": "V. Grup madenler",
-      "altBaslik": "Elmas, Safir, Yakut, Beril, Zümrüt, Morganit, Akuvamarin, Heliodor, Aleksandirit, Agat, Oniks, Sardoniks, Jasp, Karnolin, Heliotrop, Kantaşı, Krizopras, Opal (İrize Opal, Kırmızı Opal, Siyah Opal, Ağaç Opal), Kuvars kristalleri (Ametist, Sitrin, Neceftaşı (Dağ kristali), Dumanlı Kuvars, Kedigözü, Avanturin, Venüstaşı, Gül Kuvars), Turmalin (Rubellit, Vardelit, İndigolit), Topaz, Aytaşı, Turkuaz (Firuze), Spodümen, Kehribar, Lazurit (Lapislazuli), Oltutaşı, Diopsit, Amozonit, Lületaşı, Labrodorit, Epidot (Zeosit, Tanzonit), Spinel, Jadeit, Yeşim veya Jad, Rodonit, Rodokrozit, Granat Minarelleri (Spesartin, Grosüllar Hessanit, Dermontoit, Uvarovit, Pirop, Almandin), Diaspor Kristalleri, Kemererit.",
-      "maddeler": [
+          "atiflar": [
+            {
+              "tip": "tarihli_sayili",
+              "ham": "7/3/1954 tarihli ve 6326 sayılı Petrol Kanunu",
+              "tarih": "7/3/1954",
+              "no": "6326",
+              "ad": "Petrol Kanunu",
+              "kaynakMadde": 2
+            },
+            {
+              "tip": "sayili",
+              "ham": "6326 sayılı Petrol Kanunu",
+              "no": "6326",
+              "ad": "Petrol Kanunu",
+              "kaynakMadde": 2
+            }
+          ]
+        },
         {
           "no": 3,
           "gecici": false,
-          "baslik": "VI. (Ek: 10/6/2010-5995/1 md.; Mülga: 4/2/2015-6592/1 md. ) Bu gruplarda yer alan madenlerin özellikleri ile bu maddede yer almayan bir madenin grubunun tespitine ait esas ve usuller Bakanlıkça çıkarılacak yönetmelikle düzenlenir. Bu Kanuna göre verilen ruhsatlar başka amaçla kullanılmaz. Tanımlar :",
+          "baslik": "",
           "fikralar": [
             {
               "no": 1,
@@ -1024,7 +1052,272 @@
           "fikralar": [
             {
               "no": 1,
-              "metin": "Bu Kanunun yürürlüğe girmesini müteakip 6 ay zarfında Maden Dairesi, Enerji ve Tabii Kaynaklar Bakanlığınca, teknik ve idari bakımdan ihtiyacı kafi kadro ile teçhiz edilir.\nEk Madde 1 – (Ek : 30/7/1999 - 4424/1 md.;Değişik: 26/5/2004 – 5177/23 md.)\n3867 sayılı Ereğli Kömür Havzasındaki Ocakların Devletçe İşlettirilmesi Hakkında Kanun ile Devletçe işlettirilmesi kararlaştırılan Ereğli Kömür Havzasındaki madencilik faaliyetleri bu Kanun hükümlerine tâbidir.\nRuhsat süresi bu Kanunla getirilen süre sınırlamasına tâbi değildir.\n(Değişik üçüncü fıkra:14/2/2019-7164/20 md.) Türkiye Taşkömürü Kurumu ile Türkiye Kömür İşletmeleri, uhdelerinde bulunan maden ruhsatlarını işletmeye, işlettirmeye, bunları bölerek yeni ruhsat talep etmeye ve bu ruhsatları ihale etmeye yetkilidir. Bu fıkra kapsamında yapılacak ihale sonucunda Türkiye Taşkömürü Kurumu ile Türkiye Kömür İşletmeleri, ihaleyi kazananla yapacağı sözleşme hükümleri saklı kalmak kaydıyla ihale edilen sahayı devredebilir ve ihaleyi kazanan adına ruhsat düzenlenebilir. Ruhsat devrine esas olan sözleşme ilgili ruhsatın siciline şerh edilir. Genel Müdürlük bu sözleşmenin tarafı değildir. Ancak, Türkiye Taşkömürü Kurumunun halen kendisi tarafından doğrudan işletilen işletme izin alanlarında oluşturulacak ruhsatlar bu madde kapsamında ihale edilemez. Kamu kurum ve kuruluşları ruhsat sahalarındaki rödövansçılarının rödövansa konu olan kısmını ruhsat sahalarından bölerek rödövans sözleşmesinin hükümleri saklı kalmak kaydıyla rödövans sözleşmesi sona erene kadar rödövans sözleşmesini yaptığı kişiye devredebilir ve rödövansçı adına ruhsat düzenlenebilir. Ruhsat devrine esas olan rödövans sözleşmesi ilgili ruhsatın siciline şerh edilir. Genel Müdürlük bu sözleşmenin tarafı değildir. (Ek cümle:25/11/2020-7257/4 md.) Bu ruhsat sahalarında, devralanın kurulu işletme kapasitesi veya şerh edilen sözleşmedeki kapasiteyi aşmayacağı yönünde vereceği taahhüde istinaden, ilgili alan için tanınan tüm muafiyetler ve bu Kanunun 7 nci maddesine istinaden alınmış bütün izinler devredilen ruhsatlarda da aynen korunur. Bu fıkra kapsamında devredilmiş olan ruhsat sahalarında yapılacak madencilik faaliyetlerinden doğacak Maden Kanunu, İş Kanunu, iş sağlığı ve güvenliği ile ilgili idari, mali ve hukuki sorumluluklar ruhsatı devralana aittir.\n(Değişik fıkra: 4/2/2015 – 6592/21 md.) Ereğli Kömür Havzasındaki taşkömürü için kamu tarafından yürütülecek faaliyetler, bu Kanunun hak düşürücü ve mali hükümlerine tabi değildir, ruhsat bedeli ve Devlet hakkından muaftır. Ancak taşkömüründen özel idare payı ve köylere hizmet götürme birliği payı alınır. Diğer madenler için yürütülen faaliyetlerden de Devlet hakkı, özel idare payı ve köylere hizmet götürme birliği payı alınır.\n3303 sayılı Taşkömürü Havzasındaki Taşınmaz Malların İktisabına Dair Kanun ile maden işletmeciliğine tanınan haklar, Ereğli Kömür Havzası içerisindeki taşkömürü madenciliği için geçerlidir.\nEreğli Kömür Havzasının imtiyaz alanının Cumhurbaşkanı kararıyla küçültülmesi sonucu serbest kalan alanlar, koordinatları Genel Müdürlükçe belirlenerek bu Kanunun 30 uncu maddesine göre ihale edilir.[87]\nEk Madde 2 – (Ek :26/5/2004 – 5177/24 md.)\nBakanlık, Genel Müdürlüğün bu Kanunda belirtilen yetkilerinden uygun gördüklerini valiliklere verebilir.\nEk Madde 3 – (Ek :26/5/2004 – 5177/24 md.)[88]\nKömür ve petrokok ithalatı ile ilgili usul ve esaslar Çevre ve Orman Bakanlığı, Dış Ticaret Müsteşarlığı ile Bakanlıkça müştereken düzenlenir. Cumhurbaşkanı kararı ile maden ve petrokok ithalatından, gümrük resmine esas bedelin % 2'sine kadar ek ödeme alınabilir.\nEk Madde 4 – (Ek :26/5/2004 – 5177/24 md.)\nMaden Kanununun uygulanması ile ilgili eylem ve işlemler nedeni ile İdareye karşı açılan davaları, İdare ruhsat sahiplerine bildirir. Ruhsat sahipleri İdarenin yanında davaya katılabilir.\nEk Madde 5 – (Ek :26/5/2004 – 5177/24 md.)\nBu Kanuna ekli (1) sayılı listede yer alan kadrolar iptal edilerek, 190 sayılı Kanun Hükmünde Kararnamenin eki (III) sayılı cetvelin \"Maden Tetkik ve Arama Genel Müdürlüğü\" ile ilgili bölümünden çıkarılmış ve Maden İşleri Genel Müdürlüğünde kullanılmak üzere bu Kanuna ekli (2) sayılı listede yer alan kadrolar ihdas edilerek 190 sayılı Kanun Hükmünde Kararnamenin eki (I) sayılı cetvelin \"Enerji ve Tabiî Kaynaklar Bakanlığı\" ile ilgili bölümüne eklenmiştir.\nEk Madde 6 – (Mülga: 4/2/2015-6592/25 md.)\nEk Madde 7 – (Ek: 10/6/2010-5995/17 md.)\n(Ek fıkra: 4/2/2015 – 6592/22 md.) Ruhsat sahipleri ile üçüncü kişiler arasında rödövans sözleşmeleri Genel Müdürlüğün iznine tabidir. İzin alınmaksızın yapılan rödövans sözleşmesi ile yürütülen madencilik faaliyetleri durdurulur. (Ek cümle:14/2/2019-7164/21 md.) Genel Müdürlük rödövans sözleşmelerinin tarafı değildir.[89]\n(Ek fıkra: 4/2/2015 – 6592/22 md.) Kamu kurum ve kuruluşları ile iştirakleri hariç olmak üzere yer altı kömür işletmelerinde maden ruhsat sahipleri, ruhsat sahalarının bir kısmında veya tamamında üçüncü kişiler ile üretim faaliyetlerine yönelik rödövans sözleşmeleri yapamaz. Aksi takdirde rödövans sözleşmesi ile yapılan madencilik faaliyetleri durdurulur.\nMaden ruhsat sahiplerinin, ruhsat sahalarının bir kısmında veya tamamında üçüncü kişilerle yapmış oldukları rödövans sözleşmelerinde, bu alanlarda yapılacak madencilik faaliyetlerinden doğacak İş Kanunu, iş sağlığı ve güvenliği ile ilgili idari, mali ve hukuki sorumluluklar rödövansçıya aittir. Ancak bu durum ruhsat sahibinin Maden Kanunundan doğan sorumluluklarını ortadan kaldırmaz.\nEk Madde 8 – (Ek: 10/6/2010-5995/17 md.)\nRuhsat sahası ile ilgili bir önceki yıla ait teknik nezaretçilik ücretinin ödendiğine dair belgelerin her yıl Nisan ayı sonuna kadar Genel Müdürlüğe verilmesi zorunludur. Aksi taktirde Kanunun 10 uncu maddesinde yer alan hata ve noksanlık kapsamında değerlendirilir.\nEk Madde 9 – (Ek: 10/9/2014-6552/9 md.)\nBu Kanunun 2 nci maddesinde sayılan 4. Grup madenlerden “Linyit” ve “Taşkömürü” çıkarılan işyerlerinde, yer altında çalışan işçilere ödenecek ücret miktarı 4857 sayılı Kanunun 39 uncu maddesi uyarınca belirlenen asgari ücretin iki katından az olamaz.\nYönetmelik:\nEk Madde 10 –(Ek: 4/2/2015 – 6592/23 md.)\nBu Kanunun uygulanmasına ilişkin yönetmelikler Bakanlık tarafından yürürlüğe konulur.\nİş sağlığı ve güvenliğini ilgilendiren ve işletme projesinde yer alması zorunlu olan yapısal ve teknik hususlarla ilgili yönetmeliklerde Çalışma ve Sosyal Güvenlik Bakanlığının uygun görüşü alınır.\nEk Madde 11 – (Ek: 4/2/2015 – 6592/23 md.)\nII. Grup (a) bendi maden ruhsat sahiplerinin proje ile başvurması ve talep ettiği bendin alanına taksir edilmesi hâlinde, II. Grup (b) ve (c) bendi maden ruhsatlarından birine geçilebilir. Ancak, bu Kanuna göre hak sağlayan II. Grup (b) bendi maden ruhsatlarından II. Grup (a) ve (c) bendi maden ruhsatlarına geçiş yapılamaz.\nEk Madde 12 – (Ek: 4/6/2016-6719/6 md.)\nBu Kanun uyarınca kamu kurum ve kuruluşlarına ait IV. Grup (b) bendi madenlere ilişkin ruhsatlar, rezerv kaybına sebep olmayacak şekilde, elektrik üretimine yönelik olmak üzere Bakanlık onayı ile ayrı ruhsatlara bağlanabilir.\nEk Madde 13 – (Ek: 20/8/2016-6745/37 md.)\nMaden arama, araştırma ve üretimi sırasında kamu ve özel sektör tarafından üretilen yerbilimleri verileri, sondajlara ait karot, kırıntı, el örneği ve benzeri numuneler ile harita, kesit, stratigrafi ve benzeri dokümanları arşivlemek, yayımlamak, kullanıcıların hizmetine sunmak ve numunelerin yurt dışına çıkarılması ile ilgili işlemleri yapmak amacıyla Maden İşleri Genel Müdürlüğünün koordinasyonunda ve Maden Tetkik ve Arama Genel Müdürlüğü bünyesinde Türkiye Yerbilimleri Veri ve Karot Bilgi Bankası kurulmuştur. Türkiye Yerbilimleri Veri ve Karot Bilgi Bankasına veri, numune ve doküman kabulü, arşiv sisteminin oluşturulması, bu sistemden yararlanılması, numunelerin yurt dışına çıkarılması ve diğer uygulamalar ile ilgili usul ve esaslar Bakanlık tarafından çıkarılan yönetmelikle düzenlenir. Kamu ve özel sektöre ait veri, numune ve dokümanlar bu usul ve esaslara göre Türkiye Yerbilimleri Veri ve Karot Bilgi Bankasına gönderilir.\nEk Madde 14 – (Ek: 20/8/2016-6745/38 md.)\nUluslararası standartlar ile bilimsel ve teknik esaslara göre yetkin kişi ve/veya yetkilendirilmiş tüzel kişiler tarafından, madenlerin aranması, araştırılması ve üretilmesi ile ilgili açık, güvenilir, uygulanabilir kaynak ve rezerv bilgilerini oluşturmak, bunlarla ilgili raporlama standartları ve kriterler belirlemek, sistem kurmak, uygulamak, geliştirmek ve yayımlamak, bu faaliyetler ile ilgili strateji ve hedefler oluşturmak, yetkin kişi ve/veya yetkilendirilmiş tüzel kişilerde aranan nitelikleri belirlemek, bunlara eğitim vermek, sertifikalandırmak, sicil ve sicil kayıtlarını tutmak, denetlemek, ihtar vermek, belgeleri askıya almak veya iptal etmek, uluslararası benzeri kuruluşlara üye olmak veya bunlarla işbirliği yapmak, görev alanına giren konularda eğitim, araştırma ve yayın faaliyetlerinde bulunmak ve bu faaliyetler ile ilgili düzenlemeleri yapmak ve yayımlamak amacıyla, kısa adı UMREK olan Ulusal Maden Kaynak ve Rezerv Raporlama Komisyonu kurulmuştur. UMREK’in mali işleri dâhil her türlü sekretarya hizmetleri Maden İşleri Genel Müdürlüğü tarafından yürütülür. UMREK eğitim, sertifika, aidat, yayın ve diğer faaliyetlerinden gelir elde edebilir.\nUMREK, görevini yerine getirirken bağımsızdır. UMREK, görevlerini yerine getirirken resmî ve özel kurum, kuruluş ve kişilerden belge, bilgi ve görüş isteyebilir.\nUMREK üyelerine verilecek huzur hakkı Cumhurbaşkanınca tespit edilir.[90]\nUMREK’in teşkili, yönetimi ve çalışması ile üyelerin atanmasında aranacak nitelikler, görev süresi ve üyeliğin sona ermesi ile ilgili usul ve esaslar Bakanlık tarafından çıkarılan yönetmelikle düzenlenir.\nEk Madde 15- (Ek: 21/3/2018-7103/33 md.)\nBu Kanun kapsamında işletme izni veya Genel Müdürlükçe izin verilmiş rödovans sözleşmesi olmaksızın işletme izni alanı dışındaki mücavir sahalara yirmi metreye kadar taşmalar hariç olmak üzere, maden ocağı açılması, maden üretilmesi veya faaliyetleri durdurulmuş maden sahalarında üretim faaliyetlerinin durdurulmasına sebep olan durumların düzeltilmesi ve/veya işletme güvenliğine yönelik faaliyetlerin dışında üretim faaliyetinde bulunulması fiillerini işleyenlere üç yıldan beş yıla kadar hapis ve yirmi bin güne kadar adli para cezası verilir. Bu suçlardan hüküm giyenler, infazın tamamlanmasından itibaren on yıl boyunca madencilik faaliyeti yapamazlar.[91][92]\nEk Madde 16- (Ek: 2/7/2018 - KHK/703/118 md.) (Değişik: 29/5/2025-7549/19 md.)\nMaden ve Petrol İşleri Genel Müdürlüğünün (MAPEG) bütün mal ve varlıkları Devlet malı hükmünde olup haczedilemez. Bunlar aleyhine işlenen suçlar Devlet malları aleyhine işlenmiş sayılır.\nMAPEG; ilgili mevzuat kapsamındaki görevleri dolayısıyla yapacağı işlemler yönünden, katma değer vergisi ve özel tüketim vergisi hariç, her türlü vergi, resim, harç ve paydan, tapu ve kadastro işlemlerinden kaynaklanan her türlü döner sermaye ücretinden muaftır. Ancak, yargı harçlarının MAPEG’in haklılığı nispetinde karşı taraftan tahsiline ilgili merci tarafından karar verilir.\nMAPEG’e, ilgili mevzuat ile verilen görevlerin ifası için gerekli olup MAPEG tarafından satın alınan veya ithal edilen binek araçları hariç, motorlu vasıtalarla, motorlu, motorsuz makine, cihaz, araç-gereç ile bunların yedek parçaları ve lastikleri, katma değer vergisi ve özel tüketim vergisi hariç her türlü vergi, resim ve harçtan müstesnadır.\nMAPEG’in gelirleri, vergiden müstesnadır. Bu istisna, 31/12/1960 tarihli ve 193 sayılı Gelir Vergisi Kanunu ile 13/6/2006 tarihli ve 5520 sayılı Kurumlar Vergisi Kanunu uyarınca yapılan kesintileri kapsamaz.\nEk Madde 17- (Ek: 2/7/2018 - KHK/703/118 md.) (Değişik: 29/5/2025-7549/20 md.)\nMAPEG’in görev ve sorumluluklarının yerine getirilmesinden dolayı haklarında ceza davası açılmış olanların; vekâlet verdikleri avukata, 19/3/1969 tarihli ve 1136 sayılı Avukatlık Kanununun 168 inci maddesine göre yayımlanan avukatlık asgari ücret tarifesine göre ödedikleri ücretler ile belgelendirilmiş olmak kaydıyla dava ile ilgili olarak yaptıkları masraflar, kesinleşmiş mahkûmiyet kararı halinde geri alınmak kaydıyla, Maden ve Petrol İşleri Genel Müdürünün teklifi ve Enerji ve Tabii Kaynaklar Bakanı onayı ile karşılanabilir. Bu fıkranın uygulanmasına ilişkin usul ve esaslar MAPEG tarafından yönetmelikle düzenlenir.\nEk Madde 18- (Ek: 2/7/2018 - KHK/703/118 md.) (Değişik: 29/5/2025-7549/21 md.)\nMAPEG görev alanına giren konulara ilişkin her türlü tebligatı, kayıtlı elektronik posta adresi (KEP) veya Ulusal Elektronik Tebligat Sistemi (UETS) adresi yoluyla ilgilisine tebliğ edebilir. KEP’e yapılan tebligatlar 11/2/1959 tarihli ve 7201 sayılı Tebligat Kanunu uyarınca tebliğ edilmiş sayılır.\nBu Kanun ile 30/5/2013 tarihli ve 6491 sayılı Türk Petrol Kanunu kapsamında ruhsat ve hak sahibi olanların, aktif edilmiş tebligata esas KEP kullanmaları zorunludur. Bu yükümlülüğü yerine getirmeyenlere, yükümlülüklerini yerine getirmedikleri her üç ay için 300.000 Türk lirası idari para cezası uygulanır.\nEk Madde 19- (Ek:25/3/2020-7226/15 md.)\nMücbir sebeplerden herhangi birinin bulunması hâlinde Bakanlık tarafından Hazine ve Maliye Bakanlığının görüşü alınarak bu Kanun kapsamındaki mali yükümlülüklerin ve/veya beyanların ertelenmesi ile mali yükümlülüklerin taksitlendirilmesine karar verilebilir. Bu takdirde mali yükümlülüklere ilişkin zamanaşımı durur ve hak düşürücü süreler erteleme süresince işlemez.\nBu hükmün uygulanması için mücbir sebebin malum olması veya ilgililer tarafından ispat veya tevsik edilmesi gerekir.\nBakanlık, mücbir sebep sayılan hâller nedeniyle; bölge, il, ilçe, mahal veya afete maruz kalanlar itibarıyla mücbir sebep hâli ilan etmeye ve bu sürede bu Kanunda belirlenen mali yükümlülüklerden yerine getirilemeyecek olanları tespit etmeye yetkilidir.",
+              "metin": "Bu Kanunun yürürlüğe girmesini müteakip 6 ay zarfında Maden Dairesi, Enerji ve Tabii Kaynaklar Bakanlığınca, teknik ve idari bakımdan ihtiyacı kafi kadro ile teçhiz edilir.",
+              "bentler": []
+            }
+          ],
+          "atiflar": []
+        },
+        {
+          "no": "ek1",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek : 30/7/1999 - 4424/1 md.;Değişik: 26/5/2004 – 5177/23 md.)\n3867 sayılı Ereğli Kömür Havzasındaki Ocakların Devletçe İşlettirilmesi Hakkında Kanun ile Devletçe işlettirilmesi kararlaştırılan Ereğli Kömür Havzasındaki madencilik faaliyetleri bu Kanun hükümlerine tâbidir.\nRuhsat süresi bu Kanunla getirilen süre sınırlamasına tâbi değildir.\n(Değişik üçüncü fıkra:14/2/2019-7164/20 md.) Türkiye Taşkömürü Kurumu ile Türkiye Kömür İşletmeleri, uhdelerinde bulunan maden ruhsatlarını işletmeye, işlettirmeye, bunları bölerek yeni ruhsat talep etmeye ve bu ruhsatları ihale etmeye yetkilidir. Bu fıkra kapsamında yapılacak ihale sonucunda Türkiye Taşkömürü Kurumu ile Türkiye Kömür İşletmeleri, ihaleyi kazananla yapacağı sözleşme hükümleri saklı kalmak kaydıyla ihale edilen sahayı devredebilir ve ihaleyi kazanan adına ruhsat düzenlenebilir. Ruhsat devrine esas olan sözleşme ilgili ruhsatın siciline şerh edilir. Genel Müdürlük bu sözleşmenin tarafı değildir. Ancak, Türkiye Taşkömürü Kurumunun halen kendisi tarafından doğrudan işletilen işletme izin alanlarında oluşturulacak ruhsatlar bu madde kapsamında ihale edilemez. Kamu kurum ve kuruluşları ruhsat sahalarındaki rödövansçılarının rödövansa konu olan kısmını ruhsat sahalarından bölerek rödövans sözleşmesinin hükümleri saklı kalmak kaydıyla rödövans sözleşmesi sona erene kadar rödövans sözleşmesini yaptığı kişiye devredebilir ve rödövansçı adına ruhsat düzenlenebilir. Ruhsat devrine esas olan rödövans sözleşmesi ilgili ruhsatın siciline şerh edilir. Genel Müdürlük bu sözleşmenin tarafı değildir. (Ek cümle:25/11/2020-7257/4 md.) Bu ruhsat sahalarında, devralanın kurulu işletme kapasitesi veya şerh edilen sözleşmedeki kapasiteyi aşmayacağı yönünde vereceği taahhüde istinaden, ilgili alan için tanınan tüm muafiyetler ve bu Kanunun 7 nci maddesine istinaden alınmış bütün izinler devredilen ruhsatlarda da aynen korunur. Bu fıkra kapsamında devredilmiş olan ruhsat sahalarında yapılacak madencilik faaliyetlerinden doğacak Maden Kanunu, İş Kanunu, iş sağlığı ve güvenliği ile ilgili idari, mali ve hukuki sorumluluklar ruhsatı devralana aittir.\n(Değişik fıkra: 4/2/2015 – 6592/21 md.) Ereğli Kömür Havzasındaki taşkömürü için kamu tarafından yürütülecek faaliyetler, bu Kanunun hak düşürücü ve mali hükümlerine tabi değildir, ruhsat bedeli ve Devlet hakkından muaftır. Ancak taşkömüründen özel idare payı ve köylere hizmet götürme birliği payı alınır. Diğer madenler için yürütülen faaliyetlerden de Devlet hakkı, özel idare payı ve köylere hizmet götürme birliği payı alınır.\n3303 sayılı Taşkömürü Havzasındaki Taşınmaz Malların İktisabına Dair Kanun ile maden işletmeciliğine tanınan haklar, Ereğli Kömür Havzası içerisindeki taşkömürü madenciliği için geçerlidir.\nEreğli Kömür Havzasının imtiyaz alanının Cumhurbaşkanı kararıyla küçültülmesi sonucu serbest kalan alanlar, koordinatları Genel Müdürlükçe belirlenerek bu Kanunun 30 uncu maddesine göre ihale edilir.[87]",
+              "bentler": []
+            }
+          ],
+          "atiflar": [
+            {
+              "tip": "sayili",
+              "ham": "3867 sayılı Ereğli Kömür Havzasındaki Ocakların Devletçe İşlettirilmesi Hakkında Kanun",
+              "no": "3867",
+              "ad": "Ereğli Kömür Havzasındaki Ocakların Devletçe İşlettirilmesi Hakkında Kanun",
+              "kaynakMadde": "ek1"
+            },
+            {
+              "tip": "sayili",
+              "ham": "3303 sayılı Taşkömürü Havzasındaki Taşınmaz Malların İktisabına Dair Kanun",
+              "no": "3303",
+              "ad": "Taşkömürü Havzasındaki Taşınmaz Malların İktisabına Dair Kanun",
+              "kaynakMadde": "ek1"
+            },
+            {
+              "tip": "ic_atif",
+              "ham": "bu Kanunun 7 nci madde",
+              "hedefMadde": "7",
+              "kaynakMadde": "ek1"
+            },
+            {
+              "tip": "ic_atif",
+              "ham": "bu Kanunun 30 uncu madde",
+              "hedefMadde": "30",
+              "kaynakMadde": "ek1"
+            }
+          ],
+          "etiket": "Ek Madde 1"
+        },
+        {
+          "no": "ek2",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek :26/5/2004 – 5177/24 md.)\nBakanlık, Genel Müdürlüğün bu Kanunda belirtilen yetkilerinden uygun gördüklerini valiliklere verebilir.",
+              "bentler": []
+            }
+          ],
+          "atiflar": [],
+          "etiket": "Ek Madde 2"
+        },
+        {
+          "no": "ek3",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek :26/5/2004 – 5177/24 md.)[88]\nKömür ve petrokok ithalatı ile ilgili usul ve esaslar Çevre ve Orman Bakanlığı, Dış Ticaret Müsteşarlığı ile Bakanlıkça müştereken düzenlenir. Cumhurbaşkanı kararı ile maden ve petrokok ithalatından, gümrük resmine esas bedelin % 2'sine kadar ek ödeme alınabilir.",
+              "bentler": []
+            }
+          ],
+          "atiflar": [],
+          "etiket": "Ek Madde 3"
+        },
+        {
+          "no": "ek4",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek :26/5/2004 – 5177/24 md.)\nMaden Kanununun uygulanması ile ilgili eylem ve işlemler nedeni ile İdareye karşı açılan davaları, İdare ruhsat sahiplerine bildirir. Ruhsat sahipleri İdarenin yanında davaya katılabilir.",
+              "bentler": []
+            }
+          ],
+          "atiflar": [],
+          "etiket": "Ek Madde 4"
+        },
+        {
+          "no": "ek5",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek :26/5/2004 – 5177/24 md.)\nBu Kanuna ekli (1) sayılı listede yer alan kadrolar iptal edilerek, 190 sayılı Kanun Hükmünde Kararnamenin eki (III) sayılı cetvelin \"Maden Tetkik ve Arama Genel Müdürlüğü\" ile ilgili bölümünden çıkarılmış ve Maden İşleri Genel Müdürlüğünde kullanılmak üzere bu Kanuna ekli (2) sayılı listede yer alan kadrolar ihdas edilerek 190 sayılı Kanun Hükmünde Kararnamenin eki (I) sayılı cetvelin \"Enerji ve Tabiî Kaynaklar Bakanlığı\" ile ilgili bölümüne eklenmiştir.",
+              "bentler": []
+            }
+          ],
+          "atiflar": [
+            {
+              "tip": "sayili",
+              "ham": "190 sayılı Kanun Hükmünde Kararnamenin",
+              "no": "190",
+              "ad": "Kanun Hükmünde Kararnamenin",
+              "kaynakMadde": "ek5"
+            }
+          ],
+          "etiket": "Ek Madde 5"
+        },
+        {
+          "no": "ek6",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Mülga: 4/2/2015-6592/25 md.)",
+              "bentler": []
+            }
+          ],
+          "atiflar": [],
+          "etiket": "Ek Madde 6"
+        },
+        {
+          "no": "ek7",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 10/6/2010-5995/17 md.)\n(Ek fıkra: 4/2/2015 – 6592/22 md.) Ruhsat sahipleri ile üçüncü kişiler arasında rödövans sözleşmeleri Genel Müdürlüğün iznine tabidir. İzin alınmaksızın yapılan rödövans sözleşmesi ile yürütülen madencilik faaliyetleri durdurulur. (Ek cümle:14/2/2019-7164/21 md.) Genel Müdürlük rödövans sözleşmelerinin tarafı değildir.[89]\n(Ek fıkra: 4/2/2015 – 6592/22 md.) Kamu kurum ve kuruluşları ile iştirakleri hariç olmak üzere yer altı kömür işletmelerinde maden ruhsat sahipleri, ruhsat sahalarının bir kısmında veya tamamında üçüncü kişiler ile üretim faaliyetlerine yönelik rödövans sözleşmeleri yapamaz. Aksi takdirde rödövans sözleşmesi ile yapılan madencilik faaliyetleri durdurulur.\nMaden ruhsat sahiplerinin, ruhsat sahalarının bir kısmında veya tamamında üçüncü kişilerle yapmış oldukları rödövans sözleşmelerinde, bu alanlarda yapılacak madencilik faaliyetlerinden doğacak İş Kanunu, iş sağlığı ve güvenliği ile ilgili idari, mali ve hukuki sorumluluklar rödövansçıya aittir. Ancak bu durum ruhsat sahibinin Maden Kanunundan doğan sorumluluklarını ortadan kaldırmaz.",
+              "bentler": []
+            }
+          ],
+          "atiflar": [],
+          "etiket": "Ek Madde 7"
+        },
+        {
+          "no": "ek8",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 10/6/2010-5995/17 md.)\nRuhsat sahası ile ilgili bir önceki yıla ait teknik nezaretçilik ücretinin ödendiğine dair belgelerin her yıl Nisan ayı sonuna kadar Genel Müdürlüğe verilmesi zorunludur. Aksi taktirde Kanunun 10 uncu maddesinde yer alan hata ve noksanlık kapsamında değerlendirilir.",
+              "bentler": []
+            }
+          ],
+          "atiflar": [],
+          "etiket": "Ek Madde 8"
+        },
+        {
+          "no": "ek9",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 10/9/2014-6552/9 md.)\nBu Kanunun 2 nci maddesinde sayılan 4. Grup madenlerden “Linyit” ve “Taşkömürü” çıkarılan işyerlerinde, yer altında çalışan işçilere ödenecek ücret miktarı 4857 sayılı Kanunun 39 uncu maddesi uyarınca belirlenen asgari ücretin iki katından az olamaz.\nYönetmelik:",
+              "bentler": []
+            }
+          ],
+          "atiflar": [
+            {
+              "tip": "ic_atif",
+              "ham": "Bu Kanunun 2 nci madde",
+              "hedefMadde": "2",
+              "kaynakMadde": "ek9"
+            }
+          ],
+          "etiket": "Ek Madde 9"
+        },
+        {
+          "no": "ek10",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 4/2/2015 – 6592/23 md.)\nBu Kanunun uygulanmasına ilişkin yönetmelikler Bakanlık tarafından yürürlüğe konulur.\nİş sağlığı ve güvenliğini ilgilendiren ve işletme projesinde yer alması zorunlu olan yapısal ve teknik hususlarla ilgili yönetmeliklerde Çalışma ve Sosyal Güvenlik Bakanlığının uygun görüşü alınır.",
+              "bentler": []
+            }
+          ],
+          "atiflar": [],
+          "etiket": "Ek Madde 10"
+        },
+        {
+          "no": "ek11",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 4/2/2015 – 6592/23 md.)\nII. Grup (a) bendi maden ruhsat sahiplerinin proje ile başvurması ve talep ettiği bendin alanına taksir edilmesi hâlinde, II. Grup (b) ve (c) bendi maden ruhsatlarından birine geçilebilir. Ancak, bu Kanuna göre hak sağlayan II. Grup (b) bendi maden ruhsatlarından II. Grup (a) ve (c) bendi maden ruhsatlarına geçiş yapılamaz.",
+              "bentler": []
+            }
+          ],
+          "atiflar": [],
+          "etiket": "Ek Madde 11"
+        },
+        {
+          "no": "ek12",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 4/6/2016-6719/6 md.)\nBu Kanun uyarınca kamu kurum ve kuruluşlarına ait IV. Grup (b) bendi madenlere ilişkin ruhsatlar, rezerv kaybına sebep olmayacak şekilde, elektrik üretimine yönelik olmak üzere Bakanlık onayı ile ayrı ruhsatlara bağlanabilir.",
+              "bentler": []
+            }
+          ],
+          "atiflar": [],
+          "etiket": "Ek Madde 12"
+        },
+        {
+          "no": "ek13",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 20/8/2016-6745/37 md.)\nMaden arama, araştırma ve üretimi sırasında kamu ve özel sektör tarafından üretilen yerbilimleri verileri, sondajlara ait karot, kırıntı, el örneği ve benzeri numuneler ile harita, kesit, stratigrafi ve benzeri dokümanları arşivlemek, yayımlamak, kullanıcıların hizmetine sunmak ve numunelerin yurt dışına çıkarılması ile ilgili işlemleri yapmak amacıyla Maden İşleri Genel Müdürlüğünün koordinasyonunda ve Maden Tetkik ve Arama Genel Müdürlüğü bünyesinde Türkiye Yerbilimleri Veri ve Karot Bilgi Bankası kurulmuştur. Türkiye Yerbilimleri Veri ve Karot Bilgi Bankasına veri, numune ve doküman kabulü, arşiv sisteminin oluşturulması, bu sistemden yararlanılması, numunelerin yurt dışına çıkarılması ve diğer uygulamalar ile ilgili usul ve esaslar Bakanlık tarafından çıkarılan yönetmelikle düzenlenir. Kamu ve özel sektöre ait veri, numune ve dokümanlar bu usul ve esaslara göre Türkiye Yerbilimleri Veri ve Karot Bilgi Bankasına gönderilir.",
+              "bentler": []
+            }
+          ],
+          "atiflar": [],
+          "etiket": "Ek Madde 13"
+        },
+        {
+          "no": "ek14",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 20/8/2016-6745/38 md.)\nUluslararası standartlar ile bilimsel ve teknik esaslara göre yetkin kişi ve/veya yetkilendirilmiş tüzel kişiler tarafından, madenlerin aranması, araştırılması ve üretilmesi ile ilgili açık, güvenilir, uygulanabilir kaynak ve rezerv bilgilerini oluşturmak, bunlarla ilgili raporlama standartları ve kriterler belirlemek, sistem kurmak, uygulamak, geliştirmek ve yayımlamak, bu faaliyetler ile ilgili strateji ve hedefler oluşturmak, yetkin kişi ve/veya yetkilendirilmiş tüzel kişilerde aranan nitelikleri belirlemek, bunlara eğitim vermek, sertifikalandırmak, sicil ve sicil kayıtlarını tutmak, denetlemek, ihtar vermek, belgeleri askıya almak veya iptal etmek, uluslararası benzeri kuruluşlara üye olmak veya bunlarla işbirliği yapmak, görev alanına giren konularda eğitim, araştırma ve yayın faaliyetlerinde bulunmak ve bu faaliyetler ile ilgili düzenlemeleri yapmak ve yayımlamak amacıyla, kısa adı UMREK olan Ulusal Maden Kaynak ve Rezerv Raporlama Komisyonu kurulmuştur. UMREK’in mali işleri dâhil her türlü sekretarya hizmetleri Maden İşleri Genel Müdürlüğü tarafından yürütülür. UMREK eğitim, sertifika, aidat, yayın ve diğer faaliyetlerinden gelir elde edebilir.\nUMREK, görevini yerine getirirken bağımsızdır. UMREK, görevlerini yerine getirirken resmî ve özel kurum, kuruluş ve kişilerden belge, bilgi ve görüş isteyebilir.\nUMREK üyelerine verilecek huzur hakkı Cumhurbaşkanınca tespit edilir.[90]\nUMREK’in teşkili, yönetimi ve çalışması ile üyelerin atanmasında aranacak nitelikler, görev süresi ve üyeliğin sona ermesi ile ilgili usul ve esaslar Bakanlık tarafından çıkarılan yönetmelikle düzenlenir.",
+              "bentler": []
+            }
+          ],
+          "atiflar": [],
+          "etiket": "Ek Madde 14"
+        },
+        {
+          "no": "ek15",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 21/3/2018-7103/33 md.)\nBu Kanun kapsamında işletme izni veya Genel Müdürlükçe izin verilmiş rödovans sözleşmesi olmaksızın işletme izni alanı dışındaki mücavir sahalara yirmi metreye kadar taşmalar hariç olmak üzere, maden ocağı açılması, maden üretilmesi veya faaliyetleri durdurulmuş maden sahalarında üretim faaliyetlerinin durdurulmasına sebep olan durumların düzeltilmesi ve/veya işletme güvenliğine yönelik faaliyetlerin dışında üretim faaliyetinde bulunulması fiillerini işleyenlere üç yıldan beş yıla kadar hapis ve yirmi bin güne kadar adli para cezası verilir. Bu suçlardan hüküm giyenler, infazın tamamlanmasından itibaren on yıl boyunca madencilik faaliyeti yapamazlar.[91][92]",
+              "bentler": []
+            }
+          ],
+          "atiflar": [],
+          "etiket": "Ek Madde 15"
+        },
+        {
+          "no": "ek16",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 2/7/2018 - KHK/703/118 md.) (Değişik: 29/5/2025-7549/19 md.)\nMaden ve Petrol İşleri Genel Müdürlüğünün (MAPEG) bütün mal ve varlıkları Devlet malı hükmünde olup haczedilemez. Bunlar aleyhine işlenen suçlar Devlet malları aleyhine işlenmiş sayılır.\nMAPEG; ilgili mevzuat kapsamındaki görevleri dolayısıyla yapacağı işlemler yönünden, katma değer vergisi ve özel tüketim vergisi hariç, her türlü vergi, resim, harç ve paydan, tapu ve kadastro işlemlerinden kaynaklanan her türlü döner sermaye ücretinden muaftır. Ancak, yargı harçlarının MAPEG’in haklılığı nispetinde karşı taraftan tahsiline ilgili merci tarafından karar verilir.\nMAPEG’e, ilgili mevzuat ile verilen görevlerin ifası için gerekli olup MAPEG tarafından satın alınan veya ithal edilen binek araçları hariç, motorlu vasıtalarla, motorlu, motorsuz makine, cihaz, araç-gereç ile bunların yedek parçaları ve lastikleri, katma değer vergisi ve özel tüketim vergisi hariç her türlü vergi, resim ve harçtan müstesnadır.\nMAPEG’in gelirleri, vergiden müstesnadır. Bu istisna, 31/12/1960 tarihli ve 193 sayılı Gelir Vergisi Kanunu ile 13/6/2006 tarihli ve 5520 sayılı Kurumlar Vergisi Kanunu uyarınca yapılan kesintileri kapsamaz.",
               "bentler": []
             }
           ],
@@ -1035,7 +1328,7 @@
               "tarih": "31/12/1960",
               "no": "193",
               "ad": "Gelir Vergisi Kanunu",
-              "kaynakMadde": 52
+              "kaynakMadde": "ek16"
             },
             {
               "tip": "tarihli_sayili",
@@ -1043,23 +1336,74 @@
               "tarih": "13/6/2006",
               "no": "5520",
               "ad": "Kurumlar Vergisi Kanunu",
-              "kaynakMadde": 52
+              "kaynakMadde": "ek16"
             },
+            {
+              "tip": "sayili",
+              "ham": "193 sayılı Gelir Vergisi Kanunu",
+              "no": "193",
+              "ad": "Gelir Vergisi Kanunu",
+              "kaynakMadde": "ek16"
+            },
+            {
+              "tip": "sayili",
+              "ham": "5520 sayılı Kurumlar Vergisi Kanunu",
+              "no": "5520",
+              "ad": "Kurumlar Vergisi Kanunu",
+              "kaynakMadde": "ek16"
+            }
+          ],
+          "etiket": "Ek Madde 16"
+        },
+        {
+          "no": "ek17",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 2/7/2018 - KHK/703/118 md.) (Değişik: 29/5/2025-7549/20 md.)\nMAPEG’in görev ve sorumluluklarının yerine getirilmesinden dolayı haklarında ceza davası açılmış olanların; vekâlet verdikleri avukata, 19/3/1969 tarihli ve 1136 sayılı Avukatlık Kanununun 168 inci maddesine göre yayımlanan avukatlık asgari ücret tarifesine göre ödedikleri ücretler ile belgelendirilmiş olmak kaydıyla dava ile ilgili olarak yaptıkları masraflar, kesinleşmiş mahkûmiyet kararı halinde geri alınmak kaydıyla, Maden ve Petrol İşleri Genel Müdürünün teklifi ve Enerji ve Tabii Kaynaklar Bakanı onayı ile karşılanabilir. Bu fıkranın uygulanmasına ilişkin usul ve esaslar MAPEG tarafından yönetmelikle düzenlenir.",
+              "bentler": []
+            }
+          ],
+          "atiflar": [
             {
               "tip": "tarihli_sayili",
               "ham": "19/3/1969 tarihli ve 1136 sayılı Avukatlık Kanunu",
               "tarih": "19/3/1969",
               "no": "1136",
               "ad": "Avukatlık Kanunu",
-              "kaynakMadde": 52
+              "kaynakMadde": "ek17"
             },
+            {
+              "tip": "sayili",
+              "ham": "1136 sayılı Avukatlık Kanunu",
+              "no": "1136",
+              "ad": "Avukatlık Kanunu",
+              "kaynakMadde": "ek17"
+            }
+          ],
+          "etiket": "Ek Madde 17"
+        },
+        {
+          "no": "ek18",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 2/7/2018 - KHK/703/118 md.) (Değişik: 29/5/2025-7549/21 md.)\nMAPEG görev alanına giren konulara ilişkin her türlü tebligatı, kayıtlı elektronik posta adresi (KEP) veya Ulusal Elektronik Tebligat Sistemi (UETS) adresi yoluyla ilgilisine tebliğ edebilir. KEP’e yapılan tebligatlar 11/2/1959 tarihli ve 7201 sayılı Tebligat Kanunu uyarınca tebliğ edilmiş sayılır.\nBu Kanun ile 30/5/2013 tarihli ve 6491 sayılı Türk Petrol Kanunu kapsamında ruhsat ve hak sahibi olanların, aktif edilmiş tebligata esas KEP kullanmaları zorunludur. Bu yükümlülüğü yerine getirmeyenlere, yükümlülüklerini yerine getirmedikleri her üç ay için 300.000 Türk lirası idari para cezası uygulanır.",
+              "bentler": []
+            }
+          ],
+          "atiflar": [
             {
               "tip": "tarihli_sayili",
               "ham": "11/2/1959 tarihli ve 7201 sayılı Tebligat Kanunu",
               "tarih": "11/2/1959",
               "no": "7201",
               "ad": "Tebligat Kanunu",
-              "kaynakMadde": 52
+              "kaynakMadde": "ek18"
             },
             {
               "tip": "tarihli_sayili",
@@ -1067,83 +1411,38 @@
               "tarih": "30/5/2013",
               "no": "6491",
               "ad": "Türk Petrol Kanunu",
-              "kaynakMadde": 52
-            },
-            {
-              "tip": "sayili",
-              "ham": "3867 sayılı Ereğli Kömür Havzasındaki Ocakların Devletçe İşlettirilmesi Hakkında Kanun",
-              "no": "3867",
-              "ad": "Ereğli Kömür Havzasındaki Ocakların Devletçe İşlettirilmesi Hakkında Kanun",
-              "kaynakMadde": 52
-            },
-            {
-              "tip": "sayili",
-              "ham": "3303 sayılı Taşkömürü Havzasındaki Taşınmaz Malların İktisabına Dair Kanun",
-              "no": "3303",
-              "ad": "Taşkömürü Havzasındaki Taşınmaz Malların İktisabına Dair Kanun",
-              "kaynakMadde": 52
-            },
-            {
-              "tip": "sayili",
-              "ham": "190 sayılı Kanun Hükmünde Kararnamenin",
-              "no": "190",
-              "ad": "Kanun Hükmünde Kararnamenin",
-              "kaynakMadde": 52
-            },
-            {
-              "tip": "sayili",
-              "ham": "193 sayılı Gelir Vergisi Kanunu",
-              "no": "193",
-              "ad": "Gelir Vergisi Kanunu",
-              "kaynakMadde": 52
-            },
-            {
-              "tip": "sayili",
-              "ham": "5520 sayılı Kurumlar Vergisi Kanunu",
-              "no": "5520",
-              "ad": "Kurumlar Vergisi Kanunu",
-              "kaynakMadde": 52
-            },
-            {
-              "tip": "sayili",
-              "ham": "1136 sayılı Avukatlık Kanunu",
-              "no": "1136",
-              "ad": "Avukatlık Kanunu",
-              "kaynakMadde": 52
+              "kaynakMadde": "ek18"
             },
             {
               "tip": "sayili",
               "ham": "7201 sayılı Tebligat Kanunu",
               "no": "7201",
               "ad": "Tebligat Kanunu",
-              "kaynakMadde": 52
+              "kaynakMadde": "ek18"
             },
             {
               "tip": "sayili",
               "ham": "6491 sayılı Türk Petrol Kanunu",
               "no": "6491",
               "ad": "Türk Petrol Kanunu",
-              "kaynakMadde": 52
-            },
-            {
-              "tip": "ic_atif",
-              "ham": "bu Kanunun 7 nci madde",
-              "hedefMadde": "7",
-              "kaynakMadde": 52
-            },
-            {
-              "tip": "ic_atif",
-              "ham": "bu Kanunun 30 uncu madde",
-              "hedefMadde": "30",
-              "kaynakMadde": 52
-            },
-            {
-              "tip": "ic_atif",
-              "ham": "Bu Kanunun 2 nci madde",
-              "hedefMadde": "2",
-              "kaynakMadde": 52
+              "kaynakMadde": "ek18"
             }
-          ]
+          ],
+          "etiket": "Ek Madde 18"
+        },
+        {
+          "no": "ek19",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek:25/3/2020-7226/15 md.)\nMücbir sebeplerden herhangi birinin bulunması hâlinde Bakanlık tarafından Hazine ve Maliye Bakanlığının görüşü alınarak bu Kanun kapsamındaki mali yükümlülüklerin ve/veya beyanların ertelenmesi ile mali yükümlülüklerin taksitlendirilmesine karar verilebilir. Bu takdirde mali yükümlülüklere ilişkin zamanaşımı durur ve hak düşürücü süreler erteleme süresince işlemez.\nBu hükmün uygulanması için mücbir sebebin malum olması veya ilgililer tarafından ispat veya tevsik edilmesi gerekir.\nBakanlık, mücbir sebep sayılan hâller nedeniyle; bölge, il, ilçe, mahal veya afete maruz kalanlar itibarıyla mücbir sebep hâli ilan etmeye ve bu sürede bu Kanunda belirlenen mali yükümlülüklerden yerine getirilemeyecek olanları tespit etmeye yetkilidir.",
+              "bentler": []
+            }
+          ],
+          "atiflar": [],
+          "etiket": "Ek Madde 19"
         },
         {
           "no": 1,
@@ -2158,6 +2457,21 @@
   ],
   "atiflar": [
     {
+      "tip": "tarihli_sayili",
+      "ham": "7/3/1954 tarihli ve 6326 sayılı Petrol Kanunu",
+      "tarih": "7/3/1954",
+      "no": "6326",
+      "ad": "Petrol Kanunu",
+      "kaynakMadde": 2
+    },
+    {
+      "tip": "sayili",
+      "ham": "6326 sayılı Petrol Kanunu",
+      "no": "6326",
+      "ad": "Petrol Kanunu",
+      "kaynakMadde": 2
+    },
+    {
       "tip": "sayili",
       "ham": "213 sayılı Vergi Usul Kanunu",
       "no": "213",
@@ -2381,12 +2695,51 @@
       "kaynakMadde": 51
     },
     {
+      "tip": "sayili",
+      "ham": "3867 sayılı Ereğli Kömür Havzasındaki Ocakların Devletçe İşlettirilmesi Hakkında Kanun",
+      "no": "3867",
+      "ad": "Ereğli Kömür Havzasındaki Ocakların Devletçe İşlettirilmesi Hakkında Kanun",
+      "kaynakMadde": "ek1"
+    },
+    {
+      "tip": "sayili",
+      "ham": "3303 sayılı Taşkömürü Havzasındaki Taşınmaz Malların İktisabına Dair Kanun",
+      "no": "3303",
+      "ad": "Taşkömürü Havzasındaki Taşınmaz Malların İktisabına Dair Kanun",
+      "kaynakMadde": "ek1"
+    },
+    {
+      "tip": "ic_atif",
+      "ham": "bu Kanunun 7 nci madde",
+      "hedefMadde": "7",
+      "kaynakMadde": "ek1"
+    },
+    {
+      "tip": "ic_atif",
+      "ham": "bu Kanunun 30 uncu madde",
+      "hedefMadde": "30",
+      "kaynakMadde": "ek1"
+    },
+    {
+      "tip": "sayili",
+      "ham": "190 sayılı Kanun Hükmünde Kararnamenin",
+      "no": "190",
+      "ad": "Kanun Hükmünde Kararnamenin",
+      "kaynakMadde": "ek5"
+    },
+    {
+      "tip": "ic_atif",
+      "ham": "Bu Kanunun 2 nci madde",
+      "hedefMadde": "2",
+      "kaynakMadde": "ek9"
+    },
+    {
       "tip": "tarihli_sayili",
       "ham": "31/12/1960 tarihli ve 193 sayılı Gelir Vergisi Kanunu",
       "tarih": "31/12/1960",
       "no": "193",
       "ad": "Gelir Vergisi Kanunu",
-      "kaynakMadde": 52
+      "kaynakMadde": "ek16"
     },
     {
       "tip": "tarihli_sayili",
@@ -2394,7 +2747,21 @@
       "tarih": "13/6/2006",
       "no": "5520",
       "ad": "Kurumlar Vergisi Kanunu",
-      "kaynakMadde": 52
+      "kaynakMadde": "ek16"
+    },
+    {
+      "tip": "sayili",
+      "ham": "193 sayılı Gelir Vergisi Kanunu",
+      "no": "193",
+      "ad": "Gelir Vergisi Kanunu",
+      "kaynakMadde": "ek16"
+    },
+    {
+      "tip": "sayili",
+      "ham": "5520 sayılı Kurumlar Vergisi Kanunu",
+      "no": "5520",
+      "ad": "Kurumlar Vergisi Kanunu",
+      "kaynakMadde": "ek16"
     },
     {
       "tip": "tarihli_sayili",
@@ -2402,7 +2769,14 @@
       "tarih": "19/3/1969",
       "no": "1136",
       "ad": "Avukatlık Kanunu",
-      "kaynakMadde": 52
+      "kaynakMadde": "ek17"
+    },
+    {
+      "tip": "sayili",
+      "ham": "1136 sayılı Avukatlık Kanunu",
+      "no": "1136",
+      "ad": "Avukatlık Kanunu",
+      "kaynakMadde": "ek17"
     },
     {
       "tip": "tarihli_sayili",
@@ -2410,7 +2784,7 @@
       "tarih": "11/2/1959",
       "no": "7201",
       "ad": "Tebligat Kanunu",
-      "kaynakMadde": 52
+      "kaynakMadde": "ek18"
     },
     {
       "tip": "tarihli_sayili",
@@ -2418,81 +2792,21 @@
       "tarih": "30/5/2013",
       "no": "6491",
       "ad": "Türk Petrol Kanunu",
-      "kaynakMadde": 52
-    },
-    {
-      "tip": "sayili",
-      "ham": "3867 sayılı Ereğli Kömür Havzasındaki Ocakların Devletçe İşlettirilmesi Hakkında Kanun",
-      "no": "3867",
-      "ad": "Ereğli Kömür Havzasındaki Ocakların Devletçe İşlettirilmesi Hakkında Kanun",
-      "kaynakMadde": 52
-    },
-    {
-      "tip": "sayili",
-      "ham": "3303 sayılı Taşkömürü Havzasındaki Taşınmaz Malların İktisabına Dair Kanun",
-      "no": "3303",
-      "ad": "Taşkömürü Havzasındaki Taşınmaz Malların İktisabına Dair Kanun",
-      "kaynakMadde": 52
-    },
-    {
-      "tip": "sayili",
-      "ham": "190 sayılı Kanun Hükmünde Kararnamenin",
-      "no": "190",
-      "ad": "Kanun Hükmünde Kararnamenin",
-      "kaynakMadde": 52
-    },
-    {
-      "tip": "sayili",
-      "ham": "193 sayılı Gelir Vergisi Kanunu",
-      "no": "193",
-      "ad": "Gelir Vergisi Kanunu",
-      "kaynakMadde": 52
-    },
-    {
-      "tip": "sayili",
-      "ham": "5520 sayılı Kurumlar Vergisi Kanunu",
-      "no": "5520",
-      "ad": "Kurumlar Vergisi Kanunu",
-      "kaynakMadde": 52
-    },
-    {
-      "tip": "sayili",
-      "ham": "1136 sayılı Avukatlık Kanunu",
-      "no": "1136",
-      "ad": "Avukatlık Kanunu",
-      "kaynakMadde": 52
+      "kaynakMadde": "ek18"
     },
     {
       "tip": "sayili",
       "ham": "7201 sayılı Tebligat Kanunu",
       "no": "7201",
       "ad": "Tebligat Kanunu",
-      "kaynakMadde": 52
+      "kaynakMadde": "ek18"
     },
     {
       "tip": "sayili",
       "ham": "6491 sayılı Türk Petrol Kanunu",
       "no": "6491",
       "ad": "Türk Petrol Kanunu",
-      "kaynakMadde": 52
-    },
-    {
-      "tip": "ic_atif",
-      "ham": "bu Kanunun 7 nci madde",
-      "hedefMadde": "7",
-      "kaynakMadde": 52
-    },
-    {
-      "tip": "ic_atif",
-      "ham": "bu Kanunun 30 uncu madde",
-      "hedefMadde": "30",
-      "kaynakMadde": 52
-    },
-    {
-      "tip": "ic_atif",
-      "ham": "Bu Kanunun 2 nci madde",
-      "hedefMadde": "2",
-      "kaynakMadde": 52
+      "kaynakMadde": "ek18"
     },
     {
       "tip": "sayili",

@@ -2301,9 +2301,81 @@
       "altBaslik": "Geçici ve Son Hükümler",
       "maddeler": [
         {
+          "no": "ek1",
+          "gecici": false,
+          "baslik": "Asansör yıllık kontrol faaliyetlerine ilişkin sorumluluk",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 4/4/2015-6645/85 md.)\nBu Kanunun 15 inci maddesinin birinci fıkrasının (s) bendinde düzenlenen yetkinin usulüne uygun kullanılmaması sonucu oluşacak yaralanma ve ölüm olaylarından dolayı, ilgili belediye yetkilileri 5237 sayılı Türk Ceza Kanunu hükümlerine göre sorumludur.",
+              "bentler": []
+            }
+          ],
+          "atiflar": [
+            {
+              "tip": "sayili",
+              "ham": "5237 sayılı Türk Ceza Kanunu",
+              "no": "5237",
+              "ad": "Türk Ceza Kanunu",
+              "kaynakMadde": "ek1"
+            },
+            {
+              "tip": "ic_atif",
+              "ham": "Bu Kanunun 15 inci madde",
+              "hedefMadde": "15",
+              "kaynakMadde": "ek1"
+            }
+          ],
+          "etiket": "Ek Madde 1"
+        },
+        {
+          "no": "ek2",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 28/11/2017-7061/86 md.)\nKamu kurum ve kuruluşlarına uygulanan su ve atık su tarife ücreti tüketim miktarına bakılmaksızın sabit tarife ücreti olarak belirlenir ve konutlar için belirlenen en düşük su ve atık su tarife ücretinin yüzde 50 fazlasını geçemez. Belediyeler temiz şebeke suyu hizmeti vermediği yerleşim yerlerindeki kamu kurumlarından herhangi bir ad altında ücret talep edemez. Kamuya ait eğitim kurumları, yurtlar, okul pansiyonları ve hastanelerden abonelik, açma kapama, bağlantı, teminat, güvence bedeli, katılma payı ve benzeri ad altında herhangi bir ücret talep edilemez.\n(Ek fıkra:21/12/2019-7201/11 md.) Aboneliği Kültür ve Turizm Bakanlığı, il kültür ve turizm müdürlükleri veya Bakanlığa bağlı döner sermaye işletmesi merkez müdürlüğüne ait olan müze ve ören yerleri için, belediyeler veya büyükşehir belediyeleri su ve kanalizasyon idareleri tarafından belirlenecek su ve atık su tarifeleri, tüketim miktarına bakılmaksızın kamu kurum ve kuruluşlarına uygulanan su ve atık su tarifesini geçemez.\n(Ek fıkra:21/12/2019-7201/11 md.) Aboneliği Kültür ve Turizm Bakanlığı, il kültür ve turizm müdürlükleri veya Bakanlığa bağlı döner sermaye işletmesi merkez müdürlüğüne ait olan müze ve ören yerlerinde, 3/6/2007 tarihli ve 5686 sayılı Jeotermal Kaynaklar ve Doğal Mineralli Sular Kanununda yer alan kaynaklardan elde edilen su, gaz, jeotermal akışkan ve buharın müze ve ören yerlerinde elde edilmesi, iletilmesi ve kullanılması için uygulanacak tarife; tüketim miktarına bakılmaksızın büyükşehir belediyeleri, belediyeler veya büyükşehir belediyeleri su ve kanalizasyon idarelerinin aynı dönemdeki su tarifesinde kamu kurum ve kuruluşlarına uygulanan su ve atık su tarifesinin yüzde onunu geçemez.",
+              "bentler": []
+            }
+          ],
+          "atiflar": [
+            {
+              "tip": "tarihli_sayili",
+              "ham": "3/6/2007 tarihli ve 5686 sayılı Jeotermal Kaynaklar ve Doğal Mineralli Sular Kanunu",
+              "tarih": "3/6/2007",
+              "no": "5686",
+              "ad": "Jeotermal Kaynaklar ve Doğal Mineralli Sular Kanunu",
+              "kaynakMadde": "ek2"
+            },
+            {
+              "tip": "sayili",
+              "ham": "5686 sayılı Jeotermal Kaynaklar ve Doğal Mineralli Sular Kanunu",
+              "no": "5686",
+              "ad": "Jeotermal Kaynaklar ve Doğal Mineralli Sular Kanunu",
+              "kaynakMadde": "ek2"
+            }
+          ],
+          "etiket": "Ek Madde 2"
+        },
+        {
+          "no": "ek3",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 15/2/2018-7099/16 md.)\nBelediyeler, mevzuatla kendilerine verilen görev ve hizmetlerin yürütülmesi ve vatandaşlar tarafından yapılan başvuruların sonuçlandırılması amacıyla her türlü idari iş ve işlemin yürütüldüğü e-Belediye bilgi sistemini kullanır.\ne-Belediye bilgi sistemini kurmaya, işletmeye, veri saklama, veri iletimi ve veri paylaşımı ile ilgili politikaları tespit etmeye, çalışma usul ve esaslarını belirlemeye ve bu sistem ile ilgili merkezî bir hizmet standardizasyonu oluşturmaya İçişleri ile Çevre ve Şehircilik bakanlıkları müştereken yetkilidir.[55]",
+              "bentler": []
+            }
+          ],
+          "atiflar": [],
+          "etiket": "Ek Madde 3"
+        },
+        {
           "no": 1,
           "gecici": true,
-          "baslik": "Asansör yıllık kontrol faaliyetlerine ilişkin sorumluluk Ek Madde 1- (Ek: 4/4/2015-6645/85 md.) Bu Kanunun 15 inci maddesinin birinci fıkrasının (s) bendinde düzenlenen yetkinin usulüne uygun kullanılmaması sonucu oluşacak yaralanma ve ölüm olaylarından dolayı, ilgili belediye yetkilileri 5237 sayılı Türk Ceza Kanunu hükümlerine göre sorumludur. Ek Madde 2- (Ek: 28/11/2017-7061/86 md.) Kamu kurum ve kuruluşlarına uygulanan su ve atık su tarife ücreti tüketim miktarına bakılmaksızın sabit tarife ücreti olarak belirlenir ve konutlar için belirlenen en düşük su ve atık su tarife ücretinin yüzde 50 fazlasını geçemez. Belediyeler temiz şebeke suyu hizmeti vermediği yerleşim yerlerindeki kamu kurumlarından herhangi bir ad altında ücret talep edemez. Kamuya ait eğitim kurumları, yurtlar, okul pansiyonları ve hastanelerden abonelik, açma kapama, bağlantı, teminat, güvence bedeli, katılma payı ve benzeri ad altında herhangi bir ücret talep edilemez. (Ek fıkra:21/12/2019-7201/11 md.) Aboneliği Kültür ve Turizm Bakanlığı, il kültür ve turizm müdürlükleri veya Bakanlığa bağlı döner sermaye işletmesi merkez müdürlüğüne ait olan müze ve ören yerleri için, belediyeler veya büyükşehir belediyeleri su ve kanalizasyon idareleri tarafından belirlenecek su ve atık su tarifeleri, tüketim miktarına bakılmaksızın kamu kurum ve kuruluşlarına uygulanan su ve atık su tarifesini geçemez. (Ek fıkra:21/12/2019-7201/11 md.) Aboneliği Kültür ve Turizm Bakanlığı, il kültür ve turizm müdürlükleri veya Bakanlığa bağlı döner sermaye işletmesi merkez müdürlüğüne ait olan müze ve ören yerlerinde, 3/6/2007 tarihli ve 5686 sayılı Jeotermal Kaynaklar ve Doğal Mineralli Sular Kanununda yer alan kaynaklardan elde edilen su, gaz, jeotermal akışkan ve buharın müze ve ören yerlerinde elde edilmesi, iletilmesi ve kullanılması için uygulanacak tarife; tüketim miktarına bakılmaksızın büyükşehir belediyeleri, belediyeler veya büyükşehir belediyeleri su ve kanalizasyon idarelerinin aynı dönemdeki su tarifesinde kamu kurum ve kuruluşlarına uygulanan su ve atık su tarifesinin yüzde onunu geçemez. Ek Madde 3- (Ek: 15/2/2018-7099/16 md.) Belediyeler, mevzuatla kendilerine verilen görev ve hizmetlerin yürütülmesi ve vatandaşlar tarafından yapılan başvuruların sonuçlandırılması amacıyla her türlü idari iş ve işlemin yürütüldüğü e-Belediye bilgi sistemini kullanır. e-Belediye bilgi sistemini kurmaya, işletmeye, veri saklama, veri iletimi ve veri paylaşımı ile ilgili politikaları tespit etmeye, çalışma usul ve esaslarını belirlemeye ve bu sistem ile ilgili merkezî bir hizmet standardizasyonu oluşturmaya İçişleri ile Çevre ve Şehircilik bakanlıkları müştereken yetkilidir.[55]",
+          "baslik": "",
           "fikralar": [
             {
               "no": 1,
@@ -2989,6 +3061,34 @@
       "no": "4562",
       "ad": "Organize Sanayi Bölgeleri Kanunu",
       "kaynakMadde": 85
+    },
+    {
+      "tip": "sayili",
+      "ham": "5237 sayılı Türk Ceza Kanunu",
+      "no": "5237",
+      "ad": "Türk Ceza Kanunu",
+      "kaynakMadde": "ek1"
+    },
+    {
+      "tip": "ic_atif",
+      "ham": "Bu Kanunun 15 inci madde",
+      "hedefMadde": "15",
+      "kaynakMadde": "ek1"
+    },
+    {
+      "tip": "tarihli_sayili",
+      "ham": "3/6/2007 tarihli ve 5686 sayılı Jeotermal Kaynaklar ve Doğal Mineralli Sular Kanunu",
+      "tarih": "3/6/2007",
+      "no": "5686",
+      "ad": "Jeotermal Kaynaklar ve Doğal Mineralli Sular Kanunu",
+      "kaynakMadde": "ek2"
+    },
+    {
+      "tip": "sayili",
+      "ham": "5686 sayılı Jeotermal Kaynaklar ve Doğal Mineralli Sular Kanunu",
+      "no": "5686",
+      "ad": "Jeotermal Kaynaklar ve Doğal Mineralli Sular Kanunu",
+      "kaynakMadde": "ek2"
     },
     {
       "tip": "sayili",

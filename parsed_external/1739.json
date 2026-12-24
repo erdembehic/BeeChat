@@ -730,7 +730,20 @@
           "fikralar": [
             {
               "no": 1,
-              "metin": "Milli Eğitim Bakanlığınca gerekli görülen yerlerde, özellikle mahrumiyet bölgelerinde görevli öğretmenlere konut sağlanır.\nKonutlar okul binaları ile birlikte planlanır ve yapılır.\nEski eğitim kurumlarının konut ihtiyacı bir plana bağlanır ve bu konutların yapımı için, her yıl Milli Eğitim Bakanlığı Bütçesine gerekli ödenek konur.\nIX – Öğretmenlerin izin ve tatilleri:\nMadde 50/A – (Ek:15/4/2020-7243/24 md.)\nÖğretmenler, yaz tatili içinde aralıksız iki ay izinlidirler. Ancak bu iki aylık izin sürelerine dokunulmadan kalan tatil zamanlarında yönetmelikle belirlenecek meslekle ilgili çalışmalara katılmakla yükümlüdürler.\nRehberlik öğretmenleri tercih danışmanlığı, alan ve ders seçimi, öğrenci tanılama sürecine bağlı olarak yapılacak çalışmalarda ihtiyaç duyulması halinde izin ve tatil dönemlerinde de görevlendirilebilir. Bu durumda rehberlik öğretmenlerinin izinleri bir aydan az olamaz.\nİlçe, il veya ülke genelinde genel hayatı etkileyen salgın hastalık, doğal afet, elverişsiz hava koşulları gibi nedenlerle eğitim ve öğretim faaliyetinin iki haftadan fazla süreyle yapılamaması halinde uygulanacak telafi programlarının ders yılı içerisinde tamamlanamadığı durumlarda yaz tatilinde yapılacak eğitim ve öğretim faaliyetleri nedeniyle Milli Eğitim Bakanlığınca öğretmenlerin izinleri kısaltılabilir. Bu durumda öğretmenlerin izinleri bir aydan az olamaz.\nKendilerine ikinci görev olarak okul/kurum yöneticiliği verilenler ve yüz yüze eğitim yapılmayan eğitim kurumlarında görevli öğretmenler ile Bakanlık merkez teşkilatı ve il/ilçe milli eğitim müdürlüklerinde görevlendirilen (yöneticilik dahil) öğretmenler yıllık izinlerini 657 sayılı Devlet Memurları Kanununun 102 nci maddesi ve 103 üncü maddesinin birinci fıkrası hükümlerine göre kullanır. Okul müdürleriyle müdür yardımcıları tatil aylarında okul işlerini ayarlamak ve düzenlemek şartı ile, sıra ile izinlerini kullanırlar.",
+              "metin": "Milli Eğitim Bakanlığınca gerekli görülen yerlerde, özellikle mahrumiyet bölgelerinde görevli öğretmenlere konut sağlanır.\nKonutlar okul binaları ile birlikte planlanır ve yapılır.\nEski eğitim kurumlarının konut ihtiyacı bir plana bağlanır ve bu konutların yapımı için, her yıl Milli Eğitim Bakanlığı Bütçesine gerekli ödenek konur.\nIX – Öğretmenlerin izin ve tatilleri:",
+              "bentler": []
+            }
+          ],
+          "atiflar": []
+        },
+        {
+          "no": "50-a",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek:15/4/2020-7243/24 md.)\nÖğretmenler, yaz tatili içinde aralıksız iki ay izinlidirler. Ancak bu iki aylık izin sürelerine dokunulmadan kalan tatil zamanlarında yönetmelikle belirlenecek meslekle ilgili çalışmalara katılmakla yükümlüdürler.\nRehberlik öğretmenleri tercih danışmanlığı, alan ve ders seçimi, öğrenci tanılama sürecine bağlı olarak yapılacak çalışmalarda ihtiyaç duyulması halinde izin ve tatil dönemlerinde de görevlendirilebilir. Bu durumda rehberlik öğretmenlerinin izinleri bir aydan az olamaz.\nİlçe, il veya ülke genelinde genel hayatı etkileyen salgın hastalık, doğal afet, elverişsiz hava koşulları gibi nedenlerle eğitim ve öğretim faaliyetinin iki haftadan fazla süreyle yapılamaması halinde uygulanacak telafi programlarının ders yılı içerisinde tamamlanamadığı durumlarda yaz tatilinde yapılacak eğitim ve öğretim faaliyetleri nedeniyle Milli Eğitim Bakanlığınca öğretmenlerin izinleri kısaltılabilir. Bu durumda öğretmenlerin izinleri bir aydan az olamaz.\nKendilerine ikinci görev olarak okul/kurum yöneticiliği verilenler ve yüz yüze eğitim yapılmayan eğitim kurumlarında görevli öğretmenler ile Bakanlık merkez teşkilatı ve il/ilçe milli eğitim müdürlüklerinde görevlendirilen (yöneticilik dahil) öğretmenler yıllık izinlerini 657 sayılı Devlet Memurları Kanununun 102 nci maddesi ve 103 üncü maddesinin birinci fıkrası hükümlerine göre kullanır. Okul müdürleriyle müdür yardımcıları tatil aylarında okul işlerini ayarlamak ve düzenlemek şartı ile, sıra ile izinlerini kullanırlar.",
               "bentler": []
             }
           ],
@@ -740,9 +753,10 @@
               "ham": "657 sayılı Devlet Memurları Kanunu",
               "no": "657",
               "ad": "Devlet Memurları Kanunu",
-              "kaynakMadde": 50
+              "kaynakMadde": "50-a"
             }
-          ]
+          ],
+          "etiket": "Madde 50/A"
         }
       ]
     },
@@ -967,7 +981,20 @@
           "fikralar": [
             {
               "no": 1,
-              "metin": "Bu kanunda sözü geçen yönetmelikler, Kanunda belirtilen genel amaç ve temel ilkelere uygun olarak Milli Eğitim Bakanlığınca, kanunun yürürlüğe girmesinden itibaren en geç bir yıl içinde çıkarılır.\nEk Madde 1 – (Ek: 16/6/1983 - 2842/17 md.)\n14/6/1973 tarihli ve 1739 sayılı Milli Eğitim Temel Kanununda geçen \"temel eğitim\" terimi \"ilköğretim\" olarak değiştirilmiştir.",
+              "metin": "Bu kanunda sözü geçen yönetmelikler, Kanunda belirtilen genel amaç ve temel ilkelere uygun olarak Milli Eğitim Bakanlığınca, kanunun yürürlüğe girmesinden itibaren en geç bir yıl içinde çıkarılır.",
+              "bentler": []
+            }
+          ],
+          "atiflar": []
+        },
+        {
+          "no": "ek1",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 16/6/1983 - 2842/17 md.)\n14/6/1973 tarihli ve 1739 sayılı Milli Eğitim Temel Kanununda geçen \"temel eğitim\" terimi \"ilköğretim\" olarak değiştirilmiştir.",
               "bentler": []
             }
           ],
@@ -978,16 +1005,17 @@
               "tarih": "14/6/1973",
               "no": "1739",
               "ad": "Milli Eğitim Temel Kanunu",
-              "kaynakMadde": 62
+              "kaynakMadde": "ek1"
             },
             {
               "tip": "sayili",
               "ham": "1739 sayılı Milli Eğitim Temel Kanunu",
               "no": "1739",
               "ad": "Milli Eğitim Temel Kanunu",
-              "kaynakMadde": 62
+              "kaynakMadde": "ek1"
             }
-          ]
+          ],
+          "etiket": "Ek Madde 1"
         },
         {
           "no": 1,
@@ -1104,7 +1132,7 @@
       "ham": "657 sayılı Devlet Memurları Kanunu",
       "no": "657",
       "ad": "Devlet Memurları Kanunu",
-      "kaynakMadde": 50
+      "kaynakMadde": "50-a"
     },
     {
       "tip": "tarihli_sayili",
@@ -1155,14 +1183,14 @@
       "tarih": "14/6/1973",
       "no": "1739",
       "ad": "Milli Eğitim Temel Kanunu",
-      "kaynakMadde": 62
+      "kaynakMadde": "ek1"
     },
     {
       "tip": "sayili",
       "ham": "1739 sayılı Milli Eğitim Temel Kanunu",
       "no": "1739",
       "ad": "Milli Eğitim Temel Kanunu",
-      "kaynakMadde": 62
+      "kaynakMadde": "ek1"
     },
     {
       "tip": "tarihli_sayili",

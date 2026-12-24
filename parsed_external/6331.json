@@ -1152,7 +1152,20 @@
             },
             {
               "no": 3,
-              "metin": "Askeri işyerleriyle yurt güvenliği için gerekli maddeler üretilen işyerlerinin denetim ve teftişi konusu ve sonuçlarına ait işlemler, Millî Savunma Bakanlığı ve Bakanlıkça birlikte hazırlanacak yönetmeliğe göre yürütülür.\nBakanlığın inceleme, kontrol, denetim yetki ve sorumluluğu\nMADDE 24/A- (Ek: 25/1/2024-7495/9 md.)",
+              "metin": "Askeri işyerleriyle yurt güvenliği için gerekli maddeler üretilen işyerlerinin denetim ve teftişi konusu ve sonuçlarına ait işlemler, Millî Savunma Bakanlığı ve Bakanlıkça birlikte hazırlanacak yönetmeliğe göre yürütülür.\nBakanlığın inceleme, kontrol, denetim yetki ve sorumluluğu",
+              "bentler": []
+            }
+          ],
+          "atiflar": []
+        },
+        {
+          "no": "24-a",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 25/1/2024-7495/9 md.)",
               "bentler": []
             },
             {
@@ -1178,7 +1191,7 @@
               "tarih": "10/6/1949",
               "no": "5442",
               "ad": "İl İdaresi Kanunu",
-              "kaynakMadde": 24
+              "kaynakMadde": "24-a"
             },
             {
               "tip": "tarihli_sayili",
@@ -1186,7 +1199,7 @@
               "tarih": "4/7/1934",
               "no": "2559",
               "ad": "Polis Vazife ve Salâhiyet Kanunu",
-              "kaynakMadde": 24
+              "kaynakMadde": "24-a"
             },
             {
               "tip": "tarihli_sayili",
@@ -1194,30 +1207,31 @@
               "tarih": "10/2/1954",
               "no": "6245",
               "ad": "Harcırah Kanunu",
-              "kaynakMadde": 24
+              "kaynakMadde": "24-a"
             },
             {
               "tip": "sayili",
               "ham": "5442 sayılı İl İdaresi Kanunu",
               "no": "5442",
               "ad": "İl İdaresi Kanunu",
-              "kaynakMadde": 24
+              "kaynakMadde": "24-a"
             },
             {
               "tip": "sayili",
               "ham": "2559 sayılı Polis Vazife ve Salâhiyet Kanunu",
               "no": "2559",
               "ad": "Polis Vazife ve Salâhiyet Kanunu",
-              "kaynakMadde": 24
+              "kaynakMadde": "24-a"
             },
             {
               "tip": "sayili",
               "ham": "6245 sayılı Harcırah Kanunu",
               "no": "6245",
               "ad": "Harcırah Kanunu",
-              "kaynakMadde": 24
+              "kaynakMadde": "24-a"
             }
-          ]
+          ],
+          "etiket": "Madde 24/A"
         },
         {
           "no": 25,
@@ -1261,7 +1275,20 @@
             },
             {
               "no": 8,
-              "metin": "(Ek: 4/4/2015-6645/2 md.) İşyerinde durdurulan işlerde izinsiz çalışma yaptıran işveren veya işveren vekillerine üç yıldan beş yıla kadar hapis cezası verilir.\nÖlümlü iş kazası sebebiyle kamu ihalesinden yasaklama\nMADDE 25/A – (Ek: 4/4/2015-6645/3 md.)\nÖlümlü iş kazası meydana gelen maden işyerlerinde kusuru yargı kararı ile tespit edilen işveren, mahkeme tarafından iki yıl süreyle kamu ihalelerine katılmaktan 5/1/2002 tarihli ve 4735 sayılı Kamu İhale Sözleşmeleri Kanununun 26 ncı maddesinin ikinci fıkrasında sayılanlarla birlikte yasaklanır. Kararın bir örneği işverenin siciline işlenmek üzere Kamu İhale Kurumuna gönderilir ve Kurumun internet sayfasında ilan edilir.\nİdari para cezaları ve uygulanması",
+              "metin": "(Ek: 4/4/2015-6645/2 md.) İşyerinde durdurulan işlerde izinsiz çalışma yaptıran işveren veya işveren vekillerine üç yıldan beş yıla kadar hapis cezası verilir.\nÖlümlü iş kazası sebebiyle kamu ihalesinden yasaklama",
+              "bentler": []
+            }
+          ],
+          "atiflar": []
+        },
+        {
+          "no": "25-a",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 4/4/2015-6645/3 md.)\nÖlümlü iş kazası meydana gelen maden işyerlerinde kusuru yargı kararı ile tespit edilen işveren, mahkeme tarafından iki yıl süreyle kamu ihalelerine katılmaktan 5/1/2002 tarihli ve 4735 sayılı Kamu İhale Sözleşmeleri Kanununun 26 ncı maddesinin ikinci fıkrasında sayılanlarla birlikte yasaklanır. Kararın bir örneği işverenin siciline işlenmek üzere Kamu İhale Kurumuna gönderilir ve Kurumun internet sayfasında ilan edilir.\nİdari para cezaları ve uygulanması",
               "bentler": []
             }
           ],
@@ -1272,16 +1299,17 @@
               "tarih": "5/1/2002",
               "no": "4735",
               "ad": "Kamu İhale Sözleşmeleri Kanunu",
-              "kaynakMadde": 25
+              "kaynakMadde": "25-a"
             },
             {
               "tip": "sayili",
               "ham": "4735 sayılı Kamu İhale Sözleşmeleri Kanunu",
               "no": "4735",
               "ad": "Kamu İhale Sözleşmeleri Kanunu",
-              "kaynakMadde": 25
+              "kaynakMadde": "25-a"
             }
-          ]
+          ],
+          "etiket": "Madde 25/A"
         },
         {
           "no": 26,
@@ -1745,9 +1773,22 @@
                 },
                 {
                   "harf": "ç",
-                  "metin": "77, 78, 79, 80, 81, 83, 84, 85, 86, 87, 88, 89, 95, 105 ve geçici 2 nci maddeler.\n4857 sayılı Kanunun 4 üncü maddesinin birinci fıkrasının (f) bendinde yer alan “İş sağlığı ve güvenliği hükümleri saklı kalmak üzere” ifadesi ile 98 inci maddesinin birinci fıkrasında yer alan “85 inci madde kapsamındaki işyerlerinde ise çalıştırılan her işçi için bin Yeni Türk Lirası,” ifadesi metinden çıkartılmıştır.\nEK MADDE 1 – (Ek: 2/7/2018-KHK-703/210 md.) (İptal:Anayasa Mahkemesinin 7/12/2023 Tarihli ve E: 2021/125, K: 2023/213 Sayılı Kararı ile) (Yeniden Düzenleme:18/6/2025-7551/19 md.)"
+                  "metin": "77, 78, 79, 80, 81, 83, 84, 85, 86, 87, 88, 89, 95, 105 ve geçici 2 nci maddeler.\n4857 sayılı Kanunun 4 üncü maddesinin birinci fıkrasının (f) bendinde yer alan “İş sağlığı ve güvenliği hükümleri saklı kalmak üzere” ifadesi ile 98 inci maddesinin birinci fıkrasında yer alan “85 inci madde kapsamındaki işyerlerinde ise çalıştırılan her işçi için bin Yeni Türk Lirası,” ifadesi metinden çıkartılmıştır."
                 }
               ]
+            }
+          ],
+          "atiflar": []
+        },
+        {
+          "no": "ek1",
+          "gecici": false,
+          "baslik": "",
+          "fikralar": [
+            {
+              "no": 1,
+              "metin": "(Ek: 2/7/2018-KHK-703/210 md.) (İptal:Anayasa Mahkemesinin 7/12/2023 Tarihli ve E: 2021/125, K: 2023/213 Sayılı Kararı ile) (Yeniden Düzenleme:18/6/2025-7551/19 md.)",
+              "bentler": []
             },
             {
               "no": 1,
@@ -1755,7 +1796,8 @@
               "bentler": []
             }
           ],
-          "atiflar": []
+          "atiflar": [],
+          "etiket": "Ek Madde 1"
         },
         {
           "no": 1,
@@ -2125,7 +2167,7 @@
       "tarih": "10/6/1949",
       "no": "5442",
       "ad": "İl İdaresi Kanunu",
-      "kaynakMadde": 24
+      "kaynakMadde": "24-a"
     },
     {
       "tip": "tarihli_sayili",
@@ -2133,7 +2175,7 @@
       "tarih": "4/7/1934",
       "no": "2559",
       "ad": "Polis Vazife ve Salâhiyet Kanunu",
-      "kaynakMadde": 24
+      "kaynakMadde": "24-a"
     },
     {
       "tip": "tarihli_sayili",
@@ -2141,28 +2183,28 @@
       "tarih": "10/2/1954",
       "no": "6245",
       "ad": "Harcırah Kanunu",
-      "kaynakMadde": 24
+      "kaynakMadde": "24-a"
     },
     {
       "tip": "sayili",
       "ham": "5442 sayılı İl İdaresi Kanunu",
       "no": "5442",
       "ad": "İl İdaresi Kanunu",
-      "kaynakMadde": 24
+      "kaynakMadde": "24-a"
     },
     {
       "tip": "sayili",
       "ham": "2559 sayılı Polis Vazife ve Salâhiyet Kanunu",
       "no": "2559",
       "ad": "Polis Vazife ve Salâhiyet Kanunu",
-      "kaynakMadde": 24
+      "kaynakMadde": "24-a"
     },
     {
       "tip": "sayili",
       "ham": "6245 sayılı Harcırah Kanunu",
       "no": "6245",
       "ad": "Harcırah Kanunu",
-      "kaynakMadde": 24
+      "kaynakMadde": "24-a"
     },
     {
       "tip": "tarihli_sayili",
@@ -2170,14 +2212,14 @@
       "tarih": "5/1/2002",
       "no": "4735",
       "ad": "Kamu İhale Sözleşmeleri Kanunu",
-      "kaynakMadde": 25
+      "kaynakMadde": "25-a"
     },
     {
       "tip": "sayili",
       "ham": "4735 sayılı Kamu İhale Sözleşmeleri Kanunu",
       "no": "4735",
       "ad": "Kamu İhale Sözleşmeleri Kanunu",
-      "kaynakMadde": 25
+      "kaynakMadde": "25-a"
     },
     {
       "tip": "sayili",
