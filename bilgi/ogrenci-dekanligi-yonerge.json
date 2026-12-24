@@ -42,7 +42,8 @@
      "soru": "Öğrenci Dekanlığı hangi ofislere bağlı?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-dekanligi-yonerge_madde_2": {
    "hash": "7c7e16cd42d6",
@@ -78,7 +79,8 @@
      "soru": "Öğrenci Dekanlığı nasıl çalışıyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-dekanligi-yonerge_madde_3": {
    "hash": "d728f95460d3",
@@ -237,8 +239,49 @@
     {
      "soru": "Senato ne demek?",
      "kural": 14
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi'nde fakülte, enstitü, yüksekokul, konservatuar ve meslek yüksekokulu gibi birimler ne adla anılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğrencilerin görüş ve önerilerini Öğrenci Dekanlığı'na iletmek için hangi kurul kurulur?",
+     "kural": 13
+    },
+    {
+     "soru": "Öğrenci Dekanlığı bünyesinde hangi ofisler faaliyet gösterir?",
+     "kural": 8
+    },
+    {
+     "soru": "Üniversite bünyesinde yürütülen veya geliştirilmesi planlanan akademik, disiplinler arası, ortak, bütünleşik, kısa süreli veya uluslararası eğitim çalışmalarına ne ad verilir?",
+     "kural": 10
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi Öğrenci Dekanlığı kısaca hangi isimle ifade edilir?",
+     "kural": 5
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi Öğrenci Dekan Yardımcısı kısaca hangi isimle ifade edilir?",
+     "kural": 4
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi Rektörü kısaca hangi isimle ifade edilir?",
+     "kural": 11
+    },
+    {
+     "soru": "Eğitimden sorumlu Rektör Yardımcısı kısaca hangi isimle ifade edilir?",
+     "kural": 12
+    },
+    {
+     "soru": "Farklı akademik ve idari birimlerden öğretim üyeleri ve idari personelden oluşan kurula ne ad verilir?",
+     "kural": 2
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi kısaca hangi isimle ifade edilir?",
+     "kural": 16
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-dekanligi-yonerge_madde_5": {
    "hash": "b6e79dd48ee7",
@@ -302,7 +345,8 @@
      "soru": "Dekanlık öğrenci bilgilerini nasıl korumalı?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-dekanligi-yonerge_madde_6": {
    "hash": "5d27411744ad",
@@ -348,7 +392,8 @@
      "soru": "Dekan ne zaman çalışma grubu kurabilir?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-dekanligi-yonerge_madde_7": {
    "hash": "b1bad3b1b710",
@@ -424,7 +469,8 @@
      "soru": "Öğrenci Dekanı akademik konularda kime rapor verir?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-dekanligi-yonerge_madde_8": {
    "hash": "e6a6fd958213",
@@ -488,7 +534,8 @@
      "soru": "Dekan yoksa kim onun yerine geçer?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-dekanligi-yonerge_madde_9": {
    "hash": "abd21bf52650",
@@ -538,7 +585,8 @@
      "soru": "Ofis koordinatörü neyi dekanlıkta bildirir?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-dekanligi-yonerge_madde_10": {
    "hash": "19a505b60d15",
@@ -657,7 +705,8 @@
      "soru": "Diğer konularda ne yapılıyor?",
      "kural": 10
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-dekanligi-yonerge_madde_11": {
    "hash": "4e773a436b34",
@@ -767,8 +816,17 @@
     {
      "soru": "Yabancı öğrencilerle ilgili önerileri kimler hazırlar?",
      "kural": 9
+    },
+    {
+     "soru": "Danışma Kurulu bir akademik yılda en az kaç kez toplanır?",
+     "kural": 5
+    },
+    {
+     "soru": "Üniversiteye uyarlanabilecek modelleri önermek için hangi gelişmeler değerlendirilir?",
+     "kural": 10
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-dekanligi-yonerge_madde_12": {
    "hash": "116850eb1d94",
@@ -861,7 +919,8 @@
      "soru": "Diğer üniversitelerden iyi örnekler nasıl alınıyor?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-dekanligi-yonerge_madde_14": {
    "hash": "db2ee6c6447f",
@@ -958,7 +1017,8 @@
      "soru": "Rektörden gelen görevleri kim yerine getiriyor?",
      "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-dekanligi-yonerge_madde_15": {
    "hash": "e528137214fa",
@@ -1101,7 +1161,8 @@
      "soru": "Dekan başka ne görev verirse onu da yapıyor mu?",
      "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-dekanligi-yonerge_madde_17": {
    "hash": "dcb06695bcea",
@@ -1198,7 +1259,8 @@
      "soru": "Dekan ofise ek görev verebilir mi?",
      "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-dekanligi-yonerge_madde_18": {
    "hash": "f92c89ec22df",
@@ -1291,7 +1353,8 @@
      "soru": "Dekan tarafından verilen başka işleri kim yapar?",
      "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-dekanligi-yonerge_madde_19": {
    "hash": "e954fbf9c0fb",
@@ -1375,8 +1438,21 @@
     {
      "soru": "Çift diploma programı hakkında bilgi almak için nereye başvurabilirim?",
      "kural": 7
+    },
+    {
+     "soru": "Çift diploma ve ortak diploma programlarının nasıl yürütüldüğünü takip etmek ve ilgili birimler arasında koordinasyon sağlamak hangi ofise düşer?",
+     "kural": 2
+    },
+    {
+     "soru": "Öğrencinin akademik veya idari sorunlarının çözümünde ilgili birimler arasında koordinasyon sağlamak hangi ofise aittir?",
+     "kural": 6
+    },
+    {
+     "soru": "Dekan tarafından verilen diğer görevleri yerine getirmek hangi ofisin sorumluluğundadır?",
+     "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-dekanligi-yonerge_madde_20": {
    "hash": "fbe2f9f783ca",
@@ -1433,7 +1509,8 @@
      "soru": "Bilgilerim gizli tutulur mu?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-dekanligi-yonerge_madde_21": {
    "hash": "cb3782835521",
@@ -1469,7 +1546,8 @@
      "soru": "Rektörlük ne düzenler?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-dekanligi-yonerge_madde_22": {
    "hash": "a2750418aaa2",

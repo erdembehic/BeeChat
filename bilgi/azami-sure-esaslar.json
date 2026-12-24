@@ -40,8 +40,13 @@
     {
      "soru": "kayıt başlangıç tarihimden 7 yıl oldu, mezun olamadıysam ne yaparım?",
      "kural": 1
+    },
+    {
+     "soru": "Lisans eğitimine başladığı tarihten itibaren 7 yıl geçmiş ama hala mezun olamayan son sınıf öğrencileri için hangi işlemler yapılır?",
+     "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "azami-sure-esaslar_madde_b2": {
    "hash": "55e10525c6f9",
@@ -195,8 +200,25 @@
     {
      "soru": "Senato ve Yükseköğretim Kurulu onaylıyorsa uzun süre kayıtsız kalınca ne olur?",
      "kural": 14
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi'nde lisans eğitiminin azami süresi kaç yıldır?",
+     "kural": 1
+    },
+    {
+     "soru": "2014-2015 güz yarıyılı sonrası kayıt olan öğrencilerin azami öğrenim süresi ne zaman başlar?",
+     "kural": 3
+    },
+    {
+     "soru": "Farklı bir programa yatay geçiş yapan öğrencinin azami süresi nasıl hesaplanır?",
+     "kural": 8
+    },
+    {
+     "soru": "Dikey Geçiş Sınavıyla ITU'ye kayıt olan öğrencinin azami süresi nasıl hesaplanır?",
+     "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "azami-sure-esaslar_madde_b3": {
    "hash": "d7587d998bdc",
@@ -452,8 +474,25 @@
     {
      "soru": "Dersin içeriği değişirse başka dersten sınava girebilir miyim?",
      "kural": 22
+    },
+    {
+     "soru": "Azami süreyi doldurup mezun olamayan ve devam şartı aranmayan bir öğrencinin notunu kimin belirlemesi gerekir?",
+     "kural": 11
+    },
+    {
+     "soru": "Azami süreyi doldurup mezun olamayan bir öğrenci, ek süre içinde veya sınırsız sınav hakkıyla sınava girerken mazeret sınavı yapabilir mi?",
+     "kural": 19
+    },
+    {
+     "soru": "Azami süreyi doldurup mezun olamayan öğrencilerle ilgili bu esaslarda yer almayan bir durum ortaya çıkarsa hangi kurallar uygulanır?",
+     "kural": 23
+    },
+    {
+     "soru": "Azami süreyi doldurup mezun olamayan öğrenciler için bu esaslar hangi eğitim yılının yaz öğretimi sonundan itibaren geçerlidir?",
+     "kural": 24
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

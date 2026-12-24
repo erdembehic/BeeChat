@@ -35,7 +35,8 @@
      "soru": "Yurtta kalmak için hangi belgeler gerekir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-yonerge_madde_2": {
    "hash": "f5d1d4996320",
@@ -71,7 +72,8 @@
      "soru": "Yurt denetimi bu yönergeye mi bağlı?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-yonerge_madde_3": {
    "hash": "85f39635cb82",
@@ -99,7 +101,8 @@
      "soru": "Yükseköğretim Kanununun hangi maddeleri bu yönerge için referans gösteriyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-yonerge_madde_4": {
    "hash": "be4e462951cc",
@@ -196,7 +199,8 @@
      "soru": "Yurt personeli kimler?",
      "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-yonerge_madde_5": {
    "hash": "a962f3d10a10",
@@ -271,7 +275,8 @@
      "soru": "Yurt Müdürleri Yurtlar Yönetim Kurulu ne işe yarar?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-yonerge_madde_6": {
    "hash": "49902f1c5a8e",
@@ -377,8 +382,13 @@
     {
      "soru": "Yurt fiyatları kim tarafından belirleniyor?",
      "kural": 7
+    },
+    {
+     "soru": "Yurt ücreti her yıl ne zaman ve kimin tarafından belirlenip duyurulur?",
+     "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-yonerge_madde_7": {
    "hash": "73e57be702c1",
@@ -455,8 +465,21 @@
     {
      "soru": "Yurt yöneticileri kararlardan kim tarafından haberdar ediliyor?",
      "kural": 4
+    },
+    {
+     "soru": "Yurtların yönetiminin nasıl yürütüldüğünden ve yönergenin uygulanmasından kim sorumludur?",
+     "kural": 2
+    },
+    {
+     "soru": "Yurtların yönetiminin nasıl yürütüldüğünden ve yönergenin uygulanmasından kim sorumludur?",
+     "kural": 3
+    },
+    {
+     "soru": "Yurtlar Koordinatörü’nün bu yönergede belirtilen diğer görevleri yerine getirmesi gerekir mi?",
+     "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-yonerge_madde_8": {
    "hash": "01d1b4300751",
@@ -542,7 +565,8 @@
      "soru": "Üst yöneticiler size barınma ile ilgili başka görev verirlerse ne oluyor?",
      "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-yonerge_madde_9": {
    "hash": "85da3954418c",
@@ -703,7 +727,8 @@
      "soru": "Yurt müdürü yönergeden başka hangi görevleri yapar?",
      "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-yonerge_madde_11": {
    "hash": "c1c097b5a913",
@@ -849,8 +874,25 @@
     {
      "soru": "Yedek listede olan öğrenci ne zaman yurt başvurusu yapmalı?",
      "kural": 12
+    },
+    {
+     "soru": "8. dönem sonu veya dönem sonunda yurtta boşluk olursa, yurt geçişi kimler tarafından ve hangi sıraya göre yapılır?",
+     "kural": 8
+    },
+    {
+     "soru": "Kayıtlı olduğu bölümün kampüsü ile yurtunun bulunduğu kampüs farklıysa, başka bir öğrenciyle yurt yerini nasıl değiştirebilirim?",
+     "kural": 9
+    },
+    {
+     "soru": "Yeni kazanılan lisans veya ön lisans öğrencilerine yurt kontenjanının yüzde kaçı ayrılır?",
+     "kural": 13
+    },
+    {
+     "soru": "Yurt yedek listesinde olan ve eğitimine devam eden lisans veya ön lisans öğrencilerine kalan kontenjanın yüzde kaçı verilir?",
+     "kural": 14
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-yonerge_madde_12": {
    "hash": "50c1919fa5e7",
@@ -988,8 +1030,37 @@
     {
      "soru": "Kronik hastalığım varsa rapor vermem gerekir mi?",
      "kural": 7
+    },
+    {
+     "soru": "Yurt başvurusu yaparken e-Devlet üzerinden alacağın sabıka kaydı belgesi hangisidir?",
+     "kural": 4
+    },
+    {
+     "soru": "Yurt başvurusu yaparken e-Devlet üzerinden alacağın tarihçeli yerleşim yeri raporunda kimlerin bilgilerinin de yer alması gerekir?",
+     "kural": 5
+    },
+    {
+     "soru": "Yurt başvurusu yaparken sağlık raporunda hangi hastalığın bulunmadığının gösterilmesi gerekir?",
+     "kural": 6
+    },
+    {
+     "soru": "Yurt başvurusu yaparken şehit yakını, gazi yakını veya engellilik gibi özel durumları belgelemek için hangi belgelere ihtiyacın var?",
+     "kural": 10
+    },
+    {
+     "soru": "Yurt başvurusu yaparken doldurman gereken bilgi formunun adı nedir?",
+     "kural": 11
+    },
+    {
+     "soru": "Yurt başvurusu yaparken imzalaman gereken taahhütname nedir?",
+     "kural": 12
+    },
+    {
+     "soru": "Kaç yaşını doldurmuş lisans öğrencileri ve kaç yaşını doldurmuş lisansüstü öğrenciler yurtlara kabul edilmez?",
+     "kural": 14
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-yonerge_madde_13": {
    "hash": "e58bbd1167f5",
@@ -1196,8 +1267,37 @@
     {
      "soru": "Yurt kurallarına uymayan öğrenci çıkarılabilir mi?",
      "kural": 21
+    },
+    {
+     "soru": "Yurt başvurularında asil listeye nasıl girilir ve puanlama nasıl yapılır?",
+     "kural": 11
+    },
+    {
+     "soru": "Asil listeye giremeyen öğrenciler nerede yer alır?",
+     "kural": 12
+    },
+    {
+     "soru": "Yurtlarda boşluk olduğunda yedek listeden kimler önce yerleştirilir?",
+     "kural": 13
+    },
+    {
+     "soru": "Yurt başvuru sonuçlarını ve yedek sıralamayı nereden takip edebilirim?",
+     "kural": 14
+    },
+    {
+     "soru": "Yurt hakkı kazanıp ödemeyi yapmayan veya 10 gün içinde yerleşmeyen öğrencinin kaydı nasıl iptal edilir?",
+     "kural": 15
+    },
+    {
+     "soru": "Yurt hakkı kazanıp yerleşmeyen ve kaydı iptal edilen öğrenci tekrar nasıl başvuru yapabilir?",
+     "kural": 16
+    },
+    {
+     "soru": "İstanbul’da ikamet eden ve komşu illere sınırlı ilçelerde yaşayan öğrencilerin yurt başvuruları nasıl değerlendirilir?",
+     "kural": 17
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-yonerge_madde_14": {
    "hash": "3c3cba2a9bfb",
@@ -1357,8 +1457,37 @@
     {
      "soru": "20 günden fazla izin alırım ne olur?",
      "kural": 9
+    },
+    {
+     "soru": "Ders programında yüz yüze ders bulunmayan günlerde yurtta kalmayan öğrenci, bu durumu dönem başında belgeleyerek Yurt Müdürlüğüne bildirirse, bu günler evci izni süresinden düşülür mü?",
+     "kural": 10
+    },
+    {
+     "soru": "Üniversite tarafından düzenlenen kurs, seminer, spor, şenlik, sinema, konser veya sosyal etkinlikler nedeniyle yurda geç giriş yapmak için hangi belgenin Yurt Müdürüne teslim edilmesi gerekir?",
+     "kural": 11
+    },
+    {
+     "soru": "Sistem üzerinden kampüste olduğu tespit edilen bir öğrenci, yurda giriş saatinden sonra yurda gelirse geç sayılabilir mi?",
+     "kural": 12
+    },
+    {
+     "soru": "Kampüs dışından kampüse giriş saati yurda giriş saatinden sonra ise öğrenci geç sayılabilir mi?",
+     "kural": 13
+    },
+    {
+     "soru": "Hafta içi yurtlara giriş saati kaçtır?",
+     "kural": 14
+    },
+    {
+     "soru": "Hafta sonu yurtlara giriş saati kaçtır?",
+     "kural": 15
+    },
+    {
+     "soru": "Bir yarıyıl içerisinde hafta sonları ve resmi tatiller hariç, mazeretsiz olarak en fazla kaç gün izin alınabilir?",
+     "kural": 16
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-yonerge_madde_15": {
    "hash": "8a421485ea80",
@@ -1479,8 +1608,17 @@
     {
      "soru": "Geçiş yapıp başka bölüme geçtiğimde yurt sürem nasıl hesaplanır?",
      "kural": 9
+    },
+    {
+     "soru": "Yeni eğitim-öğretim yılında yurtta kalmaya devam etmek için kayıt yenileme ücretini hangi sürede ödemeliyim ve başvurumu nasıl yapmalıyım?",
+     "kural": 10
+    },
+    {
+     "soru": "Yurtta kalma süresi için belirlenen tarih aralığı değiştirilebilir mi veya ek süre talep edilebilir mi?",
+     "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-yonerge_madde_16": {
    "hash": "a545c3eae6a3",
@@ -1588,7 +1726,8 @@
      "soru": "bu not kuralı hangi sene başlayan öğrenciler için geçerli?",
      "kural": 9
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-yonerge_madde_17": {
    "hash": "a50aba40ec88",
@@ -1720,8 +1859,13 @@
     {
      "soru": "Sağlık için uygun değilse yurt kapatılır mı?",
      "kural": 12
+    },
+    {
+     "soru": "Yurt kapatıldığında öğrenciler ne kadar sürede yurdu boşaltmalıdır?",
+     "kural": 10
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-yonerge_madde_18": {
    "hash": "501ff93bda3e",
@@ -1766,8 +1910,13 @@
     {
      "soru": "Yurtta kesin çıkarma cezası alabilir miyim?",
      "kural": 3
+    },
+    {
+     "soru": "Yurtta kalan bir öğrenciye verilebilecek disiplin cezaları nelerdir?",
+     "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-yonerge_madde_19": {
    "hash": "2be55b5514d9",
@@ -1908,8 +2057,41 @@
     {
      "soru": "Ziyaretçimi izinli saat dışında getirirsem ne olur?",
      "kural": 3
+    },
+    {
+     "soru": "Yurtta davranışımda dikkatli olmam gerektiğini Yurt Müdürü tarafından sözlü olarak bildirilmemişse, bu ne tür bir uyarma sayılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurtta davranışımda dikkatli olmam gerektiğini yazılı olarak bildirilmemişse, bu ne tür bir uyarma sayılır?",
+     "kural": 2
+    },
+    {
+     "soru": "Yatakhanenin dışında pijama, gecelik veya uygun olmayan giysilerle dolaşmak, yurt içinde hangi tür bir kural ihlali sayılır?",
+     "kural": 6
+    },
+    {
+     "soru": "Yurt içinde bina ve eşyaların temizliğine özen göstermemek, hangi tür bir kural ihlali sayılır?",
+     "kural": 7
+    },
+    {
+     "soru": "Su, elektrik ve havagazı gibi maddelerin kullanımında savurganlık yapmak, hangi tür bir kural ihlali sayılır?",
+     "kural": 9
+    },
+    {
+     "soru": "Şahsi eşyalarımı yurt yönetiminin belirlediği düzene uygun olarak yerleştirmezsem, hangi tür bir kural ihlali sayılır?",
+     "kural": 12
+    },
+    {
+     "soru": "Yukarıda sayılan davranışlara benzer hallerle hareket etmek, hangi tür bir kural ihlali sayılır?",
+     "kural": 13
+    },
+    {
+     "soru": "Yurtta uygulanan uyarma türleri hangi iki şekilde uygulanır?",
+     "kural": 15
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-yonerge_madde_20": {
    "hash": "06ba24c6b0fe",
@@ -2071,8 +2253,49 @@
     {
      "soru": "Yurda geç girersem ceza alırım mı?",
      "kural": 16
+    },
+    {
+     "soru": "Yurtta ortak oda, banyo, mutfak, etüt odası veya dinlenme alanlarını kullanırken yönetim tarafından belirlenen saat aralıklarına uymamak ne anlama gelir?",
+     "kural": 2
+    },
+    {
+     "soru": "Yurt yönetimi gerekli gördüğü zamanlarda dolabını, sandığını, valizini veya koli gibi özel eşyalarını denetime açmak istememek ne anlama gelir?",
+     "kural": 3
+    },
+    {
+     "soru": "Yurtta yemek yemek için yönetimin gösterdiği yerlerden başka bir yerde yemek yemek ne anlama gelir?",
+     "kural": 4
+    },
+    {
+     "soru": "Yurtta ayrılan yerler dışında elektrikli araç veya gereç kullanarak elektrik tüketimine veya arızaya neden olmak ne anlama gelir?",
+     "kural": 5
+    },
+    {
+     "soru": "Yurt içinde bir şey satmak, reklam yapmak veya bağış toplamak ne anlama gelir?",
+     "kural": 8
+    },
+    {
+     "soru": "Yurt araç ve gereçlerini veya hizmetlerini kendi özel işlerinde kullanmak ne anlama gelir?",
+     "kural": 10
+    },
+    {
+     "soru": "Yurdun herhangi bir yerine müstehcen resimler çizmek veya asmak ne anlama gelir?",
+     "kural": 11
+    },
+    {
+     "soru": "Yurtta bulunması gerekli zamanlarda izinsiz yurttan ayrılmak ne anlama gelir?",
+     "kural": 13
+    },
+    {
+     "soru": "İzin dönüş belgesini getirmemek ne anlama gelir?",
+     "kural": 14
+    },
+    {
+     "soru": "Yukarıda sayılan davranışlara benzer hallerde bulunmak ne anlama gelir?",
+     "kural": 17
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-yonerge_madde_21": {
    "hash": "45b19d025f12",
@@ -2224,8 +2447,45 @@
     {
      "soru": "Aynı hatayı tekrar etmek cezayı artırır mı?",
      "kural": 15
+    },
+    {
+     "soru": "Yurt içinde arkadaşına saldırıya girmek, hakaret etmek ya da tehdit etmek gibi davranışlarda bulunursam ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Yurt içinde kumar aleti bulundurmak veya kumar oynamak durumunda ne olur?",
+     "kural": 4
+    },
+    {
+     "soru": "Yurt yöneticisinin asadığı duyuruları yırtmak, üzerine yazı yazmak ya da bozmak durumunda ne olur?",
+     "kural": 8
+    },
+    {
+     "soru": "Yurt görevcilerinin işini zorlaştırırsam ne olur?",
+     "kural": 9
+    },
+    {
+     "soru": "Yurdun giriş ve çıkış saatlerine uymamak durumunda ne olur?",
+     "kural": 10
+    },
+    {
+     "soru": "Yurt öğrencisi olmayan bir kişiyi yurda sokmak veya yurt imkanlarından yararlanmasını sağlamak durumunda ne olur?",
+     "kural": 12
+    },
+    {
+     "soru": "Bir ay içinde 3 kez mazeretsiz geç giriş yapıp aynı davranışı sonraki aylarda da tekrarlamak durumunda ne olur?",
+     "kural": 13
+    },
+    {
+     "soru": "Yurt kurallarına aykırı benzer davranışlarda bulunmak durumunda ne olur?",
+     "kural": 14
+    },
+    {
+     "soru": "Bu tür davranışlar için ceza vermek yetkili kimdir?",
+     "kural": 16
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-yonerge_madde_22": {
    "hash": "cffae3099116",
@@ -2436,8 +2696,57 @@
     {
      "soru": "Kesin çıkarıldıktan sonra tekrar yurtta kalabilir miyim?",
      "kural": 1
+    },
+    {
+     "soru": "Yurt binasının bir kısmını veya tamamını dernek, kulüp gibi çalışmalar için işgal etmek kesin çıkarma nedeni olur mu?",
+     "kural": 3
+    },
+    {
+     "soru": "Yurt binasının içinde veya dışında güvenlik kuvvetlerine karşı çıkmak, hakaret etmek veya silah kullanmak kesin çıkarma sonucu doğurur mu?",
+     "kural": 4
+    },
+    {
+     "soru": "Yasa dışı örgütlere yardım etmek veya onların faaliyetlerine katılmak yurtlardan kesin çıkarma nedeni olur mu?",
+     "kural": 6
+    },
+    {
+     "soru": "Yukarıda sayılan yasaklı fiillerden birine teşebbüste bulunmak veya buna katılmak kesin çıkarma cezası getirir mi?",
+     "kural": 8
+    },
+    {
+     "soru": "Bu yasaklı fiilleri kendi kaldığı yurt dışında başka bir yurtta işlemek kesin çıkarma nedeni olur mu?",
+     "kural": 9
+    },
+    {
+     "soru": "Yurtlara girmesi yasaklanmış bir öğrenci bu yasağa uymaması halinde kesin çıkarma cezası alabilir mi?",
+     "kural": 10
+    },
+    {
+     "soru": "Sağlık raporu hariç geçerli bir mazeret olmadan 20 günden fazla yurda gelmemek kesin çıkarma nedeni olur mu?",
+     "kural": 13
+    },
+    {
+     "soru": "Yukarıda sayılan fiillere benzer davranışlarda bulunmak kesin çıkarma cezası alınır mı?",
+     "kural": 14
+    },
+    {
+     "soru": "Kusurlu bir davranış yüzünden yurttan sürekli olarak çıkarılmak için ne olur?",
+     "kural": 22
+    },
+    {
+     "soru": "Yurttan kesin olarak çıkarılan öğrenci tekrar üniversite yurtlarına alınabilir mi?",
+     "kural": 23
+    },
+    {
+     "soru": "Kaç gün üst üste yurda gelmeyen öğrencinin yurt ilişkisi kesilir?",
+     "kural": 24
+    },
+    {
+     "soru": "Bir yarıyılda kaç günden fazla yurda gelmemek yurt ilişkisinin kesilmesine neden olur?",
+     "kural": 25
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-yonerge_madde_23": {
    "hash": "e10df5849119",
@@ -2585,8 +2894,45 @@
     {
      "soru": "Cezamı yazılı olarak bana mı iletilir?",
      "kural": 14
+    },
+    {
+     "soru": "Yurtta bir şeyler yaptığını sanıyorum ve ceza alabilirim. Ceza verilmeden önce benim sözümü alır mıyız?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurt müdürü bana ceza vermek istiyorsa, ne hakkında ceza alacağımı yazılı olarak mı öğrenmeli ve benim savunma hakkıma mı izin vermeli?",
+     "kural": 2
+    },
+    {
+     "soru": "Yurt müdürü işlemleri bitiremezse, en fazla kaç iş günü süre uzatabilir?",
+     "kural": 9
+    },
+    {
+     "soru": "Yurt müdürüyle ilgili bir durum var ve ona verilecek ceza gerekiyorsa, kim karar verir?",
+     "kural": 10
+    },
+    {
+     "soru": "Birini kızdırarak bir şeyler yaptırmışsam, ben de aynı cezayı alabilir miyim?",
+     "kural": 11
+    },
+    {
+     "soru": "Yurtta kaldığım sürede aynı hatayı tekrar etsem, cezam daha ağırlaşır mı?",
+     "kural": 12
+    },
+    {
+     "soru": "Farklı hatalar yüzünden aynı cezayı üç kez alsam, cezam daha ağırlaşır mı?",
+     "kural": 13
+    },
+    {
+     "soru": "Davranışım iyiyse, alacağım ceza bir derece hafifletilebilir mi?",
+     "kural": 15
+    },
+    {
+     "soru": "Yurt müdürü tarafından alınan karar bana yazılı olarak mı iletilir?",
+     "kural": 16
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-yonerge_madde_24": {
    "hash": "aeb6d2a79555",
@@ -2718,8 +3064,17 @@
     {
      "soru": "Itiraz kabul edilirse cezam ne olur?",
      "kural": 10
+    },
+    {
+     "soru": "Yönetim Kurulu'nun verdiği disiplin cezası kararı sona ermez mi?",
+     "kural": 11
+    },
+    {
+     "soru": "Yurt disiplin cezasına karşı yargıya başvurabilir miyim?",
+     "kural": 12
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-yonerge_madde_25": {
    "hash": "b7267a3f70d8",
@@ -2928,8 +3283,65 @@
     {
      "soru": "Yaz döneminde bir haftadan az kalırsam ne kadar ücret öderim?",
      "kural": 22
+    },
+    {
+     "soru": "Yurt ücreti ne zaman ve nasıl ödenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurt ücreti ve teminat miktarını kim belirler?",
+     "kural": 2
+    },
+    {
+     "soru": "Teminat ücreti yurt ücretinin kaç katı olabilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Öğrenci ödemesini kaç gün içinde yapmalı?",
+     "kural": 6
+    },
+    {
+     "soru": "Ödemeyi yapmayan öğrenciye hangi ceza uygulanır?",
+     "kural": 7
+    },
+    {
+     "soru": "Belirtilen süre sonunda öğrenci ne ödemek zorundadır?",
+     "kural": 11
+    },
+    {
+     "soru": "Yurt ücretini ödemeyen öğrencilerle ne olur?",
+     "kural": 12
+    },
+    {
+     "soru": "Ayın ilk 10 gününe kadar yurta kayıt olan öğrenciden ne kadar ücret alınır?",
+     "kural": 14
+    },
+    {
+     "soru": "Ayın ilk 15 gününe kadar yurt terk eden öğrenciden ne kadar ücret alınır?",
+     "kural": 16
+    },
+    {
+     "soru": "Yurt eşyasına zarar veren öğrenci ne yapmalı?",
+     "kural": 18
+    },
+    {
+     "soru": "Zarar teminat ücretini aştığında ne olur?",
+     "kural": 19
+    },
+    {
+     "soru": "Bu farkı ödemeyen öğrencilerle ne olur?",
+     "kural": 20
+    },
+    {
+     "soru": "Teminat ücreti ne zaman geri verilir?",
+     "kural": 21
+    },
+    {
+     "soru": "Teminat ücreti ne için tutulur?",
+     "kural": 23
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-yonerge_madde_26": {
    "hash": "8cddc166cbe6",
@@ -2963,8 +3375,13 @@
     {
      "soru": "Yurt yönetimi hangi eşyaların kaybolmasından sorumlu tutulmaz?",
      "kural": 1
+    },
+    {
+     "soru": "Yurt müdürüne tutanakla teslim etmediğim para veya kıymetli eşyalar kaybolursa yurt yönetimi sorumlu mu?",
+     "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-yonerge_madde_27": {
    "hash": "da319a9a2733",
@@ -3000,7 +3417,8 @@
      "soru": "Yurt yönergesinde yoksa hangi kanun geçerli olur?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-yonerge_madde_28": {
    "hash": "24df3b2a8b8d",
@@ -3043,7 +3461,8 @@
      "soru": "Yönetimi kim üstleniyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-yonerge_madde_30": {
    "hash": "36e612a4be49",
@@ -3079,7 +3498,8 @@
      "soru": "2023-2024 yılında hangi kurallar geçerli olur?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

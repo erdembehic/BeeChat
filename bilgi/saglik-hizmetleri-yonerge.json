@@ -67,7 +67,8 @@
      "soru": "Çalışanın bakmakla yükümlü olduğu aile bireyleri bu yönergeye dahil mi?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "saglik-hizmetleri-yonerge_madde_3": {
    "hash": "39737595cce9",
@@ -188,8 +189,21 @@
     {
      "soru": "Mediko-sosyal merkez ne iş yapar?",
      "kural": 5
+    },
+    {
+     "soru": "Bu yönergede üniversite olarak hangi üniversite kastediliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu yönergede daire başkanı olarak kime atıfta bulunuluyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Bu yönergede şube müdürlüğü olarak hangi birim kastediliyor?",
+     "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "saglik-hizmetleri-yonerge_madde_5": {
    "hash": "fc0ce5b7ca38",
@@ -231,7 +245,8 @@
      "soru": "Ne zaman bir hastaneye yönlendiriliyorum?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "saglik-hizmetleri-yonerge_madde_6": {
    "hash": "b1938cc2df6a",
@@ -317,7 +332,8 @@
      "soru": "sağlık eğitimi alabilir miyim?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "saglik-hizmetleri-yonerge_madde_7": {
    "hash": "8dabed435020",
@@ -368,7 +384,8 @@
      "soru": "Dikişler çıkarılıyor mu?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "saglik-hizmetleri-yonerge_madde_8": {
    "hash": "14f062c99280",
@@ -425,7 +442,8 @@
      "soru": "Acil müdahale kimler tarafından yapılır?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "saglik-hizmetleri-yonerge_madde_9": {
    "hash": "b936766af151",
@@ -468,7 +486,8 @@
      "soru": "Mesai dışı etkinlikte sağlık ekibi onay nasıl alınıyor?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "saglik-hizmetleri-yonerge_madde_10": {
    "hash": "921b55f62da5",
@@ -511,7 +530,8 @@
      "soru": "Öğle tatili sırasında acil bir durum olursa kim birimde hazır bekliyor?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "saglik-hizmetleri-yonerge_madde_11": {
    "hash": "a683e052b577",
@@ -557,7 +577,8 @@
      "soru": "Ne zaman başka bir kuruma yönlendirilirim?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "saglik-hizmetleri-yonerge_madde_12": {
    "hash": "272090c978d4",
@@ -642,7 +663,8 @@
      "soru": "Daha ileri muayene gerekiyorsa nereye yönlendirilirim?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "saglik-hizmetleri-yonerge_madde_13": {
    "hash": "1b7ede4ca36f",
@@ -692,7 +714,8 @@
      "soru": "Kimlik kartımı mı göstermem gerekiyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "saglik-hizmetleri-yonerge_madde_14": {
    "hash": "4bb1da1a7f41",
@@ -742,7 +765,8 @@
      "soru": "Hastane dosyam elektronik mi yoksa deftere mi yazılıyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "saglik-hizmetleri-yonerge_madde_15": {
    "hash": "4695cdc24d0a",
@@ -795,7 +819,8 @@
      "soru": "Sorunları kimle birlikte çözebilirler?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "saglik-hizmetleri-yonerge_madde_16": {
    "hash": "0a2f3817eb07",
@@ -864,7 +889,8 @@
      "soru": "Kabul tarihi ne anlama gelir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "saglik-hizmetleri-yonerge_madde_19": {
    "hash": "e049a6cdbcfd",

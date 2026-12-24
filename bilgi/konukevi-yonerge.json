@@ -35,7 +35,8 @@
      "soru": "Konukevi hangi amaçla açıldı?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "konukevi-yonerge_madde_2": {
    "hash": "42bc587f04d1",
@@ -81,7 +82,8 @@
      "soru": "Konukeviye kalmak para mı ister?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "konukevi-yonerge_madde_3": {
    "hash": "c4d4111af145",
@@ -117,7 +119,8 @@
      "soru": "Konukevi hangi mevzuatlara dayanıyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "konukevi-yonerge_madde_4": {
    "hash": "b6a918a3c2bc",
@@ -237,7 +240,8 @@
      "soru": "Eşya ve malzeme kim tarafından temin edilir?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "konukevi-yonerge_madde_6": {
    "hash": "8e0d51b6a4be",
@@ -283,7 +287,8 @@
      "soru": "Konukevi koordinatörü kimleri bilgilendirir?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "konukevi-yonerge_madde_7": {
    "hash": "51a9bc95e4f6",
@@ -367,8 +372,13 @@
     {
      "soru": "Temizlikçi misafirin kişisel eşyasını temizleyebilir mi?",
      "kural": 8
+    },
+    {
+     "soru": "Konukevi ödemeleri hangi yöntemle yatırılmalı ve bunu nasıl teyit edilir?",
+     "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "konukevi-yonerge_madde_8": {
    "hash": "68a7c5ca62ee",
@@ -439,7 +449,8 @@
      "soru": "Konukevine gelen ve giden belgeler nerede kaydedilir?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "konukevi-yonerge_madde_9": {
    "hash": "8aaa6768c80c",
@@ -510,7 +521,8 @@
      "soru": "Burslu öğrenci konukevine kalabilir mi?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "konukevi-yonerge_madde_10": {
    "hash": "0e107fb17383",
@@ -553,7 +565,8 @@
      "soru": "Sistemin onay vermesi gerekir mi?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "konukevi-yonerge_madde_11": {
    "hash": "29885f960940",
@@ -604,7 +617,8 @@
      "soru": "Spor etkinliği için konukevinde ne kadar süre kalabilirim?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "konukevi-yonerge_madde_12": {
    "hash": "1c7db69f73e7",
@@ -704,7 +718,8 @@
      "soru": "Memur olduğum için iş kimliğimle konukevinde kalabilir miyim?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "konukevi-yonerge_madde_13": {
    "hash": "a55cddf56dd9",
@@ -746,7 +761,8 @@
      "soru": "Misafirler konukeviye indirimli ücretle kalabilir mi?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "konukevi-yonerge_madde_14": {
    "hash": "76be4e9fbb96",
@@ -803,7 +819,8 @@
      "soru": "Odamdaki eşyaları dikkatli kullanmam gerekir mi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "konukevi-yonerge_madde_15": {
    "hash": "13854df89d70",
@@ -949,7 +966,8 @@
      "soru": "Kurallara uymayan misafirler çıkarılabilir mi?",
      "kural": 15
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "konukevi-yonerge_madde_16": {
    "hash": "561ebd94afc8",
@@ -1006,7 +1024,8 @@
      "soru": "Konukevinin acil ihtiyaçları için harcamalar kimden karşılanıyor?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "konukevi-yonerge_madde_17": {
    "hash": "4bca74371b31",
@@ -1097,8 +1116,21 @@
     {
      "soru": "Konukevi hakkında şikayetimi nereye bildirebilirim?",
      "kural": 6
+    },
+    {
+     "soru": "Misafirler hesap kesimi yaparken ne yapmak zorundadır?",
+     "kural": 2
+    },
+    {
+     "soru": "Yönergede yer almayan hususlarda yapılacak uygulamaya ilişkin esasları kim tespit eder?",
+     "kural": 7
+    },
+    {
+     "soru": "Konukevi ile ilgili şikayetler nasıl yapılır?",
+     "kural": 9
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "konukevi-yonerge_madde_18": {
    "hash": "e4728875a573",
@@ -1134,7 +1166,8 @@
      "soru": "Konukevi yönergesinde yer almayan bir konuda hangi kararlar uygulanır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "konukevi-yonerge_madde_19": {
    "hash": "2d42e8fa7f80",
@@ -1177,7 +1210,8 @@
      "soru": "Kuralları kimin elinde?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

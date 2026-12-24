@@ -55,8 +55,13 @@
     {
      "soru": "Hangi tezler ödül alabilir?",
      "kural": 2
+    },
+    {
+     "soru": "İTÜ lisansüstü tez ödüllerinin başvuru ve değerlendirme süreci nasıl yönetilir?",
+     "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "tez-odul-yonerge_madde_2": {
    "hash": "0a27a5a351c2",
@@ -92,7 +97,8 @@
      "soru": "Başvurular nasıl değerlendirilir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "tez-odul-yonerge_madde_3": {
    "hash": "de9976f1774b",
@@ -142,7 +148,8 @@
      "soru": "Doktora tezi çalışması bu yönergede neyle ifade ediliyor?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "tez-odul-yonerge_madde_4": {
    "hash": "fe346d003649",
@@ -185,7 +192,8 @@
      "soru": "Ödüllerle ne tür hedeflere ulaşmak istiyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "tez-odul-yonerge_madde_5": {
    "hash": "72ba2fd4c4f8",
@@ -243,7 +251,8 @@
      "soru": "Ödül ne zaman belli oluyor?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "tez-odul-yonerge_madde_6": {
    "hash": "66330fe350dd",
@@ -311,7 +320,8 @@
      "soru": "Başvuru süresi geçtiyse başvuru hakkı geçerli mi?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "tez-odul-yonerge_madde_7": {
    "hash": "8e0c15514eb5",
@@ -397,7 +407,8 @@
      "soru": "Ödüller ne zaman kesinleşiyor?",
      "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "tez-odul-yonerge_madde_8": {
    "hash": "42560e9db14b",
@@ -495,8 +506,29 @@
     {
      "soru": "Patentim varsa ödül kazanabilir miyim?",
      "kural": 7
+    },
+    {
+     "soru": "Tezin disiplinlerarası olması, uygulanabilirlik, ölçeklendirilebilirlik ve sosyal, kültürel ve ekonomik alanlara uyumu gibi yaygın etkisi nasıl değerlendirilir?",
+     "kural": 4
+    },
+    {
+     "soru": "Tez veya tezdan çıkan yayınların aldığı ödüller değerlendirme kriterlerinden biri midir?",
+     "kural": 6
+    },
+    {
+     "soru": "Tezin dahil olduğu projeler değerlendirme kriterlerinden biri midir?",
+     "kural": 8
+    },
+    {
+     "soru": "Tezin basım ve sunuş kalitesi değerlendirme kriterlerinden biri midir?",
+     "kural": 9
+    },
+    {
+     "soru": "En iyi doktora tez ödülü başvuruları hangi temel ölçütlere göre puanlanır ve sıralanır?",
+     "kural": 10
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "tez-odul-yonerge_madde_8_dup2": {
    "hash": "8d63437f8c32",
@@ -539,7 +571,8 @@
      "soru": "Doktora ödülü aday gösterilmesi kim tarafından yapılıyor?",
      "kural": null
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "tez-odul-yonerge_madde_9": {
    "hash": "da2e88d6f33e",
@@ -625,7 +658,8 @@
      "soru": "Ödül seçiminde adalet nasıl sağlanıyor?",
      "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "tez-odul-yonerge_madde_10": {
    "hash": "fa372208ddcd",
@@ -661,7 +695,8 @@
      "soru": "Ödüllü tezlerin açıklaması hangi törenle başlar?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "tez-odul-yonerge_madde_11": {
    "hash": "b2bdd4f21b31",
@@ -689,7 +724,8 @@
      "soru": "Ödül kazananlar nerede ödül alıyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "tez-odul-yonerge_madde_ek1": {
    "hash": "fe3e38ba35df",
@@ -792,8 +828,13 @@
     {
      "soru": "Yayınların kopyalarını da eklemem gerekir mi?",
      "kural": 9
+    },
+    {
+     "soru": "Tezden türetilen yayınların listesi en fazla kaç sayfa olabilir?",
+     "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "tez-odul-yonerge_madde_ek2": {
    "hash": "4a918c83df14",
@@ -969,8 +1010,69 @@
     {
      "soru": "Sürdürülebilir kalkınma amaçları hangi kurumlar tarafından Türkiye'de belirtiliyor?",
      "kural": null
+    },
+    {
+     "soru": "Tez veya doktora çalışması hangi Birleşmiş Milletler Sürdürülebilir Kalkınma Amaçları ile ilgiliyse bu ödül için başvurabilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Tez veya doktora çalışması hangi Birleşmiş Milletler Sürdürülebilir Kalkınma Amaçları ile ilgiliyse bu ödül için başvurabilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Tez veya doktora çalışması hangi Birleşmiş Milletler Sürdürülebilir Kalkınma Amaçları ile ilgiliyse bu ödül için başvurabilir?",
+     "kural": 4
+    },
+    {
+     "soru": "Tez veya doktora çalışması hangi Birleşmiş Milletler Sürdürülebilir Kalkınma Amaçları ile ilgiliyse bu ödül için başvurabilir?",
+     "kural": 5
+    },
+    {
+     "soru": "Tez veya doktora çalışması hangi Birleşmiş Milletler Sürdürülebilir Kalkınma Amaçları ile ilgiliyse bu ödül için başvurabilir?",
+     "kural": 6
+    },
+    {
+     "soru": "Tez veya doktora çalışması hangi Birleşmiş Milletler Sürdürülebilir Kalkınma Amaçları ile ilgiliyse bu ödül için başvurabilir?",
+     "kural": 7
+    },
+    {
+     "soru": "Tez veya doktora çalışması hangi Birleşmiş Milletler Sürdürülebilir Kalkınma Amaçları ile ilgiliyse bu ödül için başvurabilir?",
+     "kural": 8
+    },
+    {
+     "soru": "Tez veya doktora çalışması hangi Birleşmiş Milletler Sürdürülebilir Kalkınma Amaçları ile ilgiliyse bu ödül için başvurabilir?",
+     "kural": 9
+    },
+    {
+     "soru": "Tez veya doktora çalışması hangi Birleşmiş Milletler Sürdürülebilir Kalkınma Amaçları ile ilgiliyse bu ödül için başvurabilir?",
+     "kural": 10
+    },
+    {
+     "soru": "Tez veya doktora çalışması hangi Birleşmiş Milletler Sürdürülebilir Kalkınma Amaçları ile ilgiliyse bu ödül için başvurabilir?",
+     "kural": 11
+    },
+    {
+     "soru": "Tez veya doktora çalışması hangi Birleşmiş Milletler Sürdürülebilir Kalkınma Amaçları ile ilgiliyse bu ödül için başvurabilir?",
+     "kural": 12
+    },
+    {
+     "soru": "Tez veya doktora çalışması hangi Birleşmiş Milletler Sürdürülebilir Kalkınma Amaçları ile ilgiliyse bu ödül için başvurabilir?",
+     "kural": 13
+    },
+    {
+     "soru": "Tez veya doktora çalışması hangi Birleşmiş Milletler Sürdürülebilir Kalkınma Amaçları ile ilgiliyse bu ödül için başvurabilir?",
+     "kural": 14
+    },
+    {
+     "soru": "Tez veya doktora çalışması hangi Birleşmiş Milletler Sürdürülebilir Kalkınma Amaçları ile ilgiliyse bu ödül için başvurabilir?",
+     "kural": 15
+    },
+    {
+     "soru": "Tez veya doktora çalışması hangi Birleşmiş Milletler Sürdürülebilir Kalkınma Amaçları ile ilgiliyse bu ödül için başvurabilir?",
+     "kural": 16
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

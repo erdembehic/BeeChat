@@ -35,7 +35,8 @@
      "soru": "Bu kurallar kimler için?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "dumansiz-hava-yonerge_madde_2": {
    "hash": "fd710c22e9f8",
@@ -110,7 +111,8 @@
      "soru": "Kapalı yerlerde duman çıkartılabilir mi?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "dumansiz-hava-yonerge_madde_3": {
    "hash": "90e54fe596c7",
@@ -244,7 +246,8 @@
      "soru": "Bu yönergede tanımlanmayan bir kelime için ne yapılır?",
      "kural": 10
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "dumansiz-hava-yonerge_madde_5": {
    "hash": "735fc3e87fd9",
@@ -332,8 +335,21 @@
     {
      "soru": "Yerleşkelerde sigarasız alanlar belirleniyor mu?",
      "kural": 4
+    },
+    {
+     "soru": "2009 yılında lokanta, kahvehane, kafeterya ve birahane gibi işletmelerde tütün ürünlerinin tüketilmesi ne zaman yasaklanmıştır?",
+     "kural": 5
+    },
+    {
+     "soru": "İkamete mahsus konutlar hariç tüm kapalı alanlarda ne yasaktır?",
+     "kural": 6
+    },
+    {
+     "soru": "Pasif etkilenim oluşmasını önlemek için ne sağlanmalıdır?",
+     "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "dumansiz-hava-yonerge_madde_6": {
    "hash": "50c8eb65413e",
@@ -369,7 +385,8 @@
      "soru": "Üniversite bu konuda ne hedefliyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "dumansiz-hava-yonerge_madde_7": {
    "hash": "3bea934ad3f4",
@@ -411,7 +428,8 @@
      "soru": "Sıçrama nereye atılmalı?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "dumansiz-hava-yonerge_madde_8": {
    "hash": "0da103a5ee1c",
@@ -504,7 +522,8 @@
      "soru": "Misafirler de bu kurala tabi mi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "dumansiz-hava-yonerge_madde_9": {
    "hash": "8d787ab91751",
@@ -540,7 +559,8 @@
      "soru": "Dumanlı ortamda sigara içen idari personele ne yapılır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "dumansiz-hava-yonerge_madde_10": {
    "hash": "7879dc64c993",
@@ -583,7 +603,8 @@
      "soru": "Sigara içilecek alanlar ne kadar büyük olabilir?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "dumansiz-hava-yonerge_madde_11": {
    "hash": "a2443e7409c9",
@@ -633,7 +654,8 @@
      "soru": "Denetim ekibi tek kişiden mı oluşur?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "dumansiz-hava-yonerge_madde_12": {
    "hash": "b1c42320357c",
@@ -687,7 +709,8 @@
      "soru": "Tütün atıkları kontrol ediliyor mu?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "dumansiz-hava-yonerge_madde_13": {
    "hash": "7690a3ee5870",
@@ -1051,8 +1074,69 @@
     {
      "soru": "Ceza kağıtları kaç yıl tutulur?",
      "kural": 40
+    },
+    {
+     "soru": "Üniversite binasında sigara içildiği tespit edildiğinde araştırmayı kim yapar ve ne zaman yapar?",
+     "kural": 3
+    },
+    {
+     "soru": "Sigara içildiği kanıtlanmak için hangi belgeler veya deliller kullanılabilir?",
+     "kural": 4
+    },
+    {
+     "soru": "İdari yaptırım karar tutanağı kaç nüsha düzenlenir?",
+     "kural": 5
+    },
+    {
+     "soru": "İdari yaptırım karar tutanağından bir suret kime verilir?",
+     "kural": 6
+    },
+    {
+     "soru": "Tahsil edilmemiş ve kesinleşmemiş tutanakların bir sureti nereye gönderilir?",
+     "kural": 8
+    },
+    {
+     "soru": "Yapılan işlemler hangi deftere kaydedilir?",
+     "kural": 9
+    },
+    {
+     "soru": "Tutanağa İdari Yaptırım Karar Defteri'nin sıra numarası nereye yazılır?",
+     "kural": 10
+    },
+    {
+     "soru": "Tutanağı kimler imzalar?",
+     "kural": 11
+    },
+    {
+     "soru": "Bir tutanak nasıl iptal edilir?",
+     "kural": 12
+    },
+    {
+     "soru": "İdari yaptırım karar tutanağı kaç nüsha olarak düzenlenir?",
+     "kural": 23
+    },
+    {
+     "soru": "İdari para cezasını ödemeye rıza gösteren veya kanun yoluna başvurmadan ödemek isteyen kişinin cezasını kimin tahsil etmesi gerekir?",
+     "kural": 24
+    },
+    {
+     "soru": "İdari yaptırım kararı tebliğinden sonra taksitlendirme başvurusu kaç gün içinde yapılır?",
+     "kural": 27
+    },
+    {
+     "soru": "İdari para cezasının tahsili için karar kesilen kişinin ikametgahının bağlı olduğu vergi dairesine hangi belge resmi yazı ile gönderilir?",
+     "kural": 29
+    },
+    {
+     "soru": "Tahsil işlemlerini yürütecek personeli kim belirler?",
+     "kural": 31
+    },
+    {
+     "soru": "Tahsilat işlemlerinde hangi belgeler kullanılacaktır?",
+     "kural": 32
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "dumansiz-hava-yonerge_madde_14": {
    "hash": "4ff1d8f91727",
@@ -1094,7 +1178,8 @@
      "soru": "Denetim takımı kim tarafından kuruluyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "dumansiz-hava-yonerge_madde_15": {
    "hash": "71cfea453a67",
@@ -1130,7 +1215,8 @@
      "soru": "Kim ceza keser?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "dumansiz-hava-yonerge_madde_16": {
    "hash": "20d9810e94e6",
@@ -1173,7 +1259,8 @@
      "soru": "Tütün atıklarını yere atanlara para cezası verilir mi?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "dumansiz-hava-yonerge_madde_17": {
    "hash": "33b681c4561f",
@@ -1201,7 +1288,8 @@
      "soru": "Yönergede yoksa hangi kurallar uygulanır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "dumansiz-hava-yonerge_madde_18": {
    "hash": "a668f3ddaea5",
@@ -1244,7 +1332,8 @@
      "soru": "Yönergeye uymayan bir öğrenciyi kimler cezalandırır?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "dumansiz-hava-yonerge_madde_19": {
    "hash": "b6baf7c3785f",
@@ -1618,8 +1707,149 @@
     {
      "soru": "İmza atmamak istiyorsam ne olur?",
      "kural": 11
+    },
+    {
+     "soru": "Dumansız hava sahası yönergesini üniversitede kim yürütür?",
+     "kural": 1
+    },
+    {
+     "soru": "Bir mekanın veya aracın sorumlusu olarak orada yasaya uyulmasını sağlamak sizin sorumluluğunuz mu?",
+     "kural": 2
+    },
+    {
+     "soru": "Sorumlu olduğun bir yerde veya araçta sigara içmeye kalkışan birine karşı ne tür önlemler alabilirsin?",
+     "kural": 13
+    },
+    {
+     "soru": "Sigara içilmez işaretini gösterip sigarasını söndürmesini veya dışarı çıkmasını rica ettiğin ne zaman?",
+     "kural": 14
+    },
+    {
+     "soru": "Sigara içmesine izin verirsen ne olur ve kimler cezalandırılabilir?",
+     "kural": 15
+    },
+    {
+     "soru": "Sigarayı söndürmeyi reddederse ne yapmalısın?",
+     "kural": 16
+    },
+    {
+     "soru": "Bir olayın nerede ve ne zaman olduğunu, ilgili kişinin kim olduğunu ve sonucu nereye kaydetmelisin?",
+     "kural": 17
+    },
+    {
+     "soru": "Yasal tutanağını ve uyarı yazınla kime başvurabilirsin?",
+     "kural": 18
+    },
+    {
+     "soru": "İşlenen kabahatle ilgili hangi bilgileri kaydetmelisin?",
+     "kural": 19
+    },
+    {
+     "soru": "İdari yaptırım kararı kimin huzurunda veya gıyabında tebliğ edilir?",
+     "kural": 20
+    },
+    {
+     "soru": "İdari yaptırım uygulanan şahsın imzasını kim atar?",
+     "kural": 21
+    },
+    {
+     "soru": "Tütün kontrolü çalışmaları üniversite içinde kim tarafından sürdürülür?",
+     "kural": 22
+    },
+    {
+     "soru": "Tütünsüz üniversite çalışmaları hangi birimin koordinasyonunda sürdürülür?",
+     "kural": 23
+    },
+    {
+     "soru": "Tütün kontrolü ile ilgili plan ve programı kim hazırlar?",
+     "kural": 24
+    },
+    {
+     "soru": "Dumansız hava sahası yürütme sürecinden üniversitenin hangi bileşenleri haberdar edilmelidir?",
+     "kural": 25
+    },
+    {
+     "soru": "Üniversitede tütün kontrolü eylem planının hazırlanmasından kim sorumludur?",
+     "kural": 26
+    },
+    {
+     "soru": "Tütün kontrolü eylem planı hazırlığına hangi kişiler veya taraflar katılmalıdır?",
+     "kural": 27
+    },
+    {
+     "soru": "Tütün kontrolü eylem planı hangi gruplara ve kimlere açıklanmalıdır?",
+     "kural": 28
+    },
+    {
+     "soru": "4207 sayılı Kanun'a uyumun yüzde kaçının sağlanması hedeflenmektedir?",
+     "kural": 29
+    },
+    {
+     "soru": "Tütünsüz üniversite politikasının tüm bileşenler tarafından içselleştirilmesi için hangi çalışmalar yapılması gerekmektedir?",
+     "kural": 30
+    },
+    {
+     "soru": "Hizmet içi eğitimlere hangi başlık eklenmelidir?",
+     "kural": 31
+    },
+    {
+     "soru": "İş sağlığı eğitimleri içine tütün kontrolü çalışmaları nasıl entegre edileceğine dair bir örnek verebilir misiniz?",
+     "kural": 32
+    },
+    {
+     "soru": "Tütün kontrolü ile ilgili özel günlerde hangi tür çalışmalar yapılmalıdır?",
+     "kural": 33
+    },
+    {
+     "soru": "Müfredat içerisinde hangi sağlıklı yaşam bileşenleri ve tütün kontrolü teması işlenmelidir?",
+     "kural": 34
+    },
+    {
+     "soru": "Mezuniyet öncesi eğitim müfredatında tütün kontrolü konusu nasıl ele alınmalıdır?",
+     "kural": 35
+    },
+    {
+     "soru": "Mezuniyet sonrası eğitim müfredatında tütün kontrolü konusu nasıl ele alınmalıdır?",
+     "kural": 36
+    },
+    {
+     "soru": "Seçmeli ders programlarında tütün kontrolü konusu nasıl yer almalıdır?",
+     "kural": 37
+    },
+    {
+     "soru": "Tütün bırakmak isteyenlere yönelik bırakma hizmetlerinin kimler tarafından ulaşılabilir olmalıdır?",
+     "kural": 38
+    },
+    {
+     "soru": "Tütün kontrolü kapsamında hangi tür izleme ve değerlendirme çalışmaları yapılmalıdır?",
+     "kural": 39
+    },
+    {
+     "soru": "Dumansız hava sahası kurallarına uyulup uymadığının sürekli nasıl denetlenir?",
+     "kural": 40
+    },
+    {
+     "soru": "Dumansız hava sahası kapsamında sağlık, sosyal ve davranış bilimleriyle hangi tür araştırmalar yapılır?",
+     "kural": 41
+    },
+    {
+     "soru": "Farklı tütün ürünleri konusunda hangi tür çalışmalar yürütülür?",
+     "kural": 42
+    },
+    {
+     "soru": "Bilimsel araştırmaların sürekli nasıl sağlanır?",
+     "kural": 43
+    },
+    {
+     "soru": "Eylem Planı ile uyumlu olarak hangi aralıklarla düzenli raporlar üretilir?",
+     "kural": 44
+    },
+    {
+     "soru": "Dumansız hava sahasıyla ilgili bilgi ve belgeler hangi bileşenlerle paylaşılır?",
+     "kural": 45
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

@@ -35,7 +35,8 @@
      "soru": "Lisans programına girmek için hangi şartları sağlamalıyım?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurtdisi-ogrenci-yonerge_madde_2": {
    "hash": "49f335e9d1f4",
@@ -71,7 +72,8 @@
      "soru": "Bu yönergeyi kimler belirledi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurtdisi-ogrenci-yonerge_madde_3": {
    "hash": "a56cf44b220f",
@@ -210,8 +212,21 @@
     {
      "soru": "KKTC hangi bölgeyi ifade eder?",
      "kural": 10
+    },
+    {
+     "soru": "GCE AL kısaltması hangi belgenin baş harflerinden oluşur?",
+     "kural": 11
+    },
+    {
+     "soru": "YÖK kısaltması hangi kurumu ifade eder?",
+     "kural": 12
+    },
+    {
+     "soru": "ÜYK kısaltması hangi kurumu ifade eder?",
+     "kural": 13
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurtdisi-ogrenci-yonerge_madde_4": {
    "hash": "c03c302727d8",
@@ -262,7 +277,8 @@
      "soru": "Kontenjan başvurusu için lise denkliği gerekli mi?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurtdisi-ogrenci-yonerge_madde_5": {
    "hash": "e3067d189cd6",
@@ -312,7 +328,8 @@
      "soru": "Yurtdan gelen bir öğrenci ne yapmalı ki kayıt olabilsin?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurtdisi-ogrenci-yonerge_madde_6": {
    "hash": "c62c25ac77b5",
@@ -365,7 +382,8 @@
      "soru": "Minimum puanlar değişebilir mi?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurtdisi-ogrenci-yonerge_madde_7": {
    "hash": "dd5753eb92ba",
@@ -404,7 +422,8 @@
      "soru": "Kontenjan aktarımı hangi durumda olur?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurtdisi-ogrenci-yonerge_madde_8": {
    "hash": "bdeb087de386",
@@ -503,8 +522,25 @@
     {
      "soru": "kaç tane program tercihi yapabilirim?",
      "kural": 3
+    },
+    {
+     "soru": "Yurt dışından lisans programlarına başvuru için hangi tarihler arasında internet üzerinden başvuru yapabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Başvuru için hangi belgeleri eksiksiz sunmam gerekiyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Başvuru formunda kaç tane program tercihi yapabilirim?",
+     "kural": 8
+    },
+    {
+     "soru": "Lisemden aldığım tahmini IB veya A-level puanıyla başvuru yapabilir miyim?",
+     "kural": 9
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurtdisi-ogrenci-yonerge_madde_9": {
    "hash": "d8b2b033c640",
@@ -575,7 +611,8 @@
      "soru": "Kabul mektubunu nasıl alırım?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurtdisi-ogrenci-yonerge_madde_10": {
    "hash": "a949f6ab23ef",
@@ -618,7 +655,8 @@
      "soru": "Güvence miktarı her yıl değişir mi?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurtdisi-ogrenci-yonerge_madde_11": {
    "hash": "6639ab18cd44",
@@ -737,7 +775,8 @@
      "soru": "Yabancı öğrenci üniversite kurallarına uymalı mı?",
      "kural": 10
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurtdisi-ogrenci-yonerge_madde_12": {
    "hash": "32fa065aaa88",
@@ -869,8 +908,33 @@
     {
      "soru": "Türkiye'de lise bitirmiş yabancı öğrenci Türkçe belgesi vermesi gerekir mi?",
      "kural": 6
+    },
+    {
+     "soru": "İTÜ'de en az yüzde kaç oranda İngilizce öğretim dili olarak kullanılır?",
+     "kural": 1
+    },
+    {
+     "soru": "KKTC uyruklu bir öğrenci, en az yüzde kaç İngilizce eğitim veren bir programa kabul edilirse Türkçe yeterlilik belgesi vermeden kayıt olabilir?",
+     "kural": 7
+    },
+    {
+     "soru": "C1 seviyesinde Türkçe yeterlilik belgeniz yoksa, kesin kayıt tarihinden itibaren kaç yıl içinde bu belgeyi almalısınız?",
+     "kural": 8
+    },
+    {
+     "soru": "C1 seviyesinde Türkçe yeterlilik belgeniz yoksa, İngilizce hazırlık eğitimi de dahil olmak üzere üniversitede eğitime başlayabilir misiniz?",
+     "kural": 9
+    },
+    {
+     "soru": "C1 seviyesinde Türkçe yeterlilik belgeniz ve İTÜ Senatosu tarafından kabul edilen bir İngilizce yeterlilik belgeniz varsa, hangi yarıyılda lisans eğitime başlayabilirsiniz?",
+     "kural": 11
+    },
+    {
+     "soru": "İTÜ Senatosu tarafından kabul edilen bir İngilizce yeterlilik belgeniz yoksa, hangi yönetmelik uyarınca İngilizce hazırlık eğitimine tabi tutulursunuz?",
+     "kural": 12
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurtdisi-ogrenci-yonerge_madde_13": {
    "hash": "64ad7321b726",
@@ -926,8 +990,17 @@
     {
      "soru": "Muafiyet kurallarını kim koyuyor?",
      "kural": 2
+    },
+    {
+     "soru": "Yurt dışından kabul edilen öğrenciler her yıl neye göre belirlenen öğretim ücretini öder?",
+     "kural": 3
+    },
+    {
+     "soru": "Yurt dışından kabul edilen öğrencilerin öğrenim ücretinden muafiyet veya indirim koşullarını kim belirler?",
+     "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurtdisi-ogrenci-yonerge_madde_14": {
    "hash": "0e5d0d6a074d",
@@ -959,7 +1032,8 @@
      "soru": "Diğer mevzuat hangi durumda uygulanır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurtdisi-ogrenci-yonerge_madde_15": {
    "hash": "69a9cf7b25d0",
@@ -1032,7 +1106,8 @@
      "soru": "Yönergeyi kim yönetiyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

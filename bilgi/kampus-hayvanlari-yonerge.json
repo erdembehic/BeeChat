@@ -31,7 +31,8 @@
      "soru": "Kampüsteki hayvanlardan mağduriyet olabilir mi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kampus-hayvanlari-yonerge_madde_2": {
    "hash": "023d4be41210",
@@ -66,7 +67,8 @@
      "soru": "Kampüsteki hayvanlar için ne tür önlemler alınıyor?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kampus-hayvanlari-yonerge_madde_3": {
    "hash": "997689f2412e",
@@ -334,8 +336,53 @@
     {
      "soru": "Kampüs hayvanları için yemek koyulan kabın adı nedir?",
      "kural": 12
+    },
+    {
+     "soru": "Kampüste serbest yaşayan, evcilleştirilmemiş ve kültüre alınmamış kedi ve köpek hariç omurgalı ve omurgasız hayvanlara ne ad verilir?",
+     "kural": 11
+    },
+    {
+     "soru": "Hayvandan insana veya hayvandan hayvana bulaşabilecek her türlü hastalığa ne ad verilir?",
+     "kural": 15
+    },
+    {
+     "soru": "Sahipsiz hayvanların tedavi ve parazit mücadelesinin yapılmasını, aşılanmasını, kısırlaştırılmasını ve dijital kimliklendirme yöntemleriyle işaretlenmesine ne ad verilir?",
+     "kural": 19
+    },
+    {
+     "soru": "Kampüse sonradan ve kontrolsüz olarak gelmiş olan, katalog içerisinde yer almayan köpekler nasıl tanımlanır?",
+     "kural": 7
+    },
+    {
+     "soru": "Yaşlanma, sakatlanma, yaralanma ve hastalanma gibi çeşitli nedenlerle sağlık problemi ve engeli olan hayvana ne ad verilir?",
+     "kural": 10
+    },
+    {
+     "soru": "İTÜ Veteriner birimi tarafından kayıt altına alınmamış hayvana ne ad verilir?",
+     "kural": 9
+    },
+    {
+     "soru": "İTÜ Veteriner birimi tarafından tanımlanmış hazırlanan kataloğa dahil olan ve/veya tasmalanmış hayvana ne ad verilir?",
+     "kural": 8
+    },
+    {
+     "soru": "Günlük hayatta yapılan toplumsallaştırma çalışmalarına ne ad verilir?",
+     "kural": 16
+    },
+    {
+     "soru": "Belirli bir hayvan topluluğu için kullanılacak nüfusu ifade eden terime ne ad verilir?",
+     "kural": 18
+    },
+    {
+     "soru": "Cansız maddeler üzerinde hastalık yapıcı mikroorganizmaların yok edilmesine ne ad verilir?",
+     "kural": 14
+    },
+    {
+     "soru": "Köpeklerin birbirini kovalaması veya ısırmaya çalışması ama ısırmaması durumuna ne denir?",
+     "kural": 22
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kampus-hayvanlari-yonerge_madde_5": {
    "hash": "9c5b7b33ebd8",
@@ -371,7 +418,8 @@
      "soru": "Kampüsteki köpeklerin yaşı katalogda yer alıyor mu?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kampus-hayvanlari-yonerge_madde_6": {
    "hash": "0da1ac3d3c4f",
@@ -498,8 +546,33 @@
     {
      "soru": "Yaşlı bir köpeği merkeze alabilir miyiz?",
      "kural": 10
+    },
+    {
+     "soru": "Kampüs hayvanlarının su ihtiyacı nasıl karşılanır?",
+     "kural": 1
+    },
+    {
+     "soru": "Beslenme birimleri ve otomatik su kapları hangi merkezler ve yerleşkelerde dağıtılmalıdır?",
+     "kural": 2
+    },
+    {
+     "soru": "Ayagaça yerleşkesi dışındaki diğer yerleşkelerde beslenme faaliyetleri hangi esaslar çerçevesinde gerçekleştirilir?",
+     "kural": 5
+    },
+    {
+     "soru": "Hayvanların korunması, beslenme, bakım ve temizlik esaslarının yerine getirilmesinin gözetimi ve denetimi kimden sorumludur?",
+     "kural": 11
+    },
+    {
+     "soru": "Hayvan bakım gönüllüleri köpeklerin düzenli kontrollerini yaparken karşılaştıkları olumsuz durumları nasıl bildirmelidir?",
+     "kural": 12
+    },
+    {
+     "soru": "Kampüs hayvanları ile ilgili acil durumlarda ilçe Veteriner İşleri Müdürlüğü ve yabani hayvanlar için hangi bakanlık müdürlüğüne bildirim yapılması gerekir?",
+     "kural": 13
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kampus-hayvanlari-yonerge_madde_7": {
    "hash": "d322b6d56f58",
@@ -574,7 +647,8 @@
      "soru": "Hayvanı koruma konusunda kim sorumludur?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kampus-hayvanlari-yonerge_madde_8": {
    "hash": "b2377938a7c2",
@@ -651,8 +725,17 @@
     {
      "soru": "Merkeze nasıl randevu alabilirim?",
      "kural": 7
+    },
+    {
+     "soru": "Bölge ve tekli birimlerdeki köpekler anlaşamazsa ne yapılır?",
+     "kural": 5
+    },
+    {
+     "soru": "Bölgedeki değişiklikler hangi bilgilerle birlikte güncellenir?",
+     "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kampus-hayvanlari-yonerge_madde_9": {
    "hash": "071fce901613",
@@ -968,8 +1051,137 @@
     {
      "soru": "Hayvanlara kötü davranabilir miyim?",
      "kural": 2
+    },
+    {
+     "soru": "Kampüs binasının kapısından bir hayvanı içeri almak için farklı yöntemler kullanmak veya hayvanı içeri almaya izin vermek mümkün müdür?",
+     "kural": 4
+    },
+    {
+     "soru": "Kampüslerde hayvanlara çiğ et, et ürünleri veya kemiklerle besleme yapmak yasak mıdır?",
+     "kural": 5
+    },
+    {
+     "soru": "Kampüse dışarıdan sahipsiz bir hayvan getirmek yasak mıdır?",
+     "kural": 6
+    },
+    {
+     "soru": "Özel Köpek Yaşam Merkezi'ne izinsiz bir hayvan girebilir mi?",
+     "kural": 8
+    },
+    {
+     "soru": "Özel Köpek Yaşam Merkezi'nde İTÜ Veteriner Birimi'ni bilgilendirmeden bir hayvanı girebilir veya besleyebilir misin?",
+     "kural": 9
+    },
+    {
+     "soru": "Küpe, mikroçip veya tasma bulunmayan kampüste dolaşan köpekler için ne yapılması gerekir?",
+     "kural": 10
+    },
+    {
+     "soru": "Kampüslerde beslenen veya barındırılan kedi ve köpeklerin kısırlaştırılması için hangi kurumdan başvurulması gerekir?",
+     "kural": 11
+    },
+    {
+     "soru": "Annesiz yaşayabilecek yaşa gelen yavrulardan ne yapılması gerekir ve hangi kurum tarafından alınır?",
+     "kural": 13
+    },
+    {
+     "soru": "Kamu konutları dışındaki üniversite yerleşkelerinde sahipli bir hayvanı bakmak ve beslemek yasak mıdır?",
+     "kural": 14
+    },
+    {
+     "soru": "Hayvan sahibi, hayvanından kaynaklanan çevre kirliliğini veya insanlara verilecek zararı önlemek için ne yapmak zorundadır?",
+     "kural": 16
+    },
+    {
+     "soru": "Kampüslerde yaşanan hayvanla ilgili bir sorun yaşarsanız ilk olarak nereye başvurmalısınız?",
+     "kural": 17
+    },
+    {
+     "soru": "İTÜ Veteriner Birimi'nde sahipli ev hayvanlarına destek sağlanabilir mi?",
+     "kural": 18
+    },
+    {
+     "soru": "Hayvanlara kasıtlı olarak kötü davranmak yasak mıdır?",
+     "kural": 21
+    },
+    {
+     "soru": "Binalarda veya orta bahçelerde hayvan beslemek mümkün müdür?",
+     "kural": 22
+    },
+    {
+     "soru": "Kampüs binasının kapısından bir hayvanı içeri almak için hangi yöntemler kullanılamaz?",
+     "kural": 23
+    },
+    {
+     "soru": "Yerleşkelerde hangi tür yiyecekler ile hayvan beslemek yasaktır?",
+     "kural": 24
+    },
+    {
+     "soru": "Kampüse dışarıdan hangi tür hayvan getirmek yasaktır?",
+     "kural": 25
+    },
+    {
+     "soru": "Kampüse getirilen sahipli veya sahipsiz hayvanı yerleşkede bırakmak yasak mı?",
+     "kural": 26
+    },
+    {
+     "soru": "Özel Köpek Yaşam Merkezine izinsiz bir hayvan girebilir mi?",
+     "kural": 27
+    },
+    {
+     "soru": "Özel Köpek Yaşam Merkezine giren hayvanı beslemeden önce kime bilgi verilmelidir?",
+     "kural": 28
+    },
+    {
+     "soru": "Küpe, mikroçip veya tasma bulunmayan kampüs kökleri nasıl kampüs dışına çıkarılır?",
+     "kural": 29
+    },
+    {
+     "soru": "Kampüste beslenen kedi ve köpeklerin kısırlaştırılmasını kim yapmalıdır?",
+     "kural": 30
+    },
+    {
+     "soru": "Kampüste doğan yavrular anneyle birlikte kaç ay kampüste kalabilir?",
+     "kural": 31
+    },
+    {
+     "soru": "Yavrular anneyle ayrılabildiği aya geldiğinde kim tarafından alınır?",
+     "kural": 32
+    },
+    {
+     "soru": "Kamu konutları dışındaki üniversite yerleşkelerinde sahipli hayvan bakmak ve beslemek yasak mı?",
+     "kural": 33
+    },
+    {
+     "soru": "Kendi ev hayvanını kampüse getiren kişi hayvanla ilgili sorumluluğu kimindedir?",
+     "kural": 34
+    },
+    {
+     "soru": "Hayvan sahipleri hayvanlarından kaynaklanan çevre kirliliğini ve insanlara verilecek zararı önlemek için ne yapmalıdır?",
+     "kural": 35
+    },
+    {
+     "soru": "Kampüste hayvanla ilgili bir sorun yaşandığında ilk başvuru nerede yapılır?",
+     "kural": 36
+    },
+    {
+     "soru": "İTÜ Veteriner Biriminde hangi hayvanların bakım ve tedavisi yapılır?",
+     "kural": 37
+    },
+    {
+     "soru": "Kampüs hayvanlarını beslemek için hangi beslenme ünitelerini kullanabilirim?",
+     "kural": 38
+    },
+    {
+     "soru": "Kampüs hayvanlarını beslenme ünitelerinin dışında beslemek yasak mı?",
+     "kural": 39
+    },
+    {
+     "soru": "Kampüste araçla bir hayvana çarparsam ne yapmalıyım?",
+     "kural": 40
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kampus-hayvanlari-yonerge_madde_10": {
    "hash": "1167dcecf344",
@@ -1096,8 +1308,21 @@
     {
      "soru": "Komisyon eğitim düzenleyebilir mi?",
      "kural": 12
+    },
+    {
+     "soru": "Kampüs Hayvanları Komisyonu’nda Sağlık Kültür ve Spor Daire Başkanlığına bağlı öğrenci kulübünden veya Veteriner Birimi yarı zamanlı öğrencilerinden kaç öğrenci bulunur?",
+     "kural": 8
+    },
+    {
+     "soru": "Kampüs Hayvanları Komisyonu’nda hayran koruma ile ilgili faaliyetlere katılan akademik personel sayısı kaç kişidir?",
+     "kural": 7
+    },
+    {
+     "soru": "Kampüs Hayvanları Komisyonu’nun hayvanların korunması, sorunların tespiti ve çözümleri konusunda ne tür görevleri vardır?",
+     "kural": 13
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kampus-hayvanlari-yonerge_madde_11": {
    "hash": "76fb5fc680dc",
@@ -1231,8 +1456,21 @@
     {
      "soru": "Kötü kullanırsam ne olur?",
      "kural": 11
+    },
+    {
+     "soru": "Üniversite yerleşkelerindeki binalarda hayvan bakım gönüllüsü kimler arasından belirlenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Hayvan bakım gönüllüsü olmak isteyenler dilekçeyi hangi aya kadar vermek zorundadır?",
+     "kural": 12
+    },
+    {
+     "soru": "Hayvan bakım gönüllüsü talepleri kimin onayına bağlı olarak belirlenir?",
+     "kural": 13
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kampus-hayvanlari-yonerge_madde_12": {
    "hash": "d6d5644e2e20",
@@ -1275,7 +1513,8 @@
      "soru": "Hayvanı kampüste bırakıp kaçanlar bildirilir mi?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kampus-hayvanlari-yonerge_madde_13": {
    "hash": "8ea5200a28d8",
@@ -1314,7 +1553,8 @@
      "soru": "Sponsor olursa hayvan rehabilitasyonu olur mu?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kampus-hayvanlari-yonerge_madde_14": {
    "hash": "d117d916975f",
@@ -1357,7 +1597,8 @@
      "soru": "Yönergede yoksa senato kararı mı uygulanır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kampus-hayvanlari-yonerge_madde_16": {
    "hash": "b1fa81124775",
@@ -1393,7 +1634,8 @@
      "soru": "Bu yönerge artık uygulanıyor mu?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kampus-hayvanlari-yonerge_madde_17": {
    "hash": "f3e1fa15d1af",
@@ -1471,8 +1713,13 @@
     {
      "soru": "Hayvan bakım gönüllüsü olmak için ne taahhüt ediyorum?",
      "kural": 3
+    },
+    {
+     "soru": "İTÜ yerleşkelerindeki hayvanların beslenme ve barınma ihtiyaçları ne ölçüde karşılanır?",
+     "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

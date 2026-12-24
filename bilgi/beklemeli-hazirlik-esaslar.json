@@ -187,8 +187,49 @@
     {
      "soru": "Son sınavda başarısız olursam ne olur?",
      "kural": null
+    },
+    {
+     "soru": "İngilizce Yeterlik Sınavından yeterli puan alıp fakülteme başlayamayan öğrencilere ne denir?",
+     "kural": 9
+    },
+    {
+     "soru": "İkinci yıl İngilizce hazırlık eğitimi zorunlu mu?",
+     "kural": 10
+    },
+    {
+     "soru": "2. yıl İngilizce Hazırlık Eğitimi almak için hangi koşulu sağlamam gerekiyor?",
+     "kural": 11
+    },
+    {
+     "soru": "Yıl içi sınavlara girmek ve sınıf geçmek için hangi koşulları sağlamalıyım?",
+     "kural": 12
+    },
+    {
+     "soru": "Yarıyıl sonu İngilizce Yeterlik Sınavına girmek için ne yapmalıyım?",
+     "kural": 13
+    },
+    {
+     "soru": "2. yıl İngilizce Hazırlık Programına devam edip etmeyeceğimi kime ve ne zaman bildirmem gerekiyor?",
+     "kural": 14
+    },
+    {
+     "soru": "Programa kayıt yaptıktan sonra hangi sınava girmek zorunda kalırım?",
+     "kural": 17
+    },
+    {
+     "soru": "İngilizce Hazırlık Programına en fazla kaç yarıyıl devam edebilirim?",
+     "kural": 18
+    },
+    {
+     "soru": "Yaz öğretimi sonu sınavında başarısız olursam ne yapabilirim?",
+     "kural": 19
+    },
+    {
+     "soru": "Yatay geçiş için başvuru yapmazsam üniversiteyle ilişkim ne olur?",
+     "kural": 20
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

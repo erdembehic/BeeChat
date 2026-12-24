@@ -26,6 +26,7 @@ RELATION = {"istisna": "istisna ya da ek koşul", "-istisna": "istisna ya da ek 
 class Knowledge:
     rules: dict[str, dict] = field(default_factory=dict)                      # "22644_madde_17#3" → kural
     questions: list[tuple[str, str, str | None]] = field(default_factory=list)  # (soru, madde, kural)
+    answers: dict[tuple[str, str], str] = field(default_factory=dict)          # (madde, öğrenci sorusu) → yanıtlayan cümle
     links: dict[str, list[tuple[str, str]]] = field(default_factory=dict)     # kural → [(bağlı kural, tür)], iki yönlü
     articles: dict[str, dict[str, int]] = field(default_factory=dict)         # madde → {bağlı madde: bağ sayısı}
     labels: dict[str, tuple[str, str]] = field(default_factory=dict)          # madde → (belge, etiket)
@@ -213,6 +214,7 @@ def load(path: Path = DIR) -> Knowledge:
             for i, r in enumerate(a["kurallar"], 1):
                 k.rules[f"{pid}#{i}"] = r
             k.quotes[pid] = [(f"{pid}#{i}", norm(r["alinti"])) for i, r in enumerate(a["kurallar"], 1)]
+            k.answers.update({(pid, q["soru"]): a["kurallar"][q["kural"] - 1]["alinti"] for q in a["sorular"] if q["kural"]})
             k.questions += [(q["soru"], pid, f"{pid}#{q['kural']}" if q["kural"] else None) for q in a["sorular"]]
     for d in docs:
         for x in d.get("baglar", []):

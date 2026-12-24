@@ -161,8 +161,49 @@
     {
      "soru": "BL notlu dersimi intibak ettirebilir miyim?",
      "kural": 17
+    },
+    {
+     "soru": "İTÜ sayısal notu 3,50 ile 3,74 arasında olan bir dersin harf notu nedir?",
+     "kural": 3
+    },
+    {
+     "soru": "İTÜ sayısal notu 3,25 ile 3,49 arasında olan bir dersin harf notu nedir?",
+     "kural": 4
+    },
+    {
+     "soru": "İTÜ sayısal notu 3,00 ile 3,24 arasında olan bir dersin harf notu nedir?",
+     "kural": 5
+    },
+    {
+     "soru": "İTÜ sayısal notu 2,75 ile 2,99 arasında olan bir dersin harf notu nedir?",
+     "kural": 6
+    },
+    {
+     "soru": "İTÜ sayısal notu 2,25 ile 2,49 arasında olan bir dersin harf notu nedir?",
+     "kural": 8
+    },
+    {
+     "soru": "İTÜ sayısal notu 2,00 ile 2,24 arasında olan bir dersin harf notu nedir?",
+     "kural": 9
+    },
+    {
+     "soru": "İTÜ sayısal notu 1,75 ile 1,99 arasında olan bir dersin harf notu nedir?",
+     "kural": 10
+    },
+    {
+     "soru": "İTÜ sayısal notu 1,50 ile 1,74 arasında olan bir dersin harf notu nedir?",
+     "kural": 11
+    },
+    {
+     "soru": "İTÜ sayısal notu 1,25 ile 1,49 arasında olan bir dersin harf notu nedir?",
+     "kural": 12
+    },
+    {
+     "soru": "İTÜ sayısal notu 1,00 ile 1,24 arasında olan bir dersin harf notu nedir?",
+     "kural": 13
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

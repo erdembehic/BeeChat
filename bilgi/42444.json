@@ -31,7 +31,8 @@
      "soru": "Yaz dersleri kimler tarafından düzenlenir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "42444_madde_2": {
    "hash": "1121bc7d051f",
@@ -71,7 +72,8 @@
      "soru": "Enstitülerde yaz öğretimi var mı?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "42444_madde_3": {
    "hash": "6a46f6b51cec",
@@ -205,7 +207,8 @@
      "soru": "Yüksekokul hangi yüksekokulu ifade eder?",
      "kural": 10
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "42444_madde_5": {
    "hash": "fd8b6fbaeb14",
@@ -251,7 +254,8 @@
      "soru": "Dersleri yaz dönemine mi bırakabiliriz?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "42444_madde_6": {
    "hash": "638c1681a537",
@@ -336,8 +340,21 @@
     {
      "soru": "Hazırlık sınıfı yaz dersine girer mi?",
      "kural": 7
+    },
+    {
+     "soru": "Yaz öğretiminde bir dersin toplam ders saati ne kadar olmalı?",
+     "kural": 2
+    },
+    {
+     "soru": "Yaz öğretimini organize eden kurulu kaç öğretim üyesinden oluşur?",
+     "kural": 3
+    },
+    {
+     "soru": "Yaz öğretiminde bir dersin açılmasında ilk olarak hangi birimden olumlu görüş alınmalı?",
+     "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "42444_madde_7": {
    "hash": "3e6d1296ba70",
@@ -401,7 +418,8 @@
      "soru": "Başka üniversitedeki yaz dersimi onaylatabilir miyim?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "42444_madde_8": {
    "hash": "cbe1a242c30b",
@@ -476,7 +494,8 @@
      "soru": "Notum CC'nin altındaysa dersim kabul edilir mi?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "42444_madde_9": {
    "hash": "bef41287df33",
@@ -512,7 +531,8 @@
      "soru": "Yaz derslerinin notu nasıl hesaplanır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "42444_madde_10": {
    "hash": "9b4579749fa0",
@@ -604,8 +624,13 @@
     {
      "soru": "Sınıf sıralaması nasıl yapılır?",
      "kural": 7
+    },
+    {
+     "soru": "Yaz öğretiminde ders veren öğretim elemanlarına hangi kanunun hangi maddesi uygulanır?",
+     "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "42444_madde_11": {
    "hash": "633859a0da78",
@@ -648,7 +673,8 @@
      "soru": "Yaz ders ücreti nasıl hesaplanıyor?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "42444_madde_12": {
    "hash": "2c2e69c9f5c8",
@@ -684,7 +710,8 @@
      "soru": "Yönetmelikte eksik bir şey varsa hangi kurallar uygulanır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "42444_madde_13": {
    "hash": "83700a00ffa4",
@@ -727,7 +754,8 @@
      "soru": "Yayımlandığı gün mı yürürlüğe girer?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "42444_madde_15": {
    "hash": "961137624cbc",

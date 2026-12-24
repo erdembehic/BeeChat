@@ -52,7 +52,8 @@
      "soru": "Burs işlemlerini kim yapıyor?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-burs-yonerge_madde_2": {
    "hash": "3cc73defd72d",
@@ -110,7 +111,8 @@
      "soru": "KKTC'deki İTÜ öğrencileri burs alabilir mi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-burs-yonerge_madde_4": {
    "hash": "695f784e5e0d",
@@ -223,8 +225,29 @@
     {
      "soru": "Burs komitesi ne işe yarar?",
      "kural": 2
+    },
+    {
+     "soru": "Burs ve yardım almak için hangi kriterlere uygun olmalıyım ve başvuruları ne zaman yapabilirim?",
+     "kural": 11
+    },
+    {
+     "soru": "Her yıl başında kaç öğrenciye burs verileceği ve burs miktarı ne kadar olacak?",
+     "kural": 6
+    },
+    {
+     "soru": "Burs ve yardım hesaplarının muhasebesi nasıl tutulur?",
+     "kural": 9
+    },
+    {
+     "soru": "Yeni burs ve yardım veren kurum veya kişiler nasıl araştırılır?",
+     "kural": 5
+    },
+    {
+     "soru": "Akademik ve idari birimler, öğrenciler ile burs veren kurumlar arasında nasıl koordinasyon sağlar?",
+     "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-burs-yonerge_madde_5": {
    "hash": "e1a51c21f8e3",
@@ -517,8 +540,69 @@
     {
      "soru": "anne babam üniversitede çalışıyor, indirim alabilir miyim?",
      "kural": 31
+    },
+    {
+     "soru": "İTÜ-KKTC tarafından hangi tür burslar veriliyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Üstün Başarı Bursu ve Akademik Başarı Bursu'nun aylık tutarları hangi ay güncellenir?",
+     "kural": 3
+    },
+    {
+     "soru": "Kafeteryada ücretsiz yemek hakkı kimlerindir?",
+     "kural": 6
+    },
+    {
+     "soru": "Not ortalaması 3,50 ile 3,75 arasında olan öğrenciler aylık kaç TL burs alır?",
+     "kural": 10
+    },
+    {
+     "soru": "Not ortalaması 3,75 ve üzeri olan öğrenciler aylık kaç TL Akademik Başarı Bursu alır?",
+     "kural": 11
+    },
+    {
+     "soru": "Dönem not ortalaması 3,50'nin altına düşen öğrenciler için ne olur?",
+     "kural": 13
+    },
+    {
+     "soru": "Alttan dersi bulunan öğrencilerin başarı bursu nasıl iptal edilir?",
+     "kural": 14
+    },
+    {
+     "soru": "Lisans programında öğretim süresi aşıldığında öğrencinin statüsü nasıl değişir?",
+     "kural": 16
+    },
+    {
+     "soru": "Sporcu bursu için son kaç yıl içinde başarılı olmanız gerekir?",
+     "kural": 17
+    },
+    {
+     "soru": "Üstün Başarı Bursu almak için YKS sonucunda Sayısal ve Eşit Ağırlık puan türlerinden her birinde kaç bin'in içine girmeniz gerekir?",
+     "kural": 19
+    },
+    {
+     "soru": "Disiplin cezası alan öğrencilerin Akademik Başarı Bursu nasıl iptal edilir?",
+     "kural": 21
+    },
+    {
+     "soru": "Sporcu bursu almak için üniversite takımında ne yapmanız gerekir?",
+     "kural": 23
+    },
+    {
+     "soru": "Olimpik ve Paralimpik spor dallarında uluslararası yarışmalarda madalya kazanmak için en az kaç ülkenin sporcusu veya takımının katılımı gerekir?",
+     "kural": 24
+    },
+    {
+     "soru": "Avrupa veya Dünya şampiyonası finaline katılan bir sporcuysan burs alabilir misin?",
+     "kural": 25
+    },
+    {
+     "soru": "Tam ücretli bir programa yerleşmiş KKTC uyruklu bir öğrenci olarak burs alabilir misin?",
+     "kural": 30
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-burs-yonerge_madde_6": {
    "hash": "95b78b4f1f8e",
@@ -570,8 +654,17 @@
     {
      "soru": "Burs kararı kim onaylıyor?",
      "kural": 4
+    },
+    {
+     "soru": "Burs taleplerim ve destekleyici belgelerim kiminle değerlendirilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Burs başvurularının değerlendirme sonucu kime rapor olarak sunulur?",
+     "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-burs-yonerge_madde_7": {
    "hash": "8681bf3e3088",
@@ -752,8 +845,37 @@
     {
      "soru": "Yenileme formunu vermemişsem bursum kesilir mi?",
      "kural": 11
+    },
+    {
+     "soru": "Bursun adedi, miktarı, başlangıç tarihi, süresi ve ödeme zamanları nasıl belirlenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Gelim düzeyinde artış olup burs ihtiyacım kalmadığında bursum kesilir mi?",
+     "kural": 12
+    },
+    {
+     "soru": "Burs ve yardımlara ek özel koşullar eklendiğinde öğrencilere nasıl bilgi verilir?",
+     "kural": 13
+    },
+    {
+     "soru": "Başarısızlık nedeniyle kesilen bursumu nasıl tekrar başlatabilirim?",
+     "kural": 14
+    },
+    {
+     "soru": "Disiplin nedeniyle kesilen bursumu kaç yıl sonra tekrar başvurabilirim?",
+     "kural": 15
+    },
+    {
+     "soru": "Özel koşullu yardımım kesildiğinde nasıl yeniden değerlendirilir?",
+     "kural": 16
+    },
+    {
+     "soru": "Öğrencilerin burs ve yardımları hangi durumlarda kesilir?",
+     "kural": 18
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-burs-yonerge_madde_8": {
    "hash": "7b1cebe74a11",

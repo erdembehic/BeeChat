@@ -42,7 +42,8 @@
      "soru": "Araştırma çalışmalarımla yerel kredi alabilir miyim?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mikrokredi-esaslar_madde_2": {
    "hash": "02166aace578",
@@ -92,7 +93,8 @@
      "soru": "Ön lisans öğrencisi olarak ders dışı sosyal etkinliğimi kaydırabilir miyim?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mikrokredi-esaslar_madde_3": {
    "hash": "38f61abd96aa",
@@ -419,8 +421,65 @@
     {
      "soru": "Tamamlayıcı faaliyetler neler?",
      "kural": 28
+    },
+    {
+     "soru": "Ön lisans veya lisans programlarında muafiyet ve intibak işlemlerini hangi komisyon yapıyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Bir faaliyetin tasarımından belgelendirmesine kadar olan süreçlerin standartlara uygun olmasını sağlayan mekanizmaya ne ad veriliyor?",
+     "kural": 8
+    },
+    {
+     "soru": "Diploma ekinde gösterilen bir faaliyet kaydı için 1 AKTS olarak dönüştürülen değere ne ad veriliyor?",
+     "kural": 10
+    },
+    {
+     "soru": "Kısa eğitim, bilimsel araştırma, proje takımı, kulüp, gönüllülük, yarışma, spor ve performans faaliyetlerinden elde edilen mikrokrediler nasıl yerel krediye dönüştürülür?",
+     "kural": 11
+    },
+    {
+     "soru": "MT grubu seçmeli derslerde hangi dersin adı yer alıyor?",
+     "kural": 12
+    },
+    {
+     "soru": "TB grubu seçmeli derslerde hangi dersin adı yer alıyor?",
+     "kural": 13
+    },
+    {
+     "soru": "ITB grubu seçmeli derslerde hangi dersin adı yer alıyor?",
+     "kural": 14
+    },
+    {
+     "soru": "SNT grubu seçmeli derslerde hangi dersin adı yer alıyor?",
+     "kural": 15
+    },
+    {
+     "soru": "Ders planına bağlı olmayan ama sosyal, kültürel, sanatsal ve sportif gelişime katkı sağlayan faaliyetler hangi maddenin hangi bentlerinde belirtiliyor?",
+     "kural": 16
+    },
+    {
+     "soru": "Öğrencinin tamamladığı faaliyetin adı, türü, sorumlu birimi, tarihleri, iş yükü, öğrenme çıktıları ve başarı durumunu gösteren ÖBS üzerinden düzenlenen kayıt ne adla tanımlanıyor?",
+     "kural": 17
+    },
+    {
+     "soru": "Ölçme-değerlendirmesi yapılmış ve belgelendirilmiş öğrenme kazanımına ne ad veriliyor?",
+     "kural": 18
+    },
+    {
+     "soru": "Türkiye Yeterlilikler Çerçevesine kısaca ne deniyor?",
+     "kural": 29
+    },
+    {
+     "soru": "Başvuru formları, ortak değerlendirme formu ve uygulama usullerini içeren, Ofis tarafından hazırlanan ve Senato Eğitim Komisyonunca onaylanan belgeye ne deniyor?",
+     "kural": 30
+    },
+    {
+     "soru": "Yerel kredi nasıl hesaplanıyor?",
+     "kural": 32
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mikrokredi-esaslar_madde_5": {
    "hash": "ef65ec974707",
@@ -540,8 +599,29 @@
     {
      "soru": "Kullanmadığım aktiviteler nerede görünür?",
      "kural": 11
+    },
+    {
+     "soru": "Ders planı dışı faaliyet kayıt süreçlerinde hangi ilkeler benimsenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Biriktirdiğim mikrokredileri hangi dersler için yerel krediye dönüştürebilirim?",
+     "kural": 4
+    },
+    {
+     "soru": "Mikroyeterlilik ile Tamamlayıcı Öğrenme I ve II derslerindeki faaliyetler hangi kriterlerle karşılanır?",
+     "kural": 9
+    },
+    {
+     "soru": "Mikroyeterlilik ile Tamamlayıcı Öğrenme I ve II derslerindeki faaliyetler hangi kriterlerle karşılanır?",
+     "kural": 10
+    },
+    {
+     "soru": "Faaliyet tamamlama belgesi, mikroyeterlilik belgesi ve diploma ekindeki mikrokredi kaydı tek başına neyi sağlamaz?",
+     "kural": 12
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mikrokredi-esaslar_madde_6": {
    "hash": "d8eea3d8f2b0",
@@ -736,8 +816,81 @@
     {
      "soru": "Dersler nasıl tanımlanıyor?",
      "kural": null
+    },
+    {
+     "soru": "Yerel krediye dönüştürme başvurularının akademik değerlendirmesini kim yapar?",
+     "kural": 4
+    },
+    {
+     "soru": "Deneyimsel veya tamamlayıcı öğrenme dersleri için bölüm kurulu önerisi hangi ders gruplarında geçerlidir?",
+     "kural": 5
+    },
+    {
+     "soru": "Mikrokredi faaliyetlerinin ilgili derslerle eşdeğerliği nasıl değerlendirilir?",
+     "kural": 6
+    },
+    {
+     "soru": "Bir dersden muafiyet almak için hangi tür öğrenme kanıtı gösterilmelidir?",
+     "kural": 7
+    },
+    {
+     "soru": "Transkript, diploma eki ve yerel kredi işlemleri kim tarafından yapılır?",
+     "kural": 8
+    },
+    {
+     "soru": "Değerlendirmelerin yönerge ve uygulama kılavuzundaki ölçütlere uygunluğunu kim izler ve sonuçları kayıt altına alır?",
+     "kural": 9
+    },
+    {
+     "soru": "Bu yönerge kapsamındaki süreçlerin aşamaları, sorumlu birimleri ve süreleri hangi ekte gösterilmiştir?",
+     "kural": 10
+    },
+    {
+     "soru": "Mikro yeterlilikler çerçevesine göre görevli ve yetkili birimler hangileridir?",
+     "kural": 11
+    },
+    {
+     "soru": "Ofis’in faaliyet standartlarını hazırlaması dışında hangi görevleri vardır?",
+     "kural": 12
+    },
+    {
+     "soru": "Kısa eğitim faaliyeti başvuruları usul yönünden incelenip kimlere sunulur?",
+     "kural": 13
+    },
+    {
+     "soru": "Onaylı kısa eğitim listesi kim tarafından ilan edilir?",
+     "kural": 14
+    },
+    {
+     "soru": "Faaliyet kayıtlarının usul ve belge kontrolünü kim yapar?",
+     "kural": 15
+    },
+    {
+     "soru": "Kalite güvencesini kim izler?",
+     "kural": 16
+    },
+    {
+     "soru": "Üniversite dışı faaliyetler için uygulama kılavuzu taslağını kim hazırlar?",
+     "kural": 17
+    },
+    {
+     "soru": "Öğrenci Dekanlığına yıllık raporu kim sunar?",
+     "kural": 18
+    },
+    {
+     "soru": "Bilimsel araştırma faaliyetleri için mikro kredi başvuruları hangi komisyon tarafından değerlendirilir?",
+     "kural": 19
+    },
+    {
+     "soru": "Değerlendirme birimleri kararlarını hangi sistem üzerinden Ofise iletir?",
+     "kural": 20
+    },
+    {
+     "soru": "Bu birimlerin değerlendirmelerinin koordinasyonunda hangi dekanlık bulunur?",
+     "kural": 21
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mikrokredi-esaslar_madde_7": {
    "hash": "459161109ca0",
@@ -900,8 +1053,41 @@
     {
      "soru": "Yeni bir faaliyet türü eklenebilir mi?",
      "kural": 17
+    },
+    {
+     "soru": "Tez dışındaki bir projede üstlenen görevimi mikrokredi olarak kaydırmak için ne beyan etmem gerekir?",
+     "kural": 2
+    },
+    {
+     "soru": "Üniversite dışındaki bir kurumda aldığım kısa eğitimin mikrokredi olarak kaydedilmesi için hangi şartlar aranır?",
+     "kural": 5
+    },
+    {
+     "soru": "Hangi faaliyetler AKTS cinsinden mikrokredi olarak kaydedilir?",
+     "kural": 10
+    },
+    {
+     "soru": "Mikrokrediler hangi derslerde kullanılabilir ve başarı şartları nelerdir?",
+     "kural": 12
+    },
+    {
+     "soru": "Üniversite bünyesinde gerçekleştirilen bir faaliyetin mikrokredi olarak kaydedilmesi için hangi şartlar aranır?",
+     "kural": 13
+    },
+    {
+     "soru": "Üniversite dışındaki kurumlardan alınan kısa eğitimlerin uygunluğu nasıl değerlendirilir?",
+     "kural": 14
+    },
+    {
+     "soru": "Faaliyetlerin belirtilen niteliklere uygunluğu kimlerce değerlendirilir?",
+     "kural": 15
+    },
+    {
+     "soru": "Kaydedilen faaliyetlerin yönergenin amaçlarıyla uyumunu kim izler?",
+     "kural": 16
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mikrokredi-esaslar_madde_8": {
    "hash": "0762f478f0b2",
@@ -1010,8 +1196,25 @@
     {
      "soru": "Onaylanan eğitimler nerede ilan edilir?",
      "kural": 9
+    },
+    {
+     "soru": "Bir kısa eğitim faaliyeti için başvuru yaparken, toplam öğrenci iş yükü kaç saat olmalı ve bu faaliyetten en fazla kaç AKTS kazanılabilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Bir kısa eğitim faaliyeti başvurusunun form açısından uygun olup olmadığını inceleyip Senato Eğitim Komisyonuna gönderen birim hangisidir?",
+     "kural": 5
+    },
+    {
+     "soru": "Bir kısa eğitim faaliyeti başvurusu belirli bir süre içinde değerlendirilmezse, bu başvuru hangi toplantıda ilk olarak ele alınır?",
+     "kural": 8
+    },
+    {
+     "soru": "Bir kısa eğitim faaliyeti sırasında, toplam iş yükünün yüzde kaçı en fazla çevrim içi (online) olarak gerçekleştirilebilir?",
+     "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mikrokredi-esaslar_madde_9": {
    "hash": "2751f5cba379",
@@ -1106,8 +1309,25 @@
     {
      "soru": "Araştırma projem gizliyse yine mikro kredi alabilir miyim?",
      "kural": 5
+    },
+    {
+     "soru": "Bir üniversite birimi veya faaliyet sorumlusu, ÖBS’ye tanımlanmak istediği faaliyet için hangi bilgileri belirtmek zorundadır?",
+     "kural": 1
+    },
+    {
+     "soru": "Akademik sorumluluğu kapsamında yürütülen laboratuvar ve araştırma çalışmaları hangi yöntemle tanımlanabilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Proje takımı ve öğrenci kulüp faaliyetlerinin bu yönergeye uygunluğu kim tarafından değerlendirilir?",
+     "kural": 7
+    },
+    {
+     "soru": "Bilimsel araştırma faaliyetlerinin bu yönergeye uygunluğu kim tarafından değerlendirilir?",
+     "kural": 9
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mikrokredi-esaslar_madde_10": {
    "hash": "1e9c9e0fdc37",
@@ -1157,7 +1377,8 @@
      "soru": "Başarılı olmam için neye ihtiyacım var?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mikrokredi-esaslar_madde_11": {
    "hash": "23603e745ba7",
@@ -1277,8 +1498,17 @@
     {
      "soru": "Kim başvuruyu değerlendiriyor?",
      "kural": 4
+    },
+    {
+     "soru": "Üniversite dışında bir kurumda katıldığım etkinliği mikro kredi için başvuruda bulunabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Başvurumda eksik belge varsa tamamlamak için kaç gün sürem var?",
+     "kural": 12
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mikrokredi-esaslar_madde_12": {
    "hash": "4b3405dd150b",
@@ -1317,7 +1547,8 @@
      "soru": "Dönüştürme işlemleri hangi dönemin öncesinde bitmeli?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mikrokredi-esaslar_madde_13": {
    "hash": "7635d9b72139",
@@ -1381,7 +1612,8 @@
      "soru": "Mikrokredi dönüşümü için hangi şartları sağlamalıyım?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mikrokredi-esaslar_madde_14": {
    "hash": "80e06f4b1847",
@@ -1438,7 +1670,8 @@
      "soru": "Aynı işi iki kez başvuruya girebilir miyim?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mikrokredi-esaslar_madde_15": {
    "hash": "f6e1dcd4aad0",
@@ -1554,8 +1787,17 @@
     {
      "soru": "Belgemde hangi bilgiler yer alır?",
      "kural": 7
+    },
+    {
+     "soru": "Bir yarıyılda en fazla kaç AKTS mikrokredi kaydedilebilir?",
+     "kural": 9
+    },
+    {
+     "soru": "Mikroyeterlilik belgesini nasıl alabilirim?",
+     "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mikrokredi-esaslar_madde_16": {
    "hash": "18764e13639c",
@@ -1639,8 +1881,21 @@
     {
      "soru": "Dersi daha önce bitirdimse muaf olabilir miyim?",
      "kural": 7
+    },
+    {
+     "soru": "Deneyimsel/Tamamlayıcı Öğrenme derslerinin kodları, kredileri, AKTS değerleri, öğrenme çıktıları, kapsamı ve düzeyine ilişkin yeterlilikleri kim önerir ve kim onaylar?",
+     "kural": 4
+    },
+    {
+     "soru": "Bu yönergede yer almayan durumlarda hangi yönetmelik uygulanır?",
+     "kural": 5
+    },
+    {
+     "soru": "Bir Deneyimsel/Tamamlayıcı Öğrenme dersinin AKTS değerinden az olamayan toplam mikrokredi değeri neye karşılık gelir?",
+     "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mikrokredi-esaslar_madde_17": {
    "hash": "1d40cc1cc6a4",
@@ -1785,8 +2040,45 @@
     {
      "soru": "Sadece adım listedede geçmesi yeterli mi?",
      "kural": 6
+    },
+    {
+     "soru": "Mikroyeterlilik ile Tamamlayıcı Öğrenme I ve II dersleri için bir faaliyetin geçerli olabilmesi için Ek-2 Tablo A’da hangi asgari kriterden en az birini sağlamam gerekir?",
+     "kural": 1
+    },
+    {
+     "soru": "Mikroyeterlilik ile Deneyimsel Öğrenme I ve II dersleri için bir faaliyetin geçerli olabilmesi için Ek-2’nin Tablo A veya Tablo B’de hangi asgari kriterden en az birini sağlamam gerekir?",
+     "kural": 2
+    },
+    {
+     "soru": "Birden fazla yarıyıla yayılan bir projede her yarıyıl için ayrı kayıt yaptırırsam, bu mikrokrediler ayrı faaliyet olarak sayılır mı ve aynı yarıyılın iş yükünü birden fazla derste kullanabilir miyim?",
+     "kural": 5
+    },
+    {
+     "soru": "Bir faaliyet için Ek-2’de belirtilen asgari kriterleri sağladım, ancak ders için onay almak için ek olarak hangi türde bir rapor veya yansıtma belgesi sunmam gerekir?",
+     "kural": 10
+    },
+    {
+     "soru": "Bir faaliyetle dersden muaf olabilir miyim ve bu nasıl değerlendirilir?",
+     "kural": 11
+    },
+    {
+     "soru": "Ek-2’de yer almayan ama benzer nitelikteki bir faaliyetin hangi derse ve düzeye karşılık geldiği kim tarafından ve nasıl belirlenir?",
+     "kural": 12
+    },
+    {
+     "soru": "Gönüllülük faaliyeti olarak kabul edilmesi için hangi kurumlar veya birimler altında veya koordinasyonunda çalışmam gerekir?",
+     "kural": 13
+    },
+    {
+     "soru": "Ücretli çalışmalar, zorunlu stajlar veya ailemden birinin sahibi, ortağı veya yöneticisi olduğu kurumda yaptığım çalışma gönüllülük faaliyeti olarak kabul edilir mi?",
+     "kural": 14
+    },
+    {
+     "soru": "Gönüllülük yaptığım saatleri nasıl ve kimin imzasıyla belgelenmelidir?",
+     "kural": 15
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mikrokredi-esaslar_madde_18": {
    "hash": "a8975be5f58f",
@@ -1829,7 +2121,8 @@
      "soru": "Yaptığım etkinlikleri başvuruda nasıl belirtmeliyim?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mikrokredi-esaslar_madde_19": {
    "hash": "d5a26ca7b27d",
@@ -1934,8 +2227,33 @@
     {
      "soru": "ITB ve SNT dersleri için kim değerlendirme yapıyor?",
      "kural": 11
+    },
+    {
+     "soru": "Bölüm başkanlığı başvuruyu nasıl değerlendirir?",
+     "kural": 2
+    },
+    {
+     "soru": "Mikrokredi başvurusu için hangi koşulları sağlamam gerekiyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Faaliyetlerimin mikrokredi değerleri toplamı, talep ettiğim dersin AKTS değerini karşılamalı mı?",
+     "kural": 6
+    },
+    {
+     "soru": "Değerlendirme sonuçları nasıl kaydedilir?",
+     "kural": 8
+    },
+    {
+     "soru": "Hangi kontroller ÖBS üzerinden otomatik olarak yapılır?",
+     "kural": 9
+    },
+    {
+     "soru": "Başvurunun akademik uygunluğu kim tarafından değerlendirilir?",
+     "kural": 10
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mikrokredi-esaslar_madde_20": {
    "hash": "d0ffee8f6991",
@@ -2012,8 +2330,13 @@
     {
      "soru": "Yaptığım faaliyelere sistemde nasıl işaret koyulur?",
      "kural": 5
+    },
+    {
+     "soru": "Deneyimsel veya tamamlayıcı öğrenme dersine kayıt talebi uygun bulunursa muafiyet kararı kime iletilir?",
+     "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mikrokredi-esaslar_madde_21": {
    "hash": "e3f7502bf3e3",
@@ -2123,8 +2446,21 @@
     {
      "soru": "Etkinlik türleri için bilgi paketi ne içerir?",
      "kural": 9
+    },
+    {
+     "soru": "Ders planı dışı faaliyetlerden elde edilen değerlendirme sonuçları ve iyileştirme kararları nasıl belgelendirilir?",
+     "kural": 4
+    },
+    {
+     "soru": "Faaliyet türleri, asgari kriterler ve değerlendirme rubriklerini kim gözden geçirir?",
+     "kural": 8
+    },
+    {
+     "soru": "Faaliyetlerin gözden geçirilmesinde öğrenci, mezun ve diğer paydaşlardan hangi veriler dikkate alınır?",
+     "kural": 10
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mikrokredi-esaslar_madde_22": {
    "hash": "bc7b8005aa34",
@@ -2174,7 +2510,8 @@
      "soru": "İntihal yaparsam başvurum reddedilir mi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mikrokredi-esaslar_madde_23": {
    "hash": "f1a9dff770de",
@@ -2221,7 +2558,8 @@
      "soru": "Mücbir sebep olduğu durumlarda ders kaydı için ne yapabilirim?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mikrokredi-esaslar_madde_24": {
    "hash": "c3d4e3ff1165",
@@ -2278,7 +2616,8 @@
      "soru": "Yerel kredi dönüşümüne itiraz edersem hangi kurallar geçerli?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mikrokredi-esaslar_madde_25": {
    "hash": "7cce540cc22f",
@@ -2314,7 +2653,8 @@
      "soru": "Üniversite yönetmelikleriyle mi işlem yapılır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mikrokredi-esaslar_madde_26": {
    "hash": "0be9d5c876db",
@@ -2350,7 +2690,8 @@
      "soru": "Bu esasların toplantı numarası kaçtı?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mikrokredi-esaslar_madde_27": {
    "hash": "f77c2526e132",
@@ -2394,7 +2735,8 @@
      "soru": "Yönerge hangi günden itibaren geçerli?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mikrokredi-esaslar_madde_28": {
    "hash": "d192b0c6be3e",
@@ -2763,8 +3105,41 @@
     {
      "soru": "Tablo B'deki faaliyetler için ek olarak ne yapmam gerekiyor?",
      "kural": 37
+    },
+    {
+     "soru": "Ulusal veya uluslararası bir teknoloji, tasarım ve inovasyon yarışmasına bireysel veya takım olarak başvurmak ve ilk değerlendirme aşamasını geçmek için ne yapmalıyım?",
+     "kural": 15
+    },
+    {
+     "soru": "Mikroyeterlilik ile Deneyimsel Öğrenme I ve II derslerinden her birinden kaç AKTS alabilirim?",
+     "kural": 25
+    },
+    {
+     "soru": "Akran mentorluğu veya gönüllü eğitmenlik programında mikrokredi almak için en az kaç yarıyıl görev yapmalı ve kim tarafından olumlu değerlendirilmeliyim?",
+     "kural": 30
+    },
+    {
+     "soru": "Deneyimsel Öğrenme I ve II derslerinde hangi tablolardaki kriterlerden sağladığım faaliyetlerden mikrokredi kazanabilirim?",
+     "kural": 32
+    },
+    {
+     "soru": "Tamamlayıcı Öğrenme derslerinde faaliyetime karşılık mikrokredi almak için hangi tablodaki kriterleri karşılamalıyım?",
+     "kural": 33
+    },
+    {
+     "soru": "Aynı yarışmanın aynı dönemine veya aynı projenin farklı aşamalarından hangi aşamadan mikrokredi kazanabilirim?",
+     "kural": 35
+    },
+    {
+     "soru": "Bölüm, fakülte veya üniversite komisyonlarında veya öğrenci danışma kurullarında görev yaparak mikrokredi almak için toplantıların yüzde kaçına katılmalıyım?",
+     "kural": 38
+    },
+    {
+     "soru": "Akran mentorluğu, oryantasyon veya gönüllü eğitmenlik programında görev yaparak mikrokredi almak için ne kadar süre görev yapmalı ve kim tarafından olumlu değerlendirilmeliyim?",
+     "kural": 39
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

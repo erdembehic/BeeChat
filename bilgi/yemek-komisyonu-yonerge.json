@@ -38,7 +38,8 @@
      "soru": "Komite ne yapmaya yetkili?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yemek-komisyonu-yonerge_madde_2": {
    "hash": "fce1075043e0",
@@ -74,7 +75,8 @@
      "soru": "Denetim komitesi ne işe yarıyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yemek-komisyonu-yonerge_madde_3": {
    "hash": "54330b741d71",
@@ -192,7 +194,8 @@
      "soru": "Denetimden önce ne yapılır?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yemek-komisyonu-yonerge_madde_5": {
    "hash": "b67ce6b692f1",
@@ -242,7 +245,8 @@
      "soru": "Yedek üye ne zaman devreye girer?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yemek-komisyonu-yonerge_madde_6": {
    "hash": "911f042177ab",
@@ -350,7 +354,8 @@
      "soru": "Raporu hangi tarihe kadar vermek lazım?",
      "kural": 9
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yemek-komisyonu-yonerge_madde_7": {
    "hash": "e28d7cae4c5d",
@@ -427,8 +432,17 @@
     {
      "soru": "Ne zaman olağanüstü toplantı açılabilir?",
      "kural": 7
+    },
+    {
+     "soru": "Yemek Hizmetleri Öğrenci Denetim Komisyonunda rapor olarak görev alan üç kişiden biri hangi bölümden olmalıdır?",
+     "kural": 4
+    },
+    {
+     "soru": "Komisyonun toplantı tutanakları ve raporlarını kimler hazırlar ve değerlendirme için kimlere sunar?",
+     "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yemek-komisyonu-yonerge_madde_8": {
    "hash": "9e7ea60cffa4",
@@ -485,7 +499,8 @@
      "soru": "Görüşlerimi sosyal medyada paylaşabilir miyim?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yemek-komisyonu-yonerge_madde_9": {
    "hash": "deb95426df6c",
@@ -535,7 +550,8 @@
      "soru": "Rapor yazmak zorunda mıyım?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yemek-komisyonu-yonerge_madde_10": {
    "hash": "77f52f71cdf6",
@@ -567,7 +583,8 @@
      "soru": "Üyelik iptal edilip disipline girilebilir mi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yemek-komisyonu-yonerge_madde_11": {
    "hash": "e14eabf28fc9",
@@ -631,7 +648,8 @@
      "soru": "SKS Daire Başkanlığı raporları ne yapıyor?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yemek-komisyonu-yonerge_madde_12": {
    "hash": "2fef064448fa",
@@ -667,7 +685,8 @@
      "soru": "Yönergede olmayan bir konuda hangi mevzuat bakılır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yemek-komisyonu-yonerge_madde_13": {
    "hash": "f5821b626386",
@@ -710,7 +729,8 @@
      "soru": "Yönerge hangi toplantı numarasıyla kabul edildi?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yemek-komisyonu-yonerge_madde_14": {
    "hash": "4a4b4e9b2cda",

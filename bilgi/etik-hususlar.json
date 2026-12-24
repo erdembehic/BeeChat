@@ -105,8 +105,21 @@
     {
      "soru": "Sınavda öğrencilere ipucu verilebilir mi?",
      "kural": 7
+    },
+    {
+     "soru": "Sınavlarda notların nasıl verildiğine karar verirken hangi kriterler baz alınır?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınav sırasında tüm öğrencilere nasıl davranılmalı?",
+     "kural": 2
+    },
+    {
+     "soru": "Sınav ortamında nasıl bir davranış sergilenmesi beklenir?",
+     "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "etik-hususlar_madde_2": {
    "hash": "5b3dbc9c47ea",
@@ -148,7 +161,8 @@
      "soru": "Sözlü sınav veya mülakatın başlangıç saati ve süresine dikkat etmeliyim mi?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "etik-hususlar_madde_2-1": {
    "hash": "243ba5af783c",
@@ -244,8 +258,13 @@
     {
      "soru": "Hocam sorunun cevabını söyleyebilir mi?",
      "kural": 8
+    },
+    {
+     "soru": "Sınav sırasında kopya çıkarmaya benzeyen veya böyle görünebilecek bir şey yapmamak için nelere dikkat etmeliyim?",
+     "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

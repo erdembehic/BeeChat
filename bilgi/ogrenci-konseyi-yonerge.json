@@ -81,7 +81,8 @@
      "soru": "Öğrenci konseyi nasıl kurulur ve nasıl çalışır?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_2": {
    "hash": "158e3b125840",
@@ -117,7 +118,8 @@
      "soru": "Öğrenci konseyinin yetkileri neler?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_3": {
    "hash": "873fe3edd706",
@@ -141,7 +143,8 @@
      "soru": "Bu yönerge hangi yönetmelikle hazırlanmış?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_4": {
    "hash": "d64f0710e5cd",
@@ -273,8 +276,17 @@
     {
      "soru": "kurultay ne zaman yapilir?",
      "kural": 10
+    },
+    {
+     "soru": "Öğrenci Konseyi'ni yöneten organın adı nedir?",
+     "kural": 11
+    },
+    {
+     "soru": "Öğrenci Konseyi'ni denetleyen organın adı nedir?",
+     "kural": 12
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_5": {
    "hash": "8d01166d9030",
@@ -324,7 +336,8 @@
      "soru": "Kaç gün önce aday olabilirim?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_6": {
    "hash": "c68ffea02063",
@@ -423,8 +436,21 @@
     {
      "soru": "Şeriat cezası almışsam aday olabilir miyim?",
      "kural": 4
+    },
+    {
+     "soru": "Öğrenci temsilci adayı olmak için yüz kızartıcı bir suçtan dolayı adli sicil kaydın olmaması gerekir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Öğrenci temsilci adayı olmak için terör örgütleriyle hiçbir bağlantının olmaması gerekir mi?",
+     "kural": 8
+    },
+    {
+     "soru": "Öğrenci temsilci aday başvurusunda, istenen nitelikleri sağladığını beyan etmek yeterli mi?",
+     "kural": 9
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_7": {
    "hash": "7c06e60e454c",
@@ -466,7 +492,8 @@
      "soru": "Bölüm seçimi kurulu ne kadar süre görev alıyor?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_8": {
    "hash": "dea60a0be159",
@@ -554,8 +581,13 @@
     {
      "soru": "Seçim sonuçları kime bildiriliyor?",
      "kural": 7
+    },
+    {
+     "soru": "Bölüm Seçim Kurulu, öğrenci temsilci seçimlerinin bu yönergeye uygun olarak nasıl yapıldığından nasıl emin olur?",
+     "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_9": {
    "hash": "809f63677f53",
@@ -608,7 +640,8 @@
      "soru": "Fakülte temsilini kimler seçer?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_10": {
    "hash": "cae2d64a15fc",
@@ -651,7 +684,8 @@
      "soru": "Tanıtım etkinliğini hangi saatte yapabilirim?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_11": {
    "hash": "62f0f9502205",
@@ -726,7 +760,8 @@
      "soru": "Oy verme işlemi ne zaman bitiyor?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_12": {
    "hash": "57485bba695e",
@@ -779,7 +814,8 @@
      "soru": "Kazanılan temsilcilik kimler tarafından ilan edilir ve nereye gönderilir?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_13": {
    "hash": "f840966bd668",
@@ -822,7 +858,8 @@
      "soru": "Seçim sonucu hakkında şikayetimi nereye iletebilirim?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_14": {
    "hash": "538575434bfe",
@@ -850,7 +887,8 @@
      "soru": "Seçim Kurulu tekrar seçime karar verirse, bu karar alındığı günden itibaren en geç kaç gün içinde seçim yapılır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_15": {
    "hash": "b2212394dec4",
@@ -900,7 +938,8 @@
      "soru": "İki bölüm okuyorum, hangi bölümde oy kullanabilirim?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_16": {
    "hash": "9c62a87e7853",
@@ -943,7 +982,8 @@
      "soru": "Denetleme kurulu konsey organı mı?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_17": {
    "hash": "0f9a4f9e4abf",
@@ -1089,8 +1129,25 @@
     {
      "soru": "Oy eşitliği olursa kim kazanır?",
      "kural": 10
+    },
+    {
+     "soru": "Bölüm öğrenci temsilcisi görevinden ayrılırsa, yeni temsilci kaç ay içinde seçilmelidir?",
+     "kural": 11
+    },
+    {
+     "soru": "Bölüm öğrenci temsilcisi kaç yıl için seçilir?",
+     "kural": 12
+    },
+    {
+     "soru": "Bölüm öğrenci temsilcisi seçiminde birinci tur geçerli olabilmek için kayıtlı öğrencilerin yüzde kaçının oy vermesi gerekir?",
+     "kural": 13
+    },
+    {
+     "soru": "Bölüm öğrenci temsilcisi seçiminde ikinci tur geçerli olabilmek için kayıtlı öğrencilerin yüzde kaçının oy vermesi gerekir?",
+     "kural": 14
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_18": {
    "hash": "00d0fea136bc",
@@ -1187,7 +1244,8 @@
      "soru": "Rapor hazırlamak zorunlu mu?",
      "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_19": {
    "hash": "cb90b86bd843",
@@ -1278,8 +1336,21 @@
     {
      "soru": "Oy eşitliği olursa kim oy verir?",
      "kural": 8
+    },
+    {
+     "soru": "Bölüm Öğrenci Temsilcileri Kurulu kimlerden oluşur?",
+     "kural": 1
+    },
+    {
+     "soru": "Bölüm Öğrenci Temsilcileri Kurulu hangi akademik birimlerde çalışmalarını yürütür?",
+     "kural": 2
+    },
+    {
+     "soru": "Bölüm Öğrenci Temsilcileri Kurulu hangi kurullara karşı sorumludur?",
+     "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_20": {
    "hash": "1fade2ef8624",
@@ -1354,7 +1425,8 @@
      "soru": "Çalışmalarımızın raporlarını ve arşivini kim hazırlar?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_21": {
    "hash": "237ce1dc8332",
@@ -1411,7 +1483,8 @@
      "soru": "Yeni temsilci seçilene kadar kim vekalet ediyor?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_22": {
    "hash": "d0a9aa5f9064",
@@ -1508,7 +1581,8 @@
      "soru": "Yönetim kurulu toplantısına ne zaman gidebiliyor?",
      "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_23": {
    "hash": "bdce58c8db93",
@@ -1622,8 +1696,13 @@
     {
      "soru": "Olağanüstü toplantıyı kim düzenliyor?",
      "kural": 9
+    },
+    {
+     "soru": "Fakülte veya konservatuar öğrenci temsilcilerinden oluşan ve öğrenci konseyinde en yüksek karar organı hangisidir?",
+     "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_24": {
    "hash": "2b651aed4369",
@@ -1721,8 +1800,29 @@
     {
      "soru": "Dönem hedefleri kim belirler?",
      "kural": 5
+    },
+    {
+     "soru": "Öğrenci Konseyi Genel Kurulu, öğrenci konseyi başkanını nasıl belirler?",
+     "kural": 6
+    },
+    {
+     "soru": "Öğrenci Konseyi Yönetim Kurulu üyelerini kim seçer?",
+     "kural": 7
+    },
+    {
+     "soru": "Öğrenci Konseyi Denetleme Kurulu üyelerini kim seçer?",
+     "kural": 8
+    },
+    {
+     "soru": "Öğrenci konseyi ve üniversite lisans öğrencilerinin sorunlarına ilişkin kararları kim alır ve bunları rektörlüğe kim iletir?",
+     "kural": 9
+    },
+    {
+     "soru": "Öğrenci Konseyinin dönem hedeflerini kim belirler?",
+     "kural": 10
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_25": {
    "hash": "4f54b80bc409",
@@ -1816,7 +1916,8 @@
      "soru": "Oylar eşit olursa ne olur?",
      "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_26": {
    "hash": "3dd2c5930a5c",
@@ -2004,8 +2105,49 @@
     {
      "soru": "Çalışma raporları nasıl hazırlanır ve arşive alınır?",
      "kural": 10
+    },
+    {
+     "soru": "Öğrenci Konseyi Yönetim Kurulu üyeleri arasında işler nasıl bölünür ve görevler nasıl dağıtılır?",
+     "kural": 11
+    },
+    {
+     "soru": "Öğrenci Konseyi Genel Kurulu tarafından alınan kararların uygulanmasını kim sağlar?",
+     "kural": 12
+    },
+    {
+     "soru": "Öğrencilerin sorunları nasıl belirlenir ve üniversitenin ilgili yönetim organlarına nasıl iletilir?",
+     "kural": 13
+    },
+    {
+     "soru": "Sivil toplum kuruluşlarıyla işbirliği yaparak hangi tür projeler geliştirilir ve üniversite içindeki öğrenci katılımı nasıl teşvik edilir?",
+     "kural": 14
+    },
+    {
+     "soru": "Ulusal ve uluslararası eğitim ve gençlik programlarına öğrenci katılımını sağlamak için hangi çalışmalar yapılır?",
+     "kural": 15
+    },
+    {
+     "soru": "Ulusal ve uluslararası öğrenci birlikleri ve organizasyonlarıyla ilişkiler nasıl geliştirilir?",
+     "kural": 16
+    },
+    {
+     "soru": "Yemek, ulaşım, barınma, kafeterya, kulüp, burs, eğitim, sanat, kültür ve spor alanlarında hangi çalışma grupları oluşturulur ve bunların işleri nasıl yürütülür?",
+     "kural": 17
+    },
+    {
+     "soru": "Öğrenci Konseyi Yönetim Kurulu, Genel Kurulu üyelerini çalışmaları hakkında nasıl bilgilendirir?",
+     "kural": 18
+    },
+    {
+     "soru": "Ulusal Öğrenci Konseyi kararları üniversitede nasıl duyurulur ve izlenir?",
+     "kural": 19
+    },
+    {
+     "soru": "Gerçekleştirilen çalışmaların raporları nasıl hazırlanır ve nasıl bir arşiv oluşturulur?",
+     "kural": 20
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_27": {
    "hash": "c04d745781f5",
@@ -2048,7 +2190,8 @@
      "soru": "Denetleme kurulu başkan ve üyelerini seçerken kaç oy gerekli?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_28": {
    "hash": "ffc00bd7d318",
@@ -2096,8 +2239,17 @@
     {
      "soru": "Denetleme kurulu ne iş yapıyor?",
      "kural": 1
+    },
+    {
+     "soru": "Öğrenci Konseyi Yönetim Kurulu, yönergeye ve Genel Kurul kararlarına uygun çalışıyor muyu?",
+     "kural": 3
+    },
+    {
+     "soru": "Öğrenci Konseyi Denetleme Kurulu, yaptıkları çalışmaları kimleri bilgilendirmek zorundadır?",
+     "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_29": {
    "hash": "8209bfb13df6",
@@ -2147,7 +2299,8 @@
      "soru": "Başkanlık için alfabetik sıralama nasıl kullanılıyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_30": {
    "hash": "b137c658da0c",
@@ -2222,7 +2375,8 @@
      "soru": "Başkan toplantıya gelemiyorsa kim yerine girer?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_31": {
    "hash": "a7aa81f34749",
@@ -2258,7 +2412,8 @@
      "soru": "Öğrenci konseyi başkanı yurt içine görevlendirilebilir mi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_32": {
    "hash": "f840bd9a43ef",
@@ -2290,7 +2445,8 @@
      "soru": "Öğrenci konseyi para talep edebilir mi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_33": {
    "hash": "a1209ee9bb4a",
@@ -2347,7 +2503,8 @@
      "soru": "Hangi yasaya uygun hareket etmeliyiz?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_34": {
    "hash": "43ad8deb567b",
@@ -2383,7 +2540,8 @@
      "soru": "Öğrenci Konseyi görev süresi ne kadar?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_35": {
    "hash": "00998dc98a01",
@@ -2415,7 +2573,8 @@
      "soru": "Ceza alıp çıkarılsam temsilciliğim devam eder mi?",
      "kural": null
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_36": {
    "hash": "95b8683c142b",
@@ -2451,7 +2610,8 @@
      "soru": "Konseyin ihtiyaç duyduğu eşyalar kim tarafından temin ediliyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_37": {
    "hash": "dc1c1f90e1bc",
@@ -2487,7 +2647,8 @@
      "soru": "Öğrenci konseyi yönergesi ne durumda?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_38": {
    "hash": "eddbde02a869",
@@ -2523,7 +2684,8 @@
      "soru": "Yürürlükte girmek için ne lazım?",
      "kural": null
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ogrenci-konseyi-yonerge_madde_39": {
    "hash": "06bfd8399273",
@@ -2551,7 +2713,8 @@
      "soru": "Rektörün bu konudaki görevi nedir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

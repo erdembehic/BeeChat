@@ -53,7 +53,8 @@
      "soru": "Diğer sistemlerle çalışmalarımı paylaşabilir misiniz?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "acik-arsiv-yonerge_madde_2": {
    "hash": "8c485fae004c",
@@ -222,8 +223,53 @@
     {
      "soru": "Sunumumu buraya ekleyebilir miyim?",
      "kural": 5
+    },
+    {
+     "soru": "Yayınlanma aşamasındaki bir makaleyi akademik açık arşivde paylaşabilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Kitap bölümünü akademik açık arşivde paylaşabilir miyim?",
+     "kural": 6
+    },
+    {
+     "soru": "Seminer metnini akademik açık arşivde paylaşabilir miyim?",
+     "kural": 7
+    },
+    {
+     "soru": "Araştırma raporunu akademik açık arşivde paylaşabilir miyim?",
+     "kural": 8
+    },
+    {
+     "soru": "Teknik dokümanı akademik açık arşivde paylaşabilir miyim?",
+     "kural": 10
+    },
+    {
+     "soru": "Araştırma verilerini ve veri setlerini akademik açık arşivde paylaşabilir miyim?",
+     "kural": 11
+    },
+    {
+     "soru": "Video ve ses kayıtlarını akademik açık arşivde paylaşabilir miyim?",
+     "kural": 14
+    },
+    {
+     "soru": "Yaratıcı çalışmaların görsellerini akademik açık arşivde paylaşabilir miyim?",
+     "kural": 15
+    },
+    {
+     "soru": "Kurumsal resim, haber, etkinlik afişi ve fotoğrafları akademik açık arşivde paylaşabilir miyim?",
+     "kural": 16
+    },
+    {
+     "soru": "Müzik materyallerini akademik açık arşivde paylaşabilir miyim?",
+     "kural": 17
+    },
+    {
+     "soru": "Tasarım çalışmalarını akademik açık arşivde paylaşabilir miyim?",
+     "kural": 18
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "acik-arsiv-yonerge_madde_3": {
    "hash": "023bdc65abb3",
@@ -300,8 +346,17 @@
     {
      "soru": "Kamuoyunu bilimle nasıl aydınlatabilir?",
      "kural": 2
+    },
+    {
+     "soru": "Öğretim elemanları, araştırmaları, yayınları, dersleri, seminerleri ve kongre tebliğleri hakkında hangi belgenin bir örneğini birim yöneticisi aracılığıyla rektörlüğe sunmak zorundadır?",
+     "kural": 5
+    },
+    {
+     "soru": "Yayımlanmamış bir eserin daktilo ile yazılmış bir kopyasını kim alabilir?",
+     "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "acik-arsiv-yonerge_madde_4": {
    "hash": "0a71d8996498",
@@ -551,8 +606,49 @@
     {
      "soru": "Scopus ID'm var, ORCID açabilir miyim?",
      "kural": 26
+    },
+    {
+     "soru": "Akademik çalışmaların finansal, yasal ve teknik engeller olmaksızın internet üzerinden ücretsiz olarak erişilebilir olmasına ne denir?",
+     "kural": 11
+    },
+    {
+     "soru": "İTÜ mensubunun ürettiği akademik çalışmaların dijital kopyalarına ücret ödemeden ve engelsiz şekilde erişimi ne anlama gelir?",
+     "kural": 12
+    },
+    {
+     "soru": "Bir üniversite mensubunun araştırma faaliyetleri sonucu ortaya çıkan tüm çalışmalara ne ad verilir?",
+     "kural": 13
+    },
+    {
+     "soru": "Bir üniversite mensubunun bilimsel katkı sağladığı akademik çalışmasının Akademik Açık Arşiv'de depolanması sürecine ne denir?",
+     "kural": 14
+    },
+    {
+     "soru": "Hakem denetiminden geçmiş akademik çalışmaların ivedilikle depolanması ve ambargo süresi bitiminde erişime açılması işlemine ne denir?",
+     "kural": 15
+    },
+    {
+     "soru": "Bir üniversite mensubunun yayımladığı çalışmaların bir kopyasını Akademik Açık Arşiv'e koyup açık erişime açma sürecine ne denir?",
+     "kural": 16
+    },
+    {
+     "soru": "Araştırma sonuçlarının telif veya ulusal güvenlik gibi nedenlerle belli bir süre erişime kapalı tutulmasına ne denir?",
+     "kural": 17
+    },
+    {
+     "soru": "Akademik çalışmaların tam metinlerinin erişime açılmaktan muaf tutulabileceği minimum ve maksimum süreler kaç aydır?",
+     "kural": 18
+    },
+    {
+     "soru": "Meta veri ve tam metnin web ortamında görünür ve erişilebilir olma durumu ne anlama gelir?",
+     "kural": 19
+    },
+    {
+     "soru": "Meta verilerin görünür ve erişilebilir olduğu ancak tam metnin ambargo süresi bitene kadar erişilebilir olmama durumu ne anlama gelir?",
+     "kural": 20
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "acik-arsiv-yonerge_madde_5": {
    "hash": "31e2f0015d7f",
@@ -761,8 +857,61 @@
     {
      "soru": "Makale kabul edildiği anda mı Açık Arşiv’e yüklenir?",
      "kural": null
+    },
+    {
+     "soru": "Yayınını bir süreyle erişime kapatmak istiyorsam, bunun için hangi sebebi göstermeliyim ve bu süre bitince ne olur?",
+     "kural": 8
+    },
+    {
+     "soru": "Birden fazla üniversite ve birden fazla yazarla yaptığım çalışma Açık Arşiv’de kaydedilir mi?",
+     "kural": 10
+    },
+    {
+     "soru": "Akademik çalışmamın son sürümünü Açık Arşiv’de kaydetmek zorunda mıyım? Hangi durumda bunu yapmak zorunda değilsem?",
+     "kural": 11
+    },
+    {
+     "soru": "Yayıncı ambargosu olduğunda, yayınımın tam metni erişime açılmasa bile neyin herkese açık olması gerekir?",
+     "kural": 12
+    },
+    {
+     "soru": "Yayıncının koşulları izin verirse, yayınımın tam metni Açık Arşiv’de erişime açılır mı?",
+     "kural": 13
+    },
+    {
+     "soru": "Yayın yılına bakılmaksızın, hangi tür İTÜ adresli yayınlar ve araştırma çıktıları Açık Arşiv’de kaydedilir?",
+     "kural": 14
+    },
+    {
+     "soru": "Yayınlarımı Açık Arşiv’de kaydettirdikten sonra ne kadar süre içinde erişime açılmalıdır?",
+     "kural": 15
+    },
+    {
+     "soru": "Açık Arşiv’deki sınırlı erişim ve yayınlara erişim izni verme hakkı kime aittir?",
+     "kural": 16
+    },
+    {
+     "soru": "Yayınımı Açık Arşiv’de kaydetme işini kim yapmalı?",
+     "kural": 17
+    },
+    {
+     "soru": "Birden fazla üniversite mensubu tarafından yazılan çok yazarlı bir çalışmanın Açık Arşiv’de kaydedilmesinden kim sorumludur?",
+     "kural": 18
+    },
+    {
+     "soru": "Yönerge yürürlüğe girmeden önce yazdığım yayınları da Açık Arşiv’de açmak zorunda mıyım? Ne kadar sürede bunu yapmalıyım?",
+     "kural": 19
+    },
+    {
+     "soru": "Hakemli dergi makalemi veya konferans bildirimi yayına kabul edildiği anda ne yapmalıyım? Tezim veya araştırma raporum için ne zaman kopyayı verirmeliyim?",
+     "kural": 22
+    },
+    {
+     "soru": "Hakemli dergi makalemi veya konferans bildirimi yayına kabul edilip edilmediğiyle ilgili olarak ne zaman Açık Arşiv'e teslim etmeliyim?",
+     "kural": 23
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "acik-arsiv-yonerge_madde_6": {
    "hash": "5b7dc9eab1ef",
@@ -864,8 +1013,25 @@
     {
      "soru": "DOI ve ORCID gibi tanımlayıcıları kullanmak zorunlu mu?",
      "kural": 4
+    },
+    {
+     "soru": "Açık Arşiv'in çalışması için hangi yazılım ve donanım altyapısının sağlanması gerekir?",
+     "kural": 5
+    },
+    {
+     "soru": "Üniversite, açık bilim ve açık erişim anlayışını benimsemek için hangi faaliyetleri düzenler?",
+     "kural": 6
+    },
+    {
+     "soru": "Açık bilim uygulamalarını koordine etmek ve sürdürmesi için KDDB altında en az kaç veri yöneticisi, sistem yöneticisi ve sorumlu çalıştırılmalıdır?",
+     "kural": 7
+    },
+    {
+     "soru": "Açık Arşiv'de hangi benzersiz tanımlayıcıların kullanımı zorunludur?",
+     "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "acik-arsiv-yonerge_madde_8": {
    "hash": "7488361aea50",
@@ -907,7 +1073,8 @@
      "soru": "Komisyon neyle çalışıyor?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "acik-arsiv-yonerge_madde_9": {
    "hash": "dc31978ac434",
@@ -943,7 +1110,8 @@
      "soru": "Enstitüler lisansüstü tezi yazan öğrenciyi nasıl motive edebilir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "acik-arsiv-yonerge_madde_10": {
    "hash": "cb5c7f361054",
@@ -1034,8 +1202,25 @@
     {
      "soru": "Kütüphane açık arşiv içeriğini nasıl izliyor?",
      "kural": 8
+    },
+    {
+     "soru": "Kütüphane, açık arşivde hangi uluslararası standartlara uygun çalışmayı sağlamalı?",
+     "kural": 2
+    },
+    {
+     "soru": "Kütüphane, açık arşivde hangi prensiplere ve teknik özelliklere uygun sertifika almalı?",
+     "kural": 3
+    },
+    {
+     "soru": "Diğer üniversite ve kurumlarla açık arşiv anlaşmaları ve iş birliği çalışmalarını kim yürütür?",
+     "kural": 6
+    },
+    {
+     "soru": "Açık erişim yayıncılığı, açık veri ve araştırma etikine yönelik eğitimlerde hangi beceriler yer alır?",
+     "kural": 9
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "acik-arsiv-yonerge_madde_11": {
    "hash": "a6b0e3f66694",
@@ -1138,7 +1323,8 @@
      "soru": "Yabancı bir derginin telif kurallarına nasıl bakabilirim?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "acik-arsiv-yonerge_madde_13": {
    "hash": "98cb0df7ebac",
@@ -1166,7 +1352,8 @@
      "soru": "Yürürlük tarihi nasıl belirlenir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "acik-arsiv-yonerge_madde_14": {
    "hash": "9e4138408af3",

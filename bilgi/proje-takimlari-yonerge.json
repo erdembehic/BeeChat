@@ -38,7 +38,8 @@
      "soru": "Ders dışı çalışmalar desteklenir mi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "proje-takimlari-yonerge_madde_2": {
    "hash": "03b77dbd16a3",
@@ -70,7 +71,8 @@
      "soru": "Proje takımları nasıl denetlenir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "proje-takimlari-yonerge_madde_3": {
    "hash": "01c50529c313",
@@ -112,8 +114,13 @@
     {
      "soru": "Üniversitenin amacı nedir?",
      "kural": 1
+    },
+    {
+     "soru": "Yükseköğretim Kanunu'nun 4. maddesinin c bendinde hangi kural yer alıyor?",
+     "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "proje-takimlari-yonerge_madde_4": {
    "hash": "32f6a93a4456",
@@ -245,7 +252,8 @@
      "soru": "iletişim direktörü kimdir?",
      "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "proje-takimlari-yonerge_madde_5": {
    "hash": "3a621eba7c07",
@@ -741,8 +749,141 @@
     {
      "soru": "İş güvenliği eğitimi alabilir miyim?",
      "kural": 49
+    },
+    {
+     "soru": "Proje Takımları Genel Kurulu kimlerden oluşur?",
+     "kural": 1
+    },
+    {
+     "soru": "Genel Kurul toplantısının gündemi, yeri ve saati nasıl ve kim tarafından üyelere bildirilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Genel Kurul toplantısındaki katılım sayısı nasıl ve hangi belgeyle belirlenir?",
+     "kural": 5
+    },
+    {
+     "soru": "Genel Kurulun tabii görevi nedir?",
+     "kural": 6
+    },
+    {
+     "soru": "Proje Takımları Komisyonu için adayların seçimi nasıl yapılır?",
+     "kural": 8
+    },
+    {
+     "soru": "Genel Kurul toplantısı ve seçim süreci ile ilgili detaylar hangi belgedeki Proje Takımları Esaslarında yer alır?",
+     "kural": 11
+    },
+    {
+     "soru": "Proje Takımları Komisyonu kim tarafından çağrıyla toplanır?",
+     "kural": 14
+    },
+    {
+     "soru": "Komisyon başkanı toplantıya katılamayacağı durumlarda kim komisyona başkanlık eder?",
+     "kural": 15
+    },
+    {
+     "soru": "Proje Takımları Komisyonu hangi konularda karar verir?",
+     "kural": 16
+    },
+    {
+     "soru": "Proje Takımları ile ilgili Koordinatörlüğe gelen müracaatları kim inceler ve karar verir?",
+     "kural": 17
+    },
+    {
+     "soru": "Faaliyet göstermeyen proje takımlarına ara verilme veya kapanma kararı kim tarafından ve hangi esaslara dayanarak verilir?",
+     "kural": 18
+    },
+    {
+     "soru": "Proje Takımları Koordinatörlüğü hangi daire başkanlığı ve şube müdürlüğü uhdesinde faaliyetini yürütür?",
+     "kural": 19
+    },
+    {
+     "soru": "Proje Takımları Koordinatörü kim tarafından görevlendirilir ve hangi nitelikteki personeldir?",
+     "kural": 20
+    },
+    {
+     "soru": "Proje Takımları Komisyonu'nun sekretarya hizmetlerini ve takımların tüm talep süreçlerini kim yürütür?",
+     "kural": 21
+    },
+    {
+     "soru": "Koordinatörlük proje takımlarının desteklenmesi ve gelişimi için ne tür faaliyetlerde bulunur?",
+     "kural": 22
+    },
+    {
+     "soru": "Genel Kurul tarafından seçilen asil ve yedek öğrenci üyelere, bir sonraki seçim sonuçlanana kadar ne kadar süre Komisyon Üyesi olarak görev verilir?",
+     "kural": 23
+    },
+    {
+     "soru": "Komisyonda görev alan bir öğrenci, bir akademik dönem içinde kaç kez komisyon toplantılarına katılmazsa görevinden alınır?",
+     "kural": 25
+    },
+    {
+     "soru": "İTÜ proje takımlarının kendi alanlarında ulusal ve uluslararası liderler haline gelmelerine yardımcı olmak, hangi birimin görevlerinden biridir?",
+     "kural": 40
+    },
+    {
+     "soru": "Kendi alanında ulusal veya uluslararası yarışmalar düzenlemek isteyen takımlara yardımcı olmak, hangi birimin görevlerinden biridir?",
+     "kural": 41
+    },
+    {
+     "soru": "Yeni kurulan takımların kalkınmasına yardımcı olmak, hangi birimin görevlerinden biridir?",
+     "kural": 43
+    },
+    {
+     "soru": "Takımları ve takımlara üye olmayı, İTÜ öğrencileri için daha cazip hale getirilmek için çalışmalar ve etkinlikler yapmak, hangi birimin görevlerinden biridir?",
+     "kural": 45
+    },
+    {
+     "soru": "Proje takımları kendi arşivlerini nasıl oluşturabilir ve buna nasıl teşvik edilir?",
+     "kural": 47
+    },
+    {
+     "soru": "Takımların kalite standartlarını artırmak için nasıl destek sağlanır?",
+     "kural": 48
+    },
+    {
+     "soru": "Takımların çalışma alanları için yeni teknoloji veya malzeme geliştiren akademisyenlerle nasıl iş birliği yapabilir?",
+     "kural": 50
+    },
+    {
+     "soru": "Bitirme projesi veya tez çalışması yaparken takım başarılarını artıracak konuları nasıl seçebilirim?",
+     "kural": 51
+    },
+    {
+     "soru": "Takımlara malzeme tedariki konusunda nasıl bilgi verilir?",
+     "kural": 53
+    },
+    {
+     "soru": "Takımlar için en çok kullanılan ortak malzemelerin tedarisi nasıl sağlanır?",
+     "kural": 54
+    },
+    {
+     "soru": "Takımlar için yarışma ve seyahat organizasyonu nasıl yapılır?",
+     "kural": 55
+    },
+    {
+     "soru": "Takımlar sponsor ararken nasıl destek alabilir ve iletişime nasıl geçer?",
+     "kural": 56
+    },
+    {
+     "soru": "Takım çalışmaları akademik olarak nasıl kaydedilir ve bilimsel yayın nasıl üretilir?",
+     "kural": 57
+    },
+    {
+     "soru": "Takım içi veya takımlar arası eğitimler nasıl düzenlenir?",
+     "kural": 58
+    },
+    {
+     "soru": "Takımın katılacağı yarışma nasıl seçilir ve hazırlık takvimi nasıl belirlenir?",
+     "kural": 59
+    },
+    {
+     "soru": "Takım çalışmalarında üretilen üretimler nasıl patentlendirilir?",
+     "kural": 60
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "proje-takimlari-yonerge_madde_6": {
    "hash": "d83191e50eb2",
@@ -785,7 +926,8 @@
      "soru": "Rektör bu yönergeyle ne yapıyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "proje-takimlari-yonerge_madde_2-1": {
    "hash": "5a319d909073",
@@ -813,7 +955,8 @@
      "soru": "Proje takımıyla ilgili organizasyonlar kim tarafından düzenlenir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "proje-takimlari-yonerge_madde_2-2": {
    "hash": "aba6fef72a03",
@@ -841,7 +984,8 @@
      "soru": "Proje takımları nasıl çalışmalı?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "proje-takimlari-yonerge_madde_2-3": {
    "hash": "785b1373915c",
@@ -1009,7 +1153,8 @@
      "soru": "iletişim direktörü kim?",
      "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "proje-takimlari-yonerge_madde_2-5": {
    "hash": "cb34e615aa54",
@@ -1090,8 +1235,13 @@
     {
      "soru": "Başvuru belgeleri kimler tarafından komisyona sunulur?",
      "kural": 6
+    },
+    {
+     "soru": "Bir proje takımı kurmak için ön görüşmeyi kiminle yapmalıyım?",
+     "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "proje-takimlari-yonerge_madde_2-6": {
    "hash": "f8862fea95c1",
@@ -1229,8 +1379,21 @@
     {
      "soru": "Yeni dönemde neyi koordinatöre sunmak zorundayız?",
      "kural": 9
+    },
+    {
+     "soru": "Bir proje takımı, üniversiteye ait bir etkinlikte yer alırken hangi disiplin kuralına uymak zorundadır?",
+     "kural": 2
+    },
+    {
+     "soru": "Bir proje takımı, düzenlediği bir etkinlikte veya dağıttığı yazılı materyallerde hangi simgeleri kullanmalıdır?",
+     "kural": 11
+    },
+    {
+     "soru": "Bir proje takımı, üniversitenin İş Yeri Sağlık ve Güvenliği Birimi Koordinatörlüğünden gelen hangi talimatlara uymak zorundadır?",
+     "kural": 13
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "proje-takimlari-yonerge_madde_2-7": {
    "hash": "e166b0efd665",
@@ -1297,8 +1460,13 @@
     {
      "soru": "Bitirdiğimde benim bilgilerim nereye eklenir?",
      "kural": 4
+    },
+    {
+     "soru": "Bir proje takımında üye olabilmek için hangi şartları sağlamalıyım?",
+     "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "proje-takimlari-yonerge_madde_2-8": {
    "hash": "9e7e7800097f",
@@ -1356,7 +1524,8 @@
      "soru": "Eski tüzük yerine yeni tüzük verilir mi?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "proje-takimlari-yonerge_madde_2-9": {
    "hash": "8b77a81f2f03",
@@ -1578,8 +1747,45 @@
     {
      "soru": "B klasman takımı A klasmanına geçmek için kimlere başvurur?",
      "kural": 21
+    },
+    {
+     "soru": "A klasman takımları, Madde 6.8'de belirtilen raporları kaç kez üst üste sunmazsa sağlanan imkanları kısıtlayabilir veya kaldırabilir?",
+     "kural": 11
+    },
+    {
+     "soru": "Aday klasmandaki takımlar, A klasmanına girmek için hangi şartları yerine getirmelidir?",
+     "kural": 12
+    },
+    {
+     "soru": "Aday takımın A klasmanına alınması için neyin Komisyonca onaylanması gerekir?",
+     "kural": 13
+    },
+    {
+     "soru": "Aday takım, gerekli şartları yerine getirdiğini belirterek A klasmanına alınmak için kime başvurur?",
+     "kural": 14
+    },
+    {
+     "soru": "Koordinatörlük, Aday Proje Takımlarının A klasmanına geçişinde nasıl bir rol üstlenir?",
+     "kural": 15
+    },
+    {
+     "soru": "Bir takımda en az kaç aktif üye bulunmalıdır?",
+     "kural": 16
+    },
+    {
+     "soru": "Aday Proje Takımları, her akademik yılın başında neden A Klasmanı Proje Takımı Faaliyet Şartlarını yerine getiremediği hakkında kime yazılı bilgi ve gerekçe sunar?",
+     "kural": 17
+    },
+    {
+     "soru": "Adaylığın devam etmesiyle ilgili karar kim tarafından verilir?",
+     "kural": 18
+    },
+    {
+     "soru": "A Klasmanı Proje Takımı Faaliyet Şartlarını yerine getirmeyen ve adaylık statüsü devam etmeyen Aday Proje Takımları ne olur?",
+     "kural": 19
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "proje-takimlari-yonerge_madde_2-10": {
    "hash": "acd4c67ccaf0",
@@ -1643,7 +1849,8 @@
      "soru": "Raporları kime veriyoruz?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "proje-takimlari-yonerge_madde_2-11": {
    "hash": "e22093318f72",
@@ -1777,8 +1984,33 @@
     {
      "soru": "Danışman ayrılırsa ne kadar sürede yeni biri bulunmalı?",
      "kural": 14
+    },
+    {
+     "soru": "Takım danışmanı değişimi için dilekçeyi kime verilir?",
+     "kural": 7
+    },
+    {
+     "soru": "Takım danışmanı değişimi onaylandıktan sonra eski ve yeni danışmanları kime bildirir?",
+     "kural": 8
+    },
+    {
+     "soru": "Dilekçe komisyonun onayına kimin tarafından sunulur?",
+     "kural": 10
+    },
+    {
+     "soru": "Yeni danışman onaylanana kadar danışmanın sorumluluğu kimde devam eder?",
+     "kural": 11
+    },
+    {
+     "soru": "Görevinden ayrılan veya ara veren danışman kimin yerine bakmasını sağlamak zorundadır?",
+     "kural": 12
+    },
+    {
+     "soru": "Danışman acil sağlık sorunu gibi olağanüstü bir durumdan dolayı sorumluluğunu sürdüremeyecekse kim başvuru yapar?",
+     "kural": 13
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "proje-takimlari-yonerge_madde_2-12": {
    "hash": "0c9d2256a1cf",
@@ -1806,7 +2038,8 @@
      "soru": "Koordinatörlük proje takımlarıyla ilgili ne yapıyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "proje-takimlari-yonerge_madde_2-13": {
    "hash": "80ea8e4ab071",
@@ -1870,7 +2103,8 @@
      "soru": "Kapanan takım aynı isimle tekrar açılabilir mi?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "proje-takimlari-yonerge_madde_2-14": {
    "hash": "d9df1010d635",
@@ -1956,7 +2190,8 @@
      "soru": "Defterlerin eksiksiz ve güvenli olmasından kim sorumludur?",
      "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "proje-takimlari-yonerge_madde_2-15": {
    "hash": "290a0c4ff209",
@@ -1984,7 +2219,8 @@
      "soru": "Tüm takımlar bu esasları takip etmek zorunda mı?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "proje-takimlari-yonerge_madde_2-16": {
    "hash": "213e5deab2f1",
@@ -2012,7 +2248,8 @@
      "soru": "Bu kurallar hangi tarihten itibaren uygulanıyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "proje-takimlari-yonerge_madde_2-17": {
    "hash": "e0e4343bebba",

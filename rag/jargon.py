@@ -12,7 +12,7 @@ _TERMS: list[tuple[str, str]] = [
     (r"(harç|harc)", "öğrenci katkı payı öğrenim ücreti"),
     (r"(dondur|donduru)", "izin hakların saklı tutulması yarıyıl izin"),
     (r"(gno|agno|not ortalama|ortalama)", "ağırlıklı genel not ortalaması"),
-    (r"(mezun|mezuniyet)", "öğretimi bitirme diploma mezuniyet için en az genel not ortalaması"),
+    (r"mezun(?!um|uyum|uyuz|larını?n? al)", "öğretimi bitirme diploma mezuniyet için en az genel not ortalaması"),
     (r"(atıl(ır|dı|ma|aca)|okuldan at)", "ilişik kesme ilişiği kesilir"),
     (r"kayd\w* sil", "ilişik kesme ilişiği kesilir"),
     (r"(çap|çift ana ?dal)\b", "çift anadal programı"),

@@ -26,6 +26,7 @@ class RetrievedChunk:
     score:    float
     source:   str           # "dense" | "ref_expansion"
     similar: float = 0.0  # maddeye ait öğrenci sorularından sorulana en çok benzeyenin benzerliği
+    passage: str = ""      # benzer öğrenci sorusunun yanıtı olan cümle (uzun maddede tek başına da puanlanır)
 
 
 @dataclass

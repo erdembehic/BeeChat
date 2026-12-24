@@ -35,7 +35,8 @@
      "soru": "Sınavlar nasıl olmalı?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sinav-yonerge_madde_2": {
    "hash": "927c9bd2d16e",
@@ -116,8 +117,13 @@
     {
      "soru": "Denizcilik simülatör sınavı bu yönergeye girer mi?",
      "kural": 5
+    },
+    {
+     "soru": "Mimarlık Fakültesi'nde stüdyo, çizim/eskiz, uygulamalı sınavlar, jüri ve sözlü değerlendirmeler hangi yönergenin ilgili hükümlerine tabidir?",
+     "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sinav-yonerge_madde_3": {
    "hash": "0851e9c07cb3",
@@ -174,7 +180,8 @@
      "soru": "Sınavlarda adil ve şeffaf davranmak gerekir mi?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sinav-yonerge_madde_5": {
    "hash": "13c41355bc50",
@@ -256,7 +263,8 @@
      "soru": "Mimarlık fakültesindeki stüdyo sınavında bu kurallar geçerli mi?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sinav-yonerge_madde_6": {
    "hash": "348f2d29cd3c",
@@ -331,7 +339,8 @@
      "soru": "Süreyi geçerseniz sınavım geçerli olur mu?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sinav-yonerge_madde_7": {
    "hash": "666e17cac082",
@@ -412,8 +421,13 @@
     {
      "soru": "Yoklama imzasını attığımda kuralları kabul etmiş olur muyum?",
      "kural": 7
+    },
+    {
+     "soru": "Sınav yoklama tutanağındaki bilgileri doldurup imzalamak zorunda mıyım?",
+     "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sinav-yonerge_madde_8": {
    "hash": "ec06a164d2d1",
@@ -512,8 +526,17 @@
     {
      "soru": "Sınavdan önce çizdiğim bir çizimi sınavda kullanabilir miyim?",
      "kural": 9
+    },
+    {
+     "soru": "İngilizce ders sınavında sözlük kullanmak için kime izin almalıyım ve bu konuda ne zaman bilgilendirilirim?",
+     "kural": 6
+    },
+    {
+     "soru": "Sınavda hangi yardımcı araçları kullanabilirim ve bunu kim belirler?",
+     "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sinav-yonerge_madde_9": {
    "hash": "cd65db50bc88",
@@ -689,8 +712,65 @@
     {
      "soru": "Take-home sınavı evde yapabilir miyim?",
      "kural": 6
+    },
+    {
+     "soru": "Çizim, eskiz veya tasarım sınavında hangi araç ve gereçleri kullanabileceğimi sınavdan önce kimin ilan ettiğini öğrenebilirim?",
+     "kural": 2
+    },
+    {
+     "soru": "Çizim, eskiz veya tasarım sınavında hangi kaynakları kullanabilirim ve bu kaynakların sınırları nelerdir?",
+     "kural": 4
+    },
+    {
+     "soru": "Zamana yayılı sınavın teslim tarihi, saati ve biçimi sınavdan önce kimin tarafından ilan edilir?",
+     "kural": 7
+    },
+    {
+     "soru": "Zamana yayılı sınavlar hangi becerileri ölçmeye yönelik hazırlanır?",
+     "kural": 8
+    },
+    {
+     "soru": "Zamana yayılı sınavda ürettiğim çalışmanın özgünlüğünden kim sorumludur?",
+     "kural": 9
+    },
+    {
+     "soru": "Mimarlık fakültesinde jüri ve sözlü değerlendirmeler ne için kabul edilir?",
+     "kural": 11
+    },
+    {
+     "soru": "Jüri değerlendirmesinde hangi ölçütler ve puanlama yöntemi kullanıldığını sınavdan önce kimin ilan ettiğini öğrenebilirim?",
+     "kural": 12
+    },
+    {
+     "soru": "Denizcilik fakültesindeki simülatör destekli sınavlar, yazılı sınavlardan farklı olarak neyi ölçmeyi esas alır?",
+     "kural": 14
+    },
+    {
+     "soru": "Denizcilik fakültesindeki uygulamalı sınavlar hangi ortamlarda gerçekleştirilebilir?",
+     "kural": 15
+    },
+    {
+     "soru": "Denizcilik fakültesindeki sınavların süresi, senaryo içeriği ve değerlendirme kriterleri sınavdan önce öğrencilere kimin tarafından ilan edilir?",
+     "kural": 16
+    },
+    {
+     "soru": "Denizcilik fakültesindeki sınavlarda değerlendirme hangi tablolar ve çıktılar esas alınarak yapılır?",
+     "kural": 17
+    },
+    {
+     "soru": "Notlar açık sınavda sınav sırasında hangi tür notlardan yararlanabilirim?",
+     "kural": 18
+    },
+    {
+     "soru": "Notlar açık sınavlar hangi becerileri ölçmeye yönelik olarak uygulanır?",
+     "kural": 19
+    },
+    {
+     "soru": "Zamana yayılı sınav nedir ve bu sınavı nerede ve ne kadar süre içinde tamamlamam beklenir?",
+     "kural": 20
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sinav-yonerge_madde_10": {
    "hash": "a9894447732e",
@@ -752,7 +832,8 @@
      "soru": "Sınavda yanlış davranırsam sınavım iptal olur mu?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sinav-yonerge_madde_11": {
    "hash": "22bd0e46f3a9",
@@ -813,7 +894,8 @@
      "soru": "Öğrencileri nereye oturtmam gerekir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sinav-yonerge_madde_12": {
    "hash": "e0451543c01f",
@@ -933,8 +1015,29 @@
     {
      "soru": "Gözlemciye itiraz edersem ne olur?",
      "kural": 7
+    },
+    {
+     "soru": "Sınav sırasında şüpheli bir davranış yaparsa gözetmen ne yapabilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Gözetmenler hangi durumlarda görsel veya sesli kanıt alabilir?",
+     "kural": 6
+    },
+    {
+     "soru": "Sınav sırasında olağandışı veya kurallara aykırı bir durum olursa ne yapılır?",
+     "kural": 9
+    },
+    {
+     "soru": "Sınav sırasında kopya veya kural ihlali tespit edilmesi halinde ne yapılır?",
+     "kural": 11
+    },
+    {
+     "soru": "Sınav sırasında yangın, deprem veya benzeri bir acil durum olursa öğrenciler ne yapmalı ve sınav evraklarını nereye bırakmalı?",
+     "kural": 12
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sinav-yonerge_madde_13": {
    "hash": "1731273b7a1f",
@@ -991,7 +1094,8 @@
      "soru": "Tutanaklar için kim işlem başlatır?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sinav-yonerge_madde_14": {
    "hash": "4bb30ca07f26",
@@ -1027,7 +1131,8 @@
      "soru": "Kabul tarihiyle aynı mı başlangıç tarihi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sinav-yonerge_madde_15": {
    "hash": "927056391025",
@@ -1070,7 +1175,8 @@
      "soru": "Sınav kurallarını kim yürütür?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

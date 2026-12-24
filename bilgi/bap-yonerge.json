@@ -35,7 +35,8 @@
      "soru": "Proje işlemleri kim tarafından yürütülür?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_2": {
    "hash": "83deb7caac2b",
@@ -295,8 +296,21 @@
     {
      "soru": "Senato nedir?",
      "kural": 20
+    },
+    {
+     "soru": "Bu yönergede 'üst yönetici' kimdir?",
+     "kural": 21
+    },
+    {
+     "soru": "YÖKSİS nedir?",
+     "kural": 22
+    },
+    {
+     "soru": "Bu yönergede 'yükseköğretim kurumu' olarak hangi üniversite kastedilmektedir?",
+     "kural": 23
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_4": {
    "hash": "685d83fcdbff",
@@ -382,7 +396,8 @@
      "soru": "Alt komite açılabilir mi?",
      "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_5": {
    "hash": "310620eb59fe",
@@ -443,7 +458,8 @@
      "soru": "Başkan oyunu iki kez sayılır mı?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_6": {
    "hash": "c7a6ca330a53",
@@ -595,8 +611,41 @@
     {
      "soru": "Proje başvuru tarihleri kim belirliyor?",
      "kural": 2
+    },
+    {
+     "soru": "Hangi türde projeler desteklenecek ve bu projeler nasıl uygulanacak?",
+     "kural": 1
+    },
+    {
+     "soru": "Desteklenecek proje türleri ve bunların uygulanma şekilleri nasıl belirlenir?",
+     "kural": 3
+    },
+    {
+     "soru": "Onaylanan projeler için hangi proje sözleşmesi metni kullanılır?",
+     "kural": 6
+    },
+    {
+     "soru": "Proje başvurularının nasıl yapıldığı, nasıl değerlendirildiği ve projelerin nasıl yürütülüp izlendiği nasıl belirlenir?",
+     "kural": 7
+    },
+    {
+     "soru": "Sözleşme veya yönergeye aykırı davranışlarda hangi yaptırımlar uygulanır?",
+     "kural": 12
+    },
+    {
+     "soru": "Üniversitenin öncelikli araştırma alanları ve konuları nasıl belirlenir?",
+     "kural": 13
+    },
+    {
+     "soru": "Üniversitenin araştırma performansını artırmak için hangi tedbirler alınır ve bu performans nasıl ölçülür?",
+     "kural": 15
+    },
+    {
+     "soru": "Rektör tarafından BAP Komisyonuna verilen diğer görevler nelerdir?",
+     "kural": 16
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_7": {
    "hash": "7cbbc034844b",
@@ -624,7 +673,8 @@
      "soru": "BAP Koordinasyon Birimi Koordinatörü kimin üstünde çalışıyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_8": {
    "hash": "1173b455a7c3",
@@ -695,7 +745,8 @@
      "soru": "Koordinatörün BAP birimiyle ilgili ne işi var?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_9": {
    "hash": "f482e76e58d5",
@@ -1135,8 +1186,81 @@
     {
      "soru": "Proje onaylanır mı kim onaylar?",
      "kural": 48
+    },
+    {
+     "soru": "Lisans öğrencilerinin araştırma yapmaya teşvik edilmesi amacıyla hangi proje türü oluşturulmuştur?",
+     "kural": 24
+    },
+    {
+     "soru": "Doktora unvanına sahip araştırmacılar için hangi proje türü desteklenmektedir?",
+     "kural": 9
+    },
+    {
+     "soru": "Farklı disiplinlerde çalışan araştırmacıların iş birliği yaparak disiplinler arası ortak çalışmaların sayısını ve kalitesini artırmak amacıyla hangi proje türü desteklenmektedir?",
+     "kural": 7
+    },
+    {
+     "soru": "Disiplinler arası araştırma projelerinde hangi tür projeler öncelikle desteklenmektedir?",
+     "kural": 8
+    },
+    {
+     "soru": "İTÜ öğretim üyeleri ile doktora ya da sanatta yeterlik eğitimini tamamlamış araştırmacıların bilimsel araştırma ve geliştirme faaliyetlerini içeren projeler hangi proje türüne girmektedir?",
+     "kural": 13
+    },
+    {
+     "soru": "Üniversite, kamu ve sanayi/özel sektör kurumlarının katılımıyla hazırlanan araştırma projeleri hangi proje türüne girmektedir?",
+     "kural": 15
+    },
+    {
+     "soru": "ÜKSÖS projelerinde hangi tür projeler desteklenecektir?",
+     "kural": 18
+    },
+    {
+     "soru": "Doktora sonrası araştırmacı projelerinde hangi nitelikteki araştırmacılar desteklenmektedir?",
+     "kural": 10
+    },
+    {
+     "soru": "İTÜ öğretim üyeleri ile doktora ya da sanatta yeterlik eğitimini tamamlamış araştırmacıları hangi proje türlerine başvurabilir?",
+     "kural": 12
+    },
+    {
+     "soru": "İTÜ’nün işbirliği yaptığı üniversiteler ve araştırma enstitüleri ile ortak araştırma projeleri yapmak amacıyla kim yeni proje tipleri oluşturabilir?",
+     "kural": 21
+    },
+    {
+     "soru": "Lisansüstü tez projelerinde kimler araştırma yürütür?",
+     "kural": 28
+    },
+    {
+     "soru": "Lisansüstü proje kotaları hangi projelerle birlikte hesaplanmaz?",
+     "kural": 31
+    },
+    {
+     "soru": "Öncelikli alan araştırma projelerinde hangi alanda uluslararası seviyede bilimsel katkı sağlanması amaçlanmaktadır?",
+     "kural": 34
+    },
+    {
+     "soru": "Yetkin alan araştırma projeleri hangi alanlarda desteklenmektedir?",
+     "kural": 35
+    },
+    {
+     "soru": "Yetkin alan araştırma projeleriyle üniversite içi rekabetçiliğin en üst düzeyde sürdürülmesi amaçlanmaktadır mı?",
+     "kural": 37
+    },
+    {
+     "soru": "Uluslararası araştırma iş birliği projelerinde hangi araştırmacılarla iş birliği yapılır?",
+     "kural": 38
+    },
+    {
+     "soru": "Üstün başarılı bilim insanı destek projeleriyle hangi araştırmacılar yetiştirilmesini hedeflemektedir?",
+     "kural": 41
+    },
+    {
+     "soru": "Desteklenecek projelerin hangi nitelikte olması zorunludur?",
+     "kural": 46
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_10": {
    "hash": "0add275093d6",
@@ -1233,7 +1357,8 @@
      "soru": "Etik onay almak kimden sorumludur?",
      "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_11": {
    "hash": "89f186694c24",
@@ -1372,8 +1497,21 @@
     {
      "soru": "Bir yılda en fazla kaç kez uzmanlık ücreti alınabilir?",
      "kural": 13
+    },
+    {
+     "soru": "BAP Koordinasyon Birimi'ne sunulan proje önerileri, gerekli koşulları sağlayıp sağlamadığını anlamak için hangi değerlendirme aşamasından geçirilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Ön değerlendirmede şartları sağlayan proje önerileri, kim tarafından BAP Komisyonu değerlendirmesine sunulur?",
+     "kural": 2
+    },
+    {
+     "soru": "Bilimsel araştırma projelerinin seçimi ve desteklenmesinde hangi tür projelere öncelik verilebilir?",
+     "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_12": {
    "hash": "5725111ef33a",
@@ -1473,7 +1611,8 @@
      "soru": "Protokolü kimler imzalıyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_13": {
    "hash": "f2d0e266862c",
@@ -1561,8 +1700,21 @@
     {
      "soru": "Projeye para desteği devam eder mi?",
      "kural": 5
+    },
+    {
+     "soru": "Projenin türüne ve özelliğine göre ara rapor sunma sürelerini ve koşullarını kim değiştirebilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Ara rapor değerlendirmesinde konunun uzmanlarının görüşlerine başvurulup başvurulmayacağına kim karar verir?",
+     "kural": 4
+    },
+    {
+     "soru": "Doktora tezi projesi için ara rapor değerlendirmesi yapılırken hangi komitenin raporu dikkate alınır?",
+     "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_14": {
    "hash": "3b925a966813",
@@ -1659,7 +1811,8 @@
      "soru": "Uluslararası destekli projelerde rapor tarihleri nasıl belirlenir?",
      "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_15": {
    "hash": "452107f1e7de",
@@ -1702,7 +1855,8 @@
      "soru": "Proje sonuçlarını yayımlarken nelere dikkat etmem gerekiyor?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_16": {
    "hash": "2521131fae36",
@@ -1753,7 +1907,8 @@
      "soru": "Yayını BAP Komisyonu'na nasıl ulaştırabilirim?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_17": {
    "hash": "bf82b4e8ca44",
@@ -1828,7 +1983,8 @@
      "soru": "Proje sonuçları internetten yayınlanabilir mi?",
      "kural": null
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_18": {
    "hash": "2d49f633ba4c",
@@ -1914,7 +2070,8 @@
      "soru": "Yüksek lisans tezim için para desteğini uzatabilir miyim?",
      "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_19": {
    "hash": "14e4fac99af0",
@@ -1970,8 +2127,17 @@
     {
      "soru": "Kırtasiye talebi için sınır koyabilirler mi?",
      "kural": 2
+    },
+    {
+     "soru": "Proje türlerine göre ne kadar destek sağlanacak?",
+     "kural": 3
+    },
+    {
+     "soru": "Bilgisayar, yazıcı, kırtasiye, fotokopi, seyahat ve hizmet alımı gibi yaygın talepler için kimin sınırlama getirebileceğini merak ediyorsunuz?",
+     "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_20": {
    "hash": "e2aac04e5a15",
@@ -2024,7 +2190,8 @@
      "soru": "Kurallara uygun alım yapmazsam para ödenir mi?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_21": {
    "hash": "c5cc1661dd6b",
@@ -2077,7 +2244,8 @@
      "soru": "Proje bütçesi kim tarafından onaylanır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_22": {
    "hash": "1e867716ce7c",
@@ -2145,7 +2313,8 @@
      "soru": "Projeyle alakalı olmayan bir kongreye proje parasıyla gitmek etik ihlali olur mu?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_23": {
    "hash": "368e67ec6518",
@@ -2209,7 +2378,8 @@
      "soru": "Projeye verilen donanımın sahibi kimdir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_24": {
    "hash": "0d4bd95e9180",
@@ -2241,7 +2411,8 @@
      "soru": "Proje sona erdiğinde kayıtları ne kadar süreyle korumam gerekir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_25": {
    "hash": "9ea70c1a818c",
@@ -2292,7 +2463,8 @@
      "soru": "Proje ekibi değişimi için gerekçeli talep gerekir mi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_26": {
    "hash": "74552795bd1d",
@@ -2356,7 +2528,8 @@
      "soru": "Yasal işlem başlatılabilir mi?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_27": {
    "hash": "f551a048c90b",
@@ -2411,7 +2584,8 @@
      "soru": "Faizle beraber para geri ödenir mi?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_28": {
    "hash": "4d6d8559ae92",
@@ -2493,7 +2667,8 @@
      "soru": "İade edilen malzemeler başka projede kullanılabilir mi?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_29": {
    "hash": "2fd991da1df1",
@@ -2529,7 +2704,8 @@
      "soru": "Proje başarısız olursa destekten mı çıkarılırız?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_30": {
    "hash": "b8d00d9a8382",
@@ -2579,7 +2755,8 @@
      "soru": "Mazeretim varsa raporumu geç teslim edebilir miyim?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_31": {
    "hash": "58f53fef12ed",
@@ -2647,7 +2824,8 @@
      "soru": "Ek süreyle toplam süre 36 ayı geçebilir mi?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_32": {
    "hash": "68c5f3e553e2",
@@ -2683,7 +2861,8 @@
      "soru": "Yeni proje desteği verilmezse ne kadar süre geçmesi gerekir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_33": {
    "hash": "ee1dc9b17dcf",
@@ -2726,7 +2905,8 @@
      "soru": "Hangi projelerden destek alamam?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_34": {
    "hash": "6c73b0a08789",
@@ -2762,7 +2942,8 @@
      "soru": "BAP Komisyonu beni cezalandırırsa destekten mı çıkarılırım?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_35": {
    "hash": "e437831e306e",
@@ -2805,7 +2986,8 @@
      "soru": "Hata yaparsam ne kadar öderim?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_36": {
    "hash": "0633e675d6c1",
@@ -2833,7 +3015,8 @@
      "soru": "Eksik bir konu varsa hangi yönetmelikle çözülür?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-yonerge_madde_37": {
    "hash": "9757c0eb23ca",
@@ -2891,7 +3074,8 @@
      "soru": "Yönergeyi kim yürütür?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

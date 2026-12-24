@@ -56,7 +56,8 @@
      "soru": "Kimler staj yapıyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_2": {
    "hash": "21df5f447fa1",
@@ -106,7 +107,8 @@
      "soru": "Sigorta işlemlerini kim yapıyor?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_3": {
    "hash": "d74ad5ad1609",
@@ -142,7 +144,8 @@
      "soru": "Staj hangi dersle ilgili?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_4": {
    "hash": "dc5b3dac5752",
@@ -174,7 +177,8 @@
      "soru": "İşgünü stajyerin staj yapacağı yerin çalışma günü mü?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_5": {
    "hash": "5ea02e70ca0b",
@@ -259,8 +263,13 @@
     {
      "soru": "Fakülte staj komisyonu kimler olur?",
      "kural": 4
+    },
+    {
+     "soru": "Üç bölümden az olan bir fakülte veya meslek yüksek okulunda staj işlerini yürütmek için yönetim kurulu, bölüm staj komisyonu üyelerinden kaç kişiyi seçer?",
+     "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_6": {
    "hash": "ff88f1550ee4",
@@ -310,7 +319,8 @@
      "soru": "Hangi firmalarda staj yapabilirim?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_7": {
    "hash": "bff5740c4c38",
@@ -378,7 +388,8 @@
      "soru": "Staj firmasıyla nasıl tanışabilirim?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_9": {
    "hash": "c7afdb2efcee",
@@ -473,8 +484,21 @@
     {
      "soru": "Stajımı bitirmeden mezun olabilir miyim?",
      "kural": 6
+    },
+    {
+     "soru": "Zorunlu staj toplamda en az kaç ve en fazla kaç iş gün sürer?",
+     "kural": 7
+    },
+    {
+     "soru": "Siber Güvenlik Meslek Yüksekokulu veya İnşaat ve Mimarlık Fakültesi'nde zorunlu staj en fazla kaç iş gün sürer?",
+     "kural": 8
+    },
+    {
+     "soru": "Zorunlu staj süresi ve staj türlerine dağılımı nasıl belirlenir?",
+     "kural": 9
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_10": {
    "hash": "eb89149dbae2",
@@ -513,7 +537,8 @@
      "soru": "Staja başlamadan önce hangi dersleri bitirmem gerekiyor?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_11": {
    "hash": "11106672eaf9",
@@ -592,7 +617,8 @@
      "soru": "Ekstra staj nasıl başvurabilirim?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_12": {
    "hash": "33eb2f023350",
@@ -656,7 +682,8 @@
      "soru": "Ek mazeret kriterlerini kim belirler?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_13": {
    "hash": "f85504610ad2",
@@ -706,7 +733,8 @@
      "soru": "Staj çalışma takvimimi başvuru esnasında vermem gerekir mi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_14": {
    "hash": "b2a1822550cf",
@@ -749,7 +777,8 @@
      "soru": "Kısa staj için de AKTS verilir mi?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_15": {
    "hash": "eafd0302d31f",
@@ -813,7 +842,8 @@
      "soru": "Protokol kimle yapılır?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_16": {
    "hash": "d75d244cf418",
@@ -897,8 +927,21 @@
     {
      "soru": "Staj teklifini kim onaylıyor?",
      "kural": 3
+    },
+    {
+     "soru": "Uzun dönem staj anlaşması teklifini kimin sunması gerekir?",
+     "kural": 2
+    },
+    {
+     "soru": "Uzun dönem staj yapmak için stajın hangi nitelikte olması gerekir?",
+     "kural": 4
+    },
+    {
+     "soru": "Uzun dönem staj yapan öğrenci hangi şartlarda zorunlu bölüm stajından muaf olabilir?",
+     "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_17": {
    "hash": "5a66badac71a",
@@ -975,8 +1018,17 @@
     {
      "soru": "Yurtdışı stajımı zorunlu staj olarak nasıl kabul ettirebilirim?",
      "kural": 5
+    },
+    {
+     "soru": "Erasmus staj hibesi kazanan bir öğrencinin staj sözleşmesini onaylamak için hangi birimlerden izin alması gerekir?",
+     "kural": 6
+    },
+    {
+     "soru": "Yurtdışında staj yapacak öğrenciler için hangi tür sigorta zorunludur?",
+     "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_18": {
    "hash": "28b59ccc2fac",
@@ -1116,7 +1168,8 @@
      "soru": "Stajı bitirmezsem hakkımın tükenmesi olur mu?",
      "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_19": {
    "hash": "7206ba70c5b4",
@@ -1152,7 +1205,8 @@
      "soru": "Yurtdışından staj yeri olabilir mi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_22": {
    "hash": "b2cfbe76d7dc",
@@ -1188,7 +1242,8 @@
      "soru": "Bölüm Staj Komisyonu işyerini onaylamalı mı?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_23": {
    "hash": "75525e684453",
@@ -1239,7 +1294,8 @@
      "soru": "Staj süremi uzatabilir miyim?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_24": {
    "hash": "fe6e3721f61f",
@@ -1282,7 +1338,8 @@
      "soru": "Staj kim tarafından onaylanır?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_25": {
    "hash": "3d3b26d7a71c",
@@ -1314,7 +1371,8 @@
      "soru": "Her stajdan sonra mı rapor yazıyorum?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_26": {
    "hash": "61baf44dfd7f",
@@ -1382,7 +1440,8 @@
      "soru": "Yaz stajının raporunu hangi tarihe kadar vermek zorundayım?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_27": {
    "hash": "1ae4a319d6d6",
@@ -1418,7 +1477,8 @@
      "soru": "Staj raporunu teslim etme son tarihi kim belirliyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_28": {
    "hash": "74aedcfbca67",
@@ -1461,7 +1521,8 @@
      "soru": "Staj raporu formatı kim tarafından belirlenir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_29": {
    "hash": "71890cdfc5d2",
@@ -1511,7 +1572,8 @@
      "soru": "Yeminli büroyla çevirttiğim raporu kabul ederler mi?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_30": {
    "hash": "002f949d98d3",
@@ -1720,8 +1782,53 @@
     {
      "soru": "Rapor hangi maddenin bölümlerini kapsamalı?",
      "kural": 10
+    },
+    {
+     "soru": "Denizcilik, Gemi İnşaatı ve Deniz Bilimleri, İnşaat ve Mimarlık Fakültesi öğrencileri staj raporunda şekilsel ve içerik olarak değişiklik yapabilir mi?",
+     "kural": 11
+    },
+    {
+     "soru": "Staj raporuna ilişkin detaylar hangi belgedeki Bölüm Ek Staj Esaslarında yer alır?",
+     "kural": 12
+    },
+    {
+     "soru": "Staj raporunun içindekiler bölümünde hangi bilgiler yer almalıdır?",
+     "kural": 13
+    },
+    {
+     "soru": "Staj raporunun 'Kuruluş hakkında bilgiler' bölümünde hangi bilgiler yer almalıdır?",
+     "kural": 14
+    },
+    {
+     "soru": "Staj raporunun giriş bölümünde hangi bilgiler verilmelidir?",
+     "kural": 15
+    },
+    {
+     "soru": "Günlük raporlarda staj konuları dikkate alınarak, ilgili kurumda yapılan çalışmalar nasıl açıklanmalıdır ve veriler, tablolar ve resimler nerede sunulmalıdır?",
+     "kural": 16
+    },
+    {
+     "soru": "Staj raporunun sonuç bölümünde hangi değerlendirmeler ve öneriler yer almalıdır?",
+     "kural": 17
+    },
+    {
+     "soru": "Staj raporunun ekler bölümünde hangi bilgiler yer almalıdır?",
+     "kural": 18
+    },
+    {
+     "soru": "Staj raporunda kes-yapıştır yapılmış bilgi kullanılabilir mi ve kaynak göstererek kullanılan bilgiler nasıl yazılmalıdır?",
+     "kural": 19
+    },
+    {
+     "soru": "Staj raporunun her sayfasının kim tarafından imzalanması gerekmektedir?",
+     "kural": 20
+    },
+    {
+     "soru": "Günlük raporlarda şirketin resmi kaşesinin bulunması zorunlu mudur?",
+     "kural": 21
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_31": {
    "hash": "7b4a56660a40",
@@ -1767,7 +1874,8 @@
      "soru": "İmza kim tarafından yapılıyor?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_32": {
    "hash": "0ad1c9a0dcdb",
@@ -1809,7 +1917,8 @@
      "soru": "Değerlendirme gecikirse beni mağdur etmemesi için ne yapılır?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_33": {
    "hash": "e8143d32f7af",
@@ -1862,7 +1971,8 @@
      "soru": "İş güvenliği eğitimi notlarını rapora ekleyebilir miyim?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_34": {
    "hash": "567e63f170b1",
@@ -1898,7 +2008,8 @@
      "soru": "Raporumu düzeltmem istenirse ne yapmalıyım?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_35": {
    "hash": "2e919ae0ede8",
@@ -1941,7 +2052,8 @@
      "soru": "Düzeltme süresi ne zaman başlar?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_36": {
    "hash": "5d455b7bb526",
@@ -1984,7 +2096,8 @@
      "soru": "Raporum kabul edilmezse stajım başarısız olur mu?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_37": {
    "hash": "60df8ac089a3",
@@ -2042,7 +2155,8 @@
      "soru": "Staj komisyonu ne işe yarar?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_38": {
    "hash": "960c888f6c2b",
@@ -2085,7 +2199,8 @@
      "soru": "Denizcilik Fakültesi staj rapor değerlendirmesinde özel bir kural mı var?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_39": {
    "hash": "0c31d5ec6591",
@@ -2128,7 +2243,8 @@
      "soru": "Eski stajımın içeriği uygun değilse kabul edilir mi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_40": {
    "hash": "8127280130d9",
@@ -2171,7 +2287,8 @@
      "soru": "Eski stajımın içeriği uygun mu?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_41": {
    "hash": "e104d41b77a4",
@@ -2207,7 +2324,8 @@
      "soru": "Meslek lisesi mezunu bir öğrenci, eski işindeki günleri staj olarak kabul edebilir mi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_42": {
    "hash": "f9abd8158dde",
@@ -2243,7 +2361,8 @@
      "soru": "Stajıma gitmemeyi bildirmezsem işlem başlatılır mı?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_43": {
    "hash": "d050692aa961",
@@ -2293,7 +2412,8 @@
      "soru": "Staj tarihimi değiştirmek için ne yapmalıyım?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_44": {
    "hash": "690c21c097e9",
@@ -2329,7 +2449,8 @@
      "soru": "Staj raporunda tahrifat yapıldığında hangi yönetmelik uygulanır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_45": {
    "hash": "2c3dab50c148",
@@ -2372,7 +2493,8 @@
      "soru": "Uzaklaştırma cezası almışken staj yapmak yasak mı?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_46": {
    "hash": "9c637f99fb6a",
@@ -2411,7 +2533,8 @@
      "soru": "Staj ek esasları kim onaylıyor?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_47": {
    "hash": "a7798122f35b",
@@ -2493,7 +2616,8 @@
      "soru": "Rapor onaylanmazsa ne olur?",
      "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_48": {
    "hash": "19746c5cd23d",
@@ -2521,7 +2645,8 @@
      "soru": "Karar vermeden önce hangi birimden görüş alınır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "staj-esaslar_madde_49": {
    "hash": "6bd68a24f2b1",
@@ -2567,7 +2692,8 @@
      "soru": "Staj kağıdını elektronik olarak yollamak yeterli mi?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

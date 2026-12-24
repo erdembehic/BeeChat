@@ -27,7 +27,8 @@
      "soru": "Hazırlık eğitiminin kuralları kim tarafından belirlenir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "42634_madde_2": {
    "hash": "1c58896794b5",
@@ -70,7 +71,8 @@
      "soru": "Hazırlıkta dersler nasıl işliyor?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "42634_madde_3": {
    "hash": "719c69a13fce",
@@ -98,7 +100,8 @@
      "soru": "Bu yönetmelik ne zaman hazırlanmış?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "42634_madde_4": {
    "hash": "f59693a81c78",
@@ -211,8 +214,25 @@
     {
      "soru": "Yeterlik sınavı ne için yapılır?",
      "kural": 8
+    },
+    {
+     "soru": "Bu yönetmelikte üniversite denilerek hangi üniversite kastediliyor?",
+     "kural": 6
+    },
+    {
+     "soru": "Bu yönetmelikte yüksekokul denilerek hangi yüksekokul kastediliyor?",
+     "kural": 9
+    },
+    {
+     "soru": "Bu yönetmelikte yüksekokul kurulu denilerek hangi kurul kastediliyor?",
+     "kural": 10
+    },
+    {
+     "soru": "Bu yönetmelikte yüksekokul yönetim kurulu denilerek hangi yönetim kurulu kastediliyor?",
+     "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "42634_madde_5": {
    "hash": "5b50ea9f736b",
@@ -255,7 +275,8 @@
      "soru": "Hazırlık programı zorunlu mu?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "42634_madde_6": {
    "hash": "287afef37242",
@@ -315,7 +336,8 @@
      "soru": "ÖSYM'den tekrar üniversiteye girersek İngilizce sınavı gerekir mi?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "42634_madde_7": {
    "hash": "d06b43e68e71",
@@ -372,7 +394,8 @@
      "soru": "Üniversite sınav sonucumu araştırabilir mi?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "42634_madde_8": {
    "hash": "e3a671664a57",
@@ -422,7 +445,8 @@
      "soru": "Yaz döneminde ders açılabilir mi?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "42634_madde_9": {
    "hash": "3a1757dca613",
@@ -536,8 +560,13 @@
     {
      "soru": "Bir yarıyılda en fazla kaç gün rapor alabilirim?",
      "kural": 10
+    },
+    {
+     "soru": "Mazeretim varsa bunu hangi kurallara göre değerlendirilir?",
+     "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "42634_madde_10": {
    "hash": "82c5f05f8a75",
@@ -719,8 +748,37 @@
     {
      "soru": "Hazırlık programını bitiremeyen herkes mi geçiş yapabilir?",
      "kural": 17
+    },
+    {
+     "soru": "Bir İngilizce hazırlık seviyesini başarıyla bitirmek için ne yapmalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "İngilizce yeterlik sınavından başarılı olursam ne zaman fakültemde derslere başlayabilirim?",
+     "kural": 4
+    },
+    {
+     "soru": "İngilizce yeterlik sınavından başarısız olursam ne olur?",
+     "kural": 5
+    },
+    {
+     "soru": "Güz yarıyılının sonunda İngilizce yeterlik sınavından başarısız olursam ne yapmalıyım?",
+     "kural": 7
+    },
+    {
+     "soru": "Güz yarıyılı sonunda İngilizce yeterlik sınavından başarısız olan bir öğrenci bahar yarıyılında ne yapmalı?",
+     "kural": 9
+    },
+    {
+     "soru": "Bahar yarıyılı sonunda verilen İngilizce yeterlik sınavına girmek için en az kaç not ortalamasına ihtiyacım var?",
+     "kural": 11
+    },
+    {
+     "soru": "Güz yarıyılı başlangıcında İngilizce yeterlik sınavından başarılı olursam ne zaman fakültemde derslere başlayabilirim?",
+     "kural": 14
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "42634_madde_11": {
    "hash": "8e07ffd83fa0",
@@ -767,7 +825,8 @@
      "soru": "Ücreti ödemeyen öğrenciler hangi yönetmelikle işlem görür?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "42634_madde_12": {
    "hash": "1b8273f447f6",
@@ -820,7 +879,8 @@
      "soru": "İzinli sayılma işlemleri hangi yönetmelikle yapılır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "42634_madde_13": {
    "hash": "c0f71401249b",
@@ -856,7 +916,8 @@
      "soru": "Öğrencinin disiplin cezası alması mümkün mü?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "42634_madde_14": {
    "hash": "6e3276e3a427",
@@ -884,7 +945,8 @@
      "soru": "Yüksek Öğretim Kurulu kararları ne zaman uygulanır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "42634_madde_15": {
    "hash": "de59b61a0809",
@@ -927,7 +989,8 @@
      "soru": "Yayımlandığında bu kurallar mı devreye girer?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "42634_madde_17": {
    "hash": "961137624cbc",
@@ -959,7 +1022,8 @@
      "soru": "Bu kuralları kim icra ediyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

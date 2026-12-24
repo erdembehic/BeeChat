@@ -35,7 +35,8 @@
      "soru": "Fikri mülkiyet haklarının ticarileştirilmesiyle ilgili kurallar buradan mı çıkıyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "fikri-mulkiyet-yonerge_madde_2": {
    "hash": "1a7662c3ce79",
@@ -59,7 +60,8 @@
      "soru": "Çalışan buluşlarına dair yönetmelik hangi tarihte yayımlanmış?",
      "kural": null
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "fikri-mulkiyet-yonerge_madde_3": {
    "hash": "98bca76f4f51",
@@ -613,8 +615,109 @@
     {
      "soru": "Teknokent nedir?",
      "kural": 51
+    },
+    {
+     "soru": "Bir buluşun yaratılmasına katkıda bulunan üniversite çalışanı veya araştırmaya katılan diğer kişiye ne denir?",
+     "kural": 10
+    },
+    {
+     "soru": "İşverenin belirlediği bir işle ilgili olarak kişisel bağımlılık içinde başkasının hizmetinde olan kişiye ne denir?",
+     "kural": 12
+    },
+    {
+     "soru": "Patent, faydalı model veya tasarım başvurusu üzerindeki hak, unvan ve menfaat bir başkasına devredildiği sözleşmeye ne denir?",
+     "kural": 13
+    },
+    {
+     "soru": "Bilim, edebiyat, müzik, güzel sanatlar veya sinema alanlarında sahibine özgü her türlü fikir ve sanat ürününe ne denir?",
+     "kural": 14
+    },
+    {
+     "soru": "Biçim verilerek ifade edilmiş fikirlere ne denir?",
+     "kural": 15
+    },
+    {
+     "soru": "Patent, faydalı model, tasarım, bilgisayar programları veya ticari sır gibi fikri ürünler üzerindeki haklara ne denir?",
+     "kural": 16
+    },
+    {
+     "soru": "Üniversitenin fikri mülkiyet hakkından elde ettiği gelirden buluşçulara dağıtılan tutara ne denir?",
+     "kural": 17
+    },
+    {
+     "soru": "Toplam bedelinin tamamı veya bir kısmı üçüncü taraflarca ödenen ve üniversitenin de taraf olduğu araştırma-geliştirme projelerine ne denir?",
+     "kural": 20
+    },
+    {
+     "soru": "Toplam bedelinin tamamı veya bir kısmı uluslararası kurum ve kuruluşlar tarafından karşılaştırılan araştırma-geliştirme projelerine ne denir?",
+     "kural": 21
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi Teknoloji Transfer Ofisi'ne kısaca ne denir?",
+     "kural": 24
+    },
+    {
+     "soru": "Patent, faydalı model, tasarım veya marka süreçlerinin idari, mali ve teknik işlemlerinden hangi üniversite birimi sorumludur?",
+     "kural": 25
+    },
+    {
+     "soru": "10.01.2017 tarihinde yürürlüğe giren 6769 Sayılı Sınai Mülkiyet Kanunu'na kısaca ne denir?",
+     "kural": 27
+    },
+    {
+     "soru": "Türk Patent ve Marka Kurumu'na kısaca ne denir?",
+     "kural": 30
+    },
+    {
+     "soru": "Fikri mülkiyet haklarının kullanımının bedel karşılığında kiralanmasına ne ad verilir?",
+     "kural": 31
+    },
+    {
+     "soru": "Ön araştırma raporu ne hakkında bir görüş bildirir?",
+     "kural": 35
+    },
+    {
+     "soru": "Hizmet buluşlarının dışında kalan buluşlara ne ad verilir?",
+     "kural": 40
+    },
+    {
+     "soru": "Teknoloji değerlendirme raporunda ne hakkında bir görüş beklenir?",
+     "kural": 52
+    },
+    {
+     "soru": "Fikri mülkiyet haklarının ticari amaçlı tasarrufuna ne ad verilir?",
+     "kural": 53
+    },
+    {
+     "soru": "Üniversite kaynağında neler bulunur?",
+     "kural": 55
+    },
+    {
+     "soru": "Üçüncü taraf kimlerdir?",
+     "kural": 56
+    },
+    {
+     "soru": "Yatırımın amacı nedir?",
+     "kural": 57
+    },
+    {
+     "soru": "Bu yönergede 'Yönetici' olarak kim anılır?",
+     "kural": 59
+    },
+    {
+     "soru": "Bu yönergede 'Yönetici' ve 'İTÜNOVA Yönetim Kurulu' olarak kimler anılır?",
+     "kural": 60
+    },
+    {
+     "soru": "Bu yönergede 'Yönetmelik' olarak hangi yönetmelik anılır?",
+     "kural": 61
+    },
+    {
+     "soru": "Bu yönergede 'Yükseköğretim Kurumları' olarak hangi kurumlar anılır?",
+     "kural": 62
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "fikri-mulkiyet-yonerge_madde_4": {
    "hash": "a96dcb4cc2f6",
@@ -769,8 +872,49 @@
     {
      "soru": "Üniversite kaynaklarını kullanmadan kendi alanım dışında bulduğum şey kimindir?",
      "kural": 7
+    },
+    {
+     "soru": "Bir araştırma sonucu ortaya çıkan buluşta başvuru kim yapar ve kim başvuru sahibi olarak yer alır?",
+     "kural": 3
+    },
+    {
+     "soru": "Başka bir kurumda misafir araştırmacı olarak çalışırken ortaya çıkan fikri mülkiyet hakları nasıl belirlenir?",
+     "kural": 8
+    },
+    {
+     "soru": "Üniversite dışında bir kurumda çalışırken, üniversitenin bir fikri hakkını kullanarak projeye dahil olursan ne yapmalısın?",
+     "kural": 9
+    },
+    {
+     "soru": "Buluşunu bildirmediğin için üniversiteye hak kaybı veya zarar oluşursa kim sorumludur?",
+     "kural": 11
+    },
+    {
+     "soru": "Patent başvuru veya hak işlemlerinin sürdürülmesi için üniversiteye hangi bilgileri vermelisin?",
+     "kural": 12
+    },
+    {
+     "soru": "Milli güvenlik açısından önemli olan (gizli) buluşlar için hangi kanunun hükümleri uygulanır?",
+     "kural": 13
+    },
+    {
+     "soru": "Araştırma ve geliştirme faaliyetleri sırasında gizlilikle ilgili hangi sözleşmeye uygun davranmalısın?",
+     "kural": 14
+    },
+    {
+     "soru": "Geliştirdiğin her türlü buluşla ilgili üniversiteye bildirim yapmak zorunlu mu?",
+     "kural": 15
+    },
+    {
+     "soru": "Üniversitede edindiğin bilgi ve tecrübeyle ortaya çıkan buluşlarda üniversite hak sahipliği talebinde bulunabilir mi?",
+     "kural": 16
+    },
+    {
+     "soru": "Üniversite dışında çalışırken üniversitenin bir fikri hakkını kullanarak projeye dahil olursa ne yapmalısın?",
+     "kural": 17
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "fikri-mulkiyet-yonerge_madde_5": {
    "hash": "0ffb62386e45",
@@ -845,7 +989,8 @@
      "soru": "Bilgi bildirimleri nasıl yapılır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "fikri-mulkiyet-yonerge_madde_6": {
    "hash": "f5a8d22b1a1b",
@@ -998,8 +1143,29 @@
     {
      "soru": "Devlet projesiyle ilgili buluşumu kimlere bildirmeliyim?",
      "kural": 10
+    },
+    {
+     "soru": "Üniversite dışında bir kurumda görevlendirilen araştırmacı, orada yaptığı çalışmadan çıkan buluşu nereye bildirmeli?",
+     "kural": 11
+    },
+    {
+     "soru": "Patent başvurusu yapıldığında, bu başvuruya dair bilgiler kiminle veya kimler tarafından gizliliği bozmadan üniversiteye bildirilmeli?",
+     "kural": 12
+    },
+    {
+     "soru": "Buluş bildiriminde hangi konular açıklanmalı?",
+     "kural": 13
+    },
+    {
+     "soru": "Buluşu yapan kişi, eksiklikleri gidermek için bildirimin ulaştığı tarihten itibaren kaç ay süresine sahip?",
+     "kural": 14
+    },
+    {
+     "soru": "İTÜ Projeler ve Ticarileştirme Yönetimi Ofisi’nin maillerine en geç kaç iş günü içinde cevap vermek zorundasın?",
+     "kural": 15
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "fikri-mulkiyet-yonerge_madde_7": {
    "hash": "827a1ec93cb0",
@@ -1131,8 +1297,17 @@
     {
      "soru": "Ofis buluşum için bütçe ayırır mı?",
      "kural": 10
+    },
+    {
+     "soru": "Bir buluşun ticari olarak değerlendirilip portföye alınması veya portföyden çıkarılması için hangi kriterler dikkate alınır?",
+     "kural": 12
+    },
+    {
+     "soru": "Bir buluşun ticarileştirilmesi için hangi strateji hazırlanır ve bu strateji hangi kurullara sunulur?",
+     "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "fikri-mulkiyet-yonerge_madde_8": {
    "hash": "88e1548c82db",
@@ -1299,8 +1474,37 @@
     {
      "soru": "Patent ücreti kim ödüyor ve tasarım nasıl yenileniyor?",
      "kural": 10
+    },
+    {
+     "soru": "Öğretim elemanı tarafından üretilen bilgi sonucu ortaya çıkan fikri mülkiyet hakkının üniversiteye mi yoksa kişiye mi ait olduğu konusunda karar veren kuruluş hangisidir?",
+     "kural": 11
+    },
+    {
+     "soru": "Üniversitenin bir buluş veya tasarım üzerindeki hak sahipliğinden vazgeçip, onu serbest kullanıma açma kararı kim tarafından alınır?",
+     "kural": 12
+    },
+    {
+     "soru": "Üniversitenin başvuru yapmadığı ülkelerdeki fikri mülkiyet hakları, talep edilmesi haline kime devredilir?",
+     "kural": 13
+    },
+    {
+     "soru": "Bir buluşun başvurusundan kaç yıl sonra ticarileşmemişse, üniversitenin bu haktan vazgeçmesi değerlendirilir?",
+     "kural": 14
+    },
+    {
+     "soru": "Fikri mülkiyet haklarının ticarileştirilmesiyle ilgili karar kim tarafından verilir?",
+     "kural": 15
+    },
+    {
+     "soru": "Üniversitenin fikri mülkiyet hakkından doğan lisans veya devir gibi bedelleri kim belirler?",
+     "kural": 16
+    },
+    {
+     "soru": "Üniversite Yönetim Kurulu tarafından alınan fikri mülkiyetle ilgili kararları uygulamak hangi kurula düşer?",
+     "kural": 17
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "fikri-mulkiyet-yonerge_madde_9": {
    "hash": "e8ccce95ed64",
@@ -1430,8 +1634,41 @@
     {
      "soru": "Karar nasıl alınır?",
      "kural": 12
+    },
+    {
+     "soru": "İTÜ Fikri ve Sınai Mülkiyet Hakları Kurulu kaç kişiden oluşur?",
+     "kural": 1
+    },
+    {
+     "soru": "İTÜ Fikri ve Sınai Mülkiyet Hakları Kurulu'nun toplantılarını ve işlerini kimin ofisi yürütür?",
+     "kural": 3
+    },
+    {
+     "soru": "İTÜ Fikri ve Sınai Mülkiyet Hakları Kurulu, bir konuda uzman görüş almak isterse kime başvurabilir?",
+     "kural": 4
+    },
+    {
+     "soru": "İTÜ Fikri ve Sınai Mülkiyet Hakları Kurulu'nda bir üyelik boşalırsa kimin tarafından yeni üye atanır?",
+     "kural": 7
+    },
+    {
+     "soru": "İTÜ Fikri ve Sınai Mülkiyet Hakları Kurulu'nda süresi dolan bir üye tekrar görevlendirilebilir mi?",
+     "kural": 8
+    },
+    {
+     "soru": "İTÜ Fikri ve Sınai Mülkiyet Hakları Kurulu'nda başkan vekili kimdir?",
+     "kural": 9
+    },
+    {
+     "soru": "İTÜ Fikri ve Sınai Mülkiyet Hakları Kurulu üyeleri kaç yıl süreyle görevlendirilir?",
+     "kural": 13
+    },
+    {
+     "soru": "İTÜ Fikri ve Sınai Mülkiyet Hakları Kurulu başkanı toplantıya gelemezse kime başkanlık devreder?",
+     "kural": 14
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "fikri-mulkiyet-yonerge_madde_10": {
    "hash": "70adb95fe10f",
@@ -1570,8 +1807,21 @@
     {
      "soru": "Bilgi verirsem üniversite ne yapacak?",
      "kural": 10
+    },
+    {
+     "soru": "Buluşun serbest buluş olduğu varsayılacaksa, bu varsayımın geçerli olmaması için ne gerekir?",
+     "kural": 11
+    },
+    {
+     "soru": "Buluşun serbest buluş niteliği kazanması için ne gerekir?",
+     "kural": 12
+    },
+    {
+     "soru": "Buluşun serbest buluş olduğu kabul edilmesi için ne gerekir?",
+     "kural": 13
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "fikri-mulkiyet-yonerge_madde_11": {
    "hash": "c88567910f43",
@@ -1744,8 +1994,21 @@
     {
      "soru": "Buluş bildirim formunu hangi ofise göndermem gerekiyor?",
      "kural": 13
+    },
+    {
+     "soru": "Kamu destekli projelerde deneysel çalışmalar, araştırma geliştirme veya benzeri faaliyetler sonucu ortaya çıkan buluşlar nasıl sınıflandırılır?",
+     "kural": 11
+    },
+    {
+     "soru": "Kamu kurum ve kuruluşları tarafından desteklenen projelerde ortaya çıkan buluşlar kime ve hangi birime ayrı ayrı bildirilmelidir?",
+     "kural": 12
+    },
+    {
+     "soru": "Buluş bildiriminde üçüncü taraflarla imzalanan sözleşmelerin veya projelerin bir nüshası hangi forma eklenmelidir?",
+     "kural": 15
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "fikri-mulkiyet-yonerge_madde_12": {
    "hash": "191abc03b8b5",
@@ -1809,7 +2072,8 @@
      "soru": "Patent hakkı kimseye verilir?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "fikri-mulkiyet-yonerge_madde_13": {
    "hash": "2101641bae30",
@@ -1851,7 +2115,8 @@
      "soru": "Diğer birimlerle işbirliği yapmak gerekirse ne olur?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "fikri-mulkiyet-yonerge_madde_14": {
    "hash": "f86c012a7ed2",
@@ -1944,7 +2209,8 @@
      "soru": "Kalan para nereye aktarılır?",
      "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "fikri-mulkiyet-yonerge_madde_15": {
    "hash": "f74a2d46525a",
@@ -2009,7 +2275,8 @@
      "soru": "Yönerge ne zaman başlar?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

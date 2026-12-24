@@ -42,7 +42,8 @@
      "soru": "Mobbingle mücadele kurulu ne işe yarar?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mobbing-yonerge_madde_2": {
    "hash": "8440285741ab",
@@ -78,7 +79,8 @@
      "soru": "Kurulun görevleri neler?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mobbing-yonerge_madde_3": {
    "hash": "63f42b37fa59",
@@ -106,7 +108,8 @@
      "soru": "Bu yönerge hangi kanuna dayanıyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mobbing-yonerge_madde_4": {
    "hash": "bffa614a77a1",
@@ -192,7 +195,8 @@
      "soru": "Üniversite kelimesi hangi okulu ifade ediyor?",
      "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mobbing-yonerge_madde_5": {
    "hash": "5d3873f49e50",
@@ -317,8 +321,13 @@
     {
      "soru": "Kurul nasıl toplanıyor ve nasıl karar alıyor?",
      "kural": 10
+    },
+    {
+     "soru": "Psikolojik tacizle mücadele kurulu için kagıt işlerini ve dosyaları kimin birimi halletir?",
+     "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mobbing-yonerge_madde_6": {
    "hash": "560be26d6840",
@@ -378,7 +387,8 @@
      "soru": "Kurulun işleri hakkında kimseye hesap vermek zorunda mı?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mobbing-yonerge_madde_7": {
    "hash": "20e5e2426e43",
@@ -428,7 +438,8 @@
      "soru": "Devam eden bir değerlendirme süreci varsa ne olur?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mobbing-yonerge_madde_8": {
    "hash": "205b60a87ff7",
@@ -541,8 +552,25 @@
     {
      "soru": "Rektöre rapor mu sunulur?",
      "kural": 7
+    },
+    {
+     "soru": "Psikolojik taciz iddiasının incelenmesinde kurulu hangi taraflardan bilgi alabilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Kurulu, bir mobbing iddiasını değerlendirirken hangi durumlarda uzman destek alabilir?",
+     "kural": 4
+    },
+    {
+     "soru": "Mobbing iddiasıyla ilgili olarak kurulu hangi durumlarda tanık dinleyebilir?",
+     "kural": 5
+    },
+    {
+     "soru": "Mobbing şikayetiyle ilgili olarak hangi durumlarda adli makamlara başvurulur?",
+     "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mobbing-yonerge_madde_9": {
    "hash": "53bfe5b01194",
@@ -570,7 +598,8 @@
      "soru": "Senato onayladıktan sonra ne olur?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mobbing-yonerge_madde_10": {
    "hash": "f6d587da6e6c",

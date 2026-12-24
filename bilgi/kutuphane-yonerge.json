@@ -120,8 +120,13 @@
     {
      "soru": "Tuzla denizcilik kütüphanesinin numarası nedir?",
      "kural": 9
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi'nde kütüphane hizmetleri kaç merkez ve kaç şube kütüphane aracılığıyla veriliyor?",
+     "kural": 10
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_1.1": {
    "hash": "07856ecba74b",
@@ -294,8 +299,49 @@
     {
      "soru": "Kütüphaneden kitap çıkarıp dışarıya gidebilir miyim?",
      "kural": 12
+    },
+    {
+     "soru": "Kütüphaneden bir kitap sipariş etmek için üye olmam gerekir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Diğer üniversitenin yüksek lisans öğrencisiysem kütüphaneden kitap ödünç alabilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Kütüphaneye girip kitap ödünç almak için hangi kartı kullanmalıyım?",
+     "kural": 6
+    },
+    {
+     "soru": "Kütüphanenin bir kitabına zarar verirsem ne olur?",
+     "kural": 7
+    },
+    {
+     "soru": "Kütüphanede çantamın veya telefonumun kaybolmasıyla ilgili kütüphane sorumlu mu?",
+     "kural": 10
+    },
+    {
+     "soru": "Kütüphaneden bir kitabı gizlice çıkarmaya çalışırsam ne olur?",
+     "kural": 13
+    },
+    {
+     "soru": "Kütüphanede fotoğraf çekmek için izin almalı mıyım?",
+     "kural": 14
+    },
+    {
+     "soru": "Kütüphanede sesli olarak çalışmak istiyorsam nereye gitmeliyim?",
+     "kural": 15
+    },
+    {
+     "soru": "Kütüphane kapanışına 15 dakika kala ne olur?",
+     "kural": 16
+    },
+    {
+     "soru": "Kütüphaneden bir kitabı izin almadan dışarı çıkartabilir miyim?",
+     "kural": 19
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_1.2.1": {
    "hash": "7fd5c594842c",
@@ -355,8 +401,17 @@
     {
      "soru": "Görev sürem yazılı olarak belirtmeliyim mi?",
      "kural": 2
+    },
+    {
+     "soru": "İTÜ mensubu olarak kütüphane üyesine nasıl kayıt olabilirim?",
+     "kural": 3
+    },
+    {
+     "soru": "Sözleşmeli veya misafir öğretim elemanı ve sözleşmeli idari personel kütüphane üyesine nasıl kayıt olur?",
+     "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_1.2.2": {
    "hash": "884280660b88",
@@ -420,7 +475,8 @@
      "soru": "Üye olmak için ne belgeleri vermem lazım?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_1.2.3": {
    "hash": "04a2c712e84f",
@@ -463,7 +519,8 @@
      "soru": "Misafir öğrenci olarak kütüphane üyesi olabilir miyim?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_1.2.4": {
    "hash": "a327cad11017",
@@ -579,8 +636,29 @@
     {
      "soru": "Kitap çalarak çıkarsam ne olur?",
      "kural": 6
+    },
+    {
+     "soru": "Personel olarak emekli olsam, istifa edsem, nakil olsam, görevlendirilsem veya askerlik yapmak için üniversiteden ayrılsam kütüphane üyeliğim ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Mezun olsam ya da üniversiteyle bağlantımı kesersem kütüphaneye hangi belgeyi almak zorunda kalırım?",
+     "kural": 8
+    },
+    {
+     "soru": "Kütüphane kurallarına uymam veya çalışanların işini engellerse üyeliğim ne kadar süre askıya alınır?",
+     "kural": 9
+    },
+    {
+     "soru": "Disiplin cezası almış bir kullanıcının kütüphane üyeliği ne kadar süre askıya alınır?",
+     "kural": 10
+    },
+    {
+     "soru": "İTÜ kimlik kartımı başkasına kullanırsam veya üzerinde değişiklik yaparsam üyeliğim ne olur?",
+     "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_2.1": {
    "hash": "94be5dff9ea4",
@@ -629,8 +707,13 @@
     {
      "soru": "Dergi aboneliği yapılıyor mu?",
      "kural": 1
+    },
+    {
+     "soru": "Kütüphaneye kitap ve dergi gibi yayınları nasıl temin edebiliriz?",
+     "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_2.1.1": {
    "hash": "93c57c2a0acd",
@@ -676,7 +759,8 @@
      "soru": "Kitabın alınması kararı kimde?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_2.1.2": {
    "hash": "98797917e697",
@@ -805,8 +889,53 @@
     {
      "soru": "Kitap talebi nasıl değerlendirilir?",
      "kural": 4
+    },
+    {
+     "soru": "İTÜ mensubu olarak kütüphanemizde bulunmayan bir yayını nasıl talep edebilirim?",
+     "kural": 5
+    },
+    {
+     "soru": "Kütüphaneye kitap talep ederken en fazla kaç kitap isteyebilirim?",
+     "kural": 6
+    },
+    {
+     "soru": "Kütüphanemize yeni bir kitap almasını istediğimde bu talep nasıl değerlendirilir?",
+     "kural": 7
+    },
+    {
+     "soru": "Kütüphaneye kitap talep ederken hangi kriterler dikkate alınır?",
+     "kural": 8
+    },
+    {
+     "soru": "Kütüphaneye kitap talep ederken hangi kriterler dikkate alınır?",
+     "kural": 9
+    },
+    {
+     "soru": "Kütüphaneye kitap talep ederken hangi kriterler dikkate alınır?",
+     "kural": 10
+    },
+    {
+     "soru": "Kütüphaneye kitap talep ederken hangi kriterler dikkate alınır?",
+     "kural": 11
+    },
+    {
+     "soru": "Kütüphaneye kitap talep ederken hangi kriterler dikkate alınır?",
+     "kural": 12
+    },
+    {
+     "soru": "Kütüphaneye kitap talep ederken hangi kriterler dikkate alınır?",
+     "kural": 13
+    },
+    {
+     "soru": "Kütüphaneye kitap talep ederken hangi kriterler dikkate alınır?",
+     "kural": 14
+    },
+    {
+     "soru": "Kütüphanemizde zaten bulunan bir kitabı tekrar talep edebilir miyim?",
+     "kural": 15
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_2.1.3": {
    "hash": "37f3edf12d42",
@@ -897,8 +1026,17 @@
     {
      "soru": "Fiziksel dergi mi yoksa elektronik mi talep edebilirim?",
      "kural": 3
+    },
+    {
+     "soru": "Süreli yayın istekleri hangi zamanda değerlendirilir?",
+     "kural": 4
+    },
+    {
+     "soru": "Bir sürekli yayının talep edilmesi için hangi kriterler dikkate alınır?",
+     "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_2.1.4": {
    "hash": "2db04ca88a87",
@@ -973,7 +1111,8 @@
      "soru": "Tüm dergilere nasıl erişim sağlanıyor?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_2.1.5": {
    "hash": "60c44fb4ac31",
@@ -1018,8 +1157,13 @@
     {
      "soru": "Tezimi kimin kararıyla kütüphaneye bırakıyorum?",
      "kural": 2
+    },
+    {
+     "soru": "Yüksek lisans ve doktora tezlerinin hangi hallerinde Mustafa İnan Kütüphanesi'nde tutulur?",
+     "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_2.1.6": {
    "hash": "c876ca3275b7",
@@ -1135,8 +1279,33 @@
     {
      "soru": "Bağış verdiğim kitapları kütüphane geri verebilir mi?",
      "kural": 11
+    },
+    {
+     "soru": "Kütüphaneye kitap bağış etmek istiyorsam, hangi amaçla kabul edilebilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Eski ve güncelliğini yitirmiş bir kitabı kütüphaneye bağış edebilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Bağış olarak verilen kitapların kütüphaneye eklenip eklenmeyeceği kim tarafından belirlenir?",
+     "kural": 4
+    },
+    {
+     "soru": "Bağış edilen kitapların hangi bölümde ve nasıl sunulacağına kim karar verir?",
+     "kural": 7
+    },
+    {
+     "soru": "Birden çok ciltten oluşan bir ansiklopediyi bağış edebilir miyim?",
+     "kural": 9
+    },
+    {
+     "soru": "Kütüphaneye bağış yapmak için kimler başvurabilir?",
+     "kural": 10
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_3.1": {
    "hash": "fd843133ceba",
@@ -1213,8 +1382,17 @@
     {
      "soru": "Katalog taramada neye göre arama yapılıyor?",
      "kural": 5
+    },
+    {
+     "soru": "Kütüphane koleksiyonunu kampüs içinde ve dışından taramak için hangi koşulların sağlanması gerekir?",
+     "kural": 6
+    },
+    {
+     "soru": "Kütüphane katalogunda bir kaynağın bibliyografik künyesine göre nasıl arama yapılır?",
+     "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_3.2": {
    "hash": "81ed7ac6ccb1",
@@ -1257,7 +1435,8 @@
      "soru": "Araştırma yapmak için kütüphane kaynaklarından yararlanabilir miyim?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_3.2.1": {
    "hash": "85f7be3e1e1d",
@@ -1364,8 +1543,13 @@
     {
      "soru": "Adresim değişti kütüphaneye söyleyebilir miyim?",
      "kural": 7
+    },
+    {
+     "soru": "İTÜ kimlik kartıyla kütüphaneye üye olabilir ve kendim için kitap ödünç alabilir kimler?",
+     "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_3.2.2": {
    "hash": "373e940df9b0",
@@ -1481,8 +1665,33 @@
     {
      "soru": "Kitabı ne kadar süreyle tutabilirim?",
      "kural": 6
+    },
+    {
+     "soru": "Öğretim elemanı olarak aynı anda en fazla kaç kitap ödünç alabilirim?",
+     "kural": 7
+    },
+    {
+     "soru": "İdari personel olarak aynı anda en fazla kaç kitap ödünç alabilirim?",
+     "kural": 8
+    },
+    {
+     "soru": "Yüksek lisans veya doktora öğrencisi olarak aynı anda en fazla kaç kitap ödünç alabilirim?",
+     "kural": 9
+    },
+    {
+     "soru": "Lisans öğrencisi olarak aynı anda en fazla kaç kitap ödünç alabilirim?",
+     "kural": 10
+    },
+    {
+     "soru": "Haritaları kimler ödünç alabilir?",
+     "kural": 11
+    },
+    {
+     "soru": "Çok kullanılan yayınların ödünç verme süresini kim değiştirebilir?",
+     "kural": 12
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_3.2.3": {
    "hash": "520bc8da1b21",
@@ -1609,8 +1818,37 @@
     {
      "soru": "Kitabı ne zaman iade etmeliyim?",
      "kural": 4
+    },
+    {
+     "soru": "İdari personel bir kitabı en fazla kaç gün ödünç alabilir ve kaç kez uzatabilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Yüksek lisans veya doktora öğrencisi bir kitabı kaç gün ödünç alabilir ve kaç kez uzatabilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Referans kitapları nerede kullanılır ve ödünç alınabilir mi?",
+     "kural": 6
+    },
+    {
+     "soru": "Bölümündeki yayınlar ve dönem yayınları için ders günlerinde ne kadar süreyle ödünç alınabilir ve uzatma yapılıyor mu?",
+     "kural": 7
+    },
+    {
+     "soru": "Nadir eserler, arşiv kopyaları, sanat ve eski kütüphane teknik eserleri nerede kullanılır?",
+     "kural": 10
+    },
+    {
+     "soru": "Ciltli ve urtext notalar nerede kullanılır?",
+     "kural": 11
+    },
+    {
+     "soru": "Çok kullanılan yayınların ödünç verme süresini kim değiştirebilir?",
+     "kural": 13
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_3.2.4": {
    "hash": "5052be68fdf9",
@@ -1696,7 +1934,8 @@
      "soru": "Gecikmiş kitapım varsa yeni bir kitap uzatabilir miyim?",
      "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_3.2.5": {
    "hash": "f53d0574760b",
@@ -1739,7 +1978,8 @@
      "soru": "Kütüphane her zaman kitabı geri isteyebilir mi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_3.2.6": {
    "hash": "ebc6faba8429",
@@ -1827,8 +2067,17 @@
     {
      "soru": "Kaç tane kitap ayırtabilirim?",
      "kural": 7
+    },
+    {
+     "soru": "Kitabı benim için ayırttılar ama 3 gün içinde almamışsam ne olur?",
+     "kural": 8
+    },
+    {
+     "soru": "Ayırttığım kitabı başka bir öğrenci iade ettiğinde veya işlem iptal edildiğinde bunu nasıl öğrenirim?",
+     "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_3.2.7": {
    "hash": "c7dcc825a60f",
@@ -1996,8 +2245,57 @@
     {
      "soru": "Gecikme maili benimle ulaşılamazsa cezam indirilir mi?",
      "kural": 19
+    },
+    {
+     "soru": "Kitabı teslim etmem gereken günden bir gün sonra ilk uyarı maili ne zaman atılır?",
+     "kural": 4
+    },
+    {
+     "soru": "Kitabı teslim etmem gereken günden üç gün sonra ikinci uyarı maili ne zaman atılır?",
+     "kural": 5
+    },
+    {
+     "soru": "Kitabı teslim etmem gereken günden yedi gün sonra üçüncü uyarı maili ne zaman atılır?",
+     "kural": 6
+    },
+    {
+     "soru": "Kitabı teslim etmem gereken günden otuz üç gün sonra dördüncü uyarı maili ne zaman atılır?",
+     "kural": 7
+    },
+    {
+     "soru": "Kitabı teslim etmem gereken günden altmış üç gün sonra beşinci uyarı maili ne zaman atılır?",
+     "kural": 8
+    },
+    {
+     "soru": "Saatlik ödünç aldığım kitabı teslim etmem gereken saatten üç saat sonra ikinci uyarı maili ne zaman atılır?",
+     "kural": 10
+    },
+    {
+     "soru": "Saatlik ödünç aldığım kitabı teslim etmem gereken saatten bir gün sonra üçüncü uyarı maili ne zaman atılır?",
+     "kural": 11
+    },
+    {
+     "soru": "Saatlik ödünç aldığım kitabı teslim etmem gereken saatten iki gün sonra dördüncü uyarı maili ne zaman atılır?",
+     "kural": 12
+    },
+    {
+     "soru": "Saatlik ödünç aldığım kitabı teslim etmem gereken saatten beş gün sonra beşinci uyarı maili ne zaman atılır?",
+     "kural": 13
+    },
+    {
+     "soru": "Ayırdığım kitap hazır olduğunda veya ayırma işlemi iptal edildiğinde bana nasıl bilgi verilir?",
+     "kural": 15
+    },
+    {
+     "soru": "Kütüphane bana ödünç aldığım kitabı geri vermemi söylemek isterse nasıl bildirim gönderir?",
+     "kural": 16
+    },
+    {
+     "soru": "Kitap ödünç verme işlemleriyle ilgili uyarı mailleri bana nasıl gönderilir?",
+     "kural": 17
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_3.2.8": {
    "hash": "2ba51f65444d",
@@ -2053,8 +2351,13 @@
     {
      "soru": "Kitabı almıştım, bunu iade etmem lazım mı?",
      "kural": 1
+    },
+    {
+     "soru": "Kitabı teslim etme süresini geçersen ne kadar para cezası ödersin?",
+     "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_3.2.9": {
    "hash": "8c4305d7c697",
@@ -2167,8 +2470,25 @@
     {
      "soru": "Film gibi bir materyali geç getirirsem günde ne kadar para cezası öderim?",
      "kural": 9
+    },
+    {
+     "soru": "Öğretim elemanı veya idari personelin görev aldığı birime nasıl başvurulur?",
+     "kural": 4
+    },
+    {
+     "soru": "Ödünç aldığı bir kitabı 1-7 gün içinde iade etmeyen bir öğrenci için gecikme cezası ne kadardır?",
+     "kural": 5
+    },
+    {
+     "soru": "Öğrenci, gecikme notlarına rağmen kitabı iade etmezse ne olur?",
+     "kural": 10
+    },
+    {
+     "soru": "Ders kitabı (rezerv yayın) ödünç alınan bir kitabı her saat geç iade etmek için ne kadar ceza ödenir?",
+     "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_3.2.10": {
    "hash": "7d1517ee2ec2",
@@ -2281,8 +2601,17 @@
     {
      "soru": "Kütüphaneden kitap çıkarıp yakalarsam ne olur?",
      "kural": 8
+    },
+    {
+     "soru": "Kütüphaneden ödünç aldığım bir kitabı kasıtlı olarak hasar görürsem ne olur?",
+     "kural": 6
+    },
+    {
+     "soru": "Kütüphane kurallarında değişiklik yapmak kimden gelirse olur?",
+     "kural": 9
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_3.3": {
    "hash": "5ff912df353a",
@@ -2324,8 +2653,13 @@
     {
      "soru": "İdari personel olarak kütüphanelerarası ödünç hizmetini kullanabilir miyim?",
      "kural": 1
+    },
+    {
+     "soru": "Başka bir üniversite kütüphanesinden bir kitap veya belge talep etmek istiyorsam nasıl bir işlem yapabilirim?",
+     "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_3.3.1": {
    "hash": "2f240172cc28",
@@ -2578,8 +2912,89 @@
     {
      "soru": "Yurtdışından kitap getirttirmek için ne kadar para ödemem gerekiyor?",
      "kural": 27
+    },
+    {
+     "soru": "İTÜ kütüphanelerinde bulunmayan bir kaynağı yurt içi veya yurt dışındaki bir kütüphaneden nasıl temin edebilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Kütüphanelerarası ödünç hizmetinden kimler yararlanabilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Başka bir öğrenci için kütüphanelerarası ödünç isteğinde bulunabilir miyim?",
+     "kural": 5
+    },
+    {
+     "soru": "İstediğim yayının İTÜ kütüphanelerinde olup olmadığını nasıl kontrol edebilirim?",
+     "kural": 6
+    },
+    {
+     "soru": "İTÜ kütüphanelerinde olmayan bir yayın için kütüphanelerarası ödünç talebinde nasıl bulunabilirim?",
+     "kural": 7
+    },
+    {
+     "soru": "Bir öğrenci olarak kütüphanelerarası ödünç ile en fazla kaç yayın alabilirim?",
+     "kural": 9
+    },
+    {
+     "soru": "Kütüphanelerarası ödünç formunu doldururken hangi bilgilere dikkat etmeliyim?",
+     "kural": 11
+    },
+    {
+     "soru": "Formda verdiğim bilgilerden kaynaklanan hatalardan kim sorumludur?",
+     "kural": 12
+    },
+    {
+     "soru": "Makale veya kitap isteğinde bulunurken hangi numaraları belirtmeliyim?",
+     "kural": 14
+    },
+    {
+     "soru": "E-posta adresimi değiştirsem kütüphaneye bunu nasıl bildirebilirim?",
+     "kural": 17
+    },
+    {
+     "soru": "Talebi ettiğim yayın için hangi kurallar geçerli olur?",
+     "kural": 18
+    },
+    {
+     "soru": "Başka bir kütüphaneden ödünç aldığım kitabı süresi içinde iade etmezsem, kaybolursa veya bozulursa ne olur?",
+     "kural": 19
+    },
+    {
+     "soru": "Kütüphanelerarası ödünç hizmetinden faydalanırken hangi kurallara uymam gerekiyor?",
+     "kural": 20
+    },
+    {
+     "soru": "Başka bir kütüphaneden kitap istediğimde, telif haklarına uygun kullanacağımı ve belirtilen sürede iade edeceğimi kabul etmiş sayılabilir miyim?",
+     "kural": 21
+    },
+    {
+     "soru": "Başka bir kütüphaneden kitap veya belge istediğimde, posta veya kopyalama gibi çıkan masrafları kim öder?",
+     "kural": 24
+    },
+    {
+     "soru": "İstediğim bir kitap Türkiye'de bulunamıyorsa, yurt dışından temin edebilir miyim?",
+     "kural": 25
+    },
+    {
+     "soru": "Yurt dışındaki bir kütüphaneden kitap istediğimde, o kütüphane kitap başına ücret talep edebilir mi?",
+     "kural": 26
+    },
+    {
+     "soru": "Yurt dışından gelen bir kitabın ücretini ve posta veya gümrük giderlerini kim öder?",
+     "kural": 28
+    },
+    {
+     "soru": "Başka bir kütüphaneden kitap istediğimde kaynak bilgilerini eksik veya yanlış yazarsam ne olur?",
+     "kural": 30
+    },
+    {
+     "soru": "Kütüphaneden bana bildirimler nereye gönderilir?",
+     "kural": 31
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_3.3.2": {
    "hash": "0a5496550496",
@@ -2748,8 +3163,53 @@
     {
      "soru": "E-posta ile kitap isteyebilir miyim?",
      "kural": 5
+    },
+    {
+     "soru": "Başka bir üniversite kütüphanesi ilk kez bu hizmetten nasıl üye olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Kütüphanelerarası ödünç istekleri kimler aracılığıyla yapılır?",
+     "kural": 3
+    },
+    {
+     "soru": "Ödünç istekleri hangi formlar ile gönderilebilir?",
+     "kural": 6
+    },
+    {
+     "soru": "Kütüphanelerarası ödünç istekleri nasıl gönderilir ve kargo masraflarını kim öder?",
+     "kural": 7
+    },
+    {
+     "soru": "Bir kütüphane en fazla kaç elektronik veya basılı yayın isteğinde bulunabilir?",
+     "kural": 9
+    },
+    {
+     "soru": "Zaten ödünçte olan bir yayın için ayırtma işlemi yapılabilir mi?",
+     "kural": 10
+    },
+    {
+     "soru": "Hangi tür yayınlar kütüphane dışına çıkarılamaz ve ödünç verilmez?",
+     "kural": 12
+    },
+    {
+     "soru": "Ödünç alınan bir yayın kaybolursa, iade edilmezse veya gecikirse hangi kurallar geçerlidir?",
+     "kural": 13
+    },
+    {
+     "soru": "Ödünç alınan yayının telif hakları ve iadesi konusunda ne kabul edilmiş sayılır?",
+     "kural": 14
+    },
+    {
+     "soru": "Kütüphanelerarası ödünç hizmeti hangi kurumları kapsar?",
+     "kural": 16
+    },
+    {
+     "soru": "Diğer üniversitenin bir öğrencisi bu hizmetten nasıl yararlanabilir?",
+     "kural": 17
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_3.4.1": {
    "hash": "d244aac2a026",
@@ -2819,8 +3279,21 @@
     {
      "soru": "Nadir eserleri online okuyabilir miyim?",
      "kural": 1
+    },
+    {
+     "soru": "İTÜ kütüphanelerinin web sitesindeki Araştırma-Sayısal Koleksiyon bağlantısından hangi yayınlara erişebilirim?",
+     "kural": 4
+    },
+    {
+     "soru": "Henüz dijitalleştirilmemiş bir nadir eseri nasıl kullanabilirim?",
+     "kural": 5
+    },
+    {
+     "soru": "Bir nadir eser sayışallaştırıldığında bunu nasıl öğrenirim ve nasıl erişirim?",
+     "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_3.4.2": {
    "hash": "7df4b268c185",
@@ -3055,8 +3528,25 @@
     {
      "soru": "Ders kitabını hangi bilgilere göre katalogda ararım?",
      "kural": 25
+    },
+    {
+     "soru": "Kütüphanede sadece bir tane bulunan kitapları evime götürüp okuyabilir miyim?",
+     "kural": 11
+    },
+    {
+     "soru": "Kütüphaneden ödünç aldığım kitabı bir arkadaşımla paylaşmak için ayırtabilir miyim?",
+     "kural": 15
+    },
+    {
+     "soru": "Kütüphaneden ödünç aldığım materyali bozarsam veya kaybolursa ne olur?",
+     "kural": 12
+    },
+    {
+     "soru": "Derslerimi desteklemek için öğretim üyesim tarafından önerilen kaynaklara nasıl erişebilirim?",
+     "kural": 20
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_3.7.1": {
    "hash": "58afe8a5633e",
@@ -3226,8 +3716,45 @@
     {
      "soru": "Ders için kullanılan görsel ve işitsel materyaller bu koleksiyona girer mi?",
      "kural": 9
+    },
+    {
+     "soru": "Öğretim üyesinin önerdiği ve kütüphanede bulunan basılı ve elektronik yayınlar hangi koleksiyona girer?",
+     "kural": 10
+    },
+    {
+     "soru": "Ders notları hangi koleksiyonun içinde yer alır?",
+     "kural": 11
+    },
+    {
+     "soru": "Öğretim üyesinin kendi koleksiyonundaki yayınlar hangi bölümde bulunur?",
+     "kural": 12
+    },
+    {
+     "soru": "Problem çözüm kitapları hangi koleksiyona dahil edilir?",
+     "kural": 13
+    },
+    {
+     "soru": "Sınav soru kitapları hangi koleksiyonun parçasıdır?",
+     "kural": 14
+    },
+    {
+     "soru": "Makaleler hangi koleksiyonun içeriğindedir?",
+     "kural": 15
+    },
+    {
+     "soru": "Kitap bölümleri hangi koleksiyona girer?",
+     "kural": 16
+    },
+    {
+     "soru": "Öğrenci ödevleri hangi şartla rezerv yayınlar koleksiyonuna alınabilir?",
+     "kural": 17
+    },
+    {
+     "soru": "Derse yardımcı görsel işitsel materyaller ve malzemeler hangi koleksiyonun içinde yer alır?",
+     "kural": 18
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_3.7.2": {
    "hash": "f1adee0646d4",
@@ -3280,7 +3807,8 @@
      "soru": "Kitaptan resim veya harita gibi şeyler mi eklenir?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_3.7.3": {
    "hash": "069ae475fff3",
@@ -3411,8 +3939,29 @@
     {
      "soru": "Ders bittiğinde e-kitaplar ne olur?",
      "kural": 9
+    },
+    {
+     "soru": "Bir ders için rezerv koleksiyonunda kaç tane temel ders kitabı kopyası olabilir ve bunu kim belirler?",
+     "kural": 4
+    },
+    {
+     "soru": "E-Rezerv koleksiyonu ne tür yayınlardan oluşur?",
+     "kural": 7
+    },
+    {
+     "soru": "İngilizce verilen bir ders için rezerv koleksiyonunda en fazla kaç İngilizce ve kaç Türkçe ders yayını ve kaç yardımcı ders yayını olabilir?",
+     "kural": 11
+    },
+    {
+     "soru": "Öğretim üyesinin kendi bilgi kaynağını rezerv koleksiyonunda bulundurabilmesi için ne amaçla olmalıdır?",
+     "kural": 12
+    },
+    {
+     "soru": "Dönem sonunda rezerv koleksiyonunda bulunan öğretim üyesine ait kaynaklar ne olur?",
+     "kural": 13
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_3.7.4": {
    "hash": "bbfebe94b906",
@@ -3529,8 +4078,33 @@
     {
      "soru": "Çok defa geç getirirsem kitap kullanımım kapanır mı?",
      "kural": 6
+    },
+    {
+     "soru": "Kütüphane bir kitabın ödünç süresini değiştirebilir mi?",
+     "kural": 5
+    },
+    {
+     "soru": "Rezerv koleksiyonundaki kitaplar kaç saat veya kaç gün ödünç verilebilir?",
+     "kural": 7
+    },
+    {
+     "soru": "Bir öğretim üyesi kendi dersine ait kitabı kaç süreyle ödünç alabilir?",
+     "kural": 8
+    },
+    {
+     "soru": "Gece ödünç alınan bir kitabı ne zaman iade etmeliyim?",
+     "kural": 9
+    },
+    {
+     "soru": "Ders kitabını zamanında iade etmezsem ne olur?",
+     "kural": 10
+    },
+    {
+     "soru": "Ders kitabını geciktirmek için saat başına ne kadar para ödemem gerekiyor?",
+     "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_3.8": {
    "hash": "a347bc033257",
@@ -3664,8 +4238,37 @@
     {
      "soru": "Kütüphanede staj yapabilir miyim?",
      "kural": 9
+    },
+    {
+     "soru": "Kütüphanenin kaynakları ve hizmetleri nasıl tanıtılmaktadır?",
+     "kural": 3
+    },
+    {
+     "soru": "Üniversite genelinde hangi tür etkinlikler düzenlenmektedir?",
+     "kural": 6
+    },
+    {
+     "soru": "Kütüphaneciler için uluslararası değişim ve eğitim programları nasıl düzenlenmektedir?",
+     "kural": 10
+    },
+    {
+     "soru": "Kütüphane personeli için hizmet içi eğitim ve seminerler nasıl organize edilmektedir?",
+     "kural": 11
+    },
+    {
+     "soru": "Akademisyenlerin yayın ve atıf sayıları nasıl izlenmektedir?",
+     "kural": 12
+    },
+    {
+     "soru": "İTÜ’nün araştırma performansı nasıl ortaya çıkarılmakta ve akademik birümlere öneriler nasıl hazırlanmaktadır?",
+     "kural": 13
+    },
+    {
+     "soru": "İTÜ Kütüphaneleri sosyal medya hesapları kim tarafından yönetilmektedir?",
+     "kural": 14
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_3.9.1": {
    "hash": "faf09f778901",
@@ -3713,8 +4316,17 @@
     {
      "soru": "Bu odalarda iki kişi mi oturabilir?",
      "kural": 2
+    },
+    {
+     "soru": "Tek kişilik çalışma odalarından kimler yararlanabilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Açık olarak düzenlenen çalışma odaları kaç kişilik olmalıdır?",
+     "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_3.9.2": {
    "hash": "490b598a4af9",
@@ -3806,8 +4418,13 @@
     {
      "soru": "Kitapları masaya bırakabilir miyim?",
      "kural": 7
+    },
+    {
+     "soru": "Mustafa İnan Kütüphanesi'nde ikinci katta kaç tane 3 kişilik grup çalışma odası var?",
+     "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_3.9.3": {
    "hash": "b633df4a11d8",
@@ -3917,8 +4534,25 @@
     {
      "soru": "Toplantı salonu hangi saatlerde açık?",
      "kural": 6
+    },
+    {
+     "soru": "Konferans salonunda kendi getirdiğim materyalleri kullanmak için ne yapmam gerekir?",
+     "kural": 1
+    },
+    {
+     "soru": "Mustafa İnan Kütüphanesi'nin zemin katında kaç adet toplantı salonu ve konferans salonu var?",
+     "kural": 7
+    },
+    {
+     "soru": "Toplantı salonu ve konferans salonu toplamda kaç kişilik?",
+     "kural": 8
+    },
+    {
+     "soru": "Salon rezervasyonu yapmak veya bilgi almak için hangi e-posta adresine yazmalıyım?",
+     "kural": 10
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_3.9.4": {
    "hash": "3040eb4fe669",
@@ -3961,7 +4595,8 @@
      "soru": "elektronik materyallerden kopyala alabilir miyim?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_3.9.5": {
    "hash": "774301833f82",
@@ -4282,8 +4917,45 @@
     {
      "soru": "Dijitalleştirilmiş esere nasıl ulaşabilirim?",
      "kural": 24
+    },
+    {
+     "soru": "İTÜ'lüler ve eduroam kullanıcıları için kablosuz ağın adı nedir?",
+     "kural": 5
+    },
+    {
+     "soru": "Kablosuz internet bağlantısı ayarlarını yapmadan önce hangi sertifikayı bilgisayarına kurmalısın?",
+     "kural": 9
+    },
+    {
+     "soru": "Kablosuz internet bağlantısı ayarlarını nerede bulup yapmalısın?",
+     "kural": 11
+    },
+    {
+     "soru": "Nadir bir kitabın orijinal nüshasını kütüphaneden alıp okuyabilir misin?",
+     "kural": 21
+    },
+    {
+     "soru": "Nadir bir eserin DVD'sini kopyalayabilir misin?",
+     "kural": 22
+    },
+    {
+     "soru": "Nadir eser kullanım formunda hangi bilgileri doldurman gerekiyor?",
+     "kural": 28
+    },
+    {
+     "soru": "Nadir eserlerin dijitalleştirilmesi sırasında kullanıcı taleplerine öncelik veriliyor mu?",
+     "kural": 29
+    },
+    {
+     "soru": "Dijitalleştirilmesi tamamlanmış bir esere nasıl erişebilirsin?",
+     "kural": 32
+    },
+    {
+     "soru": "Bilgisayar kullanımı ve kablosuz internet erişimi ile ilgili kurallar hangi bölümde yer alıyor?",
+     "kural": 33
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_m1": {
    "hash": "a8a5309f3979",
@@ -4395,7 +5067,8 @@
      "soru": "Sistem neyi ifade ediyor?",
      "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_m3": {
    "hash": "fcac180163c2",
@@ -4641,8 +5314,89 @@
     {
      "soru": "Şube kütüphaneleri kim denetler?",
      "kural": 20
+    },
+    {
+     "soru": "Kütüphane personeli arasında iş bölümü kim tarafından yapılır ve gerektiğinde yeniden düzenlenir?",
+     "kural": 4
+    },
+    {
+     "soru": "Üniversitedeki eğitim-öğretimi desteklemek ve araştırmalara yardımcı olmak için basılı ve elektronik yayınların satın alma, abonelik, bağış ve değişim yoluyla sağlanmasını hangi bölüm yürütür?",
+     "kural": 5
+    },
+    {
+     "soru": "Yayınların kataloglama ve sınıflama işlemlerini ve yıpranan yayınların cilt ve onarım işlemlerini hangi bölüm yapar?",
+     "kural": 6
+    },
+    {
+     "soru": "Diğer üniversitelerden gelen ve kütüphanede bulunan yayınların ödünç verilmesi ve elektronik olarak sağlanması kimle ilgili bir işlemdir?",
+     "kural": 10
+    },
+    {
+     "soru": "Koleksiyona yeni katılan yayınları ve hizmetleri duyuran birim hangisidir?",
+     "kural": 12
+    },
+    {
+     "soru": "Üniversite öğrencilerine uygulama ve staj programları hazırlayan birim hangisidir?",
+     "kural": 13
+    },
+    {
+     "soru": "Kütüphanenin sosyal medya hesaplarını kim yönetir?",
+     "kural": 14
+    },
+    {
+     "soru": "Kütüphanenin kullandığı otomasyon sistemlerinin güncelleme, bakım ve işlevini sağlayan bölüm hangisidir?",
+     "kural": 15
+    },
+    {
+     "soru": "Kütüphane için gerekli olan yazılımları kim yapar?",
+     "kural": 16
+    },
+    {
+     "soru": "Kütüphane binasının bakımı, güvenliği ve temizliği gibi yönetimini hangi bölüm sağlar?",
+     "kural": 18
+    },
+    {
+     "soru": "Kütüphane için tüm satın alma ve taşınır işlemlerini yürüten birim hangisidir?",
+     "kural": 19
+    },
+    {
+     "soru": "Şube kütüphanelerinin personel ve hizmetlerinin yönetimi ve denetimi kim tarafından yapılır?",
+     "kural": 21
+    },
+    {
+     "soru": "Kütüphane hizmetlerinin sürdürülmesi için bütçe verimli bir şekilde kim tarafından kullanılır?",
+     "kural": 22
+    },
+    {
+     "soru": "Kütüphanelerde teknik ve kullanıcı hizmetlerinde standardizasyonu kimin sağlaması gerekir?",
+     "kural": 23
+    },
+    {
+     "soru": "Kütüphane faaliyetleriyle ilgili raporları kimin hazırlaması gerekir?",
+     "kural": 24
+    },
+    {
+     "soru": "Kütüphane personeli arasında iş bölümünü kimin yapması gerekir?",
+     "kural": 25
+    },
+    {
+     "soru": "Kütüphane kaynak ve hizmetlerinin tanıtılması ve verimli kullanılmasını sağlayacak kullanıcı eğitimi programlarını kimin düzenlemesi ve organize etmesi gerekir?",
+     "kural": 27
+    },
+    {
+     "soru": "Koleksiyona yeni katılan yayınları ve hizmetleri duyurmak kimin görevidir?",
+     "kural": 28
+    },
+    {
+     "soru": "Üniversitelerin ilgili bölümlerinde öğrenim gören öğrencilere uygulama ve staj programlarını kimin hazırlaması gerekir?",
+     "kural": 29
+    },
+    {
+     "soru": "Kütüphane sosyal medya hesaplarını yöneten birim hangisidir?",
+     "kural": 30
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_m4": {
    "hash": "23d027e6d804",
@@ -4837,8 +5591,53 @@
     {
      "soru": "Telefonumda konuşabilir miyim?",
      "kural": 12
+    },
+    {
+     "soru": "Kütüphanenin kurallarına uymamak durumunda üniversiteye veya kütüphaneye herhangi bir hukuki sorumluluk yükleyebilir misin?",
+     "kural": 6
+    },
+    {
+     "soru": "Kütüphaneden izin almadan materyal çıkarmaya çalışırsan ne olur?",
+     "kural": 9
+    },
+    {
+     "soru": "Kütüphane içinde cep telefonunla izin almadan fotoğraf çekmek yasak mı?",
+     "kural": 13
+    },
+    {
+     "soru": "Kütüphanede kendi eşyalarından kim sorumludur?",
+     "kural": 14
+    },
+    {
+     "soru": "Kütüphanede eşyana kayıp veya çalınması durumunda kütüphane sorumlu tutulur mu?",
+     "kural": 15
+    },
+    {
+     "soru": "Kütüphanede sesli çalışma salonu dışında grup çalışması yapmak ve sesli olarak çalışmak yasak mı?",
+     "kural": 16
+    },
+    {
+     "soru": "Kütüphane kapanışından kaç dakika önce kapanış uyarıları başlatılır?",
+     "kural": 17
+    },
+    {
+     "soru": "Kütüphanedeki bilgisayarlar hangi amaçla kullanılmalıdır?",
+     "kural": 18
+    },
+    {
+     "soru": "Kütüphane kurallarına uymayan veya kütüphane tesislerine zarar veren kişilerin yararlanma hakkı nasıl kaldırılabilir?",
+     "kural": 19
+    },
+    {
+     "soru": "Kütüphaneyi kullanan herkes yönergeye uymayı kabul etmek zorunda mı?",
+     "kural": 20
+    },
+    {
+     "soru": "Kütüphane kurallarına muhalefet durumunda sana karşı yasal işlem başlatılabilir mi?",
+     "kural": 21
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_m5": {
    "hash": "f7691ee0f855",
@@ -4910,7 +5709,8 @@
      "soru": "Kim kitap kurallarını koyar?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_m6": {
    "hash": "74a9bad4029a",
@@ -5401,8 +6201,165 @@
     {
      "soru": "Başkalarından getirttiğim kitap için para ödemek zorunda mıyım?",
      "kural": 61
+    },
+    {
+     "soru": "Öğrenci mezun olmadan önce ya da üniversiteden ayrılmadan önce kütüphane işlemleri için Öğrenci İşleri Daire Başkanlığı ne yapmalı ve KDDB'den ne almalı?",
+     "kural": 2
+    },
+    {
+     "soru": "Üniversitede aktif olan ama uyarılara rağmen kütüphane borcunu ödemeyen öğrencinin kayıt işlemlerinde ne olur?",
+     "kural": 6
+    },
+    {
+     "soru": "Yurtdışından üniversiteye gelen bir öğrenci, üniversiteden ayrılmadan önce kütüphane borcu olup olmadığını kim sorgulamalı?",
+     "kural": 7
+    },
+    {
+     "soru": "Emekli olmak, istifa etmek ya da nakil gibi nedenlerle üniversiteden ayrılan personel kütüphaneden ne tür bir onay almak zorundadır?",
+     "kural": 9
+    },
+    {
+     "soru": "Misafir öğretim üyesi ya da sözleşmeli personel üniversiteden ayrılmadan önce kütüphane borcu olup olmadığını kimler sorgulamalı ve KDDB'den ne almalıdır?",
+     "kural": 11
+    },
+    {
+     "soru": "Kütüphaneden kitap ödünç almak için öğrencinin hangi kartı ve sistemde hangi işlemi yapmış olması gerekir?",
+     "kural": 13
+    },
+    {
+     "soru": "Öğretim elemanı kütüphaneden kaç kitap ödünç alabilir, kaç gün süresiyle alabilir ve kaç kez uzatabilir?",
+     "kural": 14
+    },
+    {
+     "soru": "İdari personel kütüphaneden kaç kitap ödünç alabilir, kaç gün süresiyle alabilir ve kaç kez uzatabilir?",
+     "kural": 15
+    },
+    {
+     "soru": "Yüksek lisans ya da doktora öğrencisi kütüphaneden kaç kitap ödünç alabilir, kaç gün süresiyle alabilir ve kaç kez uzatabilir?",
+     "kural": 16
+    },
+    {
+     "soru": "Öğretim elemanı bir kitabı kaç gün tutabilir ve bu süreyi kaç kez uzatabilir?",
+     "kural": 19
+    },
+    {
+     "soru": "İdari personel bir kitabı en fazla kaç gün alabilir ve kaç kez süresini uzatabilir?",
+     "kural": 20
+    },
+    {
+     "soru": "Yüksek lisans veya doktora öğrencisi bir kitabı en fazla kaç gün alabilir ve kaç kez süresini uzatabilir?",
+     "kural": 21
+    },
+    {
+     "soru": "Lisans öğrencisi bir kitabı en fazla kaç gün alabilir ve kaç kez süresini uzatabilir?",
+     "kural": 22
+    },
+    {
+     "soru": "Süreli yayınlar (dergiler gibi) kütüphane dışına götürülebilir mi?",
+     "kural": 23
+    },
+    {
+     "soru": "Referans bölümündeki kitaplar kütüphane dışına götürülebilir mi?",
+     "kural": 24
+    },
+    {
+     "soru": "Öğretim üyesine ayrılan rezerv kitap ne kadar süreyle alınır ve süresi uzatılabilir mi?",
+     "kural": 25
+    },
+    {
+     "soru": "Harita gibi görsel işitsel materyaller ne kadar süreyle alınır ve süresi uzatılabilir mi?",
+     "kural": 26
+    },
+    {
+     "soru": "Nadir eserler, arşiv kopyaları ve sanat kütüphanesi koleksiyonundaki eserler kütüphane dışına götürülebilir mi?",
+     "kural": 28
+    },
+    {
+     "soru": "Çok kullanılan kitapların ödünç süresini kim değiştirebilir?",
+     "kural": 29
+    },
+    {
+     "soru": "Ödünç verme kurallarını kim belirler?",
+     "kural": 30
+    },
+    {
+     "soru": "Kütüphane kurallarında değişiklik yapıldığında kullanıcılara bildirilir mi?",
+     "kural": 31
+    },
+    {
+     "soru": "Para cezalarının miktarını kim belirler?",
+     "kural": 33
+    },
+    {
+     "soru": "Ceza para artışları hangi oranlara göre her yıl yapılır?",
+     "kural": 34
+    },
+    {
+     "soru": "Kütüphaneden toplanan para cezaları nereye yatırılır ve ne için kullanılır?",
+     "kural": 35
+    },
+    {
+     "soru": "Uluslararası bir programla üniversiteye gelen bir öğrenci, okuldan ayrılmadan önce kütüphane borcu olup olmadığı kim tarafından sorgulanır?",
+     "kural": 37
+    },
+    {
+     "soru": "Üniversiteden ayrılan bir personel, kütüphane ile ilişkisinin bittiğini nasıl kanıtlar?",
+     "kural": 38
+    },
+    {
+     "soru": "Öğretim elemanı aynı anda en fazla kaç kitap alabilir?",
+     "kural": 40
+    },
+    {
+     "soru": "İdari personel aynı anda en fazla kaç kitap alabilir?",
+     "kural": 41
+    },
+    {
+     "soru": "Yüksek lisans veya doktora öğrencisi aynı anda en fazla kaç kitap alabilir?",
+     "kural": 42
+    },
+    {
+     "soru": "Lisans öğrencisi aynı anda en fazla kaç kitap alabilir?",
+     "kural": 43
+    },
+    {
+     "soru": "Öğretim elemanı bir kitabı en fazla kaç gün tutabilir ve kaç kez süresini uzatabilir?",
+     "kural": 44
+    },
+    {
+     "soru": "İdari personel bir kitabı en fazla kaç gün tutabilir ve kaç kez süresini uzatabilir?",
+     "kural": 45
+    },
+    {
+     "soru": "Yüksek lisans veya doktora öğrencisi bir kitabı en fazla kaç gün tutabilir ve kaç kez süresini uzatabilir?",
+     "kural": 46
+    },
+    {
+     "soru": "Lisans öğrencisi bir kitabı en fazla kaç gün tutabilir ve kaç kez süresini uzatabilir?",
+     "kural": 47
+    },
+    {
+     "soru": "Diğer kullanıcılar bir kitabı ne kadar süre tutabilir ve süresini uzatabilirler mi?",
+     "kural": 48
+    },
+    {
+     "soru": "Notalar ne kadar süre tutulur ve süresi uzatılabilir mi?",
+     "kural": 49
+    },
+    {
+     "soru": "Kütüphane kurallarında değişiklik yapıldığında kullanıcılara nasıl bilgi verilir?",
+     "kural": 50
+    },
+    {
+     "soru": "Para cezalarının artış oranı her yıl nasıl belirlenir?",
+     "kural": 52
+    },
+    {
+     "soru": "Kütüphaneden ödünç aldığım bir kitabı ne zaman iade etmem gerekiyor?",
+     "kural": 58
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_m7": {
    "hash": "5d51b58c1e8c",
@@ -5438,7 +6395,8 @@
      "soru": "Yayın tarihiyle birlikte mi geçerlilik başlıyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kutuphane-yonerge_madde_m8": {
    "hash": "22baebb4a9aa",

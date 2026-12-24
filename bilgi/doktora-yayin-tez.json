@@ -145,8 +145,37 @@
     {
      "soru": "Makale bölümünün ilk sayfasında ne yazmalıyım?",
      "kural": 8
+    },
+    {
+     "soru": "Doktora tezin yazımında bu yönergede yer almayan konular için hangi kılavuzun kuralları uygulanır?",
+     "kural": 4
+    },
+    {
+     "soru": "Doktora tezinin Sonuç ve Öneriler bölümünde araştırma ve yayınların yorumu dışında ne sunulmalıdır?",
+     "kural": 9
+    },
+    {
+     "soru": "Doktora tezlerinin bilimsel yayınlardan hazırlanmasının temel amaçlarından biri olarak hangi hedef belirtilmiştir?",
+     "kural": 10
+    },
+    {
+     "soru": "Doktora öğrencisi, tez olarak sunmak için hangi dergilerde veya hangi kategorideki uluslararası kitap bölümlerinde yayın yapmış olmalıdır?",
+     "kural": 11
+    },
+    {
+     "soru": "Tezin yayınlardaki araştırmaya ve yazımına katkısı nasıl olması beklenir?",
+     "kural": 12
+    },
+    {
+     "soru": "Tezin Giriş bölümünde yapılan araştırmaların amacı, kapsamı ve yenilikleri dışında hangi bilgiler kısaca açıklanmalıdır?",
+     "kural": 13
+    },
+    {
+     "soru": "Tezden hazırlanan yayınların verildiği bölümlerde yayınlar nasıl sunulmalıdır?",
+     "kural": 14
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

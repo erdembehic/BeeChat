@@ -35,7 +35,8 @@
      "soru": "Ön lisans dersleri de bu kapsamda mı?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ders-basari-esaslar_madde_2": {
    "hash": "6f8bc64d1563",
@@ -99,7 +100,8 @@
      "soru": "Meslek yüksekokulu bu esasların kapsamında mı?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ders-basari-esaslar_madde_3": {
    "hash": "c0a39eed35b8",
@@ -134,8 +136,13 @@
     {
      "soru": "Ders başarısı esasları hangi kurallara dayanıyor?",
      "kural": null
+    },
+    {
+     "soru": "Bu esasların hangi yönetmeliklere dayandığını söyleyebilir misin?",
+     "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ders-basari-esaslar_madde_4": {
    "hash": "c5de789185f8",
@@ -316,8 +323,45 @@
     {
      "soru": "Dijital ders dosyası nerede tutuluyor?",
      "kural": 10
+    },
+    {
+     "soru": "Ders sürecinde ödev veya projeye geri bildirim vererek onu şekillendiren değerlendirme yöntemine ne ad verilir?",
+     "kural": 11
+    },
+    {
+     "soru": "Bir eğitsel aktivitenin sonunda sınav, ödev veya sözlü gibi yöntemlerle öğrencinin kazanımları nasıl ölçülür ve değerlendirilir?",
+     "kural": 12
+    },
+    {
+     "soru": "Mühendislik Tasarımı dersleri kısaltılmış olarak neyle gösterilir?",
+     "kural": 13
+    },
+    {
+     "soru": "Temel Mühendislik dersleri kısaltılmış olarak neyle gösterilir?",
+     "kural": 14
+    },
+    {
+     "soru": "Temel Bilim dersleri kısaltılmış olarak neyle gösterilir?",
+     "kural": 15
+    },
+    {
+     "soru": "İnsan ve Toplum Bilimleri dersleri kısaltılmış olarak neyle gösterilir?",
+     "kural": 16
+    },
+    {
+     "soru": "Tasarım Projesi I ve Tasarım Projesi II derslerine genel olarak ne denir?",
+     "kural": 17
+    },
+    {
+     "soru": "Öğrenme Yönetim Sistemi kısaltılmış olarak neyle gösterilir?",
+     "kural": 18
+    },
+    {
+     "soru": "Öğrenci Bilgi Sistemi kısaltılmış olarak neyle gösterilir?",
+     "kural": 19
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ders-basari-esaslar_madde_5": {
    "hash": "68ca14da5911",
@@ -627,8 +671,77 @@
     {
      "soru": "Yarı havuz dersine biçimlendirici değerlendirme eklenebilir mi?",
      "kural": 33
+    },
+    {
+     "soru": "Mühendislik tasarımı derslerinde en az kaç tane tasarım bileşeni bulunmalı?",
+     "kural": 2
+    },
+    {
+     "soru": "Mühendislik tasarımı derslerinde biçimlendirici-geliştirici değerlendirme geri bildiriminin amacı nedir?",
+     "kural": 4
+    },
+    {
+     "soru": "Mühendislik tasarımı derslerinde ek olarak hangi değerlendirme yöntemi kullanılır?",
+     "kural": 5
+    },
+    {
+     "soru": "İnsan ve Toplum Bilimleri dersleri hangi alanlardan seçmeli derslerdir?",
+     "kural": 8
+    },
+    {
+     "soru": "İnsan ve Toplum Bilimleri derslerinin başarı değerlendirilmesinde hangi yöntem kullanılır?",
+     "kural": 9
+    },
+    {
+     "soru": "İnsan ve Toplum Bilimleri derslerinde öğretim üyesi başarı değerlendirmesine hangi yöntemi ekleyebilir?",
+     "kural": 10
+    },
+    {
+     "soru": "Beden Eğitimi dersleri hangi bölüm tarafından yürütülür?",
+     "kural": 14
+    },
+    {
+     "soru": "Beden Eğitimi derslerinin başarı değerlendirilmesinde hangi değerlendirme yöntemleri birlikte kullanılır?",
+     "kural": 16
+    },
+    {
+     "soru": "Atatürk İlkeleri ve İnkılap Tarihi dersleri hangi bölüm tarafından yürütülür?",
+     "kural": 17
+    },
+    {
+     "soru": "Atatürk İlkeleri ve İnkılap Tarihi derslerinin başarı değerlendirilmesinde hangi değerlendirme yöntemi kullanılır?",
+     "kural": 18
+    },
+    {
+     "soru": "Atatürk İlkeleri ve İnkılap Tarihi derslerinin başarı değerlendirmesine hangi yöntem eklenebilir?",
+     "kural": 19
+    },
+    {
+     "soru": "Türk Dili dersleri hangi bölüm tarafından yürütülür?",
+     "kural": 20
+    },
+    {
+     "soru": "Bu derslerin başarı değerlendirilmesinde hangi yöntemler kullanılır?",
+     "kural": 21
+    },
+    {
+     "soru": "Başarı değerlendirmesine hangi değerlendirme yöntemleri eklenebilir?",
+     "kural": 22
+    },
+    {
+     "soru": "Uygulama derslerinde hangi etkinlikler yapılabilir?",
+     "kural": 24
+    },
+    {
+     "soru": "Mühendislik Tasarımı Dersleri (MT) ne öğreten derslerdir?",
+     "kural": 25
+    },
+    {
+     "soru": "Tasarım projesi nasıl değerlendirilir?",
+     "kural": 34
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ders-basari-esaslar_madde_6": {
    "hash": "c7a6c643b8e0",
@@ -747,8 +860,41 @@
     {
      "soru": "Kredisiz derste nasıl geçerim?",
      "kural": 13
+    },
+    {
+     "soru": "Bir dersin başarı değerlendirme ölçütleri kim tarafından hazırlanır ve hangi kurula sunulur?",
+     "kural": 1
+    },
+    {
+     "soru": "Ders başarı değerlendirme ölçütleri ve final sınavına girme koşulları en geç hangi haftada onaylanmalıdır?",
+     "kural": 2
+    },
+    {
+     "soru": "Havuz dersinde sadece ara sınav uygulanıyorsa, final sınavına girmek için hangi şartlar aranır?",
+     "kural": 3
+    },
+    {
+     "soru": "Bağıl değerlendirme ile harf notu verilen havuz derslerinde final sınavının not üzerindeki oranı kaç yüzde'dir?",
+     "kural": 4
+    },
+    {
+     "soru": "Öğrencilere ders başarı ölçütleri ve ağırlıkları hangi platformda ve ne zaman duyurulur?",
+     "kural": 5
+    },
+    {
+     "soru": "Her bir başarı ölçütü ve ağırlığı Kepler platformunda nasıl tanımlanır ve değerlendirme sonuçları nereden ilan edilir?",
+     "kural": 6
+    },
+    {
+     "soru": "Final sınavına girilmeyen öğrenciler hangi harf notunu alırlar?",
+     "kural": 9
+    },
+    {
+     "soru": "Kredisiz derslerde öğrencilere hangi harf notları verilir?",
+     "kural": 12
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ders-basari-esaslar_madde_7": {
    "hash": "17f4512a6c5e",
@@ -900,8 +1046,41 @@
     {
      "soru": "Harf notum sınıfa göre nasıl seçilir?",
      "kural": 8
+    },
+    {
+     "soru": "Sınıfta en az kaç öğrenci olduğunda ders notları bağıl olarak değerlendirilebilir?",
+     "kural": 9
+    },
+    {
+     "soru": "Sınıfın başarı not dağılımına göre harf notu alt sınırını kim belirleyebilir?",
+     "kural": 10
+    },
+    {
+     "soru": "Sınıf ortalaması hesaplanırken notların virgülden sonra kaç haneye yuvarlanması gerekir?",
+     "kural": 11
+    },
+    {
+     "soru": "Standart sapma hesaplanırken sonuç virgülden sonra kaç haneye yuvarlanır?",
+     "kural": 12
+    },
+    {
+     "soru": "Öğrencinin T-skoru hesaplanırken sonuç virgülden sonra kaç haneye yuvarlanır?",
+     "kural": 13
+    },
+    {
+     "soru": "Bir öğrencinin T-skoruna göre harf notu nasıl belirlenir?",
+     "kural": 14
+    },
+    {
+     "soru": "Bağıl değerlendirme örneği hangi tabloda verilmiştir?",
+     "kural": 15
+    },
+    {
+     "soru": "Yöntem 2'de harf notu alt sınırını belirlemek için hangi istatistiksel değerler kullanılır?",
+     "kural": 16
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ders-basari-esaslar_madde_8": {
    "hash": "4eb2f545c12e",
@@ -943,8 +1122,13 @@
     {
      "soru": "Ek sınav puanıyla beraber neye bakılarak not verilir?",
      "kural": 1
+    },
+    {
+     "soru": "Ek sınav 1 veya 2'ye girdiysem, ya da sınırsız sınav hakkını kullandıysam, ders notum nasıl belirlenir?",
+     "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ders-basari-esaslar_madde_9": {
    "hash": "8d307ecb8501",
@@ -1009,7 +1193,8 @@
      "soru": "Ders dosyasını bitirmek kimden sorumlu?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ders-basari-esaslar_madde_10": {
    "hash": "351cdf48161c",
@@ -1114,8 +1299,13 @@
     {
      "soru": "Ders çıkışlarıyla sınavları nasıl eşleştireceğimi dosyada göstermek zorunda mıyım?",
      "kural": 8
+    },
+    {
+     "soru": "Dersin öğrenme kazanımlarını ölçmek için hangi teknikler kullanılır?",
+     "kural": 9
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ders-basari-esaslar_madde_11": {
    "hash": "dd63539470c7",
@@ -1151,7 +1341,8 @@
      "soru": "Bu kuralların toplantı numarası kaçtı?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

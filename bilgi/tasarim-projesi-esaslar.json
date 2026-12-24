@@ -42,7 +42,8 @@
      "soru": "Diploma projesi işlemleri kimler tarafından yürütülüyor?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "tasarim-projesi-esaslar_madde_2": {
    "hash": "cdc5888545dd",
@@ -85,7 +86,8 @@
      "soru": "Tasarım projesi konusunu almak için şartları sağlamam yeterli mi?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "tasarim-projesi-esaslar_madde_3": {
    "hash": "84332cf70b5d",
@@ -121,7 +123,8 @@
      "soru": "Proje saati haftalık ders programında nasıl yer alır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "tasarim-projesi-esaslar_madde_4": {
    "hash": "d48c7f8b990c",
@@ -157,7 +160,8 @@
      "soru": "Proje konuları nasıl paylaşılıyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "tasarim-projesi-esaslar_madde_5": {
    "hash": "ce6cbf5159fb",
@@ -234,8 +238,13 @@
     {
      "soru": "Uzatma kararı kim verir?",
      "kural": 6
+    },
+    {
+     "soru": "Tasarım Projesi II'yi en geç hangi tarihe kadar bölüm başkanlığına teslim etmelisin?",
+     "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "tasarim-projesi-esaslar_madde_6": {
    "hash": "857793d48547",
@@ -267,7 +276,8 @@
      "soru": "Yetersiz projeyle bir sonraki yarıyıla mı devam ederim?",
      "kural": null
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "tasarim-projesi-esaslar_madde_7": {
    "hash": "2d64c1836fae",
@@ -320,7 +330,8 @@
      "soru": "Projem kabul edilirse sınava girebilir miyim?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "tasarim-projesi-esaslar_madde_8": {
    "hash": "0e8006712f32",
@@ -356,7 +367,8 @@
      "soru": "Sınav nasıl yapılır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "tasarim-projesi-esaslar_madde_9": {
    "hash": "52d063430b48",
@@ -406,7 +418,8 @@
      "soru": "Proje çalışmam onaylanmış ve sınavı geçtiyse notumu nasıl bulurlar?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "tasarim-projesi-esaslar_madde_10": {
    "hash": "4661c0376050",
@@ -442,7 +455,8 @@
      "soru": "Projemin denetimini kim yapar?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "tasarim-projesi-esaslar_madde_11": {
    "hash": "735b0587dea3",
@@ -489,7 +503,8 @@
      "soru": "Kurala uymayan bir grup olabilir mi?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "tasarim-projesi-esaslar_madde_12": {
    "hash": "bf106001e56e",
@@ -525,7 +540,8 @@
      "soru": "Yaz döneminde yeni tasarım projesi alabilir miyim?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "tasarim-projesi-esaslar_madde_13": {
    "hash": "d72b0adaf0a1",
@@ -561,7 +577,8 @@
      "soru": "Eski bitirme sınavı esasları artık geçerli değil mi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "tasarim-projesi-esaslar_madde_14": {
    "hash": "bd353c7e1a4f",
@@ -589,7 +606,8 @@
      "soru": "Bu esaslar hangi senenin başında geçerli oluyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

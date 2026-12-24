@@ -165,8 +165,33 @@
     {
      "soru": "Ortak lisans programında transkript lazım mı?",
      "kural": 10
+    },
+    {
+     "soru": "Ön lisans programını en fazla kaç yarıyılda bitirmiş olmalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "Derecem için hangi dönemlerin mezunlarının not ortalaması baz alınır?",
+     "kural": 5
+    },
+    {
+     "soru": "Çift anadal öğrencisi için süre hesaplama ne zaman başlar?",
+     "kural": 8
+    },
+    {
+     "soru": "Ortak kurumdan gelen not ortalaması dörtlük sisteminde değilse ne yapılır?",
+     "kural": 12
+    },
+    {
+     "soru": "Çift anadal programını en fazla kaç yılda bitirmeliyim?",
+     "kural": 15
+    },
+    {
+     "soru": "Uluslararası ortak lisans programında derece belirlenmek için hangi belge gereklidir?",
+     "kural": 17
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

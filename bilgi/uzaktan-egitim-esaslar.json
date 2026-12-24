@@ -41,7 +41,8 @@
      "soru": "Uzakta sınav nasıl yapılır?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "uzaktan-egitim-esaslar_madde_2": {
    "hash": "c62095699b25",
@@ -105,7 +106,8 @@
      "soru": "Eğitim platformu kullanmak zorunlu mu?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "uzaktan-egitim-esaslar_madde_3": {
    "hash": "50236a52f1f2",
@@ -133,7 +135,8 @@
      "soru": "Bu kurallar hangi kanunun hangi maddelerine göre hazırlandı?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "uzaktan-egitim-esaslar_madde_4": {
    "hash": "68804457025d",
@@ -169,7 +172,8 @@
      "soru": "Uzaktan ders açarken hangi usullere uygun olmalıyım?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "uzaktan-egitim-esaslar_madde_5": {
    "hash": "f2b87e8f899f",
@@ -246,8 +250,13 @@
     {
      "soru": "Sınavlar yüzüze mi yoksa online mi olur?",
      "kural": 7
+    },
+    {
+     "soru": "Lisansüstü bir dersin en fazla yüzde kaç kısmı uzaktan eğitimle verilebilir?",
+     "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "uzaktan-egitim-esaslar_madde_6": {
    "hash": "5c492e1507f7",
@@ -298,7 +307,8 @@
      "soru": "Yüksek lisans dersleri uzaktan mı verilebilir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "uzaktan-egitim-esaslar_madde_7": {
    "hash": "acead1766bfb",
@@ -348,7 +358,8 @@
      "soru": "Sınıf kontenjanı doluysa mezun öğrenci girer mi?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "uzaktan-egitim-esaslar_madde_8": {
    "hash": "027981a3c1f8",
@@ -384,7 +395,8 @@
      "soru": "Ders içeriğini nasıl aktarmalıyım?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "uzaktan-egitim-esaslar_madde_9": {
    "hash": "e10ec0883204",
@@ -437,7 +449,8 @@
      "soru": "Ders videosu ne kadar süreyle kalır?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "uzaktan-egitim-esaslar_madde_10": {
    "hash": "8ac624d401ed",
@@ -480,7 +493,8 @@
      "soru": "Devam kuralları her ders için aynı mı?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "uzaktan-egitim-esaslar_madde_11": {
    "hash": "60975b1e2e06",
@@ -533,7 +547,8 @@
      "soru": "Korona döneminde bu kurallar geçerli mi?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "uzaktan-egitim-esaslar_madde_12": {
    "hash": "eccf18a5124d",
@@ -561,7 +576,8 @@
      "soru": "Kameramı açmadan sınava girebilir miyim?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "uzaktan-egitim-esaslar_madde_13": {
    "hash": "2a77793dee40",
@@ -625,7 +641,8 @@
      "soru": "Yarıyıl içi çalışmalar ne anlama geliyor?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "uzaktan-egitim-esaslar_madde_14": {
    "hash": "b8b9baf85bc6",
@@ -683,7 +700,8 @@
      "soru": "Öğretim elemanı sınav türünü öğrencilere son ders haftasında mı söyleyecek?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "uzaktan-egitim-esaslar_madde_15": {
    "hash": "329e57ea1cb1",
@@ -726,7 +744,8 @@
      "soru": "Birden fazla mazeret sınavı hakkım olur mu?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "uzaktan-egitim-esaslar_madde_16": {
    "hash": "996d1ce4b5f7",
@@ -762,7 +781,8 @@
      "soru": "Akademik birimler engelli öğrenciler için hangi tedbirleri almalı?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "uzaktan-egitim-esaslar_madde_17": {
    "hash": "5ef1e2d073f5",

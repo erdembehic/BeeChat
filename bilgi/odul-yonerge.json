@@ -57,7 +57,8 @@
      "soru": "Özel ödül için bu yönerge geçerli mi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_3": {
    "hash": "1826adfcc8db",
@@ -127,8 +128,17 @@
     {
      "soru": "Genç Akademisyen Başarı Ödülü hangi alanlarda veriliyor?",
      "kural": 6
+    },
+    {
+     "soru": "Bilim alanlarındaki araştırma ve uygulama çalışmaları ve hizmetleri için hangi ödül verilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Uluslararası düzeyde önemli katkı sağlayabileceğini kanıtlamış genç akademisyenleri teşvik etmek için hangi ödül verilir?",
+     "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_4": {
    "hash": "8d0d358b95ea",
@@ -175,7 +185,8 @@
      "soru": "Öğretim elemanı yardımcılarına hangi durumda ödül verilir?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_5": {
    "hash": "35ede1cc5265",
@@ -211,7 +222,8 @@
      "soru": "Öğretim elemanı ders materyali hazırlarsa ödül alabilir mi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_6": {
    "hash": "d2b0dc5668db",
@@ -247,7 +259,8 @@
      "soru": "Ödül hangi alanlarda veriliyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_7": {
    "hash": "091e5345ee5c",
@@ -298,7 +311,8 @@
      "soru": "Ödül vermek için ne gerekli?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_8": {
    "hash": "368d241e3381",
@@ -337,7 +351,8 @@
      "soru": "Yenilikçi bir yazılım geliştirdim bu ödülü alabilir miyim?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_9": {
    "hash": "06aa0082d9b2",
@@ -376,7 +391,8 @@
      "soru": "Ödül herkese mi verilir?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_10": {
    "hash": "a00648ec2a09",
@@ -437,7 +453,8 @@
      "soru": "Ölmüş bir akademisyene ait ödül her yıl mı verilir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_11": {
    "hash": "c194c94188d4",
@@ -491,7 +508,8 @@
      "soru": "Ödül başvuru yöntemleri kim tarafından önerilir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_12": {
    "hash": "5e69697f3a6e",
@@ -533,7 +551,8 @@
      "soru": "Hizmet Ödülü ve Özel Ödül için kim aday gösterebilir?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_13": {
    "hash": "9cf2bc82e4cb",
@@ -572,7 +591,8 @@
      "soru": "Meslek kuruluşları ödül adayı gösterebilir mi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_14": {
    "hash": "5374f5ace1d8",
@@ -642,8 +662,13 @@
     {
      "soru": "Aynı ödülü kaç kez almaya çalışabilirim?",
      "kural": 5
+    },
+    {
+     "soru": "Daha önce bir ödül alan kişi veya kurum, aynı ödülü tekrar kazanmaya aday olabilir mi?",
+     "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_15": {
    "hash": "a84f0f1efa9d",
@@ -707,7 +732,8 @@
      "soru": "Kadın adaylar için yaş sınırı nasıl hesaplanır?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_16": {
    "hash": "6e001c4caa48",
@@ -750,7 +776,8 @@
      "soru": "Ödül başvurusu kimlere gider?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_17": {
    "hash": "2c495112bb33",
@@ -809,8 +836,17 @@
     {
      "soru": "E-books da kabul ediliyor mu?",
      "kural": 3
+    },
+    {
+     "soru": "Ödül başvuru tarihinden en fazla kaç yıl önce yayımlanmış bir eserle başvurabilirim?",
+     "kural": 4
+    },
+    {
+     "soru": "Ödül başvurusunda eserimi hangi formatta ve kime teslim etmeliyim?",
+     "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_18": {
    "hash": "7ae058dd36fb",
@@ -864,7 +900,8 @@
      "soru": "Çalışmalar henüz bitmemişse başvuru yapılır mı?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_19": {
    "hash": "cbb737935489",
@@ -914,7 +951,8 @@
      "soru": "İTÜ ile işbirliği yapmak gerekir mi?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_20": {
    "hash": "885f16d47b6c",
@@ -967,7 +1005,8 @@
      "soru": "Başka bir şirketle ortaklık yaparak yaptığım işle başvurabilir miyim?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_21": {
    "hash": "fe670af943f7",
@@ -1037,8 +1076,13 @@
     {
      "soru": "Ders programı hazırlamak yeterli mi?",
      "kural": 6
+    },
+    {
+     "soru": "Hizmet Ödülü aday olmak için hangi tanıma uygun olmalıyım?",
+     "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_22": {
    "hash": "ef3d9f9aee57",
@@ -1099,7 +1143,8 @@
      "soru": "Özel ödül aday gösteriminde hangi şartlar aranır?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_23": {
    "hash": "36b1871dec69",
@@ -1163,7 +1208,8 @@
      "soru": "Alt komisyon kurulabilir mi?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_24": {
    "hash": "eab539c3637b",
@@ -1227,7 +1273,8 @@
      "soru": "Ödülleri kim verir?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_25": {
    "hash": "94dd19afef7f",
@@ -1309,7 +1356,8 @@
      "soru": "Meslek kuruluşunda iş yapmış olmalı mıyım?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_26": {
    "hash": "b03810557db3",
@@ -1394,8 +1442,13 @@
     {
      "soru": "Bu şartlardan sadece birine sahip olsam ödül alabilir miyim?",
      "kural": 7
+    },
+    {
+     "soru": "Eğitim ve Öğretim Ödülü'ne kim aday olabilir?",
+     "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_27": {
    "hash": "86d035a4848c",
@@ -1466,7 +1519,8 @@
      "soru": "Başvuru için hangi şartlar ve kurallar geçerli?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_28": {
    "hash": "a506a0f1c69a",
@@ -1544,7 +1598,8 @@
      "soru": "İşçi eğitimi programı yapmak ödül kazandırır mı?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_29": {
    "hash": "508c29fb3eea",
@@ -1594,7 +1649,8 @@
      "soru": "Madde 7'deki kriterler neler?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_30": {
    "hash": "677ef738b352",
@@ -1651,8 +1707,13 @@
     {
      "soru": "Ödül almak için ITÜ'de çalışan bir akademisyenle ortak çalışmak zorunda mıyım?",
      "kural": 1
+    },
+    {
+     "soru": "İTÜ Yenilikçilik Ödülü hangi çalışmalara verilir?",
+     "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_31": {
    "hash": "033f39466cad",
@@ -1703,7 +1764,8 @@
      "soru": "Hizmet ödülü değerlendirmesi hangi maddeye göre olur?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_32": {
    "hash": "fcb01786a4a6",
@@ -1746,7 +1808,8 @@
      "soru": "Madde 10'daki tanım ne anlama geliyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_33": {
    "hash": "41c0605dc6ee",
@@ -1774,7 +1837,8 @@
      "soru": "Ödül komisyonu öneri verdiği halde kim onaylamalı?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "odul-yonerge_madde_34": {
    "hash": "30b911d5cfd7",

@@ -35,7 +35,8 @@
      "soru": "Bu yönetmelik hangi üniversiteye bağlı?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_2": {
    "hash": "9bb1cc77faa8",
@@ -71,7 +72,8 @@
      "soru": "Sınav esasları bu yönetmelikle belirlenir mi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_3": {
    "hash": "c831b6e5d9ff",
@@ -192,7 +194,8 @@
      "soru": "Senato kimdir?",
      "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_5": {
    "hash": "8667f5c7c153",
@@ -278,7 +281,8 @@
      "soru": "Sadece staj kalanlar ne kadar öder?",
      "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_6": {
    "hash": "413aa0e0c900",
@@ -366,8 +370,17 @@
     {
      "soru": "Kendim gideremeyeceğimse başkasını kayıt işlemleri için yetkilendirebilir miyim?",
      "kural": 6
+    },
+    {
+     "soru": "Diğer yüksek öğretim kurumları arasında bölüm veya fakülte değiştirmek için geçiş yapmak istiyorsam bu kurallar kapsamında mıyım?",
+     "kural": 7
+    },
+    {
+     "soru": "Yabancı uyruklu bir öğrenci olarak üniversiteye kaydolmak istiyorsam hangi yönetmeliklere göre işlemlerim yürütülür?",
+     "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_7": {
    "hash": "b7e185e77be1",
@@ -438,7 +451,8 @@
      "soru": "Kayıt yenilemezsem ders süresi içinde sayılır mı?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_8": {
    "hash": "9f0ab85ee4d9",
@@ -473,7 +487,8 @@
      "soru": "Itirazımı nereye göndermeliyim?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_9": {
    "hash": "678c7ded711f",
@@ -548,7 +563,8 @@
      "soru": "Danışmanımın yerine kim geçer?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_10": {
    "hash": "014bdbe3918e",
@@ -584,7 +600,8 @@
      "soru": "Öğrenci olduğumu gösteren belge kim tarafından verilir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_11": {
    "hash": "e5f380ba95d9",
@@ -627,7 +644,8 @@
      "soru": "Diploma numarası yazılıyor mu?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_12": {
    "hash": "844ccef25c34",
@@ -680,7 +698,8 @@
      "soru": "Geçişten sonra üniversiteye nasıl kayıt olurum?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_13": {
    "hash": "3e6b7485e552",
@@ -799,7 +818,8 @@
      "soru": "Kalite çalışmaları ve eğitime devam konuları kimler tarafından belirlenir?",
      "kural": 10
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_14": {
    "hash": "821ccb6439dd",
@@ -891,8 +911,21 @@
     {
      "soru": "Derslerin gün ve saatini kim belirler?",
      "kural": 5
+    },
+    {
+     "soru": "Önlisans öğretiminin en fazla kaç yıl sürebilir?",
+     "kural": 8
+    },
+    {
+     "soru": "Öğretim planındaki dersler hangi iki gruptan oluşur?",
+     "kural": 6
+    },
+    {
+     "soru": "Öğretim planında hangi tür çalışmalar yer alabilir?",
+     "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_15": {
    "hash": "934347411906",
@@ -963,7 +996,8 @@
      "soru": "Öğretim planına göre dersler sırayla mı alınıyor?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_16": {
    "hash": "2feed71555de",
@@ -1020,7 +1054,8 @@
      "soru": "Hiç bir dersi alamadıysam, okuma sürem durur mu?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_17": {
    "hash": "34d25971d464",
@@ -1273,8 +1308,73 @@
     {
      "soru": "DD notu alıp şartlı geçebilir miyim?",
      "kural": 4
+    },
+    {
+     "soru": "Bir dersin notu nasıl belirlenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Bir dersten geçebilmek için en az kaç puan almalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "Kredisiz bir dersi başarıyla bitirmek için hangi notu almalıyım?",
+     "kural": 7
+    },
+    {
+     "soru": "Kredisiz bir dersten başarısız olmak için hangi notu almalıyım?",
+     "kural": 8
+    },
+    {
+     "soru": "Proje gibi bir çalışmayı belirlenen sürede bitiremezsem hangi notu alırım?",
+     "kural": 9
+    },
+    {
+     "soru": "Meslek Yüksekokulundan geçiş yaparak aldığım ve başardığım dersler için hangi not kullanılır?",
+     "kural": 12
+    },
+    {
+     "soru": "Çok iyi notunun karşılığı nedir?",
+     "kural": 14
+    },
+    {
+     "soru": "İyi-yeterli notunun karşılığı nedir?",
+     "kural": 15
+    },
+    {
+     "soru": "Yeterli notunun karşılığı nedir?",
+     "kural": 16
+    },
+    {
+     "soru": "Yeterli-geçer notunun karşılığı nedir?",
+     "kural": 17
+    },
+    {
+     "soru": "Koşullu-geçer notunun karşılığı nedir?",
+     "kural": 18
+    },
+    {
+     "soru": "Başarısız notunun karşılığı nedir?",
+     "kural": 19
+    },
+    {
+     "soru": "Vizesiz başarısız notunun karşılığı nedir?",
+     "kural": 20
+    },
+    {
+     "soru": "Bir dersteki başarı durumu nasıl gösterilir?",
+     "kural": 21
+    },
+    {
+     "soru": "Proje gibi bir çalışmayı belirlenen sürede bitiremezsem notum ne olur?",
+     "kural": 22
+    },
+    {
+     "soru": "Meslek Yüksekokuluna geçişle kaydolan bir öğrenci olarak önceki okuldan başarıyla geçtiğim dersler not ortalamama dahil mi?",
+     "kural": 23
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_18": {
    "hash": "761a9c392ff2",
@@ -1360,7 +1460,8 @@
      "soru": "AA aldığım dersi tekrar edebilir miyim?",
      "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_19": {
    "hash": "a760f5bbdd66",
@@ -1455,8 +1556,21 @@
     {
      "soru": "Notum ne zaman sisteme girilir?",
      "kural": 8
+    },
+    {
+     "soru": "Meslek Yüksekokulu Müdürlüğü tarafından ilan edilmeden önce, bir bölümün başarı notunun kesinleşmesi için bölüm başkanlığından ne gerekir?",
+     "kural": 4
+    },
+    {
+     "soru": "Yarıyıl sonu sınavına girmeye hak kazanmayan öğrencilerin listesi hangi haftada ilan edilir?",
+     "kural": 6
+    },
+    {
+     "soru": "Bir dersin başarı durumunun öğretim üyesi tarafından yeniden incelenmesi konusunda karar kim alabilir?",
+     "kural": 9
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_20": {
    "hash": "302f71315b75",
@@ -1548,8 +1662,13 @@
     {
      "soru": "Mazeretim kabul edilip edilmediğini kim karar verir?",
      "kural": 7
+    },
+    {
+     "soru": "Yarıyıl içi sınavını mazeretim olduğu için veremediysem, bunun için mazeret sınavı girer miyim?",
+     "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_21": {
    "hash": "8b3dad08414e",
@@ -1602,7 +1721,8 @@
      "soru": "Sınav tarihi değişebilir mi?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_22": {
    "hash": "d233f0617ddf",
@@ -1663,7 +1783,8 @@
      "soru": "Sınav saati programda mı gösterilir?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_23": {
    "hash": "f1ce1b98257e",
@@ -1755,8 +1876,13 @@
     {
      "soru": "Sınav kararı nerede yazıyor?",
      "kural": 3
+    },
+    {
+     "soru": "Meslek Yüksekokulu sınavlarında görevlendirilebilecek kimlerdir?",
+     "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_24": {
    "hash": "a4b202f0c654",
@@ -1802,7 +1928,8 @@
      "soru": "Yeni notum ne zaman açıklanır?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_25": {
    "hash": "4bae8c00be2c",
@@ -1915,8 +2042,13 @@
     {
      "soru": "Seçmeli dersleri tekrar alırsam nasıl hesaplanır?",
      "kural": 11
+    },
+    {
+     "soru": "Dört yıl içinde mezun olamayıp ekstra bir ders almak istersen, bu dersin kredi başına ne kadar ödeme yapman gerekiyor?",
+     "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_26": {
    "hash": "a75e40e28d45",
@@ -1973,7 +2105,8 @@
      "soru": "Proje çalışması haftada bir saatse kaç kredi?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_27": {
    "hash": "b77114925f26",
@@ -2020,7 +2153,8 @@
      "soru": "Not ortalamamı nasıl yuvarlatırsınız?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_28": {
    "hash": "d67e9ac660ab",
@@ -2059,7 +2193,8 @@
      "soru": "Transkript'te hangi bilgiler yer alır?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_29": {
    "hash": "8a7852cbf3a2",
@@ -2240,8 +2375,45 @@
     {
      "soru": "Yarıyıl içinde izin alınırsam ne zaman izinli sayılırım?",
      "kural": 9
+    },
+    {
+     "soru": "Elimde olmayan bir nedenle izin almak istersen, olayın yaşandığı günden itibaren en geç kaç gün içinde Meslek Yüksekokulu Müdürlüğüne başvurmalısın?",
+     "kural": 10
+    },
+    {
+     "soru": "Yarıyılın ortasında izin alırsan, yarıyıl başından itibaren izinli olarak mı sayılırsın?",
+     "kural": 11
+    },
+    {
+     "soru": "Ekonomik nedenlerle izin almak istersen, bu izin yalnızca yarıyıl başında mı verilebilir?",
+     "kural": 12
+    },
+    {
+     "soru": "Kayıt işlemlerini bitirdikten sonra en geç kaç gün içinde izin başvurusunu yapmalısın?",
+     "kural": 13
+    },
+    {
+     "soru": "Ani hastalık veya beklenmedik bir durum dışında, belirtilen süreyi geçtikten sonra izin başvurusu yaparsan bu başvuru değerlendirilir mi?",
+     "kural": 14
+    },
+    {
+     "soru": "İzin süren bittiğinde, izne ayrıldığın derslerden mi devam edersin?",
+     "kural": 15
+    },
+    {
+     "soru": "Öğrenim süresince toplam olarak en fazla kaç yarıyıl izin alabilirsin?",
+     "kural": 16
+    },
+    {
+     "soru": "Tüm öğretim süresinde devamsızlığın iki yılı aşıyorsa ve bunun nedeni psikolojik bir rahatsızlık ise, öğrenime devam etmek için ne yapman istenir?",
+     "kural": 18
+    },
+    {
+     "soru": "Sağlık raporuna dayanarak öğrenimine devam edip edemeyeceğine karar veren kurum hangisidir?",
+     "kural": 19
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_30": {
    "hash": "baf6373176b7",
@@ -2284,7 +2456,8 @@
      "soru": "Teslim ettiğim diplomi geri alabilir miyim?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_31": {
    "hash": "9df2447d6535",
@@ -2357,7 +2530,8 @@
      "soru": "E-posta adresimi aktif tutmalıyım mı?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_33": {
    "hash": "f92829b65e78",
@@ -2389,7 +2563,8 @@
      "soru": "Disiplin işlemlerimizde hangi sayılı gazete geçerli?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_34": {
    "hash": "5341282fd5a0",
@@ -2425,7 +2600,8 @@
      "soru": "Üniversite Yönetim Kurulu kararları hangi hallerde uygulanır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_35": {
    "hash": "910eda42cb86",
@@ -2468,7 +2644,8 @@
      "soru": "Yayımlandığı gün mı yürürlüğe girer?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "15846_madde_37": {
    "hash": "961137624cbc",

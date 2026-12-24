@@ -40,8 +40,13 @@
     {
      "soru": "BAP Komisyonu ne zaman kuralları değiştirebilir?",
      "kural": 2
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi Bilimsel Araştırma Projeler Koordinasyon Birimi tarafından sağlanan proje destekleri hangi esaslara uygun olarak yürütülür?",
+     "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b2": {
    "hash": "351162ab398c",
@@ -106,7 +111,8 @@
      "soru": "Tez danışmanı mı projeyi yürütür?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b4": {
    "hash": "6713380207b8",
@@ -141,7 +147,8 @@
      "soru": "İkinci danışman kimler tarafından seçilir?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b5": {
    "hash": "51ad008b5840",
@@ -177,7 +184,8 @@
      "soru": "Kim bursiyer olabilir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b6": {
    "hash": "5d0d4fb75ece",
@@ -205,7 +213,8 @@
      "soru": "Yedi yıl geçtiyse hala araştırmacı olabilir miyim?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b7": {
    "hash": "c4df6d20199c",
@@ -241,7 +250,8 @@
      "soru": "Scopus'ta olmayan makale sayılır mı?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b8": {
    "hash": "f0a8edda3fe2",
@@ -296,8 +306,17 @@
     {
      "soru": "Q1 ve Q2 arasındaki fark nedir?",
      "kural": 3
+    },
+    {
+     "soru": "Scopus veritabanında bir derginin aynı konudaki diğer dergiler arasındaki yerini gösteren çeyreklik değeri Q1 ise bu derginin hangi çeyrekte yer aldığını gösterir?",
+     "kural": 4
+    },
+    {
+     "soru": "Scopus veritabanında bir derginin aynı konudaki diğer dergiler arasındaki yerini gösteren çeyreklik değeri Q2 ise bu derginin hangi çeyrekte yer aldığını gösterir?",
+     "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b9": {
    "hash": "531d5a7ad79f",
@@ -325,7 +344,8 @@
      "soru": "Projeye uygun olan uzmanın hangi alanda uzman olması lazım?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b10": {
    "hash": "b3b9350e2df2",
@@ -374,8 +394,13 @@
     {
      "soru": "Kimler bu projeye başvurabilir?",
      "kural": 1
+    },
+    {
+     "soru": "Son bir yıl içinde üniversiteye ilk kez atanan öğretim üyeleri hangi proje türüne başvurabilir?",
+     "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b11": {
    "hash": "171488c07210",
@@ -459,8 +484,21 @@
     {
      "soru": "DAP projesi ne işe yarar?",
      "kural": 3
+    },
+    {
+     "soru": "En az kaç farklı disiplinden öğretim üyesinin birlikte hazırlayacağı bir araştırma projesi disiplinler arası araştırma projesi sayılır?",
+     "kural": 6
+    },
+    {
+     "soru": "Disiplinler arası araştırma projeleriyle üniversite bünyesinde çalışan araştırmacılar arasında iş birliğiyle neyin artırılması amaçlanmaktadır?",
+     "kural": 7
+    },
+    {
+     "soru": "Disiplinler arası araştırma projelerinde hangi tür projeler öncelikle desteklenmektedir?",
+     "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b12": {
    "hash": "fb6d4b7bfa03",
@@ -584,8 +622,25 @@
     {
      "soru": "MSCA projesi için kaç puan almak lazım?",
      "kural": 11
+    },
+    {
+     "soru": "İTÜ öğretim üyeleri ve doktora ya da sanatta yeterlik eğitimini bitirmiş araştırmacılar tarafından yürütülen bilimsel araştırma ve geliştirme projeleri hangi bölüm kapsamında değerlendirilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Döner Sermaye İşletme Müdürlüğü tarafından yürütülüp Ar-Ge Projesi olarak kabul edilen ve bütçesi en az 1.500.000 TL olan projeler hangi bölüm kapsamında değerlendirilir?",
+     "kural": 6
+    },
+    {
+     "soru": "Teknoloji Transfer Ofisi tarafından yürütülen, bütçesi en az 1.500.000 TL olan ve en az bir bursiyer veya İTÜ'lü araştırmacı içeren projeler hangi bölüm kapsamında değerlendirilir?",
+     "kural": 7
+    },
+    {
+     "soru": "Döner Sermaye İşletme Müdürlüğü tarafından yürütülüp Ar-Ge Projesi olarak kabul edilen ve bütçesi en az 1.500.000 TL olan projeler hangi bölüm kapsamında değerlendirilir?",
+     "kural": 12
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b13": {
    "hash": "1c0e15da39af",
@@ -803,8 +858,69 @@
     {
      "soru": "Katma değeri yüksek ürün çıkarmak zorunda mıyız?",
      "kural": 4
+    },
+    {
+     "soru": "Üniversite-Kamu-Sanayi-Özel Sektör İş Birliği Projesi (ÜKSÖS) nedir?",
+     "kural": 1
+    },
+    {
+     "soru": "ÜKSÖS projelerinde en az bir kamu veya sanayi/özel sektör kurumunun projede yer alması gerekir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Aynı şekilde yapılacak katkıların limiti sağlanıp sağlanmadığı kimler tarafından değerlendirilir?",
+     "kural": 9
+    },
+    {
+     "soru": "Başvuru yapılacak projenin katma değeri yüksek ürün ve/veya sınai hak elde etme potansiyeli, yenilik araştırması ve Faaliyet Serbestliği Araştırması (Freedom To Operate) kimler tarafından belirlenir?",
+     "kural": 10
+    },
+    {
+     "soru": "Projenin desteklenmesine karar verilmesi halinde hangi anlaşma sunulmalıdır?",
+     "kural": 11
+    },
+    {
+     "soru": "Proje kapsamında alınacak mal ve hizmetlerin paylaşımı hangi anlaşma ile belirlenir?",
+     "kural": 13
+    },
+    {
+     "soru": "ÜKSÖS projelerinde iş birliği yapılan kamu ve/veya sanayi/özel sektör kurumlarının projeye nasıl katkı sağlaması gerekir?",
+     "kural": 16
+    },
+    {
+     "soru": "ÜKSÖS projelerinde hangi tür projeler desteklenir?",
+     "kural": 17
+    },
+    {
+     "soru": "ÜKSÖS-A projeleri için kaç Teknoloji Hazırlık Seviyesi (THS) ile proje başvurusu yapılabilir?",
+     "kural": 18
+    },
+    {
+     "soru": "ÜKSÖS-B projeleri için kaç Teknoloji Hazırlık Seviyesi (THS) ile proje başvurusu yapılabilir?",
+     "kural": 19
+    },
+    {
+     "soru": "ÜKSÖS projeleri en fazla kaç ay süreyle desteklenir?",
+     "kural": 20
+    },
+    {
+     "soru": "İş birliği yapılan kamu ve/veya sanayi/özel sektör kurumlarının projeye katkısı en az BAP’tan talep edilen proje bütçesi kadar olmak zorunda mıdır?",
+     "kural": 21
+    },
+    {
+     "soru": "Aynı şekilde yapılacak katkıların bu limiti sağlama durumunun değerlendirilmesi kimler tarafından yapılır?",
+     "kural": 22
+    },
+    {
+     "soru": "Üniversite-Kamu-Sanayi-Özel Sektör İş Birliği Projesinin desteklenmesine karar verildiği takdirde hangi anlaşma sunulmalıdır?",
+     "kural": 24
+    },
+    {
+     "soru": "Üniversite-Kamu-Sanayi-Özel Sektör İş Birliği Projesi kapsamında alınacak mal ve hizmetlerin paylaşımı hangi anlaşma ile belirlenir?",
+     "kural": 26
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b14": {
    "hash": "a2af34c1fb4a",
@@ -913,8 +1029,25 @@
     {
      "soru": "Proje bittikten sonra ne zaman yayın başvurusu yapmalıyım?",
      "kural": 7
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi'nde lisans öğrencilerinin araştırma faaliyetlerine özendirilmesi ve araştırma yapmaya teşvik edilmesi amacıyla hangi araştırma projeleri oluşturulmuştur?",
+     "kural": 1
+    },
+    {
+     "soru": "Lisans Öğrencisi Katılımlı Araştırma Projesi (LÖKAP-A) başvurusu kim tarafından yapılır?",
+     "kural": 9
+    },
+    {
+     "soru": "Lisans Öğrencisi Katılımlı Araştırma Projesi (LÖKAP-A) kapsamında desteklenen projeler en fazla kaç ay süreyle yürütülür?",
+     "kural": 10
+    },
+    {
+     "soru": "Lisans Öğrencisi Katılımlı Araştırma Projesi (LÖKAP-A) proje ekibinde kim bulunmak zorundadır?",
+     "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b15": {
    "hash": "f72ded12e2df",
@@ -991,8 +1124,17 @@
     {
      "soru": "Proje ne kadar süre desteklenir?",
      "kural": 6
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi'nde hangi öğrenciler LÖKAP-T proje takımlarına katılabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "LÖKAP-T proje başvurusunu kim yapar?",
+     "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b16": {
    "hash": "5bbf72ca76ea",
@@ -1074,7 +1216,8 @@
      "soru": "Projeyi kim yönetir?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b17": {
    "hash": "7e1f95aea8d1",
@@ -1158,8 +1301,21 @@
     {
      "soru": "Proje en fazla ne kadar sürer?",
      "kural": 5
+    },
+    {
+     "soru": "LÖKAP-E projelerinin temel amacı nedir?",
+     "kural": 2
+    },
+    {
+     "soru": "LÖKAP-E projelerinin yürütücüsü kim olmalıdır?",
+     "kural": 7
+    },
+    {
+     "soru": "LÖKAP-E başvurularını kimler yapabilir?",
+     "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b18": {
    "hash": "41578d4161e8",
@@ -1290,8 +1446,37 @@
     {
      "soru": "Kongre desteği alabilir miyim?",
      "kural": 11
+    },
+    {
+     "soru": "Lisansüstü proje kotaları, lisansüstü tezi kapsanan projeler hariç nasıl hesaplanır?",
+     "kural": 3
+    },
+    {
+     "soru": "Öğrencinin başarısız olduğu durumda proje yürütücüsü dilekçeye ek olarak neyi sunmak zorundadır?",
+     "kural": 5
+    },
+    {
+     "soru": "Yüksek lisans tezi kapsanmış ve tez danışmanının yürütücülüğünde öğrencilerle yürütülen araştırma projeleri hangi proje türüdür?",
+     "kural": 7
+    },
+    {
+     "soru": "Doktora tezi kapsanmış ve tez danışmanının yürütücülüğünde öğrencilerle yürütülen araştırma projeleri hangi proje türüdür?",
+     "kural": 9
+    },
+    {
+     "soru": "Doktora tezi kapsanmış ve tez danışmanının yürütücülüğünde öğrencilerle yürütülen araştırma projelerinde ilave burs desteği almak için hangi şartlar aranır?",
+     "kural": 10
+    },
+    {
+     "soru": "Lisansüstü tezi kapsanan ve tez danışmanı olan öğretim üyesinin öğrencileriyle yürüttüğü araştırma projeleri hangi proje türüdür?",
+     "kural": 12
+    },
+    {
+     "soru": "Lisansüstü tez projeleri kapsamında hangi beş alt türde proje desteklenmektedir?",
+     "kural": 13
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b19": {
    "hash": "e5dca24e8f16",
@@ -1507,8 +1692,61 @@
     {
      "soru": "Proje ekibinde yer almak için ne yapmalıyım?",
      "kural": 23
+    },
+    {
+     "soru": "ADEP projeleri hangi program kapsamında ve hangi kurum tarafından yürütülmektedir?",
+     "kural": 1
+    },
+    {
+     "soru": "ADEP projelerinde bilimsel yenilik getirmenin ve uluslararası seviyede katkı sağlamanın amacı nedir?",
+     "kural": 2
+    },
+    {
+     "soru": "YAP projeleri hangi usul ve esaslara göre yürütülür?",
+     "kural": 4
+    },
+    {
+     "soru": "ADEP projelerinde bütçenin hangi harcamalara göre kullanılmasına öncelik verilir?",
+     "kural": 7
+    },
+    {
+     "soru": "ADEP projelerinde önerilen projede hangi analizin yapılması önerilmektedir?",
+     "kural": 12
+    },
+    {
+     "soru": "Ulusal akademik paydaşların kurumlarının hangi sıralamada A1 grubunda olması teşvik edilmektedir?",
+     "kural": 14
+    },
+    {
+     "soru": "Proje paydaşları ve ortak araştırmacılar alt projeleri için belirledikleri proje bütçesini hangi kapsamda başvuruya eklemelidir?",
+     "kural": 15
+    },
+    {
+     "soru": "Proje önerilerinde hangi seviyedeki araştırmacılara yer verilmesi teşvik edilmektedir?",
+     "kural": 16
+    },
+    {
+     "soru": "Proje ekibi nasıl oluşturulması teşvik edilmektedir?",
+     "kural": 17
+    },
+    {
+     "soru": "Proje çalışmalarına en az bir paydaşın etkin katılımı hangi tür kurumlardan beklenmektedir?",
+     "kural": 19
+    },
+    {
+     "soru": "Ulusal ve uluslararası üniversitelerdeki araştırmacılar hangi koşul ile projeye araştırmacı olarak katılabilirler?",
+     "kural": 20
+    },
+    {
+     "soru": "İlgili araştırmacılar proje ortağı olarak ne tanımlamalı ve hangi konuları belirtmelidir?",
+     "kural": 21
+    },
+    {
+     "soru": "ADEP projelerinde cihaz talebi için hangi kural geçerlidir?",
+     "kural": 22
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b20": {
    "hash": "780e075d2d20",
@@ -1579,8 +1817,13 @@
     {
      "soru": "PEDAP desteği ne için veriliyor?",
      "kural": 1
+    },
+    {
+     "soru": "Performansa Dayalı Araştırma Projesi (PEDAP) kapsamında bir projeye en fazla kaç ay destek verilir?",
+     "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b21": {
    "hash": "35c4bd646ea6",
@@ -1688,7 +1931,8 @@
      "soru": "Seyahat parası kimler harcar?",
      "kural": 9
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b22": {
    "hash": "40afeec660bc",
@@ -1747,8 +1991,13 @@
     {
      "soru": "Bu proje en fazla kaç ay sürer?",
      "kural": 4
+    },
+    {
+     "soru": "Dünyanın önde gelen üniversitelerine mensup bir araştırmacıyla iş birliği yaparak hangi tür proje yürütebilirim?",
+     "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b23": {
    "hash": "c7993cfe5268",
@@ -1825,8 +2074,17 @@
     {
      "soru": "HIZDEP1 için ne kadar dilimde yayın yeterli?",
      "kural": 7
+    },
+    {
+     "soru": "Hızlı Destek Projesi (HIZDEP) kapsamında hangi personel proje yürütebilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Hızlı Destek Projesi (HIZDEP) kapsamında hangi harcamalara destek verilir?",
+     "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b24": {
    "hash": "f367cdc95085",
@@ -1899,8 +2157,21 @@
     {
      "soru": "Projem onaylanıyor mu?",
      "kural": 4
+    },
+    {
+     "soru": "Üniversitemizin öğretim üyesinin yürütücülüğünde olduğu ve nakdi eş finansman zorunlu olan kurum dışı araştırma projeleri için kaynak aktarımı sağlanabilmek amacıyla hangi destek projesi başvurulur?",
+     "kural": 5
+    },
+    {
+     "soru": "Eş finansmanlı bilimsel araştırma projesi kapsamında destek almak için projenin hangi nitelikte olması gerekir?",
+     "kural": 6
+    },
+    {
+     "soru": "Etap desteğinin onaylanması için BAP Komisyonu'nun olumlu görüşünden sonra hangi yetkilinin onayı gerekir?",
+     "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b25": {
    "hash": "322ce3ee7e2d",
@@ -1954,7 +2225,8 @@
      "soru": "TDP süresi uzatılabilir mi?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b26": {
    "hash": "08fa04c9650f",
@@ -2013,8 +2285,13 @@
     {
      "soru": "Proje en fazla ne kadar sürer?",
      "kural": 4
+    },
+    {
+     "soru": "İTÜ’nün ikili işbirliği yaptığı üniversiteler ve araştırma enstitüleri ile hangi proje türüyle yüksek kalitede bilimsel çalışmalar yapmak amaçlanmaktadır?",
+     "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b27": {
    "hash": "de599f0092fd",
@@ -2069,8 +2346,13 @@
     {
      "soru": "Bu tür bir proje en fazla kaç ay sürebilir?",
      "kural": 3
+    },
+    {
+     "soru": "İKİP-L projesi en fazla kaç ay sürer?",
+     "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b28": {
    "hash": "25e19e727248",
@@ -2136,8 +2418,17 @@
     {
      "soru": "Projenin süresi ve bütçesi nasıl belirlenir?",
      "kural": 4
+    },
+    {
+     "soru": "İTÜ’nün işbirliği protokolü imzaladığı bir üniversitedeki araştırmacıyla ortak proje yapmak isteyen bir öğretim üyesi hangi proje türüne başvurur?",
+     "kural": 5
+    },
+    {
+     "soru": "İTÜ ile işbirliği yapan üniversitelerle yüksek kaliteli bilimsel çalışmalar yapmak ve iş birliği olanaklarını artırmak amacıyla hangi proje türü yürütülür?",
+     "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b29": {
    "hash": "fc47032eac11",
@@ -2331,8 +2622,65 @@
     {
      "soru": "Projeye dışarıdan bir araştırmacıyı ekleyebilir miyim?",
      "kural": 10
+    },
+    {
+     "soru": "Platform projelerinin amacı nedir?",
+     "kural": 1
+    },
+    {
+     "soru": "Platform projelerinde hangi tür iş birliği modeli beklenir?",
+     "kural": 2
+    },
+    {
+     "soru": "Platform projelerinde ana yürütücüye bağlı olarak hangi tür projeler tanımlanmalıdır?",
+     "kural": 3
+    },
+    {
+     "soru": "Platform projelerindeki tüm alt projeler arasında hangi tür ilişki tanımlanmalıdır?",
+     "kural": 4
+    },
+    {
+     "soru": "Platform projelerinde en az kaç adet toplumsal etki alt projesi bulunmalıdır?",
+     "kural": 5
+    },
+    {
+     "soru": "Platform projelerine başvuru yapması kimlerin teşvik edilmektedir?",
+     "kural": 6
+    },
+    {
+     "soru": "Platform projelerinde önerilen bir projede hangi tür analiz yapılması beklenmektedir?",
+     "kural": 7
+    },
+    {
+     "soru": "Platform projelerinde tüm proje paydaşları ve varsa ortak araştırmacılar projeleri için belirledikleri proje bütçesini hangi kapsamda başvuruya eklemelidir?",
+     "kural": 11
+    },
+    {
+     "soru": "Platform projelerinde en az bir teknoloji alt projesinde hedeflenen ürünün Teknoloji Hazırlık Seviyesi (THS) en az kaç olması beklenmektedir?",
+     "kural": 15
+    },
+    {
+     "soru": "Platform projelerinin organizasyon yapısı aşağıdaki kriterlerden en az birini sağlamalıdır. Bu kriterler nelerdir?",
+     "kural": 18
+    },
+    {
+     "soru": "Platform projelerinde proje paydaşı bir projede proje ortağı olarak tanımlanmalı ve ilgili kapsamdaki katkısını bu projede belirtmelidir. Bu kriter hangi kuralda yer almaktadır?",
+     "kural": 19
+    },
+    {
+     "soru": "Ulusal ve uluslararası üniversitelerde bulunan araştırmacılar platform projelerinde araştırmacı olarak katılım sağlayabilirler. Bu katılım için hangi şart aranmaktadır?",
+     "kural": 20
+    },
+    {
+     "soru": "Platform projelerinde kurum içi öğretim üyesi danışmanlığında lisans öğrencilerinden oluşan en az bir ekip hangi tür alt proje ile yer almalıdır?",
+     "kural": 21
+    },
+    {
+     "soru": "Platform projelerinde program yürütücüsü tarafından önerilen projeler hangi tür talebe yönelik olarak cihaz talebi içermemelidir?",
+     "kural": 22
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b30": {
    "hash": "2a2724b8b8e5",
@@ -2367,7 +2715,8 @@
      "soru": "Ek süreler de dahil güdümlü projeye verilen maksimum süre nedir?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b31": {
    "hash": "d6d86e491dcb",
@@ -2430,8 +2779,13 @@
     {
      "soru": "Bu proje ne için yapılıyor?",
      "kural": 1
+    },
+    {
+     "soru": "Güdümlü Fikri ve Sınai Haklar Projesi'nde bütçe desteği en fazla ne kadar olabilir?",
+     "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b32": {
    "hash": "0180cce17547",
@@ -2522,8 +2876,21 @@
     {
      "soru": "Proje en fazla kaç ay sürebilir, uzatma hakkı var mı?",
      "kural": 6
+    },
+    {
+     "soru": "Öncelikli alanlarda çalışan araştırma görevlilerinin farklı disiplinlerle birlikte araştırmaya katılmasını teşvik etmek için hangi proje türü uygulanır?",
+     "kural": 2
+    },
+    {
+     "soru": "Aynı öncelikli alanda olan araştırma görevlileri ve danışmanlar projede araştırmacı olarak yer alabilir mi?",
+     "kural": 8
+    },
+    {
+     "soru": "Disiplinler arası proje süresi, ek süreler dahil olmak üzere en fazla kaç ay sürer?",
+     "kural": 9
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b33": {
    "hash": "36784f294782",
@@ -2558,7 +2925,8 @@
      "soru": "Ek süre de dahil mi 36 ay limitine?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b34": {
    "hash": "f8e44a57f634",
@@ -2663,8 +3031,25 @@
     {
      "soru": "Proje ekibinde kimler yer alır?",
      "kural": 2
+    },
+    {
+     "soru": "TÜBİTAK 2232-A/B programı kapsamında üniversitemizde ev sahipliği yapılan uluslararası araştırmacı ile birlikte hangi tür projeler yürütülebilir?",
+     "kural": 6
+    },
+    {
+     "soru": "TÜBİTAK 2232-A/B Uluslararası Lider/Genç Araştırmacılar projesinde üniversitemiz ev sahipliğinde yürütülecek proje yürütücüsü olarak kimler proje ekibinde yer almalıdır?",
+     "kural": 7
+    },
+    {
+     "soru": "TÜBİTAK 2232-A/B Uluslararası Lider/Genç Araştırmacılar programı kapsamında proje yürütücüsü olmak için üniversitemiz ev sahipliğinde yürütülecek proje ekibinde yer almış olmak zorunda mıyım?",
+     "kural": 8
+    },
+    {
+     "soru": "KÜRE kapsamında hangi tür araştırma projeleri desteklenmektedir?",
+     "kural": 9
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b35": {
    "hash": "8365ac597dd7",
@@ -2721,7 +3106,8 @@
      "soru": "Bu projeler ne amaçla açılıyor?",
      "kural": null
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b36": {
    "hash": "04f0e9b84752",
@@ -2755,8 +3141,13 @@
     {
      "soru": "Proje ekibi etik kurallara uymakla mı yükümlü?",
      "kural": 1
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi'nin araştırma ve yayın etik kurallarına kimler uymak zorundadır?",
+     "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b37": {
    "hash": "a265a87de1bf",
@@ -2837,8 +3228,13 @@
     {
      "soru": "Yüksek lisans tezim için ek para desteği almak için ne yapmalıyım?",
      "kural": 7
+    },
+    {
+     "soru": "Bir bilimsel araştırma projesi, ek süreler de dahil olmak üzere en fazla kaç ay içinde tamamlanmalıdır?",
+     "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b38": {
    "hash": "aa29ab3ae8eb",
@@ -2948,8 +3344,13 @@
     {
      "soru": "Ödül kazansam ek projeye başvurabilir miyim?",
      "kural": 8
+    },
+    {
+     "soru": "Özel çağrılı projeler, UAİP, İKİP, İKİP-L, LÖKAP-A, LÖKAP-T, LÖKAP-E, LÖKAP-H, YESAP, AGAP, GÜDÜMLÜ, TDP, KÜRE ve lisansüstü tez projeleri destek sayısı sınırlamalarının kapsamına girer mi?",
+     "kural": 10
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b39": {
    "hash": "a775cfc2dd99",
@@ -2990,8 +3391,13 @@
     {
      "soru": "özel çağrı açıldığında başvuru tarihleri nasıl belirlenir?",
      "kural": 2
+    },
+    {
+     "soru": "BAP Komisyonu, her türlü proje için özel bir çağrı açmak istediğinde ne yapabilir?",
+     "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b40": {
    "hash": "3cc41ac2e760",
@@ -3130,8 +3536,21 @@
     {
      "soru": "Lisansüstü tez projelerinde sonuç raporu yerine ne verilir?",
      "kural": 9
+    },
+    {
+     "soru": "Proje raporlarını süresi içinde sunmazsam ne olur?",
+     "kural": 10
+    },
+    {
+     "soru": "Uyarıya rağmen rapor sunmayan veya başarısız rapor veren araştırmacılara ne tür yaptırımlar uygulanır?",
+     "kural": 11
+    },
+    {
+     "soru": "Yüksek lisans tez projelerinde, PEDAP ve YESAP projelerinde ara rapor hazırlanması gerekir mi?",
+     "kural": 13
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b41": {
    "hash": "58d8827c2d3c",
@@ -3226,8 +3645,21 @@
     {
      "soru": "Hangi projelerde bütçe yüzdesi sınırı yok?",
      "kural": 6
+    },
+    {
+     "soru": "Proje süresi içinde çıkarılmış bir araştırma makalesinin yayınlama masrafı proje bütçesinden ödenebilir mi?",
+     "kural": 7
+    },
+    {
+     "soru": "Proje bütçesinden makale basım ücreti ödenebilmek için makalenin hangi iş paketine dahil olması gerekir?",
+     "kural": 8
+    },
+    {
+     "soru": "Makale basım ücreti için proje bütçesinin en fazla yüzde kaçı ayrılabilir?",
+     "kural": 9
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b42": {
    "hash": "c98bc6956d91",
@@ -3271,7 +3703,8 @@
      "soru": "Resmi kurumlardan aldığım materyaller bu sınırlama dışında mı?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b43": {
    "hash": "9556b1560c0c",
@@ -3320,8 +3753,13 @@
     {
      "soru": "Arazi çalışması için normal araba kullanırsam, her yüz kilometrede kaç litre yakıt ödenir?",
      "kural": 1
+    },
+    {
+     "soru": "Arazi tipi bir araçla seyahat ederken en fazla kaç litre yakıt ücreti ödenebilir?",
+     "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b45": {
    "hash": "36c9f86035d9",
@@ -3420,8 +3858,17 @@
     {
      "soru": "Seyahat için izin nasıl alınır?",
      "kural": 2
+    },
+    {
+     "soru": "Bir proje kapsamında seyahat etmek için yönetim kurulu kararıyla hangi bilgiler kesinlikle belirtilmeli?",
+     "kural": 3
+    },
+    {
+     "soru": "Proje başvurusunda seyahat için hangi detaylar açıklanmalı?",
+     "kural": 9
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b46": {
    "hash": "5d239a9996f9",
@@ -3471,7 +3918,8 @@
      "soru": "Yoluk ve yevmiye giderleri kimden desteklenir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b47": {
    "hash": "a6f8cd9dcf0c",
@@ -3610,8 +4058,29 @@
     {
      "soru": "ADEP projesi için kongre bütçesi proje bütçesinin yüzde kaçı olabilir?",
      "kural": 8
+    },
+    {
+     "soru": "PLATFORM projelerinde kongre katılımlı seyahat bütçesi proje bütçesinin yüzde kaçı olabilir?",
+     "kural": 9
+    },
+    {
+     "soru": "KÜRE projelerinde kongre katılımlı seyahat bütçesi proje bütçesinin yüzde kaçı olabilir?",
+     "kural": 10
+    },
+    {
+     "soru": "Kabul edilen bir bildiri için proje ekibinden kaç kişiye destek verilir?",
+     "kural": 11
+    },
+    {
+     "soru": "Kongre veya sempozyum katılım desteği almak için proje ekibinden en az bir kişinin ne yapması gerekir?",
+     "kural": 12
+    },
+    {
+     "soru": "Katılım sağlayacak araştırmacının üniversite personeli veya öğrencisi olması gerekir mi?",
+     "kural": 13
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b48": {
    "hash": "b367a79b12b4",
@@ -3943,8 +4412,81 @@
     {
      "soru": "Yüksek lisans bursu en fazla ne kadar olur?",
      "kural": 35
+    },
+    {
+     "soru": "Yönetim Kurulu kararıyla bir kongreye katılım için hangi bilgiler açıkça belirtilmelidir?",
+     "kural": 2
+    },
+    {
+     "soru": "Rektörlük onayından önceki tarihe ait katılım ücreti veya uçak bileti ödemesi neden yapılamaz?",
+     "kural": 3
+    },
+    {
+     "soru": "Kongre katılım gideri talebi için BAPSİS üzerinden hangi döküman üretilmelidir?",
+     "kural": 5
+    },
+    {
+     "soru": "Kongreye katılım onayı için hangi kurumların kararları veya onayları gerekir?",
+     "kural": 6
+    },
+    {
+     "soru": "Kongrede sunumun sözlü olarak yapılacağını kanıtlamak için hangi belge gerekir?",
+     "kural": 7
+    },
+    {
+     "soru": "Kongrenin Web of Science veya Scopus gibi veritabanlarında listelendiğini veya en az üçüncü kez düzenlendiğini nasıl belgeleyebilirim?",
+     "kural": 8
+    },
+    {
+     "soru": "Yurt dışı kongre katılımında katılım belgesi İngilizce dışında bir dildeyse ve pasaport kopyasıyla birlikte BAP Koordinasyon Birimine ne teslim etmeliyim?",
+     "kural": 10
+    },
+    {
+     "soru": "Yurt dışı seyahat için yabancı dilde olan bilet, makbuz veya fatura gibi belgelerin Türkçe tercümesini kim yapıp imzalamalı ve BAP Koordinasyon Birimine teslim etmelidir?",
+     "kural": 11
+    },
+    {
+     "soru": "Proje kapsamında bursiyer olabilmek için hangi tür bir programda kayıtlı olmak zorunludur?",
+     "kural": 12
+    },
+    {
+     "soru": "Aynı dönemde başka bir projede bursiyer olan bir öğrenci yeni bir projede bursiyer olabilir mi?",
+     "kural": 18
+    },
+    {
+     "soru": "Proje kapsamında bursiyer olan bir öğrenci aynı zamanda TÜBİTAK yurtiçi lisansüstü bursu alabilir mi?",
+     "kural": 19
+    },
+    {
+     "soru": "Proje yürürlüğe girdikten sonra desteklenen bursiyer sayısı artırılabilir mi?",
+     "kural": 22
+    },
+    {
+     "soru": "Proje kapsamında bursiyer ödemesi için ek bütçe talep edilebilir mi?",
+     "kural": 23
+    },
+    {
+     "soru": "SGK'lı personelin sağlık raporu ile ilgili istirahat süresi elektronik ortamda Sosyal Güvenlik Kurumu'na kimler tarafından bildirilmelidir?",
+     "kural": 29
+    },
+    {
+     "soru": "SGK bildirimi belirtilen sürede gönderilmezse hangi tür ceza uygulanır?",
+     "kural": 30
+    },
+    {
+     "soru": "Bir projeye ilişkin gerekli bildirimleri yapmak kimden sorumludur?",
+     "kural": 32
+    },
+    {
+     "soru": "Bir öğrenciye hangi proje türleri kapsamında burs desteği verilebilir?",
+     "kural": 33
+    },
+    {
+     "soru": "Diğer proje türlerinde proje destek tutarının en fazla yüzde kaçı kadar burs desteği sağlanabilir?",
+     "kural": 36
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b49": {
    "hash": "b4ff0a1ff17b",
@@ -4425,8 +4967,125 @@
     {
      "soru": "Sanat ve tasarım projesi için makale yayınlamak zorunda mıyım?",
      "kural": 55
+    },
+    {
+     "soru": "DAP projelerinde sonuç raporuyla birlikte en az bir ürün, sanat eseri veya tasarım elde etmek zorunda mıyım, yoksa iki yıl içinde üç makale mi yayımlamalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "Q1 dergide iki adet araştırma makalesi yayımlamak için proje bitiminden sonra en geç kaç yıl sürem var?",
+     "kural": 8
+    },
+    {
+     "soru": "Sanayi veya kamu kuruluşu ile iş birliği yaptığım projedeki makalede kurumun adresini yazmak zorunlu mu?",
+     "kural": 9
+    },
+    {
+     "soru": "Proje sonucunda yeni bir sınai hak koruması çıkarsa önce başvuru yapmalı mıyım, yoksa önce yayına başvurabilir miyim?",
+     "kural": 10
+    },
+    {
+     "soru": "Proje sonucunda elde ettiğim ürün veya sınai hakkı için lisans, alt lisans veya devir işlemlerini en geç kaç yıl içinde başlatmalıyım?",
+     "kural": 12
+    },
+    {
+     "soru": "Q1 dergide iki adet araştırma makalesi yayımlamak için proje bitiminden sonra en geç kaç yıl sürem var?",
+     "kural": 13
+    },
+    {
+     "soru": "Sanayi veya kamu kuruluşu ile iş birliği yaptığım projedeki makalede kurumun adresini yazmak zorunlu mu?",
+     "kural": 14
+    },
+    {
+     "soru": "Proje sonucunda yeni bir sınai hak koruması çıkarsa önce başvuru yapmalı mıyım, yoksa önce yayına başvurabilir miyim?",
+     "kural": 15
+    },
+    {
+     "soru": "ADEP projesi kapatıldıktan sonra en geç iki yıl içinde ne yapmak zorundayım?",
+     "kural": 17
+    },
+    {
+     "soru": "DAP projelerinde sonuç raporuyla birlikte en az bir ürün, sanat eseri veya tasarım elde etmek zorunda mıyım, yoksa iki yıl içinde üç makale mi yayımlamalıyım?",
+     "kural": 18
+    },
+    {
+     "soru": "GAP, AGAP, İKİP, İKİP-P veya İKİP-L projelerinde Q1 dergide bir adet araştırma makalesi yayımlamak için proje bitiminden sonra en geç kaç ay sürem var?",
+     "kural": 19
+    },
+    {
+     "soru": "TDP projelerinde en yüksek yüzde 10'luk dilimdeki dergide bir adet araştırma makalesi yayımlamak için proje bitiminden sonra en geç kaç ay sürem var?",
+     "kural": 20
+    },
+    {
+     "soru": "ABP projelerinde Q1 dergide bir adet araştırma makalesi yayımlamak için proje bitiminden sonra en geç kaç ay sürem var?",
+     "kural": 21
+    },
+    {
+     "soru": "ÜKSÖS-A projelerinde elde ettiğim ürün veya sınai hakkı, iş ortaklığı yaptığım sanayi veya kamu kuruluşu tarafından en geç üç yıl içinde uygulamaya başlanmalı mı?",
+     "kural": 22
+    },
+    {
+     "soru": "Q1 dergide iki adet araştırma makalesi yayımlamak için proje bitiminden sonra en geç kaç yıl sürem var ve bu makalelerde iş birliği yaptığım kurumun adresi olmalı mı?",
+     "kural": 23
+    },
+    {
+     "soru": "ÜKSÖS-B projesi sonucunda elde edilen ürün veya sınai hak en geç kaç yıl içinde sanayi veya kamu kuruluşu tarafından uygulamaya başlanmalıdır?",
+     "kural": 24
+    },
+    {
+     "soru": "ÜKSÖS-B projesi sonucunda elde edilen ürün veya sınai hak için lisans, alt lisans veya devir işlemleri en geç kaç yıl içinde başlatılmalıdır?",
+     "kural": 25
+    },
+    {
+     "soru": "ÜKSÖS-B projesi sonucunda en geç iki yıl içinde kaç adet Q1 dergede araştırma makalesi yayımlanmalıdır ve bu makalelere iş birliği yapılan kurumun adresi eklenir mi?",
+     "kural": 26
+    },
+    {
+     "soru": "ADEP projesi kapatıldıktan sonra en geç iki yıl içinde en az üçü Q1 olmak üzere toplam kaç adet araştırma makalesi Q1 ve Q2 dergilerde yayımlanmalıdır?",
+     "kural": 27
+    },
+    {
+     "soru": "ADEP projesi kapatıldıktan sonra en geç iki yıl içinde en az bir patent, faydalı model veya tescil başvurusu yapmak zorunda mısınız?",
+     "kural": 28
+    },
+    {
+     "soru": "ADEP projesi süresince ve sonrasında yaygın etki çalışmaları yapıp bunları belgelemek zorunlu mu?",
+     "kural": 29
+    },
+    {
+     "soru": "Proje için aktif bir web sayfası hazırlamak, haber yapmak ve sosyal etki çalışmaları yapmak bekleniyor mu?",
+     "kural": 31
+    },
+    {
+     "soru": "Platform projesi için yaygın etki çalışmaları proje tamamlandıktan sonra kaç yıl süreyle devam etmelidir ve belgelenmelidir?",
+     "kural": 34
+    },
+    {
+     "soru": "Platform projesi başlangıç tarihinden itibaren ne zaman aktif bir web sayfası başlatılmalıdır ve proje süresi içinde hangi etkinlikler yapılmalıdır?",
+     "kural": 35
+    },
+    {
+     "soru": "Platform projesi süresince her yıl kaç adet çalıştay düzenlenmesi beklenmektedir?",
+     "kural": 38
+    },
+    {
+     "soru": "Bu proje türünde yayımlanan makalelere iş birliği yapılan üniversitelerin adresleri eklenmeli mi?",
+     "kural": 40
+    },
+    {
+     "soru": "Desteklenen doktora tezi projelerinde, proje bittikten sonra en çok kaç yıl içinde iki adet araştırma makalesi yayımlamam gerekir?",
+     "kural": 46
+    },
+    {
+     "soru": "Platform projelerinde, proje bittikten sonra en çok kaç yıl içinde altı adet araştırma makalesi yayımlamam gerekir?",
+     "kural": 47
+    },
+    {
+     "soru": "Platform projelerinde en az kaç adet patent, faydalı model veya tescil başvurusu yapmam gerekir?",
+     "kural": 48
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b50": {
    "hash": "a4e3b55bc919",
@@ -4468,7 +5127,8 @@
      "soru": "Derginin çeyreklik ve yüzdelik dilimi hangi tarihe göre hesaplanır?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b51": {
    "hash": "2be4779496ca",
@@ -4719,8 +5379,81 @@
     {
      "soru": "LÖKAP-T projesi için destek limiti nedir?",
      "kural": 10
+    },
+    {
+     "soru": "Lisans ve lisansüstü öğrencisi katılımlı hızlı araştırma projesi için en fazla ne kadar destek alabilirim?",
+     "kural": 11
+    },
+    {
+     "soru": "Yüksek lisans tezi projesi için ne kadar proje desteği ve ne kadar burs desteği alabilirim?",
+     "kural": 12
+    },
+    {
+     "soru": "Doktora tezi projesi için ne kadar proje desteği alabilirim ve ilave kongre-sempozyum desteği kimler için geçerlidir?",
+     "kural": 13
+    },
+    {
+     "soru": "Araştırma Üniversiteleri Destek Programı projesi için en fazla ne kadar destek alabilirim?",
+     "kural": 14
+    },
+    {
+     "soru": "Öncelikli alanlardaki araştırma görevlileri için disiplinler arası projede en fazla ne kadar destek alabilirim?",
+     "kural": 15
+    },
+    {
+     "soru": "Teknik Üniversiteler Birliği Destek Programı projesi için en fazla ne kadar destek alabilirim?",
+     "kural": 16
+    },
+    {
+     "soru": "Platform projeleri için en fazla ne kadar destek alabilirim?",
+     "kural": 17
+    },
+    {
+     "soru": "Performansa dayalı araştırma projesi için en fazla ne kadar destek alabilirim?",
+     "kural": 18
+    },
+    {
+     "soru": "Yayın esasına dayalı araştırma projesi için en fazla ne kadar destek alabilirim?",
+     "kural": 19
+    },
+    {
+     "soru": "Hızlı destek projesi için en fazla ne kadar destek alabilirim?",
+     "kural": 20
+    },
+    {
+     "soru": "Uluslararası araştırma iş birliği projesi için en fazla ne kadar destek alabilirim?",
+     "kural": 21
+    },
+    {
+     "soru": "Küresel araştırmacı bütünleyici projesi-T için en fazla ne kadar destek alabilirim?",
+     "kural": 22
+    },
+    {
+     "soru": "Eş finansmanlı bilimsel araştırma projesi için en fazla ne kadar destek alabilirim ve bu destek diğer kurumlardan gelen bütçenin yüzde kaçıyla sınırlıdır?",
+     "kural": 24
+    },
+    {
+     "soru": "Tamamlayıcı destek projesi için en fazla ne kadar destek alabilirim?",
+     "kural": 25
+    },
+    {
+     "soru": "Güdümlü proje başvurularında her proje için kim tarafından ayrı ayrı değerlendirme yapılır?",
+     "kural": 26
+    },
+    {
+     "soru": "UYG-AR Merkezlerine Özel Araştırma Projesi için destek üst sınırı kaç TL'dir?",
+     "kural": 27
+    },
+    {
+     "soru": "Özel çağrılı projelerde destek üst sınırı aranır mı?",
+     "kural": 28
+    },
+    {
+     "soru": "Doktora Tez Projesi için toplam destek miktarı kaç TL'dir?",
+     "kural": 29
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b52": {
    "hash": "6d419e2473b3",
@@ -4762,8 +5495,13 @@
     {
      "soru": "Yurt dışı alımlarda kur farkı yüzünden bütçeyi 5 bin lirayı geçen projelerde kim ek tutar kadar bütçeyi arttırabilir?",
      "kural": 1
+    },
+    {
+     "soru": "Yurt dışından alım yaparken kur farkı nedeniyle proje bütçesini beş bin lirayı aşan bir miktarla artırmak için kime başvurulur?",
+     "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b53": {
    "hash": "fccf547b83a5",
@@ -4802,7 +5540,8 @@
      "soru": "Projeye alınan teçhizat İTÜMER'e dahil edilmek zorunda mı?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b54": {
    "hash": "dd529ef8618d",
@@ -4838,7 +5577,8 @@
      "soru": "Ek kaynak talebim için gerekçe gerekir mi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b55": {
    "hash": "f9942271d75d",
@@ -4881,7 +5621,8 @@
      "soru": "Kim proje sayısını belirler?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b56": {
    "hash": "1a124b4aa18a",
@@ -4991,8 +5732,17 @@
     {
      "soru": "Bazı projeler direkt onaylanıyor mu?",
      "kural": 4
+    },
+    {
+     "soru": "BAP Komisyonu, bir projeye değerlendirme yaparken proje ekibinden ne talep edebilir?",
+     "kural": 5
+    },
+    {
+     "soru": "Bir projenin uzman değerlendirme süreci en fazla kaç gün sürebilir?",
+     "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b57": {
    "hash": "2f2b6cd1aaed",
@@ -5042,7 +5792,8 @@
      "soru": "Ücret brüt olarak mı hesaplanıyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b58": {
    "hash": "67d66554d102",
@@ -5169,8 +5920,25 @@
     {
      "soru": "Sözleşmeyi kim imzalıyor?",
      "kural": 3
+    },
+    {
+     "soru": "Proje yürütücüsü olarak protokolde veya sözleşmede yazan her şeye uymak zorunda mıyım?",
+     "kural": 4
+    },
+    {
+     "soru": "Projem onaylandıktan sonra, proje türüne göre belirlenen hangi belgeleri ve dokümanları BAP Koordinasyon Birimi'ne teslim etmem gerekir?",
+     "kural": 6
+    },
+    {
+     "soru": "ÜKSÖS türünde desteklenen projelerde protokol yerine ne imzalanır?",
+     "kural": 10
+    },
+    {
+     "soru": "Projemin başlangıç tarihi nasıl belirlenir?",
+     "kural": 12
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "bap-uygulama-esaslar_madde_b59": {
    "hash": "76086d7ebdb3",
@@ -5220,7 +5988,8 @@
      "soru": "Proje ekibinde değişiklik yapmak için neye ihtiyacımız var?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

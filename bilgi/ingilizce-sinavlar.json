@@ -55,8 +55,13 @@
     {
      "soru": "Oxford sınavımı da resmi bir merkezden almam gerekiyor mu?",
      "kural": 3
+    },
+    {
+     "soru": "2023-2024 eğitim-öğretim yılı güz yarıyılından itibaren TOEFL IBT ve PTE Academic sınav sonuçlarını hangi merkezden almış olmalıyım?",
+     "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ingilizce-sinavlar_madde_b2": {
    "hash": "70081bf58def",
@@ -232,8 +237,61 @@
     {
      "soru": "İngilizce sınav sonucumun süresi doldu mu?",
      "kural": 6
+    },
+    {
+     "soru": "İTÜ YDY Yeterlilik sınavının geçerlilik süresi kaç yıldır?",
+     "kural": 8
+    },
+    {
+     "soru": "21 Ocak 2026 öncesinde TOEFL iBT sınavından kaç puan alarak ING 100, 112A veya 201A derslerinden muaf olabilirim?",
+     "kural": 9
+    },
+    {
+     "soru": "21 Ocak 2026 sonrasında TOEFL iBT sınavından kaç puan alarak ING 100, 112A veya 201A derslerinden muaf olabilirim?",
+     "kural": 10
+    },
+    {
+     "soru": "21 Ocak 2026 öncesinde TOEFL iBT sınavından kaç puan alarak ING 112A veya 201A derslerinden muaf olabilirim?",
+     "kural": 11
+    },
+    {
+     "soru": "21 Ocak 2026 sonrasında TOEFL iBT sınavından kaç puan alarak ING 112A veya 201A derslerinden muaf olabilirim?",
+     "kural": 12
+    },
+    {
+     "soru": "2026-2027 güz dönemi başlamadan önce PTE Akademik sınavından kaç puan alarak ING 100, 112A veya 201A derslerinden muaf olabilirim?",
+     "kural": 13
+    },
+    {
+     "soru": "2026-2027 eğitim-öğretim yılı güz dönemi itibarıyla PTE Akademik sınavından kaç puan alarak ING 100, 112A veya 201A derslerinden muaf olabilirim?",
+     "kural": 14
+    },
+    {
+     "soru": "2026-2027 güz dönemi başlamadan önce PTE Akademik sınavından kaç puan alarak ING 112A veya 201A derslerinden muaf olabilirim?",
+     "kural": 15
+    },
+    {
+     "soru": "2026-2027 eğitim-öğretim yılı güz dönemi itibarıyla PTE Akademik sınavından kaç puan alarak ING 112A veya 201A derslerinden muaf olabilirim?",
+     "kural": 16
+    },
+    {
+     "soru": "OTE Advanced sınavının geçerlilik süresi kaç yıldır?",
+     "kural": 17
+    },
+    {
+     "soru": "OTE Advanced sınavından kaç puan alarak ING 112A veya 201A derslerinden muaf olabilirim?",
+     "kural": 18
+    },
+    {
+     "soru": "e-Tep sınavının geçerlilik süresi kaç yıldır?",
+     "kural": 19
+    },
+    {
+     "soru": "e-Tep sınavından kaç puan alarak ING 112A veya 201A derslerinden muaf olabilirim?",
+     "kural": 20
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ingilizce-sinavlar_madde_b3": {
    "hash": "fcb0a264744f",
@@ -346,8 +404,17 @@
     {
      "soru": "E-Tep sınavıyla ne kadar puan almalıyım?",
      "kural": 11
+    },
+    {
+     "soru": "26 Ocak 2026'dan önce TOEFL iBT sınavından tezsiz yüksek lisans (2. öğretim) için en az kaç puan almalıyım?",
+     "kural": 6
+    },
+    {
+     "soru": "2026-2027 güz dönemi başlamadan önce PTE Akademik sınavından tezsiz yüksek lisans (2. öğretim) için en az kaç puan almalıyım?",
+     "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

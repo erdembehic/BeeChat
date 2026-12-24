@@ -42,7 +42,8 @@
      "soru": "Hizmetlerden eşit şekilde yararlanabilir miyim?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ozel-gereksinim-yonerge_madde_2": {
    "hash": "37bf3ed75551",
@@ -182,8 +183,13 @@
     {
      "soru": "Sınav hangi sınavları kapsar?",
      "kural": 10
+    },
+    {
+     "soru": "Bu yönerge hangi üniversiteye ait?",
+     "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ozel-gereksinim-yonerge_madde_4": {
    "hash": "43245996cfba",
@@ -372,8 +378,41 @@
     {
      "soru": "Ders kaydını talep edebilir miyim?",
      "kural": 18
+    },
+    {
+     "soru": "Özel gereksinimli öğrenciler için ders öncesinde, sırasında ve sonrasında hangi hususlara riayet edilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğretim üyeleri, Engelli Öğrenci Birim Koordinatörlüğü tarafından gönderilen özel gereksinimli öğrencilere ilişkin kişisel verileri gizli tutmakla mükelleftir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Öğretim elemanları ve üyeleri, özel gereksinimli öğrencilere yönelik ders materyallerinin hazırlanma aşamasında kimle iş birliği gerçekleştirir?",
+     "kural": 4
+    },
+    {
+     "soru": "Sınıflarda özel gereksinimli öğrencilerin hareket kısıtlılığına yol açmayacak tedbirler alınır mı?",
+     "kural": 6
+    },
+    {
+     "soru": "Öğretim üyeleri, özellikle işitme kaybı bulunan öğrencilerin isteği halinde dersi nasıl anlatır?",
+     "kural": 7
+    },
+    {
+     "soru": "İşitme cihazı kullanan öğrencilerin talebi doğrultusunda dersliklerde hangi sistemler temin edilir?",
+     "kural": 8
+    },
+    {
+     "soru": "Öğrenci ve dersi veren öğretim üyesinin uygun bulması halinde, kayıtların sadece derse yönelik kullanımını teminat altına alan bir belge oluşturulabilir mi?",
+     "kural": 10
+    },
+    {
+     "soru": "Görme güçlüğü veya görme kaybı nedeniyle yardımcı teknoloji çözümleriyle ders takibi gerçekleştiren öğrenciler, bilgisayarlı uygulama derslerinden erişilebilir biçimde nasıl faydalanabilir?",
+     "kural": 12
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ozel-gereksinim-yonerge_madde_5": {
    "hash": "5d31f2e22f1d",
@@ -602,8 +641,45 @@
     {
      "soru": "Sınav sorularına resim eklenebilir mi?",
      "kural": 20
+    },
+    {
+     "soru": "Bedensel engelli öğrenciler için ders sınavları hangi tür ortamlarda yapılır?",
+     "kural": 3
+    },
+    {
+     "soru": "Sınav görevlileri seçilirken özel gereksinimli öğrencinin varlığı kontrol edilip, karşılaşacağı güçlükler için ne yapılır?",
+     "kural": 4
+    },
+    {
+     "soru": "Ekran okuyucu programlı bilgisayar veya büyüteç gibi hangi araçları kullanarak sınavı verebilirsin?",
+     "kural": 7
+    },
+    {
+     "soru": "Ayrı bir ortamda sınav yapacak öğrencinin sınav salonuna ne kadar yakın bir yerde yerleştirilmesi gerekir?",
+     "kural": 9
+    },
+    {
+     "soru": "Özel gereksinimli öğrencilere uygun düzenlemelerle hangi tür sınavlar yapılabilir?",
+     "kural": 10
+    },
+    {
+     "soru": "Görme kaybı nedeniyle sınavı tek başına tamamlayamayan öğrencinin sınavı kim tarafından ayrı bir ortamda okunarak uygulanır?",
+     "kural": 12
+    },
+    {
+     "soru": "Sınavlara erişimi kısıtlanan öğrenciler için uyarlama konularında fakülteler kimle iş birliği yapar?",
+     "kural": 21
+    },
+    {
+     "soru": "Sağlık raporu veya tedavi süreci nedeniyle sınavı belirlenen sürede bitiremeyen öğrencilere verilecek ek süre sınav süresinin kaç kısmıdır?",
+     "kural": 22
+    },
+    {
+     "soru": "Sınav sorularına görsel eklenmesi talebinde bulunulan öğrencinin görüşleriyle birlikte kimlerin görüşleri alınır?",
+     "kural": 23
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ozel-gereksinim-yonerge_madde_6": {
    "hash": "52a66c71455f",
@@ -646,7 +722,8 @@
      "soru": "Bu işlem nasıl yapılır?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ozel-gereksinim-yonerge_madde_7": {
    "hash": "3caf239efa80",
@@ -709,8 +786,17 @@
     {
      "soru": "Kim yardımcının işini düzenliyor?",
      "kural": 4
+    },
+    {
+     "soru": "Kısmi zamanlı öğrenci desteği planlanırken hangi birimler ve organlar eş güdüm içinde çalışır?",
+     "kural": 2
+    },
+    {
+     "soru": "Kısmi zamanlı öğrenci, eşleştirilecek özel gereksinimli öğrencinin hangi alanda eğitim almalıdır?",
+     "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ozel-gereksinim-yonerge_madde_8": {
    "hash": "77549dfec6df",
@@ -792,7 +878,8 @@
      "soru": "erişilebilirlik konusunda kimle görüşülür?",
      "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ozel-gereksinim-yonerge_madde_9": {
    "hash": "40bed4c7b561",
@@ -887,8 +974,21 @@
     {
      "soru": "Üniversite sistemleri benim ihtiyaçlarıma göre düzenlenir mi?",
      "kural": 1
+    },
+    {
+     "soru": "Üniversite internet sitesi, öğrenci otomasyonu ve web tabanlı eğitim içeriği hangi teknolojileri destekleyecek şekilde hazırlanır ve güncellenir?",
+     "kural": 3
+    },
+    {
+     "soru": "Bilgiye erişimle ilgili hizmetleri veren birimler hangi koordinatörlükle eşgüdümlü olarak çalışır?",
+     "kural": 6
+    },
+    {
+     "soru": "Yeni bir uygulama planlanırken hangi birimle iş birliği yapılır?",
+     "kural": 9
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ozel-gereksinim-yonerge_madde_10": {
    "hash": "74ac8dd9b7f5",
@@ -942,7 +1042,8 @@
      "soru": "Mobilite konusunda yardım mı var?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ozel-gereksinim-yonerge_madde_11": {
    "hash": "bb6dfbcfbcf8",
@@ -992,7 +1093,8 @@
      "soru": "Öğretmenler sınav uygulamalarıyla ilgili danışmanlık alabilir mi?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ozel-gereksinim-yonerge_madde_12": {
    "hash": "bdc4f368e9c9",
@@ -1056,7 +1158,8 @@
      "soru": "Sosyal ve kültürel etkinliklerden diğer öğrencilerle aynı şekilde yararlanabilir miyim?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ozel-gereksinim-yonerge_madde_13": {
    "hash": "4858bf6c6984",
@@ -1099,7 +1202,8 @@
      "soru": "Bölümümle ilgili birimler işbirliği yapar mı?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ozel-gereksinim-yonerge_madde_14": {
    "hash": "d58aa04d0a5f",
@@ -1146,7 +1250,8 @@
      "soru": "Bilgilendirme belgeleri bana uygun mu?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ozel-gereksinim-yonerge_madde_15": {
    "hash": "11679719edc2",
@@ -1185,7 +1290,8 @@
      "soru": "Senato ne zaman karar verir?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ozel-gereksinim-yonerge_madde_16": {
    "hash": "f39d43ed7612",
@@ -1213,7 +1319,8 @@
      "soru": "Senato onayladıktan sonra ne oluyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ozel-gereksinim-yonerge_madde_17": {
    "hash": "16ea1e24f5ea",

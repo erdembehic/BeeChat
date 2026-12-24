@@ -41,7 +41,8 @@
      "soru": "Burslu öğrencilerin notları takip ediliyor mu?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "burs-yonerge_madde_2": {
    "hash": "6b079cb9a33c",
@@ -210,8 +211,57 @@
     {
      "soru": "Kimler burs veren taraf sayılıyor?",
      "kural": 19
+    },
+    {
+     "soru": "Öğrencinin burs bilgilerini toplayan birim hangisidir?",
+     "kural": 2
+    },
+    {
+     "soru": "Aynı ve nakit yardım burslarının takip ve koordinasyon işlemlerini kim yürütür?",
+     "kural": 3
+    },
+    {
+     "soru": "Burs başvurularının kabul ve takibini kim yapar?",
+     "kural": 5
+    },
+    {
+     "soru": "Burs veren kurum, kuruluş ve kişilerle bursiyer öğrenciler için iletişimi kim kurar?",
+     "kural": 6
+    },
+    {
+     "soru": "Öğrencilerin burs koşullarına uygunluğunu denetleyen birim hangisidir?",
+     "kural": 7
+    },
+    {
+     "soru": "Burs Ofisi'ni kim yönetir?",
+     "kural": 8
+    },
+    {
+     "soru": "Akademik ve idari birimler, öğrenciler ve burs veren kurumlar arasındaki koordinasyonu kim sağlar?",
+     "kural": 9
+    },
+    {
+     "soru": "Yeni burs olanaklarını araştıran ve üniversite adına görüşmelerde bulunan birim hangisidir?",
+     "kural": 10
+    },
+    {
+     "soru": "Fakülte, müdürlük ve enstitülerdeki Burs Komisyonları ile işbirliği içinde görev yapan birim hangisidir?",
+     "kural": 11
+    },
+    {
+     "soru": "Her eğitim-öğretim yılı sonunda burs istatistiklerini düzenleyen birim hangisidir?",
+     "kural": 13
+    },
+    {
+     "soru": "Burs Ofisi'nde çalışanların görev dağılımını kim yapmakla yükümlüdür?",
+     "kural": 14
+    },
+    {
+     "soru": "Her akademik yılın başında fakülte, müdürlük ve enstitüler, burs başvurularını öğrencilerle birebir görüşerek nasıl değerlendirir?",
+     "kural": 16
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "burs-yonerge_madde_3": {
    "hash": "a4e0493b22a6",
@@ -262,7 +312,8 @@
      "soru": "Sporcu bursu kim tarafından veriliyor?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "burs-yonerge_madde_3.1": {
    "hash": "d67633e09007",
@@ -305,7 +356,8 @@
      "soru": "Başarı bursu kriterleri her yıl değişiyor mu?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "burs-yonerge_madde_3.2": {
    "hash": "d40b284e2782",
@@ -333,7 +385,8 @@
      "soru": "Spor bursu kriterleri nasıl belirlenir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "burs-yonerge_madde_3.3": {
    "hash": "b6dce5b75840",
@@ -376,7 +429,8 @@
      "soru": "İhtiyaç bursu ne tür bir burs?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "burs-yonerge_madde_3.4": {
    "hash": "9eff9ee6de43",
@@ -412,7 +466,8 @@
      "soru": "Her yemekhanede mi ücretsiz yemek alabilirim?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "burs-yonerge_madde_3.5": {
    "hash": "bff05d8397f1",
@@ -475,8 +530,13 @@
     {
      "soru": "Yurt bursu hangi dönemlerde verilir?",
      "kural": 1
+    },
+    {
+     "soru": "YKS sonucunda AYT puan türüyle yerleştirilip ITÜ lisans programına kayıt olan öğrenciler, ITÜ yurtlarında nasıl konaklayabilirler?",
+     "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "burs-yonerge_madde_4.1": {
    "hash": "fd9fc68ab2fa",
@@ -504,7 +564,8 @@
      "soru": "Başarı bursu kriterleri nasıl belirlenir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "burs-yonerge_madde_4.2": {
    "hash": "55c216b6f25e",
@@ -540,7 +601,8 @@
      "soru": "Spor bursu kriterleri her yıl mı güncellenir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "burs-yonerge_madde_4.3": {
    "hash": "6be171322048",
@@ -749,8 +811,61 @@
     {
      "soru": "Çift anadal bursum iki dönem daha uzatılabilir mi?",
      "kural": 23
+    },
+    {
+     "soru": "İhtiyaç bursu başvurularında hangi ekonomik ölçütler baz alınır?",
+     "kural": 2
+    },
+    {
+     "soru": "DGS ile ara dönemde üniversiteye yerleşen öğrenciler burs başvurusunu normal başvuru tarihleri dışında mı yapabilir?",
+     "kural": 4
+    },
+    {
+     "soru": "İhtiyaç bursu alan öğrenciler hangi başarı ölçütlerine göre seçilir?",
+     "kural": 7
+    },
+    {
+     "soru": "İhtiyaç bursu ne kadar süreyle geçerlidir?",
+     "kural": 9
+    },
+    {
+     "soru": "Bölüm bazlı burs kontenjanları kimin tarafından belirlenir?",
+     "kural": 10
+    },
+    {
+     "soru": "Burs alan öğrencilerle Burslar Koordinatörlüğü arasındaki iletişim nasıl sağlanır?",
+     "kural": 11
+    },
+    {
+     "soru": "Burs duyuruları ve istenen ölçütler nerede yayımlanır?",
+     "kural": 12
+    },
+    {
+     "soru": "Kurum veya vakıfların basılı afişteki burs duyuruları hangi panolarda yayımlanır?",
+     "kural": 13
+    },
+    {
+     "soru": "Öğrencilerle burs görüşmelerini kimler yürütür?",
+     "kural": 15
+    },
+    {
+     "soru": "Burs görüşme sonuçlarını değerlendirip sonuca bağlayan kimdir?",
+     "kural": 16
+    },
+    {
+     "soru": "Burs sonuçları kime bildirilir?",
+     "kural": 17
+    },
+    {
+     "soru": "İhtiyaç ve yemek bursu en fazla kaç yıl veya kaç dönem için verilir?",
+     "kural": 18
+    },
+    {
+     "soru": "İhtiyaç bursu değerlendirmesi nasıl hesaplanır?",
+     "kural": 20
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "burs-yonerge_madde_4.4": {
    "hash": "b97490f1e61c",
@@ -882,8 +997,17 @@
     {
      "soru": "Yaz döneminde yemek bursu var mı?",
      "kural": 10
+    },
+    {
+     "soru": "Yemek bursu bir sene içinde kaç ay boyunca geçerlidir?",
+     "kural": 9
+    },
+    {
+     "soru": "Burs başvuru formunda beyan edilen bilgiler nasıl hesaplanır?",
+     "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "burs-yonerge_madde_4.5": {
    "hash": "64db0d37fbbd",
@@ -947,7 +1071,8 @@
      "soru": "Yaz döneminde burs alabilir miyim?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "burs-yonerge_madde_5.1": {
    "hash": "ffdf44ff791f",
@@ -990,7 +1115,8 @@
      "soru": "Burs kesintisi hangi durumlarda olur?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "burs-yonerge_madde_5.2": {
    "hash": "54265c9f2e5d",
@@ -1043,7 +1169,8 @@
      "soru": "Yönergede yazmayan bir durumda kim karar verir?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "burs-yonerge_madde_5.3": {
    "hash": "21f0e1d2dc83",
@@ -1071,7 +1198,8 @@
      "soru": "Yönerge hangi tarihten itibaren geçerli?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "burs-yonerge_madde_5.4": {
    "hash": "143a6a501fc5",
@@ -1099,7 +1227,8 @@
      "soru": "Yönergeyi kim icra ediyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "burs-yonerge_madde_3.1_dup2": {
    "hash": "9f1cae13a2e8",
@@ -1149,7 +1278,8 @@
      "soru": "Başarı bursu kriterleri kim tarafından her yıl belirlenir?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "burs-yonerge_madde_3.1.1": {
    "hash": "ca71c42e99fb",
@@ -1198,8 +1328,17 @@
     {
      "soru": "Bu bursu almak için ne yapmalıyım?",
      "kural": 1
+    },
+    {
+     "soru": "Mesleki ve Teknik Anadolu Lisesi'nden mezun olan bir öğrenci İstanbul Teknik Üniversitesi'ne yerleşirse, hangi koşullarda başarı bursu alabilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Mesleki ve Teknik Eğitim İşbirliği Protokolü'ne göre, hangi öğrencilere başarı bursu verilir?",
+     "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "burs-yonerge_madde_3.2_dup2": {
    "hash": "35a2c8375169",
@@ -1246,7 +1385,8 @@
      "soru": "Hangi branşlar için burs var?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "burs-yonerge_madde_4": {
    "hash": "b1aa7df8c0a2",
@@ -1359,8 +1499,33 @@
     {
      "soru": "Derslere ara verirsem bursum devam eder mi?",
      "kural": 4
+    },
+    {
+     "soru": "Türkiye sıralaması 101 ile 500 arasında olan bir öğrenciye, 1+4 yıl boyunca ayda ne kadar burs verilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Türkiye sıralaması 501 ile 1000 arasında olan ve İTÜ'yi birinci tercih olarak yerleştiren bir öğrenciye, 1+4 yıl boyunca ayda ne kadar burs verilir?",
+     "kural": 3
+    },
+    {
+     "soru": "ÖSYM YKS sonucunda AYT puanı esas alınarak, hangi derecelere giren öğrencilere 5 yıl boyunca başarı bursu verilir?",
+     "kural": 5
+    },
+    {
+     "soru": "Başarı bursları hangi kriter esas alınarak verilir?",
+     "kural": 8
+    },
+    {
+     "soru": "Tercih listesine ilk sırada İTÜ'yi yazıp, bu tercihindeki bölüme ilk sırada yerleşen öğrencilere aylık ne kadar burs verilir?",
+     "kural": 9
+    },
+    {
+     "soru": "İTÜ MTAL'den mezun olan öğrenciler İTÜ'nün ilgili bölümlerine yerleşirse, öğrenim süresi boyunca ayda ne kadar başarı bursu alabilir?",
+     "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "burs-yonerge_madde_4.2_dup2": {
    "hash": "30440a9cfa73",
@@ -1457,7 +1622,8 @@
      "soru": "Öğle yemeği bursu kimler alır?",
      "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

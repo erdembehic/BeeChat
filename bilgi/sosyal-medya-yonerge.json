@@ -35,7 +35,8 @@
      "soru": "Üniversiteye bağlıyım, kendi hesabıma bu kurallar uygulanır mı?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sosyal-medya-yonerge_madde_2": {
    "hash": "8f42b15a916d",
@@ -70,7 +71,8 @@
      "soru": "Kişisel sosyal medya hesabımda üniversite adını kullanmasam ama okulun itibarını zedeleyecek bir şeyler yazarsam ne olur?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sosyal-medya-yonerge_madde_3": {
    "hash": "96fc26f87dd7",
@@ -208,8 +210,29 @@
     {
      "soru": "Taahhütname ne işe yarar?",
      "kural": 10
+    },
+    {
+     "soru": "Bu yönergede 'yönetici' olarak kim anılır?",
+     "kural": 8
+    },
+    {
+     "soru": "Üniversite'nin sosyal medya işlemleri için hangi birim yetkilidir?",
+     "kural": 11
+    },
+    {
+     "soru": "Üniversiteye ait e-posta adresinin uzantısı nedir?",
+     "kural": 12
+    },
+    {
+     "soru": "Üniversite'nin en yüksek akademik karar organı hangisidir?",
+     "kural": 13
+    },
+    {
+     "soru": "Bu metinde hangi belgenin tanımı yapılmıştır?",
+     "kural": 14
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sosyal-medya-yonerge_madde_4": {
    "hash": "2fc5e452c112",
@@ -333,8 +356,25 @@
     {
      "soru": "Küfürlü veya tehditkar yorum yazabilir miyim?",
      "kural": 12
+    },
+    {
+     "soru": "Bir paylaşım yapmadan önce, üniversite ve kamuoyu üzerindeki etkisini düşünmek zorunda mıyım?",
+     "kural": 3
+    },
+    {
+     "soru": "İTÜ e-posta adresimi kullanarak üniversite adına kurallara aykırı içerikler gönderebilir miyim?",
+     "kural": 6
+    },
+    {
+     "soru": "Sosyal medya hesabımdan hangi tür bilgileri paylaşabilirim?",
+     "kural": 8
+    },
+    {
+     "soru": "Bir üniversite birimi kendi yetkisi içinde sosyal medyada paylaşım yapabilir mi?",
+     "kural": 10
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sosyal-medya-yonerge_madde_5": {
    "hash": "aa512473666a",
@@ -397,8 +437,13 @@
     {
      "soru": "Akademik görüşümü tartışabilir miyim?",
      "kural": 4
+    },
+    {
+     "soru": "Sosyal medyada bir fotoğraf, film veya ses kaydı paylaşmadan önce, bu eserlerin sahibinden izin almak zorunda mıyım?",
+     "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sosyal-medya-yonerge_madde_6": {
    "hash": "bb95447a7608",
@@ -448,7 +493,8 @@
      "soru": "Sosyal medya hesabımda yazım hatası yaparsam sorumluyum muyum?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sosyal-medya-yonerge_madde_7": {
    "hash": "9a2c2268ebd7",
@@ -495,7 +541,8 @@
      "soru": "Reklam yapmak yasak mı?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sosyal-medya-yonerge_madde_8": {
    "hash": "2a98a76a0727",
@@ -559,7 +606,8 @@
      "soru": "Yeni bir sosyal medya hesabı açmak için onay gerekir mi?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sosyal-medya-yonerge_madde_9": {
    "hash": "588e973a25b8",
@@ -614,7 +662,8 @@
      "soru": "Okul mailiyle kişisel işler yapılabilir mi?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sosyal-medya-yonerge_madde_10": {
    "hash": "3bca5bf5d0da",
@@ -671,7 +720,8 @@
      "soru": "Sorunları rapor ederken ne yapmalıyım?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sosyal-medya-yonerge_madde_11": {
    "hash": "845fdf4f36f6",
@@ -713,7 +763,8 @@
      "soru": "Gizlilik ayarlarına kimler dikkat etmelidir?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sosyal-medya-yonerge_madde_12": {
    "hash": "f60fc21abb8b",
@@ -755,7 +806,8 @@
      "soru": "Taahhütname içinde senato kararları mı yer alır?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sosyal-medya-yonerge_madde_13": {
    "hash": "37b04de509ab",
@@ -790,7 +842,8 @@
      "soru": "Profil fotoğrafı kurumun itibarına uygun olmalı mı?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sosyal-medya-yonerge_madde_14": {
    "hash": "66f5effa9db5",
@@ -832,7 +885,8 @@
      "soru": "Rakam veya sembol koyabilir miyim?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sosyal-medya-yonerge_madde_15": {
    "hash": "03b817c52cc2",
@@ -868,7 +922,8 @@
      "soru": "üniversite e-postamda ne paylaşabilirim ne paylaşamam?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sosyal-medya-yonerge_madde_16": {
    "hash": "b4e4b6e0ae3a",
@@ -922,7 +977,8 @@
      "soru": "Ders belgelerini hangi platformda paylaşmalıyım?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sosyal-medya-yonerge_madde_17": {
    "hash": "d655cb8c1e93",
@@ -966,7 +1022,8 @@
      "soru": "Personel için de ceza var mı?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "sosyal-medya-yonerge_madde_18": {
    "hash": "6b5913359810",

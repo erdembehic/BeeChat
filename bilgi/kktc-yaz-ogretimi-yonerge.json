@@ -35,7 +35,8 @@
      "soru": "Yaz dersleri ne için açılıyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-yaz-ogretimi-yonerge_madde_2": {
    "hash": "dbed4882fe74",
@@ -91,8 +92,17 @@
     {
      "soru": "Dersleri yaz dönemine bırakabilir miyim?",
      "kural": 2
+    },
+    {
+     "soru": "KKTC lisans programındaki tüm dersler hangi dönemlerde açılmalıdır?",
+     "kural": 3
+    },
+    {
+     "soru": "Yaz öğretimi programına ertelenemeyen dersler hangileridir?",
+     "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-yaz-ogretimi-yonerge_madde_3": {
    "hash": "1441fe18c2ef",
@@ -145,7 +155,8 @@
      "soru": "Yaz derslerinde ders saati normal dönemle aynı mı?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-yaz-ogretimi-yonerge_madde_4": {
    "hash": "4ba308a617af",
@@ -187,7 +198,8 @@
      "soru": "yaz dersini kimler koordine ediyor?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-yaz-ogretimi-yonerge_madde_5": {
    "hash": "7bab8e0583fd",
@@ -215,7 +227,8 @@
      "soru": "Yaz dersinin açılışına karar veren kim?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-yaz-ogretimi-yonerge_madde_6": {
    "hash": "a56778fa210d",
@@ -278,8 +291,17 @@
     {
      "soru": "Yaz dersleri web sitesinde mi yayınlanıyor?",
      "kural": 2
+    },
+    {
+     "soru": "KKTC'deki bir bölümde yaz dersinin açılabilmesi için bölüm program koordinatörünün onayı gerekir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "KKTC'deki yaz derslerinin açılmasında son karar kim tarafından alınır?",
+     "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-yaz-ogretimi-yonerge_madde_7": {
    "hash": "d5f8d3b597f6",
@@ -314,7 +336,8 @@
      "soru": "Yaz okulunda bitirme çalışmasını alabilir miyim?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-yaz-ogretimi-yonerge_madde_8": {
    "hash": "9ac5eebcf28e",
@@ -346,7 +369,8 @@
      "soru": "Yaz döneminde kaç kredilik ders alabilirim?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-yaz-ogretimi-yonerge_madde_9": {
    "hash": "719b70475bff",
@@ -374,7 +398,8 @@
      "soru": "Yaz derslerinin sınavları nasıl yapılır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-yaz-ogretimi-yonerge_madde_10": {
    "hash": "a6a9aa704574",
@@ -417,7 +442,8 @@
      "soru": "Yaz öğretimi sınavında hangi sınav hakları yok sayılıyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-yaz-ogretimi-yonerge_madde_11": {
    "hash": "b02a5ed99f7f",
@@ -453,7 +479,8 @@
      "soru": "Yaz dersine girebilmek için ne şartı aranır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-yaz-ogretimi-yonerge_madde_12": {
    "hash": "50f9969851aa",
@@ -481,7 +508,8 @@
      "soru": "Yaz dersleri, güz yarıyılı başında genel not ortalamama etkiler mi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-yaz-ogretimi-yonerge_madde_13": {
    "hash": "e7ad2c1197d8",
@@ -524,7 +552,8 @@
      "soru": "Mezun olursam belgem hazırlanır mı?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-yaz-ogretimi-yonerge_madde_14": {
    "hash": "0261958634f4",
@@ -552,7 +581,8 @@
      "soru": "Yaz ders ücreti kim tarafından ödenir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-yaz-ogretimi-yonerge_madde_15": {
    "hash": "a5f24a4377af",
@@ -580,7 +610,8 @@
      "soru": "Lisansüstü öğrenciler bu yönergede bulunmayan bir durumda ne yapar?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-yaz-ogretimi-yonerge_madde_16": {
    "hash": "d61481548636",
@@ -630,7 +661,8 @@
      "soru": "Belgenin bir kopyası nerede tutuluyor?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-yaz-ogretimi-yonerge_madde_17": {
    "hash": "8fa68430040f",
@@ -723,7 +755,8 @@
      "soru": "CC altındaki notlar kabul edilir mi?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-yaz-ogretimi-yonerge_madde_18": {
    "hash": "51011582ac87",
@@ -765,7 +798,8 @@
      "soru": "Kim bu kararı alır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-yaz-ogretimi-yonerge_madde_19": {
    "hash": "b882e2072639",
@@ -867,8 +901,25 @@
     {
      "soru": "Yaz okulu ücretlerinde değişiklik yapabilir mi?",
      "kural": 7
+    },
+    {
+     "soru": "Bu yönetmenin yürütülmesinden kim sorumludur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz öğretiminde ders almak için İTÜ-KKTC programlarına kayıtlı öğrencilerden ne oranda ücret alınır?",
+     "kural": 6
+    },
+    {
+     "soru": "Yaz öğretiminde ders almak için İTÜ-KKTC programlarına kayıtlı öğrencilerden ne oranda ücret alınır?",
+     "kural": 9
+    },
+    {
+     "soru": "Yaz dönemi eğitimi hangi kampüslerde verilecektir?",
+     "kural": 10
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

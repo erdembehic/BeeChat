@@ -83,8 +83,17 @@
     {
      "soru": "Abonelik yapmak için neyi onaylamam gerekiyor?",
      "kural": 5
+    },
+    {
+     "soru": "Ayazağa ve Şehir kampüslerinde araç giriş ve çıkış kuralları hangi amaçla belirlenmiştir?",
+     "kural": 6
+    },
+    {
+     "soru": "Ayazağa ve Şehir kampüslerinde araç giriş ve çıkış kuralları hangi beş kategori çerçevesinde ele alınmaktadır?",
+     "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "arac-gecis-esaslar_madde_1": {
    "hash": "e165adfcf898",
@@ -159,7 +168,8 @@
      "soru": "Geçiş yapıp ceza ödemek zorunda kalır mıyım?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "arac-gecis-esaslar_madde_2": {
    "hash": "939b867cf3ed",
@@ -223,8 +233,13 @@
     {
      "soru": "Akraba arabamı ücretsiz park edebilir miyim?",
      "kural": 2
+    },
+    {
+     "soru": "Ayazağa ve Şehir kampüslerinde ücretsiz park ve geçiş hakkına kimler ve hangi kurumlar sahip?",
+     "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "arac-gecis-esaslar_madde_2.1": {
    "hash": "1efa5f31fb50",
@@ -433,8 +448,57 @@
     {
      "soru": "Kiracı olarak ücretsiz park edebilir miyim?",
      "kural": 9
+    },
+    {
+     "soru": "İlave bir araç için otoparktan ücretli olarak nasıl faydalanabilirim?",
+     "kural": 10
+    },
+    {
+     "soru": "Yüklenici veya taşeron firmalar kampüslerde kaç araç kadar ücretsiz otopark kullanabilir?",
+     "kural": 11
+    },
+    {
+     "soru": "GVO velileri kaç saat ücretsiz otopark kullanabilir ve bir saati geçerse ne olur?",
+     "kural": 12
+    },
+    {
+     "soru": "En az yüzde kaç engelli olan öğrenciler her sene yenilenen ücretsiz otopark hakkına sahip olur?",
+     "kural": 13
+    },
+    {
+     "soru": "Sarı Basın Kartı sahibi basın mensupları ücretsiz otopark kullanabilir mi?",
+     "kural": 14
+    },
+    {
+     "soru": "Resmi davetli konuklar ve resmi plakalı araçlar ücretsiz park ve geçiş hakkına sahip olur mu?",
+     "kural": 15
+    },
+    {
+     "soru": "Seminer, ders vermek veya sınav yapmak için İTÜ’ye gelen kişiler ücretsiz park ve geçiş hakkına sahip olur mu?",
+     "kural": 16
+    },
+    {
+     "soru": "Bakım veya onarım için İTÜ’ye gelen kişiler veya firmalar ücretsiz park ve geçiş hakkına sahip olur mu?",
+     "kural": 17
+    },
+    {
+     "soru": "Rektörlükten izin alınarak İTÜ’ye tanıtım amaçlı gelen öğrencileri taşıyan araçlar ücretsiz park ve geçiş hakkına sahip olur mu?",
+     "kural": 18
+    },
+    {
+     "soru": "İTÜ’ye hizmet amacıyla gelen ticari servis araçları ücretsiz park ve geçiş hakkına sahip olur mu?",
+     "kural": 19
+    },
+    {
+     "soru": "Kampüs içindeki okullara servis veren araçlar Ayazağa ve Maçka kampüslerinde en fazla kaç dakika çıkış yapabilir?",
+     "kural": 20
+    },
+    {
+     "soru": "Kampüs içindeki kreşlerde çalışan eğitmenler ücretsiz park ve geçiş hakkına sahip olur mu?",
+     "kural": 21
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "arac-gecis-esaslar_madde_2.12.8": {
    "hash": "4e98f11d703b",
@@ -498,7 +562,8 @@
      "soru": "Servis aracıyla kampüste gelen ama resmi kurum aracıyla gelmeyen birinin aracı nasıl kontrol edilir?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "arac-gecis-esaslar_madde_3": {
    "hash": "7361dbafebd7",
@@ -637,8 +702,29 @@
     {
      "soru": "Veli olarak okul otoparkına abone olabilir miyim?",
      "kural": 8
+    },
+    {
+     "soru": "Spor tesislerini kullanan bir veli, çocuklarıyla birlikte bu tesisleri sürekli kullanmak için nasıl abone olabilir?",
+     "kural": 9
+    },
+    {
+     "soru": "Bir aracı abone yaptırmak için o araç kim adına kayıtlı olmalıdır?",
+     "kural": 10
+    },
+    {
+     "soru": "Bir kiracı, otoparka ek bir araç girebilmek için nasıl başvuru yapmalıdır?",
+     "kural": 11
+    },
+    {
+     "soru": "Teknokent aboneliği nasıl sağlanır?",
+     "kural": 12
+    },
+    {
+     "soru": "Abonelik işlemi yapabilmek için hangi sisteme kayıtlı olmanız gerekir?",
+     "kural": 13
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "arac-gecis-esaslar_madde_4": {
    "hash": "a4c6822b9507",
@@ -857,8 +943,77 @@
     {
      "soru": "Araç değiştirdim, plakayı güncelleyebilir miyim?",
      "kural": 23
+    },
+    {
+     "soru": "Tuzla, Taşkışla, Gümüşsuyu veya Maçka kampüsünün otoparkını, Teknokent aboneleri veya o kampüste faaliyeti göstermeyen kurum ve kiracılar kullanabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Şehir içi kampüslerinde çalışan kiracılar, bağlı oldukları kampüs dışındaki diğer kampüsleri kullanabilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Öğrenciler için yapılan araç abonelikleri ve geçiş hakları kime tanımlanır?",
+     "kural": 3
+    },
+    {
+     "soru": "Kampüs kuralına uygun olmayan şekilde araç kullanımı tespit edilen araçlara ne uygulanır?",
+     "kural": 5
+    },
+    {
+     "soru": "Portal üzerinden ikame araç tanımlama işlemi yapılamayan bir araç için, servisten alınacak yazı ve ikame araç formu ile hangi platformda talep oluşturulur?",
+     "kural": 9
+    },
+    {
+     "soru": "Evrakları tam olan aboneler için ikame araç tanımlaması kaç ay süreyle yapılır?",
+     "kural": 10
+    },
+    {
+     "soru": "Araç servis işlemleri uzadığında, tekrar yazı alınarak yardım bileti üzerinden ne bildirilir ve ne yapılır?",
+     "kural": 12
+    },
+    {
+     "soru": "İkame araç süresi kaç ay olarak tanımlanır?",
+     "kural": 13
+    },
+    {
+     "soru": "Bir ay sonunda ikame araç aboneliği ne olur?",
+     "kural": 14
+    },
+    {
+     "soru": "İkame araç süresi bittikten sonra, ikinci ikame araç eklemesi kaç ay içinde yapılamaz?",
+     "kural": 15
+    },
+    {
+     "soru": "Aboneliği dondurmak isteyen kişiler, doğum, askerlik veya kanuni kısıtlama durumlarında resmi süre boyunca ne yapabilirler?",
+     "kural": 16
+    },
+    {
+     "soru": "İTÜ kiracıları ve Teknokent firmalarına ait ücretli abonelikler, kendi firmalarında çalışan kişiler olmak kaydıyla devir edilebilir mi?",
+     "kural": 19
+    },
+    {
+     "soru": "İTÜ kiracıları ve Teknokent firmalarına ait ücretli abonelikler, ilk araç kaydı yapıldıktan sonra kaç kez devir hakkına sahiptir?",
+     "kural": 20
+    },
+    {
+     "soru": "Aracın sisteme ilk kaydı yapıldıktan sonra abonelik devri talebi geldiğinde hangi devir yapılır?",
+     "kural": 21
+    },
+    {
+     "soru": "İlerleyen süreçlerde tekrar devir talebi gelirse ikinci devir gerçekleşir ve kişinin devir hakkı ne olur?",
+     "kural": 22
+    },
+    {
+     "soru": "Araç plakamı değiştirdim, yeni plakayı sisteme nasıl bildirebilirim?",
+     "kural": 24
+    },
+    {
+     "soru": "İkame araç eklemek için hangi sisteme giriş yapmalıyım?",
+     "kural": 25
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "arac-gecis-esaslar_madde_4.7": {
    "hash": "a075c99fad99",
@@ -944,7 +1099,8 @@
      "soru": "Diğer durumlarda kim karar verir?",
      "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "arac-gecis-esaslar_madde_5": {
    "hash": "cd5f17e27c6d",
@@ -987,7 +1143,8 @@
      "soru": "Bu esaslar kim tarafından çalıştırılıyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

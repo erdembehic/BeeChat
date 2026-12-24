@@ -39,7 +39,8 @@
      "soru": "Uzaktan eğitimden gelen dersler için muafiyet alabilir miyim?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "muafiyet-intibak-yonerge_madde_2": {
    "hash": "df2a88a12783",
@@ -75,7 +76,8 @@
      "soru": "Hangi dersler için muafiyet sınavı girilir?",
      "kural": null
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "muafiyet-intibak-yonerge_madde_3": {
    "hash": "5f9a7b39becb",
@@ -222,8 +224,13 @@
     {
      "soru": "Öğrenci Bilgi Sistemi ne işe yarar?",
      "kural": 10
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi'nin öğrenci işleri resmi internet adresi nedir?",
+     "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "muafiyet-intibak-yonerge_madde_5": {
    "hash": "5e65397653d7",
@@ -340,8 +347,21 @@
     {
      "soru": "Belgem onaylı değilse başvurumu kabul eder mi?",
      "kural": 9
+    },
+    {
+     "soru": "Merkezi yerleştirme puanı ile yataya geçiş yapmak istiyorsam, intibak başvurumu ne zaman yapmalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "En çok kaç yıl önce aldığım ve başarıyla geçtiğim dersler için muafiyet isteyebilirim?",
+     "kural": 10
+    },
+    {
+     "soru": "Başvuru ekime hangi onaylanmış belgeleri eklemeliyim?",
+     "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "muafiyet-intibak-yonerge_madde_6": {
    "hash": "dd184783fd29",
@@ -545,8 +565,41 @@
     {
      "soru": "Itirazı nereye yazmalıyım?",
      "kural": 20
+    },
+    {
+     "soru": "ATA ve TUR kodlu olmayan bir dersi muaf tuturken, o dersin kredi miktarı ve içeriği hangi şartları sağlamalı?",
+     "kural": 5
+    },
+    {
+     "soru": "ATA ve TUR kodlu bir dersi muaf tutmak için ders notun en az kaç olması gerekir?",
+     "kural": 6
+    },
+    {
+     "soru": "Kredisi yüzünden harf notu yerine 'Başarılı' veya 'Geçti' gibi bir değerlendirme alan dersin intibakı nasıl yapılır?",
+     "kural": 7
+    },
+    {
+     "soru": "İTÜ Senatosu tarafından birbirine denk sayılan derslerin intibakı nasıl yapılır?",
+     "kural": 8
+    },
+    {
+     "soru": "BIL101E dersinin muafiyet sınavından başarılı olan öğrenciler bu dersi nasıl intibak ettirebilir?",
+     "kural": 9
+    },
+    {
+     "soru": "Başka bir üniversiteden alınan bir dersin İTÜ'de intibak edilebilmesi için harf notunun en az kaç olması ve hangi kurumun onaylaması gerekir?",
+     "kural": 10
+    },
+    {
+     "soru": "Birden fazla dersin tek bir derse eşdeğer sayılması durumunda intibak işlemi hangi not ortalaması baz alınarak yapılır?",
+     "kural": 11
+    },
+    {
+     "soru": "Başka bir üniversitede içerik ve kredi uyumu incelenmeden yapılan muafiyet işlemi İTÜ tarafından değerlendirilir mi?",
+     "kural": 15
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "muafiyet-intibak-yonerge_madde_7": {
    "hash": "ee19a700636a",
@@ -596,7 +649,8 @@
      "soru": "Hazırlık sınıfından muaf olmak için hangi sınava girmeliyim?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "muafiyet-intibak-yonerge_madde_8": {
    "hash": "4380bf59daef",
@@ -670,8 +724,21 @@
     {
      "soru": "Notum CC'den aşağıysa dersimi geçti sayabilir miyim?",
      "kural": 5
+    },
+    {
+     "soru": "Dikey Geçiş Sınavı ile üniversiteye geçiş yapan bir öğrenciye hangi yönetmelik uygulanır?",
+     "kural": 1
+    },
+    {
+     "soru": "İngilizce dille eğitim verilen bir bölümde okuyacak olan bir öğrenci, derslere başlamak için hangi sınavdan geçmesi gerekir?",
+     "kural": 2
+    },
+    {
+     "soru": "Ders muafiyeti ve intibak işlemleriyle ilgili diğer konular hangi maddelere göre yapılır?",
+     "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "muafiyet-intibak-yonerge_madde_9": {
    "hash": "83f98f528187",
@@ -735,7 +802,8 @@
      "soru": "Muaf olan dersin kredi bilgisi var mı?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "muafiyet-intibak-yonerge_madde_10": {
    "hash": "b4c69c9bf6ac",
@@ -763,7 +831,8 @@
      "soru": "Yoksa olan konularda ne olur?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "muafiyet-intibak-yonerge_madde_11": {
    "hash": "b72c0089edbe",
@@ -810,7 +879,8 @@
      "soru": "Kurallar hangi toplantı numarasıyla kabul edildi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "muafiyet-intibak-yonerge_madde_13": {
    "hash": "5c98eecf7e9c",

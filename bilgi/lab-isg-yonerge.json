@@ -41,7 +41,8 @@
      "soru": "İş güvenliği önlemleri kim tarafından belirlenir?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lab-isg-yonerge_madde_2": {
    "hash": "8fffdc1fd1ce",
@@ -77,7 +78,8 @@
      "soru": "Laboratuvarla ilgili olan herkes bu kuralları mı takip eder?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lab-isg-yonerge_madde_3": {
    "hash": "35f2dc581553",
@@ -279,8 +281,61 @@
     {
      "soru": "Uygulamalı ders nedir?",
      "kural": 19
+    },
+    {
+     "soru": "İTÜ'de Sosyal Güvenlik Kurumu iş yeri sicil kodu olan veya olmayan ayrı bir çalışma alanı olan iş yerine ne denir?",
+     "kural": 1
+    },
+    {
+     "soru": "Üniversite laboratuvarlarını araştırma, gözlem, teorik ve fiili çalışma gerçekleştirmek üzere kullanan kişilere ne denir?",
+     "kural": 3
+    },
+    {
+     "soru": "Laboratuvarda sürekli bulunmayan, geçici nitelikteki teknik iş, bakım onarım veya kurulum işlerini yapan kişilere ne denir?",
+     "kural": 4
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi İşyeri Sağlık ve Güvenlik Birimi Koordinatörlüğüne ne denir?",
+     "kural": 5
+    },
+    {
+     "soru": "İş sağlığı ve güvenliği alanında Bakanlıkça yetkilendirilmiş ve geçerli iş güvenliği uzmanlığı belgesine sahip teknik elemana ne denir?",
+     "kural": 6
+    },
+    {
+     "soru": "İş sağlığı ve güvenliği hizmetlerinde görevlendirilmek üzere Bakanlıkça yetkilendirilmiş ve geçerli işyeri hekimliği belgesine sahip hekime ne denir?",
+     "kural": 7
+    },
+    {
+     "soru": "Üniversite bünyesindeki öğrenci kulüplerinde, spor tesislerinde ve kampüs açık alanlarında gerçekleşen aktivitelere ne denir?",
+     "kural": 8
+    },
+    {
+     "soru": "Üniversitede araştırma, inceleme ve uygulamalı eğitim yapılan alanlara ne denir?",
+     "kural": 9
+    },
+    {
+     "soru": "İTÜ lisans ve lisansüstü öğrencileri ve üniversite laboratuvarlarını proje araştırma veya staj amaçlı kullanan lisansüstü, lisans, lise ve ortaöğretim öğrencilerine ne denir?",
+     "kural": 14
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi Rektörüne ne denir?",
+     "kural": 15
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi'ne ne denir?",
+     "kural": 16
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi Rektörlüğüne ne denir?",
+     "kural": 17
+    },
+    {
+     "soru": "Mesleki eğitim, staj ve uygulamalı dersi kapsayan eğitime ne denir?",
+     "kural": 20
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lab-isg-yonerge_madde_6": {
    "hash": "b8ad2fcde669",
@@ -330,7 +385,8 @@
      "soru": "Yönergeyi okumam gerekir mi?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lab-isg-yonerge_madde_7": {
    "hash": "2dd604d22bb0",
@@ -380,7 +436,8 @@
      "soru": "İmzalı belgeyi kimse teslim etmem gerekir mi?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lab-isg-yonerge_madde_8": {
    "hash": "a2ac593f2bd4",
@@ -518,8 +575,29 @@
     {
      "soru": "İzin belgem kimden onaylı olmalı?",
      "kural": 9
+    },
+    {
+     "soru": "İş sağlığı ve güvenliğiyle ilgili yasal kurallara uymak zorunda olan kim?",
+     "kural": 4
+    },
+    {
+     "soru": "Temel iş sağlığı ve güvenliği eğitim sertifikasını kime göstermek zorundasın?",
+     "kural": 10
+    },
+    {
+     "soru": "Laboratuvara girmek için hangi izin belgesini ve kimden onaylı olarak göstermek zorundasın?",
+     "kural": 12
+    },
+    {
+     "soru": "Temel iş sağlığı ve güvenliği eğitim sertifikasını kime göstermek zorundasın?",
+     "kural": 13
+    },
+    {
+     "soru": "Laboratuvarda kimle beraber çalışman gerekiyor?",
+     "kural": 14
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lab-isg-yonerge_madde_9": {
    "hash": "4e2594433a20",
@@ -636,8 +714,21 @@
     {
      "soru": "Eğitim belgelerimi yanımda tutmalı mıyım?",
      "kural": 9
+    },
+    {
+     "soru": "Laboratuvarda iş yaparken hangi yasal kanuna ve iş ekipmanlarının kullanım talimatlarına uygun hareket etmelisin?",
+     "kural": 3
+    },
+    {
+     "soru": "Laboratuvarda tehlike veya risk görürsen kime haberdar olmalısın?",
+     "kural": 10
+    },
+    {
+     "soru": "Laboratuvar ve Uygulamalı Eğitim Çalışmaları Yönergesini onayladığını göstermek için hangi belgeyi imzalayıp laboratuvar sorumlusuna teslim etmelisin?",
+     "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lab-isg-yonerge_madde_10": {
    "hash": "462aff65436f",
@@ -672,7 +763,8 @@
      "soru": "İmzalı yönergeyi kime vermem gerekiyor?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lab-isg-yonerge_madde_12": {
    "hash": "aa40d4adb510",
@@ -708,7 +800,8 @@
      "soru": "Laboratuvar sorumlusu talimat ve prosedür oluştururken hangi esasları dikkate alır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lab-isg-yonerge_madde_14": {
    "hash": "9bd720ea6d24",
@@ -736,7 +829,8 @@
      "soru": "Yürürlük tarihi ne zaman?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lab-isg-yonerge_madde_15": {
    "hash": "bc66720f3815",
@@ -764,7 +858,8 @@
      "soru": "Yönergeyi kim yürütüyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lab-isg-yonerge_madde_ek1": {
    "hash": "236111e8e713",
@@ -889,8 +984,13 @@
     {
      "soru": "Yangından nasıl korunmalıyım?",
      "kural": 10
+    },
+    {
+     "soru": "Uygulamalı eğitim, kültür, sanat ve spor faaliyetlerinde iş sağlığı ve güvenliği kuralları hangi ekte yer alıyor?",
+     "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lab-isg-yonerge_madde_ek2": {
    "hash": "1a41decbf291",
@@ -1203,8 +1303,93 @@
     {
      "soru": "Elektrik tehlikesi görüldüğünde ne yapılır?",
      "kural": 26
+    },
+    {
+     "soru": "Laboratuvarda elektriksel tehlikeler hakkında kullanıcıların bilinç düzeyini nasıl yükseltirsin?",
+     "kural": 2
+    },
+    {
+     "soru": "Laboratuvardaki elektrik tesislerinin bakım ve onarımını nasıl sağlarsın?",
+     "kural": 3
+    },
+    {
+     "soru": "Laboratuvarda hangi elektrik yönetmeliklerine uygun işletim sağlanır?",
+     "kural": 4
+    },
+    {
+     "soru": "Gerilim altındaki bölümlerin zarar vermemesi ve dikkatsiz bir kişinin ona dokunmasının engellenmesi için ne yaparsın?",
+     "kural": 8
+    },
+    {
+     "soru": "Laboratuvar besleme panosundaki elektriksel koruyucu elemanların doğru seçildiğini nasıl kontrol ettirirsin?",
+     "kural": 9
+    },
+    {
+     "soru": "Elektrikli aletlerin kablo yalıtımlarını nasıl kontrol ettirirsin?",
+     "kural": 15
+    },
+    {
+     "soru": "Elektrikli bir cihazın kablosu dışındaki yerlerde bakır kısımlar açığa çıkarsa ne yaparsın?",
+     "kural": 19
+    },
+    {
+     "soru": "İletken gövdeli cihazların nasıl çalıştırılmasını sağlarsın?",
+     "kural": 20
+    },
+    {
+     "soru": "Cihaz ve elektrik tesisat kablolarının ayakla basılmasına veya ağır cisimlerin konulmasına nasıl engel olursun?",
+     "kural": 21
+    },
+    {
+     "soru": "Laboratuvar kullanıcılarına hangi belgenin hazırlanıp imzalanmasını sağlarsın?",
+     "kural": 22
+    },
+    {
+     "soru": "Dışarıdan getirilen elektrikli makinelerin asgari teknik şartları sağlayıp sağlamadığını nasıl kontrol ettirirsin?",
+     "kural": 24
+    },
+    {
+     "soru": "Laboratuvar çalışanları, öğrencileri ve ziyaretçilerinin elektriksel tehlikelere karşı sürekli tedbirli olmasını nasıl sağlarsın?",
+     "kural": 25
+    },
+    {
+     "soru": "Laboratuvarda elektrik kaynaklı tehlikelere karşı uyarıcı işaret ve levhaları nasıl temin eder ve yerleştirirsin?",
+     "kural": 27
+    },
+    {
+     "soru": "Bakım, onarım ve periyodik kontrollerle ilgili bilgileri tesisat üzerinde nasıl bulundurursun?",
+     "kural": 28
+    },
+    {
+     "soru": "Zorunlu hallerde kablo eklerinin hangi yönetmeliklere uygun olmasını sağlarsın?",
+     "kural": 29
+    },
+    {
+     "soru": "Ek yerin maruz kalacağı fiziki kuvvetlere karşı dayanıklı olmasını nasıl sağlanır?",
+     "kural": 30
+    },
+    {
+     "soru": "İslak zeminlerde hangi kabloların kullanılması engellenir?",
+     "kural": 31
+    },
+    {
+     "soru": "İletken gövdeli cihazların nasıl çalıştırılması gerekir?",
+     "kural": 32
+    },
+    {
+     "soru": "Topraklı prizlerin doğru şekilde bağlanıp bağlanmadığı nasıl kontrol edilir?",
+     "kural": 33
+    },
+    {
+     "soru": "Topraklı fiş hangi prizlerde kullanılmamalıdır?",
+     "kural": 34
+    },
+    {
+     "soru": "Topraklama iletkeni olmayan prizlerde hangi işlem yapılmamalıdır?",
+     "kural": 35
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lab-isg-yonerge_madde_ek3": {
    "hash": "6bb3acd36f53",
@@ -1390,8 +1575,29 @@
     {
      "soru": "Kendi iş alanım dışında riskli bir şey yapabilir miyim?",
      "kural": 18
+    },
+    {
+     "soru": "İnşaat onarım çalışmalarında malzeme düşmesi, sıçraması, devrilmesi, yüksekten düşme veya elektrik çarpması gibi riskleri önlemek için hangi yasa kapsamında önlem alınmalıdır?",
+     "kural": 11
+    },
+    {
+     "soru": "Laboratuvarda bakım veya onarım çalışmalarından kaynaklanan tehlikelere karşı uyarıcı işaret ve levhalar kimin temin etmesi ve yerleştirilmesi gerekir?",
+     "kural": 12
+    },
+    {
+     "soru": "Planlı onarım faaliyetleri sırasında laboratuvar çalışmaları nasıl planlanmalıdır?",
+     "kural": 13
+    },
+    {
+     "soru": "Bir üniversite birimi yönetimi, Yapı İşleri ve Teknik Daire Başkanlığı ile kaç yılda bir kez inşaat onarım işleri listesi çıkarmalıdır?",
+     "kural": 14
+    },
+    {
+     "soru": "Bir laboratuvarın güvenlik ve sağlık talimatlarına kim uymalıdır?",
+     "kural": 15
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lab-isg-yonerge_madde_ek4": {
    "hash": "f13232c99421",
@@ -1599,8 +1805,57 @@
     {
      "soru": "Eğitim kim veriyor?",
      "kural": 5
+    },
+    {
+     "soru": "Laboratuvar veya atölyenin üniversite yönergesine uygun şekilde işletilmesini kim sağlamalı?",
+     "kural": 1
+    },
+    {
+     "soru": "Laboratuvar veya atölyenin mekanik ekipmanlarının güvenli işletilmesi ve bakım onarımını kim sağlamalı?",
+     "kural": 3
+    },
+    {
+     "soru": "Mekanik ekipmanlardan kaynaklanan tehlikelere karşı kullanıcıların bilinç düzeyini kim yükseltmeli?",
+     "kural": 6
+    },
+    {
+     "soru": "Mekanik ekipmanların iş ekipmanları yönetmeliğine uygun kullanımını kim sağlamalı?",
+     "kural": 8
+    },
+    {
+     "soru": "Mekanik ekipmanların çalışma alanları kim tarafından tanımlanmalı ve bu alanlara kimlerin erişimi kontrol edilmeli?",
+     "kural": 9
+    },
+    {
+     "soru": "Mekanik ekipmanların koruyucu elemanlarının uygun seçilmesi kim tarafından kontrol ettirilmeli?",
+     "kural": 11
+    },
+    {
+     "soru": "Mekanik ekipmanların periyodik kontrol ve bakımının yapılmasını kim sağlamalı?",
+     "kural": 13
+    },
+    {
+     "soru": "Mekanik ekipmanların kablo ve hortumlarının periyodik kontrolü ve hasarlı olanların değişimi kim tarafından sağlanmalı?",
+     "kural": 14
+    },
+    {
+     "soru": "Mekanik ekipmanların elektrik yalıtım özelliklerinin periyodik kontrolü ve tehlikeli durumda ekipmanların devre dışı bırakılması kim tarafından yapılmalı?",
+     "kural": 16
+    },
+    {
+     "soru": "Mekanik ekipmanların, kablolarının ve hortumlarının ayakla basılmasına veya ağır cisimlerin konulmasına kim engel olmalı?",
+     "kural": 18
+    },
+    {
+     "soru": "Çalışanların, öğrencilerin ve ziyaretçilerin çalışma sırasında tehlikelere karşı sürekli tedbirli olmasını ve prosedürlere uymasını kim sağlamalı?",
+     "kural": 19
+    },
+    {
+     "soru": "Mekanik ekipmanların bakım, onarım ve periyodik kontrolleri ile ilgili bilgiler nerede kayıt altına alınır ve ekipman üzerinde hangi liste bulunur?",
+     "kural": 24
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lab-isg-yonerge_madde_ek5": {
    "hash": "c746fdfdfa69",
@@ -1790,8 +2045,61 @@
     {
      "soru": "Talimatlara uygun kullanmak zorunda mıyım?",
      "kural": 18
+    },
+    {
+     "soru": "Laboratuvardaki basınçlı sistemlerin üniversite yönergesine uygun şekilde nasıl işletilmesi sağlanır?",
+     "kural": 1
+    },
+    {
+     "soru": "Laboratuvarda hangi basınçlı sistemlerin üniversite yönergesine uygun işletilmesi gerekir?",
+     "kural": 2
+    },
+    {
+     "soru": "Laboratuvardaki basınçlı sistemlerin güvenli işletimi ve bakım onarımını kim sağlamalı ve sorun çıkarsa kime başvurmalı?",
+     "kural": 3
+    },
+    {
+     "soru": "Basınçlı sistemlerdeki tehlikeler neden ciddi risk oluşturur ve kullanıcıların bilinç düzeyi nasıl yükseltilmelidir?",
+     "kural": 4
+    },
+    {
+     "soru": "Basınçlı sistemlerle güvenli çalışma konusunda tüm tanımlı kullanıcılara nasıl bilinç oluşturulur?",
+     "kural": 5
+    },
+    {
+     "soru": "Laboratuvardaki basınçlı sistemlerin hangi kurallara ve talimatlara uygun işletilmesi gerekir?",
+     "kural": 7
+    },
+    {
+     "soru": "Basınçlı sistemlerin cana ve mala zarar vermemesini ve tehlike oluşturmamasını kim sağlamalı ve denetlemeli?",
+     "kural": 8
+    },
+    {
+     "soru": "Basınçlı sistemlerle güvenli çalışma için laboratuvarda hangi alanlar belirlenmeli ve kimlerin bu alanlara girmesi engellenmeli?",
+     "kural": 9
+    },
+    {
+     "soru": "Basınçlı sistemlerin kullanımıyla ilgili talimatlar ve sağlık güvenlik işaretleri nerede bulunmalıdır?",
+     "kural": 10
+    },
+    {
+     "soru": "Basınçlı sistemlerle ilgili koruyucu elemanların doğru seçilmesi kimler tarafından kontrol edilmeli ve eksiklik tespit edilirse kime bildirilmeli?",
+     "kural": 11
+    },
+    {
+     "soru": "Laboratuvardaki basınçlı sistemlerin yönetmeliklere uygunluğu ve sertifikaları kimler tarafından denetlenmeli ve gerekirse kime başvurulmalı?",
+     "kural": 12
+    },
+    {
+     "soru": "Basınçlı sistemler için gerekli periyodik kontroller kimlerce yapılmalı ve sorun tespit edilirse kime başvurulmalı?",
+     "kural": 13
+    },
+    {
+     "soru": "Basınçlı sistemlere ait cihaz ve ekipmanların periyodik bakımı ve sertifikalandırmaları kim tarafından sağlanmalıdır?",
+     "kural": 15
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lab-isg-yonerge_madde_ek6": {
    "hash": "979ba76cadaf",
@@ -1893,8 +2201,25 @@
     {
      "soru": "Ne denetlenir?",
      "kural": 6
+    },
+    {
+     "soru": "Laboratuvarda biyolojik etkenlere maruziyet risklerini önlemek için hangi yönetmelik ve standartlara uygun hareket edilmeli ve bunların uygulanması nasıl sağlanır?",
+     "kural": 2
+    },
+    {
+     "soru": "Sorumlu olduğu laboratuvarın tıbbi ve biyolojik riskler açısından güvenli işletilmesi ve bakım onarımının mevzuata uygun yapılması için kimden destek alınmalı?",
+     "kural": 3
+    },
+    {
+     "soru": "Laboratuvarda zararlı biyolojik etkenlerden kaçınmak ve çalışanların sağlığı için daha az tehlikeli maddelerle ikame etmek nasıl denetlenir?",
+     "kural": 8
+    },
+    {
+     "soru": "Laboratuvarda oluşan tıbbi ve biyolojik atıkların hangi yönergelere ve mevzuatlara göre yönetilmesi sağlanmalıdır?",
+     "kural": 10
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lab-isg-yonerge_madde_ek7": {
    "hash": "724dfaa1a1da",
@@ -2021,8 +2346,37 @@
     {
      "soru": "Yiyecekler nasıl saklanmalı?",
      "kural": 10
+    },
+    {
+     "soru": "Duyusal analiz çalışmalarında gıda kaynaklı tehlikelerle ilgili hangi yönergenin hükümlerine uygun hareket etmek zorundasın?",
+     "kural": 1
+    },
+    {
+     "soru": "Sorumlu olduğun laboratuvarın güvenli ve sağlıklı bir şekilde işletilmesi ve bakım onarımının yapılması konusunda kime başvurursun?",
+     "kural": 2
+    },
+    {
+     "soru": "Laboratuvardaki arızalarda, yetkinlik belgesi olmayan kişilerin müdahale etmesini, sökme veya takma işlemleri yapmasını kim engellemelidir?",
+     "kural": 3
+    },
+    {
+     "soru": "Duyusal analizde tadım panelistlerine sunulan gıdaların hijyenik koşullara uygun üretildiğine ve sunulduğuna dair kimden beyanname talep edilir?",
+     "kural": 7
+    },
+    {
+     "soru": "Duyusal analizlerde örnek hazırlama ve sunum sırasında çalışanların kişisel hijyen kurallarına uyması nasıl sağlanır?",
+     "kural": 11
+    },
+    {
+     "soru": "Analizi biten ürünlerin uygun şekilde imhasını kim sağlamalıdır?",
+     "kural": 12
+    },
+    {
+     "soru": "Duyusal analiz çalışması bittikten sonra laboratuvarın düzenli ve temiz bırakılmasından kim sorumludur?",
+     "kural": 13
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lab-isg-yonerge_madde_ek8": {
    "hash": "bfe1affd7e96",
@@ -2482,8 +2836,145 @@
     {
      "soru": "Deney detaylarını nereye yapıştırmalıyım?",
      "kural": 52
+    },
+    {
+     "soru": "Boş ve dolu gaz tüpleri laboratuvar içinde veya dışında nasıl ayrı ayrı muhafaza edilmelidir?",
+     "kural": 3
+    },
+    {
+     "soru": "Laboratuvarda bulunan yanıcı, parlayıcı ve patlayıcı maddeler hangi tür dolaplarda muhafaza edilmeli ve bu dolaplar nasıl sabitlenmelidir?",
+     "kural": 4
+    },
+    {
+     "soru": "Laboratuvardaki kimyasal maddelerin yapılarına, risk gruplarına ve saklama koşullarına göre nasıl bir depoda muhafaza edilmelidir?",
+     "kural": 5
+    },
+    {
+     "soru": "Laboratuvardaki kimyasallar ve diğer tehlikeli maddeler nasıl muhafaza edilmelidir?",
+     "kural": 6
+    },
+    {
+     "soru": "Tüm kimyasal malzemelerin risk grupları esas alınarak nasıl etiketlenmeli, listelenmeli ve depolanmalıdır?",
+     "kural": 7
+    },
+    {
+     "soru": "Tehlikeli kimyasal maddelerin bulunduğu dolabın kilidi kimde bulunmalıdır?",
+     "kural": 8
+    },
+    {
+     "soru": "Laboratuvarda risk oluşturabilecek kimyasal malzemeler için hangi bilgi formu bulundurulmalıdır?",
+     "kural": 9
+    },
+    {
+     "soru": "Laboratuvarda yeterli, uygun ve aktif kaçış kapılarının bulunması kim tarafından sağlanmalıdır?",
+     "kural": 10
+    },
+    {
+     "soru": "Laboratuvarda ilgili kişilerin güvenliği için hangi kişisel koruyucu donanımlar bulundurulmalıdır?",
+     "kural": 11
+    },
+    {
+     "soru": "Geçici olarak bekletilen laboratuvar atıkları risk gruplarına ve saklama şartlarına göre nasıl biriktirilmelidir?",
+     "kural": 12
+    },
+    {
+     "soru": "Analiz yapılan bölümlere çalışan personel haricindeki kişilerin girişini engellemek için ne yapılması gerekir?",
+     "kural": 13
+    },
+    {
+     "soru": "Acil durumlarda ve kazalarda aranacak ilgili kişi ve kurumların telefonları nereye asılmalıdır?",
+     "kural": 14
+    },
+    {
+     "soru": "Kalp pili, para cüzdanı ve telefonun bulunmaması gerekli olan alanlar hangileridir?",
+     "kural": 25
+    },
+    {
+     "soru": "Laboratuvarda hangi tür ayakkabı giyilmelidir?",
+     "kural": 28
+    },
+    {
+     "soru": "Laboratuvarda çalışırken hangi davranışlardan kaçınmalıyım?",
+     "kural": 29
+    },
+    {
+     "soru": "Laboratuvarda çalışırken eldiven kullanmak zorunlu mu?",
+     "kural": 30
+    },
+    {
+     "soru": "Laboratuvarda açık bir yaram varsa ne yapmalıyım?",
+     "kural": 31
+    },
+    {
+     "soru": "Kimyasallarla çalışırken hangi cihazın içinde çalışılmalıdır?",
+     "kural": 33
+    },
+    {
+     "soru": "Hangi kimyasallar ve zehirli gazlarla çalışırken çeker ocak kullanmak zorunludur?",
+     "kural": 34
+    },
+    {
+     "soru": "Asidi suya karıştırmak için hangi yöntem izlenmelidir?",
+     "kural": 35
+    },
+    {
+     "soru": "Kimyasal döküldüğünde kime haber verilmeli ve ne yapmalıyım?",
+     "kural": 36
+    },
+    {
+     "soru": "Dökülen asit hangi maddeyle nötralize edilmelidir?",
+     "kural": 37
+    },
+    {
+     "soru": "Dökülen bazik madde hangi maddelerle nötralize edilmelidir?",
+     "kural": 38
+    },
+    {
+     "soru": "Uçucu, yanıcı veya toksik madde dökülürse hangi önlemler alınmalıdır?",
+     "kural": 39
+    },
+    {
+     "soru": "Metalik civa nerede tutulmalıdır?",
+     "kural": 40
+    },
+    {
+     "soru": "Civa saçıldığında ne yapmalı ve nasıl toplanmalıdır?",
+     "kural": 41
+    },
+    {
+     "soru": "Civa saçılan bölge hangi maddeyle kapatılmalıdır?",
+     "kural": 42
+    },
+    {
+     "soru": "Hidroflorik asidi laboratuvar sorumlusunun denetimi altında olmadan kullanabilir miyim?",
+     "kural": 43
+    },
+    {
+     "soru": "Kimyasal madde vücuduma bulaştığında ne yapmalıyım?",
+     "kural": 44
+    },
+    {
+     "soru": "Perkloratları veya perklorik asidi laboratuvar sorumlusunun direk denetimi altında olmadan kullanabilir miyim?",
+     "kural": 45
+    },
+    {
+     "soru": "Radyoaktif maddeleri laboratuvarda kullanırken hangi şartın sağlanması gerekir?",
+     "kural": 46
+    },
+    {
+     "soru": "Küçük miktarlı kimyasalı taşırken nasıl tutmalıyım?",
+     "kural": 47
+    },
+    {
+     "soru": "Laboratuvarda çalışırken dikkatimi dağıtıcı ve risk yaratan seslerden kaçınmalı mıyım?",
+     "kural": 48
+    },
+    {
+     "soru": "Laboratuvarda başkalarının çalıştığını düşünerek gürültü yapabilir miyim?",
+     "kural": 49
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lab-isg-yonerge_madde_ek9": {
    "hash": "10f42d46b751",
@@ -2656,8 +3147,53 @@
     {
      "soru": "nanomateryal kullanırken önlük giymek zorunlu mu?",
      "kural": 5
+    },
+    {
+     "soru": "Nanomalzemeler hangi boyuttaki malzemelerdir?",
+     "kural": 1
+    },
+    {
+     "soru": "Nanoboyutlu malzemelerin vücut üzerindeki olumsuz sağlık etkileri nelerdir?",
+     "kural": 3
+    },
+    {
+     "soru": "Laboratuvarın güvenli ve sağlıklı işletilmesi ve bakım onarımını kim sağlamalıdır?",
+     "kural": 4
+    },
+    {
+     "soru": "Kuru partiküllerle çalışırken hangi tür eldiven kullanılmalıdır?",
+     "kural": 6
+    },
+    {
+     "soru": "Nanomalzemeli çözeltiler hazırlanırken hangi özellikteki eldiven seçilmelidir?",
+     "kural": 7
+    },
+    {
+     "soru": "Geniş cilt temasını önlemek için hangi koruyucu donanım kullanılmalıdır?",
+     "kural": 8
+    },
+    {
+     "soru": "Uygun solunum koruması için kimle iletişime geçilmelidir?",
+     "kural": 10
+    },
+    {
+     "soru": "Yüksek derecede toksik veya lifli maddelerle çalışırken hangi muhafazalar kullanılmalıdır?",
+     "kural": 11
+    },
+    {
+     "soru": "Aerosol üretebilecek işler yapılırken hangi muhafazalar kullanılmalıdır?",
+     "kural": 12
+    },
+    {
+     "soru": "Nanomateryal kullanımı için laboratuvarda hangi formların bulunması ve çalışanların bilgilendirilmesi gerekir?",
+     "kural": 14
+    },
+    {
+     "soru": "Kimya laboratuvarlarında yapılan deney ve çalışmalarda hangi kurallar ve standartlar uygulanır?",
+     "kural": 19
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lab-isg-yonerge_madde_ek10": {
    "hash": "26cb13eb4e68",
@@ -3871,8 +4407,345 @@
     {
      "soru": "Nükleer maddeyle ilgili her işlemde mi rektörlüğe danışmalıyım?",
      "kural": 142
+    },
+    {
+     "soru": "Radyasyonla ilgili bir işlem yapmak için en az ne kadar fayda sağlanmalı?",
+     "kural": 1
+    },
+    {
+     "soru": "Radyasyon ışınlanması gereken bir işlemde doz ne kadar düşük tutulmalı?",
+     "kural": 2
+    },
+    {
+     "soru": "Radyasyonla çalışanlar ve halk için doz sınırları hangi yönetmeliklere göre belirlenir?",
+     "kural": 3
+    },
+    {
+     "soru": "Radyasyon görevlisinin beş yıllık ortalama etkin dozu en fazla kaç mSv olabilir?",
+     "kural": 5
+    },
+    {
+     "soru": "El, ayak veya cilt için yıllık eşdeğer doz sınırı kaç mSv, göz merceği için kaç mSv'dir?",
+     "kural": 7
+    },
+    {
+     "soru": "Cilt için yıllık eşdeğer doz sınırı kaç mSv, göz merceği için kaç mSv'dir?",
+     "kural": 10
+    },
+    {
+     "soru": "Cilt için yıllık eşdeğer doz sınırı kaç mSv, göz merceği için kaç mSv'dir?",
+     "kural": 11
+    },
+    {
+     "soru": "El, ayak veya deri için yıllık eşdeğer doz sınırı kaç mSv, göz merceği için kaç mSv'dir?",
+     "kural": 14
+    },
+    {
+     "soru": "Radyasyondan korunma uygulamaları hangi üç temel ilkeye göre düzenlenmelidir?",
+     "kural": 23
+    },
+    {
+     "soru": "Radyasyon görevlileri ve toplum üyeleri için yıllık doz sınırlarını hangi kurum belirler?",
+     "kural": 24
+    },
+    {
+     "soru": "Eğitim ve araştırma faaliyetleri sırasında çalışma yaparken hangi doz sınırlarının aşılmaması gerekir?",
+     "kural": 35
+    },
+    {
+     "soru": "Çalışma doz sınırları aşıldığında veya bir acil durum oluştuğunda ne tür plan hazırlanmalıdır?",
+     "kural": 36
+    },
+    {
+     "soru": "Lisans koşullarına veya yasal mevzuata uymayan bir süreç veya kişiyi kime bildirmelisiniz?",
+     "kural": 37
+    },
+    {
+     "soru": "Çalışma sınırlarının üzerinde radyasyona maruz kalınması durumunda çalışma alanında hangi malzemeler ve ekipmanlar bulundurulmalıdır?",
+     "kural": 38
+    },
+    {
+     "soru": "Radyoaktif maddenin dökülmesi, çalışanın bulaşması veya kaybolması gibi radyasyon acil durumları hangi kuruma raporlanmalı ve bildirilmelidir?",
+     "kural": 39
+    },
+    {
+     "soru": "İyonlaştırıcı radyasyonla çalışılan laboratuvarlarda personel ve öğrencilerin yetkileri, görevleri ve sorumlulukları nasıl belirlenmeli ve hangi çerçeveyle yönetilmelidir?",
+     "kural": 40
+    },
+    {
+     "soru": "Eğitim ve araştırma faaliyetlerinde bulunan öğrenci, personel ve stajyerlere iş başı eğitimleri ne sıklıkla verilmeli ve bu eğitimler nasıl kaydedilmelidir?",
+     "kural": 41
+    },
+    {
+     "soru": "Radyoaktif madde ve kaynaklarla çalışan kişiler, bu faalıtlardan kaynaklanan tehlikelerden kimleri ve kendilerini korumakla sorumludur?",
+     "kural": 42
+    },
+    {
+     "soru": "Radyoaktif madde ve kaynakların bulunduğu laboratuvarlarda çalışırken hangi temel çalışma kurallarına uymalı ve bu kurallar nerede bulundurulmalıdır?",
+     "kural": 43
+    },
+    {
+     "soru": "Radyasyon alanları ve çalışma koşulları kimin tarafından sınıflandırılmalı ve bu alanlarda çalışacak personel nasıl belirlenmelidir?",
+     "kural": 46
+    },
+    {
+     "soru": "Yıllık maruz kalma dozunun 1 mSv'yi geçme olasılığı bulunan alanlar nasıl tanımlanır ve hangi alt kategorilere ayrılır?",
+     "kural": 47
+    },
+    {
+     "soru": "Gözetimli alanların temel özellikleri nelerdir ve bu alanlarda kişisel doz ölçümü gerekir mi?",
+     "kural": 48
+    },
+    {
+     "soru": "Denetimli alanların giriş ve çıkışları nasıl denetlenir ve bu alanlarda çalışan kişiler hangi doz sınırına maruz kalma olasılığı taşır?",
+     "kural": 49
+    },
+    {
+     "soru": "Çalışma koşulu A altında çalışan bir kişi kişisel dozimetre kullanmak zorunda mı ve doz sonuçları nereye kaydedilir?",
+     "kural": 52
+    },
+    {
+     "soru": "Radyasyon alanında çalışırken hangi durumlarda kişisel dozimetre ve radyasyon ölçüm cihazı bulundurmak zorunludur?",
+     "kural": 53
+    },
+    {
+     "soru": "Radyasyonla ilgili eğitimde temel radyasyon fiziki konuları nelerdir?",
+     "kural": 54
+    },
+    {
+     "soru": "Radyasyonla ilgili eğitimde iyonize radyasyonun özellikleri nelerdir?",
+     "kural": 55
+    },
+    {
+     "soru": "Radyasyonla ilgili eğitimde iç ve dış radyasyon tehlikesi nasıl açıklanır?",
+     "kural": 56
+    },
+    {
+     "soru": "Radyasyonla ilgili eğitimde radyasyon tespiti ve ölçümü nasıl yapılır?",
+     "kural": 57
+    },
+    {
+     "soru": "Radyasyonla ilgili eğitimde radyasyonla güvenli çalışma teknikleri nelerdir?",
+     "kural": 58
+    },
+    {
+     "soru": "Radyasyonla ilgili eğitimde dekontaminasyon ve acil durum prosedürleri nelerdir?",
+     "kural": 59
+    },
+    {
+     "soru": "Radyasyonla ilgili eğitimde radyoaktif madde idaresi nasıl yapılır?",
+     "kural": 60
+    },
+    {
+     "soru": "Radyasyonla ilgili eğitimde genel laboratuvar güvenliği nasıl sağlanır?",
+     "kural": 61
+    },
+    {
+     "soru": "Radyasyonla ilgili eğitimde iyonlaştırıcı radyasyonun biyolojik özellikleri nelerdir?",
+     "kural": 62
+    },
+    {
+     "soru": "Radyasyon ve radyoaktif madde kullanımı ile ilgili yasal mevzuat eğitimde neler anlatılır?",
+     "kural": 63
+    },
+    {
+     "soru": "Radyasyonla ilgili eğitimde radyasyon hesaplamaları nasıl yapılır?",
+     "kural": 64
+    },
+    {
+     "soru": "Yıllık etkin doz sınırı kaç mSv'den fazla olduğunda çalışma koşulu A olarak sınıflandırılır?",
+     "kural": 50
+    },
+    {
+     "soru": "Radyoaktif madde ve kaynaklarla yapılan eğitim ve araştırma faaliyetlerinde, bu faalıtlardan kaynaklanan radyoaktif tehlikelerden kimleri ve kimleri korumak zorundadır?",
+     "kural": 67
+    },
+    {
+     "soru": "Hasarlı bir radyoaktif kaynak nedeniyle radyoaktif kontaminasyon riski varsa, kaynak çevresi ve ekipmanlar neyle izole edilmelidir?",
+     "kural": 73
+    },
+    {
+     "soru": "Kapalı radyoaktif kaynaklarla çalışırken hangi faktörlere göre uygun önlemler alınmalıdır?",
+     "kural": 74
+    },
+    {
+     "soru": "Radyoaktif kaynaklarla çalışırken ne kadar süreyle çalışmalısın?",
+     "kural": 77
+    },
+    {
+     "soru": "Yüksek aktivitedeki kaynakları kullanırken çalışanlara ve öğrencilere güvenli çalışma koşulları nasıl bildirilmeli?",
+     "kural": 79
+    },
+    {
+     "soru": "Radyoaktif maddeler hangi tür kap ve paketlerde saklanmalıdır?",
+     "kural": 80
+    },
+    {
+     "soru": "Radyoaktif maddeyi belirten etiketlerde hangi bilgiler bulunmalı?",
+     "kural": 81
+    },
+    {
+     "soru": "Kontaminasyon durumunda hangi çözelti bulundurulmalıdır?",
+     "kural": 82
+    },
+    {
+     "soru": "Radyoaktif madde ile çalışmaya başlamadan önce masa üzerine ne koyulmalı ve üzerinde çalışılmalı?",
+     "kural": 83
+    },
+    {
+     "soru": "İşlemler gerekirse hangi tür küvetler içinde ve emici kâğıtlar üzerinde yapılmalıdır?",
+     "kural": 84
+    },
+    {
+     "soru": "Laboratuvarda çalışırken hangi koruyucular kullanılmalıdır?",
+     "kural": 85
+    },
+    {
+     "soru": "İş bitiminde eldivenleri nasıl çıkarmalısın ve kontaminasyon şüphesi varsa nereye atmalısın?",
+     "kural": 86
+    },
+    {
+     "soru": "Laboratuvarda temizlik için ne kullanmalı ve olası kontaminasyon durumunda nereye atmalısın?",
+     "kural": 87
+    },
+    {
+     "soru": "Laboratuvar çalışmaları sonrasında ne yapmalısın?",
+     "kural": 89
+    },
+    {
+     "soru": "Koruyucu giysileri çıkardıktan sonra laboratuvar dışına çıkmadan önce hangi kontroller yapılır?",
+     "kural": 90
+    },
+    {
+     "soru": "Ellerinizde açık yara varsa radyoaktif madde ile çalışabilir misiniz?",
+     "kural": 91
+    },
+    {
+     "soru": "Sıvı radyoaktif maddelerle çalışırken pipetleme işlemini nasıl yapmak yasaktır?",
+     "kural": 92
+    },
+    {
+     "soru": "Elektrik düğmeleri ve kapı kolları gibi sık temas edilen alanların kontamine olmaması için ne yapmalıyız?",
+     "kural": 93
+    },
+    {
+     "soru": "Laboratuvarda keskin uçlu veya kırık ve çatlak malzemeler kullanmak yerine ne yapmalıyız?",
+     "kural": 94
+    },
+    {
+     "soru": "Çalıştığım şişenin karışıklığa yol açmaması ve kolay açılabilmesi için ne yapmalıyım?",
+     "kural": 95
+    },
+    {
+     "soru": "Laboratuvarda olası kontaminasyon, dökülme veya bulaşmayı tespit etmek için nasıl bir kontrol yapmalıyız?",
+     "kural": 96
+    },
+    {
+     "soru": "Temiz alanların sayısını belirlerken ortam sayımını (background radyasyon) nasıl hesaplarız?",
+     "kural": 107
+    },
+    {
+     "soru": "Sayım sonuçlarını hangi birimlerle kaydetmeliyiz?",
+     "kural": 108
+    },
+    {
+     "soru": "Ortam sayımının iki katından fazla radyasyon gösteren bir alana ne yapmalıyız?",
+     "kural": 109
+    },
+    {
+     "soru": "Dekontaminasyon dolabında hangi malzemeler bulunmalıdır?",
+     "kural": 110
+    },
+    {
+     "soru": "Dekontaminasyon dolabının düzeni ve kontrolünden kim sorumludur?",
+     "kural": 111
+    },
+    {
+     "soru": "Sıvı radyoaktif bir madde dökülürse, yayılmasını engellemek için ilk olarak ne yapmalıyız?",
+     "kural": 112
+    },
+    {
+     "soru": "Temizlik işlemi sırasında hangi koruyucu donanımı giymek zorundayım ve bulaşmış malzemeleri nereye koymalıyım?",
+     "kural": 113
+    },
+    {
+     "soru": "Dökülen maddenin üzerindeki bez veya kağıdı aldıktan sonra bulaşma alanını nasıl kurulamalıyız?",
+     "kural": 114
+    },
+    {
+     "soru": "Alan kurutulduktan sonra dekontaminasyon çözeltileriyle nasıl temizleme yapmalıyız?",
+     "kural": 115
+    },
+    {
+     "soru": "Temizleme sonrası havlunun radyasyonunu nasıl kontrol ederim ve hangi değer bulaşma olduğunu gösterir?",
+     "kural": 116
+    },
+    {
+     "soru": "Temizleme sırasında bulaşma tespit edilirse ne yapmalıyız?",
+     "kural": 117
+    },
+    {
+     "soru": "Temizleme sırasında hangi tür temizleyici sıvı kullanılabilir ve hangilerinden kaçınılmalıdır?",
+     "kural": 118
+    },
+    {
+     "soru": "Temizlik işlemi bittikten sonra ne yapmak zorunludur?",
+     "kural": 119
+    },
+    {
+     "soru": "Temizleme ve silme testi ne zaman sona erer?",
+     "kural": 120
+    },
+    {
+     "soru": "Oluşan radyoaktif atıklar hangi yönetmelik uyarınca bertaraf edilmelidir?",
+     "kural": 121
+    },
+    {
+     "soru": "Dekontaminasyon çözeltileri olarak hangi malzemeler kullanılabilir?",
+     "kural": 122
+    },
+    {
+     "soru": "Dekontaminasyon işlemlerinde hangi malzemeler ve araçlar kullanılır?",
+     "kural": 123
+    },
+    {
+     "soru": "Deneysel çalışmalardan oluşan katı ve sıvı radyoaktif atıkların bertarafında hangi kurallar uygulanmalıdır?",
+     "kural": 124
+    },
+    {
+     "soru": "Laboratuvar çalışmaları sırasında radyoaktif madde ve atığın güvenliğinden kim sorumludur?",
+     "kural": 125
+    },
+    {
+     "soru": "Radyoaktif atık miktarını en aza indirmek için personel ne yapmalıdır?",
+     "kural": 127
+    },
+    {
+     "soru": "Oluşan katı radyoaktif atık homojen özellik göstermiyorsa ne tespit edilip kaydedilmelidir?",
+     "kural": 134
+    },
+    {
+     "soru": "Katı ve sıvı atıklar hakkında hangi bilgiler kaydedilerek depolanmalıdır?",
+     "kural": 135
+    },
+    {
+     "soru": "Hangi tür sıvı atık kanalizasyon sistemine deşarj edilebilir?",
+     "kural": 136
+    },
+    {
+     "soru": "Dekontaminasyon işlemleri hakkında ne tür kayıt tutulmalıdır?",
+     "kural": 137
+    },
+    {
+     "soru": "Katı ve sıvı atıklar depolanırken hangi bilgiler eksiksiz kaydedilmelidir?",
+     "kural": 138
+    },
+    {
+     "soru": "Radyoaktif Atık Yönetimi Şubesi Müdürlüğü'ne teslim edilen atıkların kayıtları nerede saklanmalıdır?",
+     "kural": 139
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lab-isg-yonerge_madde_9_dup2": {
    "hash": "794eed0f605d",
@@ -4062,8 +4935,29 @@
     {
      "soru": "Ekstra kayıt tutmak kimden sorumludur?",
      "kural": 18
+    },
+    {
+     "soru": "Radyoaktif madde üretmek, bulundurmak, ithal etmek veya taşımak için hangi lisans belgelerini kaydetmek zorundasın?",
+     "kural": 2
+    },
+    {
+     "soru": "Radyoaktif atıkları bertaraf tesisine gönderdiğinde hangi kayıt belgelerini tutmalısın?",
+     "kural": 7
+    },
+    {
+     "soru": "Radyasyon ölçüm cihazlarının teknik özellikleri, kalibrasyon, bakım onarım ve kalite kontrol raporlarını kaydetmek zorunlu mu?",
+     "kural": 14
+    },
+    {
+     "soru": "Burada yazılmayan diğer kayıtları tutmak kimden sorumludur?",
+     "kural": 19
+    },
+    {
+     "soru": "Radyoaktif ve nükleer çalışmalarla ilgili her türlü sorun veya acil durumda kime başvurmalısın?",
+     "kural": 21
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lab-isg-yonerge_madde_ek1_dup2": {
    "hash": "b03a54f426f9",
@@ -4243,8 +5137,57 @@
     {
      "soru": "Çoklu prizle aşırı yükleme yapabilir miyim?",
      "kural": 15
+    },
+    {
+     "soru": "Laboratuvarın yangın güvenliği için hangi yönergeye uygun işletilmesi gerekir?",
+     "kural": 1
+    },
+    {
+     "soru": "Sorumlu olduğun laboratuvarın yangın güvenliği için düzenli kontrolleri kim sağlar?",
+     "kural": 2
+    },
+    {
+     "soru": "Yangın tahliye projesi laboratuvarın neresinde bulunmalı?",
+     "kural": 4
+    },
+    {
+     "soru": "Laboratuvarda kim atanmalı?",
+     "kural": 5
+    },
+    {
+     "soru": "Laboratuvarda kolay alevlenici, parlayıcı veya patlayıcı malzeme kullanılıyorsa kullanıcılara nasıl uyarı verilmeli?",
+     "kural": 7
+    },
+    {
+     "soru": "Laboratuvarda yangın çıkarsa ilk müdahaleyi kim yapar veya yaptırır?",
+     "kural": 9
+    },
+    {
+     "soru": "Yangın çıkması durumunda laboratuvarın ne kadar kısa sürede tahliyesi sağlanmalı?",
+     "kural": 10
+    },
+    {
+     "soru": "Laboratuvardaki yangın tesisat sistemlerinde değişiklik yapmak için kime bilgi verilmeli?",
+     "kural": 13
+    },
+    {
+     "soru": "Yangın sistem elemanlarında hasar veya arıza olduğunda hangi birime başvurulur?",
+     "kural": 14
+    },
+    {
+     "soru": "Cihaz kablolarının ve elektrik tesisat kablolarının üzerine ne yapılamaz?",
+     "kural": 16
+    },
+    {
+     "soru": "Laboratuvar çalışanları, öğrencileri ve ziyaretçileri yangın tehlikelerine karşı nasıl tutumda tutulmalı?",
+     "kural": 18
+    },
+    {
+     "soru": "Laboratuvar içinde yangın tehlikesi hakkında hangi işaretler temin edilmeli?",
+     "kural": 20
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lab-isg-yonerge_madde_ek2_dup2": {
    "hash": "6ef85037ab78",
@@ -4444,8 +5387,37 @@
     {
      "soru": "Ders başlamadan önce ekipmanların güvenli kullanımı hakkında kim bilgilendirme yapar?",
      "kural": 20
+    },
+    {
+     "soru": "İTÜ'de hangi tür tesislerin kullanım kuralları bu yönergeyle düzenleniyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu yönerge hangi üniversiteye bağlı tesisleri kapsıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "İTÜ yerleşkelerindeki spor tesislerini kullanırken hangi yönergenin kuralları geçerlidir?",
+     "kural": 3
+    },
+    {
+     "soru": "Bir tesis sorumlusu, sorumlu olduğu tesisle ilgili hangi yönergedeki görevlerini yerine getirir?",
+     "kural": 6
+    },
+    {
+     "soru": "Tesis sorumlusu, yetkinliği olmayan bir işle ilgili bakım veya onarım yapmaz ve bunu kimle ilgili bildirir?",
+     "kural": 9
+    },
+    {
+     "soru": "Tesis sorumlusu, işini yaparken kullandığı malzemeleri ve ekipmanları nasıl kullanmalı?",
+     "kural": 10
+    },
+    {
+     "soru": "Görevli olduğu tesiste can veya mal güvenliğini tehlikeye atan bir durum görürsen kime bildirmen gerekir?",
+     "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

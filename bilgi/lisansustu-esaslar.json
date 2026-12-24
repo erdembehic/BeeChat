@@ -35,7 +35,8 @@
      "soru": "Doktora programına kayıt olma koşulları neler?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_2": {
    "hash": "37617862e34c",
@@ -279,8 +280,69 @@
     {
      "soru": "anabilim dalı başkanı kimdir?",
      "kural": 10
+    },
+    {
+     "soru": "Bir lisansüstü dersin yarıyıl kredi değeri nasıl hesaplanır?",
+     "kural": 18
+    },
+    {
+     "soru": "Yüksek lisans veya doktora tezinde rehberlik yapan öğretim üyesine ne denir?",
+     "kural": 22
+    },
+    {
+     "soru": "Tez çalışmasının niteliği gerektiğinde atanan ikinci danışmana ne denir?",
+     "kural": 23
+    },
+    {
+     "soru": "Bir lisansüstü programın yürütülmesinden sorumlu üç veya beş kişiden oluşan kurula ne denir?",
+     "kural": 20
+    },
+    {
+     "soru": "Bir programın akademik kuruluna ve yürütme kuruluna başkanlık eden öğretim üyesine ne denir?",
+     "kural": 21
+    },
+    {
+     "soru": "Bir akademik yarıyılın ne sürede olduğunu kim belirler?",
+     "kural": 13
+    },
+    {
+     "soru": "Bir lisansüstü programda zorunlu ve seçmeli derslerin yanı sıra ne tür sınav ve çalışmalar bulunur?",
+     "kural": 14
+    },
+    {
+     "soru": "Başkalarının fikirlerini veya eserlerini atıfta bulunmadan kendi eseri gibi göstermeye ne denir?",
+     "kural": 15
+    },
+    {
+     "soru": "Mesai saatleri dışında ve ücretli olarak yapılan lisansüstü öğretim programına ne denir?",
+     "kural": 16
+    },
+    {
+     "soru": "Bir enstitü anabilim veya anasanat dalında lisansüstü ders veren ve tez yöneten öğretim üyelerinden oluşan kurula ne denir?",
+     "kural": 11
+    },
+    {
+     "soru": "Bir program için akademik kurulu kurulduğunda, bu kurulun ne işe yaradığını anlatabilir misiniz?",
+     "kural": 19
+    },
+    {
+     "soru": "Öğrenci kabul komisyonunda en az kaç asil ve kaç yedek öğretim üyesi bulunmalıdır?",
+     "kural": 24
+    },
+    {
+     "soru": "Bir öğretim üyesi en fazla kaç yıl görev yapabilir?",
+     "kural": 26
+    },
+    {
+     "soru": "Komite kaç kişiden oluşur ve kimler tarafından seçilir?",
+     "kural": 27
+    },
+    {
+     "soru": "Yeterlik ve ön yeterlik sınavlarını kim düzenler ve yürütür?",
+     "kural": 28
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_3": {
    "hash": "0b9346a3b794",
@@ -334,7 +396,8 @@
      "soru": "Başarısız olursa üniversiteden ayrılabilir miyim?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_4": {
    "hash": "8a1030ad3f08",
@@ -440,8 +503,21 @@
     {
      "soru": "Eş danışman olabilir miyim?",
      "kural": 5
+    },
+    {
+     "soru": "Tez danışmanı atanması için program yürütme kurulu hangi tarihe kadar ismi enstitüye iletmelidir?",
+     "kural": 2
+    },
+    {
+     "soru": "Tez danışman atanmasının kesinleşmesi için hangi haftanın sonunda enstitü yönetim kurulu onayı gerekir?",
+     "kural": 3
+    },
+    {
+     "soru": "Eş danışman atanmak için hangi unvana sahip olmalıdır?",
+     "kural": 10
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_5": {
    "hash": "1e9e036f5707",
@@ -509,7 +585,8 @@
      "soru": "Başka üniversiteden alınan dersler şartlı mı?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_6": {
    "hash": "59b95fdc8239",
@@ -690,8 +767,45 @@
     {
      "soru": "Tezimi reddedilirse okuldan çıkarıldı mıyım?",
      "kural": 11
+    },
+    {
+     "soru": "Yüksek lisans tezi mavi ciltle birlikte tekrar sunulmak için neye ek olarak ihtiyaç duyar?",
+     "kural": 5
+    },
+    {
+     "soru": "Tez savunması sırasında karar aşamasında kimler dışarı çıkmalıdır?",
+     "kural": 10
+    },
+    {
+     "soru": "Tezinde düzeltme yapması gereken bir öğrenciye bu işlem için en fazla kaç ay süre verilir?",
+     "kural": 12
+    },
+    {
+     "soru": "Üç aylık düzeltme süresi sonunda tezini düzeltemeyen bir öğrenciye en fazla iki ay daha süre verilebilmesi için ne gerekir?",
+     "kural": 13
+    },
+    {
+     "soru": "Düzeltilmiş tezi enstitüye teslim etmek için kimden onay almak gerekir ve bu tez kime önünde yeniden savunulur?",
+     "kural": 14
+    },
+    {
+     "soru": "Savunma sınavında tezi reddedilen veya süresi sonunda düzeltilmiş tezi teslim etmeyen öğrencinin üniversite ile ilişkisi nasıl kesilir?",
+     "kural": 15
+    },
+    {
+     "soru": "Tez savunması sırasında komisyon üyeleri ve öğrenci hangi etik hususlara uymak zorundadır?",
+     "kural": 16
+    },
+    {
+     "soru": "Anabilim veya anasanat dalları mezuniyet koşullarının dışında ilave şartlar koymak istiyorsa ne yapmak zorundadır?",
+     "kural": 17
+    },
+    {
+     "soru": "Tez çalışmasının başarısız olduğu konusunda öğrenci ve danışmanın ortak talep yazısıyla tezsiz yüksek lisans diploması almak için en erken hangi dönem sonunda başvurulabilir?",
+     "kural": 18
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_7": {
    "hash": "6009d29514cb",
@@ -741,7 +855,8 @@
      "soru": "Tezsiz yüksek lisans programını hangi öğretim türlerinde okuyabilirim?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_8": {
    "hash": "ed6eafd56301",
@@ -832,8 +947,21 @@
     {
      "soru": "Mezun olabilmek için ne kadar not ortalaması ve hangi dersi bitirmem lazım?",
      "kural": 7
+    },
+    {
+     "soru": "Birinci öğretim tezsiz yüksek lisans programının ikinci dönemindeki projeye kredi veriliyor mu?",
+     "kural": 2
+    },
+    {
+     "soru": "Diğer lisansüstü programlardan ders almak için danışmanımın onayına mı ihtiyacım var?",
+     "kural": 5
+    },
+    {
+     "soru": "Dersleri ve dönem projesini başarıyla bitirip not ortalamamı en az 3.00 tutarsam daha kısa sürede mezun olabilir miyim?",
+     "kural": 9
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_9": {
    "hash": "71dc6d07789c",
@@ -935,8 +1063,25 @@
     {
      "soru": "Başarısız olursam veya sürem dolarsa üniversiteden çıkarılamıyor muyum?",
      "kural": 6
+    },
+    {
+     "soru": "İkinci öğretim tezsiz yüksek lisans programı, bir takvim yılına sığdırmak için kaç dönem olarak düzenlenebilir?",
+     "kural": 7
+    },
+    {
+     "soru": "Üç dönem olarak düzenlenen programda, bir dönem süresi akademik yarıyılından kısa olabilir mi?",
+     "kural": 8
+    },
+    {
+     "soru": "Üç dönemlik düzenlemede, bir dönemdeki bir dersin toplam kredi saati akademik yarıyıldaki bir dersin toplam kredi saatiyle nasıl belirlenir?",
+     "kural": 9
+    },
+    {
+     "soru": "Dönem projesi kredisi kaç olup, nasıl değerlendirilir?",
+     "kural": 10
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_10": {
    "hash": "98973aaf7823",
@@ -1002,8 +1147,17 @@
     {
      "soru": "Ne zaman başvurabilirim?",
      "kural": 4
+    },
+    {
+     "soru": "Tezsiz yüksek lisans programından tezli yüksek lisans programına geçiş yapmak için en erken hangi yarıyıl sonunda ve en az kaç kredi almış olmalıyım?",
+     "kural": 6
+    },
+    {
+     "soru": "Tezsiz yüksek lisans programında aldığım dersler, enstitü yönetim kurulu kararıyla tezli yüksek lisans programındaki derslerin yerine geçebilir mi?",
+     "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_11": {
    "hash": "3d7cbc3d07f0",
@@ -1088,8 +1242,17 @@
     {
      "soru": "Başka bölümden ders seçebilir miyim?",
      "kural": 1
+    },
+    {
+     "soru": "Başka bir üniversitede en fazla kaç tane ders alabilirim?",
+     "kural": 6
+    },
+    {
+     "soru": "Başka bir üniversiteden ders almak için o ders ITÜ'de açılmış olabilir mi?",
+     "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_12": {
    "hash": "2fda33fd4025",
@@ -1166,8 +1329,17 @@
     {
      "soru": "Başka üniversiteden hocam olabilir mi?",
      "kural": 6
+    },
+    {
+     "soru": "Tez danışmanı atanması en geç hangi tarihe kadar tamamlanmalıdır?",
+     "kural": 1
+    },
+    {
+     "soru": "Eş danışman atanması için ne gereklidir?",
+     "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_13": {
    "hash": "b93ea7dd49e8",
@@ -1301,8 +1473,37 @@
     {
      "soru": "Danışman sınavda oy kullanabilir mi?",
      "kural": 10
+    },
+    {
+     "soru": "Doktora yeterlik sınavlarını kim düzenler ve yürütür?",
+     "kural": 2
+    },
+    {
+     "soru": "Doktora yeterlik komitesi nasıl kurulur?",
+     "kural": 3
+    },
+    {
+     "soru": "Enstitü anabilim dalı başkanı komitede yoksa komiteye başkan kim olur?",
+     "kural": 7
+    },
+    {
+     "soru": "Farklı alanlardaki sınavları hazırlamak, uygulamak ve değerlendirmek için kurulan sınav jürisinde en az kaç kişi bulunur ve bunlardan biri kim olmalıdır?",
+     "kural": 8
+    },
+    {
+     "soru": "Doktora yeterlik komitesinin başkanı kim olur?",
+     "kural": 12
+    },
+    {
+     "soru": "Enstitü anabilim dalı başkanı komitede yoksa komiteye başkan kim seçilir?",
+     "kural": 13
+    },
+    {
+     "soru": "Yeterlik sınavı toplantılarına kimler katılabilir?",
+     "kural": 14
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_14": {
    "hash": "0333f3f0f9f7",
@@ -1510,8 +1711,73 @@
     {
      "soru": "Sınava girmezsem hakkımı kaybeder miyim?",
      "kural": 19
+    },
+    {
+     "soru": "Doktora yeterlik sınavının yazılı kısmının kapsamını kim belirler ve kimin onayıyla ilan edilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Eş danışmanı olan bir öğrencinin doktora yeterlik sınavı jürisinde hangi danışman yer alır?",
+     "kural": 6
+    },
+    {
+     "soru": "Doktora yeterlik sınavının birinci ve ikinci sınavlarının ağırlığı nasıl belirlenir?",
+     "kural": 8
+    },
+    {
+     "soru": "Doktora yeterlik sınavında yazılı sınavın toplam sınav içindeki yüzde kaç oranında etkisi vardır?",
+     "kural": 9
+    },
+    {
+     "soru": "Doktora yeterlik sınavında sözlü sınavın toplam sınav içindeki yüzde kaç oranında etkisi vardır?",
+     "kural": 10
+    },
+    {
+     "soru": "Doktora yeterlik sınavının yazılı kısmında öğrenciye sorulan soru sayısı, cevaplanması istenen soru sayısından fazla olmalı mı?",
+     "kural": 12
+    },
+    {
+     "soru": "Sınav jürileri sınav sonuçlarını en geç kaç gün sonra doktora yeterlik komitesine iletir?",
+     "kural": 13
+    },
+    {
+     "soru": "Doktora yeterlik sınavında öğrencinin başarılı veya başarısız olduğuna karar veren kimdir?",
+     "kural": 14
+    },
+    {
+     "soru": "Doktora yeterlik sınavı sonrası karar, sınavı izleyen kaç gün içinde enstitüye bildirilir?",
+     "kural": 15
+    },
+    {
+     "soru": "Bir önceki sınavda başarılı olduğunuz bir sınavdan notunuzu yükseltmek için tekrar sınava girebilir misiniz?",
+     "kural": 17
+    },
+    {
+     "soru": "Doktora yeterlik sınavında tekrar girip not yükseltmeyi seçerseniz, hangi notun geçerli sayılır?",
+     "kural": 18
+    },
+    {
+     "soru": "Ders yükünü tamamlamış bir öğrencinin, toplam kredisinin üçte birini geçmeyecek şekilde fazladan ders alması isteyebilir mi?",
+     "kural": 20
+    },
+    {
+     "soru": "Tezini savunabilmek için istenen fazladan dersleri başarıyla tamamlamak zorunda mısınız?",
+     "kural": 21
+    },
+    {
+     "soru": "Doktora yeterlik sınavı hangi iki bölümden oluşur?",
+     "kural": 22
+    },
+    {
+     "soru": "Doktora yeterlik sınavları hangi gün ve saatlerde yapılır?",
+     "kural": 23
+    },
+    {
+     "soru": "Doktora yeterlik sınavının yazılı kısmı kaç ayrı sınavdan oluşur?",
+     "kural": 24
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_15": {
    "hash": "8a797c561631",
@@ -1586,7 +1852,8 @@
      "soru": "Komite üyeleri seçilirken neye dikkat edilmeli?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_16": {
    "hash": "03d1f658d1a3",
@@ -1656,8 +1923,17 @@
     {
      "soru": "Çalışma planımı aylık mı hazırlamalıyım?",
      "kural": 4
+    },
+    {
+     "soru": "Doktora tez önerisi hangi formatta hazırlanmalıdır?",
+     "kural": 3
+    },
+    {
+     "soru": "Doktora tez önerisindeki çalışma planına neler dahil edilmelidir?",
+     "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_17": {
    "hash": "d3cb16a77606",
@@ -1743,7 +2019,8 @@
      "soru": "Tezi teslim etmek için kaç rapor lazım?",
      "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_18": {
    "hash": "1b0458fa8d77",
@@ -1936,8 +2213,45 @@
     {
      "soru": "Doktora tez aşamasında mı bu işlem yapılıyor?",
      "kural": 19
+    },
+    {
+     "soru": "Doktora tezin siyah cilt versiyonunu teslim ederken birlikte neyi de tekrar sunman gerekiyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Anabilim dalın mezuniyet şartı olarak belirlenen minimum yayın kriterinin üzerinden daha yüksek bir yayın kriteri koyabilmesi için hangi birimlerin onayını alması gerekir?",
+     "kural": 7
+    },
+    {
+     "soru": "Tezindeki düzeltmeleri altı ay içinde yapamayan bir öğrenciye en fazla iki ay ek süre verilebilmesi için ne şartın olması gerekir?",
+     "kural": 10
+    },
+    {
+     "soru": "Düzeltme süresi sonunda danışman onaylı tezini enstitüye teslim eden bir öğrenci, bu tezi kimle birlikte yeniden savunur?",
+     "kural": 11
+    },
+    {
+     "soru": "Tez sınavında tezi reddedilen veya belirtilen sürede düzeltilmiş tezi teslim etmeyen bir doktora öğrencisine ne olur?",
+     "kural": 12
+    },
+    {
+     "soru": "Doktora tez sınavında jüri üyelerinin sorularından sonra dinleyicilerin de soru sorup soramayacağını kim belirler?",
+     "kural": 14
+    },
+    {
+     "soru": "Tez sınavının karar aşamasında dinleyiciler ne yapmalıdır?",
+     "kural": 15
+    },
+    {
+     "soru": "Doktora tezinizi teslim edebilmek için uluslararası bir dergede yayımlanmış veya kabul edilmiş bir makaleye ek olarak ne yapmış olmanız gerekir?",
+     "kural": 16
+    },
+    {
+     "soru": "Sosyal Bilimler Enstitüsüne bağlı bir anabilim dalında doktora yapıyorsanız, tezinizi teslim edebilmek için uluslararası indeksli ve hakemli bir dergede ne yapmış olmanız gerekir?",
+     "kural": 17
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_19": {
    "hash": "56976b9027a1",
@@ -2000,8 +2314,13 @@
     {
      "soru": "Başarısız olursam üniversiteyle ilişkim kesilir mi?",
      "kural": 5
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi'nde başka bir lisansüstü programından ders almak istiyorsam bunu yapabilir miyim?",
+     "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_20": {
    "hash": "c7eab499401b",
@@ -2065,7 +2384,8 @@
      "soru": "Danışmanım yoksa üçüncü yarıyıldan sonra ders kaydı yapabilir miyim?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_21": {
    "hash": "609ec20ea6be",
@@ -2124,8 +2444,13 @@
     {
      "soru": "Yeni kriter ne zaman geçerli olur?",
      "kural": 4
+    },
+    {
+     "soru": "Bir anasanat dalı mezuniyet için gerekli yayın sayısından daha fazla yayın istiyorsa, bu kararı nasıl enstitüye sunmalı?",
+     "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_22": {
    "hash": "d1548c141aee",
@@ -2257,8 +2582,17 @@
     {
      "soru": "tezimi iptal edip tezsiz lisansüstü diploması alabilir miyim?",
      "kural": 11
+    },
+    {
+     "soru": "Sanatta yeterlik tezi savunmasında tezim reddedilirse veya düzeltme süresinin sonunda düzeltilmiş tezi enstitüye teslim etmezsem üniversite ile ilişkimi nasıl kesilir?",
+     "kural": 6
+    },
+    {
+     "soru": "Sanatta yeterlik tezi başvurusunu en erken hangi yarıyıl sonunda yapabilirim?",
+     "kural": 12
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_23": {
    "hash": "341ba121a420",
@@ -2371,8 +2705,21 @@
     {
      "soru": "Hazırlık dersleriyle birlikte diğer dersler alabilir miyim?",
      "kural": 2
+    },
+    {
+     "soru": "Lisansüstü bilimsel hazırlık programına hangi şartlarla kabul edilebilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Lisans eğitiminde DD, DD+, DC veya DC+ notu alan bir öğrenci bilimsel hazırlık programında başarılı sayılır mı?",
+     "kural": 6
+    },
+    {
+     "soru": "Bilimsel hazırlık programında en fazla kaç yıl süreyle kayıtlı olabilirsiniz?",
+     "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_24": {
    "hash": "c783acbac169",
@@ -2496,8 +2843,25 @@
     {
      "soru": "Aldığım dersler daha sonra ders sayısının yarısından fazla olabilir mi?",
      "kural": 12
+    },
+    {
+     "soru": "Özel öğrenci olarak kabul edilince, İstanbul Teknik Üniversitesi'nin lisansüstü programlarına kayıt olabilir miyim?",
+     "kural": 6
+    },
+    {
+     "soru": "Özel öğrenci olarak derslere devam ederken hangi akademik imkanlardan yararlanabilirim?",
+     "kural": 8
+    },
+    {
+     "soru": "Özel öğrenci olarak hangi yönetmeliklere ve esaslara uymam gerekir?",
+     "kural": 9
+    },
+    {
+     "soru": "Dönem sonunda başarı durumumu gösteren bir belge alabilir miyim?",
+     "kural": 10
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_25": {
    "hash": "1be495e867c7",
@@ -2533,7 +2897,8 @@
      "soru": "Sadece lisans diplomasımla doktora başvurabilir miyim?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_26": {
    "hash": "399e00f8a592",
@@ -2572,7 +2937,8 @@
      "soru": "Başvuru tarihlerini nereden takip edebilirim?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_27": {
    "hash": "0b36b363f9fb",
@@ -2608,7 +2974,8 @@
      "soru": "Aynı yarıyılda en fazla kaç farklı programa başvurabilirim?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_28": {
    "hash": "266b32252b62",
@@ -2791,8 +3158,45 @@
     {
      "soru": "Yabancı öğrenci iki yarıyıl içinde ALES puanını getirmezse ne olur?",
      "kural": 21
+    },
+    {
+     "soru": "Lisans mezunu bir öğrenci doktora programına başvurmak için en az kaç ALES puanı almış olmalı?",
+     "kural": 10
+    },
+    {
+     "soru": "Doktora programına başvurmak için adayın hangi diplomanın olması gerekir?",
+     "kural": 13
+    },
+    {
+     "soru": "Konservatuvar veya güzel sanatlar fakültesinden mezun olan bir öğrenci, ALES sınavına girmeden hangi programlara başvurabilir?",
+     "kural": 14
+    },
+    {
+     "soru": "Daha önce doktora programına kayıt olan bir öğrenci, yeni bir lisansüstü programa başvururken kullandığı eski ALES puanının kaç puan olması gerekir?",
+     "kural": 16
+    },
+    {
+     "soru": "Kabul aldığı programın istediği ALES puanını belgelemek için öğrenciye kaç süre verilir?",
+     "kural": 20
+    },
+    {
+     "soru": "Lisans mezunu bir öğrenci yüksek lisans programına başvurmak için en az kaç not ortalamasına sahip olmalı?",
+     "kural": 3
+    },
+    {
+     "soru": "Yüksek lisans mezunu bir öğrenci doktora programına başvururken hangi değerlendirmelere tabi tutulur?",
+     "kural": 5
+    },
+    {
+     "soru": "Tezsiz yüksek lisans programlarına başvuran öğrencilerden ALES puanı istenip istenmeyeceğini kim belirler?",
+     "kural": 7
+    },
+    {
+     "soru": "ALES yerine hangi uluslararası sınav puanları kullanılabilir?",
+     "kural": 9
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_29": {
    "hash": "60cd07e919b8",
@@ -2835,7 +3239,8 @@
      "soru": "Yeni program açılışına kim karar verir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_30": {
    "hash": "cf9488c5f9d8",
@@ -2906,7 +3311,8 @@
      "soru": "Kaç tane referans mektubu vermem lazım?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_31": {
    "hash": "68074bb32c85",
@@ -2942,7 +3348,8 @@
      "soru": "Başvuruların incelenmesinden kim sorumlu?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_32": {
    "hash": "ca38cab11c4a",
@@ -2985,7 +3392,8 @@
      "soru": "İngilizce yeterlik sınavından başarılı olmamışsam yüksek lisansa başlayabilir miyim?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_33": {
    "hash": "77fc5421d47c",
@@ -3035,7 +3443,8 @@
      "soru": "Belirtilen sürede İngilizceyi belgelemezsem üniversiteden çıkarılamam mı?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_34": {
    "hash": "b66da048ff2b",
@@ -3251,8 +3660,65 @@
     {
      "soru": "Kayıt olurken bu isteği nereye söylemeliyim?",
      "kural": 24
+    },
+    {
+     "soru": "Lisansüstü eğitime başlayacak öğrencilerin kabul ve kayıt işlemleri hangi takvime göre yapılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Adaylara soru sorma ve mülakat notu vermede kim yetkilidir?",
+     "kural": 4
+    },
+    {
+     "soru": "Karar aşamasında, öğrenci kabul komisyonu üyesi olmayan dinleyiciler ne olur?",
+     "kural": 5
+    },
+    {
+     "soru": "Asıl ve yedek adayların listesi nasıl belirlenir ve kimler tarafından programlara yerleştirilir?",
+     "kural": 7
+    },
+    {
+     "soru": "Güz döneminde yüksek lisans programına başvuran ITÜ mezunları, hangi derecelerle bitirdiği takdirde kontenjan dışı kabul edilebilirler?",
+     "kural": 11
+    },
+    {
+     "soru": "Komisyon üyeleri ve adaylar mülakat ve sözlü sınavlarda hangi etik hususlara uyarlar?",
+     "kural": 12
+    },
+    {
+     "soru": "Ana dili İngilizce olan bir ülkeden lise, lisans veya yüksek lisans diploması olan adaylardan hangi belge istenmez?",
+     "kural": 13
+    },
+    {
+     "soru": "Lisansüstü eğitime başvuran adaylar hangi ölçütlere göre değerlendirilir?",
+     "kural": 15
+    },
+    {
+     "soru": "Adayların sıralanmasında ALES puanının ağırlığı en az yüzde kaç olmalıdır?",
+     "kural": 16
+    },
+    {
+     "soru": "Adayların sıralanmasında ALES puanının ağırlığı en az yüzde kaç olmalıdır?",
+     "kural": 17
+    },
+    {
+     "soru": "Adayların sıralanmasında ALES puanının ağırlığı en az yüzde kaç olmalıdır?",
+     "kural": 18
+    },
+    {
+     "soru": "Asıl ve yedek adayların listesi nasıl belirlenir ve kimlere iletilir?",
+     "kural": 19
+    },
+    {
+     "soru": "Mezuniyet ortalaması kayıt kabulü için ön şart ise, henüz mezun olmamış son sınıf öğrencilerinin mezuniyet ortalaması hangi tarihteki not ortalaması olarak hesaplanır?",
+     "kural": 20
+    },
+    {
+     "soru": "Bu maddeye göre belirtilen adaylar talepleri halinde hangi maddenin hükümlerinden de yararlanabilirler?",
+     "kural": 23
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_35": {
    "hash": "1d404130dd5d",
@@ -3343,8 +3809,17 @@
     {
      "soru": "Hangi şartlar aranıyor?",
      "kural": 1
+    },
+    {
+     "soru": "Yatay geçiş başvuruları hangi tarihlerde yapılır?",
+     "kural": 5
+    },
+    {
+     "soru": "Yatay geçiş başvurularını hangi birimden alınır?",
+     "kural": 9
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_36": {
    "hash": "6e17a06b2f6d",
@@ -3462,8 +3937,13 @@
     {
      "soru": "Başka bir yükseköğretim kurumundan aldığım dersler aktarılabilir mi?",
      "kural": 8
+    },
+    {
+     "soru": "Başka bir yüksek lisans programına geçiş yapmak için hangi şartları sağlamalıyım?",
+     "kural": 10
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_37": {
    "hash": "71202c306f66",
@@ -3569,8 +4049,25 @@
     {
      "soru": "Toplamda kaç yıl doktora okuyabilirim?",
      "kural": 3
+    },
+    {
+     "soru": "Başka bir üniversitedeki not ortalamam ve okulum dikkate alınarak doktora programımı ITÜ'ye yatay aktarabilir miyim?",
+     "kural": 7
+    },
+    {
+     "soru": "Başka bir yerde geçirdiğim doktora süresiyle birlikte ITÜ'de en fazla kaç yıl doktora eğitimi alabilirim?",
+     "kural": 8
+    },
+    {
+     "soru": "Başka bir üniversiteden aldığım ve en az BB alarak geçtiğim bir dersi ITÜ'de muaf olarak geçirebilmek için hangi kurumların onayını almalıyım?",
+     "kural": 9
+    },
+    {
+     "soru": "Yurtdışındaki bir üniversitede en az bir yarıyıl okuyup başarıyla tamamladıysam ITÜ lisansüstü programına yatay geçiş yapabilir miyim?",
+     "kural": 10
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_38": {
    "hash": "000a39c43512",
@@ -3656,7 +4153,8 @@
      "soru": "Kredi ve projeyi bitirmezsem üniversiteden çıkarılamam mı?",
      "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_39": {
    "hash": "d2740fdf5691",
@@ -3731,7 +4229,8 @@
      "soru": "İki sene içinde tezim bitmezse ne olur?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_40": {
    "hash": "93543894d31f",
@@ -3774,7 +4273,8 @@
      "soru": "Farklı bir bölümden yüksek lisansa geçebilir miyim?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_41": {
    "hash": "4791d0965728",
@@ -3856,7 +4356,8 @@
      "soru": "Yurtdışında yaşayan Türk olarak ALES yerine başka sınav kullanabilir miyim?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_42": {
    "hash": "29563123f6d3",
@@ -3906,7 +4407,8 @@
      "soru": "Kayıt süresi ilan edilmezse ne olur?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_43": {
    "hash": "a3e210a36558",
@@ -3964,7 +4466,8 @@
      "soru": "Tez aşamasındayken neye kayıt olurum?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_44": {
    "hash": "a2ddacc5c260",
@@ -4000,7 +4503,8 @@
      "soru": "Akademik takvimde ne yazıyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_45": {
    "hash": "90704d7276c8",
@@ -4049,7 +4553,8 @@
      "soru": "Kayıt bitiminde üçten az öğrenci olan dersler ne olur?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_46": {
    "hash": "d2c3e25f85a4",
@@ -4128,7 +4633,8 @@
      "soru": "Program çıktıları kim tarafından belirlenir?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_47": {
    "hash": "e7fdf929fa61",
@@ -4167,7 +4673,8 @@
      "soru": "Ders kredisi kim tarafından kesinleştirilir?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_48": {
    "hash": "9fd83e48a674",
@@ -4242,7 +4749,8 @@
      "soru": "Diploma ekimde AKTS kredi sistemi mi geçerli?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_49": {
    "hash": "90be7420e731",
@@ -4331,8 +4839,21 @@
     {
      "soru": "Bir kerede en fazla kaç yarıyıl izin alabilirim?",
      "kural": 1
+    },
+    {
+     "soru": "Enstitü yönetim kurulu kararı ve Yükseköğretim Kurulu tarafından onaylanan haklı nedenlerle, bir defada en çok kaç yarıyıl ve toplam olarak en çok kaç yarıyıl izin alabilirim?",
+     "kural": 5
+    },
+    {
+     "soru": "İzin almak istediğim yarıyılın kaçıncı haftasının sonuna kadar başvurumu yapmalı, nedenimi açıklamalı ve belgelerimi sunmalıyım?",
+     "kural": 6
+    },
+    {
+     "soru": "Hastalığımın devam etmesi nedeniyle izin istiyorsam, Enstitü Yönetim Kurulu tarafından değerlendirilerek azami öğretim süresinden sayılmadan en fazla kaç yarıyıl izin alabilirim?",
+     "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_50": {
    "hash": "b7de007376e6",
@@ -4389,7 +4910,8 @@
      "soru": "İzin başvuruda ne gibi belgeler sunmalıyım?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_51": {
    "hash": "629e04d299ee",
@@ -4435,7 +4957,8 @@
      "soru": "İzinim ders süresinden çıkıyor mu?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_52": {
    "hash": "182cf7a17d8c",
@@ -4504,7 +5027,8 @@
      "soru": "Kariyer dersi seçmeli mi?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_53": {
    "hash": "70fd3d729ec3",
@@ -4582,7 +5106,8 @@
      "soru": "İki kariyer dersi alırsam ne olur?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_54": {
    "hash": "967a9f8ea390",
@@ -4695,8 +5220,25 @@
     {
      "soru": "Dersi kim koordine eder?",
      "kural": 3
+    },
+    {
+     "soru": "Yüksek lisans seminer dersinin kodu nedir?",
+     "kural": 2
+    },
+    {
+     "soru": "Doktora seminer dersinin kodu nedir ve bu dersi kimin yürüttüğü?",
+     "kural": 4
+    },
+    {
+     "soru": "Doktora seminer dersinin yürütülmesinden sorumlu olan ders koordinatörü kim tarafından atanır?",
+     "kural": 5
+    },
+    {
+     "soru": "Ders koordinatörü, öğrencilerin sunumlarının organizasyonu ve takibinden sorumludur mu?",
+     "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_55": {
    "hash": "f8f78a346652",
@@ -4782,7 +5324,8 @@
      "soru": "Bu dersler kredili mi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_56": {
    "hash": "930ebebbc3cf",
@@ -4828,7 +5371,8 @@
      "soru": "Ders kuralları bana nasıl duyurulacak?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_57": {
    "hash": "f924c2bf5baf",
@@ -4874,7 +5418,8 @@
      "soru": "Süreyi geçerseniz itirazım dikkate alınır mı?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_58": {
    "hash": "fe1aee68d428",
@@ -4994,8 +5539,29 @@
     {
      "soru": "BA notu kaç puan değerinde?",
      "kural": 3
+    },
+    {
+     "soru": "İyi üzeri ders için harf notu ve katsayı nedir?",
+     "kural": 4
+    },
+    {
+     "soru": "İyi ders için harf notu ve katsayı nedir?",
+     "kural": 5
+    },
+    {
+     "soru": "Koşullu geçer ders için CB harf notunun katsayısı kaçtır?",
+     "kural": 7
+    },
+    {
+     "soru": "Koşullu geçer ders için CC+ harf notunun katsayısı kaçtır?",
+     "kural": 8
+    },
+    {
+     "soru": "Lisansüstü programlardaki dersler hangi not sistemine göre değerlendirilir?",
+     "kural": 12
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_59": {
    "hash": "cccbe41b377d",
@@ -5030,7 +5596,8 @@
      "soru": "Dönem içindeyken dersimi tekrar alabilir miyim?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_60": {
    "hash": "14a889e72ac6",
@@ -5155,8 +5722,13 @@
     {
      "soru": "Yeterlik komitesi ne iş yapıyor?",
      "kural": 10
+    },
+    {
+     "soru": "Danışman komisyonunda değişiklik yapmak için anabilim dalı başkanının görüşü ve enstitü yönetim kurulu kararı gerekli mi?",
+     "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_61": {
    "hash": "46a4a46bd028",
@@ -5192,7 +5764,8 @@
      "soru": "Enstitü yönetim kurulu onay vermediğinde ders verilebilir mi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_62": {
    "hash": "096ae8fc4707",
@@ -5255,8 +5828,17 @@
     {
      "soru": "Yeni bir bölüm açmak için Senato onayı gerekir mi?",
      "kural": 3
+    },
+    {
+     "soru": "Yeni bir yüksek lisans ya da doktora programı açmak ya da mevcut bir programdaki dersleri değiştirmek için kimler öneri yapabilir?",
+     "kural": 4
+    },
+    {
+     "soru": "Bir yüksek lisans ya da doktora programı açmak ya da programdaki dersleri değiştirmek için hangi kurumların onayı gerekir?",
+     "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_63": {
    "hash": "c848cce714f9",
@@ -5318,7 +5900,8 @@
      "soru": "Program başarısı raporu kime sunulur?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_64": {
    "hash": "c69112e6ca08",
@@ -5417,8 +6000,13 @@
     {
      "soru": "Danışmanım beni nasıl yönlendirmeli?",
      "kural": 1
+    },
+    {
+     "soru": "Doktora öğrencisinin dönem raporlarını hazırlaması konusunda danışman öğretim üyesi ne yapmalı?",
+     "kural": 9
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "lisansustu-esaslar_madde_65": {
    "hash": "4a43b567fe31",
@@ -5454,7 +6042,8 @@
      "soru": "Bu esasları kim onayladı?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [
@@ -8373,7 +8962,8 @@
    "yeterlik",
    "kayıt",
    "başvuru",
-   "mezuniyet"
+   "mezuniyet",
+   "bilimsel hazırlık"
   ]
  }
 }

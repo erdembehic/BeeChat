@@ -218,3 +218,19 @@ def parse_links(raw: str, keys: dict[str, str]) -> list[dict]:
 
 def user_message(title: str, label: str, heading: str, text: str) -> str:
     return f'<madde belge="{title}" no="{label}" baslik="{heading}">\n{text}\n</madde>'
+
+
+ASK_SYSTEM = """Bir üniversite mevzuatının maddesinden çıkarılmış numaralı kurallar veriliyor. Her kural için, yanıtı o kural olan \
+BİR kısa soru yaz: öğrencinin günlük dilinde, resmî terim yerine onun kelimeleriyle ("mücbir sebep" değil \
+"elimde olmayan bir neden"). Soru tek başına anlaşılsın: hangi durumda olduğunu söylesin ("yurtta kalırken odamı değiştirmek için kime \
+başvururum?"). Kural sayı, süre veya şart içeriyorsa onu sor; yanıtı soruya yazma. Kural yalnızca kurulların, personelin ya da \
+birimlerin iç işleyişiyse o kuralı atla. Yalnızca JSON döndür: {"sorular": [{"soru": "", "kural": 1}]}"""
+
+
+def parse_questions(raw: str, allowed: set[int]) -> list[dict]:
+    rows = json.loads(raw[raw.index("{"): raw.rindex("}") + 1])["sorular"]
+    out = {}
+    for q in rows:
+        if q.get("kural") in allowed and 10 < len(str(q.get("soru", "")).strip()) < 200:
+            out.setdefault(q["kural"], {"soru": str(q["soru"]).strip(), "kural": q["kural"]})
+    return list(out.values())

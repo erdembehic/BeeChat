@@ -35,7 +35,8 @@
      "soru": "Hangi üniversiteye ait bu kurallar?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_2": {
    "hash": "86f7bc0529f5",
@@ -78,7 +79,8 @@
      "soru": "Konservatuvar öğrencileri bu kuralları mı takip ediyor?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_3": {
    "hash": "e3a0e5b7be5d",
@@ -288,8 +290,17 @@
     {
      "soru": "Yaz dersine girip daha önce bitirebilir miyim?",
      "kural": 18
+    },
+    {
+     "soru": "Aynı üniversitede başka bir bölümde sınırlı sayıda ders alıp, diploma yerine geçmeyen bir belge almak için hangi şartı sağlamalıyım?",
+     "kural": 20
+    },
+    {
+     "soru": "Başka bir üniversitedeki aynı düzeydeki bir programa geçmek için hangi esaslar geçerlidir?",
+     "kural": 21
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_5": {
    "hash": "8ca6ee6423ba",
@@ -353,7 +364,8 @@
      "soru": "Değişim programında ücreti nasıl öderim?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_6": {
    "hash": "33adfa45e987",
@@ -590,8 +602,61 @@
     {
      "soru": "Hazırlık sınıfına kayıt olmadan ders alabilir miyim?",
      "kural": 12
+    },
+    {
+     "soru": "Kesin kaydı benim yerime bir başkası yaptırmak istiyorsa, ne yapmalı ve hangi şartlar aranır?",
+     "kural": 6
+    },
+    {
+     "soru": "Üniversite tarafından düzenlenen İngilizce yeterlik sınavına kimler girebilir?",
+     "kural": 7
+    },
+    {
+     "soru": "Güz yarıyılı başlangıcına kadar hangi sınavlardan başarılı olursam lisans öğrencisi olurum?",
+     "kural": 8
+    },
+    {
+     "soru": "Kesin kaydımda sahte belge kullandığım ortaya çıkarsa kaydım ne olur?",
+     "kural": 9
+    },
+    {
+     "soru": "Sahtecilik nedeniyle üniversiteden ayrılmış olan bir kişinin diploması ve diğer belgeleri ne olur?",
+     "kural": 10
+    },
+    {
+     "soru": "Sahtecilik nedeniyle kayıt iptal edilen bir kişinin ödediği ücretler geri ödenir mi?",
+     "kural": 11
+    },
+    {
+     "soru": "Bir öğretim yılının sonunda yaz öğretimi dahil lisans öğretimine başlamaya hak kazanamayan öğrenci, hangi sınavlara girebilir?",
+     "kural": 13
+    },
+    {
+     "soru": "En geç güz yarıyılı başlangıcında yapılan İngilizce yeterlik sınavında başarılı olursam ne olur?",
+     "kural": 14
+    },
+    {
+     "soru": "Aynı eğitim ve öğretim yılında yüksekokulun İngilizce hazırlık öğretiminde yapılan tüm yeterlik sınavlarına kimler girebilir?",
+     "kural": 16
+    },
+    {
+     "soru": "Yatay geçiş için başvuruda bulunmayan adayların üniversite ile ilişkileri ne olur?",
+     "kural": 18
+    },
+    {
+     "soru": "Üniversite Yüksekokulu tarafından yapılan İngilizce hazırlık öğretiminin uygulama esasları kim tarafından düzenlenir?",
+     "kural": 21
+    },
+    {
+     "soru": "Yaz öğretimi sonu sınavı ne anlama gelir?",
+     "kural": 22
+    },
+    {
+     "soru": "Yaz öğretimi sonu sınavında da başarısız olursam ne olur?",
+     "kural": 23
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_7": {
    "hash": "718268b73b77",
@@ -677,7 +742,8 @@
      "soru": "Kayıt yenilemezsem belge alabilir miyim?",
      "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_8": {
    "hash": "f364455a0fa5",
@@ -719,8 +785,13 @@
     {
      "soru": "İtiraz süresi kaç gün?",
      "kural": 2
+    },
+    {
+     "soru": "Fakülte ve bölümlerdeki öğrenci işlemleriyle ilgili kararları kim alır?",
+     "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_9": {
    "hash": "926f089987b6",
@@ -799,7 +870,8 @@
      "soru": "Danışman üniversitede yoksa ne olur?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_10": {
    "hash": "2973feb885c4",
@@ -834,7 +906,8 @@
      "soru": "Kayıp öğrenci kartı için gazete ilanı gerekir mi?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_11": {
    "hash": "58e54b4105db",
@@ -877,7 +950,8 @@
      "soru": "Senato diploma düzenleme talimatını mı belirliyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_12": {
    "hash": "569018a6e08c",
@@ -965,8 +1039,25 @@
     {
      "soru": "Kayıt işlemleri nasıl yapılıyor?",
      "kural": 8
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi'nde üniversite içinden bir bölümden diğerine geçiş yapmak için kontenjanı kim belirler ve kim onaylar?",
+     "kural": 2
+    },
+    {
+     "soru": "Başka bir üniversiteden İstanbul Teknik Üniversitesi'ne bölüm geçişi yapmak için kontenjanı kim belirler?",
+     "kural": 3
+    },
+    {
+     "soru": "Ders intibak işlemleri hangi kurum tarafından ve hangi yönergeye göre yapılır?",
+     "kural": 4
+    },
+    {
+     "soru": "Bölüm veya fakülte geçişi yapmak için hangi İngilizce başarı belgesini veya sınavını tamamlamam gerekiyor?",
+     "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_13": {
    "hash": "851d72835cad",
@@ -1076,8 +1167,13 @@
     {
      "soru": "Diploma alamayan öğrenci eski derslerini tekrar almak zorunda mı?",
      "kural": 9
+    },
+    {
+     "soru": "Bir öğretim yılı hangi dönemlerden oluşur?",
+     "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_14": {
    "hash": "05c06a025b81",
@@ -1322,8 +1418,21 @@
     {
      "soru": "Farklı bölümden denk ders alabilir miyim?",
      "kural": 23
+    },
+    {
+     "soru": "Ek sınav sonucu henüz almamış olduğum veya sınava girme hakkım kazanamadığım bir ders varsa, bu dersi tekrar kaydettirip belirli süre içinde sınava girmek zorunda mıyım?",
+     "kural": 7
+    },
+    {
+     "soru": "Öğretim, derslerin yanı sıra hangi tür çalışmalardan oluşur?",
+     "kural": 18
+    },
+    {
+     "soru": "Öğretim planındaki dersler hangi iki gruba ayrılır?",
+     "kural": 20
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_15": {
    "hash": "e05f59b7105b",
@@ -1440,8 +1549,21 @@
     {
      "soru": "Dersi almak için ön koşulunu bitirmemiş olabilir miyim?",
      "kural": 9
+    },
+    {
+     "soru": "Bölümlerimizdeki derslerin nasıl ve hangi planla verildiğini kim belirler ve kim onaylar?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğretim planına dahil olan staj çalışmaları nasıl ve hangi esaslara göre yapılır?",
+     "kural": 10
+    },
+    {
+     "soru": "Üniversite binaları dışında yapılması gereken ders ve uygulamalar ne kadar sürede ve hangi dönemde yapılabilir?",
+     "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_16": {
    "hash": "8c7176364754",
@@ -1498,7 +1620,8 @@
      "soru": "Bölüme özel derslerin ön koşulları nasıl belirlenir?",
      "kural": null
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_17": {
    "hash": "370d62ac0e5c",
@@ -1618,8 +1741,29 @@
     {
      "soru": "Başka bir üniversiteye de kayıt olabilir miyim?",
      "kural": 7
+    },
+    {
+     "soru": "25 krediden fazla ders almak için en düşük not ortalamam kaç olmalı?",
+     "kural": 2
+    },
+    {
+     "soru": "Tekrar almam gereken dersler çoksa veya dersler çakışırsa, o yarıyıldaki derslerden bazılarını veya hepsini alamam mı?",
+     "kural": 6
+    },
+    {
+     "soru": "Bir yarıyılda en az kaç ve en fazla kaç kredlik ders almalıyım?",
+     "kural": 8
+    },
+    {
+     "soru": "Bir yarıyılda en az 13 kredlik ders yükünün azaltılmasına karar kim verir?",
+     "kural": 10
+    },
+    {
+     "soru": "Bir yarıyılda en az 15 kredlik ders yükünün azaltılmasına karar kim verir?",
+     "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_18": {
    "hash": "05c4bf63373e",
@@ -1683,7 +1827,8 @@
      "soru": "Bitirme projesi nasıl uygulanır?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_19": {
    "hash": "bc106929b740",
@@ -1711,7 +1856,8 @@
      "soru": "Hazırlıkta geçme şartı nedir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_20": {
    "hash": "90e2ca603119",
@@ -1877,8 +2023,53 @@
     {
      "soru": "Muaf olan ders not ortalamama girer mi?",
      "kural": 16
+    },
+    {
+     "soru": "Bir dersteki başarı notu nasıl belirlenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Bağıl değerlendirme yapılırken sınıfın genel başarı düzeyi dikkate alınır mı?",
+     "kural": 2
+    },
+    {
+     "soru": "En az ham not üzerindeki bağıl değerlendirme kimler tarafından belirlenir?",
+     "kural": 3
+    },
+    {
+     "soru": "Notların dağılımı ve sınıf ortalaması göz önünde bulundurularak bağıl değerlendirme kim tarafından yapılır?",
+     "kural": 4
+    },
+    {
+     "soru": "Kredisiz olarak alınan bir dersten başarılı olan öğrenciye hangi not verilir?",
+     "kural": 9
+    },
+    {
+     "soru": "Kredisiz olarak alınan bir dersten başarısız olan öğrenciye hangi not verilir?",
+     "kural": 10
+    },
+    {
+     "soru": "Proje veya tasarım projesi gibi çalışmaları belirlenen sürede bitiremeyen öğrenciye hangi not verilir?",
+     "kural": 12
+    },
+    {
+     "soru": "Proje veya tasarım projesi gibi çalışmanın ne zaman tamamlanacağını kim belirler?",
+     "kural": 13
+    },
+    {
+     "soru": "Üniversite tarafından muaf tutulan dersler için hangi not kullanılır?",
+     "kural": 15
+    },
+    {
+     "soru": "Bir dersteki başarı durumu nasıl belirlenir?",
+     "kural": 17
+    },
+    {
+     "soru": "Çok iyi üzeri BA+ notunun puan değeri kaçtır?",
+     "kural": 18
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_21": {
    "hash": "1c6d866a449c",
@@ -1962,8 +2153,21 @@
     {
      "soru": "Çektigim dersler not ortalamama girer mi?",
      "kural": 8
+    },
+    {
+     "soru": "Birinci veya ikinci sınıfta herhangi bir yarıyıl sonunda ağırlıklı genel not ortalamam 1.80'in altına düştüğümde ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Üçüncü sınıfta ağırlıklı genel not ortalamam 1.90'ın altına düştüğümde ne olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Dördüncü sınıfta ağırlıklı genel not ortalamam 2.00'ın altına düştüğümde ne olur?",
+     "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_22": {
    "hash": "0a3b3f3f78c7",
@@ -2016,7 +2220,8 @@
      "soru": "AA aldığım dersi tekrar edebilir miyim?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_23": {
    "hash": "8280621abd9e",
@@ -2200,8 +2405,53 @@
     {
      "soru": "Onur veya Yüksek Onur öğrencisi olabilir miyim?",
      "kural": 14
+    },
+    {
+     "soru": "Sadece yarıyıl içi çalışmalara göre not verilen dersler kim tarafından belirlenir ve ilan edilir?",
+     "kural": 4
+    },
+    {
+     "soru": "Bir dersin yarıyıl içi notunun nasıl hesaplandığı ve hangi ağırlıklarla hesaplandığı ne zaman ve nerede gösterilmelidir?",
+     "kural": 5
+    },
+    {
+     "soru": "Bir dersin başarı durumunu yeniden değerlendirmesini kim isteyebilir?",
+     "kural": 11
+    },
+    {
+     "soru": "Yarıyıl içi ve yarıyıl sonu not dağılımları kim tarafından ve hangi tarihe göre bölüm başkanlığına teslim edilir?",
+     "kural": 12
+    },
+    {
+     "soru": "Mezuniyet yarıyılında kredi limiti aranılmadan değerlendirilmek için en az kaç kredi ders almış ve başarmış olmalıyım?",
+     "kural": 13
+    },
+    {
+     "soru": "Not ortalamam 3,50 ile 4,00 arasındaysa hangi onur unvanı kazanırım?",
+     "kural": 15
+    },
+    {
+     "soru": "Not ortalamam yeterli olsa bile, not belgemde FF veya VF varsa o yarıyılda onur öğrencisi olabilir miyim?",
+     "kural": 16
+    },
+    {
+     "soru": "Yarıyıl içi başarı notu nasıl hesaplanır?",
+     "kural": 17
+    },
+    {
+     "soru": "Bir dersin final başarı notu nasıl oluşur?",
+     "kural": 18
+    },
+    {
+     "soru": "Yarıyıl içi ve yarıyıl sonu notlarının ders başarı notuna olan katkıları ne zaman ve nasıl öğrenilir?",
+     "kural": 19
+    },
+    {
+     "soru": "Yarıyıl içi ve yarıyıl sonu değerlendirmeleri not belgemde nasıl belirtilir?",
+     "kural": 20
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_24": {
    "hash": "73e566258910",
@@ -2271,8 +2521,13 @@
     {
      "soru": "Mazeretimi kim onaylar?",
      "kural": 5
+    },
+    {
+     "soru": "Mazeretli öğrenci olarak kabul edilmek için hangi esaslar geçerlidir ve bu kararı kim verir?",
+     "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_25": {
    "hash": "8960700c581d",
@@ -2325,7 +2580,8 @@
      "soru": "Diploma projesi sınavı hangi hafta yapılır?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_26": {
    "hash": "009182703a0d",
@@ -2367,7 +2623,8 @@
      "soru": "Arazi derslerinin sınavları farklı yerde olabilir mi?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_27": {
    "hash": "568842be0072",
@@ -2442,7 +2699,8 @@
      "soru": "Sınavın düzenli yapılması için kimler görevlendirilir?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_28": {
    "hash": "4f15053851ee",
@@ -2499,7 +2757,8 @@
      "soru": "Not değişikliği talebi ne kadar sürede sonuçlanır?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_29": {
    "hash": "d4883895b13c",
@@ -2556,7 +2815,8 @@
      "soru": "Proje çalışmaları haftada bir saatse ne kadar kredi alır?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_30": {
    "hash": "1e87fe41f41f",
@@ -2592,7 +2852,8 @@
      "soru": "Belgemde not ortalaması nasıl görünüyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_31": {
    "hash": "fb13f59b8d4b",
@@ -2653,7 +2914,8 @@
      "soru": "Program değiştirsem İngilizce derslerim nasıl hesaplanır?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_32": {
    "hash": "624747c68729",
@@ -2894,8 +3156,73 @@
     {
      "soru": "İki yılı geçen devamsızlığım var, sağlık raporum onaylandıktan sonra tekrar derslere başlayabilir miyim?",
      "kural": 27
+    },
+    {
+     "soru": "İzin almak için ne zaman başvurmalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "Sağlık raporumla izin alabilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Eğitim durdurulursa izin alabilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Afet nedeniyle dersime ara verebilirim mi?",
+     "kural": 5
+    },
+    {
+     "soru": "Tutukluyken izin alabilir miyim?",
+     "kural": 6
+    },
+    {
+     "soru": "Ceza almamış ama mahkûmiyetim varsa izin alabilir miyim?",
+     "kural": 7
+    },
+    {
+     "soru": "Askere gideceğim için izin alabilir miyim?",
+     "kural": 8
+    },
+    {
+     "soru": "Para sorunlarım yüzünden izin alabilir miyim?",
+     "kural": 10
+    },
+    {
+     "soru": "Yarıyılın ortasında izin alabilir miyim?",
+     "kural": 12
+    },
+    {
+     "soru": "Sınav döneminde izin alabilir miyim?",
+     "kural": 13
+    },
+    {
+     "soru": "Yarıyılın ortasında izin alınırsam ne zaman izinli sayılırım?",
+     "kural": 14
+    },
+    {
+     "soru": "Ekonomik nedenle izin almak için ne zaman başvurmalıyım?",
+     "kural": 15
+    },
+    {
+     "soru": "İzin başvurusunu en geç kaç gün içinde yapmalıyım?",
+     "kural": 16
+    },
+    {
+     "soru": "Ekonomik nedenle verilen izin dışında, izin sebebinin devam etmesi durumunda iznin uzatılmasına kim onay verir?",
+     "kural": 19
+    },
+    {
+     "soru": "Askerlik, tutukluluk veya mahkûmiyet nedeniyle verilen izin ne kadar süreyle verilir?",
+     "kural": 20
+    },
+    {
+     "soru": "İzinli öğrencinin üniversiteye girişte verdiği belgeler geri mi verilir?",
+     "kural": 21
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_33": {
    "hash": "23fbc327b275",
@@ -3006,8 +3333,13 @@
     {
      "soru": "Geçiş yaptığım okula belgelerim mi gönderilir?",
      "kural": 8
+    },
+    {
+     "soru": "Üniversiteden ayrılmak için gönderdiğim belgelerin fotokopileri nerede saklanır?",
+     "kural": 9
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_34": {
    "hash": "7939c862cb84",
@@ -3082,7 +3414,8 @@
      "soru": "Yurt dışına başvuru şartları kim tarafından belirlenir?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_35": {
    "hash": "c7187a857e51",
@@ -3140,7 +3473,8 @@
      "soru": "Ön lisans diploması için İngilizce şartı var mı?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_37": {
    "hash": "fecf0f8ab062",
@@ -3215,7 +3549,8 @@
      "soru": "Duyuruları takip etmem gerekir mi?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_38": {
    "hash": "c274d0534b5d",
@@ -3243,7 +3578,8 @@
      "soru": "Engelli öğrenciler için düzenlemeler kimler tarafından uygulanır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_39": {
    "hash": "a8349126d7cd",
@@ -3271,7 +3607,8 @@
      "soru": "Disiplin işlemlerimde hangi madde uygulanır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_40": {
    "hash": "4f1f81709226",
@@ -3307,7 +3644,8 @@
      "soru": "Diğer mevzuat mı kullanılır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_41": {
    "hash": "fe2fef12fa88",
@@ -3357,7 +3695,8 @@
      "soru": "Yürürlük tarihi ne zaman?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "22644_madde_43": {
    "hash": "275d75394284",

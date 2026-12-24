@@ -42,7 +42,8 @@
      "soru": "Bu yönerge hangi kurulu hakkında bilgi verir?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "cinsel-taciz-yonerge_madde_2": {
    "hash": "7e8b3885c45a",
@@ -77,7 +78,8 @@
      "soru": "Üniversite içinde olan her şey mi dahil?",
      "kural": null
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "cinsel-taciz-yonerge_madde_3": {
    "hash": "7e24c8f87017",
@@ -97,7 +99,8 @@
      "soru": "Öğrenci disiplin yönetmeliklerinin hangi maddesine dayanıyorsunuz?",
      "kural": null
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "cinsel-taciz-yonerge_madde_4": {
    "hash": "18f9e75174e7",
@@ -335,8 +338,53 @@
     {
      "soru": "Bir kuralın amaçlı ve gerekli olması durumunda bunu hala ayrımcılık olarak görür müyüz?",
      "kural": 25
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi'nde cinsel taciz ve ayrımcılığı önlemekle ilgili işlemleri hangi merkez yürütür?",
+     "kural": 4
+    },
+    {
+     "soru": "Cinsel taciz ve ayrımcılığı önleme konusunda karar veren kuruluşun adı nedir?",
+     "kural": 5
+    },
+    {
+     "soru": "Cinsel taciz, ne kadar ağırlıktaysa kaç farklı türe ayrılır?",
+     "kural": 9
+    },
+    {
+     "soru": "Tehdit, şantaj ya da hakaret içermemekle birlikte cinsel amaçlı rahatsız edici hareketler hangi tür cinsel tazize girer?",
+     "kural": 10
+    },
+    {
+     "soru": "Cinsel yönelime dayalı taziş hangi tür cinsel taziş kapsamında değerlendirilir?",
+     "kural": 12
+    },
+    {
+     "soru": "Cinsel içerikli bir teklife uymamak sonucu ödeme yapmak zorunda kalmak veya kazanç sağlanması vaat edilmesi hangi tür cinsel saldırıya örnektir?",
+     "kural": 15
+    },
+    {
+     "soru": "Cinsel saldırı örneklerinde sarılmak, ellemek veya dokunmak hangi tür cinsel saldırıya girer?",
+     "kural": 17
+    },
+    {
+     "soru": "Bir kişinin cinsel yönelimi nedeniyle kişilik haklarının ihlal edilmesi veya ayrımcılığa yol açan davranışlara ne ad verilir?",
+     "kural": 19
+    },
+    {
+     "soru": "Bir gruba bağlı olma sebebiyle diğer kişilere kıyasla daha az lehte muamele görmesi ne tür ayrımcılıktır?",
+     "kural": 21
+    },
+    {
+     "soru": "Cinsel ilişkiye girilmeden, bir kişinin vücuduna el konması veya dokunulması gibi hangi durum cinsel taciz sayılır?",
+     "kural": 23
+    },
+    {
+     "soru": "Bir kişinin vücuduna cinsel organ veya başka bir cismin sokulmasıyla ilgili olan durum hangi kuralda tanımlanmıştır?",
+     "kural": 24
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "cinsel-taciz-yonerge_madde_5": {
    "hash": "f13f9a312734",
@@ -482,8 +530,13 @@
     {
      "soru": "Kurul hangi tür etkinlikleri düzenliyor?",
      "kural": 13
+    },
+    {
+     "soru": "Cinsel taciz ve ayrımcılığı önleme kurulu içinde en az kaç tane toplumsal cinsiyet alanında çalışan akademik personel bulunmalı?",
+     "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "cinsel-taciz-yonerge_madde_6": {
    "hash": "6cf6a1355746",
@@ -539,8 +592,13 @@
     {
      "soru": "Başvurumu yanlış birime göndersem ne olur?",
      "kural": 4
+    },
+    {
+     "soru": "Cinsel taciz ve ayrımcılığı önlemekle ilgili konularda hangi kurul yetkilidir?",
+     "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "cinsel-taciz-yonerge_madde_7": {
    "hash": "9544c8d09300",
@@ -615,7 +673,8 @@
      "soru": "Şikayet eden kişiye karşı misillemeye karşı nasıl bir önlem alınır?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "cinsel-taciz-yonerge_madde_8": {
    "hash": "4ff45d6ec4cd",
@@ -654,7 +713,8 @@
      "soru": "Disiplin soruşturması için hangi esaslar uygulanıyor?",
      "kural": null
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "cinsel-taciz-yonerge_madde_9": {
    "hash": "eb0873662115",
@@ -697,7 +757,8 @@
      "soru": "Cinsel istismar esaslarını kim uygular?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "cinsel-taciz-yonerge_madde_2-1": {
    "hash": "719c677eba78",
@@ -747,7 +808,8 @@
      "soru": "Yetkili merciler neye göre karar verir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "cinsel-taciz-yonerge_madde_2-2": {
    "hash": "f56001f9f1bb",
@@ -895,8 +957,45 @@
     {
      "soru": "Cinsel organ sokulması cinsel saldırı mı?",
      "kural": 15
+    },
+    {
+     "soru": "Tehdit, şantaj ya da hakaret içermiyor ama cinsel amaçlı rahatsız edici hareketler nelerdir?",
+     "kural": 3
+    },
+    {
+     "soru": "Cinsel amaçlı laf atmak, şaka yapmak, iltifat etmek ya da argo kelime kullanmak hangi tür tacize girer?",
+     "kural": 4
+    },
+    {
+     "soru": "Pornografik materyal ile birini rahatsız etmek hangi kural kapsamında değerlendirilir?",
+     "kural": 5
+    },
+    {
+     "soru": "Bir kişinin cinsel yaşamıyla ilgili sorular sormak hangi tür davranışın örneğidir?",
+     "kural": 6
+    },
+    {
+     "soru": "Cinsel yönelime dayalı taciz hangi kapsamda değerlendirilir?",
+     "kural": 7
+    },
+    {
+     "soru": "Rızasız bir kişiyi üçüncü bir kişi ile cinsel nitelikli eyleme zorlamaya yönelik hareketler hangi kuralda tanımlanmıştır?",
+     "kural": 10
+    },
+    {
+     "soru": "Cinsel teklife uymamak sonucu akademik ya da iş hayatıyla ilgili bedel ödemek zorunda kalmak hangi kuralda belirtilmiştir?",
+     "kural": 11
+    },
+    {
+     "soru": "Cinsel birleşme olmadan vücut dokunulmazlığının ihlali hangi kuralda tanımlanmıştır?",
+     "kural": 13
+    },
+    {
+     "soru": "Cinsel saldırı örnekleri arasında sarılmak, ellemek ve dokunmak hangi kuralda sayılmaktadır?",
+     "kural": 14
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "cinsel-taciz-yonerge_madde_2-3": {
    "hash": "b6b282476a21",
@@ -975,7 +1074,8 @@
      "soru": "Cinsel taciz, saldırı veya istismar devam ediyorsa ne tür karar alınabilir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "cinsel-taciz-yonerge_madde_2-5": {
    "hash": "964d330368fa",
@@ -1011,7 +1111,8 @@
      "soru": "Tekrar yapınca üst ceza verilir mi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

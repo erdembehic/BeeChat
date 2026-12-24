@@ -35,7 +35,8 @@
      "soru": "Kıbrıs yerleşkesinden mezun olanlara belge verilir mi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "diploma-yonerge_madde_2": {
    "hash": "3f6ce4d372a6",
@@ -71,7 +72,8 @@
      "soru": "Lisansüstü bitince de belge mi çıkıyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "diploma-yonerge_madde_3": {
    "hash": "b0ec52dbefbf",
@@ -203,8 +205,17 @@
     {
      "soru": "Üniversite Yönetim Kurulu kime denk geliyor?",
      "kural": 10
+    },
+    {
+     "soru": "Bu yönergede üniversite olarak hangi üniversite kastedilmektedir?",
+     "kural": 9
+    },
+    {
+     "soru": "Bu yönergede rektör olarak kimin kastedildiği kimdir?",
+     "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "diploma-yonerge_madde_5": {
    "hash": "fed70fb444bf",
@@ -289,8 +300,13 @@
     {
      "soru": "Çift anadalıyım ama bitiremedim, yandal sertifikası alabilir miyim?",
      "kural": 7
+    },
+    {
+     "soru": "Dört yıllık bir lisans programını bitiren öğrencilere hangi diplomayı düzenler?",
+     "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "diploma-yonerge_madde_6": {
    "hash": "4389cc04dd05",
@@ -425,7 +441,8 @@
      "soru": "Diplomanın arka tarafında kimlik numarası mı yazıyor?",
      "kural": 13
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "diploma-yonerge_madde_7": {
    "hash": "2c9bdd0b9499",
@@ -578,8 +595,29 @@
     {
      "soru": "Diplomada hata yapılırsa ne olur?",
      "kural": 10
+    },
+    {
+     "soru": "Hatalı düzenlenmiş bir diplomayı imha etmek yerine ne yaparız?",
+     "kural": 11
+    },
+    {
+     "soru": "Mezun olan bir öğrenciye diploma dışında hangi belge düzenlenemez?",
+     "kural": 12
+    },
+    {
+     "soru": "Tezli yüksek lisans, doktora veya sanatta yeterlik programlarında diplomaya yazılacak mezuniyet tarihi hangi tarihtir?",
+     "kural": 13
+    },
+    {
+     "soru": "Diplomada idarece bir hata yapıldığında nasıl bir işlem yapılır?",
+     "kural": 14
+    },
+    {
+     "soru": "Hatalı düzenlenmiş bir diplomayı imha etmek yerine ne yaparız?",
+     "kural": 15
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "diploma-yonerge_madde_8": {
    "hash": "5cd10d11ee63",
@@ -633,7 +671,8 @@
      "soru": "Önlisans diplomam sadece Türkçe mi?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "diploma-yonerge_madde_9": {
    "hash": "c9e2364cc913",
@@ -669,7 +708,8 @@
      "soru": "Öğretim seviyesi diploma numarasını etkiliyor mu?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "diploma-yonerge_madde_10": {
    "hash": "c13c3dd5e39d",
@@ -735,8 +775,17 @@
     {
      "soru": "Diploma ekinde üniversite mührü var mı?",
      "kural": 4
+    },
+    {
+     "soru": "Lisans, yüksek lisans, doktora veya sanatta yeterlik mezunları diplomalarıyla birlikte hangi belgeyi alırlar?",
+     "kural": 5
+    },
+    {
+     "soru": "Diploma eki hangi durumda verilen bir belgedir?",
+     "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "diploma-yonerge_madde_11": {
    "hash": "424bf2029168",
@@ -796,7 +845,8 @@
      "soru": "Yandal sertifikası hangi dille yazılır?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "diploma-yonerge_madde_12": {
    "hash": "433deeab005a",
@@ -860,7 +910,8 @@
      "soru": "Diğer mirasçılara diplomanın verildiği bildirilir mi?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "diploma-yonerge_madde_13": {
    "hash": "47350237cb67",
@@ -986,8 +1037,45 @@
     {
      "soru": "Defterde mezuniyet not ortalaması tutulur mu?",
      "kural": 8
+    },
+    {
+     "soru": "Diploma defterinde mezun öğrencinin adı ve soyadı hangi bilgilerle birlikte kaydedilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Diploma defterinde öğrencinin öğrenci numarası hangi sıraya yazılır?",
+     "kural": 3
+    },
+    {
+     "soru": "Diploma defterinde öğrencinin babasının adı hangi bilgilerle birlikte yer alır?",
+     "kural": 4
+    },
+    {
+     "soru": "Diploma defterinde öğrencinin bölüm veya program adı hangi sıraya yazılır?",
+     "kural": 6
+    },
+    {
+     "soru": "Diploma defterinde öğrencinin mezun olduğu dönem hangi sıraya yazılır?",
+     "kural": 7
+    },
+    {
+     "soru": "Diploma defterinde mezuniyet kararı verildiği tarih hangi sıraya yazılır?",
+     "kural": 9
+    },
+    {
+     "soru": "Diploma defterinde diploma teslim tarihi hangi sıraya yazılır?",
+     "kural": 11
+    },
+    {
+     "soru": "Diploma defterinde öğrencinin cinsiyeti hangi sıraya yazılır?",
+     "kural": 13
+    },
+    {
+     "soru": "Diploma defterinde her bir kaydın sayfa numarası hangi sıraya yazılır?",
+     "kural": 14
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "diploma-yonerge_madde_14": {
    "hash": "af427968ffdc",
@@ -1048,7 +1136,8 @@
      "soru": "Diploma defterinde de düzeltme yapılıyor mu?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "diploma-yonerge_madde_15": {
    "hash": "517a76d0f146",
@@ -1133,8 +1222,21 @@
     {
      "soru": "Üçüncü kez diplomu kaybolursa ne olur?",
      "kural": 6
+    },
+    {
+     "soru": "Kaybolan diplomanın ikinci suretini almak için başvuruda bulunursan, bu talebin onayını kim verir?",
+     "kural": 3
+    },
+    {
+     "soru": "Diplomanın ikinci suretinde hangi bilgiler yer alır?",
+     "kural": 4
+    },
+    {
+     "soru": "Diplomanı kaybolduğunu ilan etmek için hangi şehirlerde yayınlanan ve ülke çapında dağıtılan bir gazeteye ilan vermen gerekir?",
+     "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "diploma-yonerge_madde_16": {
    "hash": "b5972903b1de",
@@ -1215,8 +1317,17 @@
     {
      "soru": "Diploma yenileme başvurusu nereden yapılır?",
      "kural": 2
+    },
+    {
+     "soru": "Diploma veya sertifikamın ikinci suretini almak için ne yapmalıyım?",
+     "kural": 4
+    },
+    {
+     "soru": "Diploma veya sertifikamda bir hata varsa bunu düzeltmek için nereye başvurmalıyım?",
+     "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "diploma-yonerge_madde_17": {
    "hash": "596eeac9dfa3",
@@ -1295,7 +1406,8 @@
      "soru": "Genel Sekreter ne iş yapıyor?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "diploma-yonerge_madde_18": {
    "hash": "d0f9a265c26e",

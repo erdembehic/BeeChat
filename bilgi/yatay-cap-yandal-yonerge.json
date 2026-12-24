@@ -35,7 +35,8 @@
      "soru": "Bu kurallar hangi ogrenciler icin?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_2": {
    "hash": "0ca3e64dbb57",
@@ -63,7 +64,8 @@
      "soru": "Yandal programıyla ilgili kurallar burada mı?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_3": {
    "hash": "d47d382352f5",
@@ -259,8 +261,45 @@
     {
      "soru": "İkinci anadal nedir?",
      "kural": 10
+    },
+    {
+     "soru": "Çift Anadal programına başvururken öğrencinin kayıtlı olduğu lisans programı ne adla tanımlanır?",
+     "kural": 11
+    },
+    {
+     "soru": "Yandal programıyla alınan dersler hangi belgeyle belgeleştirilir ve bu belge diplomanın yerine geçer mi?",
+     "kural": 12
+    },
+    {
+     "soru": "Bir programda önceden belirlenip ilan edilen öğrenci sayısı ne adla tanımlanır?",
+     "kural": 13
+    },
+    {
+     "soru": "Ağırlıklı Genel Not Ortalaması (AGNO) nasıl hesaplanır?",
+     "kural": 14
+    },
+    {
+     "soru": "ÖSYM tarafından merkezi sınavla yerleştirilen en düşük puanlı öğrencinin giriş puanı ne adla tanımlanır?",
+     "kural": 15
+    },
+    {
+     "soru": "Öğrencinin üniversitede aldığı tüm derslerin notları ve işaretlerini gösteren belgeye ne ad verilir?",
+     "kural": 16
+    },
+    {
+     "soru": "Öğrenci Bilgi Sistemi hangi birime bağlı elektronik bilgi yönetim sistemidir?",
+     "kural": 17
+    },
+    {
+     "soru": "Üniversitenin öğrenci işleri resmi internet adresi nedir?",
+     "kural": 18
+    },
+    {
+     "soru": "Akademik takvimde hangi önemli tarihler yer alır?",
+     "kural": 19
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_5": {
    "hash": "2e51d75a09b0",
@@ -318,7 +357,8 @@
      "soru": "Yüzde on beş kuralı her yıl geçerli mi?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_6": {
    "hash": "00fc130a2924",
@@ -371,7 +411,8 @@
      "soru": "Son iki yarıyıla geçiş yapabilir miyim?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_7": {
    "hash": "ee71458d6e96",
@@ -428,7 +469,8 @@
      "soru": "İlan çıkınca kontenjan sayısı değişebilir mi?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_8": {
    "hash": "e7b70dfdb53b",
@@ -625,8 +667,37 @@
     {
      "soru": "Yönetmelikteki özel kural geçerliyse şartlar mı aranır?",
      "kural": 19
+    },
+    {
+     "soru": "Kurum içi yatay geçiş yapmak için anadal programındaki tüm dersleri başarmış olmak zorunlu mudur?",
+     "kural": 10
+    },
+    {
+     "soru": "%30 İngilizce programında okuyan bir öğrenci hangi yarıyılda %100 İngilizce programına yatay geçiş başvurusu yapabilir?",
+     "kural": 11
+    },
+    {
+     "soru": "%30 İngilizce programında okuyan bir öğrenci 5. yarıyıl için %100 İngilizce programına yatay geçiş yapabilir mi?",
+     "kural": 12
+    },
+    {
+     "soru": "Uluslararası Ortak Lisans Programı (UOLP) öğrencisi hangi yarıyıla ve hangi ortalama şartıyla yatay geçiş başvurusu yapabilir?",
+     "kural": 13
+    },
+    {
+     "soru": "Yatay geçiş yapan bir öğrencinin önceki yükseköğretim süresi yeni yarıyıl hesabına dahil mi?",
+     "kural": 14
+    },
+    {
+     "soru": "DGS ile kayıt olan ve önceki programından hiç ders saydırmayan bir öğrenci önceki süresine bakılmaksızın yatay geçiş başvurusu yapabilir mi?",
+     "kural": 15
+    },
+    {
+     "soru": "Yatay geçiş başvurusu yaparken geçmek istediğiniz programın koşullarını hangi maddeye göre sağlamanız gerekir?",
+     "kural": 17
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_9": {
    "hash": "714db4b61b69",
@@ -779,8 +850,45 @@
     {
      "soru": "Notum 2.00'ın altındaysa başvurabilir miyim?",
      "kural": 5
+    },
+    {
+     "soru": "Kurumlar arası yatay geçiş yapmak için en az kaç not ortalaması olmalı?",
+     "kural": 6
+    },
+    {
+     "soru": "Geçiş yapmak istediğin programın ek şartlarını (örneğin mülakat veya portfolyo) yerine getirmen gerekir mi?",
+     "kural": 7
+    },
+    {
+     "soru": "Yatay geçiş yapmak istediğin yarıyıla kayıtlı ama o yarıyılı okumamış olman gerekir mi?",
+     "kural": 8
+    },
+    {
+     "soru": "Önceki okulda geçirdiğin süreler yatay geçiş başvurusu için kaç yarıyıl olarak hesaplanır?",
+     "kural": 9
+    },
+    {
+     "soru": "Merkezi yerleştirme ile aldığın programdan özel yetenek sınavına geçmek için yetenek sınavından başarılı olman gerekir mi?",
+     "kural": 10
+    },
+    {
+     "soru": "Özel yetenek sınavına girerek aldığın programdan merkezi yerleştirme ile alınan programa yatay geçiş yapabilir misin?",
+     "kural": 11
+    },
+    {
+     "soru": "Özel yetenek sınavına girerek aldığın programdan başka bir okula geçiş yapmak için kabul sınavından başarılı olman gerekir mi?",
+     "kural": 12
+    },
+    {
+     "soru": "5. yarıyılda Türkçe veya yüzde 30 İngilizce programından yüzde yüz İngilizce programına geçiş yapabilir misin?",
+     "kural": 13
+    },
+    {
+     "soru": "Yatay geçiş yapmak istediğin program için 28. maddede belirtilen koşulları sağlaman gerekir mi?",
+     "kural": 14
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_10": {
    "hash": "6f54e29d75c8",
@@ -893,8 +1001,21 @@
     {
      "soru": "İstediğim bölümde ek şart var mı?",
      "kural": 8
+    },
+    {
+     "soru": "Yurtdışındaki üniversiteden ITU’ya yatay geçiş yapmak için, geçmek istediğim yarıyılda o üniversitede kayıtlıyım ama o yarıyılı henüz bitirmemiş olmalı mıyım?",
+     "kural": 9
+    },
+    {
+     "soru": "Yurtdışından yatay geçiş yapıp ITU’ya gelirsem, önceki üniversitede geçirdiğim süreler yeni yarıyılımın hesabına dahil olur mu?",
+     "kural": 10
+    },
+    {
+     "soru": "Yurtdışından yatay geçiş yapmak için, geçmek istediğim bölümün talep ettiği şartları başvuru anında karşılamalı mıyım?",
+     "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_11": {
    "hash": "5f638745e836",
@@ -930,7 +1051,8 @@
      "soru": "Muafiyet işlemleri hangi yönergeye göre yapılır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_12": {
    "hash": "a8596612fc1c",
@@ -965,7 +1087,8 @@
      "soru": "Geçiş yaptığım sınıf, okuma süremi nasıl etkiler?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_13": {
    "hash": "2d9886175baa",
@@ -1043,8 +1166,17 @@
     {
      "soru": "Aynı bölümdeki ÇAP için en az 36 kredi şartı var mı?",
      "kural": 4
+    },
+    {
+     "soru": "Çift anadal programı (ÇAP) en az kaç kredi ile düzenlenir?",
+     "kural": 5
+    },
+    {
+     "soru": "Çift anadal programı (ÇAP) kredi üst sınırı hangi durumda artırılabilir?",
+     "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_14": {
    "hash": "efe857340280",
@@ -1101,7 +1233,8 @@
      "soru": "en fazla kaç tane öğrenci alınır?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_15": {
    "hash": "1bc68eca42a9",
@@ -1268,8 +1401,41 @@
     {
      "soru": "DGS ile geldim ve YKS sıram yoksa başvurabilir miyim?",
      "kural": 10
+    },
+    {
+     "soru": "Yurt dışından kabul kontenjanıyla kayıt olan bir öğrenci, yatay geçiş başvurusu yapabilir mi?",
+     "kural": 9
+    },
+    {
+     "soru": "Türk Musikisi Devlet Konservatuvarı'nda çift anadal yapmak için kabul sınavından geçmek zorunda mısın?",
+     "kural": 11
+    },
+    {
+     "soru": "İsmi aynı olan iki bölüm arasında çift anadal programı yapabilir miyim?",
+     "kural": 12
+    },
+    {
+     "soru": "Hangi programlar arasında sadece yatay geçiş yapılabilir?",
+     "kural": 13
+    },
+    {
+     "soru": "Çift anadal öğrencisi yatay geçiş yapıp birinci anadalını değiştirirse, çift anadal kaydı ne olur?",
+     "kural": 14
+    },
+    {
+     "soru": "Çift anadal öğrencisi bir dönemde iki anadalda da ders almak zorunda mı?",
+     "kural": 15
+    },
+    {
+     "soru": "Çift anadal programı için özel bir sınıf açılabilir mi?",
+     "kural": 16
+    },
+    {
+     "soru": "Çift anadal öğrencileri, anadal programındaki diğer öğrencilerle aynı derslere devam eder mi?",
+     "kural": 17
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_16": {
    "hash": "83a47fee3030",
@@ -1335,8 +1501,17 @@
     {
      "soru": "Danışmanlar bir araya gelince ne olur?",
      "kural": 2
+    },
+    {
+     "soru": "Çift anadal programı için bir öğrenciye kaç yıl boyunca danışmanlık yapılır?",
+     "kural": 5
+    },
+    {
+     "soru": "Çift anadal programı değerlendirme raporu hangi ayda hazırlanıp fakülte dekanlığına sunulur?",
+     "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_17": {
    "hash": "28cd43037d39",
@@ -1523,8 +1698,45 @@
     {
      "soru": "İki bölümde aynı seçmeli dersi geçtiysem diğer bölümde başka ders almalı mıyım?",
      "kural": 19
+    },
+    {
+     "soru": "Çift anadal programı (ÇAP) nedeniyle anadal derslerimdeki başarım veya mezuniyetim etkilenir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Çift anadal öğrencisine her iki programdaki dersleri birlikte gösteren tek bir öğrenim belgesi mi verilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Birinci anadal dersleri hangi ortalamaya, ikinci anadal fark dersleri hangi ortalamaya ve tüm dersler hangi ortalamaya sayılır?",
+     "kural": 4
+    },
+    {
+     "soru": "Lisansüstü veya iş başvurularında ikinci anadal programıyla ilgili hangi not ortalaması dikkate alınır?",
+     "kural": 6
+    },
+    {
+     "soru": "İkinci anadala 3. yarıyılda başlayan öğrenci her yarıyıl en az kaç kredilik ders almalı?",
+     "kural": 10
+    },
+    {
+     "soru": "Çift anadal öğrencileri hangi yönetmelik hükümlerinden sorumludurlar?",
+     "kural": 12
+    },
+    {
+     "soru": "Çift anadal öğrencisinin iki programdaki uygulamalar, projeler, stajlar ve bitirme çalışmalarını yapması zorunlu mudur?",
+     "kural": 13
+    },
+    {
+     "soru": "Çift anadal öğrencisinin iki programdaki uygulamalar, projeler, stajlar ve bitirme çalışmalarını yapması zorunlu mudur?",
+     "kural": 20
+    },
+    {
+     "soru": "İki anadalda da ortak olan derslerin kredisi ve notu her iki program ortalamasına nasıl katılır?",
+     "kural": 21
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_18": {
    "hash": "3970e529771c",
@@ -1610,7 +1822,8 @@
      "soru": "Tamamen İngilizce bölümdeyken ikinci anadalı bitirince ne tür diploma alırım?",
      "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_19": {
    "hash": "58852725a32b",
@@ -1777,8 +1990,37 @@
     {
      "soru": "İkinci anadaldan mezun olabilmek için not ortalamam kaç olmalı?",
      "kural": 10
+    },
+    {
+     "soru": "İkinci anadal programından ayrılan veya kaydı silinen bir öğrencinin aldığı ve başardığı dersler, anadal programındaki zorunlu veya seçmeli derslerin yerine nasıl sayılabilir?",
+     "kural": 8
+    },
+    {
+     "soru": "İkinci anadal diploma programından kaydı silinmek için ağırlıklı genel not ortalaması kaç kez 4 üzerinden 2,5'in altına düşmeli?",
+     "kural": 11
+    },
+    {
+     "soru": "Çift anadal programını (ÇAP) kendi isteği, danışman görüşü ve ikinci anadal Fakülte Yönetim Kurulu kararıyla istediği zaman bırakabilir mi?",
+     "kural": 13
+    },
+    {
+     "soru": "ÇAP'tan ayrılan bir öğrenci, programdan ayrıldığı döneme kadar almış olduğu derslerle hangi şartla ilgili yandal programına ait sertifikayı almaya hak kazanır?",
+     "kural": 14
+    },
+    {
+     "soru": "ÇAP'ta dersin açılmaması veya ders çakışması gibi nedenlerle ders alamayacak olan öğrencilere dönem izni vermek için hangi birimin önerisi ve hangi yönetim kurulu kararı gerekir?",
+     "kural": 15
+    },
+    {
+     "soru": "İkinci anadal programından mezun olmak için üniversite genel not ortalaması en az kaç, ikinci anadal not ortalaması ise en az kaç olmalıdır?",
+     "kural": 16
+    },
+    {
+     "soru": "Anadal programından mezuniyet hakkını elde eden ancak çift anadal programını bitiremeyen öğrencilerin öğrenim süresi hangi kanunun hangi maddesinin hangi fıkrasında belirtilen azami süredir?",
+     "kural": 17
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_20": {
    "hash": "c9ecd3515bb0",
@@ -1835,7 +2077,8 @@
      "soru": "Her bölümde her program için yandal program açılabilir mi?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_21": {
    "hash": "a39dd9c02237",
@@ -1877,7 +2120,8 @@
      "soru": "Fakülte Kurulu kontenjan önerisine ne yapıyor?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_22": {
    "hash": "d59936e209df",
@@ -2016,8 +2260,21 @@
     {
      "soru": "ÇAP'a kayıtlıyım, başka bir Yandal'a başvurabilir miyim?",
      "kural": 10
+    },
+    {
+     "soru": "Konservatuar programlarında yandal yapmak için kesin kabul sınavından ne kadar başarıyla geçmelisin?",
+     "kural": 8
+    },
+    {
+     "soru": "Hangi üniversite lisans programından Türk Musikisi Devlet Konservatuarına yandal başvurusu yapabilirsin?",
+     "kural": 12
+    },
+    {
+     "soru": "Çift anadal programına kayıtlı olan bir öğrenci, başka bir yandal programına başvurabilir mi?",
+     "kural": 13
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_23": {
    "hash": "02ef9498852c",
@@ -2074,7 +2331,8 @@
      "soru": "Yandal raporu kime gidiyor?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_24": {
    "hash": "f9f998a2c85f",
@@ -2117,7 +2375,8 @@
      "soru": "Ön şart dersi almak zorunlu mu?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_25": {
    "hash": "d2d2e21616ad",
@@ -2237,8 +2496,33 @@
     {
      "soru": "Yandal dersleri de üniversite not ortalamasına girer mi?",
      "kural": 3
+    },
+    {
+     "soru": "Ortak kodlu bir ders anadalda seçmeli, yandalda zorunluysa anadalda ne yapmalıyım?",
+     "kural": 5
+    },
+    {
+     "soru": "Yandala başlamadan önce anadal için aldığım seçmeli dersi yandalda tekrar almak zorunda mıyım?",
+     "kural": 6
+    },
+    {
+     "soru": "Yandal öğrencisi olarak hangi yönetmelikten sorumluyum?",
+     "kural": 8
+    },
+    {
+     "soru": "Yandal programıyla kendi bölümümün lisans programı arasında hangi ilişki geçerlidir?",
+     "kural": 10
+    },
+    {
+     "soru": "Yandal yapmak anadal derslerimdeki başarımı veya mezuniyetimi etkiler mi?",
+     "kural": 11
+    },
+    {
+     "soru": "Anadal ve yandala ortak olan derslerin notu iki programın ortalamasına nasıl girer?",
+     "kural": 12
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_26": {
    "hash": "3e239ba5dd99",
@@ -2329,8 +2613,25 @@
     {
      "soru": "Yandal programında zorunlu İngilizce yüzdesi var mı?",
      "kural": 7
+    },
+    {
+     "soru": "Yandal programını en az 2.00 not ortalamasıyla bitirip anadalından mezun olan bir öğrenciye ne verilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Anadalından mezun olan bir yandal öğrencisinin öğrencilik işlemlerini hangi fakülte yürütür?",
+     "kural": 6
+    },
+    {
+     "soru": "Yandal programına kayıtlı bir öğrenci yatay geçiş yapıp birinci anadalını değiştirirse yandal kaydı ne olur?",
+     "kural": 8
+    },
+    {
+     "soru": "Yatay geçiş yapan bir öğrencinin yeni anadalı hangi program olarak kabul edilir?",
+     "kural": 9
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_27": {
    "hash": "968e08cfa10f",
@@ -2476,8 +2777,29 @@
     {
      "soru": "Anadalda mezun olsam yandalda kalan derslerim için süre uzatılır mı?",
      "kural": null
+    },
+    {
+     "soru": "Yandal programından ayrılan veya kaydı silinen bir öğrencinin aldığı ve başardığı dersler, anadal programındaki zorunlu veya seçmeli derslerin yerine geçebilir mi?",
+     "kural": 10
+    },
+    {
+     "soru": "Yandal programını kendi isteğiyle bırakmak istiyorsam ne yapmalıyım?",
+     "kural": 11
+    },
+    {
+     "soru": "Yandal programına kayıtlıyken başka bir çift anadal programına başvurabilir miyim?",
+     "kural": 12
+    },
+    {
+     "soru": "Anadal programından mezun oldum ama yandal programını bitiremedim, en fazla kaç yarıyıl süre talep edebilirim?",
+     "kural": 13
+    },
+    {
+     "soru": "Verilen iki yarıyıllık ek sürede yandal programındaki dersleri başarıyla bitiremezsem ne olur?",
+     "kural": 14
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_28": {
    "hash": "4de1d8330c17",
@@ -2541,7 +2863,8 @@
      "soru": "Sınav sonucu olmayan bir öğrenci hangi belgeyi sunmalı?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_29": {
    "hash": "a979efbcf174",
@@ -2598,7 +2921,8 @@
      "soru": "Başvuru tarihleri nerden öğrenebilirim?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_30": {
    "hash": "4a4de7ccc632",
@@ -2805,8 +3129,57 @@
     {
      "soru": "Tercih sıram yerleşimimi etkiler mi?",
      "kural": 21
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi'nde bir bölümden diğerine yatay geçiş yapmak için başvuru koşullarını sağlayan bir öğrencinin başvurusu nasıl değerlendirilir?",
+     "kural": 3
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi'nde aynı üniversite içinden bir bölümden diğerine geçiş yapmak istiyorsan, notun hesaplanırken senin YKS puanın yüzde kaçına, not ortalaman yüzde kaçına denk gelir?",
+     "kural": 5
+    },
+    {
+     "soru": "Başka bir üniversiteden veya yurt dışından İstanbul Teknik Üniversitesi'ne bölüm geçişi yapmak için başvurduğunda değerlendirme nasıl yapılır?",
+     "kural": 8
+    },
+    {
+     "soru": "Bir konservatuar programından başka bir üniversiteye veya yurt dışından İstanbul Teknik Üniversitesi'ne bölüm geçişi yapmak için başvurduğunda değerlendirme nasıl yapılır?",
+     "kural": 9
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi'nde kendi bölümünden başka bir programa geçiş yapmak için başvurduğunda değerlendirme nasıl yapılır?",
+     "kural": 10
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi'nde kendi konservatuar programından başka bir programa geçiş yapmak için başvurduğunda değerlendirme nasıl yapılır?",
+     "kural": 11
+    },
+    {
+     "soru": "Fizik ve Matematik bölümleri hariç olmak üzere, çift anadal veya yandal programına başvurduğunda sıralama nasıl yapılır ve not ortalaması eşitse kime öncelik verilir?",
+     "kural": 14
+    },
+    {
+     "soru": "Fizik bölümüne çift anadal veya yandal olarak başvurduğunda değerlendirme puanı nasıl hesaplanır?",
+     "kural": 15
+    },
+    {
+     "soru": "Matematik bölümüne çift anadal veya yandal olarak başvurduğunda değerlendirme puanı nasıl hesaplanır?",
+     "kural": 16
+    },
+    {
+     "soru": "Çift anadal veya yandal başvurusunda not ortalaması eşit olan öğrenciler arasında seçim nasıl yapılır?",
+     "kural": 17
+    },
+    {
+     "soru": "Çift anadal veya yandal başvurusunda not ortalaması ve alınan toplam kredi eşit olan öğrenciler arasında nasıl seçim yapılır?",
+     "kural": 18
+    },
+    {
+     "soru": "Çift anadal veya yandal başvurusunda not ortalaması, toplam kredi ve giriş sıralaması aynı olan öğrenciler arasında kime öncelik verilir?",
+     "kural": 19
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_31": {
    "hash": "7abd615156f0",
@@ -2888,7 +3261,8 @@
      "soru": "Yedek listesindeyim, kayıt işlemimi nasıl yapabilirim?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_32": {
    "hash": "5b03d61f0ce5",
@@ -2927,7 +3301,8 @@
      "soru": "Yükseköğretim Kurulu ne zaman devreye girer?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yatay-cap-yandal-yonerge_madde_33": {
    "hash": "5498a0858195",

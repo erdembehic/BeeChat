@@ -58,8 +58,13 @@
     {
      "soru": "Geç başvuru yaparsam kabul edilir mi?",
      "kural": 4
+    },
+    {
+     "soru": "Kayıt dondurma talebimi kimler değerlendirir?",
+     "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-kayit-esaslar_madde_b2": {
    "hash": "e76dab1ae0c1",
@@ -115,8 +120,13 @@
     {
      "soru": "Lisans öğrencisi olarak yıllık kayıt dondurma talebimi ne zaman vermem gerekiyor?",
      "kural": 3
+    },
+    {
+     "soru": "İTÜ-KKTC Yönetim Kurulu kararıyla bir öğrenciye en fazla kaç süreyle kayıt dondurma izni verilebilir?",
+     "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-kayit-esaslar_madde_b3": {
    "hash": "09f89287d706",
@@ -159,7 +169,8 @@
      "soru": "Hastalık sebebiyle kayıt dondurulursa süre sayılır mı?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-kayit-esaslar_madde_b4": {
    "hash": "c6c019b37a82",
@@ -417,8 +428,49 @@
     {
      "soru": "Mazeretim varsa eski ücret borcum silinir mi?",
      "kural": 25
+    },
+    {
+     "soru": "Tam burslu bir öğrenci, ders ekleme/çıkarma tarihleri içinde veya sonra kayıt dondurma başvurusu yaparsa, o akademik yılın kayıt ücretinin ne kadarını öder?",
+     "kural": 2
+    },
+    {
+     "soru": "Yeni kayıt yapan bir öğrencinin ödediği kayıt ücreti, kayıt dondurma ücreti olarak sayılabilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Ücretli veya burslu yeni kayıtlı bir öğrenci, ders ekleme/çıkarma tarihleri içinde veya sonra kayıt dondurma başvurusu yaparsa, o akademik yılın dönem eğitim-öğretim ücretinin ne kadarını öder?",
+     "kural": 4
+    },
+    {
+     "soru": "Tam burslu bir öğrenci, ders ekleme/çıkarma tarihleri içinde veya sonra kayıt dondurma başvurusu yaparsa, o akademik yılın kayıt ücretini öder mi?",
+     "kural": 8
+    },
+    {
+     "soru": "Yeni kayıt yapan ve yıllık kayıt dondurma isteyen bir tam burslu öğrencinin ödediği kayıt ücreti, kayıt dondurma ücreti olarak sayılabilir mi?",
+     "kural": 9
+    },
+    {
+     "soru": "Yeni kayıt yapan bir öğrencinin ödediği kayıt ücreti ve yıllık eğitim-öğretim ücreti, kayıt dondurma ücreti olarak sayılabilir mi?",
+     "kural": 11
+    },
+    {
+     "soru": "Ücretli veya burslu eski kayıtlı bir öğrenci, ders ekleme/çıkarma tarihleri içinde kayıt dondurma başvurusu yaparsa, burs oranına göre hesaplanan güncel yıllık ücretin yüzde kaçı kadar öder?",
+     "kural": 12
+    },
+    {
+     "soru": "Eğitim-öğretim ücretini yatırmış bir öğrenci, kayıt dondurma talebinde bulunursa, başvuru tarihine göre hangi maddelerdeki kurallar uygulanır?",
+     "kural": 18
+    },
+    {
+     "soru": "Kayıt dondurma sonrası kalan eğitim-öğretim ücreti, dondurma süresi bittikten sonraki dönemdeki ücretten düşülür mü?",
+     "kural": 19
+    },
+    {
+     "soru": "Kayıt yaptırmadığı dönemler eğitim-öğretim süresine dahil mi olur ve bu dönemlerde öğrencilik haklarından yararlanılabilir mi?",
+     "kural": 26
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-kayit-esaslar_madde_b5": {
    "hash": "18e31755964f",
@@ -515,7 +567,8 @@
      "soru": "Tutukluluk bittiği zaman eksik kaldığım dersler için izinli sayılır mıyım?",
      "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-kayit-esaslar_madde_b6": {
    "hash": "cbe76b0b93fd",
@@ -568,7 +621,8 @@
      "soru": "Stajda sorun yaşayıp kayıt yenileyemeyen öğrenci ne olur?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-kayit-esaslar_madde_b7": {
    "hash": "9504a41325bb",
@@ -645,8 +699,13 @@
     {
      "soru": "Yeni kayıt yaptım ve tam bursluyum, kaydımı silmek isterim para iadesi olur mu?",
      "kural": 5
+    },
+    {
+     "soru": "Ders ekleme/çıkarma tarihinin son gününe kadar kayıt sildirme talep başvurusu yapmak için hangi tarihe kadar başvurmalıyım?",
+     "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

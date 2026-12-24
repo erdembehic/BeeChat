@@ -35,7 +35,8 @@
      "soru": "Engelli öğrenci birimi ne işe yarar?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "engelli-birimi-yonerge_madde_2": {
    "hash": "1483c6101e95",
@@ -77,8 +78,13 @@
     {
      "soru": "Engelli öğrenci birimi için hangi kurallar geçerli?",
      "kural": 1
+    },
+    {
+     "soru": "Engelli Öğrenci Birimi Yönetmeliği hangi üniversitede geçerlidir?",
+     "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "engelli-birimi-yonerge_madde_3": {
    "hash": "f121d7d67e52",
@@ -199,8 +205,21 @@
     {
      "soru": "Birim koordinatörü kimdir?",
      "kural": 4
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi'ne bağlı fakülte, enstitü, yüksekokul ve müdürlüklerin tamamı hangi üniteyi ifade eder?",
+     "kural": 3
+    },
+    {
+     "soru": "Engelli öğrencilerin eğitim ve sosyal hayata katılımında yaşayabilecek davranışsal, duygusal ve medikal güçlüklerin çözümünde iş birliği sağlayacak farklı disiplinlerden uzmanlar kimlerdir?",
+     "kural": 7
+    },
+    {
+     "soru": "Yönergede 'Rektör' denildiğinde kimin kastedildiği kimdir?",
+     "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "engelli-birimi-yonerge_madde_5": {
    "hash": "1fdd81dea0c4",
@@ -242,7 +261,8 @@
      "soru": "Engelli öğrencilere hizmet veren birimler kimle iş birliği yapıyor?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "engelli-birimi-yonerge_madde_6": {
    "hash": "652f2c361673",
@@ -310,7 +330,8 @@
      "soru": "Süresi bitenler tekrar atanabilir mi?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "engelli-birimi-yonerge_madde_7": {
    "hash": "00b448ad4b9e",
@@ -346,7 +367,8 @@
      "soru": "Öğrencilerin gereksinimleri kim tarafından karşılanıyor?",
      "kural": null
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "engelli-birimi-yonerge_madde_8": {
    "hash": "c3fc41ec0361",
@@ -396,7 +418,8 @@
      "soru": "Derslerde engelli öğrencilere yardımcı olacak kim?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "engelli-birimi-yonerge_madde_9": {
    "hash": "42da67e1a3df",
@@ -443,7 +466,8 @@
      "soru": "Psikolojik danışman engelli öğrencilere nasıl destek olur?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "engelli-birimi-yonerge_madde_10": {
    "hash": "c18d2b5f85dd",
@@ -493,7 +517,8 @@
      "soru": "Sosyal sorumluluk projelerinde kimler danışmanlık verebilir?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "engelli-birimi-yonerge_madde_11": {
    "hash": "aba5ba94d681",
@@ -620,8 +645,21 @@
     {
      "soru": "Kampus erişilebilir mi?",
      "kural": 13
+    },
+    {
+     "soru": "Engelli öğrencilerin burs, barınma veya fiziksel erişilebilirlik gibi ihtiyaçlarını belirlemek ve bu ihtiyaçların karşılanması için hangi birim çalışır?",
+     "kural": 2
+    },
+    {
+     "soru": "Engelli öğrencilerin ders ve eğitim programlarında farklı öğrenim yöntemleri ve erişilebilirlik çözümlerinin yer alması için hangi birim düzenleme yapar?",
+     "kural": 10
+    },
+    {
+     "soru": "Engelli öğrencilere istihdam olanakları ve mesleklere ilişkin bilgilendirici belgeleri ulaştırmak hangi birimin görevindedir?",
+     "kural": 12
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "engelli-birimi-yonerge_madde_12": {
    "hash": "0118cae85696",
@@ -667,7 +705,8 @@
      "soru": "Diğer kurallar ne der?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "engelli-birimi-yonerge_madde_13": {
    "hash": "bdc92e4a357f",
@@ -714,7 +753,8 @@
      "soru": "Kurallar hangi günde yürürür?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "engelli-birimi-yonerge_madde_15": {
    "hash": "16ea1e24f5ea",

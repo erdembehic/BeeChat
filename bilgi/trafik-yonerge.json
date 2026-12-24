@@ -35,7 +35,8 @@
      "soru": "Trafikle ilgili esaslar kim tarafından belirleniyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "trafik-yonerge_madde_2": {
    "hash": "7ebd7e6ebefb",
@@ -197,7 +198,8 @@
      "soru": "Protokol ve Trafik Ekip Şefi kimdir?",
      "kural": 10
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "trafik-yonerge_madde_4": {
    "hash": "c443afa8b14f",
@@ -310,8 +312,21 @@
     {
      "soru": "Trafik görevlilerine eğitim kimle ilgili?",
      "kural": 9
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi sınırları içinde trafiğin hem yürüyenler hem de araç sürücüleri için güvenli nasıl sağlanıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Üniversite kampüsünde trafik kurallarının uyulmasını ve trafik güvenliğini nasıl sağlıyorlar?",
+     "kural": 6
+    },
+    {
+     "soru": "Üniversite yerleşkelerinde trafik kurallarına aykırı hareket eden araç sürücüleri için hangi yaptırımlar uygulanıyor?",
+     "kural": 10
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "trafik-yonerge_madde_5": {
    "hash": "6d8036699961",
@@ -405,7 +420,8 @@
      "soru": "Uyuşturucu ile araç kullananlar hakkında ne yapılır?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "trafik-yonerge_madde_7": {
    "hash": "bf36738620b6",
@@ -511,8 +527,25 @@
     {
      "soru": "Park edip kampstan ayrılabilir miyim?",
      "kural": 9
+    },
+    {
+     "soru": "Servis araçları için araç tanıtımı yapmak üzere hangi merkeşe başvurulur?",
+     "kural": 2
+    },
+    {
+     "soru": "Birden fazla araçtan her biri için ayrı ayrı araç tanıtımı yapmak zorunlu mudur?",
+     "kural": 4
+    },
+    {
+     "soru": "İTÜ yerleşkesinde otoparklardan kimler yararlanabilir?",
+     "kural": 8
+    },
+    {
+     "soru": "Otopark kullanımının denetimi kim tarafından sağlanır?",
+     "kural": 10
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "trafik-yonerge_madde_8": {
    "hash": "062247d75c11",
@@ -804,8 +837,121 @@
     {
      "soru": "Araçta çöp atabilir miyim?",
      "kural": 5
+    },
+    {
+     "soru": "Yerleşkte bir yaya, bisikletli ve motorlu araçla karşılaşırsam kime geçiş vermeliyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Yerleşkteki tüm araçlar hangi kurala uymak zorundadır?",
+     "kural": 2
+    },
+    {
+     "soru": "Yerleşkte araç kullanırken hangi hız limitine dikkat etmeliyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Yerleşkte tehlikeli şekilde araç kullanmak yasak mı?",
+     "kural": 4
+    },
+    {
+     "soru": "Trafik ve güvenlik görevlilerinin uyarılarına dikkat etmem gerekir mi?",
+     "kural": 7
+    },
+    {
+     "soru": "Egzozu arızalı veya aşırı duman ve gürültü çıkaran bir araçla yerleşkeye girebilir miyim?",
+     "kural": 8
+    },
+    {
+     "soru": "Plakasız bir araçla yerleşkeye girebilir miyim?",
+     "kural": 9
+    },
+    {
+     "soru": "Alkol içmiş bir sürücünün aracı yerleşkeye alınabilir mi?",
+     "kural": 10
+    },
+    {
+     "soru": "Ziyaretçi veya ticari araç sürücüsü kurallara uymayı reddederse tekrar yerleşkeye girebilir mi?",
+     "kural": 11
+    },
+    {
+     "soru": "Yerleşkte araç yıkamak yasak mı?",
+     "kural": 12
+    },
+    {
+     "soru": "Akademik-idari personel otoparkına hangi etiketi taşıyan araçlar girebilir?",
+     "kural": 13
+    },
+    {
+     "soru": "Yasak bir yere bırakılan araç ne olur?",
+     "kural": 17
+    },
+    {
+     "soru": "Çektirilen veya kilitlenen aracı nasıl geri alabilirim?",
+     "kural": 18
+    },
+    {
+     "soru": "Kaldırım veya yaya yoluna kısa süreliğine bile araç çıkabilir miyim?",
+     "kural": 19
+    },
+    {
+     "soru": "Bu yönergede yazmayan bir konuda hangi kanuna uymam gerekiyor?",
+     "kural": 21
+    },
+    {
+     "soru": "Personel servisi yapan bir araç, servis bitiminde yerleşkeyi terk etmelidir mi?",
+     "kural": 22
+    },
+    {
+     "soru": "Servis araçları yerleşke içinde park edebilir mi?",
+     "kural": 23
+    },
+    {
+     "soru": "Servis araçları yerleşkeye en erken kaç saat önce alınabilir?",
+     "kural": 24
+    },
+    {
+     "soru": "Yerleşke içinde sürücü eğitimi verilebilir mi?",
+     "kural": 25
+    },
+    {
+     "soru": "Bisiklet veya trotineti yaya kaldırımında kullanmak yasak mı?",
+     "kural": 26
+    },
+    {
+     "soru": "Bisiklet yolu olmayan bir yerde bisikletle nasıl seyretmelisin?",
+     "kural": 27
+    },
+    {
+     "soru": "Bisiklet yolu olan bir yerde bisikletle nasıl seyretmelisin?",
+     "kural": 28
+    },
+    {
+     "soru": "Bisiklet veya trotinet sürerken hangi kurallara uyman gerekir?",
+     "kural": 29
+    },
+    {
+     "soru": "Bisiklet veya trotinet sürerken kulaklık takılabilir mi?",
+     "kural": 30
+    },
+    {
+     "soru": "Bisiklet veya trotineti bina içinde kullanmak yasak mı?",
+     "kural": 32
+    },
+    {
+     "soru": "Bisiklet veya trotinet sürerken ellerini yönetme kolundan bırakabilir misin?",
+     "kural": 33
+    },
+    {
+     "soru": "Bisiklet veya trotinet tek kişilik mi?",
+     "kural": 35
+    },
+    {
+     "soru": "Bisiklet veya trotinete iki kişi binir mi?",
+     "kural": 36
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "trafik-yonerge_madde_9": {
    "hash": "7f0873a1be3f",
@@ -988,8 +1134,65 @@
     {
      "soru": "Ceza puanım sıfırlanıyor mu?",
      "kural": 16
+    },
+    {
+     "soru": "Yerleşke içinde trafik kurallarına aykırı hareket eden bir araç sürücüsü için üniversite tarafından hangi puan sistemi uygulanır?",
+     "kural": 1
+    },
+    {
+     "soru": "Trafik kuralına aykırı bir fiil disiplin yönetmeliğine aykırıysa, ceza puanına bakılmaksızın kime sevk edilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Yerleşke içi trafik kurallarını ihlal eden bir araç sürücüsü nasıl tespit edilir ve hangi belgeyle Trafik Şefliğine davet edilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Bir sürücü bildirime itiraz ederse önce hangi müdürlüğe başvurur, sonuç alamazsa hangi kurulu başkanlığına yazılı itiraz eder?",
+     "kural": 4
+    },
+    {
+     "soru": "Her taşıt için en fazla kaç puanlık ceza limiti bulunmaktadır?",
+     "kural": 5
+    },
+    {
+     "soru": "Kural ihlali durumunda ceza puanı hangi tabloda verilen değerlere göre yazılır?",
+     "kural": 6
+    },
+    {
+     "soru": "Disiplin soruşturması gerektiren bir kural ihlali halinde Koruma ve Güvenlik Müdürlüğü tarafından hangi belge düzenlenip Rektörlüğe bildirilir?",
+     "kural": 7
+    },
+    {
+     "soru": "Sürücülerin puan kayıtlarını hangi müdürlük tutar?",
+     "kural": 11
+    },
+    {
+     "soru": "Yerleşkeye giriş yapan toplu taşıma aracı sürücüsü 100 ceza puanını doldurduğunda kaç ay süreyle yerleşkeye alınmaz?",
+     "kural": 12
+    },
+    {
+     "soru": "Bir sürücü ikinci kez ceza puan limitini doldurduğunda kaç ay süreyle yerleşkeye alınmaz?",
+     "kural": 13
+    },
+    {
+     "soru": "Bir sürücü üçüncü kez veya daha fazla ceza puan limitini doldurduğunda kaç yıl süreyle yerleşkeye alınmaz?",
+     "kural": 14
+    },
+    {
+     "soru": "Trafik Kurulu gerek görmesi hallerde toplu taşıma araçları ne süreyle yerleşkeye alınabilir?",
+     "kural": 15
+    },
+    {
+     "soru": "Araçların ve sürücülerin puan kayıtlarını hangi müdürlük tutar?",
+     "kural": 17
+    },
+    {
+     "soru": "Kural ihlali yapan araçların tespiti ve yaptırım uygulamaları için hangi merkezden gelen kayıtlar Güvenlik Müdürlüğü Haber Merkezi bilgisayarına aktarılır?",
+     "kural": 20
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "trafik-yonerge_madde_10": {
    "hash": "369e7987b9ea",
@@ -1144,8 +1347,41 @@
     {
      "soru": "Araba ile yalana basmak cezalandırılır mı?",
      "kural": 9
+    },
+    {
+     "soru": "Kampüs içinde aracını tehlikeli bir şekilde kullanırsan ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Kampüs içinde aracınla aşırı hız yaparsan ne olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Kampüs içinde başka bir araçla yarışırsan ne olur?",
+     "kural": 4
+    },
+    {
+     "soru": "Kampüs içinde birine fiziksel şiddet uygularsan ne olur?",
+     "kural": 7
+    },
+    {
+     "soru": "Kampüs içinde birine fiziksel şiddet uygulamaya çalışırsan ne olur?",
+     "kural": 8
+    },
+    {
+     "soru": "Araç tanıtım etiketini başkasına kullanıverirsen veya başkasının etiketini kullanırsan ne olur?",
+     "kural": 11
+    },
+    {
+     "soru": "Başka bir aracın bilgilerini kullanarak yetkisiz otopark kullanırsan ne olur?",
+     "kural": 12
+    },
+    {
+     "soru": "Trafik Kurulu tarafından diğer bir ihlal olarak belirlenen bir şey yaparsan ne olur?",
+     "kural": 15
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "trafik-yonerge_madde_11": {
    "hash": "b896529e0611",
@@ -1188,7 +1424,8 @@
      "soru": "Trafik şikayetimi hangi numaradan iletebilirim?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "trafik-yonerge_madde_12": {
    "hash": "2405e08ce9e6",
@@ -1269,7 +1506,8 @@
      "soru": "çağrı belgesinde belirtilen tarihler arasında gitmezsem ne olur?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "trafik-yonerge_madde_ek2": {
    "hash": "8db49d65ad1d",
@@ -1457,8 +1695,61 @@
     {
      "soru": "Görevli kişinin söylediğini yapmazsam kaç puan alırım?",
      "kural": null
+    },
+    {
+     "soru": "Araç etiketinde yazılı park yerine dışında bir yere park etmek için kaç ceza puanı alınır?",
+     "kural": 7
+    },
+    {
+     "soru": "Bir araca verilen araç etiketini başka bir araçta kullanmak için kaç ceza puanı alınır?",
+     "kural": 8
+    },
+    {
+     "soru": "Kendi aracını kullanarak üniversite kimliğiyle kampüse girip, bunu ikame araç olarak bildirilen bir araçla yaptığınız tespit edilirse ne olur?",
+     "kural": 9
+    },
+    {
+     "soru": "Hız sınırının yüzde kaçına kadar aşılması ceza puanı getirir?",
+     "kural": 11
+    },
+    {
+     "soru": "Yaya geçitlerinin üzerine park etmek veya yaya geçişini engellemek için kaç ceza puanı alınır?",
+     "kural": 12
+    },
+    {
+     "soru": "Araç içinde veya dışarıya çevreyi rahatsız edecek düzeyde yüksek sesle müzik dinlemek veya yayın yapmak için kaç ceza puanı alınır?",
+     "kural": 13
+    },
+    {
+     "soru": "Diğer sürücülerle tartışmak, sözlü tacizde bulunmak veya trafik güvenliğini olumsuz etkileyecek davranışlarda bulunmak için kaç ceza puanı alınır?",
+     "kural": 14
+    },
+    {
+     "soru": "Trafik düzenini sağlayan personelin uyarı ve talimatlarına uymamak, onlarla tartışmak veya sözlü müdahale etmek için kaç ceza puanı alınır?",
+     "kural": 15
+    },
+    {
+     "soru": "Trafik güvenliğini tehlikeye düşürecek şekilde aralı kullanmak veya bu tür davranışlarda bulunmak için kaç ceza puanı alınır?",
+     "kural": 16
+    },
+    {
+     "soru": "Otoparklarda çizgilerle belirlenen park düzenine aykırı park etmek için kaç ceza puanı alınır?",
+     "kural": 17
+    },
+    {
+     "soru": "Karayolları Trafik Kanunu ve ilgili mevzuatta belirtilen diğer trafik kurallarına uymamak için kaç ceza puanı alınır?",
+     "kural": 18
+    },
+    {
+     "soru": "Toplu taşıma araçlarının kendileri için belirlenmiş güzergâhlar dışında kampüs içi yolları kullanması için kaç ceza puanı alınır?",
+     "kural": 19
+    },
+    {
+     "soru": "Motosiklet sürücüsü veya yolcusu koruyucu kask kullanmadan seyir etmek için kaç ceza puanı alınır?",
+     "kural": 20
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

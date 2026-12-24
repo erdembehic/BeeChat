@@ -45,7 +45,8 @@
      "soru": "Kulüp işleri kiminle ilgilenir?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_2": {
    "hash": "b813ca0d5b21",
@@ -98,7 +99,8 @@
      "soru": "Koordinatörlük de bu kurallarla mı bağlanıyor?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_3": {
    "hash": "9695142cb0e0",
@@ -130,7 +132,8 @@
      "soru": "Uygulama Yönetmeliği hangi tarihte Resmî Gazete'de yayımlanmış?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_4": {
    "hash": "c2aad778afa9",
@@ -430,8 +433,69 @@
     {
      "soru": "Kulüp etkinliği ne kapsıyor?",
      "kural": 29
+    },
+    {
+     "soru": "Kültür, Sanat ve Düşünce Kulüpleri tarafından düzenlenen etkinliklere ne ad verilir?",
+     "kural": 11
+    },
+    {
+     "soru": "Spor Kulüpleri veya üniversite birimleri tarafından düzenlenen spor etkinliklerine ne ad verilir?",
+     "kural": 12
+    },
+    {
+     "soru": "Üniversite içinde düzenlenen organizasyon, konser, festival ve törenlere ne ad verilir?",
+     "kural": 13
+    },
+    {
+     "soru": "Sağlık Kültür ve Spor Daire Başkanlığı Kültür Hizmetleri Şube Müdürlüğü kısaca ne adla anılır?",
+     "kural": 14
+    },
+    {
+     "soru": "Kulüp başkanları arasında seçilen ve koordinasyon kurulu toplantılarına katılacak olan kişiye ne ad verilir?",
+     "kural": 15
+    },
+    {
+     "soru": "Öğrencilerin ders dışı zamanlarını değerlendirmek için kurulması önerilen ve onaylanmış öğrenci kulübüne ne ad verilir?",
+     "kural": 16
+    },
+    {
+     "soru": "Kulübün işleyişi ve denetimi konusunda koordinatörlüğe ve kurula sorumlu olan öğretim üyesine ne ad verilir?",
+     "kural": 17
+    },
+    {
+     "soru": "Danışmana vekalet edecek ve denetim konusunda sorumlu olan öğretim elemanına ne ad verilir?",
+     "kural": 18
+    },
+    {
+     "soru": "Kurulma amacıyla başvuru yapılmış ancak henüz onaylanmamış kulübe ne ad verilir?",
+     "kural": 19
+    },
+    {
+     "soru": "Faaliyetleri geçici olarak durdurulmuş veya askıya alınmış kulübe ne ad verilir?",
+     "kural": 20
+    },
+    {
+     "soru": "Üyeliği askıya alınmamış bir kulübe üye olan öğrenciye ne ad verilir?",
+     "kural": 21
+    },
+    {
+     "soru": "Kulübe kayıtlı tüm öğrencilerin oluşturduğu kurula ne ad verilir?",
+     "kural": 23
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi öğrencilerine kısaca ne denir?",
+     "kural": 27
+    },
+    {
+     "soru": "Kulüp tarafından hazırlanan çalışma esaslarına ne ad verilir?",
+     "kural": 28
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi Öğrenci Kulüpleri ve Öğrenci Faaliyetleri Koordinatörlüğü Yönergesine kısaca ne denir?",
+     "kural": 30
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_5": {
    "hash": "b2265cbe5442",
@@ -502,7 +566,8 @@
      "soru": "Koordinatörlük öğrencilere nasıl katkı sağlıyor?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_6": {
    "hash": "182370324d27",
@@ -640,8 +705,37 @@
     {
      "soru": "Kulüp başkan seçimi takvimi kim belirliyor?",
      "kural": 5
+    },
+    {
+     "soru": "Kulüplerin bu yönergeye uygun hale getirilmesini kim sağlar?",
+     "kural": 3
+    },
+    {
+     "soru": "Öğrenci Faaliyetleri Koordinatörü idari işleri hangi mevzuatlara ve kararlara uygun olarak düzenler ve yürütür?",
+     "kural": 6
+    },
+    {
+     "soru": "Üniversitede etkinlik yapmak isteyen ulusal veya uluslararası dernek, vakıf, kurum ve kuruluşlardan gelen önerileri kim Kurula ve Rektörlüğe sunar?",
+     "kural": 8
+    },
+    {
+     "soru": "Üniversitenin stratejileri ve politikaları kapsamında kim Rektörlüğe ve ilgili birimlere destek verir?",
+     "kural": 10
+    },
+    {
+     "soru": "Faaliyet Koordinatörlükleri, Kulüpler ve Rektörlük arasındaki eşgüdümü kim sağlar?",
+     "kural": 12
+    },
+    {
+     "soru": "Kurul kararlarının yürütülmesi ve denetlenmesinde kim Faaliyet Koordinatörleri ile birlikte sorumludur?",
+     "kural": 13
+    },
+    {
+     "soru": "Öğrenci Faaliyetleri Koordinatörü kime karşı sorumludur?",
+     "kural": 14
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_7": {
    "hash": "4e6b3016a38b",
@@ -993,8 +1087,97 @@
     {
      "soru": "Sosyal etkinlik için kimle toplantı yapılır?",
      "kural": 40
+    },
+    {
+     "soru": "Kulüp etkinlikleri için üniversiteden aldığımız alan ve malzemeleri, kurallara uygun ve amaçlarına uygun mu kullanıyoruz? bunu kim denetliyor?",
+     "kural": 19
+    },
+    {
+     "soru": "Kulübümüzün genel kurulu, belirtilen dönemde toplanmadıysa ne kadar süre içinde toplanmalı ve bunu kim sağlıyor?",
+     "kural": 8
+    },
+    {
+     "soru": "Kulübümüzün tüzüğü, yönerge ve mevzuata uygun mu? bunu kim incelemiyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Kulübümüzün etkinlikleri, yasalara ve yönergelere uygun olarak nasıl yürütülüyor ve bunu kim sağlıyor?",
+     "kural": 13
+    },
+    {
+     "soru": "Kulübümüzün etkinliklerinin planlanması, programlanması ve gerçekleştirilmesine kim katkı sağlıyor?",
+     "kural": 10
+    },
+    {
+     "soru": "Kulübümüzün işleyişi, çalışmaları ve faaliyetleri hakkında kim rehberlik ediyor ve yol gösteriyor?",
+     "kural": 5
+    },
+    {
+     "soru": "Kulübümüzün işleyişi, çalışmaları ve faaliyetleri kim tarafından koordine ediliyor ve denetleniyor?",
+     "kural": 6
+    },
+    {
+     "soru": "Kulübümüzün kuruluş ve güncelleme aşamasında kim yönlendirici ve denetleyici rol üstleniyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Kulübümüzün üniversite imkânlarından eşit ve dengeli şekilde yararlanmasını kim sağlıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Kulübümüzün tutması zorunlu defter ve kayıtları kim tarafından inceleniyor?",
+     "kural": 9
+    },
+    {
+     "soru": "Kulübümüzün diğer kulüplerle eşgüdümü, iletişimi ve işbirliği kim tarafından geliştiriliyor?",
+     "kural": 16
+    },
+    {
+     "soru": "Yönerge veya rektörlük, kurul ve koordinatör tarafından verilen diğer görevleri kimler yapıyor?",
+     "kural": 22
+    },
+    {
+     "soru": "Öğrencilerin akademik, bilimsel ve mesleki faaliyetlerde yer alması için hangi projeler geliştiriliyor ve kimler uyguluyor?",
+     "kural": 26
+    },
+    {
+     "soru": "Uzmanlık kulüplerinin yöneticileri ve üyeleri nasıl temsil edilir?",
+     "kural": 27
+    },
+    {
+     "soru": "Kültür, sanat ve düşünce kulüplerinin etkinlik yapması ve bu etkinliklerde görev alması nasıl teşvik edilir?",
+     "kural": 29
+    },
+    {
+     "soru": "Üniversitede kültür, sanat ve fikir bilincini artırmak ve öğrencilerin bu faaliyelere katılmasını sağlamak için hangi tür projeler geliştirilir ve uygulanır?",
+     "kural": 30
+    },
+    {
+     "soru": "Kültür, sanat ve düşünce kulüplerinin yöneticileri ve üyeleri nasıl temsil edilir?",
+     "kural": 31
+    },
+    {
+     "soru": "Spor kulüplerinin etkinlik yapması ve bu etkinliklerde görev alması nasıl teşvik edilir?",
+     "kural": 33
+    },
+    {
+     "soru": "Üniversitede spor bilincini artırmak ve öğrencilerin spor faaliyetlerine katılmasını sağlamak için hangi tür projeler geliştirilir ve uygulanır?",
+     "kural": 34
+    },
+    {
+     "soru": "Spor kulüplerinin yöneticileri ve üyeleri nasıl temsil edilir?",
+     "kural": 35
+    },
+    {
+     "soru": "Üniversitenin diğer birimleri tarafından düzenlenen etkinliklerin organizasyonu ve koordinasyonuna nasıl katkı sağlanır?",
+     "kural": 37
+    },
+    {
+     "soru": "Üniversitede sosyal etkinlikleri artırmak ve öğrencilerin bu etkinliklerde görev almasını sağlamak için hangi tür projeler geliştirilir ve uygulanır?",
+     "kural": 39
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_8": {
    "hash": "faa02adbc7cd",
@@ -1156,8 +1339,53 @@
     {
      "soru": "Yeter sayı yoksa ne olur?",
      "kural": 12
+    },
+    {
+     "soru": "Öğrenci Faaliyetleri Koordinasyon Kurulu’nda doğal üye olan kimlerdir?",
+     "kural": 2
+    },
+    {
+     "soru": "Bir Kurul üyesinin görevi bittiğinde üyelik ne olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Koordinatörlük Öğrenci Temsilcileri nasıl Kurul üyesi olur?",
+     "kural": 4
+    },
+    {
+     "soru": "Kurul toplantısının günü, saati ve gündemi en geç kaç gün önce üyelere bildirilir?",
+     "kural": 6
+    },
+    {
+     "soru": "Kulüplerin başvuruları değerlendirilmek üzere Kurul ne zaman toplanabilir?",
+     "kural": 7
+    },
+    {
+     "soru": "Kurulun sekretaryası kim tarafından yürütülür?",
+     "kural": 8
+    },
+    {
+     "soru": "Kurulun toplanması için en az kaç kişinin bulunması gerekir?",
+     "kural": 9
+    },
+    {
+     "soru": "Kurulun toplantısı ne şekilde saptanır?",
+     "kural": 11
+    },
+    {
+     "soru": "Kurul kararlarını nasıl alır?",
+     "kural": 13
+    },
+    {
+     "soru": "Kuruldaki her üyenin kaç oy hakkı vardır?",
+     "kural": 15
+    },
+    {
+     "soru": "Kurul kararları onaylandıktan sonra ilgili birimlere nasıl gönderilir?",
+     "kural": 18
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_9": {
    "hash": "bfe198087db2",
@@ -1322,8 +1550,61 @@
     {
      "soru": "Kulübümüzü nasıl ödüllendirirler?",
      "kural": 19
+    },
+    {
+     "soru": "Bir öğrenci kulübünün nasıl kurulup kaydedileceği, nasıl çalıştırılacağı ve hangi durumlarda durdurulup kapatılabileceği konusunda son karar kim verir?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğrencilerin kulüp faaliyetlerine nasıl katılabileceği ve bilimsel, kültürel, sanatsal, fikri, sportif veya sosyal etkinlikler nasıl düzenleneceği konusunda hangi organ düzenleme yapar?",
+     "kural": 2
+    },
+    {
+     "soru": "Bir kulübün bilgilerini güncellemek için başvuru yapıldığında bu başvuruları inceleyip kararlaştıran organ hangisidir?",
+     "kural": 7
+    },
+    {
+     "soru": "Kulüplerin etkinlikleri için yer, ekipman ve malzeme gibi hizmetlerin bütçeden nasıl paylaştırılacağı ve dağıtılacağı konusunda planlama yapan ve bu planları Rektörlüğe sunan organ hangisidir?",
+     "kural": 9
+    },
+    {
+     "soru": "Kulüp başkanı, yönetim kurulu üyesi, danışman veya danışman yardımcısı hangi organ tarafından toplantıya çağrılabilir?",
+     "kural": 10
+    },
+    {
+     "soru": "Öğrenci faaliyetlerinin nasıl yürütüleceği ve düzenleneceği konusunda genel ilke kararlarını kim alır?",
+     "kural": 11
+    },
+    {
+     "soru": "Kulüplerle ilgili ortaya çıkan sorunların çözümü ve ortak etkinliklerin planlanması konusunda çalışmalar yapan organ hangisidir?",
+     "kural": 12
+    },
+    {
+     "soru": "Kulübü üyelik onayı almayan veya üyeliğinden çıkarılan bir öğrenci bu karara itiraz etmek istediğinde bu itiraz başvurusu hangi organ tarafından değerlendirilir?",
+     "kural": 13
+    },
+    {
+     "soru": "Denetim kurulları tarafından danışman onaylı olarak iletilen başvurular hakkında karar veren organ hangisidir?",
+     "kural": 14
+    },
+    {
+     "soru": "Bir öğrenci kulübünün uyarılması, belirli bir süre askıya alınması veya kapatılması konusunda karar veren yetkili organ hangisidir?",
+     "kural": 15
+    },
+    {
+     "soru": "Kulüp etkinliklerinin yönerge ve tüzüklerine uygun olarak yürütülmesini sağlayan organ hangisidir?",
+     "kural": 16
+    },
+    {
+     "soru": "Bir öğrenci kulübünün yönerge veya mevzuata aykırı faaliyet sürmesi durumunda askıya alınması veya kapatılması konusunda karar veren organ hangisidir?",
+     "kural": 17
+    },
+    {
+     "soru": "Öğrenci Kulüpleri ve Öğrenci Faaliyetleri Koordinatörlüğü Yönergesinde değişiklik önerileri kim tarafından Rektörlüğe sunulur?",
+     "kural": 18
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_10": {
    "hash": "05bb1007d9a3",
@@ -1492,8 +1773,53 @@
     {
      "soru": "Temsilciler kurulda oy kullanabiliyor muy?",
      "kural": 16
+    },
+    {
+     "soru": "Spor kulübü başkanları, öğrenci temsilcisini nasıl seçerler?",
+     "kural": 2
+    },
+    {
+     "soru": "Öğrenci temsilcisi seçimleri hangi takvime göre yapılır?",
+     "kural": 3
+    },
+    {
+     "soru": "Öğrenci temsilcisi aday gösterme formunda hangi bilgiler bulunmalı?",
+     "kural": 5
+    },
+    {
+     "soru": "Öğrenci temsilcisi aday gösterme formu kim tarafından kontrol edilir ve onaylanır?",
+     "kural": 6
+    },
+    {
+     "soru": "Uygun bulunmayan aday gösterme formları ne olur?",
+     "kural": 7
+    },
+    {
+     "soru": "Eksik olan aday gösterme formları nasıl tekrar değerlendirilir?",
+     "kural": 8
+    },
+    {
+     "soru": "Her kulüp başkanının kaç oy hakkı vardır?",
+     "kural": 10
+    },
+    {
+     "soru": "Başkanlar hangi kulüpleri temsil edilecek olan öğrenci temsilcisi için oy kullanamazlar?",
+     "kural": 11
+    },
+    {
+     "soru": "Öğrenci temsilcileri kimlere karşı sorumludur?",
+     "kural": 14
+    },
+    {
+     "soru": "Öğrenci temsilcileri kulüp faaliyetleri hakkında ne yaparlar?",
+     "kural": 15
+    },
+    {
+     "soru": "Uzmanlık kulübü temsilcisi kimlerden seçilir?",
+     "kural": 17
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_11": {
    "hash": "92d40d6d34cb",
@@ -1812,8 +2138,69 @@
     {
      "soru": "ikisi de biterse kulüp ne yapar?",
      "kural": 28
+    },
+    {
+     "soru": "Bir kulübün kuruluşu, işleyişi ve faaliyetlerinden kim sorumludur?",
+     "kural": 1
+    },
+    {
+     "soru": "Bir kulübün kaç danışmanı olabilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Kulüpler ne zaman bir danışman belirlemek zorundadır?",
+     "kural": 6
+    },
+    {
+     "soru": "Kulüp danışmanı kimler tarafından görevlendirilir?",
+     "kural": 9
+    },
+    {
+     "soru": "Danışman, kulübün faaliyetlerinin mevzuata ve tüzüğe uygun olmasını nasıl sağlar?",
+     "kural": 12
+    },
+    {
+     "soru": "Danışman, kulübün yüz yüze veya çevrimiçi olarak yapacağı tüm etkinliklerde ne görev üstlenir?",
+     "kural": 13
+    },
+    {
+     "soru": "Kulübün tahsis edilen demirbaş ve eşyalarının zimmetinde kim bulunur?",
+     "kural": 15
+    },
+    {
+     "soru": "Kulübün demirbaş ve eşyalarının muhafazası konusunda başkanla birlikte kim sorumludur?",
+     "kural": 16
+    },
+    {
+     "soru": "Yönetim Kurulu, danışmanın talebi üzerine neyi yeniden gözden geçirmek zorundadır?",
+     "kural": 20
+    },
+    {
+     "soru": "Danışman, kulübün gereksinimlerine göre hangi kurumdan talep edilecek yardımların hazırlıklarında yardımcı olur?",
+     "kural": 21
+    },
+    {
+     "soru": "Kulüp, belirtilen süre içinde yeni danışman bulamazsa ne olur?",
+     "kural": 29
+    },
+    {
+     "soru": "Danışmanın üniversitedeki görevi sona ermesi durumunda ne olur?",
+     "kural": 30
+    },
+    {
+     "soru": "Danışman, kulüp danışmanlığı görevinden nasıl çekilir?",
+     "kural": 31
+    },
+    {
+     "soru": "Başkan, doğrudan Faaliyet Koordinatörlüğe başvurmak için hangi belgeleri hazırlamalıdır?",
+     "kural": 32
+    },
+    {
+     "soru": "Kulüp danışmanının görevi ne zaman sona erer?",
+     "kural": 33
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_12": {
    "hash": "553dee97841a",
@@ -1938,8 +2325,13 @@
     {
      "soru": "Yardımcısı ayrılınca ne olur?",
      "kural": 10
+    },
+    {
+     "soru": "Kulüp danışmanı görevinden ayrılırsa, yeni danışman atanana kadar danışman yardımcısı en fazla kaç gün görevini sürdürür?",
+     "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_13": {
    "hash": "12024f55c996",
@@ -2193,8 +2585,37 @@
     {
      "soru": "Kulübümüzle ilgili duyurular nereden öğrenilir?",
      "kural": 24
+    },
+    {
+     "soru": "Bir öğrenci kulübünün amacı nedir?",
+     "kural": 1
+    },
+    {
+     "soru": "Kulübün etkinliklerinde hangi kurallara uygun hareket etmesi gerekir?",
+     "kural": 10
+    },
+    {
+     "soru": "Kulübün faaliyetleri sırasında üniversitenin tüzel kişiliğinin bir parçası olduğunu göz önünde bulundurmak zorunda mıdır?",
+     "kural": 11
+    },
+    {
+     "soru": "Kulübün üniversitenin olanaklarından yararlanırken nelere dikkat etmesi gerekir?",
+     "kural": 13
+    },
+    {
+     "soru": "Bir kulüp yasa dışı bir örgütün uzantısı olarak kurulabilir mi?",
+     "kural": 15
+    },
+    {
+     "soru": "Kulüp kurulu toplantısı için en az kaç üyenin bulunması gerekir?",
+     "kural": 22
+    },
+    {
+     "soru": "Kulüplere yönelik duyurular nerede yapılır ve bu duyuruların niteliği nedir?",
+     "kural": 25
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_14": {
    "hash": "44f247fc8b58",
@@ -2296,8 +2717,21 @@
     {
      "soru": "Yönetim kurulu kurulduğunda kurucuların işi biter mi?",
      "kural": 7
+    },
+    {
+     "soru": "Kulübü kurmak için başvuru sürecini yürüten öğrenciler kimlerdir?",
+     "kural": 1
+    },
+    {
+     "soru": "Kurucular Kurulu’nda yer almak için öğrencinin disiplin cezası almaması gerekir mi?",
+     "kural": 9
+    },
+    {
+     "soru": "Kulübün danışmanı olarak kabul edilecek öğretim üyesinin onay yazısını kime iletmelisiniz?",
+     "kural": 10
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_15": {
    "hash": "bffa8bb22ee3",
@@ -2611,8 +3045,65 @@
     {
      "soru": "Kültür kulübünde her öğrenci üye olabilir mi?",
      "kural": 30
+    },
+    {
+     "soru": "Bir öğrenci kulübünü kurmak için en az kaç kurucu üye gerekir ve bu üyeler farklı sınıflarda mı olmalı?",
+     "kural": 14
+    },
+    {
+     "soru": "Kulüp kuruluş başvuruları hangi dönemde yapılır?",
+     "kural": 15
+    },
+    {
+     "soru": "Kulüp kuruluş başvurusu kime imzalanarak Koordinatörlüğe sunulur?",
+     "kural": 7
+    },
+    {
+     "soru": "Uzmanlık kulübü olarak kurulacak bir kulübün tüzük taslağı kimin onayına sunulur?",
+     "kural": 6
+    },
+    {
+     "soru": "Kulüp kuruluş başvurularında başvuran öğrencilerin disiplin cezası alıp almadığı incelenir mi?",
+     "kural": 11
+    },
+    {
+     "soru": "Kulüp kuruluş başvurusu sonrası Koordinatörlük Kurucular Kurulu ile görüşebilir, toplantı yapabilir veya sunum talep edebilir mi?",
+     "kural": 9
+    },
+    {
+     "soru": "Kulüp kuruluş başvuru dilekçesinde neler belirtilir?",
+     "kural": 17
+    },
+    {
+     "soru": "Kulüp kuruluş başvurusu kimin tarafından incelenir?",
+     "kural": 18
+    },
+    {
+     "soru": "Kulüp kuruluş başvuruları kimin tarafından incelenir?",
+     "kural": 19
+    },
+    {
+     "soru": "Yönerge yürürlüğe girmeden önce disiplin cezası almış öğrencilerin kurucu üyeliği ne olur?",
+     "kural": 27
+    },
+    {
+     "soru": "Spor kulüpleri hangi amaçla kurulur ve üyeleri kimlerden oluşabilir?",
+     "kural": 31
+    },
+    {
+     "soru": "Kulüp Genel Kurul toplantılarını yapmazsa, seçimli Genel Kurul yapmazsa veya organlarını oluşturmazsa ne olur?",
+     "kural": 32
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi'nde bir öğrenci kulübü, hangi birime bağlı sayılır?",
+     "kural": 33
+    },
+    {
+     "soru": "Bir öğrenci kulübünün üyeleri kimlerden oluşur?",
+     "kural": 34
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_16": {
    "hash": "b53be994d386",
@@ -3295,8 +3786,217 @@
     {
      "soru": "Etkinlik için yer nasıl alabilirim?",
      "kural": 71
+    },
+    {
+     "soru": "Bir kulübün faaliyete başlaması için yönetim kurulu hangi belgenin imzalı bir kopyasını koordinatörlüğe teslim etmelidir?",
+     "kural": 2
+    },
+    {
+     "soru": "Kulüp yönetim kurulu değiştiğinde ilgili belge tekrar imzalanıp teslim edilmesi gerekir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Etik sözleşmesini imzalamayıp teslim etmeyen bir kulüp faaliyet yürütebilir mi?",
+     "kural": 4
+    },
+    {
+     "soru": "Bir kulübün çalışma dönemi ne kadar süredir?",
+     "kural": 5
+    },
+    {
+     "soru": "Bir akademik yılda en az kaç genel kurul toplantısı yapılmalıdır?",
+     "kural": 6
+    },
+    {
+     "soru": "Toplantılarda alınan kararlar hangi deftere kaydedilir?",
+     "kural": 8
+    },
+    {
+     "soru": "Yönetim kurulu karar defterleri kimlerin incelemesine açıktır?",
+     "kural": 9
+    },
+    {
+     "soru": "Kulüplerin tüm defterleri, resmi yazışmaları ve belgelerini kim korumakla sorumludur?",
+     "kural": 10
+    },
+    {
+     "soru": "Kulüplerin tüm defterleri hangi birim tarafından onaylanmalıdır?",
+     "kural": 11
+    },
+    {
+     "soru": "Defter, evrak ve belgeler hangi birimlerin denetimine açıktır ve istenildiğinde ibraz edilmelidir?",
+     "kural": 12
+    },
+    {
+     "soru": "Kulüp yönetim veya denetim kurulu üyelerinde değişiklik olduğunda koordinatörlüğe en geç kaç gün içinde bildirim yapılması gerekir?",
+     "kural": 13
+    },
+    {
+     "soru": "Koordinatörlüğe gönderilecek yazışmalarda danışmanın ıslak imzalı dilekçesi nasıl teslim edilmelidir?",
+     "kural": 14
+    },
+    {
+     "soru": "Danışman imzası bulunmayan bir belge işleme konulur mu?",
+     "kural": 15
+    },
+    {
+     "soru": "Kulüp üyelerinden üyelik aidatı veya başka bir ad altında para talep edilebilir mi?",
+     "kural": 25
+    },
+    {
+     "soru": "Kulübü kendi rızasıyla desteklemek için neye ihtiyacın var?",
+     "kural": 26
+    },
+    {
+     "soru": "Kulüp, izin alınmayan haller ve faaliyetler dışında kendi adına gelir elde edebilir mi?",
+     "kural": 27
+    },
+    {
+     "soru": "Kulüp, faaliyetleri için sponsor desteği almak için hangi kurumun kararıyla hareket etmelidir?",
+     "kural": 28
+    },
+    {
+     "soru": "Kulüpler hangi mevzuatlara uygun olarak çalışma ve faaliyetlerini yürütmek zorundadır?",
+     "kural": 29
+    },
+    {
+     "soru": "Kulüp Yönetim Kurulu faaliyete başlayabilmek için hangi belgenin imzalanıp Koordinatörlüğe teslim edilmesi gerekir?",
+     "kural": 30
+    },
+    {
+     "soru": "Kulüplerin çalışma dönemi ne kadar süresi kapsar?",
+     "kural": 31
+    },
+    {
+     "soru": "Her akademik yılda en az kaç Genel Kurul ve her yarıyıl en az kaç Yönetim Kurulu toplantısı yapılması gerekir?",
+     "kural": 32
+    },
+    {
+     "soru": "Kulüpler hangi belgeleri korumakla sorumludur?",
+     "kural": 33
+    },
+    {
+     "soru": "Kulüp Yönetim ve Denetim Kurulu üyelerinde değişiklik olduğunda Koordinatörlüğe en geç kaç gün içinde bildirim yapılması gerekir?",
+     "kural": 34
+    },
+    {
+     "soru": "Kulüp yazışmalarında Danışmanın ıslak imzalı dilekçesi nasıl Koordinatörlüğe teslim edilmelidir?",
+     "kural": 35
+    },
+    {
+     "soru": "Kulüp tarafından yayımlanacak içerikler hangi konularla alakalı olabilir?",
+     "kural": 36
+    },
+    {
+     "soru": "Kulüp, kendi faaliyet alanları dışında ve tüzüğüne aykırı biçimde kulüp adına basın yayın organlarında veya dijital platformlarda açıklama, duyuru, bildiri ve benzeri yayımlar yapabilir mi?",
+     "kural": 37
+    },
+    {
+     "soru": "Kulüpler her yarıyılın başında neyi, sonunda neyi hazırlayıp Koordinatörlüğe teslim ederler?",
+     "kural": 38
+    },
+    {
+     "soru": "Kulüp, izin alınmayan haller ve faaliyetler dışında kendi adına gelir elde edebilir mi?",
+     "kural": 39
+    },
+    {
+     "soru": "Kulübün bir bağış veya yardım kabul etmek için ne yapması gerekir ve bu bağışlar nerede kaydedilir?",
+     "kural": 40
+    },
+    {
+     "soru": "Kulüpler üniversite yaşamına ve eğitime katkı sağlamak için hangi tür faaliyetlerde bulunabilir?",
+     "kural": 42
+    },
+    {
+     "soru": "Kulüp faaliyetleri tüzükteki hangi alanlarla ilgili olmalıdır?",
+     "kural": 43
+    },
+    {
+     "soru": "Kulüpler faaliyet alanlarına uygun olarak hangi tür gruplar oluşturabilirler?",
+     "kural": 45
+    },
+    {
+     "soru": "Kulüpler birlikte düzenledikleri faaliyetlerde birbirleri arasında nasıl bir durum ortaya koyamazlar?",
+     "kural": 46
+    },
+    {
+     "soru": "Öğrenci dışındaki eğitmenler veya çalıştırıcılar kulüp faaliyeti ne şekilde katılabilir?",
+     "kural": 48
+    },
+    {
+     "soru": "Kulüp, başka üniversitedeki bir kulüple ortak etkinlik yapmak için ne almalıdır?",
+     "kural": 49
+    },
+    {
+     "soru": "Kariyer bilinci ve üniversiteyi iş dünyasına tanıtma faaliyetleri için kulüp hangi birimle birlikte çalışır ve materyallere ne ekler?",
+     "kural": 51
+    },
+    {
+     "soru": "Konaklama ve yemek desteği talep etmek için etkinlik tarihinden en az kaç gün önce başvuru yapılması gerekir?",
+     "kural": 53
+    },
+    {
+     "soru": "Etkinlik başvurularının işlenebilmesi için kim tarafından imzalanıp onaylanması gerekir?",
+     "kural": 56
+    },
+    {
+     "soru": "Etkinliğe konuşmacı olarak davet edilen kişilerin bilgileri nerede sunulmalıdır?",
+     "kural": 57
+    },
+    {
+     "soru": "Etkinlik başvuru formuna hangi birimden alınan izin belgesi eklenmelidir?",
+     "kural": 58
+    },
+    {
+     "soru": "Kurul onayı alınmamış bir etkinlik gerçekleştirilebilir mi ve duyurulabilir mi?",
+     "kural": 59
+    },
+    {
+     "soru": "Gerekli durumlarda etkinlik başvuru süresi en fazla kaç güne kadar kısaltılabilir?",
+     "kural": 60
+    },
+    {
+     "soru": "Görülen hallerde etkinlik başvuru süresi en az kaç gün olacak şekilde kısaltılabilir?",
+     "kural": 61
+    },
+    {
+     "soru": "Kulübümüzün tahsis ettiği odayı veya alanı, amaç dışında bir iş için kullanabilir miyiz?",
+     "kural": 72
+    },
+    {
+     "soru": "Kulübümüzün tahsis ettiği yer veya alanı amaç dışında kullandığımız tespit edilirse ne olur?",
+     "kural": 73
+    },
+    {
+     "soru": "Kulübümüzün düzenleyeceği etkinlik, üniversite fiziki ortamına veya öğretim faaliyetlerine zarar verebilir mi?",
+     "kural": 74
+    },
+    {
+     "soru": "Üniversite alanı dışında teknik gezi, kültürel gezi, ziyaret, eğitim veya festival gibi etkinlikler düzenlemek için ne gereklidir?",
+     "kural": 75
+    },
+    {
+     "soru": "Üniversite alanı dışında bir etkinlik düzenleyeceksek, en az kaç gün önce danışmanımızın imzasıyla Koordinatörlüğe iletmeliyiz?",
+     "kural": 76
+    },
+    {
+     "soru": "Koordinatörlük tarafından Rektörlüğe bildirilen bir etkinliğin izni Rektörlük tarafından iptal edilebilir mi?",
+     "kural": 77
+    },
+    {
+     "soru": "İl dışı bir gezi düzenleyeceksek, katılacak öğrencilerin listesi en az kaç gün önce Koordinatörlüğe teslim edilmelidir?",
+     "kural": 78
+    },
+    {
+     "soru": "İl dışı gezi için öğrenci listesi süresi içinde teslim edilmezse ne olur?",
+     "kural": 79
+    },
+    {
+     "soru": "Kulübümüzün düzenlediği etkinlik için stant açmak istiyorsak, hangi günlerde ve hangi alanlarda bunu yapabiliriz?",
+     "kural": 80
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_17": {
    "hash": "e862bd13aaae",
@@ -3366,8 +4066,21 @@
     {
      "soru": "Disiplin cezası varsa kulübe üye olabilir miyim?",
      "kural": 2
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi'ne kayıtlı ve aktif olan öğrenciler mi kulüplere üye olabilir?",
+     "kural": 4
+    },
+    {
+     "soru": "Kulüp üyesi olmak için hangi disiplin cezalarını almamış olmalısın?",
+     "kural": 5
+    },
+    {
+     "soru": "Kulüp üye olmak istediğini ve kulüp tüzüğünü kabul ettiğini bildiren dilekçeyi kime yazılı olarak sunmalısın?",
+     "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_18": {
    "hash": "3d7daa42868c",
@@ -3502,8 +4215,21 @@
     {
      "soru": "Mezun oldum, üyelik devam eder mi?",
      "kural": 13
+    },
+    {
+     "soru": "Kulübüme dışarıdan bir eğitmen veya çalıştırıcı katmak istiyorsam, onay için kime başvurmalıyım?",
+     "kural": 8
+    },
+    {
+     "soru": "Kulübümde üyelik için herhangi bir sınıflandırma yapabilir miyim?",
+     "kural": 11
+    },
+    {
+     "soru": "Üniversiteye önemli katkı sağlayan bir kişiyi kulübümün fahri üyesi yapmak için kimin kararı gerekir?",
+     "kural": 12
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_19": {
    "hash": "1011b7fe24d4",
@@ -3602,8 +4328,17 @@
     {
      "soru": "Kulübün amacına uygun davranmam gerekir mi?",
      "kural": 7
+    },
+    {
+     "soru": "Kulübü son üç ay içinde üye olan bir kişi, bir sonraki seçimde oy kullanabilir mi?",
+     "kural": 8
+    },
+    {
+     "soru": "Kulübün amacına uygun davranmak ve amacın gerçekleşmesini engelleyen davranışlardan kaçınmak kimle yükümlüdür?",
+     "kural": 9
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_20": {
    "hash": "1530cb66e073",
@@ -3749,8 +4484,29 @@
     {
      "soru": "Kulübe üye olma son tarih ne zaman?",
      "kural": 9
+    },
+    {
+     "soru": "Üyelik şartlarını sağlamayan veya üyelikten sonra şartları yitiren bir üyenin üyeliği nasıl sona erer?",
+     "kural": 10
+    },
+    {
+     "soru": "Kulüpten ayrılan veya çıkarılan bir üye kulüp çalışmalarında hak talep edebilir mi?",
+     "kural": 11
+    },
+    {
+     "soru": "Kulüpten ayrılmak isteyen bir üye nasıl başvuru yapmalı?",
+     "kural": 12
+    },
+    {
+     "soru": "Üyelikten çıkarılma kararına karşı itiraz için kaç gün süreniz var?",
+     "kural": 13
+    },
+    {
+     "soru": "Bir kulübün en az kaç üyesi olmalıdır?",
+     "kural": 14
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_21": {
    "hash": "f63710c254d9",
@@ -3815,7 +4571,8 @@
      "soru": "Alt kurul nasıl seçilir?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_22": {
    "hash": "d545249d2118",
@@ -4164,8 +4921,89 @@
     {
      "soru": "Üyelikten çıkarma talebi kim karar verir?",
      "kural": 38
+    },
+    {
+     "soru": "Bir kulübün en yetkili karar organı hangisidir ve kimlerden oluşur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönetim ve Denetim Kurulları üyeleri ve yedek üyeleri hangi dönemde Genel Kurulda seçilir?",
+     "kural": 4
+    },
+    {
+     "soru": "Yeni kurulan bir kulüp, onay bildirimini aldıktan sonra kaç gün içinde ilk Genel Kurulunu yapmalı ve yönetim kurullarını seçmelidir?",
+     "kural": 5
+    },
+    {
+     "soru": "Genel Kurul sonuç bildirimini kimler birlikte imzalar ve Genel Kurul Karar Defterine işlerler?",
+     "kural": 7
+    },
+    {
+     "soru": "Genel Kurul toplantıları kimlerin gözetiminde gerçekleştirilir?",
+     "kural": 9
+    },
+    {
+     "soru": "Danışman ve Danışman Yardımcısının Genel Kurul oylarında oy hakkı var mı?",
+     "kural": 10
+    },
+    {
+     "soru": "Birinci Genel Kurul toplantısında yeter sayı sağlanamazsa ikinci toplantı ne zaman ve hangi koşulda gerçekleştirilir?",
+     "kural": 11
+    },
+    {
+     "soru": "İkinci Genel Kurul toplantısına katılan üye sayısı en az kaç katı olmalıdır?",
+     "kural": 12
+    },
+    {
+     "soru": "Tüzük değişikliği veya kulübün sona ermesi gündeminde toplanan Genel Kurul için yeter sayı en az kaç kişiden oluşmalıdır?",
+     "kural": 13
+    },
+    {
+     "soru": "Genel Kurul toplantıya katılacak üyeler nasıl imza atarak katılırlar?",
+     "kural": 14
+    },
+    {
+     "soru": "Genel Kurul toplantısında çoğunluktaki kararların nasıl saptanması zorunludur?",
+     "kural": 15
+    },
+    {
+     "soru": "Genel Kurul kararları katılan üyelerin salt çoğunluğuyla nasıl alınır?",
+     "kural": 16
+    },
+    {
+     "soru": "Oylama sonucunda eşitlik olması durumunda karar kimin oyunda alınır?",
+     "kural": 18
+    },
+    {
+     "soru": "Kulüp çalışma esasları, tüzük değişikliği, yönetim ve denetim kurullarının görevden alınması veya kulübün sona erilmesi gibi kararlar toplantıya katılan üyelerin kaç üçte kaçı çoğunluğuyla alınır?",
+     "kural": 19
+    },
+    {
+     "soru": "Yönetim ve Denetleme Kurulu üyeleri için yapılan seçimler hangi oy esasına göre yapılır?",
+     "kural": 20
+    },
+    {
+     "soru": "Kulübün olağanüstü Genel Kurulunu çağırmak için en az kaç üçte bir üye istemesi gerekir?",
+     "kural": 22
+    },
+    {
+     "soru": "Genel Kurul toplantısı, toplantı tarihinden en az kaç gün önce üyelere duyurulmalıdır?",
+     "kural": 23
+    },
+    {
+     "soru": "Genel Kurul toplantısında gündemde olmayan bir konuyu gündeme almak için hazır bulunan üyelerin en az kaç üçte birinin yazılı olarak istemesi gerekir?",
+     "kural": 25
+    },
+    {
+     "soru": "Genel Kurul toplantısı için yeterli sayının (yeter sayının) oluşması için kayıtlı üyelerin kaçının bir fazlası toplantıda bulunmalıdır?",
+     "kural": 28
+    },
+    {
+     "soru": "Kulübün feshedilmesine karar vermek Genel Kurulun yetkilerindendir mi?",
+     "kural": 39
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_23": {
    "hash": "4ff5bb05afec",
@@ -4771,8 +5609,165 @@
     {
      "soru": "Demirbaş eşyalar kimle ilgilenir?",
      "kural": 68
+    },
+    {
+     "soru": "Bir kulübün yönetim kurulu kaç asil ve kaç yedek üyeden oluşur?",
+     "kural": 2
+    },
+    {
+     "soru": "Yönetim kurulu üyesi en fazla kaç yıl görev yapabilir?",
+     "kural": 5
+    },
+    {
+     "soru": "Lisansüstü öğrenci kulüp yönetim kurulu üyesi olabilir mi?",
+     "kural": 6
+    },
+    {
+     "soru": "Kulüp seçimlerinde oy kullanmak için üye listesinde kaç kişinin yarısından fazlasının katılımı gerekir?",
+     "kural": 7
+    },
+    {
+     "soru": "Kulüp seçimleri en az kaç gün önce ilan edilir?",
+     "kural": 8
+    },
+    {
+     "soru": "Yönetim kurulu adayları nasıl seçime girer ve oylar nasıl verilir?",
+     "kural": 10
+    },
+    {
+     "soru": "Yönetim kurulu aday listeleri kime dilekçeyle sunulur?",
+     "kural": 11
+    },
+    {
+     "soru": "Bir öğrenci birden fazla yönetim kurulu aday listesinde yer alabilir mi?",
+     "kural": 12
+    },
+    {
+     "soru": "Yönetim kurulu adaylık başvuruları kime yapılır?",
+     "kural": 13
+    },
+    {
+     "soru": "Onaylanan aday listeleri kim tarafından ilan edilir?",
+     "kural": 14
+    },
+    {
+     "soru": "Kulüp seçimlerinde oy verme işlemi hangi saatler arasında yapılır?",
+     "kural": 15
+    },
+    {
+     "soru": "Seçim sonucu hangi belgeye işlenir ve kimlere bildirilir?",
+     "kural": 18
+    },
+    {
+     "soru": "Kulübün toplantısında başkan yoksa kim başkanlık yapar?",
+     "kural": 20
+    },
+    {
+     "soru": "Kulübün parasal işlemleri ve taşınan eşyalarından kim sorumludur?",
+     "kural": 21
+    },
+    {
+     "soru": "Kulübün defter ve belgelerinin düzenli tutulmasından kim sorumludur?",
+     "kural": 22
+    },
+    {
+     "soru": "Kulübün karar ve yürütme işlerinden kimler sorumludur?",
+     "kural": 23
+    },
+    {
+     "soru": "Yönetim Kurulu bir yarıyılda en az kaç kez toplanır?",
+     "kural": 25
+    },
+    {
+     "soru": "Yönetim Kurulu toplantısı ve kararları için kaç kişinin bulunması gerekir?",
+     "kural": 26
+    },
+    {
+     "soru": "Oylama sonucu eşitlik olursa karar kimin oyuna göre alınır?",
+     "kural": 28
+    },
+    {
+     "soru": "Yönetim Kurulu üyesiyken niteliğini kaybeden bir üyenin üyeliği ne olur?",
+     "kural": 31
+    },
+    {
+     "soru": "Yönetim Kurulu üyesinden istifa edilince veya üyeliği bitince boş olan yer kim doldurur?",
+     "kural": 32
+    },
+    {
+     "soru": "Yönetim Kurulu üye sayısı yeter sayısının altına düşerse ne yapılır?",
+     "kural": 33
+    },
+    {
+     "soru": "Başkan veya başkan yardımcısının görevi biterse Yönetim Kurulu ne yapar?",
+     "kural": 34
+    },
+    {
+     "soru": "Bir kişi aynı anda kaç farklı kulübün Yönetim Kurulunda yer alabilir?",
+     "kural": 35
+    },
+    {
+     "soru": "Yönetim Kurulu hangi işleri karara bağlar?",
+     "kural": 40
+    },
+    {
+     "soru": "Yönetim Kurulu kulübün demirbaş eşyalarının korunmasından kim sorumludur?",
+     "kural": 41
+    },
+    {
+     "soru": "Kulübün onaylanmamış bir etkinlik için sosyal medyada veya basında kulübün adı, logosu veya kurumsal kimlik öğelerini kullanıp paylaşım yaparsa kimin sorumludur?",
+     "kural": 44
+    },
+    {
+     "soru": "Yönetim Kurulu Karar Defteri hangi durumlarda Koordinatörlüğe veya Kurula gösterilmelidir?",
+     "kural": 47
+    },
+    {
+     "soru": "Kulübün gelirleri, giderleri, malzemeleri ve tüm faaliyetleri konusunda kimler sorumludur?",
+     "kural": 48
+    },
+    {
+     "soru": "Yönetim Kurulu, yönergedeki görevlerini yerine getirmediğinde nasıl görevden alınır?",
+     "kural": 50
+    },
+    {
+     "soru": "Yönetim ve Denetim Kurulu seçimleri süresi içinde yapılmazsa Kulübün Yönetim Kurulu ne olur?",
+     "kural": 51
+    },
+    {
+     "soru": "Yönetim Kurulu görevden alındıktan sonra yeni kurullar en geç kaç gün içinde oluşturulmalıdır?",
+     "kural": 52
+    },
+    {
+     "soru": "Yönetim Kurulu, aktif üye sayısının kaç kısmının imzasıyla görevden alınabilir?",
+     "kural": 53
+    },
+    {
+     "soru": "Yönetim Kurulu değiştiğinde önceki yönetim kurulu hangi belgeleri tutanakla Koordinatörlüğe teslim eder?",
+     "kural": 55
+    },
+    {
+     "soru": "Kulüp faaliyetleri kimlerin sorumluluğunda ve kimlerin gözetiminde yürütülür?",
+     "kural": 56
+    },
+    {
+     "soru": "Yönetim Kurulu, yasal düzenlemelerde ve tüzüklerde belirtilen görevleri yerine getirmekle mükellef midir?",
+     "kural": 57
+    },
+    {
+     "soru": "Yönetim Kurulu, Genel Kurul tarafından verilen görevleri yerine getirmekle mükellef midir?",
+     "kural": 67
+    },
+    {
+     "soru": "Kulübün defter ve evrakları kim tarafından doğru ve düzenli olarak hazırlanmalıdır?",
+     "kural": 69
+    },
+    {
+     "soru": "Yönetim Kurulu, üniversitedeki diğer kulüplerle işbirliği yapmakla mükellef midir?",
+     "kural": 70
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_24": {
    "hash": "2142fd1b8de9",
@@ -4897,8 +5892,13 @@
     {
      "soru": "Genel Kurul kararları kimlere bildiriliyor?",
      "kural": 10
+    },
+    {
+     "soru": "Kulübün yönetim kurulu toplantılarını kim yönlendirir?",
+     "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_25": {
    "hash": "b6d95d1b2a9a",
@@ -4962,7 +5962,8 @@
      "soru": "Başkan yoksa başkan yardımcısı ne yapıyor?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_26": {
    "hash": "a40881c45c25",
@@ -5229,8 +6230,73 @@
     {
      "soru": "Denetim süresi ne kadar?",
      "kural": 29
+    },
+    {
+     "soru": "Kulübün gelir ve giderleri, evrakları, defterleri ve demirbaş eşyası Genel Kurul toplantısından önce kimin tarafından kontrol edilir?",
+     "kural": 22
+    },
+    {
+     "soru": "Denetim Kurulu üyelerinin sabıka kaydı veya disiplin cezası olmaması gerekir mi?",
+     "kural": 11
+    },
+    {
+     "soru": "Denetim Kurulu üyeliği sona erince boşalan yer kimle doldurulur?",
+     "kural": 13
+    },
+    {
+     "soru": "Denetim Kurulu üyelerinin toplantı sonrası ne düzenlemesi ve imzalaması gerekir?",
+     "kural": 17
+    },
+    {
+     "soru": "Denetim Kurulu üyelerinin görevden alınması için aktif üye sayısının kaç kısmının imzası gereklidir?",
+     "kural": 19
+    },
+    {
+     "soru": "Denetim Kurulu üyelerinin seçiminde hangi usuller ve kurallar geçerlidir?",
+     "kural": 4
+    },
+    {
+     "soru": "Denetim Kurulu toplantılarında oylama sonucu eşitlik olursa karar kimin oyuna göre alınır?",
+     "kural": 9
+    },
+    {
+     "soru": "Denetim Kurulu başkanı görevinden ayrılırsa yeni başkan kim tarafından seçilir?",
+     "kural": 15
+    },
+    {
+     "soru": "Denetim Kurulu üyeliği sırasında gerekli nitelikleri kaybeden üyenin ne olur?",
+     "kural": 12
+    },
+    {
+     "soru": "Denetim Kurulu üye sayısı yeter sayısının altına düşerse ne yapılır?",
+     "kural": 14
+    },
+    {
+     "soru": "Denetim Kurulu görevlerini yerine getirmezse kimin görüşü üzerine görevden alınabilir?",
+     "kural": 18
+    },
+    {
+     "soru": "Denetim Kurulu değiştiğinde önceki kurulu hangi belgeleri tutanakla teslim eder?",
+     "kural": 21
+    },
+    {
+     "soru": "Kulüp faaliyetleri kurallara uygun mu denetlemek kimden sorumludur?",
+     "kural": 23
+    },
+    {
+     "soru": "Her yarıyıl yönetim kurulu çalışmalarının denetlenmesi ve rapor hazırlanması kimden sorumludur?",
+     "kural": 24
+    },
+    {
+     "soru": "Kulübün paylaşımları ve duyuruları amacına ve kurallara uygun mu denetlemek kimden sorumludur?",
+     "kural": 25
+    },
+    {
+     "soru": "Genel Kurul üyelerinin yönetim kurulu kararlarına yazılı itirazlarını değerlendirmek kimden sorumludur?",
+     "kural": 26
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_27": {
    "hash": "a65872dfe681",
@@ -5310,8 +6376,25 @@
     {
      "soru": "Tüzüğü bitirdikten sonra nereye vermem gerekiyor?",
      "kural": 4
+    },
+    {
+     "soru": "Kulüp kuruluş başvurusu yapmadan önce neyi hazırlayıp başvuru dilekçesine eklemek zorundasın?",
+     "kural": 5
+    },
+    {
+     "soru": "Kulübün tüzüğünde hangi bilgiler açıkça belirtilmelidir?",
+     "kural": 6
+    },
+    {
+     "soru": "Tüzüğü hazırlarken hangi yönetmelikteki teknik hususlara uygun olmalısın?",
+     "kural": 7
+    },
+    {
+     "soru": "Tüzüğün nihai halinin bir kopyasını kime vermek zorundasın?",
+     "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_28": {
    "hash": "7859d837468d",
@@ -5382,7 +6465,8 @@
      "soru": "Kulübün ismi değişebilir mi?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_29": {
    "hash": "89ae9a4b9a9e",
@@ -5432,7 +6516,8 @@
      "soru": "Kulüp tüzüğümüzde eşitliğe aykırı bir amaç yazabilir miyiz?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_30": {
    "hash": "68e38667ac21",
@@ -5509,8 +6594,17 @@
     {
      "soru": "Kurul onaylamazsa değişiklikler geçerli olur mu?",
      "kural": 6
+    },
+    {
+     "soru": "Kulübün tüzüğünde değişiklik yapmak için Genel Kurulundan onaylanan değişiklikleri kime sunmalıyız?",
+     "kural": 4
+    },
+    {
+     "soru": "Kulüp tüzüğünde yapacağımız değişiklikler hangi kurallara uygun olmalıdır?",
+     "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_31": {
    "hash": "a013bfd42dd2",
@@ -5643,7 +6737,8 @@
      "soru": "Yazılım varsa işlemler nerede yapılır?",
      "kural": 12
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_32": {
    "hash": "02bd33b7230d",
@@ -5671,7 +6766,8 @@
      "soru": "Kulüp teçhizatını kim tutuyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_33": {
    "hash": "b9ea8c1e11b9",
@@ -5840,8 +6936,57 @@
     {
      "soru": "Sözleşme yazılı olmadan geçerli mi?",
      "kural": 5
+    },
+    {
+     "soru": "Kulübün gelirleri hangi kaynaklardan oluşur?",
+     "kural": 3
+    },
+    {
+     "soru": "Kulüp, Kurulun izni olmadan bir kurumdan para toplayabilir mi?",
+     "kural": 6
+    },
+    {
+     "soru": "Ayni bağışlar taşınır kayıtlarına alındıktan sonra kimlerin kullanımına verilir?",
+     "kural": 9
+    },
+    {
+     "soru": "Kulüpler kendi adlarına veya özel hesaplara bağış alabilirler mi?",
+     "kural": 10
+    },
+    {
+     "soru": "Etkinlik sonrası sponsorluk ve bağış gelirleri hangi formla birlikte Koordinatörlüğe sunulur?",
+     "kural": 12
+    },
+    {
+     "soru": "Kulüpler gelirlerini belgelendirmek için hangi defteri tutmak zorundadır?",
+     "kural": 13
+    },
+    {
+     "soru": "Sponsorlar, destekleri karşılığında hangi tür faaliyetlerde bulunabilirler?",
+     "kural": 14
+    },
+    {
+     "soru": "Sponsorluk veya bağış anlaşmaları üniversiteyi hangi sorumluluklar altına sokamaz?",
+     "kural": 15
+    },
+    {
+     "soru": "Kulüpler faaliyetleri için sponsor bulmak üzere kimin izni almalıdır?",
+     "kural": 16
+    },
+    {
+     "soru": "Sponsorluk desteği alınacak kişilerin veya kuruluşların faaliyet alanları hangi mevzuata uygun olmalıdır?",
+     "kural": 17
+    },
+    {
+     "soru": "Kulübün elde ettiği tüm gelirlerin belgelendirilmesi ve kayıt altına alınması zorunlu mudur?",
+     "kural": 18
+    },
+    {
+     "soru": "Kulüpler gelirlerini belgelendirmek için hangi defteri tutmak zorundadır?",
+     "kural": 19
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_34": {
    "hash": "90df1eacc8b9",
@@ -6029,8 +7174,49 @@
     {
      "soru": "Yarıyıl sonunda neyi kurula teslim etmeliyiz?",
      "kural": 13
+    },
+    {
+     "soru": "Kulübün bir etkinliği yaparken harcamalarını sponsorluk, bağış veya yardımla elde ettiği parayla karşılamak zorunda mı?",
+     "kural": 2
+    },
+    {
+     "soru": "Kulüp harcamalarını belgelendirmek için hangi yönetmelik esaslarına uygun hareket etmelidir?",
+     "kural": 10
+    },
+    {
+     "soru": "Kulüpler giderlerini belgelendirmek için ne tutmak ve hangi belgeleri saklamak zorundadır?",
+     "kural": 12
+    },
+    {
+     "soru": "Kulüp giderlerine ait belgeler ve evraklar istenildiğinde kime ibraz edilmelidir?",
+     "kural": 14
+    },
+    {
+     "soru": "Etkinlik için alınan demirbaşlar hangi deftere kaydedilir ve üniversite envanterine nasıl geçirilir?",
+     "kural": 15
+    },
+    {
+     "soru": "Kulüpler faaliyet harcamalarına ilişkin talepleri hangi birime yapar ve bu talepler nereye iletilir?",
+     "kural": 16
+    },
+    {
+     "soru": "Kulüplere verilecek avanslar hangi esas ve usuller çerçevesinde gerçekleştirilir ve bütçe imkânları doğrultusunda nasıl değerlendirilir?",
+     "kural": 17
+    },
+    {
+     "soru": "Bir etkinlikten sonra harcamaların belgeleriyle birlikte hangi formla Koordinatörlüğe sunulur?",
+     "kural": 18
+    },
+    {
+     "soru": "Kulüplere alınan malzemeler kimin zimmetine verilir ve hangi deftere kaydedilir?",
+     "kural": 19
+    },
+    {
+     "soru": "Kulüplere verilecek avanslar hangi esas ve usuller çerçevesinde gerçekleştirilir ve bütçe imkânları doğrultusunda nasıl değerlendirilir?",
+     "kural": 20
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_35": {
    "hash": "e35a9a95bfde",
@@ -6182,8 +7368,45 @@
     {
      "soru": "Kulübüme görevlendirilen kişilere haftada en fazla kaç saat ücret ödenir?",
      "kural": null
+    },
+    {
+     "soru": "Üniversiteyi temsil edecek bir etkinlik yapacak olan bir kulüp, harçlık alabilir mi?",
+     "kural": 4
+    },
+    {
+     "soru": "Bir kulüp, etkinliği için ulaşım, barınma, yemek ve malzeme desteği talep edebilir mi?",
+     "kural": 7
+    },
+    {
+     "soru": "Bir kulübün etkinliği için öğretmen, koro şefi, yönetmen, müzisyen veya hakem nasıl atanır?",
+     "kural": 8
+    },
+    {
+     "soru": "Bir kulüp etkinliğinde sanatsal hizmet alımı nasıl yapılır?",
+     "kural": 9
+    },
+    {
+     "soru": "Bir etkinlik için kulüplere ödünç verilen malzemeler nasıl kaydedilir?",
+     "kural": 11
+    },
+    {
+     "soru": "Üniversite tarafından temin edilen malzemeler kimin zimmetine verilir ve nerede kaydedilir?",
+     "kural": 13
+    },
+    {
+     "soru": "Kulüplere bütçe desteği kim tarafından sağlanır?",
+     "kural": 14
+    },
+    {
+     "soru": "Bir görev için haftada en fazla kaç saatlik ücret ödenir?",
+     "kural": 15
+    },
+    {
+     "soru": "Ödenecek ücretin üst sınırı nasıl belirlenir?",
+     "kural": 16
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_36": {
    "hash": "230e9251e07e",
@@ -6275,8 +7498,21 @@
     {
      "soru": "İzinli sayılma kararı kim alır?",
      "kural": 4
+    },
+    {
+     "soru": "Kulübün etkinlikte görev alacak üyelerinin izinli sayılmasını istiyorsanız, etkinlikten en az kaç gün önce başvuru yapmalısınız?",
+     "kural": 6
+    },
+    {
+     "soru": "Kulübün etkinlikte görev alacak üyelerinin izinli sayılmasını istiyorsanız, başvuru dilekçesinin imzasını kimden almalısınız?",
+     "kural": 5
+    },
+    {
+     "soru": "Öğrencinin izinli sayılmasına karar veren yetkili organ hangisidir?",
+     "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_37": {
    "hash": "7b0239f71b0c",
@@ -6368,8 +7604,21 @@
     {
      "soru": "Kulübü başkanı görevden alınabilir mi?",
      "kural": 4
+    },
+    {
+     "soru": "Bir öğrenci kulübü, yöneticisi veya üyesine hangi yaptırımlar uygulanabilir ve bunları kim karar verir?",
+     "kural": 3
+    },
+    {
+     "soru": "Kulüp yönetim kurulu veya denetim kurulu üyeleri ve kulüp üyeleri için disiplin işlemleri ve yasal işlemler başlatmak için hangi onaylar gerekir?",
+     "kural": 5
+    },
+    {
+     "soru": "Kulüp faaliyetlerinde kulübün amaç ve kurallarına uymayan bir öğrenci hakkında nasıl işlem yapılır?",
+     "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_38": {
    "hash": "a295960bc8f6",
@@ -6489,8 +7738,33 @@
     {
      "soru": "Kulübümüzün faaliyetleri dondurulursa ne olur?",
      "kural": 2
+    },
+    {
+     "soru": "Bir kulüp aykırı faaliyette bulunursa veya yükümlülüklerini yerine getirmezse faaliyetleri kaç yıl süreyle dondurulur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönetim Kurulu ve Denetim Kurulu listelerini kaç gün içinde Koordinatörlüğe teslim etmezsen kulübün faaliyetleri dondurulur?",
+     "kural": 4
+    },
+    {
+     "soru": "Koordinatörlüğün talep ettiği bilgi, belge ve evrakı teslim etmezsen kulübün faaliyetleri ne zaman dondurulur?",
+     "kural": 5
+    },
+    {
+     "soru": "Üniversite bilgisayar yazılımını kullanmazsan kulüp faaliyetleri kaç yarıyıl süreyle dondurulur?",
+     "kural": 7
+    },
+    {
+     "soru": "Kulüplerle ilgili her türlü uyuşmazlık kim tarafından karara bağlanır?",
+     "kural": 9
+    },
+    {
+     "soru": "Faaliyetleri bir yıl süreyle dondurulan bir kulüp hangi statüye geçer?",
+     "kural": 10
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_39": {
    "hash": "b5279fb8421d",
@@ -6687,8 +7961,77 @@
     {
      "soru": "Kulübümüzün kapatılmasına itiraz edebilir miyiz?",
      "kural": 21
+    },
+    {
+     "soru": "Bir öğrenci kulübünü feshetmek için Genel Kurul kararıyla birlikte kime başvurulur?",
+     "kural": 3
+    },
+    {
+     "soru": "Kulübün feshi kararının yürürlüğe girmesi için kimin onayı gerekir?",
+     "kural": 4
+    },
+    {
+     "soru": "Kulübün zorunlu organları belirtilen süre içinde kurulamazsa ne olur?",
+     "kural": 5
+    },
+    {
+     "soru": "Kulübün Yönetim Kurulu oluşturulamaz olursa ne olur?",
+     "kural": 6
+    },
+    {
+     "soru": "Olağan Genel Kurul toplantısı iki defa üst üste yapılamazsa ne olur?",
+     "kural": 7
+    },
+    {
+     "soru": "Kulüp mevzuata veya kanunlara aykırı faaliyetlerde bulunursa ne olur?",
+     "kural": 8
+    },
+    {
+     "soru": "Kulüp gerekli defterleri veya kayıtları tutmazsa ne olur?",
+     "kural": 9
+    },
+    {
+     "soru": "Kulüp etkinlikler konusunda Rektörlüğe veya Koordinatörlüğe yalan bilgi verirse ne olur?",
+     "kural": 10
+    },
+    {
+     "soru": "Kulüp etkinlikleri için ücretli bilet satışı yaparsa ne olur?",
+     "kural": 11
+    },
+    {
+     "soru": "Kulüp yazılı uyarıya rağmen yükümlülüklerini yerine getirmezse ne olur?",
+     "kural": 12
+    },
+    {
+     "soru": "Kulüp askıya alma kurallarını tekrar ihlal ederse ne olur?",
+     "kural": 13
+    },
+    {
+     "soru": "Bir yıl askıda kalan kulüp değerlendirmeden sonra kulüp statüsü kazanamazsa ne olur?",
+     "kural": 14
+    },
+    {
+     "soru": "Bir yıl sonra Kulüp statüsü kazanamayan Aday Kulüp ne olur?",
+     "kural": 15
+    },
+    {
+     "soru": "Kulübün kapatılma kararı nasıl bildirilir?",
+     "kural": 18
+    },
+    {
+     "soru": "Bir kulübün kapanış tarihi nasıl belirlenir?",
+     "kural": 19
+    },
+    {
+     "soru": "Kulüplerle ilgili uyuşmazlıklar kimin tarafından çözülür?",
+     "kural": 22
+    },
+    {
+     "soru": "Kapanan bir kulübün aynı isimle tekrar açılabilmesi için kaç yıl beklemek gerekir?",
+     "kural": 23
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_40": {
    "hash": "71ee42fbd99d",
@@ -6768,7 +8111,8 @@
      "soru": "Yeni kulüp kuralları ne zaman başladı?",
      "kural": null
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_44": {
    "hash": "d4df299e1e25",
@@ -6807,7 +8151,8 @@
      "soru": "Yönerge değişirse ne olur?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kulup-yonerge_madde_45": {
    "hash": "1c24b9f5071d",
@@ -6835,7 +8180,8 @@
      "soru": "Rektörün bu konudaki görevi nedir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

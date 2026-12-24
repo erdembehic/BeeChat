@@ -31,7 +31,8 @@
      "soru": "Geçici işe başlama işlemi nasıl yapılıyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yari-zamanli-ogrenci-esaslar_madde_2": {
    "hash": "aa120ab0384f",
@@ -110,7 +111,8 @@
      "soru": "Hangi okullar yükseköğretim kurumu sayılır?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yari-zamanli-ogrenci-esaslar_madde_4": {
    "hash": "70a6b83e6346",
@@ -166,8 +168,17 @@
     {
      "soru": "Öğrenci sayısı onaylanıyor mu?",
      "kural": 2
+    },
+    {
+     "soru": "Birimler, kısmi zamanlı geçici işlerde çalıştırmak istedikleri öğrenci ihtiyaçlarını en geç hangi ayın sonuna kadar SKS Daire Başkanlığına bildirmelidir?",
+     "kural": 3
+    },
+    {
+     "soru": "Birimlerin kısmi zamanlı çalıştıracakları öğrenci sayıları hangi unsurlar dikkate alınarak Daire Başkanlığı tarafından belirlenir?",
+     "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yari-zamanli-ogrenci-esaslar_madde_5": {
    "hash": "3caa1e1c05e9",
@@ -210,7 +221,8 @@
      "soru": "Başvuru tarihi duyuruda mı belirtilir?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yari-zamanli-ogrenci-esaslar_madde_6": {
    "hash": "980557577a1a",
@@ -309,8 +321,21 @@
     {
      "soru": "Yüksek lisans tezsizim, çalışabilir miyim?",
      "kural": 2
+    },
+    {
+     "soru": "Sözleşmemi bozmadan çalışmaya devam edebilir miyim?",
+     "kural": 5
+    },
+    {
+     "soru": "Çalışmak istediğim iş için yeterli bilgi, beceri ve yeteneğe sahibim mi?",
+     "kural": 6
+    },
+    {
+     "soru": "Normal eğitim-öğretim süresi içinde mi öğrenim görüyorum?",
+     "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yari-zamanli-ogrenci-esaslar_madde_7": {
    "hash": "bb0a147eaed7",
@@ -371,7 +396,8 @@
      "soru": "Listeyi kim gönderiyor?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yari-zamanli-ogrenci-esaslar_madde_8": {
    "hash": "90e78566d932",
@@ -410,7 +436,8 @@
      "soru": "Kimle sözleşme imzalanır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yari-zamanli-ogrenci-esaslar_madde_9": {
    "hash": "c354b211ad72",
@@ -502,8 +529,13 @@
     {
      "soru": "maaşımı nereden alırım?",
      "kural": 8
+    },
+    {
+     "soru": "Kısmi zamanlı öğrencinin sigortası başladığında ve bittiğinde kime bildirim yapılır?",
+     "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yari-zamanli-ogrenci-esaslar_madde_10": {
    "hash": "af8749665672",
@@ -560,7 +592,8 @@
      "soru": "Taşıma işi yapabilir miyim?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yari-zamanli-ogrenci-esaslar_madde_11": {
    "hash": "d55b01db4524",
@@ -595,7 +628,8 @@
      "soru": "İş saatleri içinde nerede olmam gerekiyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yari-zamanli-ogrenci-esaslar_madde_12": {
    "hash": "d669513189f6",
@@ -659,7 +693,8 @@
      "soru": "Verilen malzemeyi korumak zorunlu muyu?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yari-zamanli-ogrenci-esaslar_madde_13": {
    "hash": "a93dea9de781",
@@ -695,7 +730,8 @@
      "soru": "Bu kurallar ne zaman etkin oluyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yari-zamanli-ogrenci-esaslar_madde_14": {
    "hash": "2180584f252c",
@@ -723,7 +759,8 @@
      "soru": "Bu usul ve esasları kim yürütür?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

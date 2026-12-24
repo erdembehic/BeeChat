@@ -31,7 +31,8 @@
      "soru": "Yurt işleri nasıl yürütülür?",
      "kural": null
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-komisyonu-yonerge_madde_2": {
    "hash": "36dd21a994a2",
@@ -67,7 +68,8 @@
      "soru": "Yurt komisyonu hangi kampüslerde çalışır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-komisyonu-yonerge_madde_3": {
    "hash": "db16368b4588",
@@ -192,7 +194,8 @@
      "soru": "Denetim çalışmalarına başlamadan önce ne olur?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-komisyonu-yonerge_madde_5": {
    "hash": "b9f58b41422c",
@@ -234,7 +237,8 @@
      "soru": "Üye çıkarsa yerine kim geçer?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-komisyonu-yonerge_madde_6": {
    "hash": "232a1db1d4a2",
@@ -320,7 +324,8 @@
      "soru": "Aylık rapor ne zaman verilir?",
      "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-komisyonu-yonerge_madde_7": {
    "hash": "6ea63cbfa080",
@@ -406,7 +411,8 @@
      "soru": "Ne zaman olağanüstü toplantı yapılıyor?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-komisyonu-yonerge_madde_8": {
    "hash": "9a98d89f634c",
@@ -459,7 +465,8 @@
      "soru": "Gözlem sırasında fotoğraf çekebilir miyim?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-komisyonu-yonerge_madde_9": {
    "hash": "0c9721d8abc8",
@@ -509,7 +516,8 @@
      "soru": "Komisyon raporları nasıl Rektörlüğe gönderilir?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-komisyonu-yonerge_madde_10": {
    "hash": "e10f14fbf92a",
@@ -558,8 +566,17 @@
     {
      "soru": "Üyeler neyi gizli tutmalı?",
      "kural": 1
+    },
+    {
+     "soru": "Yurt gözlemi sırasında öğrenci hakkında öğrendiğin özel bilgiyi başka birine söylersen ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Gözlem sırasında öğrendiğin gizli bilgiyi başkasıyla paylaşırsan üyelikten nasıl çıkarılırsın?",
+     "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-komisyonu-yonerge_madde_11": {
    "hash": "cf54be7e325d",
@@ -617,7 +634,8 @@
      "soru": "Rektörlüğe ne tür raporlar gidiyor?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-komisyonu-yonerge_madde_12": {
    "hash": "33b601ba714a",
@@ -645,7 +663,8 @@
      "soru": "Diğer mevzuat hangi durumda kullanılır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "yurt-komisyonu-yonerge_madde_13": {
    "hash": "f222849e4df1",

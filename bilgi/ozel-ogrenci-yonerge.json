@@ -27,7 +27,8 @@
      "soru": "Özel öğrenci statüsü için hangi kurallar uygulanır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ozel-ogrenci-yonerge_madde_2": {
    "hash": "d8c10d8f61a9",
@@ -63,7 +64,8 @@
      "soru": "Özel öğrenci olarak hangi haklarım var?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ozel-ogrenci-yonerge_madde_3": {
    "hash": "7cf1674044c8",
@@ -152,8 +154,17 @@
     {
      "soru": "Rektör kimdir?",
      "kural": 6
+    },
+    {
+     "soru": "Bu yönergede 'İTÜ' kısaltması hangi üniversiteyi ifade eder?",
+     "kural": 4
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi Yönetim Kurulu, bu yönergede hangi isimle anılır?",
+     "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ozel-ogrenci-yonerge_madde_5": {
    "hash": "f1f64b104c50",
@@ -312,8 +323,21 @@
     {
      "soru": "Güvenlik sebebiyle özel öğrenci olabilir miyim?",
      "kural": 10
+    },
+    {
+     "soru": "İTÜ’de kayıtlı bir öğrenci olarak başka bir üniversitede özel öğrenci olmak istiyorsam, o üniversite hangi şartları sağlamalı?",
+     "kural": 6
+    },
+    {
+     "soru": "Başka bir üniversitede okuyup İTÜ’de özel öğrenci olmak istiyorsam, kaç yarıyıl tamamlamış ve en düşük kaç not ortalamasına sahip olmalıyım?",
+     "kural": 13
+    },
+    {
+     "soru": "İTÜ’de okuyup başka bir üniversitede özel öğrenci olmak istiyorsam, kaç yarıyıl tamamlamış ve en düşük kaç not ortalamasına sahip olmalıyım?",
+     "kural": 15
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ozel-ogrenci-yonerge_madde_6": {
    "hash": "97d23e365eb1",
@@ -380,8 +404,13 @@
     {
      "soru": "Güvenlik sebebiyle başka bir yerde ikamet etmem gerekiyorsa ne yapmalıyım?",
      "kural": 5
+    },
+    {
+     "soru": "Sağlık nedeniyle başvuru yapmak için hangi rapor gerekiyor ve bu rapor nereden alınmalıdır?",
+     "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ozel-ogrenci-yonerge_madde_7": {
    "hash": "8d4ba1246d68",
@@ -417,7 +446,8 @@
      "soru": "Bölüm başkanlığına danışılmadan karar alınıyor mu?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ozel-ogrenci-yonerge_madde_8": {
    "hash": "72d3cfb1c71e",
@@ -459,7 +489,8 @@
      "soru": "Sağlık sorunu olan özel öğrencilerde kontenjan sınırı uygulanır mı?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ozel-ogrenci-yonerge_madde_9": {
    "hash": "e7a888a8057b",
@@ -499,7 +530,8 @@
      "soru": "Özel öğrencilik sürem sürekli olabilir mi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ozel-ogrenci-yonerge_madde_10": {
    "hash": "78e3be26a488",
@@ -624,8 +656,13 @@
     {
      "soru": "Öğrenci kartı alabilir miyim?",
      "kural": 10
+    },
+    {
+     "soru": "Özel öğrencilik süresi bittiğinde kimlik kartını kime iade etmeliyim?",
+     "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ozel-ogrenci-yonerge_madde_11": {
    "hash": "a2f5299b92a1",
@@ -661,7 +698,8 @@
      "soru": "Özel öğrenci şartları kalmazsa ne olur?",
      "kural": null
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ozel-ogrenci-yonerge_madde_12": {
    "hash": "6e932114a9bd",
@@ -689,7 +727,8 @@
      "soru": "Öğrenim ücreti hangi okula bağlanıyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ozel-ogrenci-yonerge_madde_13": {
    "hash": "8aad16f73473",
@@ -725,7 +764,8 @@
      "soru": "Yönergede olmayan bir şey için başvurulur mu?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "ozel-ogrenci-yonerge_madde_14": {
    "hash": "f61df0e67889",
@@ -778,8 +818,13 @@
     {
      "soru": "Kim sorumlu?",
      "kural": 1
+    },
+    {
+     "soru": "Bu yönerge hangi tarihte ve hangi toplantı sayısıyla kabul edilerek yürürlüğe girmiştir?",
+     "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

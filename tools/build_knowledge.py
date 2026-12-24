@@ -122,7 +122,7 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--belge", nargs="*")
     ap.add_argument("--model", default=DEFAULT_LLM_MODEL)
-    ap.add_argument("--asama", choices=("kural", "profil", "bag", "hepsi"), default="hepsi")
+    ap.add_argument("--asama", choices=("kural", "profil", "bag", "soru", "hepsi"), default="hepsi")
     ap.add_argument("--workers", type=int, default=14)
     args = ap.parse_args()
     OUT.mkdir(exist_ok=True)
@@ -174,6 +174,27 @@ def main() -> int:
                 + "\n\nÖğrenci soruları: " + " ".join(asked[:: max(1, len(asked) // 40)]))
         data[d]["profil"] = ask(args.model, kb.PROFILE_SYSTEM, body, 400, kb.parse_profile)
         save(d)
+
+    def fill(d: str, p: str) -> None:
+        """Hiçbir öğrenci sorusunun sormadığı kurallar için soru üretir (madde öğrenciyi ilgilendiriyorsa)."""
+        a = data[d]["maddeler"][p]
+        left = [i for i in range(1, len(a["kurallar"]) + 1) if i not in {q["kural"] for q in a["sorular"]}]
+        for k in range(0, len(left), 15):
+            body = f"{data[d]['baslik']}\n{a['etiket']} {a['baslik']}\n\n" + "\n".join(
+                f"{i}. {a['kurallar'][i - 1]['alinti']}" for i in left[k: k + 15])
+            a["sorular"] += ask(args.model, kb.ASK_SYSTEM, body, 2500,
+                                lambda raw, k=k: kb.parse_questions(raw, set(left[k: k + 15])))
+        a["soru_tam"] = True
+        save(d)
+
+    if args.asama == "soru":
+        with ThreadPoolExecutor(args.workers) as ex:
+            for d in todo:
+                for p, a in data[d]["maddeler"].items() if for_students(d) else ():
+                    if a["sorular"] and not a.get("soru_tam"):
+                        ex.submit(guarded, p, lambda d=d, p=p: fill(d, p))
+        print(f"BİTTİ {dict(STATS)} hata {len(failed)}: {failed[:20]}")
+        return 1 if failed else 0
 
     if args.asama in ("profil", "hepsi"):
         with ThreadPoolExecutor(args.workers) as ex:

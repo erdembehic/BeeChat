@@ -27,7 +27,8 @@
      "soru": "Mazeret sınavı nasıl düzenlenir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mazeret-esaslar_madde_2": {
    "hash": "80ccd0492455",
@@ -55,7 +56,8 @@
      "soru": "Mazeret sınavı kuralları üniversitenin bütün birimlerinde mi geçerli?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mazeret-esaslar_madde_3": {
    "hash": "e669fc2822da",
@@ -219,7 +221,8 @@
      "soru": "Rektör kimdir?",
      "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mazeret-esaslar_madde_5": {
    "hash": "7c33004402ea",
@@ -402,8 +405,61 @@
     {
      "soru": "Görevlendirme nedeniyle sınava giremedim, hangi belgeyi verirmem lazım?",
      "kural": 11
+    },
+    {
+     "soru": "Sınav tarihinden itibaren en çok kaç iş günü içinde mazeret belgesini dekanlığa veya müdürlüğe teslim etmeliyim?",
+     "kural": 6
+    },
+    {
+     "soru": "Gözaltına alındığımı kanıtlamak için hangi kurumdan belge almalıyım?",
+     "kural": 8
+    },
+    {
+     "soru": "Tutuklanmışsam, sınava girmediğimi kanıtlamak için hangi belgenin kopyasını sunmalıyım?",
+     "kural": 9
+    },
+    {
+     "soru": "Sınav tarihinden itibaren en çok kaç iş günü içinde mazeret belgesini dekanlığa veya müdürlüğe teslim etmeliyim?",
+     "kural": 10
+    },
+    {
+     "soru": "Listede olmayan bir nedenle sınava giremezsem, mazeret belgesini sınav tarihinden itibaren en çok kaç iş günü içinde dekanlığa veya müdürlüğe teslim etmeliyim?",
+     "kural": 12
+    },
+    {
+     "soru": "Sınava gitmek için yola çıktığımda trafik kazası geçirse, kaza raporunu hangi birimden almalıyım?",
+     "kural": 13
+    },
+    {
+     "soru": "Sınav günü veya bir gün önce evimde yangın, sel, deprem gibi bir olay oldu ve evim hasar gördüğünden dolayı sınava giremezsem, hangi resmi kurumdan belge almalıyım?",
+     "kural": 14
+    },
+    {
+     "soru": "Sınav tarihinden itibaren en çok kaç iş günü içinde mazeret belgesini dekanlığa veya müdürlüğe teslim etmeliyim?",
+     "kural": 15
+    },
+    {
+     "soru": "Karakola götürülüp sınava giremezsem, hangi yetkiliden belge almalıyım?",
+     "kural": 16
+    },
+    {
+     "soru": "Gözaltına alındığımı kanıtlamak için hangi kurumdan belge almalıyım?",
+     "kural": 17
+    },
+    {
+     "soru": "Tutuklanmışsam, sınava girmediğimi kanıtlamak için hangi belgenin kopyasını sunmalıyım?",
+     "kural": 18
+    },
+    {
+     "soru": "Sınav tarihinden itibaren en çok kaç iş günü içinde mazeret belgesini dekanlığa veya müdürlüğe teslim etmeliyim?",
+     "kural": 19
+    },
+    {
+     "soru": "Listede olmayan bir nedenle sınava giremezsem, mazeret belgesini sınav tarihinden itibaren en çok kaç iş günü içinde dekanlığa veya müdürlüğe teslim etmeliyim?",
+     "kural": 21
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mazeret-esaslar_madde_6": {
    "hash": "b21f554f4165",
@@ -453,7 +509,8 @@
      "soru": "Mazeretimin onaylanmasından kim sorumlu?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mazeret-esaslar_madde_7": {
    "hash": "3d12b470a952",
@@ -503,7 +560,8 @@
      "soru": "Mazeret sınavı tarihleri nereden öğrenilir?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mazeret-esaslar_madde_8": {
    "hash": "d6e4b2589116",
@@ -556,7 +614,8 @@
      "soru": "Devamsızlığımın sayılıp sayılmayacağını kim karar verir?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "mazeret-esaslar_madde_9": {
    "hash": "018d676bf2fc",

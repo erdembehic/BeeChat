@@ -52,7 +52,8 @@
      "soru": "Birimler arasında kim ne kadar yetkiye sahip?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "spor-tesisleri-yonerge_madde_2": {
    "hash": "98360d4d31d3",
@@ -116,7 +117,8 @@
      "soru": "Spor organizasyonlarının nasıl yönetildiği bu kurallarla mı belirleniyor?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "spor-tesisleri-yonerge_madde_3": {
    "hash": "0ebbefbaca3e",
@@ -228,7 +230,8 @@
      "soru": "tesisler hangi yerleri kapsıyor?",
      "kural": 8
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "spor-tesisleri-yonerge_madde_5": {
    "hash": "d5e72b612d12",
@@ -321,7 +324,8 @@
      "soru": "Tesislerdeki sağlık ve hijyen kontrollerini kim yapar?",
      "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "spor-tesisleri-yonerge_madde_7": {
    "hash": "a3bb965a321c",
@@ -371,7 +375,8 @@
      "soru": "Tesis sorumlusu kimden talimat alıyor?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "spor-tesisleri-yonerge_madde_8": {
    "hash": "6d5881ff9ae5",
@@ -407,7 +412,8 @@
      "soru": "Açık spor alanları da mı dahil?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "spor-tesisleri-yonerge_madde_9": {
    "hash": "9b496c8c17db",
@@ -575,7 +581,8 @@
      "soru": "Kurallara uymamakla ilgili ilk ceza ne olur?",
      "kural": 11
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "spor-tesisleri-yonerge_madde_10": {
    "hash": "f1f4f9bbe8a7",
@@ -818,8 +825,33 @@
     {
      "soru": "Kulvarın ortasında durabilir miyim?",
      "kural": 18
+    },
+    {
+     "soru": "Havuzda duşu ne kadar süreyle kullanabilirim?",
+     "kural": 23
+    },
+    {
+     "soru": "Havuzdaki görevliler veya cankurtaranlar bana uyarıda bulunursa ne yapmalıyım?",
+     "kural": 24
+    },
+    {
+     "soru": "14 yaşından küçük bir çocuk havuza yalnız mı gidebilir?",
+     "kural": 26
+    },
+    {
+     "soru": "Havuzdaki görevlilerin güvenlikle ilgili uyarılarına uygun muyum?",
+     "kural": 27
+    },
+    {
+     "soru": "Havuzda eşyam kaybolursa veya bir kaza olursa üniversite sorumlu mu?",
+     "kural": 28
+    },
+    {
+     "soru": "Olimpik yüzme havuzunu kullanmak için hangi formu doldurmalı ve hangi belgeleri eklemek zorundayım?",
+     "kural": 29
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "spor-tesisleri-yonerge_madde_11": {
    "hash": "7f7e197fd50b",
@@ -971,8 +1003,41 @@
     {
      "soru": "görevlinin uyarısına karşı çıkabilir miyim?",
      "kural": 16
+    },
+    {
+     "soru": "Spor tesislerinde bir spor faaliyeti sırasında sağlık sorunu yaşarsam üniversite sorumlu tutulur mu?",
+     "kural": 4
+    },
+    {
+     "soru": "Kondisyon ve kardiyo aletlerini kullanırken ne giymek zorunludur?",
+     "kural": 8
+    },
+    {
+     "soru": "Egzersiz aletlerinin üzerine ne koymak ve terli yerleri silmek için ne getirmek zorunludur?",
+     "kural": 9
+    },
+    {
+     "soru": "Egzersiz aletlerini kullanmadan önce ne yapmak zorunludur?",
+     "kural": 10
+    },
+    {
+     "soru": "Serbest ağırlıkları kullanmadan önce ne kontrol etmek zorunludur?",
+     "kural": 11
+    },
+    {
+     "soru": "Spor salonunda çalışma bittikten sonra kullanılan malzemeler nereye bırakılmalıdır?",
+     "kural": 12
+    },
+    {
+     "soru": "SYM'de izinsiz fotoğraf veya video çekimi yapılabilir mi?",
+     "kural": 14
+    },
+    {
+     "soru": "SYM'de kuralları uygulayan ve yetkili kişi kimdir?",
+     "kural": 15
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "spor-tesisleri-yonerge_madde_12": {
    "hash": "c997be206286",
@@ -1132,8 +1197,37 @@
     {
      "soru": "Hastalımdan dolayı üniversite sorumlu tutulur mu?",
      "kural": 9
+    },
+    {
+     "soru": "Spor tesislerinde programda size ayrılan saati ve kulvarı kullanmak zorunda mısınız?",
+     "kural": 10
+    },
+    {
+     "soru": "Tartan pist ve yeşil alana seyirciler inebilir mi?",
+     "kural": 11
+    },
+    {
+     "soru": "Tesis görevlilerinin uyarılarına uymanız gerekir mi?",
+     "kural": 12
+    },
+    {
+     "soru": "Tartan pist ve yeşil alanda kullandığınız malzemelerden kaynaklanan hasardan kim sorumludur?",
+     "kural": 13
+    },
+    {
+     "soru": "Kulvarı kullanırken size uygun veya tesis sorumlusu tarafından belirtilen kulvarı seçmek zorunda mısınız?",
+     "kural": 14
+    },
+    {
+     "soru": "Kulvarın üzerine oturabilir misiniz?",
+     "kural": 15
+    },
+    {
+     "soru": "Kulvarları hangi yönde kullanmalısınız?",
+     "kural": 16
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "spor-tesisleri-yonerge_madde_13": {
    "hash": "d091ce7b28f8",
@@ -1314,7 +1408,8 @@
      "soru": "Çantamı salonun içine alabilir miyim?",
      "kural": 15
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "spor-tesisleri-yonerge_madde_14": {
    "hash": "892464d11c86",
@@ -1502,8 +1597,49 @@
     {
      "soru": "Halı sahada çivili krampon giyebilir miyim?",
      "kural": 13
+    },
+    {
+     "soru": "Spor tesislerinde bir spor etkinliğinde yaralanırsam veya sağlığım bozulursa üniversite bunu sorumlu mu?",
+     "kural": 6
+    },
+    {
+     "soru": "Spor tesislerinde soğunma odası dışında giyinip eşyama bırakabilir miyim?",
+     "kural": 9
+    },
+    {
+     "soru": "Soyunma odasında veya sahada eşyam çalınırsa veya kaybolursa üniversite sorumlu mu?",
+     "kural": 10
+    },
+    {
+     "soru": "Maçta iki takımın forması aynı rengedeyse ayırt edici yeleki nasıl alabilirim ve bunu nasıl iade ederim?",
+     "kural": 14
+    },
+    {
+     "soru": "Spor sahasında kendi özel eşyamıyla birlikte olabilir miyim?",
+     "kural": 15
+    },
+    {
+     "soru": "Oda veya tesiste bir şey bozulursa veya arıza çıkarırsa kim sorumludur?",
+     "kural": 16
+    },
+    {
+     "soru": "Bir maç oynamak istiyorsam kaç iş günü önce ve hangi belgelerle Şube Müdürlüğüne başvurmalıyım?",
+     "kural": 17
+    },
+    {
+     "soru": "Maç sırasında yüksek sesle konuşmak veya küfür etmek uygun mu?",
+     "kural": 18
+    },
+    {
+     "soru": "Halı sahada çivili krampon giyebilir miyim?",
+     "kural": 19
+    },
+    {
+     "soru": "Spor tesislerinde spora uygun olmayan kıyafetle girebilir miyim?",
+     "kural": 20
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "spor-tesisleri-yonerge_madde_15": {
    "hash": "171c611c49ea",
@@ -1578,7 +1714,8 @@
      "soru": "Spor yaparken yaralanırsam üniversite sorumludur mu?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "spor-tesisleri-yonerge_madde_16": {
    "hash": "1aca7ab010a5",
@@ -1702,8 +1839,25 @@
     {
      "soru": "Arkadaşımla beraber iki saatlik rezervasyon alabilir miyim?",
      "kural": 9
+    },
+    {
+     "soru": "Kiralanan bir kortta oyun kaç saat başında başlar ve kaç saat biter?",
+     "kural": 6
+    },
+    {
+     "soru": "Kortlarda hangi eğitim faaliyetleri branş hocalarının denetiminde yapılır?",
+     "kural": 10
+    },
+    {
+     "soru": "Bir tenis sahasına seyirci olarak girebilir miyim?",
+     "kural": 11
+    },
+    {
+     "soru": "Üniversitede bir spor etkinliğinde yaralanırsam üniversite sorumlu tutulur mu?",
+     "kural": 12
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "spor-tesisleri-yonerge_madde_17": {
    "hash": "be40a10d3224",
@@ -1756,7 +1910,8 @@
      "soru": "Spor yaparken sağlığım bozulursa üniversite sorumlu mu?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "spor-tesisleri-yonerge_madde_18": {
    "hash": "747e5594a59b",
@@ -1798,7 +1953,8 @@
      "soru": "Ücreti bir sistemle ödeyebilir miyim?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "spor-tesisleri-yonerge_madde_19": {
    "hash": "51b4375a379a",

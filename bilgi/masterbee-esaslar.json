@@ -34,7 +34,8 @@
      "soru": "Lisans eğitimi sırasında iş deneyimi kazanabilir miyim?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "masterbee-esaslar_madde_2": {
    "hash": "87851f6555ba",
@@ -80,7 +81,8 @@
      "soru": "Yılda kaç kez ve hangi dönemlerin başında başvuru yapabilirim?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "masterbee-esaslar_madde_3": {
    "hash": "2ac198289c36",
@@ -122,7 +124,8 @@
      "soru": "Uluslararası ortak lisans programında okuyorum, bütünleşik mastere başvurabilir miyim?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "masterbee-esaslar_madde_4": {
    "hash": "2a54ab28f2ec",
@@ -158,7 +161,8 @@
      "soru": "Kontenjanı kim onaylar?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "masterbee-esaslar_madde_5": {
    "hash": "d697dde7543d",
@@ -193,7 +197,8 @@
      "soru": "Kayıtlı olduğum lisans için birden fazla yüksek lisans seçeneği varsa hepsine mi başvurabilirim?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "masterbee-esaslar_madde_6": {
    "hash": "da74d710f8a7",
@@ -221,7 +226,8 @@
      "soru": "Başvurular nasıl yürütülüyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "masterbee-esaslar_madde_7": {
    "hash": "55383a091163",
@@ -267,7 +273,8 @@
      "soru": "Kontenjan doluysa yerleşebilir miyim?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "masterbee-esaslar_madde_8": {
    "hash": "89f1544a7fe8",
@@ -310,7 +317,8 @@
      "soru": "Danışman ataması nasıl yapılır?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "masterbee-esaslar_madde_9": {
    "hash": "fcca5b688a7a",
@@ -382,7 +390,8 @@
      "soru": "Bu dersler not ortalamama girer mi?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "masterbee-esaslar_madde_10": {
    "hash": "6b2ff435092c",
@@ -446,7 +455,8 @@
      "soru": "Lisansı kaç yarıyıl içinde bitirmem lazım?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "masterbee-esaslar_madde_11": {
    "hash": "4faae1817a2d",
@@ -510,7 +520,8 @@
      "soru": "Şartları sağlayamazsam kayıt olur muyum?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "masterbee-esaslar_madde_12": {
    "hash": "b091a92c3f12",
@@ -549,7 +560,8 @@
      "soru": "Yüksek lisans derslerim lisans notuma etki eder mi?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "masterbee-esaslar_madde_13": {
    "hash": "554664907cd1",
@@ -585,7 +597,8 @@
      "soru": "Yüksek lisans sırasında başka programa geçiş yapabilir miyim?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "masterbee-esaslar_madde_14": {
    "hash": "cd95bbc76ef0",
@@ -646,7 +659,8 @@
      "soru": "Kredi miktarı azaltılabilir mi?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "masterbee-esaslar_madde_15": {
    "hash": "f604adf95582",
@@ -699,7 +713,8 @@
      "soru": "Ne zaman mezun olabilirim?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "masterbee-esaslar_madde_16": {
    "hash": "4cea0430f53f",
@@ -735,7 +750,8 @@
      "soru": "Yeni kayıt yaptırmam şart mı?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "masterbee-esaslar_madde_17": {
    "hash": "fb633ed0faba",
@@ -805,8 +821,13 @@
     {
      "soru": "İşyerinde stajdan sorumlu kim olur?",
      "kural": 5
+    },
+    {
+     "soru": "Bitirme projemi veya yüksek lisans tezim için sanayi, araştırma kurumu veya kamu kurumu ile işbirliği yaparak staj yapmak istiyorsam, akademik danışmanımın aktif olarak dahil olması gerekir mi?",
+     "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "masterbee-esaslar_madde_18": {
    "hash": "ecb150c54a42",
@@ -870,7 +891,8 @@
      "soru": "Maaş ve SGK kuralları kimle belirlenir?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "masterbee-esaslar_madde_19": {
    "hash": "72edd87147ea",
@@ -898,7 +920,8 @@
      "soru": "Lisans bitene kadar işlemlerimi kim yürütüyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "masterbee-esaslar_madde_20": {
    "hash": "4fee0ecda1b4",
@@ -926,7 +949,8 @@
      "soru": "Mezun olabilmek için hangi kurallara uymam gerekir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "masterbee-esaslar_madde_21": {
    "hash": "f4db0571d470",
@@ -954,7 +978,8 @@
      "soru": "Lisansını bitiren bütünleşik program öğrencisi yüksek lisansa devam etmek için başvuru işlemlerini nerede yapıyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "masterbee-esaslar_madde_22": {
    "hash": "6cee164a3fd6",
@@ -982,7 +1007,8 @@
      "soru": "Enstitüler ve Öğrenci İşleri Daire Başkanlığı ne iş yapıyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "masterbee-esaslar_madde_23": {
    "hash": "8420f4a846eb",
@@ -1014,7 +1040,8 @@
      "soru": "Diploma almak için ne yapmam gerekiyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "masterbee-esaslar_madde_24": {
    "hash": "30eb6f946f9a",
@@ -1053,7 +1080,8 @@
      "soru": "Transkriptimde dersler nasıl görünür?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "masterbee-esaslar_madde_25": {
    "hash": "67789d660d2c",
@@ -1106,7 +1134,8 @@
      "soru": "Bu kurallar ne zaman geçerli oldu?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [

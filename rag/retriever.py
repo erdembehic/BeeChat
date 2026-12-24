@@ -145,17 +145,17 @@ class Retriever:
 
     # ── Öğrenci soruları ──────────────────────────────────────────────── #
 
-    def _similar_questions(self, vec: list[float]) -> dict[str, float]:
-        """Kendisine ait öğrenci sorularından biri sorulana benzeyen parçalar ve benzerlikleri, sırayla."""
+    def _similar_questions(self, vec: list[float]) -> dict[str, tuple[float, str]]:
+        """Kendisine ait öğrenci sorularından biri sorulana benzeyen parçalar: {parça: (benzerlik, soru)}, sırayla."""
         name = questions_name(self.cfg)
         if self._has_questions is None:
             self._has_questions = name in {c.name for c in self.client.get_collections().collections}
         if not self._has_questions:
             return {}
         points = self.client.query_points(name, query=vec, limit=self.cfg.pool // 2, with_payload=True).points
-        out: dict[str, float] = {}
+        out: dict[str, tuple[float, str]] = {}
         for p in points:
-            out.setdefault(p.payload["chunk_id"], p.score)
+            out.setdefault(p.payload["chunk_id"], (p.score, p.payload["soru"]))
         return out
 
     # ── Kelime araması ve birleştirme ─────────────────────────────────── #
@@ -206,7 +206,10 @@ class Retriever:
         for cid in asked:
             points.setdefault(cid, 0.0)
             if cid in found:
-                found[cid].similar = asked[cid]
+                m = found[cid].chunk.metadata
+                found[cid].similar, soru = asked[cid]
+                quote = knowledge().answers.get((m.get("parent_id", cid), soru))
+                found[cid].passage = search_text(quote, m) if quote else ""
         q = _low(text)
         ranked = [(found[cid], p - _RRF_PENALTY * (self._off_program(q, found[cid].chunk)
                                                    + self._other_law(q, found[cid].chunk)
@@ -272,8 +275,18 @@ class Retriever:
         if not candidates:
             return candidates
         top_n = top_k or self.cfg.rerank_top_k
-        ranked = rerank(query, [search_text(rc.chunk.content, rc.chunk.metadata) for rc in candidates],
-                        top_n=len(candidates))
+        # Uzun maddenin sorulan bendi öteki bentlerin arasında kaybolmasın: benzer sorunun yanıtı olan cümle ayrıca puanlanır
+        docs = [search_text(rc.chunk.content, rc.chunk.metadata) for rc in candidates]
+        extra = [i for i, rc in enumerate(candidates) if rc.passage]
+        ranked = rerank(query, docs + [candidates[i].passage for i in extra], top_n=len(docs) + len(extra))
+        if extra and not any(score is None for _, score in ranked):
+            best: dict[int, float] = {}
+            for idx, score in ranked:
+                i = idx if idx < len(docs) else extra[idx - len(docs)]
+                best[i] = max(score, best.get(i, score))
+            ranked = sorted(best.items(), key=lambda x: -x[1])
+        else:
+            ranked = [x for x in ranked if x[0] < len(docs)]
         if ranked and all(score is None for _, score in ranked):  # rerank yok: ilk aşamanın sırası kalır
             order = [(rc, 0.0) for rc in candidates]
             n_refs = self.cfg.refs_without_rerank

@@ -27,7 +27,8 @@
      "soru": "Bu yönetmelik ne için hazırlanmış?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_2": {
    "hash": "9c67425688c9",
@@ -67,7 +68,8 @@
      "soru": "Bu kurallar hangi tür eğitimi kapsıyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_3": {
    "hash": "719c69a13fce",
@@ -349,8 +351,57 @@
     {
      "soru": "Tezin anlamı nedir?",
      "kural": 24
+    },
+    {
+     "soru": "Senato tarafından kabul edilen bir akademik takvim yarıyılına ne ad verilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Akademik Personel ve Lisansüstü Eğitimi Giriş Sınavına kısaca ne denir?",
+     "kural": 3
+    },
+    {
+     "soru": "Doktora yeterlik veya sanatta ön yeterlik sınavlarını düzenleyen ve yürüten komite kaç üyeden oluşur ve kaç yıl görev yapar?",
+     "kural": 6
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi'ne bağlı lisansüstü eğitim-öğretim ve araştırma yapan ilgili birime ne ad verilir?",
+     "kural": 7
+    },
+    {
+     "soru": "Enstitüde lisansüstü programı bulunan anabilim ya da anasanat dalının başkım tarafından yönetilir?",
+     "kural": 10
+    },
+    {
+     "soru": "Enstitü müdürünün başkanlığında, müdür yardımcıları ve ilgili anabilim/anasanat dalı başkanlarından oluşan kurula ne ad verilir?",
+     "kural": 11
+    },
+    {
+     "soru": "Müdürün başkanlığında, müdür yardımcıları ve enstitü kurulu tarafından üç yıl için seçilen üç öğretim üyesinden oluşan kurula ne ad verilir?",
+     "kural": 12
+    },
+    {
+     "soru": "Her akademik yarıyıl öncesi enstitü yönetim kurulu kararıyla onaylanan en az üç asil ve iki yedek üyesinden oluşan öğrenci kabul komisyonu kimlerden seçilir?",
+     "kural": 16
+    },
+    {
+     "soru": "Ölçme, Seçme ve Yerleştirme Merkezi Başkanlığına kısaca ne denir?",
+     "kural": 18
+    },
+    {
+     "soru": "Yüksek lisans, doktora veya sanatta yeterlik unvanlarına yönelik belirli sayıda ve içerikte zorunlu ve seçmeli dersler, sınavlar, tez ve uygulamalarına ne ad verilir?",
+     "kural": 19
+    },
+    {
+     "soru": "Aynı enstitü anabilim/anasanat dalında birden çok program olduğu durumlarda her program için kurulacak kurula ne ad verilir?",
+     "kural": 20
+    },
+    {
+     "soru": "Program akademik kuruluna ve yürütme kuruluna başkanlık eden öğretim üyesine ne ad verilir?",
+     "kural": 22
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_5": {
    "hash": "f89effa430b6",
@@ -425,7 +476,8 @@
      "soru": "İkinci öğretimde tezli yüksek lisans yapabilir miyim?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_6": {
    "hash": "50ebc411aa00",
@@ -482,7 +534,8 @@
      "soru": "Bu programla ne öğrenebilirim?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_7": {
    "hash": "030a98c0eeee",
@@ -546,7 +599,8 @@
      "soru": "Deprem veya salgın sırasında tez aşamasındaysam ek süre alabilir miyim?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_8": {
    "hash": "f8422ba8bad5",
@@ -632,7 +686,8 @@
      "soru": "Danışmanın çalışma konusu ilan mı olur?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_9": {
    "hash": "69e883b4d1b2",
@@ -794,8 +849,45 @@
     {
      "soru": "Tezim reddedilirse ne olur?",
      "kural": 16
+    },
+    {
+     "soru": "Yüksek lisans tezimde düzeltme yapmam istenirse, danışmanıma sunmadan önce ne yapmalıyım?",
+     "kural": 4
+    },
+    {
+     "soru": "Danışmanım tezimle birlikte enstitüye ne tür bir rapor sunmalı?",
+     "kural": 5
+    },
+    {
+     "soru": "Tezimde intihal tespit edilirse, bu durum nasıl değerlendirilir?",
+     "kural": 6
+    },
+    {
+     "soru": "Yüksek lisans tez jürisi kimler tarafından ve hangi süre içinde atanır?",
+     "kural": 7
+    },
+    {
+     "soru": "Eş danışmanlı bir yüksek lisans tez jürisi kaç kişiden oluşur ve bunların kaçının farklı bir bölümden veya üniversiteden olması gerekir?",
+     "kural": 9
+    },
+    {
+     "soru": "Tez jürisinde üniversite dışından en fazla kaç uzman bulunabilir?",
+     "kural": 10
+    },
+    {
+     "soru": "Jüri üyeleri tezi aldıktan sonra en geç kaç gün içinde sınava girerler?",
+     "kural": 11
+    },
+    {
+     "soru": "Yüksek lisans tez sınavı hangi bölümlerden oluşur?",
+     "kural": 12
+    },
+    {
+     "soru": "Tez sınavından sonra jüri hangi kararları verebilir?",
+     "kural": 13
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_10": {
    "hash": "cce6a21eb692",
@@ -870,7 +962,8 @@
      "soru": "Mezuniyet tarihim ne zaman olur?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_11": {
    "hash": "ee850d5cc866",
@@ -955,8 +1048,13 @@
     {
      "soru": "Tezsiz yüksek lisans programında toplam kredi sınırı nedir?",
      "kural": 2
+    },
+    {
+     "soru": "Tezsiz yüksek lisans programının amacı nedir?",
+     "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_12": {
    "hash": "f5fe548fd8f4",
@@ -1014,7 +1112,8 @@
      "soru": "Mezuniyet şartları kim tarafından belirlenir?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_13": {
    "hash": "bf69e135c64c",
@@ -1070,8 +1169,13 @@
     {
      "soru": "Diğer mezuniyet şartlarını kim belirler?",
      "kural": 4
+    },
+    {
+     "soru": "İkinci öğretimde hangi tür yüksek lisans programı açılabilir?",
+     "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_14": {
    "hash": "c6d4383b5aea",
@@ -1107,7 +1211,8 @@
      "soru": "Dönem projemi kim takip eder?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_15": {
    "hash": "f4b24bcf42f8",
@@ -1160,7 +1265,8 @@
      "soru": "Geçiş yapınca aldığım dersler sayılır mı?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_16": {
    "hash": "ff8f6820aaee",
@@ -1260,7 +1366,8 @@
      "soru": "Yüksek lisansa geçiş kim tarafından karar verilir?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_17": {
    "hash": "d36ae8ce9e14",
@@ -1360,7 +1467,8 @@
      "soru": "Deprem veya salgın sırasında tezim varsa ek süre alabilir miyim?",
      "kural": 9
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_18": {
    "hash": "df8e123ab7d0",
@@ -1437,8 +1545,17 @@
     {
      "soru": "Dışarıdan bir hocamı eş danışman yapabilir miyim?",
      "kural": 6
+    },
+    {
+     "soru": "Doktora programında danışmanlık yapacak öğretim üyeleri ve çalışma konuları kim tarafından ilan edilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Tez danışman atanmasının kesinleşmesi için hangi kurulu kararı gerekir?",
+     "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_19": {
    "hash": "9e9183103e57",
@@ -1546,7 +1663,8 @@
      "soru": "Sınavı kim hazırlıyor ve yapıyor?",
      "kural": 9
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_20": {
    "hash": "39d35983f956",
@@ -1588,7 +1706,8 @@
      "soru": "Tez takip komitesi nasıl kurulur, bunların kuralları kim belirler?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_21": {
    "hash": "03a61b5eceb1",
@@ -1698,8 +1817,17 @@
     {
      "soru": "Tez önerimi iki kez başarısız olursam ne olur?",
      "kural": 10
+    },
+    {
+     "soru": "Tez öneri savunması sonrası kabul veya red kararı enstitüye en çok kaç gün içinde bildirilir?",
+     "kural": 5
+    },
+    {
+     "soru": "Aynı danışmanla yeni bir tez konusu ile devam etmek isteyen öğrenci kaç ay içinde yeniden tez öneri savunmasına alınır?",
+     "kural": 9
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_22": {
    "hash": "14c09e34eab9",
@@ -1760,7 +1888,8 @@
      "soru": "Başarısız olursam üniversiteyle bağlantım kesilir mi?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_23": {
    "hash": "ef9b97bef4b7",
@@ -2007,8 +2136,33 @@
     {
      "soru": "Doktora mezun olabilmek için ne yapmam lazım?",
      "kural": 25
+    },
+    {
+     "soru": "Doktora tezi jürisine katılmayacak olan bir üye, tezi aldıktan sonra en geç kaç gün içinde yazılı olarak bildirim yapmalı?",
+     "kural": 10
+    },
+    {
+     "soru": "Doktora tezi enstitü tarafından en fazla kaç hafta incelemeye açılır ve duyurulur?",
+     "kural": 11
+    },
+    {
+     "soru": "Jüri üyeleri, doktora tezi teslim alındıktan sonra en geç kaç gün içinde kişisel raporlarını enstitü müdürlüğüne vermelidir?",
+     "kural": 13
+    },
+    {
+     "soru": "Doktora tez sınavı, tezin jüri üyelerine teslim edildiği tarihten itibaren en fazla kaç gün içinde yapılır?",
+     "kural": 15
+    },
+    {
+     "soru": "Doktora tez sınavından sonra jüri, tezi kabul, ret veya düzeltme kararı verirken hangi oy yöntemini kullanır?",
+     "kural": 17
+    },
+    {
+     "soru": "Tez sınavından sonra ortak rapor ve tutanak, enstitüye en fazla kaç gün içinde bildirilir?",
+     "kural": 20
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_24": {
    "hash": "808120a65ace",
@@ -2083,7 +2237,8 @@
      "soru": "Diplomamda hangi bölümün adı yazıyor?",
      "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_25": {
    "hash": "6ad26c3a947b",
@@ -2174,8 +2329,25 @@
     {
      "soru": "Yüksek lisansa geçiş kurallarını kim belirler?",
      "kural": 5
+    },
+    {
+     "soru": "Sanatta yeterlik programının öğrenciye kazandırmaya çalıştığı temel yetenekler nelerdir?",
+     "kural": 1
+    },
+    {
+     "soru": "Sanatta yeterlik programları hangi türlerde düzenlenebilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Sanatta yeterlik programı sonunda hazırlanacak tez ile birlikte sunulacak çalışmalar hangi nitelikte olmalıdır?",
+     "kural": 6
+    },
+    {
+     "soru": "Sanatta yeterlik programı sonunda hazırlanacak tez ile birlikte sunulacak çalışmaların sağlayacağı hedefler nelerdir?",
+     "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_26": {
    "hash": "023bf1a0b560",
@@ -2261,7 +2433,8 @@
      "soru": "Lisans derecesiyle sanatta yeterlik programına başlayabilir miyim?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_27": {
    "hash": "2bb5b3cb5c39",
@@ -2349,8 +2522,17 @@
     {
      "soru": "Danışman ataması nasıl kesinleşir?",
      "kural": 5
+    },
+    {
+     "soru": "Sanatta yeterlik programında hangi öğretim üyeleri danışmanlık yapabilir ve hangi çalışma konuları mevcuttur?",
+     "kural": 1
+    },
+    {
+     "soru": "Sanatta yeterlik öğrencisi, hangi konuda ve kiminle çalışmak istediğini belirten dilekçeyi hangi kurula sunmalıdır?",
+     "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_28": {
    "hash": "45108df0f86c",
@@ -2530,8 +2712,57 @@
     {
      "soru": "Diploma alabilir miyim?",
      "kural": 20
+    },
+    {
+     "soru": "Sanatta yeterlik çalışmasını jüri önünde sözlü olarak nasıl savunurum?",
+     "kural": 1
+    },
+    {
+     "soru": "Düzeltme verilen çalışmamı tamamladıktan sonra kime sunmalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "Danışmanım tezim savunulabilir olduğuna nasıl karar verir ve nereye teslim eder?",
+     "kural": 3
+    },
+    {
+     "soru": "Enstitü tezimle ilgili intihal raporunu kimlere gönderir?",
+     "kural": 4
+    },
+    {
+     "soru": "Tezimde intihal tespit edilirse bu durum nereye gönderilerek değerlendirilir?",
+     "kural": 5
+    },
+    {
+     "soru": "Sanatta yeterlik çalışmasını bitirdikten sonra kaç nüsha tezi danışmanıma teslim etmeliyim?",
+     "kural": 6
+    },
+    {
+     "soru": "Danışmanım tezim yazım kurallarına uygun mu diye nasıl belirtir ve nereye gönderir?",
+     "kural": 7
+    },
+    {
+     "soru": "Sanatta yeterlik jürisi kimlerin önerisi ve kimin onayı ile atanır?",
+     "kural": 8
+    },
+    {
+     "soru": "Sanatta yeterlik sınavı hangi bölümlerden oluşur?",
+     "kural": 12
+    },
+    {
+     "soru": "Tezim ve sanatta yeterlik çalışmam kabul edilirse nasıl değerlendirilirim?",
+     "kural": 15
+    },
+    {
+     "soru": "Sınavdan sonra enstitüye bu karar ne kadar süre içinde bildirilir?",
+     "kural": 16
+    },
+    {
+     "soru": "Sanatta yeterlik çalışmam kabul edilmezse üniversite ile ilişkim nasıl kesilir?",
+     "kural": 19
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_29": {
    "hash": "564c5e5e0132",
@@ -2795,8 +3026,65 @@
     {
      "soru": "Sanatta yeterlikten mezun olmak için ne şartları arıyor?",
      "kural": 28
+    },
+    {
+     "soru": "Sanatta yeterlik tezin savunulabilir olduğuna dair danışmanın görüşüyle birlikte tezi kime teslim eder?",
+     "kural": 4
+    },
+    {
+     "soru": "Enstitü, tezi intihal yazılım programı raporu alarak kimlere gönderir?",
+     "kural": 5
+    },
+    {
+     "soru": "Intihal tespiti halinde tezin kararına kimin onayı gerekir?",
+     "kural": 6
+    },
+    {
+     "soru": "Enstitü yönetim kurulu tarafından kaç yedek üye seçilir ve bunların nitelikleri nelerdir?",
+     "kural": 11
+    },
+    {
+     "soru": "Enstitü tezi kaç hafta süreyle incelemeye tabi tutar ve bunu kime duyurur?",
+     "kural": 14
+    },
+    {
+     "soru": "Teze gelen yazılı görüşler kimin tarafından jüri üyelerine bildirilir?",
+     "kural": 15
+    },
+    {
+     "soru": "Jüri üyeleri tezi teslim aldıkları tarihten itibaren en geç kaç gün içinde raporlarını enstitü müdürlüğüne verirler?",
+     "kural": 16
+    },
+    {
+     "soru": "Raporunu sürede teslim etmeyen jüri üyesinin yerine kim görevlendirilir?",
+     "kural": 17
+    },
+    {
+     "soru": "Süresi içinde raporu sunmayan öğretim üyesi gerekçelerini kime yazılı olarak bildirmelidir?",
+     "kural": 18
+    },
+    {
+     "soru": "Jüri üyeleri tezi teslim aldıkları tarihten itibaren en geç kaç ay içinde toplanarak öğrenciyi sınava alır?",
+     "kural": 19
+    },
+    {
+     "soru": "Tez sınavından sonra jüri hangi kararlardan birini verir ve bunu nasıl belgeler?",
+     "kural": 20
+    },
+    {
+     "soru": "Jüri, tez ve sınavı değerlendiren hangi raporu düzenler?",
+     "kural": 21
+    },
+    {
+     "soru": "Tez oy çoğunluğu ile kabul edildiğinde, ret oyu veren jüri üyelerinin görüşleri ve bu görüşlere verilen cevaplar nerede yer alır?",
+     "kural": 22
+    },
+    {
+     "soru": "Ortak rapor ve tutanak program yürütme kuruluna iletildikten sonra, kimin onaylarıyla kaç gün içinde enstitüye bildirilir?",
+     "kural": 23
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_30": {
    "hash": "70ac637d2d80",
@@ -2849,7 +3137,8 @@
      "soru": "Bitirme tarihim ne olur?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_31": {
    "hash": "c83f4b516c30",
@@ -2873,7 +3162,8 @@
      "soru": "Doktora programıyla ilgili olmayan alanda mezun isem hazırlık programı uygulanabilir mi?",
      "kural": null
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_32": {
    "hash": "9b8144dc1b27",
@@ -2912,7 +3202,8 @@
      "soru": "Özel öğrenci kabulünün kurallarını kim belirliyor?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_33": {
    "hash": "119d43f597a1",
@@ -2973,7 +3264,8 @@
      "soru": "Başvuru koşulları kim tarafından düzenlenir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_34": {
    "hash": "768ddbe8d756",
@@ -3009,7 +3301,8 @@
      "soru": "Bir yarıyıl okuduktan sonra, bu üniversitedeki yüksek lisans programına geçiş yapmak için ne yapmalıyım?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_35": {
    "hash": "bdf98bfd3632",
@@ -3052,7 +3345,8 @@
      "soru": "Yabancı bir adayın yüksek lisansa girmesi için koşulları kim koyar?",
      "kural": null
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_36": {
    "hash": "f02551b2f955",
@@ -3162,8 +3456,17 @@
     {
      "soru": "Değişim programında ücreti nasıl öderim?",
      "kural": 10
+    },
+    {
+     "soru": "Lisansüstü programına kayıt yaptırmak için en geç hangi tarihe kadar başvurmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Lisansüstü eğitimde kayıt yenileme kurallarını kim belirler?",
+     "kural": 6
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_37": {
    "hash": "49283b0b319c",
@@ -3227,7 +3530,8 @@
      "soru": "İki danışmanım varsa kim bu dersi açar?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_38": {
    "hash": "68cb66fbaa58",
@@ -3291,8 +3595,17 @@
     {
      "soru": "Dersleri kimler verebilecek?",
      "kural": 3
+    },
+    {
+     "soru": "Lisansüstü programların ölçme ve değerlendirilmesinin amacı nedir?",
+     "kural": 1
+    },
+    {
+     "soru": "Programların ölçme ve değerlendirilmesi hangi koşullar çerçevesinde yapılır?",
+     "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_39": {
    "hash": "e67012e9c20d",
@@ -3341,7 +3654,8 @@
      "soru": "AKTS kurallarını kim belirler?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_40": {
    "hash": "ef8f8a84173d",
@@ -3377,7 +3691,8 @@
      "soru": "İzin hakkım senato tarafından mı belirleniyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_41": {
    "hash": "f9d982ee3833",
@@ -3413,7 +3728,8 @@
      "soru": "Dersden başarılı olmak için ne gerekiyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_42": {
    "hash": "3fc785540685",
@@ -3463,7 +3779,8 @@
      "soru": "İngilizce ders yüzdesi her program için aynı mı?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_43": {
    "hash": "6458d4dd77a0",
@@ -3498,7 +3815,8 @@
      "soru": "Lisansüstü programların esaslarını kim belirler?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_44": {
    "hash": "2ad11a10177c",
@@ -3526,7 +3844,8 @@
      "soru": "Diğer mevzuat ne zaman uygulanır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "23368_madde_45": {
    "hash": "d642cd099e84",
@@ -3591,7 +3910,8 @@
      "soru": "Yeni kurallar hangi sene başından itibaren sayılır?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [
@@ -5284,7 +5604,8 @@
    "kredi",
    "izin",
    "ders sınavları",
-   "öğretim dili"
+   "öğretim dili",
+   "bilimsel hazırlık"
   ]
  }
 }

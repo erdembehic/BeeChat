@@ -49,7 +49,8 @@
      "soru": "Lisans öğrencileri staj yapıyor mu?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_2": {
    "hash": "f69740b6cae9",
@@ -102,7 +103,8 @@
      "soru": "Sigorta işlemlerini kim yapıyor?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_3": {
    "hash": "4926d4607f31",
@@ -138,7 +140,8 @@
      "soru": "Staj nasıl planlanır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_4": {
    "hash": "3470df8f9612",
@@ -166,7 +169,8 @@
      "soru": "Stajyer olduğum yerin çalışma günleri hafta içi değilse, bunlar işgünü olur mu?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_5": {
    "hash": "833ab7d84520",
@@ -251,8 +255,17 @@
     {
      "soru": "Üye görevinden ayrılırsa kim gelir?",
      "kural": 6
+    },
+    {
+     "soru": "İTÜ-KKTC Staj Komisyonu’nda hangi programlardan üye bulunur?",
+     "kural": 4
+    },
+    {
+     "soru": "İTÜ-KKTC Staj Komisyonu’nda her programı kim temsil eder?",
+     "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_6": {
    "hash": "374c0ab331e7",
@@ -311,8 +324,13 @@
     {
      "soru": "Staja hazırlık eğitimi var mı?",
      "kural": 4
+    },
+    {
+     "soru": "Program staj konularında hangi komisyon görevli?",
+     "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_7": {
    "hash": "6018f1763a07",
@@ -340,7 +358,8 @@
      "soru": "Staj birimi kimden yönetiliyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_8": {
    "hash": "39d61ae8f58b",
@@ -393,7 +412,8 @@
      "soru": "Staj süreci hakkında danışmanlık alabilir miyim?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_9": {
    "hash": "6b5603206614",
@@ -457,7 +477,8 @@
      "soru": "Stajımı bitirmeden mezun olabilir miyim?",
      "kural": 5
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_10": {
    "hash": "a730edaf5a36",
@@ -492,7 +513,8 @@
      "soru": "Staj ön şartları hangi program tarafından hazırlanıyor?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_11": {
    "hash": "f426462bdea1",
@@ -535,7 +557,8 @@
      "soru": "Staj başvurusu yaparken en fazla kaç gün staj yapabilirim?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_12": {
    "hash": "4d6198247536",
@@ -578,7 +601,8 @@
      "soru": "Haftada en az kaç gün iş çıkmalıyım?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_13": {
    "hash": "7ab6d59de305",
@@ -620,7 +644,8 @@
      "soru": "Staj tarihini kim değiştirebilir?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_14": {
    "hash": "ff1a683600df",
@@ -659,7 +684,8 @@
      "soru": "En az kaç staj kredisi alabilirim?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_15": {
    "hash": "ef63a0df1254",
@@ -720,7 +746,8 @@
      "soru": "Anabilim dalı önerisi olmadan staj sözleşmesi onaylanıyor mu?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_16": {
    "hash": "fe2ae8f6dbee",
@@ -777,7 +804,8 @@
      "soru": "Staj anlaşması onaylanmadan mı imzalanıyor?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_17": {
    "hash": "478cd46eae59",
@@ -835,7 +863,8 @@
      "soru": "Erasmus Ofisi staj sürecinde ne işe yarar?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_18": {
    "hash": "133dd59f49b5",
@@ -871,7 +900,8 @@
      "soru": "Zorunlu stajdan fazla staj yaparsam sigortamı olur mu?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_19": {
    "hash": "eb572480d962",
@@ -914,7 +944,8 @@
      "soru": "Yurtdışındaki işyerleri de staj için mi değerlendiriliyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_20": {
    "hash": "3cd31a0add49",
@@ -950,7 +981,8 @@
      "soru": "Staj kontenjanı kimlere verilir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_21": {
    "hash": "152155f684bc",
@@ -989,7 +1021,8 @@
      "soru": "Stajı bitirmeden bitiremezsem iki kez staj yeri verilir mi?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_22": {
    "hash": "49bdc91ee4ee",
@@ -1025,7 +1058,8 @@
      "soru": "Kendi bulduğum yerde staj yapabilir miyim?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_23": {
    "hash": "d36c4e422a7b",
@@ -1124,8 +1158,21 @@
     {
      "soru": "Staj belgelerini kimseye teslim etmem gerekir mi?",
      "kural": 8
+    },
+    {
+     "soru": "Staj başvurusunda belge yükleme süresini geçersen ve elinde geçerli bir mazeret yoksa başvurun işleme alınır mı?",
+     "kural": 2
+    },
+    {
+     "soru": "Staj belgelerini onayladıktan sonra, işe giriş bildirgesini kim düzenler ve kime gönderir?",
+     "kural": 5
+    },
+    {
+     "soru": "Staj başvuru portalına yanlış bir belge yüklersen, bunun sorumluluğu kimindedir?",
+     "kural": 9
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_24": {
    "hash": "7589388d051d",
@@ -1161,7 +1208,8 @@
      "soru": "Staj ne işe yarar?",
      "kural": null
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_25": {
    "hash": "3d3b26d7a71c",
@@ -1197,7 +1245,8 @@
      "soru": "Staj raporu ne zaman hazırlanır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_26": {
    "hash": "665717d2860f",
@@ -1250,7 +1299,8 @@
      "soru": "Dönem içi staj bittikten sonra kaç gün içinde işlemleri bitirmeliyim?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_27": {
    "hash": "670be39aa35f",
@@ -1286,7 +1336,8 @@
      "soru": "Staj raporunu son giriş tarihinden kaç gün önce vermek zorundayım?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_28": {
    "hash": "b7b348c00d93",
@@ -1321,7 +1372,8 @@
      "soru": "Bölüm ek staj esasları ne zaman kullanılır?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_29": {
    "hash": "1ce1adab92db",
@@ -1375,7 +1427,8 @@
      "soru": "Türkçe rapor yazsam İngilizce özet eklemem gerekir mi?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_30": {
    "hash": "f11fff904eb1",
@@ -1591,8 +1644,61 @@
     {
      "soru": "İçindekiler sayfasına ne yazmalıyım?",
      "kural": 12
+    },
+    {
+     "soru": "Staj raporu hangi boyutta hazırlanmalıdır?",
+     "kural": 2
+    },
+    {
+     "soru": "Raporundaki resimlerin çizimleri hangi standarlara uygun olmalıdır?",
+     "kural": 9
+    },
+    {
+     "soru": "Staj raporunun giriş bölümünde hangi bilgiler yer almalıdır?",
+     "kural": 13
+    },
+    {
+     "soru": "Staj raporunun sonuç bölümünde ne değerlendirilmeli ve hangi önerilerde bulunulmalıdır?",
+     "kural": 14
+    },
+    {
+     "soru": "Staj raporunda veriler, tablolar ve resimler hangi bölüm altında sunulmalıdır?",
+     "kural": 15
+    },
+    {
+     "soru": "Kaynak göstererek kullanılan bilgiler nasıl yazılmalıdır?",
+     "kural": 16
+    },
+    {
+     "soru": "Staj raporunda kes-yapıştır yapılmış bilgi kullanılabilir mi?",
+     "kural": 17
+    },
+    {
+     "soru": "Staj raporunun her sayfasını kim imzalamalıdır?",
+     "kural": 18
+    },
+    {
+     "soru": "Staj raporu hangi dillerde ve hangi harflerle yazılmalıdır?",
+     "kural": 19
+    },
+    {
+     "soru": "Staj raporunun yazıcı çıktısı veya el yazısı nasıl olmalıdır?",
+     "kural": 20
+    },
+    {
+     "soru": "Staj raporunda kuruluşun adı, yeri, örgütlenmesi, görevleri, çalışma konusu ve donanımı hakkında hangi bölümde bilgi verilmelidir?",
+     "kural": 21
+    },
+    {
+     "soru": "Staj raporunda ilgili kurumda yapılan çalışmalar nasıl açıklanmalıdır?",
+     "kural": 23
+    },
+    {
+     "soru": "Veriler, tablolar ve resimler nasıl numaralanıp sunulmalıdır?",
+     "kural": 24
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_31": {
    "hash": "effb42961edb",
@@ -1620,7 +1726,8 @@
      "soru": "Staj raporumu değerlendirecek olan kim?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_32": {
    "hash": "ecdac8d8d4dc",
@@ -1662,7 +1769,8 @@
      "soru": "Mağdur olmamak için ne yapıyorlar?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_33": {
    "hash": "777651794b40",
@@ -1719,7 +1827,8 @@
      "soru": "Raporunda iş güvenliği eğitimine atıfta bulunabilir miyim?",
      "kural": 4
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_34": {
    "hash": "0a8551e8a818",
@@ -1762,7 +1871,8 @@
      "soru": "Staj raporumu nasıl değerlendiriliyor?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_35": {
    "hash": "7cf88e9ac4f0",
@@ -1790,7 +1900,8 @@
      "soru": "Düzeltme istenen staj raporu hangi sürede değerlendirilir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_36": {
    "hash": "7cf7d762ee0c",
@@ -1833,7 +1944,8 @@
      "soru": "Rapor kabul edilmezse ne olur?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_37": {
    "hash": "dbf1ce6d7b15",
@@ -1876,7 +1988,8 @@
      "soru": "Stajı kaç gün boş bırakabilirim?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_38": {
    "hash": "2f786b508dff",
@@ -1911,7 +2024,8 @@
      "soru": "Denizcilik bölümleri için değerlendirme kriterleri nerede yazıyor?",
      "kural": 2
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_39": {
    "hash": "cd34fbfe0d17",
@@ -1943,7 +2057,8 @@
      "soru": "Eski stajımın içeriği uygun değilse kabul edilir mi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_40": {
    "hash": "5a21e7d77a55",
@@ -1971,7 +2086,8 @@
      "soru": "Staj içeriği uygun mu diye kim karar verir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_41": {
    "hash": "f7bdb3ba5d62",
@@ -1999,7 +2115,8 @@
      "soru": "Eski işyerimde staj konularıyla ilgili işler yapmışsam da mı bu süre staj sayılmaz?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_42": {
    "hash": "dcece893e5e6",
@@ -2027,7 +2144,8 @@
      "soru": "Stajıma girmemekle ilgili ne olur?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_43": {
    "hash": "d050692aa961",
@@ -2077,7 +2195,8 @@
      "soru": "Hastayken stajı erteletebilir miyim?",
      "kural": 3
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_44": {
    "hash": "6ec331e30270",
@@ -2113,7 +2232,8 @@
      "soru": "Staj raporunda yalan söyleyen öğrenci disiplin işlemine girer mi?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_45": {
    "hash": "2c3dab50c148",
@@ -2141,7 +2261,8 @@
      "soru": "Okulla geçici bağlantım kesilmişse staj yapabilir miyim?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_46": {
    "hash": "5c0a74aa59a6",
@@ -2192,7 +2313,8 @@
      "soru": "Staj raporu kimler tarafından değerlendirilir?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_47": {
    "hash": "8c6b5ee18237",
@@ -2274,7 +2396,8 @@
      "soru": "Raporu kim onaylıyor?",
      "kural": 7
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_48": {
    "hash": "704275eeb3f2",
@@ -2302,7 +2425,8 @@
      "soru": "Yönetim kurulu ne zaman toplanır?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   },
   "kktc-staj-esaslar_madde_49": {
    "hash": "9ec4bdc9b489",
@@ -2338,7 +2462,8 @@
      "soru": "Staj esasları hangi senato toplantısıyla başladı?",
      "kural": 1
     }
-   ]
+   ],
+   "soru_tam": true
   }
  },
  "baglar": [
