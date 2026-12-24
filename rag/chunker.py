@@ -116,6 +116,8 @@ def load_chunks(parsed_dir: Path, tur: str) -> list[Chunk]:
             continue
         data = json.loads(pf.read_text(encoding="utf-8"))
         meta_base = data["meta"]
+        senato = tur == "senato"
+        doc_tur = meta_base["tur"] if senato else tur  # "esas" (Senato kararı) | "rehber" (enstitü web sayfası)
         law = str(meta_base["mevzuatNo"])
         title = meta_base["baslik"]
         if tur == "yonetmelik" and not title.startswith("İSTANBUL TEKNİK ÜNİVERSİTESİ"):
@@ -126,7 +128,10 @@ def load_chunks(parsed_dir: Path, tur: str) -> list[Chunk]:
         for bolum in data["bolumler"]:
             for madde in bolum["maddeler"]:
                 units = _units(madde, title)
-                own_heading, heading = heading, _pop_next_heading(units)
+                if senato:  # başlıklar ayrıştırmada yerine konmuştur
+                    own_heading = madde["baslik"]
+                else:
+                    own_heading, heading = heading, _pop_next_heading(units)
                 parts = _pack(units, MAX_CHARS)
                 if not parts:
                     continue
@@ -147,7 +152,7 @@ def load_chunks(parsed_dir: Path, tur: str) -> list[Chunk]:
                         key = (str(a["no"]), a.get("referansMadde"))
                         refs.setdefault(key, {"no": key[0], "madde": key[1]})
                 atiflar = list(refs.values())[:MAX_REFS_PER_CHUNK]
-                etiket = f"Geçici Madde {madde['no']}" if gecici else f"Madde {madde['no']}"
+                etiket = madde.get("etiket") or (f"Geçici Madde {madde['no']}" if gecici else f"Madde {madde['no']}")
 
                 arama = f"{short_title(title)}, {etiket}" + (f" – {own_heading}" if own_heading else "")
                 for i, text in enumerate(parts):
@@ -160,7 +165,7 @@ def load_chunks(parsed_dir: Path, tur: str) -> list[Chunk]:
                             "mevzuatNo":    law,
                             "baslik":       title,
                             "kaynak":       meta_base.get("kaynak", ""),
-                            "tur":          tur,
+                            "tur":          doc_tur,
                             "maddeNo":      madde["no"],
                             "maddeEtiket":  etiket,
                             "gecici":       gecici,
@@ -180,6 +185,8 @@ def load_chunks(parsed_dir: Path, tur: str) -> list[Chunk]:
 
 def load_all_chunks(cfg) -> list[Chunk]:
     itu = load_chunks(cfg.parsed_itu_dir, tur="yonetmelik")
+    senato = load_chunks(cfg.parsed_senato_dir, tur="senato")
     ext = load_chunks(cfg.parsed_ext_dir, tur="kanun")
-    print(f"Chunk: {len(itu)} yönetmelik + {len(ext)} kanun = {len(itu) + len(ext)} toplam")
-    return itu + ext
+    print(f"Chunk: {len(itu)} yönetmelik + {len(senato)} Senato esası/rehber + {len(ext)} kanun = "
+          f"{len(itu) + len(senato) + len(ext)} toplam")
+    return itu + senato + ext

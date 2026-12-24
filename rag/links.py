@@ -10,7 +10,8 @@ from collections import defaultdict
 from .lexical import stems
 
 _ORD = r"\d+\s*(?:\.|[iıuü]?nc[iıuü])"
-_REF = re.compile(rf"(?P<nos>(?:{_ORD}\s*(?:,|ve|veya|ila|ile)\s*(?:de\s+)?)*{_ORD})\s*madde(?!\s*başlı)\w*", re.I)
+_REF = re.compile(rf"(?P<nos>(?:{_ORD}\s*(?:,|ve|veya|ila|ile)\s*(?:de\s+)?)*{_ORD})\s*madde(?!\s*başlı)\w*"
+                  r"|\bmadde\s+(?P<tek>\d+)(?=\s*['’]|\s+hüküm|\s*\(\w\)\s*(?:bendi|['’]))", re.I)
 _DOC = re.compile(r"(?P<bu>\bbu\s+)?(?:kanun|yönetmeli|kararname|tüzü|yönerge|esas|usul|tebliğ|yasa|anayasa)(?:\w|['’])*"
                   r"(?:\s*\([^()]*\))?\s*(?:ek|geçici|mülga|değişik)?\s*$", re.I)
 _KIND = re.compile(r"\b(ek|geçici)\s*$", re.I)
@@ -30,7 +31,7 @@ def internal_refs(text: str) -> list[tuple[str, str]]:
             continue
         start = max(text.rfind(". ", 0, m.start()) + 2 if ". " in text[:m.start()] else 0, text.rfind("\n", 0, m.start()) + 1)
         ends = [e for e in (text.find(". ", m.end()), text.find("\n", m.end())) if e > 0]
-        for no in re.findall(r"\d+", m["nos"]):
+        for no in re.findall(r"\d+", m["nos"] or m["tek"]):
             out.setdefault(no, text[start: min(ends, default=len(text))].strip())
     return list(out.items())
 

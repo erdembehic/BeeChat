@@ -1,0 +1,940 @@
+{
+ "meta": {
+  "mevzuatNo": "ogrenci-dekanligi-yonerge",
+  "tur": "esas",
+  "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ ÖĞRENCİ DEKANLIĞI YÖNERGESİ",
+  "kaynak": "https://www.sis.itu.edu.tr/TR/mevzuat/ogrenci-dekanligi-yonerge.php",
+  "senato": "30.07.2026 / 918",
+  "erisim": "24.12.2026"
+ },
+ "bolumler": [
+  {
+   "sira": 1,
+   "baslik": "BİRİNCİ BÖLÜM",
+   "altBaslik": "Amaç, Kapsam, Dayanak, Tanımlar ve Temel İlkeler",
+   "maddeler": [
+    {
+     "no": 1,
+     "gecici": false,
+     "baslik": "Amaç",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönergenin amacı; İstanbul Teknik Üniversitesi Öğrenci Dekanlığının kuruluş yapısını, görev, yetki ve sorumluluklarını, bağlı ofislerini ve çalışma usul ve esaslarını düzenlemektir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Öğrenci Dekanlığı; yenilikçi akademik programların geliştirilmesi, Ders Planı Dışı Faaliyet Kaydı (Mikrokredi) ile ilgili uygulamaların sistemleştirilmesi, uluslararası öğrencilerin akademik ve kurumsal uyumunun desteklenmesi alanlarında faaliyet gösterir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 2,
+     "gecici": false,
+     "baslik": "Kapsam",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu Yönerge; Öğrenci Dekanlığının yönetim yapısını, görev alanlarını, Öğrenci Dekanlığına bağlı ofisleri, Öğrenci Danışma Kurulunu, Danışma Kurulunu ve bu birimlerin işleyişine ilişkin usul ve esasları kapsar.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 3,
+     "gecici": false,
+     "baslik": "Dayanak",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu yönerge; 2547 Sayılı Yükseköğretim Kanunu’nun 14.maddesine ve 47’nci maddesine dayanılarak hazırlanmıştır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "2547 Sayılı Yükseköğretim Kanunu",
+       "no": "2547",
+       "ad": "Yükseköğretim Kanunu",
+       "kaynakMadde": 3
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "gecici": false,
+     "baslik": "Tanımlar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönergede geçen;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Akademik birim: Üniversiteye bağlı fakülte, enstitü, yüksekokul, konservatuar ve meslek yüksekokullarını,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Danışma Kurulu: Farklı akademik/idari birimlerden öğretim üyeleri ve idari personelden oluşturulan kurulu,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Dekan: İstanbul Teknik Üniversitesi Öğrenci Dekanını,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Dekanlık: İstanbul Teknik Üniversitesi Öğrenci Dekanlığını,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) Dekan Yardımcısı: İstanbul Teknik Üniversitesi Öğrenci Dekan Yardımcısını,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e) Ders Planı Dışı Faaliyetler: Öğrencilerin kayıtlı oldukları akademik programın zorunlu veya seçmeli ders planı dışında gerçekleştirilen; akademik, mesleki, kişisel, sosyal ve kültürel gelişimlerini destekleyen üniversite temelli faaliyetlerin bütününü ifade eder.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "f) Ders Planı Dışı Faaliyet Kaydı (Mikrokredi): Ders planı dışı faaliyetler kapsamındaki etkinliklerin resmi olarak onaylanmış kaydıdır.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "g) Ofis: Öğrenci Dekanlığı bünyesinde faaliyet gösteren Yenilikçi Programlar Ofisini, Mikrokredi Ofisini, Çift Diploma Programları Ofisini ve Uluslararası Öğrenci İşleri Ofisini,",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "ğ) Ofis Koordinatörü: Bir ofisin faaliyetlerini yürütmek üzere görevlendirilen akademik veya idari personeli,",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "h) Program: Üniversite bünyesinde yürütülen veya geliştirilmesi planlanan akademik, disiplinler arası, ortak, bütünleşik, kısa süreli veya uluslararası eğitim programlarını,",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "ı) Rektör: İstanbul Teknik Üniversitesi Rektörünü,",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "i) Rektör Yardımcısı: Eğitimden Sorumlu Rektör Yardımcısını,",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "j) Öğrenci Danışma Kurulu: Öğrencilerin görüş ve önerilerini Dekanlığa ileten danışma kurulunu,",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "k) Senato: İstanbul Teknik Üniversitesi Senatosunu,",
+       "bentler": []
+      },
+      {
+       "no": 16,
+       "metin": "l) Uluslararası öğrenci: Uluslararası öğrenci statüsünde Üniversitede öğrenim gören öğrenciyi,",
+       "bentler": []
+      },
+      {
+       "no": 17,
+       "metin": "m) Üniversite: İstanbul Teknik Üniversitesini ifade eder.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 5,
+     "gecici": false,
+     "baslik": "Temel ilkeler",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Dekanlığın faaliyetlerinde aşağıdaki ilkeler gözetilir:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Öğrenci odaklılık ve erişilebilirlik,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Mevzuata uygunluk ve yetki sınırlarına bağlılık,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Yenilikçilik, esneklik ve disiplinler arası iş birliği,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Şeffaflık, hesap verebilirlik ve sürekli iyileştirme,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) Kişisel verilerin korunması ve bilgi güvenliği.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 2,
+   "baslik": "İKİNCİ BÖLÜM",
+   "altBaslik": "Kuruluş Yapısı, Görevlendirme ve Danışma Kurulları",
+   "maddeler": [
+    {
+     "no": 6,
+     "gecici": false,
+     "baslik": "Dekanlığın teşkilat yapısı",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Öğrenci Dekanlığı Rektörlüğe bağlı olarak faaliyet gösterir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Dekanlık aşağıdaki organ ve birimlerden oluşur:",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "a) Öğrenci Dekanı,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "b) Öğrenci Dekan Yardımcıları,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "c) Yenilikçi Programlar Ofisi,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "ç) Mikrokredi Ofisi,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "d) Uluslararası Öğrenci İşleri Ofisi,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "e) Çift Diploma Programları Ofisi",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "f) Öğrenci Danışma Kurulu,",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "g) Danışma Kurulu,",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "ğ) Dekanlık Sekretaryası.",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "(3) Dekan, ihtiyaç hâlinde belirli bir konu veya proje için geçici çalışma grupları oluşturabilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 7,
+     "gecici": false,
+     "baslik": "Öğrenci Dekanının görevlendirilmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Öğrenci Dekanı, Üniversite öğretim üyeleri arasından Rektör tarafından üç yıl süreyle görevlendirilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Görev süresi sona eren Öğrenci Dekanı aynı usulle yeniden görevlendirilebilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Öğrenci Dekanı, görev süresi dolmadan önce eğitimden sorumlu Rektör Yardımcısının teklifi ve Rektörün uygun görmesi üzerine, görevlendirilmesine ilişkin usule uygun olarak görevden alınabilir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) Öğrenci Dekanının görev süresinin herhangi bir nedenle sona ermesi veya görevden alınması hâlinde, Öğrenci Dekan Yardımcılarının görevleri de kendiliğinden sona erer.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(5) Öğrenci Dekanı; idari bakımdan Rektöre, öğrencilere yönelik akademik, idari, sosyal, kültürel ve ders planı dışı faaliyetlerin koordinasyonu bakımından eğitimden sorumlu Rektör Yardımcısına karşı sorumludur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 8,
+     "gecici": false,
+     "baslik": "Dekan yardımcılarının görevlendirilmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Dekana çalışmalarında yardımcı olmak üzere Üniversitenin akademik personeli arasından en fazla üç (3) Dekan Yardımcısı görevlendirilebilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Dekan Yardımcıları, Dekanın önerisi üzerine Rektör tarafından görevlendirilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Dekan Yardımcıları belirli ofislere veya tematik alanlara kalıcı olarak bağlanmaz. Görev dağılımı; iş yükü, uzmanlık ve hizmet gerekleri dikkate alınarak Dekan tarafından yapılır ve gerektiğinde değiştirilebilir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) Dekanın bulunmadığı hâllerde, Dekan tarafından belirlenen Dekan Yardımcısı Dekana vekâlet eder.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 9,
+     "gecici": false,
+     "baslik": "Ofis koordinatörleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Her ofis için ilgili alanda bilgi ve deneyim sahibi akademik veya idari personel arasından bir Ofis Koordinatörü görevlendirilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Ofis Koordinatörleri, Dekanın önerisi üzerine Rektör tarafından üç (3) yıl süreyle görevlendirilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Ofis Koordinatörleri; ofisin çalışma planını hazırlamak, faaliyetleri yürütmek, ilgili birimlerle koordinasyonu sağlamak ve faaliyet sonuçlarını Dekana raporlamakla sorumludur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 10,
+     "gecici": false,
+     "baslik": "Öğrenci Danışma Kurulu",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Öğrenci Danışma Kurulu, öğrencilerin Dekanlığın görev alanına giren konulardaki görüş, ihtiyaç ve önerilerinin alınması ve karar hazırlık süreçlerine öğrenci katılımının sağlanması amacıyla oluşturulur.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Kurula Öğrenci Dekanı başkanlık eder. Dekan bulunmadığı hâllerde Dekan tarafından belirlenen Dekan Yardımcısı başkanlık için görevlendirilebilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Kurul; farklı akademik birimleri, öğrenim düzeylerini, uluslararası öğrencileri ve öğrenci topluluklarını temsil edecek şekilde Dekanın önerisi ve eğitimden sorumlu Rektör Yardımcısının onayı ile bir akademik yıl için belirlenen en az yedi, en fazla on beş öğrenciden oluşur.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) Kurul, her akademik yılda en az iki kez ve gerektiğinde Dekanın çağrısı üzerine toplanır.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(5) Kurulun görevleri şunlardır:",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "a) Yenilikçi programlar, Ders Planı Dışı Faaliyet Kaydı (Mikrokredi) ve uluslararası öğrenci faaliyetleri hakkında öğrenci görüşlerini sunmak,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "b) Öğrencilerin ihtiyaç, beklenti ve karşılaştıkları ortak sorunları Dekanlığa iletmek,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "c) Program ve uygulamaların erişilebilirlik, katılım ve öğrenci deneyimi boyutlarını değerlendirmek,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "ç) Öğrenci iletişimi, bilgilendirme ve katılım mekanizmalarının geliştirilmesine öneride bulunmak,",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "d) Gündeme alınan diğer konularda görüş bildirmek.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 11,
+     "gecici": false,
+     "baslik": "Danışma Kurulu",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Danışma Kurulu, Dekanlığın görev alanındaki faaliyetlere akademik görüş sunmak, kalite güvencesini desteklemek ve Üniversitenin farklı akademik birimleri arasında iş birliğini güçlendirmek amacıyla oluşturulur.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Kurula eğitimden sorumlu Rektör Yardımcısı başkanlık eder. Kurul, farklı akademik birimleri ve uzmanlık alanlarını temsil edecek şekilde Dekanın önerisi ile eğitimden sorumlu Rektör Yardımcısının onayı üzerine Rektör tarafından üç yıl süreyle görevlendirilen öğretim elemanları ve idari personelden oluşur.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Kurul, her akademik yılda en az iki kez ve gerektiğinde çağrı üzerine toplanır.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) Kurulun görevleri şunlardır:",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "a) Dekanlığın stratejik öncelikleri, çalışma planları ve faaliyetleri hakkında görüş bildirmek,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "b) Yenilikçi akademik program önerilerini akademik kalite, uygulanabilirlik ve sürdürülebilirlik yönlerinden değerlendirmek,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "c) Ders Planı Dışı Faaliyet Kaydı (Mikrokredi) ile ilgili uygulamalara ilişkin akademik standartların geliştirilmesine katkı sağlamak,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "ç) Uluslararası öğrenciler ve uluslararası akademik programlara yönelik uygulamalar hakkında öneriler geliştirmek,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "d) Ulusal ve uluslararası gelişmeleri değerlendirerek Üniversiteye uyarlanabilecek modeller önermek,",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 12,
+     "gecici": false,
+     "baslik": "Dekanlık Sekretaryası",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Dekanlığın yazışma, toplantı, arşiv, başvuru takibi, belge yönetimi ve idari destek hizmetleri Dekanlık Sekretaryası tarafından yürütülür.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Sekretarya, danışma kurullarının toplantı hazırlıklarını ve gündem, tutanak ve karar kayıtlarını da yürütür; kurumsal yazışmaların ve belgelerin Üniversitenin belge yönetimi ve arşiv düzenlemelerine uygun biçimde saklanmasını sağlar.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 3,
+   "baslik": "ÜÇÜNCÜ BÖLÜM",
+   "altBaslik": "Dekanlığın, Dekanın ve Dekan Yardımcılarının Görevleri",
+   "maddeler": [
+    {
+     "no": 13,
+     "gecici": false,
+     "baslik": "Öğrenci Dekanlığının genel görevleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Öğrenci Dekanlığının genel görevleri şunlardır:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Yenilikçi, esnek, disiplinler arası ve öğrenci odaklı akademik programların geliştirilmesini desteklemek,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Ders Planı Dışı Faaliyet Kaydı (Mikrokredi) uygulamalarının Üniversite genelinde sistemli ve sürdürülebilir biçimde yürütülmesine katkı sağlamak,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Öğrencilerin Üniversiteye akademik ve kurumsal uyumunu desteklemek,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Görev alanına giren konularda Öğrenci İşleri Daire Başkanlığı ve diğer Üniversite birimleri arasında eşgüdüm sağlamak ve uygulama sorunlarına çözüm önerileri geliştirmek,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) Ulusal ve uluslararası iyi uygulamaları izlemek, karşılaştırmalı çalışmalar yapmak ve Üniversiteye uyarlanabilecek modeller önermek,",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 14,
+     "gecici": false,
+     "baslik": "Öğrenci Dekanının görev, yetki ve sorumlulukları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Öğrenci Dekanının görevleri şunlardır:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Dekanlığı temsil etmek, yönetmek ve faaliyetlerini koordine etmek,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Dekan Yardımcıları, Ofis Koordinatörleri ve personel arasındaki görev dağılımını yapmak,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Ofisler arasında koordinasyonu ve görev alanlarının uyumlu biçimde yürütülmesini sağlamak,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Görev alanına giren konularda Öğrenci İşleri Daire Başkanlığı, akademik ve diğer idari birimlerle iş birliği kurmak,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) Hazırlanan program, model, öneri ve raporları ilgili makamların değerlendirmesine sunmak,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e) Faaliyetlerin mevzuata, akademik kalite ilkelerine ve kişisel verilerin korunması kurallarına uygun yürütülmesini sağlamak,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "f) Öğrenci Danışma Kurulu ile Danışma Kurulunu koordine etmek ve kurulların düzenli çalışmasını sağlamak.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "g) Eğitim faaliyetlerinin koordinasyonu ile Rektör ve Rektör Yardımcısı tarafından verilen diğer görevleri yerine getirmek.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 15,
+     "gecici": false,
+     "baslik": "Dekan yardımcılarının görevleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Dekan Yardımcılarının görevleri şunlardır:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Dekanlığın görev alanına giren faaliyetlerin yürütülmesinde Dekana yardımcı olmak,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Dekan tarafından verilen görevler kapsamında ofislerin faaliyetlerini ve birimler arası koordinasyonu takip etmek,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Faaliyetlerde ortaya çıkan aksaklıkları ve iyileştirme ihtiyaçlarını Dekana sunmak,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Dekan tarafından görevlendirildiğinde kurul, komisyon ve toplantılarda Dekanlığı temsil etmek,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) Dekan tarafından görevlendirildiğinde, danışma kurullarının toplantı ve çalışma hazırlıklarını koordine etmek.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e) Dekan tarafından verilen diğer görevleri yerine getirmek.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "(2) Dekan Yardımcıları, Dekanlığın bütün faaliyetlerinin uyumlu biçimde yürütülmesinden Dekana karşı müştereken sorumludur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 4,
+   "baslik": "DÖRDÜNCÜ BÖLÜM",
+   "altBaslik": "Öğrenci Dekanlığı Ofisleri ve Görevleri",
+   "maddeler": [
+    {
+     "no": 16,
+     "gecici": false,
+     "baslik": "Yenilikçi Programlar Ofisi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Yenilikçi Programlar Ofisinin temel amacı; değişen öğrenci, sektör ve toplum ihtiyaçlarına cevap veren esnek, disiplinler arası ve yenilikçi akademik programların geliştirilmesini desteklemektir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Ofisin görevleri şunlardır:",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "a) Bütünleşik (MasterBee), disiplinler arası, yenilikçi yandal ve çift anadal program modelleri üzerinde çalışmalar yapmak,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "b) Yenilikçi program önerileri geliştiren akademik birimlerle koordinasyon sağlamak,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "c) Programların pilot uygulama, izleme ve değerlendirme süreçlerine ilişkin yöntem ve ölçütler geliştirmek,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "ç) Programlara ilişkin mevzuat, süreç ve uygulama ihtiyaçlarını belirleyerek ilgili birimlere öneride bulunmak,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "d) Görev alanına giren konularda Öğrenci İşleri Daire Başkanlığı, akademik ve diğer idari birimlerle iş birliği kurmak,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "e) Dekan tarafından verilen diğer görevleri yürütmek.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 17,
+     "gecici": false,
+     "baslik": "Mikrokredi Ofisi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Mikrokredi Ofisinin temel amacı; ders planı dışı faaliyetlerin Üniversite genelinde tanımlı, izlenebilir, kaliteli ve sürdürülebilir bir sistem içinde yürütülmesini sağlamaktır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Ofisin görevleri şunlardır:",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "a) Ders Planı Dışı Faaliyetlerin tasarlanması, önerilmesi, değerlendirilmesi ve izlenmesine ilişkin standartlar geliştirmek,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "b) Öğrenme çıktıları, iş yükü, değerlendirme yöntemi, yeterlilik düzeyi ve belgelendirme esaslarına ilişkin rehberler hazırlamak,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "c) Akademik birimlerce geliştirilen Ders Planı Dışı Faaliyet Kaydı (Mikrokredi) önerilerinin süreç koordinasyonunu sağlamak,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "ç) Kurum dışı paydaşlarla geliştirilecek Ders Planı Dışı Faaliyet Kaydı (Mikrokredi) faaliyetlerinde kalite, görev paylaşımı ve sürdürülebilirlik esaslarına ilişkin öneriler hazırlamak,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "d) Ders Planı Dışı Faaliyetlere katılım, tamamlama ve memnuniyet verilerini izlemek ve raporlamak,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "e) Görev alanına giren konularda Öğrenci İşleri Daire Başkanlığı, akademik ve diğer idari birimlerle iş birliği kurmak,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "f) Dekan tarafından verilen diğer görevleri yürütmek.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 18,
+     "gecici": false,
+     "baslik": "Uluslararası Öğrenci İşleri Ofisi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Uluslararası Öğrenci İşleri Ofisi'nin temel amacı; uluslararası öğrencilerin akademik ve kurumsal uyumunu desteklemek ve Üniversitenin uluslararası akademik programlarının geliştirilmesine katkı sağlamaktır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Ofisin görevleri şunlardır:",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "a) Uluslararası öğrenciler için Üniversitenin akademik yapısı, eğitim-öğretim mevzuatı, ders seçimi, danışmanlık ve kampüs yaşamına ilişkin uyum programları hazırlamak,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "b) Uluslararası öğrencilerin akademik süreçlerde karşılaştıkları sistematik sorunları belirlemek ve ilgili birimlerle çözüm önerileri geliştirmek,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "c) Çok dilli akademik bilgilendirme, rehberlik ve yönlendirme içeriklerinin hazırlanmasını koordine etmek,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "ç) Uluslararası ortak, çift diplomalı, bütünleşik, kısa süreli, yaz/kış okulu ve benzeri akademik programların geliştirilmesinde ilgili birimlerle koordinasyon sağlamak,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "d) Uluslararası öğrenci ve programlara ilişkin iyi uygulamaları izlemek ve raporlamak,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "e) Öğrenci İşleri Daire Başkanlığı, Uluslararası İlişkiler Koordinatörlüğü, akademik birimler ve diğer ilgili birimlerle iş birliği yapmak,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "f) Dekan tarafından verilen diğer görevleri yürütmek.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 19,
+     "gecici": false,
+     "baslik": "Çift Diploma Programları Ofisi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Çift Diploma Programları Ofisinin temel sorumluluğu; Üniversitenin yurt içi ve yurt dışındaki yükseköğretim kurumlarıyla yürüttüğü çift diploma ve ortak diploma programlarının akademik ve idari süreçlerinin koordinasyonunu sağlamaktır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Çift Diploma Programları Ofisinin görevleri şunlardır:",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "a) Mevcut çift diploma ve ortak diploma programlarının işleyişini izlemek ve ilgili birimler arasında koordinasyonu sağlamak,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "b) Yeni çift diploma ve ortak diploma programlarının geliştirilmesine yönelik çalışmaları koordine etmek,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "c) Müfredat uyumu, ders eşdeğerliği, kredi transferi ve mezuniyet koşullarına ilişkin süreçleri takip etmek,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "ç) Öğrenci başvuru, kabul, kayıt, akademik ilerleme ve mezuniyet süreçlerini ilgili birimlerle birlikte izlemek,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "d) Öğrencilerin akademik ve idari sorunlarının çözümünde ilgili birimler arasında koordinasyon sağlamak,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "e) Programlara ilişkin bilgilendirme, tanıtım ve raporlama faaliyetlerini yürütmek,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "f) Dekan tarafından verilen diğer görevleri yerine getirmek.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 5,
+   "baslik": "BEŞİNCİ BÖLÜM",
+   "altBaslik": "Çalışma Usul ve Esasları",
+   "maddeler": [
+    {
+     "no": 20,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Dekanlık, görevlerini yürütmek için gerekli bilgi ve verileri ilgili birimlerden talep edebilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Bilgi ve veriler yalnızca görev amacıyla, yetki ve ihtiyaç ölçüsünde kullanılır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Raporlarda mümkün olduğu ölçüde anonimleştirilmiş veya toplulaştırılmış veriler kullanılır.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) Kişisel verilerin işlenmesi, paylaşılması, saklanması ve imhasında ilgili mevzuat ile Üniversite düzenlemelerine uyulur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 6,
+   "baslik": "ALTINCI BÖLÜM",
+   "altBaslik": "Hüküm bulunmayan hâller",
+   "maddeler": [
+    {
+     "no": 21,
+     "gecici": false,
+     "baslik": "Hüküm bulunmayan hâller",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönergede hüküm bulunmayan hâllerde ilgili yükseköğretim mevzuatı, Üniversite yönetmelikleri, yönergeleri, esas ve usulleri, Senato kararları ve Rektörlük düzenlemeleri uygulanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 22,
+     "gecici": false,
+     "baslik": "Yürürlük",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönerge, 30.07.2026 tarihli, 918 sayılı Senato Toplantısı ile yürürlüğe girmiştir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 23,
+     "gecici": false,
+     "baslik": "Yürütme",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönerge hükümlerini İstanbul Teknik Üniversitesi Rektörü yürütür.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  }
+ ],
+ "atiflar": [
+  {
+   "tip": "sayili",
+   "ham": "2547 Sayılı Yükseköğretim Kanunu",
+   "no": "2547",
+   "ad": "Yükseköğretim Kanunu",
+   "kaynakMadde": 3
+  }
+ ]
+}

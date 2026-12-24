@@ -91,8 +91,8 @@ _classify_cache = TTLCache(maxsize=4096, ttl=6 * 3600)
 _CLASSIFIER_SYSTEM = """\
 Sen bir kapsam denetleyicisisin. İTÜ (İstanbul Teknik Üniversitesi) mevzuat asistanına gelen mesajı sınıflandır.
 
-MEVZUAT: İTÜ yönetmelikleri veya bunların atıf yaptığı kanunlar (2547, 657 vb.) kapsamındaki sorular; \
-öğrencinin akademik/idari durumuna dair (not, devam, kayıt, mezuniyet, disiplin, tez, burs, harç, staj, \
+MEVZUAT: İTÜ yönetmelikleri, Senato esasları, yönergeler veya bunların atıf yaptığı kanunlar (2547, 657 vb.) kapsamındaki sorular; \
+öğrencinin akademik/idari durumuna dair (not, devam, kayıt, mezuniyet, disiplin, tez, burs, harç, staj, lisansüstü başvuru ve kabul, ALES, yabancı dil belgesi, \
 sınav, itiraz, azami süre, yatay geçiş, çift anadal vb.) sorular ve bunlara ait kısa takip soruları.
 KONU_DISI: mevzuatla ilgisi olmayan her şey (genel sohbet, kod yazma, ödev çözme, şiir/hikaye, tarif, \
 haber, siyaset, tıbbi/finansal tavsiye, başka kurumlar vb.).

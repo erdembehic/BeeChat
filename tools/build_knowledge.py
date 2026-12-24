@@ -26,12 +26,13 @@ from rag import llm, nvidia  # noqa: E402
 from rag.chunker import load_all_chunks, short_title  # noqa: E402
 from rag.config import DEFAULT_LLM_MODEL, cfg  # noqa: E402
 from rag.embedder import embed_documents  # noqa: E402
-from rag.knowledge import derive_scope  # noqa: E402
+from rag.knowledge import derive_scope, inherit_scope, parents  # noqa: E402
 from rag.links import Evidence, internal_refs  # noqa: E402
 from rag.retriever import CORE_LAW, _join  # noqa: E402
 
 OUT = ROOT / "bilgi"
 STATS: Counter = Counter()
+GUIDES: dict[str, dict] = {}  # enstitü rehberleri: kural çıkarılmaz, yalnızca kapsamları türetilir
 
 
 def ask(model: str, system: str, user: str, max_tokens: int, parse, temperature: float = 0.0):
@@ -57,7 +58,9 @@ def articles() -> dict[str, list]:
     parts = defaultdict(list)
     for c in load_all_chunks(cfg):
         m = c.metadata
-        if (m["tur"] != "kanun" or m["mevzuatNo"] == CORE_LAW) and not m["gecici"]:
+        if m["tur"] == "rehber":
+            GUIDES[m["mevzuatNo"]] = {"baslik": m["baslik"]}
+        if m["tur"] != "rehber" and (m["tur"] != "kanun" or m["mevzuatNo"] == CORE_LAW) and not m["gecici"]:
             parts[m["parent_id"]].append(c)
     return {k: sorted(v, key=lambda c: c.metadata["part"]) for k, v in parts.items()}
 
@@ -122,6 +125,7 @@ def main() -> int:
     OUT.mkdir(exist_ok=True)
     arts = articles()
     docs = defaultdict(list)
+    arts_of = {cs[0].metadata["mevzuatNo"]: cs[0].metadata["tur"] for cs in arts.values()}
     for pid, cs in arts.items():
         docs[cs[0].metadata["mevzuatNo"]].append(pid)
     todo = [d for d in docs if not args.belge or d in args.belge]
@@ -131,8 +135,9 @@ def main() -> int:
             {"baslik": arts[docs[d][0]][0].metadata["baslik"], "maddeler": {}, "baglar": []} for d in todo}
 
     def for_students(d: str) -> bool:
-        """Eğitim-öğretim yönetmelikleri ve 2547; enstitü/merkez kuruluş yönetmeliklerinde yalnızca metindeki atıflar alınır."""
-        return d == CORE_LAW or "ÖĞRETİM" in data[d]["baslik"]
+        """Eğitim-öğretim yönetmelikleri, Senato esasları ve 2547; enstitü/merkez kuruluş yönetmeliklerinde yalnızca
+        metindeki atıflar alınır."""
+        return d == CORE_LAW or "ÖĞRETİM" in data[d]["baslik"] or (d in arts_of and arts_of[d] == "esas")
 
     texts = {p: _join(arts[p]) for d in todo for p in docs[d]}
     lock, failed, t0 = threading.Lock(), [], time.time()
@@ -172,8 +177,12 @@ def main() -> int:
             for d in todo:
                 if d != CORE_LAW and "genel" not in data[d].get("profil", {}):
                     ex.submit(guarded, f"{d} profil", lambda d=d: profile(d))
-        docs_all = {f.stem: json.loads(f.read_text(encoding="utf-8")) for f in OUT.glob("[0-9]*.json")}
-        scope = {no: [" ".join(k) for k in v] for no, v in sorted(derive_scope(docs_all).items())}
+        docs_all = {f.stem: json.loads(f.read_text(encoding="utf-8")) for f in OUT.glob("*.json") if f.stem != "kapsam"}
+        senato = {no: d for no, d in docs_all.items() if not no.isdigit()}
+        docs_all = {no: d for no, d in docs_all.items() if no.isdigit()}
+        derived = derive_scope(docs_all)
+        derived |= inherit_scope(derived, docs_all, {**senato, **GUIDES})
+        scope = {no: [" ".join(k) for k in v] for no, v in sorted(derived.items())}
         (OUT / "kapsam.json").write_text(json.dumps(scope, ensure_ascii=False, indent=1), encoding="utf-8")
     if args.asama == "profil":
         print(f"BİTTİ hata {len(failed)}: {failed[:20]}")
@@ -193,8 +202,9 @@ def main() -> int:
 
     # ── Bağlar ──────────────────────────────────────────────────────────
     # Aday bağlar: maddenin metinde andığı maddeler (kesin) + anlamca en yakın kurallar (yerel embedding modeli).
-    if CORE_LAW not in data and (OUT / f"{CORE_LAW}.json").exists():
-        data[CORE_LAW] = json.loads((OUT / f"{CORE_LAW}.json").read_text(encoding="utf-8"))
+    for f in OUT.glob("[0-9]*.json"):
+        if f.stem not in data:
+            data[f.stem] = json.loads(f.read_text(encoding="utf-8"))
 
     def name(d: str, label: str) -> str:
         return f"{short_title(data[d]['baslik'])[:60]} {label}"
@@ -206,7 +216,12 @@ def main() -> int:
     useful = np.array([x[5] for x in rules])
     print(f"kural vektörleri hazır [{time.time() - t0:.0f} sn] {len(rules)}", flush=True)
     by_id = {rid: (r, label) for rid, r, label, *_ in rules}
-    evidence = {d: Evidence({x[0]: x[1]["alinti"] for x in rules if x[3] in (d, CORE_LAW)}) for d in todo}
+    # Senato esasları, dayandıkları yönetmelikle de bağlanır (yönetmelik "Senato belirler" der, ayrıntı esastadır)
+    regs = {d: v for d, v in data.items() if d.isdigit()}
+    scope = {no: [tuple(k.split()) for k in v] for no, v in json.loads((OUT / "kapsam.json").read_text(encoding="utf-8")).items()
+             if no in regs}
+    kin = {d: {d, CORE_LAW} | (set() if d.isdigit() else set(parents(data[d], regs, scope))) for d in todo}
+    evidence = {d: Evidence({x[0]: x[1]["alinti"] for x in rules if x[3] in kin[d]}) for d in todo}
     found = defaultdict(list)
 
     cache_file = OUT.parent / ".bag_onbellek.json"
@@ -214,7 +229,7 @@ def main() -> int:
 
     def link(d: str, p: str, refs: set[str]) -> None:
         mine = np.flatnonzero(art_of == p)
-        allowed = useful & (art_of != p) & ((doc_of == d) | (doc_of == CORE_LAW))
+        allowed = useful & (art_of != p) & np.isin(doc_of, list(kin[d]))
         sims = np.where(allowed, (vecs @ vecs[mine].T).max(axis=1), -1)
         near = [i for i in np.argsort(-sims)[:24] if sims[i] > 0]
         near += [i for i in np.flatnonzero(np.isin(art_of, list(refs)))[:30] if i not in near]

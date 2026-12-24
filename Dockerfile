@@ -20,6 +20,7 @@ ENV HF_HUB_OFFLINE=1
 COPY --chown=app:app rag ./rag
 COPY --chown=app:app api ./api
 COPY --chown=app:app parsed ./parsed
+COPY --chown=app:app parsed_itu ./parsed_itu
 COPY --chown=app:app parsed_external ./parsed_external
 COPY --chown=app:app atiflar ./atiflar
 COPY --chown=app:app bilgi ./bilgi

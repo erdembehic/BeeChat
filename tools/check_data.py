@@ -55,7 +55,7 @@ def main() -> int:
 
     # Madde numarası boşlukları: ham JSON'a göre (Mülga maddeler boşluk sayılmaz)
     gaps = {}
-    for d in (cfg.parsed_itu_dir, cfg.parsed_ext_dir):
+    for d in (cfg.parsed_itu_dir, cfg.parsed_senato_dir, cfg.parsed_ext_dir):
         for pf in sorted(Path(d).glob("*.json")):
             if pf.name == "index.json":
                 continue

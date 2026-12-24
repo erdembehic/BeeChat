@@ -237,3 +237,54 @@ Toplam: 57 yönetmelik
  D | 03.09.1993 |
 | 7162 | İSTANBUL TEKNİK ÜNİVERSİTESİ
  İSTANBUL ARAŞTIRMA MERKEZİ YÖNETMELİĞİ | 29.07.1992 |
+
+## Veri kaynağı: Senato esasları, yönergeler ve enstitü rehberleri (`parsed_itu/`)
+
+Yönetmelikler birçok konuyu "Senato tarafından belirlenir" diyerek Senato esaslarına bırakır: başvuru koşulları, dil belgesi,
+not sistemi, izin, yatay geçiş. Kaynak: [ÖİDB mevzuat sayfası](https://www.sis.itu.edu.tr/TR/mevzuat/mevzuat.php) ve
+[Lisansüstü Eğitim Enstitüsü](https://lee.itu.edu.tr). Erişim tarihi: 24.12.2026
+
+```bash
+python parse_itu.py            # itu/*.txt → parsed_itu/*.json
+python parse_itu.py --indir    # sayfaları yeniden indirir (bs4, lxml gerekir)
+python -m rag.run_index
+```
+
+Rehberler mevzuat değildir: model onlara "web rehberi" etiketiyle bakar, çelişkide Senato esası geçerlidir. Senato esasıyla
+çelişen eski rehber yanıtları `parse_itu.py` içindeki `STALE` listesiyle dışarıda bırakılır.
+
+| Belge | Tür | Senato kararı | Bölüm/madde |
+|---|---|---|---|
+| [İTÜ Lisansüstü Eğitim Ve Öğretim Yönetmeliği Senato Esasları](https://www.sis.itu.edu.tr/TR/mevzuat/lisansustu-esaslar.php) | Senato esası/yönerge | 05.01.2017 / 645 | 74 |
+| [İTÜ Geçerli İngilizce Sınavlar Ve Minimum Puanları](https://www.sis.itu.edu.tr/TR/mevzuat/ingilizce-gecerli-sinavlar.php) | Senato esası/yönerge | 08.07.2021 / 776 | 4 |
+| [İTÜ Bütünleşik Yüksek Lisans (masterbee) Programı Uygulama Esasları](https://www.sis.itu.edu.tr/TR/mevzuat/masterBee-butunlesik-program-esaslari.php) | Senato esası/yönerge | 30.10.2025 / 895 | 25 |
+| [İTÜ Doktora Tezlerinin Bilimsel Yayınlardan Hazırlanmasına İlişkin Yönerge](https://lee.itu.edu.tr/docs/librariesprovider66/mevzuatlar/yonergeler/doktora-tezlerinin-bilimsel-yayinlardan-hazirlanmasi.pdf) | Senato esası/yönerge | – | 1 |
+| [İTÜ Ders Başarı Ölçme Ve Değerlendirme Senato Esasları](https://www.sis.itu.edu.tr/TR/mevzuat/ders-basari-olcme-ve-degerlendirme-senato-esaslari.php) | Senato esası/yönerge | 28.09.2023 / 845 | 11 |
+| [İTÜ Sınav Uygulama Yönergesi](https://www.sis.itu.edu.tr/TR/mevzuat/sinav-uygulama-yonerge.php) | Senato esası/yönerge | 04.02.2026 / 904 | 16 |
+| [İTÜ Mazeretlerin Kabulü Ve Mazeret Sınavlarının Yapılış Esasları](https://www.sis.itu.edu.tr/TR/mevzuat/mazeret-sinav-esaslar.php) | Senato esası/yönerge | – | 11 |
+| [İTÜ Azami Öğretim Süresini Tamamlamasına Rağmen Mezun Olamayan Lisans Son Sınıf Öğrencileri İçin Yapılacak İşlemlere İlişkin Esaslar](https://www.sis.itu.edu.tr/TR/mevzuat/lisans-mezun-olamayan-esaslar.php) | Senato esası/yönerge | 29.04.2021 / 770 | 3 |
+| [İTÜ Lisans Programları Yatay Geçiş, Çift Anadal Programı (çap) Ve Yandal Programı Yönergesi](https://www.sis.itu.edu.tr/TR/mevzuat/yatay-cap-yandal-yonerge.php) | Senato esası/yönerge | 07.08.2025 / 888 | 35 |
+| [İTÜ Muafiyet Ve İntibak İşlemleri Yönergesi](https://www.sis.itu.edu.tr/TR/mevzuat/muafiyet-intibak-yonerge.php) | Senato esası/yönerge | 26.05.2017 / 653 | 13 |
+| [İTÜ Muafiyet Ve İntibak İşlemleri Not Dönüşüm Tablosu](https://www.sis.itu.edu.tr/TR/mevzuat/muafiyet-intibak-not-donusum-tablo.php) | Senato esası/yönerge | 26.05.2017 / 653 | 1 |
+| [İTÜ Beklemeli Öğrenciler İçin 2. Yıl İngilizce Hazırlık Programı Uygulama Esasları](https://www.sis.itu.edu.tr/TR/mevzuat/beklemeli-hazirlik-esaslar.php) | Senato esası/yönerge | 19.06.2025 / 884 | 1 |
+| [İTÜ Staj Genel Esasları](https://www.sis.itu.edu.tr/TR/mevzuat/staj-genel-esaslar.php) | Senato esası/yönerge | 28.04.2022 / 802 | 49 |
+| [İTÜ Mezuniyet Tarihlerinden Sonra Stajını Tamamlayan Öğrencilerin Mezuniyetleri İle İlgili Koşullar](https://www.sis.itu.edu.tr/TR/mevzuat/mezuniyet-staj-kosullar.php) | Senato esası/yönerge | 08.08.2017 / 657 | 1 |
+| [İTÜ Tasarım Projesi / Diploma Projesi Alınması, Teslimi Ve Sınavı Hakkında Senato Esasları](https://www.sis.itu.edu.tr/TR/mevzuat/bitirme-esaslar.php) | Senato esası/yönerge | 26.06.2019 / 705 | 15 |
+| [İTÜ Ders Planı Dışı Faaliyet Kaydı (mikrokredi) Uygulama Esasları](https://www.sis.itu.edu.tr/TR/mevzuat/ders-plani-disi-faaliyet-kaydi-uygulama-esaslari.php) | Senato esası/yönerge | 19.11.2026 / 926 | 29 |
+| [İTÜ Uzaktan Eğitim İçin Uygulama Esas Ve Usulleri](https://www.sis.itu.edu.tr/TR/mevzuat/uzaktan-egitim-uygulama-esaslar.php) | Senato esası/yönerge | 05.12.2019 / 137 | 17 |
+| [İTÜ Özel Öğrenci Yönergesi](https://www.sis.itu.edu.tr/TR/mevzuat/ozel-ogrenci-yonerge.php) | Senato esası/yönerge | 26.05.2017 / 653 | 15 |
+| [İTÜ Erasmus+ Lisans Değişim Programı Senato Esasları](https://www.sis.itu.edu.tr/TR/mevzuat/erasmus-degisim-program-esaslar.php) | Senato esası/yönerge | – | 14 |
+| [İTÜ Önlisans Ve Lisans Mezunları Derece Belirleme Esasları](https://www.sis.itu.edu.tr/TR/mevzuat/lisans-mezun-derece-esaslar.php) | Senato esası/yönerge | 15.06.2017 / 654 | 1 |
+| [İTÜ Diploma, Diploma Defteri, Sertifika İle Diğer Belgelerin Düzenlenmesine İlişkin Yönerge](https://www.sis.itu.edu.tr/TR/mevzuat/diploma-yonerge.php) | Senato esası/yönerge | 20.04.2017 / 650 | 19 |
+| [İTÜ Lisans Eğitimi Öğrenci Danışmanlığına İlişkin Esaslar](https://www.sis.itu.edu.tr/TR/mevzuat/ogrenci-danisman-esaslar.php) | Senato esası/yönerge | 20.7.2000 / 303 | 12 |
+| [İTÜ Öğrenci Dekanlığı Yönergesi](https://www.sis.itu.edu.tr/TR/mevzuat/ogrenci-dekanligi-yonerge.php) | Senato esası/yönerge | 30.07.2026 / 918 | 23 |
+| [İTÜ Öğrenci Konseyi Yönergesi](https://www.sis.itu.edu.tr/TR/mevzuat/ogrenci-konsey-yonerge.pdf) | Senato esası/yönerge | 03.12.2021 / 790 | 39 |
+| [İTÜ Akademik Onur Sözü Esasları](https://www.sis.itu.edu.tr/TR/mevzuat/akademik-onur-sozu-esaslar.php) | Senato esası/yönerge | 1.12.2010 / 526 | 6 |
+| [İTÜ Lisans Programlarına Yurt Dışından Öğrenci Kabulüne İlişkin Başvuru Ve Kayıt-kabul Yönergesi](https://www.sis.itu.edu.tr/TR/mevzuat/lisans-yurtdisi-ogrenci-kabul-yonerge.php) | Senato esası/yönerge | 06.04.2023 / 830 | 17 |
+| [İTÜ 7592 Sayılı Af Kanunu Senato Uygulama Esasları](https://www.sis.itu.edu.tr/TR/mevzuat/7592-af-senato-esaslari.pdf) | Senato esası/yönerge | – | 28 |
+| [İTÜ Lisansüstü Eğitim Enstitüsü rehberi: Lisansüstü başvuru](https://lee.itu.edu.tr/adayogrenciler/lisansustu-basvuru) | enstitü rehberi | – | 6 |
+| [İTÜ Lisansüstü Eğitim Enstitüsü rehberi: Lisansüstü yatay geçiş](https://lee.itu.edu.tr/adayogrenciler/yatay-gecis) | enstitü rehberi | – | 1 |
+| [İTÜ Lisansüstü Eğitim Enstitüsü rehberi: Yüksek lisans süreci](https://lee.itu.edu.tr/ogrenciler/yuksek-lisans) | enstitü rehberi | – | 3 |
+| [İTÜ Lisansüstü Eğitim Enstitüsü rehberi: Doktora süreci](https://lee.itu.edu.tr/ogrenciler/doktora/doktora-surecler) | enstitü rehberi | – | 4 |
+| [İTÜ Lisansüstü Eğitim Enstitüsü: Lisansüstü sık sorulan sorular](https://lee.itu.edu.tr/sss) | enstitü rehberi | – | 13 |
+| [İTÜ Öğrenci İşleri: Lisansüstü başvuruları sıkça sorulan sorular](https://www.sis.itu.edu.tr/onkayitlar/lisansustu/SSS.pdf) | enstitü rehberi | – | 1 |

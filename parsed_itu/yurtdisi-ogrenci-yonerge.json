@@ -1,0 +1,636 @@
+{
+ "meta": {
+  "mevzuatNo": "yurtdisi-ogrenci-yonerge",
+  "tur": "esas",
+  "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ LİSANS PROGRAMLARINA YURT DIŞINDAN ÖĞRENCİ KABULÜNE İLİŞKİN BAŞVURU VE KAYIT-KABUL YÖNERGESİ",
+  "kaynak": "https://www.sis.itu.edu.tr/TR/mevzuat/lisans-yurtdisi-ogrenci-kabul-yonerge.php",
+  "senato": "06.04.2023 / 830",
+  "erisim": "24.12.2026"
+ },
+ "bolumler": [
+  {
+   "sira": 1,
+   "baslik": "BİRİNCİ BÖLÜM",
+   "altBaslik": "Amaç, Kapsam, Dayanak ve Tanımlar",
+   "maddeler": [
+    {
+     "no": 1,
+     "gecici": false,
+     "baslik": "Amaç ve kapsam",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönerge, İstanbul Teknik Üniversitesine bağlı lisans programlarına yurtdışından öğrenci alımına ilişkin başvuru ve kayıt-kabul koşullarını ve sürecini düzenler, hükümlerini kapsar.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 2,
+     "gecici": false,
+     "baslik": "Dayanak",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönerge, 6287 sayılı Kanunun 14/f maddesi uyarınca Yükseköğretim Kurulu Başkanlığınca belirlenen yurtdışından öğrenci kabulüne ilişkin esaslar ile ilgili mevzuat hükümleri çerçevesinde hazırlanmıştır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 3,
+     "gecici": false,
+     "baslik": "Tanımlar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönergede geçen;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Aday: İstanbul Teknik Üniversitesine bağlı birimlere başvuran yabancı uyruklu öğrenciyi,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Birim: İstanbul Teknik Üniversitesine bağlı fakülte/konservatuarı,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Öğrenci: İstanbul Teknik Üniversitesine bağlı birimlere başvurusu kabul edilen yabancı uyruklu öğrenciyi,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d) Öğrenci İşleri Daire Başkanlığı: İstanbul Teknik Üniversitesi Öğrenci İşleri Daire Başkanlığını,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e) Program: Lisans düzeyinde eğitim-öğretim faaliyetlerinde bulunan programları,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "f) Rektör: İstanbul Teknik Üniversitesi Rektörünü,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "g) Senato: İstanbul Teknik Üniversitesi Senatosunu,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "h) Üniversite: İstanbul Teknik Üniversitesini,",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "ı) Üniversite Yönetim Kurulu: İstanbul Teknik Üniversitesi Yönetim Kurulunu,",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "i) KKTC: Kuzey Kıbrıs Türk Cumhuriyetini",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "j) GCE AL: “General Certificate of Education” Cambridge A Level belgesini",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "k) YÖK: Yükseköğretim Kurulu’nu",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "l) ÜYK: Üniversite Yönetim Kurulu’nu ifade eder.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 2,
+   "baslik": "İKİNCİ BÖLÜM",
+   "altBaslik": "Yurt dışından öğrenci kabulüne ilişkin esaslar",
+   "maddeler": [
+    {
+     "no": 4,
+     "gecici": false,
+     "baslik": "Başvuru için temel şartlar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Üniversitenin yurtdışından öğrenci kabul edeceğini ilan ettiği programlara, Türkiye Cumhuriyeti Makamlarınca lise seviyesinde denkliği onaylanmış bir ortaöğretim kurumunun son sınıfında olan ya da mezun olmuş adaylardan ek listede belirtilen sınavların birinden yeterli puanı sağlayanlar başvurabilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Yurt dışından öğrenci alımı için ilan edilen kontenjanlara YÖK’ün “Yurtdışından Öğrenci Kabulüne İlişkin Esaslar”da belirtilen koşulları sağlayan adaylar başvurabilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 3,
+   "baslik": "ÜÇÜNCÜ BÖLÜM",
+   "altBaslik": "Başvuru için Önkoşullar",
+   "maddeler": [
+    {
+     "no": 5,
+     "gecici": false,
+     "baslik": "Başvuru için Önkoşullar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Başvuruda bulunacak adaylar için aşağıdaki hususlar önkoşuldur.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) YÖK’ün “Yurtdışından Öğrenci Kabulüne İlişkin Esaslar”da belirtilen koşulları sağlamak.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Yönerge ekinde listelenen sınav sonuçlarından veya diplomalardan birinden asgari puana sahip olmak.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 6,
+     "gecici": false,
+     "baslik": "Başvuruda kullanılabilecek sınavlar ve taban puanları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Yurt dışından kabul edilecek öğrencilerin; Üniversite programlarına kabul edilebilmeleri için, başvurdukları program türüne göre, girmiş oldukları ulusal ve/veya uluslararası sınavlar ve sahip olmaları gereken minimum puanlar Senato tarafından belirlenir ve YÖK onayının ardından yürürlüğe girer. (Ek-1)",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Üniversite giriş statüsünde olan sınavların (SAT vb.) geçerlilik süresi 2 (iki) yıldır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Lise bitirme sınavları statüsünde olan sınavlar süresiz geçerlidir.(ABİTUR vb).",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) Ek-1’deki tabloda yer alan puanlar Senato kararı ve YÖK onayı ile değiştirilebilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 7,
+     "gecici": false,
+     "baslik": "Öğrenci Kontenjanları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Her eğitim-öğretim yılı için yurt dışından kabul edilecek öğrenci kontenjanları, fakülte-konservatuvar yönetim kurullarının görüşü alınarak, Üniversite Senatosu tarafından belirlenir ve Yükseköğretim Kurulu’nun onayına sunulur.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Gerekli durumlarda programlar arasında kontenjan aktarımı yapılabilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 8,
+     "gecici": false,
+     "baslik": "Başvuru Esasları ve Başvuru İçin Gerekli Belgeler",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(Değişik: 07.08.2025 tarihli ve 888 sayılı Senato Kararı)(1) Senato tarafından belirlenen başvuru şartları, başvuru tarihleri, başvuruda istenecek belgeler ve Yükseköğretim Kurulu tarafından onaylanan kontenjanlar, akademik takvimde belirlenen tarihlerde Üniversitenin internet sayfasında ilan edilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Başvurular, ilanda belirtilen tarihler arasında Üniversitenin ilgili internet sayfasından yapılır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Adaylar başvuru formunda belirlenen sayıda program tercihi yapabilirler. Yerleştirme adayın tercih önceliğine göre yapılır.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) Başvuru duyurusunda belirtilen belgeler, eksiksiz bir biçimde ve ilgili duyuruda belirtilen yöntemle sunulur.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(5) Başvuru için gerekli belgeler Türkçe veya İngilizce dilinde değilse, belgelerin Türkçe veya İngilizce dilinde onaylı tercümesi de belgelerin asıllarıyla birlikte başvuruda ibraz edilir.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "(6) Adaylar, lise son sınıfta olmaları ya da lise mezunu durumda olmaları koşuluyla başvurabilirler.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "(7) (Değişik: 30.04.2026 tarihli ve 911 sayılı Senato Kararı) Adaylar, liselerinin verdiği tahmini IB veya A-level puanlarıyla başvuru yapabilirler. Kesin kayıt esnasında adayların kesin sonuç belgelerini ibraz etmeleri zorunlu olup, kesin sonuç puanları tahmini puanlarından düşük olan öğrenciler kayıt yapamaz. Değerlendirme tahmini puan üzerinden yapılacaktır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "888 sayılı Senato Kararı",
+       "no": "888",
+       "ad": "Senato Kararı",
+       "kaynakMadde": 8
+      },
+      {
+       "tip": "sayili",
+       "ham": "911 sayılı Senato Kararı",
+       "no": "911",
+       "ad": "Senato Kararı",
+       "kaynakMadde": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sira": 4,
+   "baslik": "DÖRDÜNCÜ BÖLÜM",
+   "altBaslik": "Kabul ve Kayıt Koşulları",
+   "maddeler": [
+    {
+     "no": 9,
+     "gecici": false,
+     "baslik": "Değerlendirme",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(Değişik: 07.08.2025 tarihli ve 888 sayılı Senato Kararı) (1) Yurt dışından Üniversiteye başvuran öğrencilerin başvuruları, ilgili fakülte-konservatuar bölüm başkanlıkları tarafından değerlendirilerek, ilgili fakülte/konservatuar yönetim kurulunun onayına sunulur.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Başvuruların değerlendirilmesinde, adayın ulusal/uluslararası sınavlardaki başarısı, diploma notu, motivasyon mektubu gibi ölçütler bütüncül değerlendirmeyle dikkate alınabilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Özel yetenek sınavı ile öğrenci alan programlara başvuran adayların, ayrıca Üniversite tarafından yapılacak Özel Yetenek Sınavında başarılı olmaları gerekmektedir. Başvuruların değerlendirilmesi, ilgili birimlerin özel yetenek sınav yönergesinde belirtilen hususlara göre yapılır.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) Başvuru koşullarını sağlamış olmak programa kabul edilmeyi garanti etmez.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(5) Lisans programlarına kabul edilen adaylara, Öğrenci İşleri Daire Başkanlığına beyan ettikleri e-posta adreslerine vize alabilmeleri için resmi kabul mektubu gönderilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "888 sayılı Senato Kararı",
+       "no": "888",
+       "ad": "Senato Kararı",
+       "kaynakMadde": 9
+      }
+     ]
+    },
+    {
+     "no": 10,
+     "gecici": false,
+     "baslik": "Maddi güvence",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Yurt dışından öğrenci kabul kontenjanları kapsamında başvuru yapan adayların, maddi durumlarının ülkemizde yükseköğretimlerini sürdürmeye yeterli olduğunu maddi bir güvence göstererek belgelemeleri gerekir. Maddi güvence niteliği ve miktarı ile bu kapsamda talep edilecek belgeler her akademik yıl için ÜYK tarafından belirlenir ve ilgili internet sayfasında duyurulur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 11,
+     "gecici": false,
+     "baslik": "Kayıt",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Öğrencilik hakkı kazanan adayların kesin kayıtları, akademik takvimde belirlenen tarihlerde Öğrenci İşleri Daire Başkanlığı tarafından yapılır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Kesin kayıt için gerekli belgeler Senato tarafından belirlenir ve Üniversitenin Öğrenci İşleri Daire Başkanlığı internet sitesinde duyurulur.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) “Türk Soy Belgesi” sahibi olanlar kayıt sırasında ibraz etmek zorundadır. Öğrencilerin daha sonra getireceği belgeler kabul esnasındaki statülerini değiştirmez.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) Lisans programlarına yurt dışından kabul edilen öğrencilerin, programa kabul edildikleri ilk yarıyılda ve akademik takvimde ilan edilen tarihlerde kayıt yaptırmaları zorunludur.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(5) Bu öğrencilerin kayıt yaptırabilmeleri için Öğrenim Meşruhatlı Vize sahibi olmaları veya Emniyet Genel Müdürlüğü’nün belirlediği ilkeler çerçevesinde Öğrenim Vizesi istenmeyecek yabancılar statüsünde olmaları gerekir.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "(6) Kesin kayıt sırasında kayıt için ilan edilen tüm belgelerin eksiksiz olarak sunulması zorunludur.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "(7) İlan edilen kayıt süresi içinde kaydını yaptırmayan veya kayıt için gerekli olan belgelerini sunamayanlar kayıt hakkını kaybetmiş sayılırlar.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "(8) Kayıt yaptırarak kabul edilen yabancı uyruklu öğrencilerin Türkiye'de öğrenim görmek üzere ikamet edebilmeleri için 6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu hükümleri çerçevesinde İçişleri Bakanlığı yetkili makamları tarafından verilen öğrenci ikamet iznini almaları zorunludur.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "(9) Üniversiteye kabul edilen yabancı uyruklu öğrenciler, Üniversitenin mevzuat ve yönetmeliklerine tabidir ve uymakla yükümlüdür.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu",
+       "no": "6458",
+       "ad": "Yabancılar ve Uluslararası Koruma Kanunu",
+       "kaynakMadde": 11
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sira": 5,
+   "baslik": "BEŞİNCİ BÖLÜM",
+   "altBaslik": "Öğretim Dili ve Eğitim-Öğretim",
+   "maddeler": [
+    {
+     "no": 12,
+     "gecici": false,
+     "baslik": "Öğretim Dili",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(Değişik: 07.08.2025 tarihli ve 888 sayılı Senato Kararı) (1) Üniversitede öğretim dili en az %30 İngilizcedir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2)Yurt dışı kontenjanlarından Üniversiteye kayıt yaptıran öğrencilerden Fakültelerin en az %30 İngilizce eğitim verilen lisans programları ile Türk Musikisi Devlet Konservatuarına(%100 İngilizce eğitim verilen müzikoloji programı hariç) kabul edilen öğrencilerin;",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "a) Öğrenimlerine başlayabilmeleri için C1 düzeyinde Türkçe Yeterlilik Belgesi ibraz etmeleri zorunludur.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "b) C1 düzeyinde Türkçe Yeterlilik Belgesi bulunmayan öğrencilere, ilgili belgeyi alabilmeleri için kesin kayıt tarihinden itibaren 1 (bir) yıl süre verilir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "c) C1 düzeyinde Türkçe Yeterlilik Belgesi bulunmayan öğrenciler, İngilizce hazırlık eğitimi de dahil olmak üzere, Üniversitede eğitimlerine başlayamazlar.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) C1 düzeyinde Türkçe Yeterlilik belgesi bulunan ancak İTÜ Senatosu tarafından kabul edilen İngilizce yeterlilik belgesi bulunmayan öğrenciler, İstanbul Teknik Üniversitesi Lisans İngilizce Hazırlık Programı Eğitim ve Öğretim Yönetmeliği hükümleri uyarınca İngilizce hazırlık eğitimine tabi tutulurlar.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e) C1 düzeyinde Türkçe Yeterlilik Belgesi ve İTÜ Senatosu tarafından kabul edilen İngilizce yeterlilik belgesi ibraz eden öğrenciler, takip eden yarıyılda lisans eğitimlerine başlayabilirler.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "(3) Yurt dışı kontenjanlarından Üniversiteye kayıt yaptıran öğrencilerden Fakültelerin %100 İngilizce eğitim verilen lisans programları ile Türk Musikisi Devlet Konservatuarı Müzikoloji bölümüne kabul edilen öğrencilerin;",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "a) Öğrenimlerine başlayabilmeleri için İTÜ Senatosu tarafından kabul edilen İngilizce yeterlilik belgelerinden birini ibraz etmeleri zorunludur.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "b) İTÜ Senatosu tarafından kabul edilen İngilizce yeterlilik belgelerinden birini ibraz etmeyen öğrenciler, İstanbul Teknik Üniversitesi Lisans İngilizce Hazırlık Programı Eğitim ve Öğretim Yönetmeliği hükümleri uyarınca İngilizce hazırlık eğitimine tabi tutulurlar.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "(4) Türkçe Yeterlilik Belgeleri, Üniversitenin Türkçe Öğretimi Uygulama ve Araştırma Merkezi ya da yurt dışındaki Yunus Emre Enstitüleri’nden alındığı takdirde geçerlidir.",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "(5) Yasal süreler içerisinde Türkçe Yeterlilik Belgesini ibraz etmeyen öğrencilerin Üniversiteyle ilişiği kesilir.",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "(6) Fakültelerin en az %30 ya da %100 İngilizce eğitim veren programlarına kabul edilen yabancı uyruklu olup liseyi Türkiye'de okumuş öğrencilerin Türkçe Yeterlik Belgesi ibraz etmeleri gerekmemektedir.",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "(7) Fakültelerin en az %30 ya da %100 İngilizce eğitim veren programlarına kabul edilen KKTC uyruklu öğrencilerin Türkçe Yeterlilik Belgesi ibraz etmeleri gerekmemektedir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "888 sayılı Senato Kararı",
+       "no": "888",
+       "ad": "Senato Kararı",
+       "kaynakMadde": 12
+      }
+     ]
+    },
+    {
+     "no": 13,
+     "gecici": false,
+     "baslik": "Öğrenim Ücretleri ve Burs Olanakları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Yurt dışından kabul edilen öğrenciler her yıl Bakanlar Kurulu Kararları ve ilgili mevzuat hükümlerine göre belirlenen öğretim ücretlerini öderler.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Bu öğrencilerin öğrenim ücretinden muafiyet veya indirim koşullarına ilişkin esaslar Üniversite Yönetim Kurulu tarafından belirlenir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 6,
+   "baslik": "ALTINCI BÖLÜM",
+   "altBaslik": "Çeşitli ve Son Hükümler",
+   "maddeler": [
+    {
+     "no": 14,
+     "gecici": false,
+     "baslik": "Yönergede hüküm bulunmayan haller",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönergede hüküm bulunmayan hallerde; 2922 sayılı Kanun, Türkiye’de Öğrenim Gören Yabancı Uyruklu Öğrencilere İlişkin Yönetmelik ve Yükseköğretim Kurulu Başkanlığınca belirlenen yurtdışından öğrenci kabulüne ilişkin esaslar, İstanbul Teknik Üniversitesi Lisans Eğitim ve Öğretim Yönetmeliği, ilgili diğer mevzuat hükümleri ile Senato kararları uygulanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 15,
+     "gecici": false,
+     "baslik": "Yürürlükten Kaldırılan Yönerge",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) 19.04.2016 tarih ve 631 sayılı Senato kararı ile yürürlüğe giren “Lisans Programlarına Yurt Dışından Öğrenci Kabulüne İlişkin Başvuru ve Kayıt-Kabul Yönergesi” yürürlükten kaldırılmıştır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "631 sayılı Senato kararı",
+       "no": "631",
+       "ad": "Senato kararı",
+       "kaynakMadde": 15
+      }
+     ]
+    },
+    {
+     "no": 16,
+     "gecici": false,
+     "baslik": "Yürürlük",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönerge Senatoda kabul edildiği tarihte yürürlüğe girer.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 17,
+     "gecici": false,
+     "baslik": "Yürütme",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönerge hükümlerini İstanbul Teknik Üniversitesi Rektörü yürütür.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "EKLER:",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "1- Başvuruda geçerli olan sınavlar ve taban puanlarına ilişkin tablo",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  }
+ ],
+ "atiflar": [
+  {
+   "tip": "sayili",
+   "ham": "888 sayılı Senato Kararı",
+   "no": "888",
+   "ad": "Senato Kararı",
+   "kaynakMadde": 8
+  },
+  {
+   "tip": "sayili",
+   "ham": "911 sayılı Senato Kararı",
+   "no": "911",
+   "ad": "Senato Kararı",
+   "kaynakMadde": 8
+  },
+  {
+   "tip": "sayili",
+   "ham": "888 sayılı Senato Kararı",
+   "no": "888",
+   "ad": "Senato Kararı",
+   "kaynakMadde": 9
+  },
+  {
+   "tip": "sayili",
+   "ham": "6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu",
+   "no": "6458",
+   "ad": "Yabancılar ve Uluslararası Koruma Kanunu",
+   "kaynakMadde": 11
+  },
+  {
+   "tip": "sayili",
+   "ham": "888 sayılı Senato Kararı",
+   "no": "888",
+   "ad": "Senato Kararı",
+   "kaynakMadde": 12
+  },
+  {
+   "tip": "sayili",
+   "ham": "631 sayılı Senato kararı",
+   "no": "631",
+   "ad": "Senato kararı",
+   "kaynakMadde": 15
+  }
+ ]
+}

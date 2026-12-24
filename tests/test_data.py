@@ -1,3 +1,5 @@
+import re
+
 from rag.chunker import MAX_CHARS, load_all_chunks
 from rag.config import cfg
 from rag.ids import point_id
@@ -54,6 +56,9 @@ def test_regulation_titles_are_full_unique_and_itu_only():
 
 def test_every_chunk_links_to_official_text():
     for c in CHUNKS:
+        if c.metadata["tur"] in ("esas", "rehber"):
+            assert re.match(r"https://(\w+\.)*itu\.edu\.tr/", c.metadata["kaynak"]), c.id
+            continue
         assert c.metadata["kaynak"].startswith("https://www.mevzuat.gov.tr/mevzuat?MevzuatNo="), c.id
         assert f"MevzuatNo={c.metadata['mevzuatNo']}&" in c.metadata["kaynak"], c.id
 

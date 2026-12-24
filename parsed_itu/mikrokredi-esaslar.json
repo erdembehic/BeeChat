@@ -1,0 +1,1281 @@
+{
+ "meta": {
+  "mevzuatNo": "mikrokredi-esaslar",
+  "tur": "esas",
+  "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ DERS PLANI DIŞI FAALİYET KAYDI (MİKROKREDİ) UYGULAMA ESASLARI",
+  "kaynak": "https://www.sis.itu.edu.tr/TR/mevzuat/ders-plani-disi-faaliyet-kaydi-uygulama-esaslari.php",
+  "senato": "19.11.2026 / 926",
+  "erisim": "24.12.2026"
+ },
+ "bolumler": [
+  {
+   "sira": 1,
+   "baslik": "BİRİNCİ BÖLÜM",
+   "altBaslik": "Amaç, Kapsam, Dayanak, Tanımlar ve Genel Esaslar",
+   "maddeler": [
+    {
+     "no": 1,
+     "gecici": false,
+     "baslik": "Amaç",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönergenin amacı; İstanbul Teknik Üniversitesi öğrencilerinin ders planı dışında gerçekleştirdikleri faaliyetlerin kayda alınması, belgelendirilmesi, diploma ekinde mikrokredi olarak adlandırılan AKTS kredisi ile birlikte mikroyeterlilik olarak gösterilmesi ve kısa eğitim faaliyetlerinden, bilimsel araştırma faaliyetlerinden, öğrenci kulüplerindeki ve proje takımlarındaki çalışmalardan ve spor takımlarındaki faaliyetlerden elde edilen mikrokredilerin biriktirilerek yerel krediye dönüştürülmesine ilişkin usul ve esasları düzenlemektir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 2,
+     "gecici": false,
+     "baslik": "Kapsam",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönerge; Üniversitede kayıtlı ön lisans, lisans ve lisansüstü öğrencilerinin ders planı dışında, Üniversite bünyesinde veya Üniversitenin kamu kurum ve kuruluşları, meslek kuruluşları, özel sektör ve sivil toplum kuruluşlarıyla iş birliği içinde gerçekleştirdikleri tamamlayıcı ders planı dışı faaliyetler ile ders planı dışı sosyal faaliyetlere veya Üniversite dışındaki kurumlarda aldıkları eğitimlere ilişkin tanımlama, başvuru, onay, belgelendirme, diploma ekine işleme ve yerel krediye dönüştürme işlemlerini kapsar.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Bu Yönergenin Dördüncü Bölümünde düzenlenen yerel krediye dönüştürme hükümleri ön lisans ve lisans öğrencilerine uygulanır. Lisansüstü öğrencilerinin bu Yönerge kapsamında tamamladıkları faaliyetler diploma ekinde mikrokredi olarak gösterilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 3,
+     "gecici": false,
+     "baslik": "Dayanak",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönerge; 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 14 üncü, 43 üncü ve 44 üncü maddeleri, Yükseköğretim Kurumlarında Mikro Yeterlilikler Çerçevesine İlişkin Usul ve Esaslar, İstanbul Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim Yönetmeliği, İstanbul Teknik Üniversitesi Lisansüstü Eğitim-Öğretim Yönetmeliği ve İstanbul Teknik Üniversitesi Muafiyet ve İntibak İşlemleri Yönergesi hükümlerine dayanılarak hazırlanmıştır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "tarihli_sayili",
+       "ham": "4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanunu",
+       "tarih": "4/11/1981",
+       "no": "2547",
+       "ad": "Yükseköğretim Kanunu",
+       "referansMadde": "44",
+       "kaynakMadde": 3
+      },
+      {
+       "tip": "sayili",
+       "ham": "2547 sayılı Yükseköğretim Kanunu",
+       "no": "2547",
+       "ad": "Yükseköğretim Kanunu",
+       "kaynakMadde": 3
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "gecici": false,
+     "baslik": "Tanımlar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönergede geçen;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) AKTS: Avrupa Kredi Transfer Sistemini; bir AKTS kredisi 25 saatlik öğrenen iş yüküne karşılık gelir,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Araştırma Dekanlığı Mikrokredi Komisyonu: Üniversitenin araştırma faaliyetlerinden sorumlu Araştırma Dekanlığının bünyesinde Araştırma Dekanı başkanlığında ilgili fakülte araştırma koordinatörlerinden oluşan, projelerle ilgili mikrokredi başvuru ve değerlendirme süreçlerinin yönetilmesinden sorumlu komisyonu,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) BAP Koordinasyon Birimi: İstanbul Teknik Üniversitesi Bilimsel Araştırma Projeleri Koordinasyon Birimini,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Bölüm/Program İntibak Komisyonu: Ön lisans ve lisans programlarında ilgili bölüm veya programın muafiyet ve intibak komisyonunu,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) Deneyimsel/Tamamlayıcı Öğrenme dersleri: Bu Yönerge kapsamında tamamlanan kısa eğitim, bilimsel araştırma, proje takımı, kulüp, gönüllülük, yarışma, spor ve performans faaliyetlerinden elde edilen mikrokredilerin, Bölüm/Program İntibak Komisyonu incelemesi, Bölüm Başkanlığı görüşü ve ilgili yönetim kurulu kararıyla yerel krediye dönüştürüldüğü; MT grubu seçmeli derslerde yer alan “Mikroyeterlilik ile Tamamlayıcı Öğrenme I”, TB grubu seçmeli derslerde yer alan “Mikroyeterlilik ile Tamamlayıcı Öğrenme II”, ITB grubu seçmeli derslerde yer alan “Mikroyeterlilik ile Deneyimsel Öğrenme I” ve SNT grubu seçmeli derslerde yer alan “Mikroyeterlilik ile Deneyimsel Öğrenme II” derslerini,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e) Ders planı dışı sosyal faaliyetler: Ders planına bağlı olmayan; öğrencinin sosyal, kültürel, sanatsal ve sportif gelişimine katkı sağlayan ve 7 nci maddenin birinci fıkrasının (c) ve (d) bentlerinde sayılan faaliyetleri,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "f) Diploma eki: Diploma ile birlikte verilen, Yükseköğretim Kurulunca belirlenen standartlara ve Avrupa Diploma Eki formatına uygun olarak düzenlenen belgeyi,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "g) Faaliyet sorumlusu: Faaliyeti düzenleyen, yürüten ve öğrencinin katılımını onaylayan Üniversite öğretim elemanını, personelini veya yetkili Üniversite birimini,",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "ğ) Faaliyet tamamlama belgesi: Öğrencinin bu Yönerge kapsamında başarıyla tamamladığı bir faaliyetin adını, türünü, sorumlu birimini, tarih aralığını, onaylı iş yükünü, öğrenme çıktılarını ve başarı durumunu gösteren, ÖBS üzerinden düzenlenen kaydı,",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "h) İlgili yönetim kurulu: Öğrencinin kayıtlı olduğu fakülte, enstitü, konservatuar veya meslek yüksekokulunun yönetim kurulunu,",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "ı) Kalite güvencesi: Faaliyetlerin tasarımı, uygulanması, ölçme-değerlendirmesi ve belgelendirilmesi süreçlerinin bu Yönergede belirlenen standartlara uygunluğunu güvence altına alan mekanizmaları,",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "i) Kısa eğitim faaliyeti: Üniversite bünyesinde, Üniversite birimlerinin akademik ya da idari sorumluluğunda veya Üniversite dışındaki kurum ve kuruluşlar tarafından ya da bunlarla iş birliği içinde düzenlenen; belirli öğrenme çıktılarıyla tanımlanmış, ölçme ve değerlendirme süreçlerini içeren, en az 25 saatlik öğrenci iş yüküne karşılık gelen atölye, seminer dizisi, kurs, yetkinlik veya beceri geliştirme programı ile benzeri eğitim faaliyetlerini,",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "j) Mikrokredi: Bu Yönerge kapsamında onaylanan bir faaliyet için 1 AKTS olmak üzere, diploma ekinde gösterilen faaliyet kaydının dönüştüğü AKTS değerini,",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "k) Mikroyeterlilik: Yükseköğretim Kurumlarında Mikro Yeterlilikler Çerçevesine İlişkin Usul ve Esaslar kapsamında, tanımlanmış öğrenme çıktılarına yönelik, ölçme-değerlendirmesi yapılmış ve belgelendirilmiş öğrenme kazanımını,",
+       "bentler": []
+      },
+      {
+       "no": 16,
+       "metin": "l) Mikroyeterlilik belgesi: Öğrencinin bu Yönerge kapsamında onaylanmış tüm faaliyetlerini; faaliyetin adı, türü, sorumlu birimi, tarih aralığı, onaylı iş yükü ile birlikte toplu olarak gösteren, ÖBS üzerinden elektronik olarak düzenlenen ve doğrulama kodu taşıyan belgeyi,",
+       "bentler": []
+      },
+      {
+       "no": 17,
+       "metin": "m) Ofis: Öğrenci Dekanlığı koordinasyonunda görev yapan İstanbul Teknik Üniversitesi Mikrokredi Ofisini,",
+       "bentler": []
+      },
+      {
+       "no": 18,
+       "metin": "n) Onaylı kısa eğitim listesi: 8 inci madde uyarınca Senato Eğitim Komisyonunca uygun bulunan ve Ofis tarafından ilan edilen kısa eğitim faaliyetlerinin listesini,",
+       "bentler": []
+      },
+      {
+       "no": 19,
+       "metin": "o) ÖBS: Üniversitenin Öğrenci Bilgi Sistemini ve bu sistemin süreç yönetimi arayüzünü,",
+       "bentler": []
+      },
+      {
+       "no": 20,
+       "metin": "ö) ÖFKK: Öğrenci Faaliyetleri Koordinasyon Kurulunu,",
+       "bentler": []
+      },
+      {
+       "no": 21,
+       "metin": "p) Öğrenme çıktıları: Öğrencinin bir eğitim veya faaliyet sonunda bilmesi, anlaması ve yapabilmesi beklenen ölçülebilir bilgi, beceri ve yetkinlikleri,",
+       "bentler": []
+      },
+      {
+       "no": 22,
+       "metin": "r) Öğrenme kanıtı: Öğrencinin faaliyetteki katılımını, rolünü ve kazanımlarını gösteren sınav sonucu, proje, rapor, sunum, performans kaydı, portfolyo, jüri değerlendirmesi, sergi veya faaliyet sorumlusunca onaylanmış görev kaydı gibi belgeleri,",
+       "bentler": []
+      },
+      {
+       "no": 23,
+       "metin": "s) ÖİDB: Öğrenci İşleri Daire Başkanlığını,",
+       "bentler": []
+      },
+      {
+       "no": 24,
+       "metin": "ş) Senato Eğitim Komisyonu: Senato tarafından eğitim-öğretim konularında görevlendirilen komisyonu,",
+       "bentler": []
+      },
+      {
+       "no": 25,
+       "metin": "t) Tamamlayıcı ders planı dışı faaliyetler: Ders planı dışında kalmakla birlikte akademik çalışmalarla bağlantılı olan, öğrencinin mesleki ve akademik gelişimini destekleyen ve 7 nci maddenin birinci fıkrasının (a), (b) ve (ç) bentlerinde sayılan faaliyetleri,",
+       "bentler": []
+      },
+      {
+       "no": 26,
+       "metin": "u) TYÇ: Türkiye Yeterlilikler Çerçevesini,",
+       "bentler": []
+      },
+      {
+       "no": 27,
+       "metin": "ü) Uygulama kılavuzu: Ofis tarafından hazırlanan ve Senato Eğitim Komisyonunca onaylanarak ilan edilen; başvuru formlarını, ortak değerlendirme formunu ve uygulama usullerini içeren belgeyi,",
+       "bentler": []
+      },
+      {
+       "no": 28,
+       "metin": "v) Üniversite (İTÜ): İstanbul Teknik Üniversitesini,",
+       "bentler": []
+      },
+      {
+       "no": 29,
+       "metin": "y) Yerel kredi: Bir dersin haftalık teorik ders saati ile uygulama veya laboratuvar saatinin yarısının toplamı esas alınarak hesaplanan ve ders planlarında gösterilen kredi değerini, ifade eder.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 5,
+     "gecici": false,
+     "baslik": "Genel esaslar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönerge kapsamındaki tüm süreçler; şeffaflık, akademik kalite, ölçülebilirlik, doğrulanabilirlik, eşitlik ve akademik dürüstlük ilkelerine uygun olarak yürütülür.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Bu Yönerge kapsamında tamamlanan her faaliyet, yerel krediye dönüştürülüp dönüştürülmediğinden bağımsız olarak diploma ekinde gösterilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Faaliyet tamamlama belgesi, mikroyeterlilik belgesi ve diploma ekindeki mikrokredi kaydı; Bölüm/Program İntibak Komisyonu incelemesi, Bölüm Başkanlığı görüşü ve ilgili yönetim kurulu kararı olmaksızın tek başına yerel kredi oluşturmaz. Yerel krediye dönüştürme işlemi, bu Yönerge kapsamında biriktirilen uygun mikrokredilerin 16 ve 17 nci maddelerinde düzenlenen Deneyimsel/Tamamlayıcı Öğrenme dersleri için kullanılması suretiyle gerçekleştirilir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) Aynı faaliyet, iş yükü veya öğrenme kanıtı birden fazla Deneyimsel/Tamamlayıcı Öğrenme dersinde veya akademik değerlendirmede mükerrer olarak kullanılamaz.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(5) Deneyimsel/Tamamlayıcı Öğrenme dersleri ile ön lisans öğrencileri ders planındaki en fazla 4 AKTS, lisans öğrencileri ise en fazla 12 AKTS’lik ders yükünden muaf olabilir.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "(6) 7 nci maddenin birinci fıkrasında sayılan tüm faaliyet türlerinden elde edilen mikrokrediler, 17 nci madde ve Ek-2’de belirtilen asgari kriterlerin sağlanması kaydıyla Deneyimsel/Tamamlayıcı Öğrenme derslerinde biriktirilebilir ve kullanılabilir. Mikroyeterlilik ile Tamamlayıcı Öğrenme I ve II derslerinde faaliyetler, Ek-2 Tablo A’daki kriterlerle; Mikroyeterlilik ile Deneyimsel Öğrenme I ve II derslerinde ise Ek-2 Tablo A veya Tablo B’deki kriterlerle karşılanır. Bu derslerde kullanılmayan faaliyetler, öğrencinin gelişimini belgelemek amacıyla mikroyeterlilik belgesinde ve diploma ekinde gösterilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 6,
+     "gecici": false,
+     "baslik": "Yetki ve görevler",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönergenin uygulanmasına ilişkin genel esasları belirleme ve güncelleme yetkisi Senatoya aittir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Ofis; faaliyet standartlarını hazırlar, kısa eğitim faaliyeti başvurularını usul yönünden inceleyerek Senato Eğitim Komisyonuna sunar, onaylı kısa eğitim listesini ilan eder, faaliyet kayıtlarının usul ve belge kontrolünü yapar, kalite güvencesini izler ve Üniversite dışı faaliyetler için uygulama kılavuzu taslağını hazırlar, Öğrenci Dekanlığına yıllık rapor sunar.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Faaliyet kayıtlarına ilişkin idari işlemler Öğrenci Dekanlığı koordinasyonunda Ofis tarafından yürütülür.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) Yerel krediye dönüştürme başvurularının akademik değerlendirmesi, uygulama kılavuzu çerçevesinde Bölüm/Program İntibak Komisyonunun incelemesi ve Bölüm Başkanlığının gerekçeli görüşü üzerine ilgili yönetim kurulu tarafından karara bağlanır.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(5) Deneyimsel/Tamamlayıcı Öğrenme dersleri, MT, TB, ITB ve SNT grubu seçmeli ders havuzlarında bölüm kurulu önerisi ve ilgili Fakülte/ Yüksekokul kurul kararıyla tanımlanır. Programlarda mikrokredi faaliyetlerinin ilgili derslerin öğrenme çıktılarıyla eşdeğerliği, programın akreditasyon ölçütleri ve öğrenci çıktıları dikkate alınarak değerlendirilir. Muafiyet kararları, ilgili dersin öğrenme çıktılarının faaliyet kapsamında kazanıldığını gösteren doğrulanabilir öğrenme kanıtlarına dayandırılır.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "(6) Transkript, diploma eki ve yerel kredi işlemleri ÖİDB tarafından yapılır.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "(7) Yönerge kapsamında faaliyetlerin uygunluğu, proje takımı ile öğrenci kulüpleri için ÖFKK, spor takımları için Beden Eğitimi Bölümü ve bilimsel araştırma faaliyetleri için Araştırma Dekanlığı Mikrokredi Komisyonu tarafından değerlendirilir. Bu birimlerin değerlendirmeleri Öğrenci Dekanlığı koordinasyonunda Ofis tarafından eşgüdümlü yürütülür; değerlendirmeyi yapan birimler kararlarını ÖBS üzerinden Ofise iletir. Ofis, değerlendirmelerin bu Yönerge ve uygulama kılavuzundaki ölçütlere uygunluğunu izler, sonuçları kayıt altına alır ve 21 inci maddenin dördüncü fıkrası kapsamında Öğrenci Dekanlığına raporlar.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "(8) Bu Yönerge kapsamındaki süreçlerin aşamaları, sorumlu birimleri ve süreleri Ek-1’deki iş akışında gösterilmiştir.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "(9) Ofis ve Senato Eğitim Komisyonu, Yükseköğretim Kurumlarında Mikro Yeterlilikler Çerçevesine İlişkin Usul ve Esasların 5 inci maddesinin ikinci fıkrası kapsamında Senato tarafından görevli ve yetkili birim olarak belirlenir; görev ve yetkileri bu Yönerge ve Senato kararlarıyla düzenlenir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 2,
+   "baslik": "İKİNCİ BÖLÜM",
+   "altBaslik": "Faaliyet Türleri, Tanımlanması ve Tamamlama Koşulları",
+   "maddeler": [
+    {
+     "no": 7,
+     "gecici": false,
+     "baslik": "Faaliyet türleri ve nitelikleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönerge kapsamındaki faaliyet türleri şunlardır:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Bilimsel araştırma faaliyetleri: Üniversite bünyesinde yürütülen veya Üniversite kayıtlarında yer alan dış destekli bilimsel araştırma projelerinde bursiyer, araştırmacı öğrenci veya gönüllü olarak aktif görev alma; bu çalışmalardan doğan bilimsel makale, bildiri, patent, faydalı model ve endüstriyel tasarım çalışmalarında yer alma. Lisansüstü öğrencilerinin tez çalışması ve tez dersi kapsamındaki iş yükü bu bent kapsamında değerlendirilmez; tez dışındaki projelerde üstlenilen görevler, danışmanın bilgisi ve bu çalışmanın tezde kullanılmadığına ilişkin beyanla kayda alınabilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Proje takımı faaliyetleri: Üniversitenin proje, yarışma, tasarım, teknoloji, girişimcilik veya benzeri öğrenci takımlarında aktif görev alma ya da bu takımlarla ulusal veya uluslararası yarışmalara katılma.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Öğrenci kulübü faaliyetleri: Üniversite öğrenci kulüpleri, kültür-sanat etkinlikleri, sosyal sorumluluk, toplumsal katkı ve gönüllülük çalışmalarında aktif görev alma.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Kısa eğitim faaliyetleri: Üniversite tarafından veya Üniversite birimlerinin akademik ya da idari sorumluluğunda sunulan kısa eğitim, atölye, seminer dizisi, yetkinlik veya beceri geliştirme programlarını ve 11 inci madde kapsamında Üniversite dışındaki kurumlarda alınan eşdeğer nitelikteki eğitimleri, tanımlanmış öğrenme çıktıları ve ölçme-değerlendirme süreci çerçevesinde başarıyla tamamlama.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) Spor ve performans faaliyetleri: Üniversite spor takımlarında, spor kulüplerinde, spor müsabakalarında ve turnuvalarda; bireysel spor, performans, temsil veya düzenli antrenman faaliyetlerinde aktif görev alma.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "(2) Birinci fıkranın (a), (b) ve (ç) bentlerinde sayılan faaliyetler tamamlayıcı ders planı dışı faaliyetler; (c) ve (d) bentlerinde sayılan faaliyetler ise ders planı dışı sosyal faaliyetler olarak kabul edilir. Birinci fıkrada sayılan tüm faaliyetler AKTS cinsinden mikrokredi olarak kaydedilir. Bu mikrokrediler biriktirilebilir; hangi mikrokredilerin hangi Deneyimsel/Tamamlayıcı Öğrenme dersinde kullanılabileceği ve asgari başarı şartları 17 nci madde ile Ek-2’de gösterilmiştir.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "(3) Bu Yönerge kapsamında kayda alınacak faaliyetlerden Üniversite bünyesinde veya Üniversiteyle iş birliği içinde gerçekleştirilenlerin,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "a) Üniversite mensubu olan ve önceden belirlenmiş bir faaliyet sorumlusunun bulunması,",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "b) Tanımlanmış öğrenme çıktıları ile yetkinlik, beceri veya kazanımlarla ilişkilendirilmiş olması,",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "c) Öğrencinin aktif katılımını gerektirmesi, gerekir.",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "(4) Üniversite dışındaki kurumlarda alınan kısa eğitimlerin uygunluğu ile ilgili süreçler Öğrenci Dekanlığı koordinasyonuyla Ofis tarafından 11 inci maddede belirtildiği şekilde gerçekleştirilir.",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "(5) Faaliyetlerin üçüncü fıkrada sayılan niteliklere uygunluğu 8 inci ve 9 uncu maddelerde belirtilen birimlerce değerlendirilir. Öğrenci Dekanlığı, kayda alınan faaliyetlerin bu Yönergenin amaçlarıyla uyumunu izler.",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "(6) Senato, Ofisin önerisi ve Senato Eğitim Komisyonunun görüşü üzerine birinci fıkrada sayılan türlerle benzer nitelikteki yeni faaliyet gruplarını kapsama alabilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 8,
+     "gecici": false,
+     "baslik": "Kısa eğitim faaliyetlerinin tanımlanması, açılması ve ilanı",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Kısa eğitim faaliyeti düzenlemek isteyen birim/merkez, Ofis tarafından hazırlanan ve uygulama kılavuzunda yayımlanan Kısa Eğitim Faaliyeti Açma Başvuru Formunu; akademik birimlerde bölüm kurulu kararı ve dekanlık/müdürlük onayı, idari birimlerde ise birim amirinin onayıyla birlikte, faaliyetin başlangıç tarihinden en az otuz iş günü önce Öğrenci Dekanlığı aracılığıyla Ofise sunar. Başvuruda aşağıdaki bilgiler yer almalıdır:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Faaliyetin adı, amacı, hedef kitlesi ve içeriği.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) TYÇ düzeyi ve ölçülebilir öğrenme çıktıları.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Toplam öğrenci iş yükü (saat); mikrokredi değeri 15 inci maddenin üçüncü fıkrası uyarınca en fazla 1 AKTS olarak kaydedilir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Eğiticilerin nitelikleri ve görevleri.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) Ölçme-değerlendirme yöntemi, başarı ölçütleri ve katılım koşulları.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e) Faaliyet sorumlusunun adı, unvanı ve iletişim bilgileri.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "(2) Kısa eğitim faaliyetinin toplam öğrenci iş yükü 25 saatten az olamaz.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "(3) Eğitim faaliyetinin en fazla %50’si çevrim içi olarak gerçekleştirilebilir. Bu oran, her bir kısa eğitim faaliyetinin toplam öğrenci iş yüküne göre hesaplanır.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "(4) Ofis, başvuruyu usul yönünden inceleyerek Senato Eğitim Komisyonuna iletir. Senato Eğitim Komisyonu, başvuruyu Ofise ulaştığı tarihten itibaren en geç 21 iş günü içinde değerlendirir. Eksik veya imzasız başvurular işleme alınmaz. Bu süre içinde karar verilemeyen başvurular, Ofisin bildirimi üzerine Komisyonun ilk toplantısında öncelikle görüşülür.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "(5) Uygun bulunan faaliyet onaylı kısa eğitim listesine alınır ve Ofis tarafından ilan edilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 9,
+     "gecici": false,
+     "baslik": "Diğer faaliyet türlerinin tanımlanması",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) 7 nci maddenin birinci fıkrasının bentlerinde sayılan faaliyetler, ilgili Üniversite birimi veya faaliyet sorumlusu tarafından yapılan talep üzerine ÖBS’ye tanımlanır. Tanımlamada faaliyetin adı, türü, sorumlu birimi, faaliyet sorumlusu, tarih aralığı, beklenen iş yükü, öğrenme çıktıları, katılım şekli (fiziksel/çevrim içi/hibrit), ölçme-değerlendirme yöntemi ve başarı ölçütleri belirtilir. Ofis, tanımlanan her faaliyete tekil bir faaliyet numarası verir. Üniversite öğretim üyesinin akademik sorumluluğu kapsamında yürütülen laboratuvar ve araştırma çalışmaları da bu fıkra uyarınca tanımlanabilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Proje takımı ve öğrenci kulüp faaliyetlerinin bu Yönergeye uygunluğu ÖFKK, spor takımlarının uygunluğu Beden Eğitimi Bölümü tarafından değerlendirilir. Bu değerlendirmede 8 inci maddenin birinci fıkrasındaki ölçütler kıyasen uygulanır; özellikle:",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "a) Faaliyetin amacı, türü ve öğrencinin üstleneceği somut görev veya sorumluluğun açıkça belirtilmiş olması,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "b) 7 nci maddenin üçüncü fıkrasında aranan niteliklerin sağlanması: Üniversite mensubu önceden belirlenmiş bir faaliyet sorumlusunun bulunması, faaliyetin öğrenme çıktılarıyla ilişkilendirilmiş olması ve aktif katılım gerektirmesi,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "c) Öğrencinin en az 25 saatlik iş yükünü tamamladığını gösteren belge veya faaliyet sorumlusunun onayının sunulmuş olması,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "ç) Somut bir ürün, katkı veya performans kaydı biçiminde öğrenme kanıtının (4 üncü maddenin birinci fıkrasının (r) bendi) bulunması; takım/kulüp faaliyetlerinde öğrencinin bireysel katkısı, faaliyet sorumlusunca onaylanan görev ve çıktı kaydıyla belgelenmesi,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "d) Faaliyet kaydı başvurusunda bulunulacak kulübün veya proje takımının aktif statüde olması.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "(3) Bilimsel araştırma faaliyetlerinin bu Yönergeye uygunluğu Araştırma Dekanlığı Mikrokredi Komisyonu tarafından değerlendirilir. Bu değerlendirmede 8 inci maddenin birinci fıkrasındaki ölçütler kıyasen uygulanır; özellikle:",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "a) Faaliyetin BAP Koordinasyon Birimi tarafından kayıtlı veya koordineli bir araştırma projesine, Üniversite kayıtlarında yer alan dış destekli (TÜBİTAK, Avrupa Birliği, sanayi ve benzeri) bir projeye veya birinci fıkra uyarınca ÖBS’ye tanımlanmış bir laboratuvar ya da araştırma çalışmasına bağlı olduğunun belgelenmesi; proje sözleşmelerinden doğan gizlilik yükümlülükleri saklıdır,",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "b) Öğrencinin projede bursiyer, araştırmacı öğrenci veya gönüllü sıfatıyla aktif görev yaptığını gösteren proje yürütücüsü onaylı belgenin sunulması,",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "c) Proje yürütücüsü tarafından onaylanmış zaman çizelgesi veya çalışma kaydıyla en az 25 saatlik iş yükünün belgelenmesi,",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "ç) Araştırma raporu, laboratuvar kaydı, veri seti, makale, bildiri veya proje yürütücüsünün yazılı değerlendirmesi şeklinde öğrenme kanıtının (4 üncü maddenin birinci fıkrasının (r) bendi) sunulmuş olması.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 10,
+     "gecici": false,
+     "baslik": "Faaliyet tamamlama koşulları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Kısa eğitim faaliyetinin geçerli sayılabilmesi için öğrencinin; ilan edilen devam ve katılım koşullarını yerine getirmesi, faaliyet sorumlusunca belirlenen ölçme-değerlendirmede başarılı olması ve katılımı ile başarısının faaliyet sorumlusunca onaylanmış öğrenme kanıtıyla belgelenmesi gerekir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) 7 nci maddenin birinci fıkrasında sayılan faaliyetlerin geçerli sayılabilmesi için öğrencinin en az 25 saatlik doğrulanabilir iş yükünü tamamlaması, somut görev, sorumluluk, ürün veya öğrenme kanıtı sunması ve faaliyetin sorumlusu tarafından uygun bulunması gerekir. İş yükü; hazırlık, aktif katılım, görev yürütme, ürün geliştirme ve yansıtma sürelerinden oluşabilir. 7 nci maddenin birinci fıkrasının (c) ve (d) bentlerinde sayılan faaliyetlerde öğrenme çıktılarına ulaşıldığı, faaliyet sorumlusunca önceden ilan edilen rubrik ve ölçütlere göre değerlendirilen yansıtma raporu, görev raporu veya performans değerlendirmesiyle doğrulanır; yalnızca devam veya üyelik kaydı öğrenme kanıtı sayılmaz.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 11,
+     "gecici": false,
+     "baslik": "Üniversite dışı faaliyetlerde aranan koşullar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Öğrencinin Üniversite dışındaki kurum ve kuruluşlarda katıldığı ve bu Yönergenin 7 inci maddesinde sayılan faaliyet türlerinden biriyle eşleştirilebilen faaliyetler, öğrencinin başvurusu üzerine Ofis tarafından değerlendirilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Başvuru, faaliyetin tamamlandığı tarihten itibaren en geç iki yarıyıl içinde yapılır. Öğrenci başvuruda aşağıdaki belgeleri sunar; belgeler 15 inci maddenin dördüncü fıkrasında sayılan asgari bilgileri içermelidir:",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "a) Ofis tarafından belirlenen başvuru formu,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "b) Faaliyeti düzenleyen kurum tarafından düzenlenmiş; kurum adını, faaliyetin adını, başlangıç ve bitiş tarihlerini ve toplam süresini veya saatini gösteren resmi katılım ya da tamamlama belgesi,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "c) Faaliyetin içeriğini, programını ve öğrenme çıktılarını gösteren belge,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "ç) Ölçme ve değerlendirme sonucunu gösteren belge,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "d) Faaliyet kapsamında üretilen çalışmaları ve öğrencinin kazanımlarına ilişkin değerlendirmesini içeren portfolyo,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "e) Düzenleyen kurumun yetkinliğini gösteren belge (akreditasyon, yetki belgesi veya benzeri); kanunla kurulmuş kamu kurumu niteliğindeki meslek kuruluşları için bu belge aranmaz,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "f) Eğiticilerin niteliklerini ve eğitim sürecine ilişkin kayıtların izlenebilir ve kanıtlanabilir olduğunu gösteren belge (özgeçmiş, görevlendirme yazısı veya benzeri); bu belge meslek kuruluşlarınca verilen eğitimlerde de aranır.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "(3) Ofis, başvuruyu, düzenleyen kurumun niteliği, faaliyetin iş yükü, öğrenme çıktılarının TYÇ düzeyine uygunluğu ve belgelerin doğrulanabilirliği ölçütlerine göre değerlendirir.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "(4) Eksik belgeyle yapılan başvurularda öğrenciye 15 günlük tamamlama süresi tanınır. Bu süre içinde tamamlanmayan başvurular işleme alınmaz.",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "(5) Ofis, değerlendirme sonucunda faaliyetin türünü ve TYÇ düzeyini belirleyerek görüşünü Senato Eğitim Komisyonuna iletir. Nihai karar Komisyon tarafından verilir. Ölçme-değerlendirme sonucu belgelenmeyen eğitimler kısa eğitim faaliyeti olarak kabul edilmez; bu eğitimlerden kazanılan mikrokrediler biriktirilemez. Komisyonca kısa eğitim faaliyeti olarak kabul edilen eğitimler, 16 ncı maddenin ikinci fıkrası bakımından onaylı kısa eğitim listesinde yer almış sayılır.",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "(6) Komisyonca uygun bulunan faaliyetler diploma ekinde mikroyeterlilik olarak gösterilir.",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "(7) Öğrencilerin staj veya sektörel uygulama süresince staj yaptıkları kurumca düzenlenen kurumsal eğitim, teknik seminer ve akademi programları bu madde kapsamında başvuruya konu edilebilir; ancak staj iş yükü içinde sayılan süreler ayrıca mikrokrediye konu edilemez.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 3,
+   "baslik": "ÜÇÜNCÜ BÖLÜM",
+   "altBaslik": "Faaliyet Kaydı Başvurusu, Onayı ve Mikrokredi",
+   "maddeler": [
+    {
+     "no": 12,
+     "gecici": false,
+     "baslik": "Başvuru takvimi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Faaliyet kaydı başvuru tarihleri her yıl akademik takvimde ilan edilir. Yerel krediye dönüştürme başvuru ve karar tarihleri, ders kayıt döneminden önce sonuçlanacak şekilde belirlenir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 13,
+     "gecici": false,
+     "baslik": "Başvuru koşulları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Faaliyet kaydı başvurusunda bulunabilmek için öğrencinin ilgili yarıyılda Üniversitede kayıtlı olması ve kaydının dondurulmamış olması gereklidir. Ön lisans ve lisans öğrencileri, faaliyet kaydı için en az 2,00 genel not ortalamasına sahip olmalı ve kayıtlı oldukları programın normal öğrenim süresi içinde olmalıdır. Genel not ortalaması en az 3,00 olan kayıtlı olduğu lisansüstü programının normal süresi içerisinde bulunan lisansüstü öğrencileri, faaliyet kaydı için başvuruda bulunabilir. Hazırlık ve ilk yarıyıl öğrencileri için genel not ortalaması koşulu aranmaz.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Biriktirilen mikrokredilerin Dördüncü Bölüm kapsamında yerel krediye dönüştürülebilmesi için başvuru tarihinde ön lisans ve lisans öğrencilerinin genel not ortalamasının en az 2,00 olması ve kayıtlı oldukları programın normal öğrenim süresi içinde bulunmaları gerekir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 14,
+     "gecici": false,
+     "baslik": "Başvuru ve faaliyet sınırı",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Öğrenci, faaliyeti tamamladıktan sonra akademik takvimde ilan edilen başvuru döneminde ÖBS üzerinden başvuruda bulunur.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Öğrenci, mikroyeterlilik belgesinde ve diploma ekinde gösterilmesini istediği ve ilgili yarıyıl içinde tamamladığı faaliyetler için başvuru yapar.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Birden fazla yarıyıla yayılan bilimsel araştırma, proje takımı faaliyetlerinde öğrenci, her yarıyıl o yarıyılda tamamladığı ve doğrulanan iş yükü için ayrı başvuru yapabilir; aynı iş yükü birden fazla başvuruda kullanılamaz.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) Öğrenci bir yarıyılda 7 nci maddenin birinci fıkrasında sayılan faaliyetler için, faaliyet türünden bağımsız olarak, toplamda en fazla beş başvuru yapabilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 15,
+     "gecici": false,
+     "baslik": "Onay, kayıt ve mikroyeterlilik belgesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Faaliyet sorumlusu, öğrencinin katılımını, iş yükünü ve başarı durumunu ÖBS üzerinden onaylar veya reddeder. Eksik kanıtlı başvurular tamamlanmak üzere öğrenciye iade edilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Ofis, faaliyet sorumlusunun onayladığı başvuruların usul ve belge kontrollerini tamamlar.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Onaylanan faaliyetler, her faaliyet için 1 AKTS olmak üzere, bir yarıyılda en fazla 5 AKTS mikrokredi olarak kaydedilir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) Onaylanan faaliyetler öğrencinin mikroyeterlilik belgesinde ve diploma ekinde gösterilir. Mikroyeterlilik belgesi ÖBS üzerinden elektronik olarak düzenlenir, öğrenci tarafından istendiğinde alınabilir. Belgede her faaliyet için TYÇ düzeyi, ölçme-değerlendirme türü, düzenleyen kurum ve kalite güvencesi bilgisi de gösterilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 4,
+   "baslik": "DÖRDÜNCÜ BÖLÜM",
+   "altBaslik": "Yerel Krediye Dönüştürme",
+   "maddeler": [
+    {
+     "no": 16,
+     "gecici": false,
+     "baslik": "Deneyimsel/Tamamlayıcı Öğrenme dersleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Ön lisans ve lisans öğrencileri, 7 nci maddenin birinci fıkrasında tanımlanan faaliyetlerden elde ettikleri mikrokredileri biriktirerek 17 nci madde ve Ek-2’de belirtilen esaslara göre aşağıdaki dersler için muafiyet talebinde bulunabilir:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) MT grubu seçmeli derslerde yer alan “Mikroyeterlilik ile Tamamlayıcı Öğrenme I”, TB grubu seçmeli derslerde yer alan “Mikroyeterlilik ile Tamamlayıcı Öğrenme II”,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) ITB grubu seçmeli derslerde yer alan “Mikroyeterlilik ile Deneyimsel Öğrenme I” ve SNT grubu seçmeli derslerde yer alan “Mikroyeterlilik ile Deneyimsel Öğrenme II” dersleri.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(2) Biriktirilen kısa eğitim faaliyetlerinin tamamı onaylı kısa eğitim listesinde yer almalı ve öğrenci bu faaliyetlerin ölçme-değerlendirmesinde başarılı bulunmalıdır. 11 inci maddenin beşinci fıkrası uyarınca kısa eğitim faaliyeti olarak kabul edilen Üniversite dışı eğitimler bu fıkra bakımından onaylı listede yer almış sayılır.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(3) Faaliyetlerin mikrokredi değerlerinin toplamı, ilgili Deneyimsel/Tamamlayıcı Öğrenme dersinin AKTS değerinden az olamaz. Ancak AKTS toplamının karşılanması tek başına muafiyet için yeterli değildir; 19 uncu maddede düzenlenen akademik uyum aranır.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "(4) Deneyimsel/Tamamlayıcı Öğrenme derslerinin kodları, yerel kredi ve AKTS değerleri, öğrenme çıktıları, derslerin kapsamı ve düzeyi ile ilgili yeterlilikler dikkate alınarak ilgili akademik birimlerin önerileri doğrultusunda hazırlanır ve Senato tarafından onaylanır. Bu Yönergede hüküm bulunmayan hâllerde İstanbul Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim Yönetmeliği hükümleri uygulanır.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "(5) Bir Deneyimsel/Tamamlayıcı Öğrenme dersinde kullanılan faaliyetler, başka bir Deneyimsel/Tamamlayıcı Öğrenme dersinde yeniden kullanılamaz.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "(6) Muafiyet talep edilen dersin yer aldığı seçmeli ders grubundaki (MT, TB, ITB veya SNT) ders yükümlülüğünün öğrenci tarafından daha önce tamamlanmamış olması gerekir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 17,
+     "gecici": false,
+     "baslik": "Biriktirilebilir mikrokrediler ve ders karşılıkları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Deneyimsel/Tamamlayıcı Öğrenme derslerinde kullanılabilecek mikrokrediler şunlardır:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Mikroyeterlilik ile Tamamlayıcı Öğrenme I ve II (her biri 4 AKTS): Bu iki ders aynı esaslara tabidir. Bu dersler için ilgili faaliyetin Ek-2 Tablo A’da verilen asgari kriterlerden en az birini sağlaması zorunludur.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Mikroyeterlilik ile Deneyimsel Öğrenme I ve II (her biri 4 AKTS): Bu iki ders aynı esaslara tabidir. Bu dersler için ilgili faaliyetin Ek-2 Tablo A veya Tablo B’de verilen asgari kriterlerden en az birini sağlaması zorunludur.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(2) Aynı esaslara tabi olan I ve II numaralı derslerden her ikisinden de muaf olmak isteyen öğrenci, her ders için ayrı faaliyetler kullanır; bir derste kullanılan faaliyet veya mikrokredi diğer derste yeniden kullanılamaz.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(3) Aynı yarışmanın aynı dönemine veya aynı yarıyıl içinde yürütülen aynı projeye, programa ya da göreve ait farklı aşama ve kademeler tek faaliyet sayılır. Öğrenci bu aşamalardan yalnızca ulaştığı en üst aşamaya ait kaydı kullanabilir; aşamalar ayrı ayrı mikrokrediye veya birden fazla derse konu edilemez. Birden fazla yarıyıla yayılan proje ve görevlerde, 14 üncü maddenin üçüncü fıkrası uyarınca her yarıyıl için ayrı kaydedilen mikrokrediler ayrı faaliyet sayılır; ancak aynı yarıyılın iş yükü birden fazla kayıtta ve birden fazla derste kullanılamaz.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "(4) Mikrokredi sisteminin amacı dışında kullanılmasının önlenmesi amacıyla aşağıdaki esaslar uygulanır:",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "a) Takım, proje, yarışma ve yayın faaliyetlerinde öğrencinin adının takım listesinde, yazar listesinde veya başvuru belgesinde yer alması tek başına yeterli değildir; öğrencinin bireysel görevi ve katkısı faaliyet sorumlusunca onaylanmış görev ve katkı kaydıyla belgelenir.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "b) Yalnızca izleyici olarak katılımı gösteren katılım belgesi, teşekkür belgesi veya benzeri belgeler öğrenme kanıtı yerine geçmez.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "c) Gönüllülük faaliyetleri; Üniversite birimleri koordinasyonunda ya da Üniversitenin protokol imzaladığı kamu kurumları ile kâr amacı gütmeyen kuruluşlarda yapılmalıdır. Ücret veya ayni karşılık alınan çalışmalar, staj ve zorunlu uygulamalar ile öğrencinin kendisinin veya birinci ya da ikinci derece yakınının sahibi, ortağı veya yöneticisi olduğu kuruluşlarda yapılan çalışmalar gönüllülük faaliyeti sayılmaz. Gönüllülük saatleri, kuruluş yetkilisince imzalanmış tarihli saat çizelgesiyle belgelenir.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "ç) Öğrencinin kendisi veya birinci ya da ikinci derece yakını, öğrencinin faaliyetine ilişkin faaliyet sorumlusu veya onaylayıcı olamaz.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "d) Kullanılan faaliyetlerin, öğrencinin Üniversiteye kayıtlı bulunduğu süre içinde gerçekleştirilmiş olması gerekir; 11 inci maddenin ikinci fıkrasında belirtilen başvuru süreleri saklıdır.",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "(5) Ek-2’deki kriterler asgari şartlardır. Tüm faaliyetlerde, belirtilen kanıta ek olarak 10 uncu maddenin ikinci fıkrasında öngörülen, öğrenme çıktılarını doğrulayan rubrik temelli yansıtma veya değerlendirme raporu aranır.",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "(6) Bir faaliyetin ders muafiyetinde kullanılması 19 uncu madde uyarınca değerlendirilir. Ek-2’de yer almayan benzer nitelikteki faaliyetlerin hangi derse ve düzeye karşılık geleceği Ofisin önerisi üzerine Senato Eğitim Komisyonunca belirlenir ve uygulama kılavuzunda ilan edilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 18,
+     "gecici": false,
+     "baslik": "Başvuru",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Biriktirilen mikrokredilerin yerel krediye dönüştürülmesini isteyen öğrenci, başvurusunu mikroyeterlilik belgesi ve ilgili faaliyetlere ait faaliyet tamamlama belgeleriyle birlikte akademik takvimde belirlenen süreler içinde kayıtlı olduğu fakülteye/yüksekokula sunar.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Başvuruda; talep edilen Deneyimsel/Tamamlayıcı Öğrenme dersinin kodu ve adı ile kullanılan faaliyetlerin adı, türü ve mikrokredi değeri belirtilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 19,
+     "gecici": false,
+     "baslik": "Başvurunun değerlendirmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Başvuru, öğrencinin kayıtlı olduğu programın Bölüm/Program İntibak Komisyonunca incelenir ve Komisyonun görüşü Bölüm Başkanlığına sunulur. Bölüm Başkanlığı, başvuruyu gerekçeli olarak değerlendirir. Bu değerlendirme, başvurunun bölüme ulaşmasından itibaren en geç on beş iş günü içinde ve Ofis tarafından hazırlanan ortak değerlendirme formu kullanılarak tamamlanır. Değerlendirmede;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) 16 ncı maddenin birinci fıkrasında öngörülen koşulları sağlaması,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Faaliyetlerin mikrokredi değerleri toplamının talep edilen dersin AKTS değerini karşılaması, c) Faaliyetlerin türü dikkate alınarak, kısa eğitim, bilimsel araştırma, proje takımı, yarışma, kulüp, spor ve performans faaliyetleri ile Üniversite dışı faaliyetlerin TYÇ düzeyi, faaliyet kapsamında kazanılan öğrenme çıktılarının muafiyet talep edilen Deneyimsel/Tamamlayıcı Öğrenme dersinin öğrenme çıktılarıyla eşleştirilmesi ve her bir öğrenme çıktısının karşılanma düzeyinin uygun değerlendirme araçlarıyla doğrulanması,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "ç) Faaliyetlerin daha önce başka bir Deneyimsel/Tamamlayıcı Öğrenme dersinde veya akademik değerlendirmede kullanılmamış olması, incelenir. Değerlendirme sonuçları gerekçeli olarak kayıt altına alınır.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(2) Birinci fıkranın (b) ve (ç) bentlerindeki kontroller ÖBS üzerinden otomatik olarak yapılır; Bölüm/Program İntibak Komisyonu akademik uygunluğu değerlendirir.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "(3) ITB ve SNT havuz derslerine ilişkin başvurularda da değerlendirme öğrencinin kayıtlı olduğu programın Bölüm/Program İntibak Komisyonu tarafından yapılır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 20,
+     "gecici": false,
+     "baslik": "Sonuçlandırma",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bölüm/Program İntibak Komisyonunun görüşü ve Bölüm Başkanlığının olumlu veya olumsuz gerekçeli görüşü, ilgili yönetim kurulunun kararına sunulur. Yönetim kurulu kararları toplu liste hâlinde alınabilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) İlgili yönetim kurulu kararı öğrenciye bildirilir; Deneyimsel/Tamamlayıcı Öğrenme dersine kayıt talebinin uygun bulunması hâlinde muafiyet kararı ÖİDB’ye iletilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) ÖİDB, öğrencinin Deneyimsel/Tamamlayıcı Öğrenme dersine kaydını yapar ve ilgili yönetim kurulu kararında belirtilen muafiyet kararını ÖBS’ye işler. ÖİDB ayrıca kullanılan faaliyetleri ÖBS’de “kullanılmış” olarak işaretler ve diploma ekini günceller. Muafiyetle tamamlanan Deneyimsel/Tamamlayıcı Öğrenme dersleri transkriptte notsuz olarak “Muaf” statüsünde gösterilir ve genel not ortalaması hesabına katılmaz.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 5,
+   "baslik": "BEŞİNCİ BÖLÜM",
+   "altBaslik": "Kalite Güvencesi",
+   "maddeler": [
+    {
+     "no": 21,
+     "gecici": false,
+     "baslik": "Kalite güvencesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Ofis; faaliyetlerin tasarım, uygulama, ölçme-değerlendirme ve belgelendirme süreçlerini izler, öğrenci ve faaliyet sorumlusu geri bildirimlerini toplar.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Programlarda mikrokredi faaliyetlerinin program öğrenci çıktılarının kazanılmasına katkısı, ilgili programın ölçme ve değerlendirme sistemi kapsamında izlenir. Bu kapsamda elde edilen değerlendirme sonuçları programın sürekli iyileştirme çalışmalarında kullanılır ve alınan iyileştirme kararları ile sonuçları belgelendirilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Onaylı kısa eğitim listesindeki faaliyetler her akademik yıl başında gözden geçirilir. Kalite standartlarını sağlamadığı tespit edilen faaliyetler Senato Eğitim Komisyonu kararıyla listeden çıkarılabilir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) Öğrenci Dekanlığı, Ofis tarafından hazırlanan uygulama sonuçlarını ve kalite güvencesi bulgularını içeren yıllık raporu Senatoya sunar.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(5) Ek-2’deki asgari kriterler, faaliyet türleri ve değerlendirme rubrikleri Ofis tarafından gözden geçirilir; her faaliyet türü için öğrenme çıktıları, değerlendirme yöntemi, başarı ölçütleri ve öğrenme kanıtlarını içeren bir bilgi paketi ilan edilir. Gözden geçirmede öğrenci, faaliyet sorumlusu, mezun ve diğer paydaşların geri bildirimleri, katılım, başarı ve memnuniyet verileri dikkate alınır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 6,
+   "baslik": "ALTINCI BÖLÜM",
+   "altBaslik": "Çeşitli ve Son Hükümler",
+   "maddeler": [
+    {
+     "no": 22,
+     "gecici": false,
+     "baslik": "Akademik dürüstlük ve belge doğrulama",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Sahte veya yanıltıcı belge sunulması, iş yükünün gerçeğe aykırı beyan edilmesi, intihal veya faaliyet sorumlusunca ilan edilen kullanım kurallarına aykırı yapay zekâ kullanımı gibi ihlallerde başvuru reddedilir veya verilmiş onay geri alınır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Onay geri alınmadan önce öğrenciye savunma hakkı tanınır ve ilgili yönetim kurulu kararı alınır. 2547 sayılı Kanunun 54 üncü maddesi hükümleri saklıdır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 23,
+     "gecici": false,
+     "baslik": "Erişilebilirlik ve özel durumlar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Engelli veya özel gereksinimli öğrenciler için başvuru, katılım ve değerlendirme süreçlerinde makul düzenlemeler yapılır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Mücbir sebep ve benzeri istisnai durumlar, somut olayın özelliklerine göre yetkili birimlerce değerlendirilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 24,
+     "gecici": false,
+     "baslik": "İtiraz",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Faaliyet kaydı başvurusunun reddine, faaliyet sorumlusunun onay vermemesine veya Ofis kararlarına karşı öğrenci, kararın bildiriminden itibaren yedi iş günü içinde Öğrenci Dekanlığına gerekçeli itirazda bulunabilir. İtiraz, gerekli hâllerde faaliyet sorumlusunun ve Ofisin görüşü alınarak en geç on beş iş günü içinde karara bağlanır. 11 inci madde kapsamında Senato Eğitim Komisyonunca verilen kararlara karşı yapılan itirazlar Komisyonca yeniden görüşülür.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Yerel krediye dönüştürme başvurularına ilişkin ilgili yönetim kurulu kararlarına yapılacak itirazlarda İstanbul Teknik Üniversitesi Ön Lisans ve Lisans Eğitim-Öğretim Yönetmeliği hükümleri uygulanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 25,
+     "gecici": false,
+     "baslik": "Hüküm bulunmayan hâller",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönergede hüküm bulunmayan hâllerde 2547 sayılı Kanun, Yükseköğretim Kurulu düzenlemeleri, Üniversitenin eğitim-öğretim yönetmelikleri ve Senato kararları uygulanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 26,
+     "gecici": false,
+     "baslik": "Yürürlükten kaldırılan düzenleme",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Üniversite Senatosunun 26/12/2025 tarihli ve 900 sayılı toplantısında kabul edilen İstanbul Teknik Üniversitesi Ders Planı Dışı Faaliyet Kaydı (Mikrokredi) Uygulama Esasları yürürlükten kaldırılmıştır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 1,
+     "gecici": true,
+     "baslik": "Geçiş hükmü",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönergenin yürürlüğe girdiği tarihten önce İstanbul Teknik Üniversitesi Ders Planı Dışı Faaliyet Kaydı (Mikrokredi) Uygulama Esasları kapsamında onaylanmış faaliyet kayıtları geçerliliğini korur; ancak bu Yönergede 8, 9, 10 ve 11 inci maddelerde öngörülen koşulları sağladıklarının kanıtlanması hâlinde Deneyimsel/Tamamlayıcı Öğrenme derslerinde kullanılabilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 27,
+     "gecici": false,
+     "baslik": "Yürürlük",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönerge, Üniversite Senatosunun 19/11/2026 tarihli ve 926 sayılı toplantısında kabul edildiği tarihte yürürlüğe girer.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 28,
+     "gecici": false,
+     "baslik": "Yürütme",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönerge hükümlerini İstanbul Teknik Üniversitesi Rektörü yürütür.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Ek-1: İş Akışı",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "No: 1; Aşama: Kısa eğitim faaliyetinin açılması ve onaylı listeye alınması; Sorumlu birim: Akademik/idari birim → Ofis (usul) → Senato Eğitim Komisyonu; Süre: En az 30 iş günü önce başvuru; Komisyon 21 iş günü; Madde: 8",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "No: 2; Aşama: Araştırma, proje, takım, kulüp, spor faaliyetlerinin ÖBS’ye tanımlanması ve uygunluk; Sorumlu birim: Faaliyet sorumlusu → ÖFKK / Araştırma Dekanlığı Mikrokredi Komisyonu, Beden Eğitimi Bölümü; Ofis tekil numara verir; Süre: —; Madde: 6, 9",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "No: 3; Aşama: Faaliyet kaydı başvurusu; Sorumlu birim: Öğrenci (ÖBS); Süre: Akademik takvim; Madde: 12–14",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "No: 4; Aşama: Katılım, iş yükü ve başarı onayı; Sorumlu birim: Faaliyet sorumlusu; Süre: —; Madde: 15(1)",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "No: 5; Aşama: Usul ve belge kontrolü, mikrokredi kaydı; Sorumlu birim: Ofis; Süre: —; Madde: 15(2)-(3)",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "No: 6; Aşama: Üniversite dışı faaliyetin değerlendirilmesi; Sorumlu birim: Ofis (görüş) → Senato Eğitim Komisyonu (karar); Süre: Eksik belge için 15 iş günü; Madde: 11",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "No: 7; Aşama: Yerel krediye dönüştürme başvurusu; Sorumlu birim: Öğrenci → fakülte/yüksekokul (ÖBS); Süre: Akademik takvim; Madde: 18",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "No: 8; Aşama: AKTS toplamı ve mükerrer kullanım kontrolü; Sorumlu birim: ÖBS (otomatik); Süre: —; Madde: 19(2)",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "No: 9; Aşama: Akademik uyum değerlendirmesi; Sorumlu birim: Bölüm/Program İntibak Komisyonu → Bölüm Başkanlığı; Süre: 15 iş günü; Madde: 19",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "No: 10; Aşama: Karar; Sorumlu birim: İlgili yönetim kurulu; Süre: Ders kayıt döneminden önce; Madde: 20",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "No: 11; Aşama: Muafiyetin işlenmesi, diploma ekinin güncellenmesi; Sorumlu birim: ÖİDB; Süre: Ders kayıt döneminden önce; Madde: 20(3)",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "No: 12; Aşama: İtiraz; Sorumlu birim: Öğrenci Dekanlığı / Senato Eğitim Komisyonu / ilgili yönetim kurulu; Süre: 7 iş günü içinde; 15 iş gününde karar; Madde: 24",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "Ek-2: Faaliyet Asgari Kriterleri",
+       "bentler": []
+      },
+      {
+       "no": 16,
+       "metin": "Tablo A – Mikroyeterlilik ile Tamamlayıcı Öğrenme I ve II (her biri 4 AKTS)",
+       "bentler": []
+      },
+      {
+       "no": 17,
+       "metin": "Faaliyet / Program: Ulusal veya uluslararası fon kuruluşları, kalkınma ajansları, bakanlıklar ve kamu kurumları, Avrupa Birliği programları veya BAP tarafından desteklenen projeler (lisans öğrencilerine yönelik araştırma projesi destek programları dâhil); Asgari kriter / başarı şartı: Projede yürütücü, araştırmacı, bursiyer veya gönüllü araştırmacı öğrenci olarak en az bir yarıyıl aktif görev almak.; Öğrenme kanıtı ve onay: Proje sözleşmesi veya görevlendirme belgesi; proje yürütücüsü onaylı çalışma kaydı ve rapor/veri katkısı.",
+       "bentler": []
+      },
+      {
+       "no": 18,
+       "metin": "Faaliyet / Program: Ulusal veya uluslararası teknoloji, tasarım ve inovasyon yarışmaları; Asgari kriter / başarı şartı: Herhangi bir kategoride bireysel veya takım olarak başvurmak ve yarışmanın ilk değerlendirme aşamasını (ön değerlendirme raporu, ön tasarım raporu vb.) başarıyla geçmek; üst aşamaya kalmak veya derece almak da bu kriteri karşılar.; Öğrenme kanıtı ve onay: Düzenleyici kurumun resmî değerlendirme/sonuç ilanı; takım danışmanınca onaylı bireysel görev ve katkı kaydı.",
+       "bentler": []
+      },
+      {
+       "no": 19,
+       "metin": "Faaliyet / Program: Üniversite öğrenci proje takımları; Asgari kriter / başarı şartı: En az bir yarıyıl boyunca tanımlı bir alt sistem, iş paketi veya görevde (takım kaptanlığı, alt sistem liderliği dâhil) aktif çalışmak ve bu göreve ilişkin teknik çıktı üretmek.; Öğrenme kanıtı ve onay: Takım danışmanı onaylı görev kaydı; tasarım dokümanı, yazılım, test raporu veya benzeri teknik çıktı.",
+       "bentler": []
+      },
+      {
+       "no": 20,
+       "metin": "Faaliyet / Program: Patent, faydalı model ve endüstriyel tasarım; Asgari kriter / başarı şartı: Buluşçu veya tasarımcı olarak yer aldığı bir başvuruda bulunmak ya da tescil almak.; Öğrenme kanıtı ve onay: Başvuru numarası/başvuru belgesi veya tescil belgesi; danışman ya da proje sorumlusunun katkı beyanı.",
+       "bentler": []
+      },
+      {
+       "no": 21,
+       "metin": "Faaliyet / Program: Proje pazarları, proje sergileri ve öğrenci kongreleri/zirveleri; Asgari kriter / başarı şartı: Jüri veya hakem değerlendirmesine tabi bir sunum, poster veya prototip ile katılmak ya da ödül almak.; Öğrenme kanıtı ve onay: Jüri/hakem değerlendirme kaydı veya ödül belgesi ve sunulan çalışma. Yalnızca izleyici olarak katılım kabul edilmez.",
+       "bentler": []
+      },
+      {
+       "no": 22,
+       "metin": "Faaliyet / Program: Bilimsel makale ve bildiriler; Asgari kriter / başarı şartı: Hakemli bir dergide makale yayımlamak veya hakemli bir bilimsel toplantıda bildiri sunmak.; Öğrenme kanıtı ve onay: Makale/bildiri metni; danışman veya sorumlu yazar onaylı bireysel katkı beyanı.",
+       "bentler": []
+      },
+      {
+       "no": 23,
+       "metin": "Faaliyet / Program: Kamu kurumlarınca yürütülen ulusal yetenek ve beceri programları (siber güvenlik, yazılım, yapay zekâ vb.); Asgari kriter / başarı şartı: Programın ilk aşama eğitimini ölçme- değerlendirmede başarılı olarak tamamlamak veya ileri aşamaya/final takımına kabul edilmek.; Öğrenme kanıtı ve onay: Programı yürüten kurumun başarı, kabul veya sonuç belgesi.",
+       "bentler": []
+      },
+      {
+       "no": 24,
+       "metin": "Faaliyet / Program: Onaylı kısa eğitim faaliyetleri ve mesleki/teknik sertifikalar; Asgari kriter / başarı şartı: Onaylı kısa eğitim listesindeki bir faaliyeti ya da 11 inci madde kapsamında kabul edilen, bağımsız sınavla verilen bir sertifika programını ölçme-değerlendirmede başarılı olarak tamamlamak.; Öğrenme kanıtı ve onay: ÖBS’deki faaliyet tamamlama belgesi; sertifika ve sınav sonucu.",
+       "bentler": []
+      },
+      {
+       "no": 25,
+       "metin": "Tablo B – Mikroyeterlilik ile Deneyimsel Öğrenme I ve II (her biri 4 AKTS) – 7 nci madde (1)(c), (d)",
+       "bentler": []
+      },
+      {
+       "no": 26,
+       "metin": "Faaliyet / Program: Öğrenci kulüpleri; Asgari kriter / başarı şartı: İTÜ Sağlık Kültür ve Spor Daire Başkanlığı Kültür Hizmetleri Şube Müdürlüğüne kayıtlı bir kulüpte kulübün doğrudan faaliyet alanında olan en az bir etkinliğin düzenlenmesinde ve etkinlikte aktif görev almak; Öğrenme kanıtı ve onay: ÖFKK görev tescili; kulüp akademik danışmanı onaylı görev raporu; etkinlik raporu (program, katılımcı sayısı, görsel kanıt).",
+       "bentler": []
+      },
+      {
+       "no": 27,
+       "metin": "Faaliyet / Program: Gönüllülük ve sosyal sorumluluk; Asgari kriter / başarı şartı: Bir yarıyılda, en az dört farklı günde gerçekleştirilen ve toplamı en az 25 saat olan doğrulanmış gönüllü çalışma yapmak veya bir sosyal sorumluluk projesini tasarlayıp yürütmek.; Öğrenme kanıtı ve onay: Kuruluş yetkilisince imzalı tarihli saat çizelgesi; öğrencinin yansıtma raporu veya proje çıktı raporu.",
+       "bentler": []
+      },
+      {
+       "no": 28,
+       "metin": "Faaliyet / Program: Kültür-sanat toplulukları (koro, orkestra, tiyatro, dans vb.); Asgari kriter / başarı şartı: Bir yarıyıl boyunca provaların en az %70’ine katılmak veya en az bir kulüp faaliyetine yönelik gösteride yer almak.; Öğrenme kanıtı ve onay: Topluluk sorumlusu onaylı devam çizelgesi; gösteri programı veya kaydı.",
+       "bentler": []
+      },
+      {
+       "no": 29,
+       "metin": "Faaliyet / Program: Üniversite spor takımları; Asgari kriter / başarı şartı: Bir yarıyıl boyunca antrenmanların en az %70’ine katılmak veya en az bir resmî müsabakada kadroda yer almak.; Öğrenme kanıtı ve onay: Antrenör onaylı devam çizelgesi; resmî müsabaka kadro listesi.",
+       "bentler": []
+      },
+      {
+       "no": 30,
+       "metin": "Faaliyet / Program: Üniversite etkinliklerinin organizasyonu (kongre, festival, kariyer ve tanıtım günleri vb.); Asgari kriter / başarı şartı: Üniversite birimlerince düzenlenen bir etkinliğin organizasyon ekibinde en az 25 saat görev almak.; Öğrenme kanıtı ve onay: Düzenleyen birim sorumlusunca onaylı görev ve saat kaydı.",
+       "bentler": []
+      },
+      {
+       "no": 31,
+       "metin": "Faaliyet / Program: Öğrenci danışma kurulları ve komisyonlar; Asgari kriter / başarı şartı: Bölüm, fakülte veya üniversite komisyonlarında veya öğrenci danışma kurullarında görev yapmak ve ilgili toplantıların en az %70’ine katılmak.; Öğrenme kanıtı ve onay: İlgili birim veya Öğrenci Dekanlığı onaylı görev ve katılım kaydı.",
+       "bentler": []
+      },
+      {
+       "no": 32,
+       "metin": "Faaliyet / Program: Akran mentorluğu ve gönüllü eğitmenlik; Asgari kriter / başarı şartı: Üniversitenin akran mentorluğu, oryantasyon veya gönüllü eğitmenlik programında en az bir yarıyıl mentor/eğitmen olarak görev yapmak ve program sorumlusunca olumlu değerlendirilmek.; Öğrenme kanıtı ve onay: Program sorumlusu onaylı görev kaydı ve değerlendirme formu.",
+       "bentler": []
+      },
+      {
+       "no": 33,
+       "metin": "Not: Deneyimsel Öğrenme I ve II derslerinde 7 nci maddenin birinci fıkrasında sayılan tüm faaliyetlerden elde edilen mikrokrediler kullanılabilir; faaliyetler Tablo A veya Tablo B’deki kriterlerden herhangi birini sağlayabilir. Tamamlayıcı Öğrenme derslerinde faaliyetler yalnızca Tablo A’daki kriterlerle karşılanır; Tablo B’deki kriterler bu derslerde muafiyet talep edilebilmesi için kullanılamaz(Madde 5(6), 17(2)). Aynı yarışmanın aynı dönemine veya aynı projeye ait aşamalardan yalnızca en üst aşama kullanılabilir (Madde 17(4)); aynı faaliyet iki derste birden kullanılamaz (Madde 5(4), 17(3)). Tablo B’deki tüm faaliyetlerde, belirtilen kanıta ek olarak 10 uncu maddenin ikinci fıkrasında öngörülen, öğrenme çıktılarını doğrulayan rubrik temelli yansıtma veya değerlendirme raporu aranır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  }
+ ],
+ "atiflar": [
+  {
+   "tip": "tarihli_sayili",
+   "ham": "4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanunu",
+   "tarih": "4/11/1981",
+   "no": "2547",
+   "ad": "Yükseköğretim Kanunu",
+   "referansMadde": "44",
+   "kaynakMadde": 3
+  },
+  {
+   "tip": "sayili",
+   "ham": "2547 sayılı Yükseköğretim Kanunu",
+   "no": "2547",
+   "ad": "Yükseköğretim Kanunu",
+   "kaynakMadde": 3
+  }
+ ]
+}

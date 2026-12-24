@@ -1,0 +1,655 @@
+{
+ "meta": {
+  "mevzuatNo": "diploma-yonerge",
+  "tur": "esas",
+  "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ DİPLOMA, DİPLOMA DEFTERİ, SERTİFİKA İLE DİĞER BELGELERİN DÜZENLENMESİNE İLİŞKİN YÖNERGE",
+  "kaynak": "https://www.sis.itu.edu.tr/TR/mevzuat/diploma-yonerge.php",
+  "senato": "20.04.2017 / 650",
+  "erisim": "24.12.2026"
+ },
+ "bolumler": [
+  {
+   "sira": 1,
+   "baslik": "BİRİNCİ BÖLÜM",
+   "altBaslik": "Amaç, Kapsam, Dayanak ve Tanımlar",
+   "maddeler": [
+    {
+     "no": 1,
+     "gecici": false,
+     "baslik": "Amaç",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(l) Bu yönerge İstanbul Teknik Üniversitesine bağlı Meslek Yüksekokulu Fakülte, Konservatuar, Enstitüler ile İstanbul Teknik Üniversitesi Kuzey Kıbrıs Yerleşkesinden mezun olanlara verilecek önlisans, lisans, yüksek lisans, doktora ve sanatta yeterlik diplomalarının, yandal sertifikası, duplicat (diploma sureti) ve diğer belgelerin, diploma defterinin düzenlenmesine ilişkin esasları belirlemek amacıyla hazırlanmıştır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 2,
+     "gecici": false,
+     "baslik": "Kapsam",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1)Bu yönerge, İstanbul Teknik Üniversitesinin önlisans, lisans, lisansüstü, çift anadal, yandal eğitimlerini başarıyla tamamlayan öğrencilere verilecek olan diploma, diploma eki ve diğer belgeler ile ilgili usul ve esasları kapsar.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 3,
+     "gecici": false,
+     "baslik": "Dayanak",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1)Bu yönerge, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "43 üncü maddesi ile İstanbul Teknik Üniversitesi Lisans Eğitim ve Öğretim Yönetmeliği ile İstanbul Teknik Üniversitesi Lisansüstü Eğitim ve Öğretim Yönetmeliğine dayanılarak hazırlanmıştır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "tarihli_sayili",
+       "ham": "4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanunu",
+       "tarih": "4/11/1981",
+       "no": "2547",
+       "ad": "Yükseköğretim Kanunu",
+       "referansMadde": "43",
+       "kaynakMadde": 3
+      },
+      {
+       "tip": "sayili",
+       "ham": "2547 sayılı Yükseköğretim Kanunu",
+       "no": "2547",
+       "ad": "Yükseköğretim Kanunu",
+       "kaynakMadde": 3
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "gecici": false,
+     "baslik": "Tanımlar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1)Bu yönergede geçen;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Enstitü: İstanbul Teknik Üniversitesine bağlı lisansüstü eğitim-öğretim yapan enstitüleri,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Fakülte: İstanbul Teknik Üniversitesine bağlı Fakülteleri,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) İlgili Yönetim Kurulu: İlgili fakülte, konservatuar, enstitü yönetim kurulunu,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Meslek Yüksekokulu: İstanbul Teknik Üniversitesine bağlı iken diğer yükseköğretim kurumlarına devredilen Meslek Yüksekokulunu,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) Öğrenci İşleri Daire Başkanlığı: İstanbul Teknik Üniversitesi Öğrenci İşleri Daire Başkanlığını,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e) Rektör: İstanbul Teknik Üniversitesi Rektörünü,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "f) Rektörlük: İstanbul Teknik Üniversitesi Rektörlüğünü,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "g) Senato: İstanbul Teknik Üniversitesi Senatosunu,",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "h) Üniversite: İstanbul Teknik Üniversitesini,",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "ı)Üniversite Yönetim Kurulu: İstanbul Teknik Üniversitesi Yönetim Kurulunu,",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "ifade eder.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 5,
+     "gecici": false,
+     "baslik": "Diploma ve Sertifikalar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Öğrenim gördükleri programların bütün koşullarını yerine getirerek mezuniyet hakkı kazanan öğrencilere Öğrenci İşleri Daire Başkanlığı tarafından aşağıda tanımlanan diplomalar düzenlenir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Önlisans diploması: Dört yarıyıl iki yıl süreli meslek yüksekokulları ile meslek yüksek okullarına eşdeğer programlardan mezun olanlar ve sekiz yarıyıl/dört yıl süreli fakülte ve konservatuar lisans programlarının ilk dört yarı yılındaki/ ilk iki yılındaki bütün derslerinden başarılı, ağırlıklı genel not ortalaması en az 2.00 olan, ancak öğrenim gördükleri lisans programlarını tamamlamayan veya tamamlayamayan öğrencilere,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Lisans diploması; Sekiz yarıyıl/dört yıl süreli fakülte, konservatuar ve yüksekokul lisans programlarından mezun olan öğrenciler ile anadaldaki mezuniyetine bağlı olarak ikinci anadal lisans programını tamamlayan öğrencilere,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Yüksek lisans diploması: Enstitülerdeki yüksek lisans programlarını tamamlayan öğrencilere,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Doktora diploması: Enstitülerdeki doktora programlarını tamamlayan öğrencilere,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) Sanatta yeterlik diploması: Enstitülerdeki sanatta yeterlik programlarını tamamlayan öğrencilere,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e) Yandal sertifikası: Kayıtlı olduğu yandal programındaki bütün dersleri tamamlayan öğrenciler ile kayıtlı olduğu çift anadal programını tamamlayamayan veya tamamlamadan ilişiğini kestirmek isteyen, kayıtlı olduğu çift anadal programının yandal programının da yapılıyor olması, söz konusu yandal programın tüm derslerini başarı ile tamamlaması şartlarını gerçekleştirerek yandal sertifikası talep eden öğrencilere,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "verilen belgeleri ifade eder.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 2,
+   "baslik": "İKİNCİ BÖLÜM",
+   "altBaslik": "Diploma ve Diğer Belgelerin Düzenlenmesi Diplomada yer alan bilgiler",
+   "maddeler": [
+    {
+     "no": 6,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Diplomaların şekli ve boyutu Üniversite Senatosu tarafından belirlenir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "2) Diplomaların ön yüzüne,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "a) Üniversitenin adı.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "b) Mezun olunan Meslek Yüksekokulu/Fakülte/Konservatuar/Enstitü adı.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "c) Diploma türü (Önlisans/lisans/tezli-tezsiz yüksek lisans/doktora veya sanatta yeterlik diploması)",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) Mezun olan öğrencinin adı-soyadı,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e) Lisans programları için düzenlenecek diplomalarda metin kısmında; bitirilen bölüm ve program adı, mühendislik ve mimarlık programından mezun olanlar için mühendis/mimar ünvanı,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "f) Lisans üstü programları için düzenlenecek diplomalarda metin kısmında; bitirilen anabilim dalı, ana sanat dalı ve program adı,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "g) Diploma numarası,",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "h) Mezuniyet tarihi,",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "ı) Dekan/Müdür/Rektör isim ve imzası,",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "i) İTÜ KKTC Yerleşkelerinden mezun olanların diplomalarında ise İTÜ KKTC Yerleşkesi Yönetim Kurulu Başkanı ve Rektör imzası.",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "3) Diplomaların arka yüzünde, diploma sahibinin T.C. Kimlik Numarası ve Öğrenci İşleri Daire Başkanının ismi, imzası ve üniversitenin resmi mühürü yer alır.",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "4) Diplomalarda yer alan bilgiler öğrencinin mezuniyet tarihinde MERNİS sisteminde yer alan kimlik bilgileri esas alınarak düzenlenir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 7,
+     "gecici": false,
+     "baslik": "Diploma Düzenleme Esasları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(I) Diplomalara sınav dönemi ve not ortalaması yazılmaz. Sınav dönemi (güz ve bahar yarıyılları ile yaz öğretimi) diploma defterine yazılır. Çift anadal programlarından mezun olanların diplomalarında, ikinci öğretim ya da çift anadal programından mezun oldukları, belirtilmez.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Mühendislik ve mimarlık programlarından mezun olacaklar için düzenlenecek olanlar hariç diplomalara unvan yazılmaz.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Lisans Programlarında diplomaya yazılacak mezuniyet tarihi ilgili yönetim kurulunun mezuniyet hakkında karar verdiği toplantı tarihidir. Lisans programlarından mezun olan öğrencilerin diplomaları akademik takvimde ilan edilen mezuniyet karar tarihlerinin sonunda düzenlenir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) Tezli Yüksek lisans, doktora ve sanatta yeterlik programlarında diplomaya yazılacak mezuniyet tarihi; Tezin sınav jüri komisyonu tarafından imzalı nüshasının teslim edildiği tarihtir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(5)Tezsiz yüksek lisans programlarında diplomaya yazılacak mezuniyet tarihi ilgili yönetim kurulunun mezuniyet hakkında karar verdiği toplantı tarihidir.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "(6)Diplomalar Fakültelerde Dekan ve Rektör, Konservatuarda Müdür ve Rektör, Enstitülerde Enstitü Müdürü ve Rektör, Rektörlüğe bağlı iken devredilen yüksekokullarda Üniversite Yönetim Kurulu tarafından görevlendirilen Müdür ve Rektör, İTÜ KKTC Yerleşkelerinde Yönetim Kurulu Başkanı ve Rektör tarafından imzalanır ve bir nüshası alınarak Rektörlük arşivinde saklanır.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "(7)Diplomada idarece bir hata yapıldığında arkasına şerh düşülerek yeniden diploma düzenlenir ve Rektörlük onayına sunulur. Hatalı diploma iptal edilerek Rektörlükçe saklanır. Rektörlük gerekli düzeltmeyi diploma defterinde de yapar.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "(8)Hatalı düzenlenen diplomalar imha edilmez. İptal şerhi konularak diploma numaralarının takip edildiği bir dosyada saklanır.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "(9)Mezun olan öğrencilere diploma haricinde bir mezuniyet belgesi düzenlenmez.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 8,
+     "gecici": false,
+     "baslik": "Diploma Dili",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "1)Lisans, yüksek lisans, doktora ve sanatta yeterlik programları için düzenlenecek diplomalar, Türkçe olarak düzenlenir. Metnin İngilizcesi de yazılır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "2) Önlisans diplomaları sadece Türkçe düzenlenir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 9,
+     "gecici": false,
+     "baslik": "Diploma Numaraları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Fakülte ve konservatuvardan mezun olan öğrencilere verilecek diplomaların numaraları, yıl ve ekteki (ek 1) tabloda numaralandırılan öğretim seviyesinin karşılığı olan numaradan sonra gelmek üzere, ekteki (ek2) tabloda kuruluş tarihleri göz önünde bulundurularak belirlenen sıra numarası gözetilerek verilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 10,
+     "gecici": false,
+     "baslik": "Diploma eki",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Diploma eki mezun olan tüm, lisans, yüksek lisans, doktora veya sanatta yeterlik öğrencilerine diplomalarıyla birlikle verilir. Diploma eki öğrencinin akademik durumunu gösteren bir belge olup. diploma yerine kullanılamaz. Diploma ekinde; Öğrenci İşleri Daire Başkanının adı, soyadı ve imzası, alt köşede Üniversitenin hologramı yer alır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 11,
+     "gecici": false,
+     "baslik": "Yandal Sertifikası",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Kayıtlı olduğu yandal programındaki bütün dersleri başarı ile tamamlayan öğrencilere yandal sertifikası verilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Kayıtlı olduğu çift anadal programından ilişiği kesilen öğrencilere de söz konusu programın yandal programının da yapılması ve yandal programının bütün derslerini başarı ile tamamlamaları ve talep etmeleri halinde \"Yandal Sertifikası” verilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Yandal Sertifikası’nın şekli ve boyutları üniversite senatosu tarafından belirlenir ve Rektör, Dekan, Müdür tarafından imzalanır.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) Yandal sertifikaları Türkçe olarak düzenlenir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 12,
+     "gecici": false,
+     "baslik": "Diploma, Diploma Eki ve Sertifikaların Teslimi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Diploma, Diploma Eki ve sertifikalar yalnızca hak sahiplerine ya da noter onaylı vekaletname ibraz eden vekillerine imza karşılığı teslim edilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2)Yabancı uyruklu öğrencilerin öğrenim durumlarına ilişkin belgeler ve diplomalar mezunların istekleri halinde Yüksek Öğretim Kurulu ve Dışişleri Bakanlığının aracılığıyla ilgili temsilciliklere iletilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3)Vefat eden mezun öğrencinin diploması, istekleri hâlinde ve belgelendirmek koşulu ile kanuni mirasçılarından ilk başvuruda bulunana verilir. Bu durum daha sonra başvuruda bulunan diğer kanuni mirasçılarına istekleri halinde yazı ile bildirilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 13,
+     "gecici": false,
+     "baslik": "Diploma defteri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Diploma defterinde:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a)T.C. Kimlik Numarası.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Adı ve soyadı.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Öğrenci numarası.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Baba adı.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) Ana adı.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e) Doğum yeri ve tarihi(gün/ay/yıl)",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "f) Bölüm ve/veya program /anabilim/anasanat dalının adı.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "g) Mezuniyet dönemi.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "h) Mezuniyet not ortalaması.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "ı) Mezuniyete ait yönetim kurulu kararı tarihi.(Mezuniyet tarihi)",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "i) Diploma numarası.",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "j) Teslim tarihi.",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "k) Teslim alanın imzası.",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "l) Cinsiyeti m)Sayfa numarası.",
+       "bentler": []
+      },
+      {
+       "no": 16,
+       "metin": "kısmı bulunur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 14,
+     "gecici": false,
+     "baslik": "Nüfus Kaydı Değişikliği",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Evlilik nedeniyle, mahkeme kararı veya vatandaşlığa girme vatandaşlıktan çıkma durumlarına dayalı nüfus kaydı değişikliğinin yapılabilmesi için mahkeme kararının onaylı sureti, evlilik cüzdanının fotokopisi veya nüfus kayıt örneği dilekçeye eklenerek, Öğrenci İşleri Daire Başkanlığına başvurulur. Nüfus kaydı değişiklikleri, Üniversite Yönetim kurulunun uygun kararı ile diplomanın arkasına gerekli açıklama yapılarak şerh düşülür ve tarih konularak Genel Sekreter tarafından imzalanır. Diploma defteri üzerinde de düzeltmeye ilişkin gerekli düzenleme yapılır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Başvuru tarihinde henüz diploma düzenlenmemiş ise Üniversitenin Öğrenci Bilgi Sistemi üzerinde gerekli değişiklikler yapılır ve düzenlenecek her türlü belge güncel bilgiler kullanılarak hazırlanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 15,
+     "gecici": false,
+     "baslik": "Diploma ve Sertifikaların Kaybedilmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Diploma ve sertifikalarını kaybeden, Ankara, İstanbul ve İzmir'de yayınlanan, ülke çapında dağıtımı yapılan yüksek trajlı bir gazetede kayıp ilanı verir. Bu ilanda kayıp edilen belgenin tam adı, nereden alındığı ve kaybedilmesinden dolayı geçersiz olduğu belirtilir. Belgesini kaybeden kişi Öğrenci İşleri Daire Başkanlığı’na başvuru dilekçesi, ilanın çıktığı gazete, nüfus cüzdanı fotokopisi ve belge harcının yatırıldığını gösteren banka dekontu ile başvurur.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Kayıtlar göz önünde tutularak müracaat incelenir ve dileğin kabul edilip edilmeyeceğine Üniversite Yönetim Kurulu karar verir. Talebin kabulü halinde diploma veya sertifikanın ikinci sureti hazırlanır. İkinci surete aslında bulunan kayıtlar ve varsa imza sahiplerinin ad ve soyadları yazılır. Bu suretle hazırlanan ikinci suretin altı o günkü Dekan/Müdür, İTÜ KKTC Yerleşkeleri Yönetim Kurulu Başkanı ve Rektör tarafından imzalanır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "3) Diplomasını ikiden fazla kaybedenler için başvuruları halinde diplomanın kaçıncı defa verildiği belirtilmek kaydıyla ikinci suret diploma düzenlenir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 16,
+     "gecici": false,
+     "baslik": "Diploma ve Sertifikaların Yenilenmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Kimlik ve mezuniyet belgelerinin korunmuş olması kaydıyla, yırtılan, herhangi bir nedenle tahrip olan veya zorunlu nedenlerle tümüyle yeniden düzenlenmesi gereken diploma ve sertifikaların yerine İkinci sureti düzenlenir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2)Diploma veya sertifikasında yer alan hataları değiştirmek isteyen kişi bir dilekçe ile Öğrenci İsleri Daire Başkanlığı'na başvurur. Dilekçeye diploma/sertifika, nüfus cüzdanı fotokopisi ve belge harcının yatırıldığını gösteren banka dekontu eklenir. Talep Üniversite Yönetim kurulunda değerlendirilir. Üniversite Yönetim kurulunun uygun kararı ile diploma veya sertifikanın \"İkinci sureti” hazırlanır. Aslında bulunan kayıtlar göz önüne alınarak hazırlanan ikinci suretinin altı o günkü Dekan/Müdür, İTÜ KKTC Yerleşkeleri Yönetim Kurulu Başkanı ve Rektör tarafından imzalanır. Düzenlenecek olan diploma/sertifikaya \"Yeniden Hazırlanmıştır\" ibaresi ve Üniversite Yönetim Kurulunun karar tarihi ve sayısı yazılır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 3,
+   "baslik": "ÜÇÜNCÜ BÖLÜM",
+   "altBaslik": "Çeşitli ve Son Hükümler",
+   "maddeler": [
+    {
+     "no": 17,
+     "gecici": false,
+     "baslik": "Uygulama ve hüküm bulunmayan haller",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(I) Üniversiteden mezun olanlara verilecek diploma, diploma eki ve sertifikalara ilişkin olarak ilgili mevzuatta ve Yüksek Öğretim Kurulu tarafından yapılacak değişikliklerden doğrudan uygulanabilir nitelikte olanlar bu yönergede değişiklik yapılmadan uygulanır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2)Bu Yönergede hüküm bulunmayan hallerde, ilgili diğer mevzuat hükümleri ile Yükseköğretim Kurulu ve Senato kararları uygulanır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "GEÇİCİ MADDE I- (I) Sakarya Üniversitesi'ne bağlanmadan önce Üniversitenin Sakarya ve Meslek Yüksek Okulundan, Sakarya Mühendislik Fakültesinden mezun olan öğrenciler ile Abant İzzet Baysal Üniversitesine bağlanmadan önce Üniversitenin Düzce Meslek Yüksekokulundan mezun olan öğrencilerin bu yönergede belirtilen tüm diploma işlemleri Rektörlük tarafından yapılır. Diplomalar Üniversite Yönetim Kurulu Kararı ile görevlendirilen Meslek Yüksekokul Müdürü/Fakülte Dekanı ve Rektör tarafından imzalanır.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(2) Mühendislik lisans programlarından 2006-2007 Eğitim-Öğretim yılı bahar(dahil)/2013-2014 Eğitim/Öğretim yılı güz (dahil) dönemleri arasında mezun olanlara “Mühendis”, Mimarlık lisans programından 2006-2007 Eğitim-Öğretim yılı bahar(dahil)/2013-2014 Eğitim/Öğretim yılı yaz öğretimi dahil mezun olanlara “Mimar” unvanı yazılması talebinde bulunanların ibraz ettikleri diplomalarına mezun olduğu tarih ve mezun olduğu mühendislik/mimarlık programının adı belirtilip “Mühendis/Mimar unvanı ile mezun olmuştur.” şerhi düşülerek Genel Sekreter tarafından imzalanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 18,
+     "gecici": false,
+     "baslik": "Yürürlük",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu yönerge Senatoda kabul edildiği tarihte yürürlüğe girer.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 19,
+     "gecici": false,
+     "baslik": "Yürütme",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu yönerge hükümlerini Rektör yürütür.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  }
+ ],
+ "atiflar": [
+  {
+   "tip": "tarihli_sayili",
+   "ham": "4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanunu",
+   "tarih": "4/11/1981",
+   "no": "2547",
+   "ad": "Yükseköğretim Kanunu",
+   "referansMadde": "43",
+   "kaynakMadde": 3
+  },
+  {
+   "tip": "sayili",
+   "ham": "2547 sayılı Yükseköğretim Kanunu",
+   "no": "2547",
+   "ad": "Yükseköğretim Kanunu",
+   "kaynakMadde": 3
+  }
+ ]
+}

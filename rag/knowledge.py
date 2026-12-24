@@ -33,6 +33,8 @@ class Knowledge:
     quotes: dict[str, list[tuple[str, str]]] = field(default_factory=dict)    # madde → [(kural, sadeleştirilmiş alıntı)]
 
     programs: dict[str, list[tuple[str, ...]]] = field(default_factory=dict)  # özel belge → onu andıran kelime kökleri
+    undergrad: set[str] = field(default_factory=set)                          # adında "lisans" geçen genel belgeler
+    graduate: list[tuple[str, ...]] = field(default_factory=list)             # lisansüstü düzeyinin kendi adları
 
 
     def off_program(self, question: str, law: str) -> bool:
@@ -42,6 +44,15 @@ class Knowledge:
             return False
         words = _words(question)
         return not any(_has(words, key) for key in keys)
+
+    def other_level(self, question: str, law: str) -> bool:
+        """Soru lisansüstünü anıyor, lisanstan söz etmiyor; belge ise yalnızca lisans öğrencileri için mi?"""
+        if law not in self.undergrad:
+            return False
+        words = _words(question)
+        plain = any(w.startswith("lisans") and not w.startswith("lisansüst") and words[i - 1: i] != ["yüksek"]
+                    for i, w in enumerate(words))
+        return not plain and any(_has(words, k) for k in self.graduate)
 
     def related(self, article: str, limit: int = 5) -> list[dict]:
         """Maddeyle birlikte okunması gereken diğer maddeler: ilişkisi ve kendi sözüyle ilgili hüküm."""
@@ -128,6 +139,43 @@ def derive_scope(docs: dict[str, dict]) -> dict[str, list[tuple[str, ...]]]:
     return out
 
 
+def level_keys(doc: dict, keys: list[tuple[str, ...]]) -> list[tuple[str, ...]]:
+    """Belgenin kapsam kelimelerinden, düzeyin kendi adı olanlar (belge adında, grubunda ya da önerilen kelimelerde geçer):
+    lisansüstü yönetmeliğinde "lisansüst", "doktor", "yüksek lisans"; "teslim" değil."""
+    p = doc.get("profil", {})
+    names = [_words(x) for x in (doc["baslik"], p.get("grup", ""), *p.get("anahtar", []))]
+    return [k for k in keys if any(_has(w, k) for w in names)]
+
+
+def parents(doc: dict, docs: dict[str, dict], scope: dict[str, list[tuple[str, ...]]]) -> list[str]:
+    """Senato esasının dayandığı yönetmelikler: adında ya da grubunda aynı düzeyi anan yönetmelik; genel belgede genel olanlar."""
+    if doc.get("profil", {}).get("genel"):
+        return [no for no, d in docs.items() if d.get("profil", {}).get("genel")]
+    name = _words(f"{doc['baslik']} {doc.get('profil', {}).get('grup', '')}")
+    return [no for no, keys in scope.items() if any(_has(name, k) for k in level_keys(docs[no], keys))]
+
+
+def inherit_scope(scope: dict[str, list[tuple[str, ...]]], docs: dict[str, dict],
+                  children: dict[str, dict]) -> dict[str, list[tuple[str, ...]]]:
+    """Senato esasları ve rehberler: adı ya da grubu bir yönetmeliğin düzeyini anıyorsa ("lisansüstü", "hazırlık") onun
+    kelimelerini devralır; kendi önerilen kelimeleri de eklenir. Genel belgeler ve hiç kelimesi olmayanlar listelenmez."""
+    usual = [_words(" ".join(r["alinti"] for r in a["kurallar"])) for no, d in docs.items()
+             if d.get("profil", {}).get("genel") for a in d["maddeler"].values()]
+    out = {}
+    for no, d in children.items():
+        p = d.get("profil", {})
+        if p.get("genel"):
+            continue
+        keys = {k for parent in parents(d, docs, scope) for k in scope[parent]}
+        for x in p.get("anahtar", []):
+            k = tuple(w[:6] for w in _words(x))
+            if k and sum(_has(t, k) for t in usual) <= 0.03 * len(usual):
+                keys.add(k)
+        if keys:
+            out[no] = sorted(keys)
+    return out
+
+
 def _article(ref: str) -> str:
     return ref.split("#")[0]
 
@@ -136,11 +184,17 @@ def load(path: Path = DIR) -> Knowledge:
     k = Knowledge()
     links: dict[str, list] = defaultdict(list)
     arts: dict[str, dict[str, int]] = defaultdict(lambda: defaultdict(int))
-    by_no = {f.stem: json.loads(f.read_text(encoding="utf-8")) for f in sorted(path.glob("[0-9]*.json"))}
+    by_no = {f.stem: json.loads(f.read_text(encoding="utf-8")) for f in sorted(path.glob("*.json")) if f.stem != "kapsam"}
     docs = list(by_no.values())
     scope = path / "kapsam.json"  # üretimde hesaplanır (derive_scope)
     if scope.exists():
         k.programs = {no: [tuple(x.split()) for x in v] for no, v in json.loads(scope.read_text(encoding="utf-8")).items()}
+    for no, d in by_no.items():
+        title = _words(d["baslik"])
+        if no not in k.programs and "lisans" in title:
+            k.undergrad.add(no)
+        if no.isdigit() and "lisansüstü" in title:
+            k.graduate += level_keys(d, k.programs.get(no, []))
     for d in docs:
         for pid, a in d["maddeler"].items():
             k.labels[pid] = (d["baslik"], a["etiket"])

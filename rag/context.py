@@ -81,6 +81,7 @@ def build_context(chunks: list[RetrievedChunk], max_chars: int = MAX_CONTEXT_CHA
         belge = m["baslik"].replace('"', "'")
         konu = (m.get("maddeBaslik") or "").replace('"', "'")
         konu = f' baslik="{konu}"' if konu else ""
+        konu += ' tur="web rehberi"' if m.get("tur") == "rehber" else ""
         block = (
             f'<kaynak no="{nos[source_label(rc)]}" belge="{belge}" madde="{_etiket(m)}"{konu}{xref}>\n'
             f"{_escape(label_items(rc.chunk.content))}\n</kaynak>"
@@ -98,6 +99,8 @@ REMINDER = """Yanıtlarken:
 - Soruda program adı geçmiyorsa yalnızca lisans yönetmeliğindeki (yoksa genel hükümdeki) kuralı yaz; diğer programların \
 sayılarını yazma.
 - Lisans yönetmeliğindeki kuralı yüksek lisans veya doktora sorusunun yanıtı olarak verme.
+- tur="web rehberi" olan kaynak bilgi sayfasıdır: yönetmelik veya Senato esası başka bir şey söylüyorsa onu yaz. \
+Kural hem esasta hem rehberde varsa esası kaynak göster; rehberi başvuru adımları ve belgeler için kullan.
 - Olumlu ve olumsuz fiilleri karıştırma (ödemek / ödememek, girmek / girmemek).
 - Aynı fiil veya durum bir maddenin birden çok bendinde farklı sonuca bağlanmışsa hepsini yaz; süreç aşamalıysa bütün \
 aşamaları koşullarıyla yaz.
@@ -121,9 +124,12 @@ def build_user_message(soru: str, chunks: list[RetrievedChunk]) -> str:
     return f"<kaynaklar>\n{build_context(chunks)}\n</kaynaklar>\n\n<soru>\n{_escape(soru)}\n</soru>{build_hints(soru, chunks)}\n\n{REMINDER}\n\n{NOTES}"
 
 
+_OFFICIAL = re.compile(r"https://(www\.mevzuat\.gov\.tr|(\w+\.)*itu\.edu\.tr)/")
+
+
 def _url(meta: dict) -> str:
     url = meta.get("kaynak") or ""
-    return url if url.startswith("https://www.mevzuat.gov.tr/") else ""
+    return url if _OFFICIAL.match(url) else ""
 
 
 def _cited(text: str) -> set[int]:
