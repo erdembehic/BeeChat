@@ -1,0 +1,173 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ ÖNLİSANS VE LİSANS MEZUNLARI DERECE BELİRLEME ESASLARI",
+ "maddeler": {
+  "derece-esaslar_madde_b1": {
+   "hash": "8cfeb6d3713b",
+   "etiket": "Esaslar",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "ön lisans öğrencisi",
+     "kosul": "kayıtlı olduğu programın ders planına göre ön lisans eğitimini tamamlamak",
+     "sonuc": "en fazla 4 yarıyılda (2 yıl) başarıyla tamamlamış olması gerekir",
+     "istisna": "hazırlık eğitiminde geçen süre ön lisans eğitim süresine dahil edilmez",
+     "alinti": "Kayıtlı oldukları programın ders planına göre ön lisans eğitimini en fazla 4 yarıyılda (2 yıl), lisans eğitimini en fazla 8 yarıyılda (4 yıl) başarı ile tamamlamış olması gerekmektedir. Hazırlık eğitiminde geçen süre ön lisans/lisans eğitim süresine dahil edilmez."
+    },
+    {
+     "kime": "lisans öğrencisi",
+     "kosul": "kayıtlı olduğu programın ders planına göre lisans eğitimini tamamlamak",
+     "sonuc": "en fazla 8 yarıyılda (4 yıl) başarıyla tamamlamış olması gerekir",
+     "istisna": "hazırlık eğitiminde geçen süre lisans eğitim süresine dahil edilmez",
+     "alinti": "Kayıtlı oldukları programın ders planına göre ön lisans eğitimini en fazla 4 yarıyılda (2 yıl), lisans eğitimini en fazla 8 yarıyılda (4 yıl) başarı ile tamamlamış olması gerekmektedir. Hazırlık eğitiminde geçen süre ön lisans/lisans eğitim süresine dahil edilmez."
+    },
+    {
+     "kime": "yatay ve dikey geçiş öğrencisi",
+     "kosul": "değerlendirilmek",
+     "sonuc": "önceki öğrenim süreleri de süre hesabına sayılacaktır",
+     "istisna": "",
+     "alinti": "Yatay ve dikey geçiş öğrencilerinin değerlendirilmesinde, önceki öğrenim süreleri de süre hesabına sayılacaktır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "dereceye girmek",
+     "sonuc": "en az 4 yarıyıl İTÜ’de öğrenim görmesi gerekir",
+     "istisna": "",
+     "alinti": "En az 4 yarıyıl İTÜ’de öğrenim görmesi gerekmektedir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "derecenin belirlendiği akademik yılın tüm güz ve bahar dönemi mezunlarının aritmetik not ortalamasına eşit veya üstünde not ortalamasına sahip olmak",
+     "sonuc": "dereceye girmesi gerekir",
+     "istisna": "",
+     "alinti": "Derecenin belirlendiği akademik yılın tüm güz ve bahar dönemi mezunlarının aritmetik not ortalamasına eşit veya üstünde not ortalamasına sahip olması gerekmektedir."
+    },
+    {
+     "kime": "çift anadal programında (ÇAP) öğrenci",
+     "kosul": "2. anadal programını birinci anadal ile birlikte 4 yılda (8 yarıyıl) tamamlamak ve en fazla 50.00 kredilik ders almak",
+     "sonuc": "dereceye girebilir",
+     "istisna": "",
+     "alinti": "Çift anadal programında(ÇAP),“En fazla 50.00 kredilik ders alarak 2.anadal programını birinci anadal ile birlikte 4 yılda ( 8 yarıyıl) tamamlayan"
+    },
+    {
+     "kime": "çift anadal programında (ÇAP) öğrenci",
+     "kosul": "2. anadal programını en fazla 5 yılda (10 yarıyıl) tamamlamak ve 50.00 üzerinde kredi almak",
+     "sonuc": "birinci ve ikinci anadallarının ortalamalarından oluşan üniversite genel not ortalaması ile 2. anadal programında değerlendirilir",
+     "istisna": "",
+     "alinti": "Çift Anadal Programında(ÇAP) 50.00 üzerinde kredi alarak, 2.anadal programını en fazla 5 yılda ( 10 yarıyıl) tamamlayan Çift Anadal Programı (ÇAP) öğrencilerinin, birinci ve ikinci anadallarının ortalamalarından oluşan üniversite genel not ortalaması ile 2.anadal programında değerlendirilir."
+    },
+    {
+     "kime": "ÇAP öğrencisi",
+     "kosul": "a) ve b) maddelerinde belirtilen süreler",
+     "sonuc": "ÇAP öğrencisinin lisans öğreniminde ilk defa ders almaya başladığı dönemden itibaren hesap edilir",
+     "istisna": "",
+     "alinti": "a) ve b) maddelerinde belirtilen süreler, ÇAP öğrencisinin lisans öğreniminde ilk defa ders almaya başladığı dönemden itibaren hesap edilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "derece belirlenirken not ortalamasının eşitliği halinde",
+     "sonuc": "aynı derece verilir",
+     "istisna": "",
+     "alinti": "Derece belirlenirken not ortalamasının eşitliği halinde aynı derece verilir."
+    },
+    {
+     "kime": "Uluslararası Ortak Lisans Programlarında (UOLP) öğrenci",
+     "kosul": "derece belirlenmek",
+     "sonuc": "ortak kurumdan genel not ortalamasını gösteren not durum belgesi (transkript) gelmesi gerekir",
+     "istisna": "",
+     "alinti": "Uluslararası Ortak Lisans Programlarında (UOLP) derece belirlenmesi için ortak kurumdan genel not ortalamasını gösterir not durum belgesi (transkript) gelmesi gerekmektedir."
+    },
+    {
+     "kime": "Uluslararası Ortak Lisans Programlarında (UOLP) öğrenci",
+     "kosul": "derece belirlenmek",
+     "sonuc": "öğrencinin üniversitemizdeki genel not ortalaması ile ortak kurumdaki genel not ortalamasının aritmetik not ortalaması dikkate alınır",
+     "istisna": "",
+     "alinti": "Derece belirlenirken öğrencinin üniversitemizdeki genel not ortalaması ile ortak kurumdaki genel not ortalamasının aritmetik not ortalaması dikkate alınır."
+    },
+    {
+     "kime": "Uluslararası Ortak Lisans Programlarında (UOLP) öğrenci",
+     "kosul": "ortak kurumdaki genel not ortalaması dörtlük not sistemi olmaması halinde",
+     "sonuc": "dörtlük not ortalamasına çevrilir",
+     "istisna": "",
+     "alinti": "Ortak kurumdaki genel not ortalaması dörtlük not sistemi olmaması halinde dörtlük not ortalamasına çevrilir."
+    },
+    {
+     "kime": "ön lisans öğrencisi",
+     "kosul": "kayıtlı olduğu programın ders planına göre ön lisans eğitimini tamamlamak",
+     "sonuc": "en fazla 4 yarıyılda (2 yıl) başarıyla tamamlamış olması gerekmektedir",
+     "istisna": "hazırlık eğitiminde geçen süre ön lisans eğitim süresine dahil edilmez",
+     "alinti": "Kayıtlı oldukları programın ders planına göre ön lisans eğitimini en fazla 4 yarıyılda (2 yıl), lisans eğitimini en fazla 8 yarıyılda (4 yıl) başarı ile tamamlamış olması gerekmektedir. Hazırlık eğitiminde geçen süre ön lisans/lisans eğitim süresine dahil edilmez."
+    },
+    {
+     "kime": "lisans öğrencisi",
+     "kosul": "kayıtlı olduğu programın ders planına göre lisans eğitimini tamamlamak",
+     "sonuc": "en fazla 8 yarıyılda (4 yıl) başarıyla tamamlamış olması gerekmektedir",
+     "istisna": "hazırlık eğitiminde geçen süre lisans eğitim süresine dahil edilmez",
+     "alinti": "Kayıtlı oldukları programın ders planına göre ön lisans eğitimini en fazla 4 yarıyılda (2 yıl), lisans eğitimini en fazla 8 yarıyılda (4 yıl) başarı ile tamamlamış olması gerekmektedir. Hazırlık eğitiminde geçen süre ön lisans/lisans eğitim süresine dahil edilmez."
+    },
+    {
+     "kime": "çift anadal programı (ÇAP) öğrencisi",
+     "kosul": "dereceye girmek",
+     "sonuc": "birinci ve ikinci anadallarının ortalamalarından oluşan üniversite genel not ortalaması ile 2. anadal programında değerlendirilir",
+     "istisna": "ÇAP'ta en fazla 50.00 kredilik ders alarak 2. anadal programını birinci anadal ile birlikte 4 yılda (8 yarıyıl) tamamlayan öğrenci",
+     "alinti": "b) Çift Anadal Programında(ÇAP) 50.00 üzerinde kredi alarak, 2.anadal programını en fazla 5 yılda ( 10 yarıyıl) tamamlayan Çift Anadal Programı (ÇAP) öğrencilerinin, birinci ve ikinci anadallarının ortalamalarından oluşan üniversite genel not ortalaması ile 2.anadal programında değerlendirilir."
+    },
+    {
+     "kime": "çift anadal programı (ÇAP) öğrencisi",
+     "kosul": "dereceye girmek ve 50.00 üzerinde kredi alarak 2. anadal programını en fazla 5 yılda (10 yarıyıl) tamamlamak",
+     "sonuc": "birinci ve ikinci anadallarının ortalamalarından oluşan üniversite genel not ortalaması ile 2. anadal programında değerlendirilir",
+     "istisna": "",
+     "alinti": "b) Çift Anadal Programında(ÇAP) 50.00 üzerinde kredi alarak, 2.anadal programını en fazla 5 yılda ( 10 yarıyıl) tamamlayan Çift Anadal Programı (ÇAP) öğrencilerinin, birinci ve ikinci anadallarının ortalamalarından oluşan üniversite genel not ortalaması ile 2.anadal programında değerlendirilir."
+    },
+    {
+     "kime": "Uluslararası Ortak Lisans Programı (UOLP) öğrencisi",
+     "kosul": "derece belirlenmek",
+     "sonuc": "ortak kurumdan genel not ortalamasını gösteren not durum belgesi (transkript) gelmesi gerekmektedir; öğrencinin üniversitemizdeki genel not ortalaması ile ortak kurumdaki genel not ortalamasının aritmetik not ortalaması dikkate alınır",
+     "istisna": "ortak kurumdaki genel not ortalaması dörtlük not sistemi olmaması halinde dörtlük not ortalamasına çevrilir",
+     "alinti": "Uluslararası Ortak Lisans Programlarında (UOLP) derece belirlenmesi için ortak kurumdan genel not ortalamasını gösterir not durum belgesi (transkript) gelmesi gerekmektedir. Derece belirlenirken öğrencinin üniversitemizdeki genel not ortalaması ile ortak kurumdaki genel not ortalamasının aritmetik not ortalaması dikkate alınır. Ortak kurumdaki genel not ortalaması dörtlük not sistemi olmaması halinde dörtlük not ortalamasına çevrilir."
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "bu esasların yürürlüğe girmesi",
+     "sonuc": "Üniversite Senatosunun 15.06.2017 günlü, 654 sayılı toplantısında kabul edilerek yürürlüğe girmiştir",
+     "istisna": "",
+     "alinti": "Bu esaslar, Üniversite Senatosunun 15.06.2017 günlü, 654 sayılı toplantısında kabul edilerek yürürlüğe girmiştir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "En çok kaç yarıyılda okulumu bitirmem lazım?",
+     "kural": 1
+    },
+    {
+     "soru": "Hazırlık yılı süresi sayılır mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Başka okuldan geçiş yaparsam eski sürem sayılır mı?",
+     "kural": 3
+    },
+    {
+     "soru": "İTÜ'de en az kaç yarıyıl okumam gerekiyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Not ortalamam eşitse aynı derece mi alırım?",
+     "kural": 9
+    },
+    {
+     "soru": "İki anadallıyım, dereceye girmek için ne yapmalıyım?",
+     "kural": 6
+    },
+    {
+     "soru": "Çift anadalda 50 krediden fazla alırsam ne olur?",
+     "kural": 7
+    },
+    {
+     "soru": "Ortak lisans programında transkript lazım mı?",
+     "kural": 10
+    }
+   ]
+  }
+ },
+ "baglar": []
+}

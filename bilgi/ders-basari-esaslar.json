@@ -1,0 +1,1158 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ DERS BAŞARI ÖLÇME VE DEĞERLENDİRME SENATO ESASLARI",
+ "maddeler": {
+  "ders-basari-esaslar_madde_1": {
+   "hash": "3fc0fe474f7d",
+   "etiket": "Madde 1",
+   "baslik": "Amaç",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Fakülteleri, Türk Musikisi Devlet Konservatuvarı, Lisansüstü Eğitim Enstitüsü, Yabancı Diller Yüksekokulu ve Siber Güvenlik Meslek Yüksekokulu",
+     "kosul": "ön lisans, lisans ve lisansüstü öğretim programlarındaki derslerin ölçme ve değerlendirme uygulamaları",
+     "sonuc": "Yükseköğretim Kurumu Ön lisans, Lisans, Lisansüstü Eğitim ve Öğretim Yönetmeliği ile İstanbul Teknik Üniversitesi Ön lisans, Lisans, Lisansüstü Eğitim ve Öğretim Yönetmeliği’nde belirtilmiş ilkeler çerçevesinde Senato Esasları tarafından tanımlanır",
+     "istisna": "",
+     "alinti": "Senato Esasları, İstanbul Teknik Üniversitesi Fakülteleri, Türk Musikisi Devlet Konservatuvarı, Lisansüstü Eğitim Enstitüsü, Yabancı Diller Yüksekokulu ve Siber Güvenlik Meslek Yüksekokulu tarafından yürütülen ön lisans, lisans ve lisansüstü öğretim programlarındaki derslerin ölçme ve değerlendirme uygulama esaslarını, Yükseköğretim Kurumu Ön lisans, Lisans, Lisansüstü Eğitim ve Öğretim Yönetmeliği ile İstanbul Teknik Üniversitesi Ön lisans, Lisans, Lisansüstü Eğitim ve Öğretim Yönetmeliği’nde belirtilmiş ilkeler çerçevesinde tanımlar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ders notları nasıl hesaplanacak?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınav kuralları kim tarafından belirleniyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu kurallar hangi okullarda geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "Ders değerlendirmesi nasıl yapılacak?",
+     "kural": 1
+    },
+    {
+     "soru": "Ön lisans dersleri de bu kapsamda mı?",
+     "kural": 1
+    }
+   ]
+  },
+  "ders-basari-esaslar_madde_2": {
+   "hash": "6f8bc64d1563",
+   "etiket": "Madde 2",
+   "baslik": "Kapsam",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi'ne bağlı Fakülteler",
+     "kosul": "",
+     "sonuc": "Bu esasların kapsamına girer",
+     "istisna": "",
+     "alinti": "Esaslar, İstanbul Teknik Üniversitesi’ne bağlı Fakülteler, Türk Musikisi Devlet Konservatuvarı, Lisansüstü Eğitim Enstitüsü, Yabancı Diller Yüksekokulu ve Siber Güvenlik Meslek Yüksekokulunu kapsar."
+    },
+    {
+     "kime": "Türk Musikisi Devlet Konservatuvarı",
+     "kosul": "",
+     "sonuc": "Bu esasların kapsamına girer",
+     "istisna": "",
+     "alinti": "Esaslar, İstanbul Teknik Üniversitesi’ne bağlı Fakülteler, Türk Musikisi Devlet Konservatuvarı, Lisansüstü Eğitim Enstitüsü, Yabancı Diller Yüksekokulu ve Siber Güvenlik Meslek Yüksekokulunu kapsar."
+    },
+    {
+     "kime": "Lisansüstü Eğitim Enstitüsü",
+     "kosul": "",
+     "sonuc": "Bu esasların kapsamına girer",
+     "istisna": "",
+     "alinti": "Esaslar, İstanbul Teknik Üniversitesi’ne bağlı Fakülteler, Türk Musikisi Devlet Konservatuvarı, Lisansüstü Eğitim Enstitüsü, Yabancı Diller Yüksekokulu ve Siber Güvenlik Meslek Yüksekokulunu kapsar."
+    },
+    {
+     "kime": "Yabancı Diller Yüksekokulu",
+     "kosul": "",
+     "sonuc": "Bu esasların kapsamına girer",
+     "istisna": "",
+     "alinti": "Esaslar, İstanbul Teknik Üniversitesi’ne bağlı Fakülteler, Türk Musikisi Devlet Konservatuvarı, Lisansüstü Eğitim Enstitüsü, Yabancı Diller Yüksekokulu ve Siber Güvenlik Meslek Yüksekokulunu kapsar."
+    },
+    {
+     "kime": "Siber Güvenlik Meslek Yüksekokulu",
+     "kosul": "",
+     "sonuc": "Bu esasların kapsamına girer",
+     "istisna": "",
+     "alinti": "Esaslar, İstanbul Teknik Üniversitesi’ne bağlı Fakülteler, Türk Musikisi Devlet Konservatuvarı, Lisansüstü Eğitim Enstitüsü, Yabancı Diller Yüksekokulu ve Siber Güvenlik Meslek Yüksekokulunu kapsar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu kurallar hangi okullarda geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "Konservatuvar bu esasların içinde mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Enstitü bu esaslara dahil mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Yüksekokullar bu esasları takip eder mi?",
+     "kural": 4
+    },
+    {
+     "soru": "Meslek yüksekokulu bu esasların kapsamında mı?",
+     "kural": 5
+    }
+   ]
+  },
+  "ders-basari-esaslar_madde_3": {
+   "hash": "c0a39eed35b8",
+   "etiket": "Madde 3",
+   "baslik": "Dayanak",
+   "kurallar": [
+    {
+     "kime": "Esaslar",
+     "kosul": "",
+     "sonuc": "İTÜ Lisans Eğitim ve Öğretim Yönetmeliği ve İTÜ Lisansüstü Eğitim ve Öğretim Yönetmeliğine dayanılarak hazırlanmıştır",
+     "istisna": "",
+     "alinti": "Esaslar, İTÜ Lisans Eğitim ve Öğretim Yönetmeliği, İTÜ Lisansüstü Eğitim ve Öğretim Yönetmeliğine dayanılarak hazırlanmıştır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Lisans dersleri hangi yönetmelikle hazırlanıyor?",
+     "kural": null
+    },
+    {
+     "soru": "Lisansüstü dersler için hangi yönetmelik geçerli?",
+     "kural": null
+    },
+    {
+     "soru": "Bu esasların dayanak kaynağı nedir?",
+     "kural": null
+    },
+    {
+     "soru": "Lisans ve lisansüstü eğitim için hangi yönetmelikler baz alınmış?",
+     "kural": null
+    },
+    {
+     "soru": "Ders başarısı esasları hangi kurallara dayanıyor?",
+     "kural": null
+    }
+   ]
+  },
+  "ders-basari-esaslar_madde_4": {
+   "hash": "c5de789185f8",
+   "etiket": "Madde 4",
+   "baslik": "Tanımlar",
+   "kurallar": [
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "Üniversite, İstanbul Teknik Üniversitesi anlamına gelir.",
+     "istisna": "",
+     "alinti": "Üniversite: İstanbul Teknik Üniversitesini,"
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "Senato, İstanbul Teknik Üniversitesi Senatosu anlamına gelir.",
+     "istisna": "",
+     "alinti": "Senato: İstanbul Teknik Üniversitesi Senatosunu,"
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "Öğretim, yönetmelikteki tüm eğitim öğretim etkinlikleri anlamına gelir.",
+     "istisna": "",
+     "alinti": "Öğretim: Yönetmelikteki tüm eğitim öğretim etkinliklerini,"
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "Akademik Yarıyıl, Senato tarafından kabul edilen bir akademik takvim yarıyılı anlamına gelir.",
+     "istisna": "",
+     "alinti": "Akademik Yarıyıl: Senato tarafından kabul edilen bir akademik takvim yarıyılını,"
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "Program, ön lisans, lisans, yüksek lisans, doktora veya sanatta yeterlik unvanlarına yönelik belirli sayıda ve belirli içerikte zorunlu ve seçmeli dersler ile doktora yeterlik/sanatta ön yeterlik sınavı, tez ve uygulamalarını ifade eder.",
+     "istisna": "",
+     "alinti": "Program: Ön lisans, Lisans, Yüksek lisans, doktora veya sanatta yeterlik unvanlarına yönelik belirli sayıda ve belirli içerikte zorunlu ve seçmeli dersler ile doktora yeterlik/sanatta ön yeterlik sınavı, tez ve uygulamalarını,"
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "Havuz Dersleri, birden fazla Fakülte Programının ders planında bulunan, tek bir Akademik birim tarafından verilen ve bir koordinatör tarafından yürütülen zorunlu dersler anlamına gelir.",
+     "istisna": "",
+     "alinti": "Havuz Dersleri: Birden fazla Fakülte Programının ders planında bulunan, tek bir Akademik birim tarafından verilen ve bir koordinatör tarafından yürütülen zorunlu dersleri,"
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "Havuz Laboratuvar Dersleri, birden fazla Fakülte Programının ders planında bulunan, tek bir Akademik birim tarafından verilen, bir koordinatör tarafından yürütülen, yalnızca laboratuvar saati olan zorunlu dersler anlamına gelir.",
+     "istisna": "",
+     "alinti": "Havuz Laboratuvar Dersleri: Birden fazla Fakülte Programının ders planında bulunan, tek bir Akademik birim tarafından verilen, bir koordinatör tarafından yürütülen, yalnızca laboratuvar saati olan zorunlu dersleri,"
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "Yarı Havuz Dersleri, birden fazla Fakülte Programının ders planında bulunan ve farklı Akademik Birimler tarafından yürütülen ortak dersler anlamına gelir.",
+     "istisna": "",
+     "alinti": "Yarı Havuz Dersleri: Birden fazla Fakülte Programının ders planında bulunan ve farklı Akademik Birimler tarafından yürütülen ortak dersleri,"
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "Dersin Öğrenme Kazanımları, bir öğrencinin bir dersi öğrenme sürecinin sonunda, bilmesi, yapması ve uygulaması gereken bilgi, beceri ya da tutumları anlamına gelir.",
+     "istisna": "",
+     "alinti": "Dersin Öğrenme Kazanımları: Bir öğrencinin bir dersi öğrenme sürecinin sonunda, bilmesi, yapması ve uygulaması gereken bilgi, beceri ya da tutumları,"
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "Dijital Ders Dosyası, birimler tarafından kurumsal dijital arşiv platformlarında depolanan dersin dijital dosyası anlamına gelir.",
+     "istisna": "",
+     "alinti": "Dijital Ders Dosyası: Birimler tarafından kurumsal dijital arşiv platformlarında depolanan dersin dijital dosyasını,"
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "Biçimlendirici-Geliştirici Değerlendirme Yöntemleri, öğrenciye süreç içinde geri bildirim verilen ve ödev/projenin süreç içinde biçimlendirilmesini sağlayan değerlendirme türü anlamına gelir.",
+     "istisna": "",
+     "alinti": "Biçimlendirici-Geliştirici Değerlendirme Yöntemleri: Öğrenciye süreç içinde geri bildirim verilen ve ödev/projenin süreç içinde biçimlendirilmesini sağlayan değerlendirme türünü,"
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "Genel Değerlendirme Yöntemleri, bir eğitsel aktivitenin sonunda öğrencinin kazanımlarının sınav/ödev/sözlü gibi değerlendirme yöntemleri ile ölçülmesi ve değerlendirilmesi anlamına gelir.",
+     "istisna": "",
+     "alinti": "Genel Değerlendirme Yöntemleri: Bir eğitsel aktivitenin sonunda öğrencinin kazanımlarının sınav/ödev/sözlü gibi değerlendirme yöntemleri ile ölçülmesi ve değerlendirilmesini,"
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "MT, Mühendislik Tasarımı derslerini ifade eder.",
+     "istisna": "",
+     "alinti": "MT: Mühendislik Tasarımı derslerini,"
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "TM, Temel Mühendislik derslerini ifade eder.",
+     "istisna": "",
+     "alinti": "TM: Temel Mühendislik derslerini,"
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "TB, Temel Bilim derslerini ifade eder.",
+     "istisna": "",
+     "alinti": "TB: Temel Bilim derslerini,"
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "ITB, İnsan ve Toplum Bilimleri derslerini ifade eder.",
+     "istisna": "",
+     "alinti": "ITB: İnsan ve Toplum Bilimleri derslerini,"
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "Tasarım Projesi Dersleri, Tasarım Projesi I ve Tasarım Projesi II derslerini ifade eder.",
+     "istisna": "",
+     "alinti": "Tasarım Projesi Dersleri: Tasarım Projesi I ve Tasarım Projesi II derslerini,"
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "Ninova, Öğrenme Yönetim Sistemi anlamına gelir.",
+     "istisna": "",
+     "alinti": "Ninova: Öğrenme Yönetim Sistemini,"
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "Kepler, Öğrenci Bilgi Sistemi anlamına gelir.",
+     "istisna": "",
+     "alinti": "Kepler: Öğrenci Bilgi Sistemini,"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Üniversite kelimesi nereyi ifade ediyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Senato kimdir?",
+     "kural": 2
+    },
+    {
+     "soru": "Öğretim neyi kapsıyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Akademik yarıyıl nasıl belirleniyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Program ne anlama geliyor?",
+     "kural": 5
+    },
+    {
+     "soru": "Havuz dersi nedir?",
+     "kural": 6
+    },
+    {
+     "soru": "Havuz laboratuvar dersi neye işaret ediyor?",
+     "kural": 7
+    },
+    {
+     "soru": "Yarı havuz dersi nedir?",
+     "kural": 8
+    },
+    {
+     "soru": "Dersin öğrenme kazanımları ne demek?",
+     "kural": 9
+    },
+    {
+     "soru": "Dijital ders dosyası nerede tutuluyor?",
+     "kural": 10
+    }
+   ]
+  },
+  "ders-basari-esaslar_madde_5": {
+   "hash": "68ca14da5911",
+   "etiket": "Madde 5",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Mühendislik Tasarımı Dersleri (MT)",
+     "kosul": "",
+     "sonuc": "Mühendislik tasarımı kavramı ve tasarım unsurlarını öğreten derslerdir; genel olarak tasarım süreci, tasarım faaliyetleri ve tasarım geliştirme süreçlerinin tanıtılması ve öğretilmesi amaçlanmaktadır.",
+     "istisna": "",
+     "alinti": "Mühendislik Tasarımı Dersleri (MT): Mühendislik tasarımı kavramı ve tasarım unsurlarını öğreten derslerdir. Bu kapsamda genel olarak tasarım süreci, tasarım faaliyetleri ve tasarım geliştirme süreçlerinin tanıtılması ve öğretilmesi amaçlanmaktadır."
+    },
+    {
+     "kime": "Mühendislik Tasarımı Dersleri (MT) derslerinin içerikleri",
+     "kosul": "",
+     "sonuc": "En az bir tasarım bileşeni bulunması gerekmektedir.",
+     "istisna": "",
+     "alinti": "Mühendislik tasarım kavramını öğretmeyi amaçlayan bu derslerin içeriklerinde en az bir tasarım bileşeni bulunması gerekmektedir."
+    },
+    {
+     "kime": "Mühendislik Tasarımı Dersleri (MT)",
+     "kosul": "Dersin başarı değerlendirilmesinde yarıyıl içi çalışması olarak",
+     "sonuc": "Yarıyıl boyunca öğrenciye geri bildirim verilen (Biçimlendirici-Geliştirici değerlendirme) ve öğrencinin tasarım becerilerini geliştirmeye yönelik ödev/projeler verilir.",
+     "istisna": "",
+     "alinti": "Dersin başarı değerlendirilmesinde yarıyıl içi çalışması olarak, yarıyıl boyunca öğrenciye geri bildirim verilen (Biçimlendirici-Geliştirici değerlendirme) ve öğrencinin tasarım becerilerini geliştirmeye yönelik ödev/projeler verilir."
+    },
+    {
+     "kime": "Biçimlendirici-Geliştirici değerlendirmelere ilişkin geri bildirim",
+     "kosul": "",
+     "sonuc": "Öğrencilerin çalışma stratejilerini değiştirmeleri için bilgilerindeki boşlukları belirlemelerine yardımcı olmayı amaçlamaktadır.",
+     "istisna": "",
+     "alinti": "Biçimlendirici-Geliştirici değerlendirmelere ilişkin geri bildirim, öğrencilerin çalışma stratejilerini değiştirmeleri için bilgilerindeki boşlukları belirlemelerine yardımcı olmayı amaçlamaktadır."
+    },
+    {
+     "kime": "Mühendislik Tasarımı Dersleri (MT)",
+     "kosul": "",
+     "sonuc": "Ek olarak Genel Değerlendirme yöntemleri de kullanılır.",
+     "istisna": "",
+     "alinti": "Bu derslerde ek olarak Genel Değerlendirme yöntemleri de kullanılır."
+    },
+    {
+     "kime": "Temel Bilim Dersleri (TB) ve Temel Mühendislik (TM) Dersleri",
+     "kosul": "Başarı değerlendirilmesinde",
+     "sonuc": "Genel Değerlendirme Yöntemleri kullanılır.",
+     "istisna": "",
+     "alinti": "Bu derslerin başarı değerlendirilmesinde Genel Değerlendirme Yöntemleri kullanılır."
+    },
+    {
+     "kime": "Dersi veren Öğretim Üyesi (Temel Bilim Dersleri ve Temel Mühendislik Dersleri)",
+     "kosul": "Başarı değerlendirmesine Biçimlendirici-Geliştirici Değerlendirme Yöntemlerinden eklemek istiyorsa",
+     "sonuc": "Ekleyebilir.",
+     "istisna": "",
+     "alinti": "Dersi veren Öğretim Üyesi başarı değerlendirmesine Biçimlendirici-Geliştirici Değerlendirme Yöntemlerinden de ekleyebilir."
+    },
+    {
+     "kime": "İnsan ve Toplum Bilimleri Dersleri (ITB)",
+     "kosul": "",
+     "sonuc": "Tarih, ahlak felsefesi, sanat felsefesi, siyaset felsefesi ve kuramı, bilim ve teknoloji felsefesi gibi alanlarda geleneksel analiz, teknik ve yaklaşımlarla verilen seçmeli derslerdir.",
+     "istisna": "",
+     "alinti": "İnsan ve Toplum Bilimleri Dersleri (ITB): İnsan ve toplum bilimleri dersleri, tarih, ahlak felsefesi, sanat felsefesi, siyaset felsefesi ve kuramı, bilim ve teknoloji felsefesi gibi alanlarda geleneksel analiz, teknik ve yaklaşımlarla verilen seçmeli derslerdir."
+    },
+    {
+     "kime": "İnsan ve Toplum Bilimleri Dersleri (ITB)",
+     "kosul": "Başarı değerlendirilmesinde",
+     "sonuc": "Genel Değerlendirme Yöntemleri kullanılır.",
+     "istisna": "",
+     "alinti": "Bu derslerin başarı değerlendirilmesinde Genel Değerlendirme Yöntemleri kullanılır."
+    },
+    {
+     "kime": "Dersi veren Öğretim Üyesi (İnsan ve Toplum Bilimleri Dersleri)",
+     "kosul": "Başarı değerlendirmesine Biçimlendirici-Geliştirici Değerlendirme Yöntemlerinden eklemek istiyorsa",
+     "sonuc": "Ekleyebilir.",
+     "istisna": "",
+     "alinti": "Dersi veren Öğretim Üyesi başarı değerlendirmesine Biçimlendirici-Geliştirici Değerlendirme Yöntemlerinden de ekleyebilir."
+    },
+    {
+     "kime": "Sanat Dersleri (SNT)",
+     "kosul": "",
+     "sonuc": "Güzel sanatlar bölümü tarafından verilen seçmeli derslerdir.",
+     "istisna": "",
+     "alinti": "Sanat Dersleri (SNT): Güzel sanatlar bölümü tarafından verilen seçmeli derslerdir."
+    },
+    {
+     "kime": "Sanat Dersleri (SNT)",
+     "kosul": "Başarı değerlendirilmesinde",
+     "sonuc": "Genel Değerlendirme Yöntemleri kullanılır.",
+     "istisna": "",
+     "alinti": "Bu derslerin başarı değerlendirilmesinde Genel Değerlendirme Yöntemleri kullanılır."
+    },
+    {
+     "kime": "Dersi veren Öğretim Üyesi (Sanat Dersleri)",
+     "kosul": "Başarı değerlendirmesine Biçimlendirici-Geliştirici Değerlendirme Yöntemlerinden eklemek istiyorsa",
+     "sonuc": "Ekleyebilir.",
+     "istisna": "",
+     "alinti": "Dersi veren Öğretim Üyesi başarı değerlendirmesine Biçimlendirici-Geliştirici Değerlendirme Yöntemlerinden de ekleyebilir."
+    },
+    {
+     "kime": "Beden Eğitimi Dersleri (BEB)",
+     "kosul": "",
+     "sonuc": "Beden Eğitimi Bölümü tarafından yürütülen teorik veya uygulamalı derslerdir.",
+     "istisna": "",
+     "alinti": "Beden Eğitimi Dersleri (BEB): Beden Eğitimi Bölümü tarafından yürütülen teorik veya uygulamalı derslerdir."
+    },
+    {
+     "kime": "Yabancı Dil Dersleri",
+     "kosul": "",
+     "sonuc": "Yabancı Diller Yüksekokulu tarafından öğrencilerin dil becerilerini geliştirmek üzere verilen zorunlu veya seçmeli derslerdir.",
+     "istisna": "",
+     "alinti": "Yabancı Dil Dersleri: Yabancı Diller Yüksekokulu tarafından öğrencilerin dil becerilerini geliştirmek üzere verilen zorunlu veya seçmeli derslerdir."
+    },
+    {
+     "kime": "Yabancı Dil Dersleri",
+     "kosul": "Başarı değerlendirmesinde",
+     "sonuc": "Genel ve Biçimlendirici-Geliştirici Değerlendirme Yöntemleri birlikte kullanılır.",
+     "istisna": "",
+     "alinti": "Bu derslerin başarı değerlendirmesinde Genel ve Biçimlendirici-Geliştirici Değerlendirme Yöntemleri birlikte kullanılır."
+    },
+    {
+     "kime": "Atatürk İlkeleri ve İnkılap Tarihi Dersleri (ATA)",
+     "kosul": "",
+     "sonuc": "Rektörlüğe bağlı Atatürk İlkeleri ve İnkılap Tarihi Bölümü tarafından yürütülen teorik derslerdir.",
+     "istisna": "",
+     "alinti": "Atatürk İlkeleri ve İnkılap Tarihi Dersleri (ATA): Rektörlüğe bağlı Atatürk İlkeleri ve İnkılap Tarihi Bölümü tarafından yürütülen teorik derslerdir."
+    },
+    {
+     "kime": "Atatürk İlkeleri ve İnkılap Tarihi Dersleri (ATA)",
+     "kosul": "Başarı değerlendirilmesinde",
+     "sonuc": "Genel Değerlendirme Yöntemleri kullanılır.",
+     "istisna": "",
+     "alinti": "Bu derslerin başarı değerlendirilmesinde Genel Değerlendirme Yöntemleri kullanılır."
+    },
+    {
+     "kime": "Atatürk İlkeleri ve İnkılap Tarihi Dersleri (ATA)",
+     "kosul": "Başarı değerlendirmesine Biçimlendirici-Geliştirici Değerlendirme Yöntemleri eklenmek istenirse",
+     "sonuc": "Eklenebilir.",
+     "istisna": "",
+     "alinti": "Başarı değerlendirmesine Biçimlendirici-Geliştirici Değerlendirme Yöntemlerinden de eklenebilir."
+    },
+    {
+     "kime": "Türk Dili Dersleri (TUR)",
+     "kosul": "",
+     "sonuc": "Rektörlüğe bağlı Türk Dili Bölümü tarafından yürütülen teorik derslerdir.",
+     "istisna": "",
+     "alinti": "Türk Dili Dersleri (TUR): Rektörlüğe bağlı Türk Dili Bölümü tarafından yürütülen teorik derslerdir."
+    },
+    {
+     "kime": "Türk Dili Dersleri (TUR)",
+     "kosul": "Başarı değerlendirilmesinde",
+     "sonuc": "Genel Değerlendirme Yöntemleri kullanılır.",
+     "istisna": "",
+     "alinti": "Bu derslerin başarı değerlendirilmesinde Genel Değerlendirme Yöntemleri kullanılır."
+    },
+    {
+     "kime": "Türk Dili Dersleri (TUR)",
+     "kosul": "Başarı değerlendirmesine Biçimlendirici-Geliştirici Değerlendirme Yöntemleri eklenmek istenirse",
+     "sonuc": "Eklenebilir.",
+     "istisna": "",
+     "alinti": "Başarı değerlendirmesine Biçimlendirici-Geliştirici Değerlendirme Yöntemlerinden de eklenebilir."
+    },
+    {
+     "kime": "Uygulama saati olan temel bilim (TB), temel mühendislik (TM) ve mühendislik tasarımı (MT) dersleri",
+     "kosul": "",
+     "sonuc": "Teorik içeriğin daha iyi anlaşılmasını sağlayacak, öğrencilerin aktif olarak katıldığı uygulamalar yapılır.",
+     "istisna": "",
+     "alinti": "Uygulama saati olan temel bilim (TB), temel mühendislik (TM) ve mühendislik tasarımı (MT) derslerinde, teorik içeriğin daha iyi anlaşılmasını sağlayacak, öğrencilerin aktif olarak katıldığı uygulamalar yapılır."
+    },
+    {
+     "kime": "Uygulama saati olan dersler",
+     "kosul": "",
+     "sonuc": "Uygulama sınıf içi soru çözümü, bilgisayar laboratuvarında uygulama, arazi çalışması vb. olabilir.",
+     "istisna": "",
+     "alinti": "Uygulama sınıf içi soru çözümü, bilgisayar laboratuvarında uygulama, arazi çalışması vb. olabilir."
+    },
+    {
+     "kime": "Mühendislik Tasarımı Dersleri (MT)",
+     "kosul": "",
+     "sonuc": "Mühendislik tasarımı kavramı ve tasarım unsurlarını öğreten derslerdir.",
+     "istisna": "",
+     "alinti": "Mühendislik Tasarımı Dersleri (MT): Mühendislik tasarımı kavramı ve tasarım unsurlarını öğreten derslerdir."
+    },
+    {
+     "kime": "laboratuvar saati olan temel bilim (TB), temel mühendislik (TM) ve mühendislik tasarımı (MT) dersleri",
+     "kosul": "",
+     "sonuc": "iliştiği saatler bir laboratuvar/atölye vb. mekanda işlenir",
+     "istisna": "",
+     "alinti": "Laboratuvar saati olan temel bilim (TB), temel mühendislik (TM) ve mühendislik tasarımı (MT) derslerinde, ilgili saatler bir laboratuvar/atölye vb. mekanda işlenir."
+    },
+    {
+     "kime": "laboratuvar saati olan temel bilim (TB), temel mühendislik (TM) ve mühendislik tasarımı (MT) derslerindeki öğrenciler",
+     "kosul": "",
+     "sonuc": "aktif olarak katıldığı laboratuvar uygulamaları yapılır",
+     "istisna": "",
+     "alinti": "Bu derslerde öğrencilerin aktif olarak katıldığı laboratuvar uygulamaları yapılır."
+    },
+    {
+     "kime": "birden fazla Fakülte Programının ders planında bulunan, tek bir Akademik birim tarafından verilen ve bir koordinatör tarafından yürütülen zorunlu dersler",
+     "kosul": "",
+     "sonuc": "havuz dersi olarak tanımlanır",
+     "istisna": "",
+     "alinti": "Birden fazla Fakülte Programının ders planında bulunan, tek bir Akademik birim tarafından verilen ve bir koordinatör tarafından yürütülen zorunlu derslerdir."
+    },
+    {
+     "kime": "koordinatör listesi",
+     "kosul": "her yarıyılın başında",
+     "sonuc": "Öğrenci Dekanlığı’nın web sitesi üzerinden yayımlanır",
+     "istisna": "",
+     "alinti": "Her yarıyılın başında koordinatör listesi Öğrenci Dekanlığı’nın web sitesi üzerinden yayımlanır."
+    },
+    {
+     "kime": "havuz dersleri",
+     "kosul": "başarı değerlendirmesine",
+     "sonuc": "Biçimlendirici-Geliştirici Değerlendirme Yöntemlerinden de eklenebilir",
+     "istisna": "",
+     "alinti": "Başarı değerlendirmesine Biçimlendirici-Geliştirici Değerlendirme Yöntemlerinden de eklenebilir."
+    },
+    {
+     "kime": "birden fazla Fakülte Programının ders planında bulunan ve farklı Akademik Birimler tarafından verilen ortak dersler",
+     "kosul": "",
+     "sonuc": "yarı havuz dersi olarak tanımlanır",
+     "istisna": "",
+     "alinti": "Birden fazla Fakülte Programının ders planında bulunan ve farklı Akademik Birimler tarafından verilen ortak derslerdir."
+    },
+    {
+     "kime": "yarı havuz derslerinin listesi ve koordinatörleri",
+     "kosul": "her yarıyılın başında",
+     "sonuc": "Öğrenci Dekanlığı’nın web sitesi üzerinden yayımlanır",
+     "istisna": "",
+     "alinti": "Bu derslerin listesi ve koordinatörleri her yarıyılın başında Öğrenci Dekanlığı’nın web sitesi üzerinden yayımlanır."
+    },
+    {
+     "kime": "yarı havuz dersleri",
+     "kosul": "başarı değerlendirmesine",
+     "sonuc": "Biçimlendirici-Geliştirici Değerlendirme Yöntemlerinden de eklenebilir",
+     "istisna": "",
+     "alinti": "Başarı değerlendirmesine Biçimlendirici-Geliştirici Değerlendirme Yöntemlerinden de eklenebilir."
+    },
+    {
+     "kime": "tasarım projesi dersleri",
+     "kosul": "",
+     "sonuc": "tasarım projesinin değerlendirmesi ilgili senato esaslarına göre yapılır",
+     "istisna": "",
+     "alinti": "Tasarım projesinin değerlendirilmesi ilgili senato esaslarına göre yapılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Mühendislik tasarımı dersinde ne tür ödev verilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Temel bilim dersinde hangi değerlendirme yöntemi kullanılır?",
+     "kural": 6
+    },
+    {
+     "soru": "Öğretim üyesi ders notuna ek değerlendirme yöntemi ekleyebilir mi?",
+     "kural": 7
+    },
+    {
+     "soru": "Sanat dersi kim tarafından verilir?",
+     "kural": 11
+    },
+    {
+     "soru": "Yabancı dil dersi zorunlu mu?",
+     "kural": 15
+    },
+    {
+     "soru": "Uygulama saati olan derslerde ne yapılır?",
+     "kural": 23
+    },
+    {
+     "soru": "Lab saati olan derslerde ne yapıyoruz?",
+     "kural": 26
+    },
+    {
+     "soru": "Lab derslerinde aktif katılım gerekli mi?",
+     "kural": 27
+    },
+    {
+     "soru": "Havuz dersi nedir?",
+     "kural": 28
+    },
+    {
+     "soru": "Koordinatör listesi nerede yayınlanıyor?",
+     "kural": 29
+    },
+    {
+     "soru": "Havuz dersleri nasıl notlandırılıyor?",
+     "kural": null
+    },
+    {
+     "soru": "Havuz dersine biçimlendirici değerlendirme eklenebilir mi?",
+     "kural": 30
+    },
+    {
+     "soru": "Yarı havuz dersi nedir?",
+     "kural": 31
+    },
+    {
+     "soru": "Yarı havuz dersleri listesi nerede bulunur?",
+     "kural": 32
+    },
+    {
+     "soru": "Yarı havuz dersleri nasıl değerlendiriliyor?",
+     "kural": null
+    },
+    {
+     "soru": "Yarı havuz dersine biçimlendirici değerlendirme eklenebilir mi?",
+     "kural": 33
+    }
+   ]
+  },
+  "ders-basari-esaslar_madde_6": {
+   "hash": "c7a6c643b8e0",
+   "etiket": "Madde 6",
+   "baslik": "Ders Başarı Değerlendirme Ölçütleri",
+   "kurallar": [
+    {
+     "kime": "öğretim üyesi veya dersin koordinatörü",
+     "kosul": "bir dersin ders başarı değerlendirme ölçütleri belirlenirken",
+     "sonuc": "yarıyıl başlangıcından önce taslak olarak belirlenir ve Bölüm Başkanlıklarınca Fakülte/Yüksekokul/Konservatuvar/Enstitü Kuruluna sunulur",
+     "istisna": "",
+     "alinti": "Bir dersin ders başarı değerlendirme ölçütleri, yarıyıl başlangıcından önce dersi veren öğretim üyesi veya dersin koordinatörü tarafından taslak olarak belirlenir ve Bölüm Başkanlıklarınca Fakülte/Yüksekokul/Konservatuvar/Enstitü Kuruluna sunulur."
+    },
+    {
+     "kime": "Fakülte/Yüksekokul/Konservatuvar/Enstitü Kurulu",
+     "kosul": "Ders Başarı Değerlendirme Ölçütleri ve Yarıyıl Sonu Sınavına Girebilme Koşulları onaylanırken",
+     "sonuc": "en geç yarıyılın ilk haftasında onaylanır",
+     "istisna": "",
+     "alinti": "‘Ders Başarı Değerlendirme Ölçütleri ve Yarıyıl Sonu Sınavına Girebilme Koşulları’ Fakülte/Yüksekokul/Konservatuvar/Enstitü Kurulu tarafından en geç yarıyılın ilk haftasında onaylanır."
+    },
+    {
+     "kime": "havuz dersleri",
+     "kosul": "yarıyıl içi ders başarı kriteri olarak sadece ara sınavların uygulandığı durumlarda",
+     "sonuc": "yarıyıl sonu sınavına giriş koşulu olarak söz konusu ara sınavlara girme ve derse devam koşulu aranır",
+     "istisna": "",
+     "alinti": "Havuz Derslerinde, yarıyıl içi ders başarı kriteri olarak sadece ara sınavların uygulandığı durumlarda; yarıyıl sonu sınavına giriş koşulu olarak söz konusu ara sınavlara girme ve derse devam koşulu aranır."
+    },
+    {
+     "kime": "Bağıl değerlendirme ile harf notu verilen havuz dersleri",
+     "kosul": "",
+     "sonuc": "yarıyıl sonu sınavlarının ağırlığı %40 olarak uygulanır",
+     "istisna": "",
+     "alinti": "Bağıl değerlendirme ile harf notu verilen havuz derslerinde, yarıyıl sonu sınavlarının ağırlığı %40 olarak uygulanır."
+    },
+    {
+     "kime": "dersi veren Öğretim Üyesi",
+     "kosul": "Fakülte/Yüksekokul/Konservatuvar/Enstitü Kurulu tarafından onaylanan tüm ölçütler ve ağırlıkları",
+     "sonuc": "yarıyıl başında Ninova platformu üzerinden öğrencilere duyurulur",
+     "istisna": "",
+     "alinti": "Fakülte/Yüksekokul/Konservatuvar/Enstitü Kurulu tarafından onaylanan tüm ölçütler ve ağırlıkları, dersi veren Öğretim Üyesi tarafından yarıyıl başında Ninova platformu üzerinden öğrencilere duyurulur."
+    },
+    {
+     "kime": "Kepler platformu",
+     "kosul": "her bir ölçüt ve ağırlığı tanımlanırken",
+     "sonuc": "her bir ölçüt ve ağırlığı ayrı ayrı tanımlanır ve dönem boyunca her bir ölçütün değerlendirmesinin ilanı bu platformdan yapılır",
+     "istisna": "",
+     "alinti": "Ayrıca Kepler platformunda her bir ölçüt ve ağırlığı ayrı ayrı tanımlanır ve dönem boyunca her bir ölçütün değerlendirmesinin ilanı bu platformdan yapılır."
+    },
+    {
+     "kime": "tüm yarıyıl içi değerlendirmeler",
+     "kosul": "",
+     "sonuc": "sonuçları en geç dönemin son ders günü ilan edilir",
+     "istisna": "",
+     "alinti": "Tüm yarıyıl içi değerlendirmelerinin sonuçları en geç dönemin son ders günü ilan edilir."
+    },
+    {
+     "kime": "dersi veren öğretim üyesi",
+     "kosul": "bir dersin yarıyıl sonu sınavına girebilme koşullarını yerine getirmeyen öğrenci listesi",
+     "sonuc": "yarıyılın son haftasında, akademik takvime göre ilan edilir",
+     "istisna": "",
+     "alinti": "Bir dersin yarıyıl sonu sınavına girebilme koşullarını yerine getirmeyen öğrenci listesi, dersi veren öğretim üyesi tarafından yarıyılın son haftasında, akademik takvime göre ilan edilir."
+    },
+    {
+     "kime": "yarıyıl sonu sınavına girebilme koşullarını yerine getirmeyen öğrenciler",
+     "kosul": "",
+     "sonuc": "bu dersten VF harf notu alırlar ve final sınavına giremezler",
+     "istisna": "",
+     "alinti": "Bu öğrenciler bu dersten VF harf notu alırlar ve final sınavına giremezler."
+    },
+    {
+     "kime": "öğrencinin bir dersteki ham başarı notu",
+     "kosul": "öğrencinin o dersin yarıyıl içi notları ile yarıyıl sonu sınavından aldığı notların dönem başında belirlenen ve sınıfa duyurulan ‘Ders Başarı Değerlendirme Ölçütleri’nde belirlenen oranlarda katkısının alınması ile",
+     "sonuc": "belirlenir",
+     "istisna": "",
+     "alinti": "Öğrencinin bir dersteki ham başarı notu; öğrencinin o dersin yarıyıl içi notları ile yarıyıl sonu sınavından aldığı notların dönem başında belirlenen ve sınıfa duyurulan ‘Ders Başarı Değerlendirme Ölçütleri’nde belirlenen oranlarda katkısının alınması ile belirlenir."
+    },
+    {
+     "kime": "Yarıyıl sonu sınavı yapılmayan derslerde",
+     "kosul": "",
+     "sonuc": "başarı değerlendirmesi, yalnızca yarıyıl içi çalışmalarına bağlı olarak belirlenir",
+     "istisna": "",
+     "alinti": "Yarıyıl sonu sınavı yapılmayan derslerde başarı değerlendirmesi, yalnızca yarıyıl içi çalışmalarına bağlı olarak belirlenir."
+    },
+    {
+     "kime": "Kredisiz derslerde",
+     "kosul": "",
+     "sonuc": "harf notu olarak Başarılı (BL) veya Başarısız (BZ) notlarından biri verilir",
+     "istisna": "",
+     "alinti": "Kredisiz derslerde harf notu olarak Başarılı (BL) veya Başarısız (BZ) notlarından biri verilir."
+    },
+    {
+     "kime": "ilişkili birim",
+     "kosul": "kredisiz derslerdeki değerlendirme için",
+     "sonuc": "derse devam koşulunun yanında uygun bir ders geçme barajı belirlenebilir",
+     "istisna": "",
+     "alinti": "Bu derslerdeki değerlendirme için ilgili birim tarafından, derse devam koşulunun yanında uygun bir ders geçme barajı belirlenebilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ders notları ne zaman açıklanır?",
+     "kural": 7
+    },
+    {
+     "soru": "Final sınavına girmek için ne yapmalıyım?",
+     "kural": 8
+    },
+    {
+     "soru": "Notumu nasıl hesaplarlar?",
+     "kural": 10
+    },
+    {
+     "soru": "Final sınavı yoksa not nasıl belirlenir?",
+     "kural": 11
+    },
+    {
+     "soru": "Kredisiz derste nasıl geçerim?",
+     "kural": 13
+    }
+   ]
+  },
+  "ders-basari-esaslar_madde_7": {
+   "hash": "17f4512a6c5e",
+   "etiket": "Madde 7",
+   "baslik": "Derslerin Bağıl Değerlendirmesi",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "bir dersteki başarısı bağıl değerlendirme yöntemi ile belirleniyorsa",
+     "sonuc": "ham başarı puanı, sınıf ortalaması ve standart sapma dikkate alınarak harf notuna dönüştürülür",
+     "istisna": "VF alan öğrenciler",
+     "alinti": "Öğrencinin bir dersteki başarısı, bağıl değerlendirme yöntemi ile belirlenir. Bir sınıftaki bağıl değerlendirmeye katılmaya hak kazanan öğrencilerin (VF alan öğrencilerin dışındakiler) ham başarı puanları, sınıf ortalaması ve standart sapması dikkate alınarak harf notuna dönüştürülür."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Bağıl Değerlendirmeye katılan öğrenci sayısı 30 ve üzerinde ise",
+     "sonuc": "dönüştürme için sınıfın başarı durumuna uygun olan Yöntem 1 veya Yöntem 2 kullanılır",
+     "istisna": "",
+     "alinti": "Bağıl Değerlendirmeye katılan öğrenci sayısı 30 ve üzerinde ise bu dönüştürme için aşağıda önerilen yöntemlerden (Yöntem 1 veya 2) sınıfın başarı durumuna uygun olan biri kullanılabilir:"
+    },
+    {
+     "kime": "Öğretim elemanı",
+     "kosul": "sınıfın başarı not dağılımına göre",
+     "sonuc": "bu veya benzer yöntemler kullanarak harf notu alt sınırını belirleme yetkisine sahiptir",
+     "istisna": "",
+     "alinti": "Bu yöntemler örnek olup, Öğretim elemanı sınıfın başarı not dağılımına göre bu veya benzer yöntemler kullanarak harf notu alt sınırını belirleme yetkisine sahiptir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "100 puan üzerinden hesaplanmış başarı notları kullanılarak sınıf ortalaması bulunuyor ve virgülden sonra iki haneye yuvarlanıyorsa",
+     "sonuc": "sınıf ortalaması, bir sınıftaki bağıl değerlendirmeye katılmaya hak kazanan öğrencilerin (VF alan öğrencilerin dışındakiler) başarı notlarının aritmetik ortalamasıdır",
+     "istisna": "VF alan öğrenciler",
+     "alinti": "Öğrencilerin 100 puan üzerinden hesaplanmış olan başarı notları kullanılarak sınıf ortalaması aşağıdaki eşitliğe göre bulunur ve virgülden sonra iki haneye yuvarlanır. Sınıf ortalaması; bir sınıftaki bağıl değerlendirmeye katılmaya hak kazanan öğrencilerin (VF alan öğrencilerin dışındakiler) başarı notlarının aritmetik ortalamasıdır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "standart sapma aşağıda verilen eşitliğe göre hesaplanıyor ve virgülden sonra iki haneye yuvarlanıyorsa",
+     "sonuc": "standart sapma, bir sınıftaki notların sınıf ortalamasına göre gösterdiği dağılımı belirten bir ölçüdür",
+     "istisna": "",
+     "alinti": "Standart sapma aşağıda verilen eşitliğe göre hesaplanır ve virgülden sonra iki haneye yuvarlanır. Standart sapma; bir sınıftaki notların sınıf ortalamasına göre gösterdiği dağılımı belirten bir ölçüdür."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "T-skoru aşağıdaki eşitliğe göre hesaplanıyor ve virgülden sonra iki haneye yuvarlanıyorsa",
+     "sonuc": "T-skoru hesaplanır",
+     "istisna": "",
+     "alinti": "Her öğrencinin T-skoru aşağıdaki eşitliğe göre, virgülden sonra iki haneye yuvarlanarak hesaplanır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "T-skoruna göre harf notu belirleniyor",
+     "sonuc": "sınıf düzeyine karşılık gelen T-skoru alt sınır değerleri gözetilerek harf notu belirlenir",
+     "istisna": "",
+     "alinti": "Her öğrencinin T-skoruna göre harf notu, sınıf düzeyine karşılık gelen T-skoru alt sınır değerleri gözetilerek belirlenir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "T-skoruna karşılık gelen harf notu sınıfın başarı düzeyine göre belirleniyor",
+     "sonuc": "ilişkili satırdan harf notu belirlenir",
+     "istisna": "",
+     "alinti": "T-skoruna karşılık gelen harf notu, sınıfın başarı düzeyine göre ilgili satırdan belirlenir."
+    },
+    {
+     "kime": "öğretim elemanı",
+     "kosul": "bağıl değerlendirmeye katılan öğrenci sayısı 30 ve üzerinde olduğunda",
+     "sonuc": "sınıfın başarı durumuna uygun olan Yöntem 1 veya Yöntem 2'den biri kullanılarak harf notu alt sınırı belirlenir",
+     "istisna": "",
+     "alinti": "Bağıl Değerlendirmeye katılan öğrenci sayısı 30 ve üzerinde ise bu dönüştürme için aşağıda önerilen yöntemlerden (Yöntem 1 veya 2) sınıfın başarı durumuna uygun olan biri kullanılabilir:"
+    },
+    {
+     "kime": "öğretim elemanı",
+     "kosul": "sınıfın başarı not dağılımına göre",
+     "sonuc": "önerilen yöntemler veya benzer yöntemler kullanarak harf notu alt sınırı belirlenir",
+     "istisna": "",
+     "alinti": "Öğretim elemanı sınıfın başarı not dağılımına göre bu veya benzer yöntemler kullanarak harf notu alt sınırını belirleme yetkisine sahiptir."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "100 puan üzerinden hesaplanmış başarı notları kullanılarak sınıf ortalaması bulunurken",
+     "sonuc": "sınıf ortalaması virgülden sonra iki haneye yuvarlanır",
+     "istisna": "",
+     "alinti": "Öğrencilerin 100 puan üzerinden hesaplanmış olan başarı notları kullanılarak sınıf ortalaması aşağıdaki eşitliğe göre bulunur ve virgülden sonra iki haneye yuvarlanır."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "standart sapma hesaplanırken",
+     "sonuc": "standart sapma virgülden sonra iki haneye yuvarlanır",
+     "istisna": "",
+     "alinti": "Standart sapma aşağıda verilen eşitliğe göre hesaplanır ve virgülden sonra iki haneye yuvarlanır."
+    },
+    {
+     "kime": "her öğrenci",
+     "kosul": "T-skoru hesaplanırken",
+     "sonuc": "T-skoru virgülden sonra iki haneye yuvarlanarak hesaplanır",
+     "istisna": "",
+     "alinti": "Her öğrencinin T-skoru aşağıdaki eşitliğe göre, virgülden sonra iki haneye yuvarlanarak hesaplanır."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "T-skoruna karşılık gelen harf notu belirlenirken",
+     "sonuc": "sınıfın başarı düzeyine göre ilgili satırdan harf notu belirlenir",
+     "istisna": "",
+     "alinti": "T-skoruna karşılık gelen harf notu, sınıfın başarı düzeyine göre ilgili satırdan belirlenir."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "Yöntem 1 ile harf notuna dönüşüm yapılırken",
+     "sonuc": "örnek bir dönüşüm Tablo 1'de verilmiştir",
+     "istisna": "",
+     "alinti": "Örnek bir dönüşüm Tablo 1’de verilmiştir."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "Yöntem 2 ile harf notuna dönüşüm yapılırken",
+     "sonuc": "harf notu alt sınırı için sınıf ortalaması ve standart sapma kullanılır",
+     "istisna": "",
+     "alinti": "Yöntem 2: Harf notu alt sınırı için sınıf ortalaması ve standart sapmanın kullanıldığı yöntemdir (Tablo 2)."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Notum harfe nasıl dönüştürülür?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınıfımda kaç kişi olursa notlar harfe çevrilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Hocam not sınırını kendisi mi belirler?",
+     "kural": 3
+    },
+    {
+     "soru": "Sınıf ortalaması nasıl hesaplanır?",
+     "kural": 4
+    },
+    {
+     "soru": "Standart sapma nedir ve nasıl bulunur?",
+     "kural": 5
+    },
+    {
+     "soru": "T-skorum nasıl hesaplanır?",
+     "kural": 6
+    },
+    {
+     "soru": "T-skoruma göre harf notum nasıl bulunur?",
+     "kural": 7
+    },
+    {
+     "soru": "Harf notum sınıfa göre nasıl seçilir?",
+     "kural": 8
+    }
+   ]
+  },
+  "ders-basari-esaslar_madde_8": {
+   "hash": "4eb2f545c12e",
+   "etiket": "Madde 8",
+   "baslik": "Ek Sınav ve Sınırsız Sınav Hakkı Sonrası Harf Notu Belirlenmesi",
+   "kurallar": [
+    {
+     "kime": "Ek sınav 1 ve 2, veya sınırsız sınav hakkı kullanan öğrenciler",
+     "kosul": "derslerdeki harf notu belirlenirken",
+     "sonuc": "öğrencinin aldığı sınav puanı ve ilgili dersin en son açıldığı dönemdeki harf notu dağılımı dikkate alınarak belirlenir",
+     "istisna": "",
+     "alinti": "Ek sınav 1 ve 2, veya sınırsız sınav hakkı kullanan öğrencilerin derslerdeki harf notu; öğrencinin aldığı sınav puanı ve ilgili dersin en son açıldığı dönemdeki harf notu dağılımı dikkate alınarak belirlenir."
+    },
+    {
+     "kime": "ek sınav 1 ve 2, veya sınırsız sınav hakkı kullanan öğrenciler",
+     "kosul": "derslerdeki harf notu belirlenirken",
+     "sonuc": "öğrencinin aldığı sınav puanı ve ilgili dersin en son açıldığı dönemdeki harf notu dağılımı dikkate alınarak harf notu belirlenir",
+     "istisna": "",
+     "alinti": "Ek sınav 1 ve 2, veya sınırsız sınav hakkı kullanan öğrencilerin derslerdeki harf notu; öğrencinin aldığı sınav puanı ve ilgili dersin en son açıldığı dönemdeki harf notu dağılımı dikkate alınarak belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ek sınava girdiysem notum nasıl hesaplanır?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınırsız sınav hakkını kullandıysam harf notum nasıl belirlenir?",
+     "kural": 1
+    },
+    {
+     "soru": "İkinci ek sınavdan sonra notum nasıl çıkar?",
+     "kural": 1
+    },
+    {
+     "soru": "Dersin son açıldığı dönemdeki not dağılımı beni etkiler mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Ek sınav puanıyla beraber neye bakılarak not verilir?",
+     "kural": 1
+    }
+   ]
+  },
+  "ders-basari-esaslar_madde_9": {
+   "hash": "8d307ecb8501",
+   "etiket": "Madde 9",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Bölüm/Anabilim dalı Başkanlıkları",
+     "kosul": "İlgili yarıyılda açılan tüm ön lisans, lisans ve lisansüstü dersler için Dijital Ders Dosyası hazırlanmak üzere",
+     "sonuc": "Dönem sonunda Dijital Ders Dosyasının tamamlanmasını sağlamakla sorumludurlar",
+     "istisna": "",
+     "alinti": "Bölüm/Anabilim dalı Başkanlıkları ilgili yarıyılda açılan tüm ön lisans, lisans ve lisansüstü dersler için hazırlanmak üzere Dijital Ders Dosyasının dönem sonunda tamamlanmasını sağlamakla sorumludur."
+    },
+    {
+     "kime": "Bölüm/Anabilimdalı Başkanı",
+     "kosul": "Dijital Ders Dosyasını hazırlama amaçlı",
+     "sonuc": "Öğretim elemanlarından oluşan bir komisyon kurar",
+     "istisna": "",
+     "alinti": "Bu amaçla Bölüm /Anabilimdalı Başkanı öğretim elemanlarından oluşan bir komisyon kurar."
+    },
+    {
+     "kime": "Dersi ilgili dönemde veren Öğretim Üyesi veya dersin Koordinatörü",
+     "kosul": "Dijital Ders Dosyasını hazırlamakla yükümlü",
+     "sonuc": "En geç son not girişi tarihini takip eden 1 ay içerisinde ilgili komisyona Bölüm/Anabilimdalı Başkanlıklarına teslim eder",
+     "istisna": "",
+     "alinti": "Dersi ilgili dönemde veren Öğretim Üyesi veya dersin Koordinatörü Dijital Ders Dosyasını hazırlamakla ve en geç son not girişi tarihini takip eden 1 ay içerisinde ilgili komisyona dalı Başkanlıklarına teslim etmekle yükümlüdür."
+    },
+    {
+     "kime": "Komisyon",
+     "kosul": "Dijital ders dosyaları kontrol edilecek, eksiklikler tamamlanacak ve kurumsal dijital arşiv platformunda saklanacak",
+     "sonuc": "Dijital ders dosyalarının kontrol edilmesi, eksikliklerin tamamlanması ve kurumsal dijital arşiv platformunda saklanması görevlerini yürütür",
+     "istisna": "",
+     "alinti": "Komisyon dijital ders dosyalarının kontrol edilmesi, eksikliklerin tamamlanması ve kurumsal dijital arşiv platformunda saklanması görevlerini yürütür."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ders dosyasını kim hazırlamalı?",
+     "kural": 3
+    },
+    {
+     "soru": "Ders dosyasını ne zaman teslim etmeliyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Ders dosyasını kime verelim?",
+     "kural": 3
+    },
+    {
+     "soru": "Komisyon ne işe yarar?",
+     "kural": 4
+    },
+    {
+     "soru": "Ders dosyasını kimler denetler?",
+     "kural": 4
+    },
+    {
+     "soru": "Ders dosyası nerede saklanır?",
+     "kural": 4
+    },
+    {
+     "soru": "Ders dosyasını bitirmek kimden sorumlu?",
+     "kural": 1
+    }
+   ]
+  },
+  "ders-basari-esaslar_madde_10": {
+   "hash": "351cdf48161c",
+   "etiket": "Madde 10",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Dersin sorumlusu",
+     "kosul": "",
+     "sonuc": "Dijital Ders Dosyasının içeriğinde Ders Tanıtım Formu bulunur",
+     "istisna": "",
+     "alinti": "Dijital Ders Dosyasının içeriğinde aşağıdaki belgeler bulunur: a) Ders Tanıtım Formu"
+    },
+    {
+     "kime": "Dersin sorumlusu",
+     "kosul": "",
+     "sonuc": "Dijital Ders Dosyasının içeriğinde Ders Değerlendirme Formu bulunur",
+     "istisna": "",
+     "alinti": "b) Ders Değerlendirme Formu"
+    },
+    {
+     "kime": "Dersin sorumlusu",
+     "kosul": "",
+     "sonuc": "Dijital Ders Dosyasının içeriğinde Ödevler (Sorular ve cevapları, en iyi-orta-en düşük kağıt örneği) bulunur",
+     "istisna": "",
+     "alinti": "c) Ödevler (Sorular ve cevapları, en iyi-orta-en düşük kağıt örneği)"
+    },
+    {
+     "kime": "Dersin sorumlusu",
+     "kosul": "",
+     "sonuc": "Dijital Ders Dosyasının içeriğinde Sınıf içi çalışmalar, Raporlar, Projeler (Sorular ve cevapları, en iyi-orta-en düşük kağıt örneği) bulunur",
+     "istisna": "",
+     "alinti": "d) Sınıf içi çalışmalar, Raporlar, Projeler (Sorular ve cevapları, en iyi-orta-en düşük kağıt örneği)"
+    },
+    {
+     "kime": "Dersin sorumlusu",
+     "kosul": "",
+     "sonuc": "Dijital Ders Dosyasının içeriğinde Yıl içi sınavı (Sorular ve cevapları, en iyi-orta-en düşük kağıt örneği) bulunur",
+     "istisna": "",
+     "alinti": "e) Yıl içi sınavı (Sorular ve cevapları, en iyi-orta-en düşük kağıt örneği)"
+    },
+    {
+     "kime": "Dersin sorumlusu",
+     "kosul": "",
+     "sonuc": "Dijital Ders Dosyasının içeriğinde Final sınavı (Sorular ve cevapları, en iyi-orta-en düşük kağıt örneği) bulunur",
+     "istisna": "",
+     "alinti": "f) Final sınavı (Sorular ve cevapları, en iyi-orta-en düşük kağıt örneği)"
+    },
+    {
+     "kime": "Dersin sorumlusu",
+     "kosul": "",
+     "sonuc": "Dijital Ders Dosyasının içeriğinde Not dağılımı ve bağıl not eğrisi (Her bir başarı ölçütünün not karşılığı, ham notlar ve harf notları tablosu ile bağıl not eğrisi) bulunur",
+     "istisna": "",
+     "alinti": "g) Not dağılımı ve bağıl not eğrisi (Her bir başarı ölçütünün not karşılığı, ham notlar ve harf notları tablosu ile bağıl not eğrisi)"
+    },
+    {
+     "kime": "Dersin sorumlusu",
+     "kosul": "",
+     "sonuc": "Dijital Ders Dosyasının içeriğinde Dersin eğitsel çıktıların ilişkisi (Öğrenme çıktılarıyla ölçme yöntemlerinin eşleştirilmesini gösteren tablo) bulunur",
+     "istisna": "",
+     "alinti": "h) Dersin eğitsel çıktıların ilişkisi (Öğrenme çıktılarıyla ölçme yöntemlerinin eşleştirilmesini gösteren tablo)"
+    },
+    {
+     "kime": "Dersin sorumlusu",
+     "kosul": "",
+     "sonuc": "Dijital Ders Dosyasının içeriğinde Ders genel değerlendirme ve iyileştirme öneri raporu bulunur",
+     "istisna": "",
+     "alinti": "ı) Ders genel değerlendirme ve iyileştirme öneri raporu (Dersin öğrenme kazanımlarını ölçmeye yönelik ölçme değerlendirme teknikleri kullanılır. Dersin sorumlusu yarıyıl sonunda soru bazlı kazanım istatistiği çıkarır ve dersin kazanımlarını iyileştirmeye yönelik öneriler geliştirmek için kullanılır. Bu bilgiler ders dosyasına eklenir.)"
+    },
+    {
+     "kime": "Dersin sorumlusu",
+     "kosul": "Yarıyıl sonu",
+     "sonuc": "Soru bazlı kazanım istatistiği çıkarır ve dersin kazanımlarını iyileştirmeye yönelik öneriler geliştirmek için kullanır",
+     "istisna": "",
+     "alinti": "Dersin sorumlusu yarıyıl sonunda soru bazlı kazanım istatistiği çıkarır ve dersin kazanımlarını iyileştirmeye yönelik öneriler geliştirmek için kullanılır"
+    },
+    {
+     "kime": "Dersin sorumlusu",
+     "kosul": "",
+     "sonuc": "Soru bazlı kazanım istatistiği ve iyileştirme önerileri ders dosyasına eklenir",
+     "istisna": "",
+     "alinti": "Bu bilgiler ders dosyasına eklenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ders dosyamda neler olmalı?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınav sorularını ve cevaplarını dosyaya eklemeliyim mi?",
+     "kural": 5
+    },
+    {
+     "soru": "Not dağılımını ve harf notlarını dosyada tutmalıyım mı?",
+     "kural": 7
+    },
+    {
+     "soru": "Yarıyıl sonunda ne yapmam lazım?",
+     "kural": 10
+    },
+    {
+     "soru": "Ders çıkışlarıyla sınavları nasıl eşleştireceğimi dosyada göstermek zorunda mıyım?",
+     "kural": 8
+    }
+   ]
+  },
+  "ders-basari-esaslar_madde_11": {
+   "hash": "dd63539470c7",
+   "etiket": "Madde 11",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "",
+     "sonuc": "Bu esaslar yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu esaslar Üniversite Senatosunun 28.09.2023 günlü, 845 sayılı toplantısında kabul edilerek yürürlüğe girmiştir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu kurallar ne zaman geçerli oldu?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu kuralları kim onayladı?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu kurallar hangi toplantıda kabul edildi?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu kuralların kabul tarihi neydi?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu kuralların toplantı numarası kaçtı?",
+     "kural": 1
+    }
+   ]
+  }
+ },
+ "baglar": []
+}

@@ -1,0 +1,608 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ MAZERETLERİN KABULÜ VE MAZERET SINAVLARININ YAPILIŞ ESASLARI",
+ "maddeler": {
+  "mazeret-esaslar_madde_1": {
+   "hash": "4e640e3fe880",
+   "etiket": "Madde 1",
+   "baslik": "Amaç",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi'ne bağlı Bölümler, Yüksekokul, Meslek Yüksekokulu, Fakülte, Konservatuar, Enstitü",
+     "kosul": "verilen derslerin mazeret sınavlarının yapılmasına ilişkin esas ve usuller",
+     "sonuc": "bu esaslar ve usullerin belirlenmesi",
+     "istisna": "",
+     "alinti": "(EK: ÜS 26.03.2026 - 908 )(1) Bu esaslar İstanbul Teknik Üniversitesi'ne bağlı Bölümler, Yüksekokul, Meslek Yüksekokulu, Fakülte, Konservatuar, Enstitüde verilen derslerin mazeret sınavlarının yapılışına ilişkin esas ve usulleri belirlemek amacıyla hazırlanmıştır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Mazeret sınavı nasıl yapılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Mazeret sınavı kuralları kimler için geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "Mazeret sınavı nasıl düzenlenir?",
+     "kural": 1
+    }
+   ]
+  },
+  "mazeret-esaslar_madde_2": {
+   "hash": "80ccd0492455",
+   "etiket": "Madde 2",
+   "baslik": "Kapsam",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi'ne bağlı Bölümler, Yüksekokul, Meslek Yüksekokulu, Fakülte, Konservatuar, Enstitüler",
+     "kosul": "verilen derslerin mazeret sınavları ile ilgili usul ve esasları",
+     "sonuc": "bu esasların kapsamına girer",
+     "istisna": "",
+     "alinti": "Bu esaslar, İstanbul Teknik Üniversitesi'ne bağlı Bölümler, Yüksekokul, Meslek Yüksekokulu, Fakülte, Konservatuar, Enstitülerde verilen derslerin mazeret sınavları ile ilgili usul ve esasları kapsar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Mazeret sınavı hangi dersler için geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "Mazeret sınavı hangi okullarda yapılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Mazeret sınavı kuralları üniversitenin bütün birimlerinde mi geçerli?",
+     "kural": 1
+    }
+   ]
+  },
+  "mazeret-esaslar_madde_3": {
+   "hash": "e669fc2822da",
+   "etiket": "Madde 3",
+   "baslik": "Dayanak",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "",
+     "sonuc": "4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanunu'nun 14 üncü maddesi ile İstanbul Teknik Üniversitesi Ön Lisans, Lisans ve Lisansüstü Eğitim ve Öğretim Yönetmeliklerine dayanılarak hazırlanmıştır",
+     "istisna": "",
+     "alinti": "Bu yönerge, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanunu'nun 14 üncü maddesi ile İstanbul Teknik Üniversitesi Ön Lisans, Lisans ve Lisansüstü Eğitim ve Öğretim Yönetmeliklerine dayanılarak hazırlanmıştır."
+    }
+   ],
+   "sorular": []
+  },
+  "mazeret-esaslar_madde_4": {
+   "hash": "035cde403e38",
+   "etiket": "Madde 4",
+   "baslik": "Tanımlar",
+   "kurallar": [
+    {
+     "kime": "Enstitü",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi'ne bağlı lisansüstü eğitim-öğretim yapan enstitülerdir",
+     "istisna": "",
+     "alinti": "a) Enstitü: İstanbul Teknik Üniversitesi'ne bağlı lisansüstü eğitim-öğretim yapan enstitüleri,"
+    },
+    {
+     "kime": "Fakülte",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi'ne bağlı Fakültelerdir",
+     "istisna": "",
+     "alinti": "b) Fakülte: İstanbul Teknik Üniversitesi'ne bağlı Fakülteleri,"
+    },
+    {
+     "kime": "İlgili Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "İlgili meslek yüksekokulu, fakülte, konservatuar, enstitü yönetim kuruludur",
+     "istisna": "",
+     "alinti": "c) İlgili Yönetim Kurulu: İlgili meslek yüksekokulu, fakülte, konservatuar, enstitü yönetim kurulunu,"
+    },
+    {
+     "kime": "İlgili Dekanlık/Müdürlük",
+     "kosul": "",
+     "sonuc": "Öğrencinin kayıtlı bulunduğu Fakülte Dekanlığı veya Meslek Yüksek Okulu/Enstitü Müdürlüğüdür",
+     "istisna": "",
+     "alinti": "ç) İlgili Dekanlık/Müdürlük: Öğrencinin kayıtlı bulunduğu Fakülte Dekanlığı veya Meslek Yüksek Okulu/Enstitü Müdürlüğünü,"
+    },
+    {
+     "kime": "Konservatuar",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi'ne bağlı Türk Musikisi Devlet Konservatuarıdır",
+     "istisna": "",
+     "alinti": "d) Konservatuar: İstanbul Teknik Üniversitesi'ne bağlı Türk Musikisi Devlet Konservatuarını,"
+    },
+    {
+     "kime": "Mazeret sınavı",
+     "kosul": "Bir dersin yarıyıl içi veya yarıyıl sonu sınavlarına bu esaslarda kabul edilen mazereti sebebiyle giremeyen öğrenciler için",
+     "sonuc": "Yapılan telafi sınavıdır",
+     "istisna": "",
+     "alinti": "e) Mazeret sınavı: Bir dersin yarıyıl içi veya yarıyıl sonu sınavlarına bu esaslarda kabul edilen mazereti sebebiyle giremeyen öğrenciler için yapılan telafi sınavını,"
+    },
+    {
+     "kime": "Meslek Yüksekokulu",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Siber Güvenlik Meslek Yüksekokulu'dur",
+     "istisna": "",
+     "alinti": "f) Meslek Yüksekokulu: İstanbul Teknik Üniversitesi Siber Güvenlik Meslek Yüksekokulu,"
+    },
+    {
+     "kime": "Rektör",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Rektörüdür",
+     "istisna": "",
+     "alinti": "g) Rektör: İstanbul Teknik Üniversitesi Rektörünü,"
+    },
+    {
+     "kime": "Rektörlük",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Rektörlüğüdür",
+     "istisna": "",
+     "alinti": "h) Rektörlük: İstanbul Teknik Üniversitesi Rektörlüğünü,"
+    },
+    {
+     "kime": "Sağlık Raporu",
+     "kosul": "T.C. Sağlık Bakanlığı, Sağlık Raporları Usul ve Esasları Hakkında Yönergeye uygun olarak alınmışsa",
+     "sonuc": "e-rapordur",
+     "istisna": "",
+     "alinti": "ı) Sağlık Raporu: T.C. Sağlık Bakanlığı, Sağlık Raporları Usul ve Esasları Hakkında Yönergeye uygun olarak alınmış sağlık raporunu (e-rapor),"
+    },
+    {
+     "kime": "Senato",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Senatosudur",
+     "istisna": "",
+     "alinti": "j) Senato: İstanbul Teknik Üniversitesi Senatosunu,"
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi'dir",
+     "istisna": "",
+     "alinti": "k) Üniversite: İstanbul Teknik Üniversitesi'ni,"
+    },
+    {
+     "kime": "Üniversite Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Yönetim Kuruludur",
+     "istisna": "",
+     "alinti": "1) Üniversite Yönetim Kurulu: İstanbul Teknik Üniversitesi Yönetim Kurulunu,"
+    },
+    {
+     "kime": "Yarıyıl içi sınavı",
+     "kosul": "Bir dersin yarıyıl içinde yapıldığında",
+     "sonuc": "Ara sınavıdır",
+     "istisna": "",
+     "alinti": "m) Yarıyıl içi sınavı: Bir dersin yarıyıl içinde yapılan ara sınavını,"
+    },
+    {
+     "kime": "Yarıyıl sonu sınavı",
+     "kosul": "Akademik takvimde dersin verildiği yarıyılın sonunda yapıldığında",
+     "sonuc": "Sınavdır",
+     "istisna": "",
+     "alinti": "n) Yarıyıl sonu sınavı: Akademik takvimde dersin verildiği yarıyılın sonunda yapılan sınavını,"
+    },
+    {
+     "kime": "Yüksekokul",
+     "kosul": "",
+     "sonuc": "Yabancı Diller Yüksekokulu'dur",
+     "istisna": "",
+     "alinti": "o) Yüksekokul: Yabancı Diller Yüksekokulu'nu,"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Mazeret sınavı nedir?",
+     "kural": 6
+    },
+    {
+     "soru": "Sağlık raporu nasıl alınmalı?",
+     "kural": 10
+    },
+    {
+     "soru": "Yarıyıl içi sınav ne zaman yapılır?",
+     "kural": 14
+    },
+    {
+     "soru": "Yarıyıl sonu sınavı ne zaman yapılır?",
+     "kural": 15
+    },
+    {
+     "soru": "Enstitü ne anlama geliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Fakülte ne anlama geliyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Rektör kimdir?",
+     "kural": 8
+    }
+   ]
+  },
+  "mazeret-esaslar_madde_5": {
+   "hash": "7c33004402ea",
+   "etiket": "Madde 5",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "ameliyat geçirmesi, hastaneye yatmasını gerektirecek nitelikte ciddi bir rahatsızlığı veya en az 3 günlük sağlık raporu almasını gerektirecek bir durumun olması",
+     "sonuc": "bu durumun kamu veya özel sağlık kurum veya kuruluşundan alınmış sağlık raporuyla (e-rapor) belgelenmesi",
+     "istisna": "",
+     "alinti": "a) Öğrencinin ameliyat geçirmesi, hastaneye yatmasını gerektirecek nitelikte ciddi bir rahatsızlığının veya en az 3 günlük sağlık raporu almasını gerektirecek bir durumunun varlığı halinde bu durumun kamu veya özel sağlık kurum veya kuruluşundan alınmış sağlık raporuyla (e-rapor) belgelenmesi"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "sağlık raporu alınması",
+     "sonuc": "sağlık raporunun mazeretin bitiminden itibaren en geç 5 iş günü içinde ilgili Dekanlık/Müdürlüğe sunulması",
+     "istisna": "",
+     "alinti": "Alınacak sağlık raporunun mazeretin bitiminden itibaren en geç 5 (beş) iş günü içinde ilgili Dekanlık/Müdürlüğe sunulması gerekir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "sınava girmesini engelleyecek bir tarihte bir yakınının vefatı",
+     "sonuc": "vefat belgesinin sınav tarihinden itibaren en geç 5 iş günü içinde ilgili Dekanlık/Müdürlüğe sunulması",
+     "istisna": "",
+     "alinti": "Öğrencinin sınava girmesini engelleyecek bir tarihte bir yakınının vefatı durumunda, vefat belgesinin, sınav tarihinden itibaren en geç 5 (beş) iş günü içinde ilgili Dekanlık/Müdürlüğe sunulması gerekir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "sınava gelmek üzere yola çıkmış bir öğrencinin sınava yetişmesini engelleyecek bir trafik kazasına uğraması",
+     "sonuc": "trafik şubesinden alacağı kaza zaptını ibraz etmesi",
+     "istisna": "",
+     "alinti": "Sınava gelmek üzere yola çıkmış bir öğrenci, sınava yetişmesini engelleyecek bir trafik kazasına uğramışsa, trafik şubesinden alacağı kaza zaptını ibraz etmesi"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "sınav arifesi veya sınav günü, öğrencinin ikamet ettiği binasında sınava girmesini engelleyecek nitelikte bir olayın (yangın, sel, deprem, çökme, yıkım) vuku bulması ve bu sebeple konutun hasar görmesi veya yıkılması",
+     "sonuc": "resmi makamlardan alacağı belgeyi ibraz etmesi",
+     "istisna": "",
+     "alinti": "Öğrencinin ikamet ettiği binada sınav arifesi veya sınav günü, sınava girmesini engelleyecek nitelikte bir olayın (yangın, sel, deprem, çökme, yıkım) vukuu bulması, bu sebeple konutun hasar görmesi veya yıkılması halinde, resmi makamlardan alacağı belgeyi ibraz etmesi"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "trafik kazası veya konut hasarı/yıkımı nedeniyle alınan belgelerin mevcut olması",
+     "sonuc": "bu belgelerin sınav tarihinden itibaren en geç 5 iş günü içinde ilgili Dekanlık/Müdürlüğe sunulması",
+     "istisna": "",
+     "alinti": "Yukarıda sayılan belgelerin sınav tarihinden itibaren en geç 5 (beş) iş günü içinde ilgili Dekanlık/Müdürlüğe sunulması gerekir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "herhangi bir nedenle karakola götürülmesi ve bundan dolayı sınava girememiş olması",
+     "sonuc": "ilgili karakol amirinden alacağı belgeyi ibraz etmesi",
+     "istisna": "",
+     "alinti": "Öğrenci herhangi bir nedenle karakola götürülmüş ve bundan dolayı sınava girememişse, ilgili karakol amirinden alacağı belgeyi ibraz etmesi"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "gözaltına alınması",
+     "sonuc": "ilgili savcılıktan alacağı belgeyi ibraz etmesi",
+     "istisna": "",
+     "alinti": "Öğrenci gözaltına alınmışsa, ilgili savcılıktan alacağı belgeyi ibraz etmesi"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "tutuklanmış olması",
+     "sonuc": "tutuklama kararının bir suretinin ibrazı",
+     "istisna": "",
+     "alinti": "Öğrenci tutuklanmış ise tutuklama kararının bir suretinin ibrazı"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "gözaltı, tutukluluk veya karakola götürülme nedeniyle alınan belgelerin mevcut olması",
+     "sonuc": "bu belgelerin sınav tarihinden itibaren en geç 5 iş günü içinde ilgili Dekanlık/Müdürlüğe sunulması",
+     "istisna": "",
+     "alinti": "Yukarıda sayılan belgelerin sınav tarihinden itibaren en geç 5 (beş) iş günü içinde ilgili Dekanlık/Müdürlüğe sunulması gerekir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "ulusal veya uluslararası yarışma, sportif faaliyet vb. nedenlerle üniversite veya diğer resmi kurumlarca yapılan görevlendirme nedeniyle sınava girmemesi",
+     "sonuc": "görevlendirme belgesinin mazeretin bitiminden itibaren en geç 5 iş günü içinde ilgili Dekanlık/Müdürlüğe sunulması",
+     "istisna": "",
+     "alinti": "Öğrenci ulusal veya uluslararası yarışma, sportif faaliyet vb. nedenlerle üniversite veya diğer resmi kurumlarca yapılan görevlendirme nedeniyle sınava girmemişse, görevlendirme belgesini mazeretin bitiminden itibaren en geç 5 (beş) iş günü içinde ilgili Dekanlık/Müdürlüğe sunması gerekir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yukarıda sayılan mazeretler dışındaki bir mazeret nedeniyle sınava girilmemesi",
+     "sonuc": "bu mazeretin belgelenerek sınav tarihinden itibaren en geç 5 iş günü içinde ilgili Dekanlık/Müdürlüğe sunulması",
+     "istisna": "",
+     "alinti": "Yukarıda sayılan mazeretler dışındaki bir mazeret nedeniyle öğrenci sınava girmemişse, bu mazeretin belgelenerek sınav tarihinden itibaren en geç 5 (beş) iş günü içinde ilgili Dekanlık/Müdürlüğe sunulması gerekir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "sınava gelmek üzere yola çıkmış bir öğrenci, sınava yetişmesini engelleyecek bir trafik kazasına uğramışsa",
+     "sonuc": "trafik şubesinden alacağı kaza zaptını ibraz etmesi gerekir",
+     "istisna": "",
+     "alinti": "Sınava gelmek üzere yola çıkmış bir öğrenci, sınava yetişmesini engelleyecek bir trafik kazasına uğramışsa, trafik şubesinden alacağı kaza zaptını ibraz etmesi,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "öğrencinin ikamet ettiği binada sınav arifesi veya sınav günü, sınava girmesini engelleyecek nitelikte bir olayın (yangın, sel, deprem, çökme, yıkım) vukuu bulması, bu sebeple konutun hasar görmesi veya yıkılması halinde",
+     "sonuc": "resmi makamlardan alacağı belgeyi ibraz etmesi gerekir",
+     "istisna": "",
+     "alinti": "Öğrencinin ikamet ettiği binada sınav arifesi veya sınav günü, sınava girmesini engelleyecek nitelikte bir olayın (yangın, sel, deprem, çökme, yıkım) vukuu bulması, bu sebeple konutun hasar görmesi veya yıkılması halinde, resmi makamlardan alacağı belgeyi ibraz etmesi,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yukarıda sayılan belgeler (trafik kaza zaptı veya resmi makamlardan alınan belge)",
+     "sonuc": "sınav tarihinden itibaren en geç 5 (beş) iş günü içinde ilgili Dekanlık/Müdürlüğe sunulması gerekir",
+     "istisna": "",
+     "alinti": "Yukarıda sayılan belgelerin sınav tarihinden itibaren en geç 5 (beş) iş günü içinde ilgili Dekanlık/Müdürlüğe sunulması gerekir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "öğrenci herhangi bir nedenle karakola götürülmüş ve bundan dolayı sınava girememişse",
+     "sonuc": "ilgili karakol amirinden alacağı belgeyi ibraz etmesi gerekir",
+     "istisna": "",
+     "alinti": "Öğrenci herhangi bir nedenle karakola götürülmüş ve bundan dolayı sınava girememişse, ilgili karakol amirinden alacağı belgeyi ibraz etmesi,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "öğrenci gözaltına alınmışsa",
+     "sonuc": "ilgili savcılıktan alacağı belgeyi ibraz etmesi gerekir",
+     "istisna": "",
+     "alinti": "Öğrenci gözaltına alınmışsa, ilgili savcılıktan alacağı belgeyi ibraz etmesi,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "öğrenci tutuklanmış ise",
+     "sonuc": "tutuklama kararının bir suretinin ibrazı gerekir",
+     "istisna": "",
+     "alinti": "Öğrenci tutuklanmış ise tutuklama kararının bir suretinin ibrazı,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yukarıda sayılan belgeler (karakol amirinden alınan belge, savcılıktan alınan belge veya tutuklama kararı)",
+     "sonuc": "sınav tarihinden itibaren en geç 5 (beş) iş günü içinde ilgili Dekanlık/Müdürlüğe sunulması gerekir",
+     "istisna": "",
+     "alinti": "Yukarıda sayılan belgelerin sınav tarihinden itibaren en geç 5 (beş) iş günü içinde ilgili Dekanlık/Müdürlüğe sunulması gerekir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "öğrenci ulusal veya uluslararası yarışma, sportif faaliyet vb. nedenlerle üniversite veya diğer resmi kurumlarca yapılan görevlendirme nedeniyle sınava girmemişse",
+     "sonuc": "görevlendirme belgesini mazeretin bitiminden itibaren en geç 5 (beş) iş günü içinde ilgili Dekanlık/Müdürlüğe sunması gerekir",
+     "istisna": "",
+     "alinti": "Öğrenci ulusal veya uluslararası yarışma, sportif faaliyet vb. nedenlerle üniversite veya diğer resmi kurumlarca yapılan görevlendirme nedeniyle sınava girmemişse, görevlendirme belgesini mazeretin bitiminden itibaren en geç 5 (beş) iş günü içinde ilgili Dekanlık/Müdürlüğe sunması gerekir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yukarıda sayılan mazeretler dışındaki bir mazeret nedeniyle öğrenci sınava girmemişse",
+     "sonuc": "bu mazeretin belgelenerek sınav tarihinden itibaren en geç 5 (beş) iş günü içinde ilgili Dekanlık/Müdürlüğe sunulması gerekir",
+     "istisna": "",
+     "alinti": "Yukarıda sayılan mazeretler dışındaki bir mazeret nedeniyle öğrenci sınava girmemişse, bu mazeretin belgelenerek sınav tarihinden itibaren en geç 5 (beş) iş günü içinde ilgili Dekanlık/Müdürlüğe sunulması gerekir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Hastanede yattığım için sınava giremedim, ne yapmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Sağlık raporumu kaç gün içinde vermek zorundayım?",
+     "kural": 2
+    },
+    {
+     "soru": "Ailemden biri vefat etti ve sınava giremedim, ne yapmalıyım?",
+     "kural": 3
+    },
+    {
+     "soru": "Sınava giderken kaza geçirdim, hangi belgeyi verirmem lazım?",
+     "kural": 4
+    },
+    {
+     "soru": "Evimde yangın oldu ve sınava giremedim, ne yapmalıyım?",
+     "kural": 5
+    },
+    {
+     "soru": "Karakola götürülüp sınavı kaçırdım, ne yapmalıyım?",
+     "kural": 7
+    },
+    {
+     "soru": "Görevlendirme nedeniyle sınava giremedim, hangi belgeyi verirmem lazım?",
+     "kural": 11
+    }
+   ]
+  },
+  "mazeret-esaslar_madde_6": {
+   "hash": "b21f554f4165",
+   "etiket": "Madde 6",
+   "baslik": "Mazeretin Kabulü",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "yukarıda sayılan mazeretlerden biri nedeniyle sınava girmeyen öğrenci, mazeret sınavına girmek istediği ders veya dersleri belirten dilekçeyi, gerekli belgeyi de ekleyerek ilgili Dekanlığa/Müdürlüğe iletirse",
+     "sonuc": "dilekçe ve gerekli belge ilgili Dekanlığa/Müdürlüğe iletilir",
+     "istisna": "",
+     "alinti": "Yukarıda sayılan mazeretlerden biri nedeni ile sınava girmeyen öğrenci, mazeret sınavına girmek istediği ders veya dersleri belirten dilekçeyi, gerekli belgeyi de ekleyerek ilgili Dekanlığa/Müdürlüğe iletir."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "öğrencinin mazeret sınavına girmek için dilekçe ve gerekli belge ile başvurusu",
+     "sonuc": "mazeretin kabulü ile ilgili yetki kullanılır",
+     "istisna": "",
+     "alinti": "Mazeretin kabul yetkisi ilgili Yönetim Kurulu'ndadır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "mazereti kabul edilmezse",
+     "sonuc": "o dersin sınavına girmemiş sayılır",
+     "istisna": "",
+     "alinti": "Mazereti kabul edilmeyen öğrenci o dersin sınavına girmemiş sayılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Sınava giremezsem ne yapmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Mazeret sınavına girmek için kime başvurmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Mazeretim reddedilirse ne olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Mazeret sınavına girmek için hangi belgeleri vermeliyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Mazeretimin onaylanmasından kim sorumlu?",
+     "kural": 2
+    }
+   ]
+  },
+  "mazeret-esaslar_madde_7": {
+   "hash": "3d12b470a952",
+   "etiket": "Madde 7",
+   "baslik": "Mazeret Sınavı",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "yarıyıl içi sınavların mazeret sınavı verilecek",
+     "sonuc": "akademik takvimde yer alan \"Yarıyıl Sonu Sınavına Girebilme Koşulunu Yerine Getiremeyen Öğrencilerin Listesinin İlanı\"ndan önce tamamlanır",
+     "istisna": "",
+     "alinti": "Yarıyıl içi sınavların mazeret sınavları, akademik takvimde yer alan \"Yarıyıl Sonu Sınavına Girebilme Koşulunu Yerine Getiremeyen Öğrencilerin Listesinin İlanı\"ndan önce tamamlanır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yarıyıl sonu sınavlarının mazeret sınavı verilecek",
+     "sonuc": "akademik takvimde belirtilen tarihlerde yapılır",
+     "istisna": "",
+     "alinti": "Yarıyıl sonu sınavlarının mazeret sınavları akademik takvimde belirtilen tarihlerde yapılır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "ilan edilen mazeret sınavları tarihlerine denk gelen rapor veya mazeretler dolayısıyla tekrar mazeret sınavı istenirse",
+     "sonuc": "tekrar mazeret sınavı yapılmaz",
+     "istisna": "",
+     "alinti": "İlan edilen mazeret sınavları tarihlerine denk gelen rapor veya mazeretler dolayısıyla tekrar mazeret sınavı yapılmaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Vize sınavını mazeretle vermek için son tarih ne?",
+     "kural": 1
+    },
+    {
+     "soru": "Final sınavını mazeretle ne zaman veriyorlar?",
+     "kural": 2
+    },
+    {
+     "soru": "Mazeret sınavı tarihine denk gelen rapor varsa tekrar mazeret sınavı verilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Mazeret sınavı tarihi ilan edildikten sonra yeni bir rapor getirip tekrar sınavı hak edebilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Mazeret sınavı tarihleri nereden öğrenilir?",
+     "kural": 2
+    }
+   ]
+  },
+  "mazeret-esaslar_madde_8": {
+   "hash": "d6e4b2589116",
+   "etiket": "Madde 8",
+   "baslik": "Derse Devam Koşulu",
+   "kurallar": [
+    {
+     "kime": "Önlisans ve Lisans düzeyindeki derslerdeki öğrenciler",
+     "kosul": "Derslere devam etmek",
+     "sonuc": "%70 oranında devam zorunludur",
+     "istisna": "",
+     "alinti": "Önlisans ve Lisans düzeyindeki derslerde %70, laboratuvar ve atölye gibi bağımsız uygulamalı derslerde en az %80 oranında devam zorunludur."
+    },
+    {
+     "kime": "Laboratuvar ve atölye gibi bağımsız uygulamalı derslerdeki öğrenciler",
+     "kosul": "Derslere devam etmek",
+     "sonuc": "En az %80 oranında devam zorunludur",
+     "istisna": "",
+     "alinti": "Önlisans ve Lisans düzeyindeki derslerde %70, laboratuvar ve atölye gibi bağımsız uygulamalı derslerde en az %80 oranında devam zorunludur."
+    },
+    {
+     "kime": "Lisans İngilizce hazırlık programı öğrencileri",
+     "kosul": "Yürütülen ders ve uygulamalara katılmak",
+     "sonuc": "En az %85 oranında katılmakla yükümlüdür",
+     "istisna": "",
+     "alinti": "Lisans İngilizce hazırlık programı öğrencileri, yürütülen ders ve uygulamaların en az %85'ine katılmakla yükümlüdür."
+    },
+    {
+     "kime": "İlgili birimler",
+     "kosul": "Madde 5'de belirtilen hususların ders devamsızlığına sayılma durumu",
+     "sonuc": "Değerlendirilir",
+     "istisna": "",
+     "alinti": "Madde 5'de belirtilen hususların ders devamsızlığına sayılma durumu ilgili birimler tarafından değerlendirilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Normal derslerde en az yüzde kaç devamsızlık hakkım var?",
+     "kural": 1
+    },
+    {
+     "soru": "Lab veya atölye derslerinde yüzde kaç devamsızlık yapabilirim?",
+     "kural": 2
+    },
+    {
+     "soru": "Hazırlık sınıfında yüzde kaç ders ve uygulamaya gitmek zorundayım?",
+     "kural": 3
+    },
+    {
+     "soru": "Devamsızlığımın sayılıp sayılmayacağını kim karar verir?",
+     "kural": 4
+    }
+   ]
+  },
+  "mazeret-esaslar_madde_9": {
+   "hash": "018d676bf2fc",
+   "etiket": "Madde 9",
+   "baslik": "Hüküm bulunmayan haller",
+   "kurallar": [
+    {
+     "kime": "İlgili mevzuat, yönetim kurulu ve Senato",
+     "kosul": "Bu esaslarda hüküm bulunmayan haller",
+     "sonuc": "İlgili mevzuat hükümleri, ilgili yönetim kurulu kararları ve Senato kararları uygulanır",
+     "istisna": "",
+     "alinti": "Bu esaslarda hüküm bulunmayan hallerde ilgili mevzuat hükümleri, ilgili yönetim kurulu kararları ve Senato kararları uygulanır."
+    }
+   ],
+   "sorular": []
+  },
+  "mazeret-esaslar_madde_10": {
+   "hash": "f5a0308580fe",
+   "etiket": "Madde 10",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Mazeretlerin Kabulü ve Mazeret Sınavlarının Yapılış Esasları",
+     "kosul": "",
+     "sonuc": "26.03.2026 tarihli, 908 sayılı Senato Toplantısı ile yürürlüğe girmiştir.",
+     "istisna": "",
+     "alinti": "Bu esaslar, 26.03.2026 tarihli, 908 sayılı Senato Toplantısı ile yürürlüğe girmiştir."
+    }
+   ],
+   "sorular": []
+  },
+  "mazeret-esaslar_madde_11": {
+   "hash": "aa0cf3530605",
+   "etiket": "Madde 11",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "Rektör",
+     "kosul": "",
+     "sonuc": "Bu esasların hükümlerini yürütür.",
+     "istisna": "",
+     "alinti": "Bu esasların hükümlerini Rektör yürütür."
+    }
+   ],
+   "sorular": []
+  }
+ },
+ "baglar": []
+}

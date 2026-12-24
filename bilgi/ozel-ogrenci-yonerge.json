@@ -1,0 +1,786 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ ÖZEL ÖĞRENCİ YÖNERGESİ",
+ "maddeler": {
+  "ozel-ogrenci-yonerge_madde_1": {
+   "hash": "0dedf77a9d1d",
+   "etiket": "Madde 1",
+   "baslik": "Amaç",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "özel öğrenci statüsü uygulanacak",
+     "sonuc": "usul ve esaslar düzenlenir",
+     "istisna": "",
+     "alinti": "Bu Yönergenin amacı, İstanbul Teknik Üniversitesinde uygulanacak özel öğrenci statüsü ile ilgili usul ve esasları düzenlemektir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Özel öğrenci statüsü ne işe yarar?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu yönerge hangi üniversitede geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "Özel öğrenci statüsü için hangi kurallar uygulanır?",
+     "kural": 1
+    }
+   ]
+  },
+  "ozel-ogrenci-yonerge_madde_2": {
+   "hash": "d8c10d8f61a9",
+   "etiket": "Madde 2",
+   "baslik": "Kapsam",
+   "kurallar": [
+    {
+     "kime": "lisans düzeyindeki özel öğrenci",
+     "kosul": "",
+     "sonuc": "bu yönergenin hükümleri kapsamına girer",
+     "istisna": "",
+     "alinti": "Bu yönerge, lisans düzeyindeki özel öğrenci statüsü ile ilgili hükümleri kapsar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Özel öğrenci olabilmek için hangi sınıfta olmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu kurallar sadece lisans öğrencileri için mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Özel öğrenci statüsü ne kapsıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yüksek lisans öğrencisi özel öğrenci olabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Özel öğrenci olarak hangi haklarım var?",
+     "kural": 1
+    }
+   ]
+  },
+  "ozel-ogrenci-yonerge_madde_3": {
+   "hash": "7cf1674044c8",
+   "etiket": "Madde 3",
+   "baslik": "Dayanak",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Özel Öğrenci Yönergesi",
+     "kosul": "",
+     "sonuc": "2547 sayılı Yükseköğretim Kanunu'nun 14 üncü maddesine dayanılarak hazırlanmıştır",
+     "istisna": "",
+     "alinti": "Bu Yönerge, 2547 sayılı Yükseköğretim Kanunu’nun 14 üncü maddesine dayanılarak hazırlanmıştır."
+    }
+   ],
+   "sorular": []
+  },
+  "ozel-ogrenci-yonerge_madde_4": {
+   "hash": "1dfec60605db",
+   "etiket": "Madde 4",
+   "baslik": "Tanımlar",
+   "kurallar": [
+    {
+     "kime": "özel öğrenci",
+     "kosul": "bir yükseköğretim kurumunda kayıtlı olmak ve farklı bir yükseköğretim ortamı, kültürü, kazanımı edinmek istemek veya özel durum, sağlık ve benzeri nedenlerle kayıtları kendi üniversitelerinde kalmak şartıyla farklı bir yükseköğretim kurumunda eğitime devam etme imkanı tanınmak",
+     "sonuc": "özel öğrenci olarak tanımlanır",
+     "istisna": "",
+     "alinti": "Özel öğrenci: Bir yükseköğretim kurumunda kayıtlı öğrenci olup, farklı bir yükseköğretim ortamı, kültürü, kazanımı edinmek isteyen veya özel durumu, sağlık ve benzeri nedenlerle kayıtları kendi üniversitelerinde kalmak şartıyla, farklı bir yükseköğretim kurumunda eğitime devam etme imkanı tanınan öğrenciyi,"
+    },
+    {
+     "kime": "Birim",
+     "kosul": "",
+     "sonuc": "İlgili Fakülte/Konservatuarı olarak tanımlanır",
+     "istisna": "",
+     "alinti": "Birim: İlgili Fakülte/ Konservatuarı."
+    },
+    {
+     "kime": "Senato",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Senatosu olarak tanımlanır",
+     "istisna": "",
+     "alinti": "Senato: İstanbul Teknik Üniversitesi Senatosunu,"
+    },
+    {
+     "kime": "Üniversite / İTÜ",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi olarak tanımlanır",
+     "istisna": "",
+     "alinti": "Üniversite / İTÜ: İstanbul Teknik Üniversitesini,"
+    },
+    {
+     "kime": "Üniversite Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Yönetim Kurulu olarak tanımlanır",
+     "istisna": "",
+     "alinti": "Üniversite Yönetim Kurulu: İstanbul Teknik Üniversitesi Yönetim Kurulunu,"
+    },
+    {
+     "kime": "Rektör",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Rektörü olarak tanımlanır",
+     "istisna": "",
+     "alinti": "Rektör: İstanbul Teknik Üniversitesi Rektörünü ifade eder."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Başka bir üniversitede okuyup buraya geçebilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Özel öğrenci kimdir?",
+     "kural": 1
+    },
+    {
+     "soru": "Sağlık sebebiyle kendi üniversitemde kalıp buraya devam edebilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Birim ne demek?",
+     "kural": 2
+    },
+    {
+     "soru": "Senato kimlerdir?",
+     "kural": 3
+    },
+    {
+     "soru": "Rektör kimdir?",
+     "kural": 6
+    }
+   ]
+  },
+  "ozel-ogrenci-yonerge_madde_5": {
+   "hash": "f1f64b104c50",
+   "etiket": "Madde 5",
+   "baslik": "Özel öğrenci kabul şartları",
+   "kurallar": [
+    {
+     "kime": "İlgili mevzuat hükümlerine göre yükseköğretim kurumlarında kayıtlı öğrenciler",
+     "kosul": "sınıf mevcudu, fiziksel alt yapı, öğretim elemanı sayısı yeterliliği ve eğitim sisteminin uygunluğu vb. hususlar dikkate alınarak ilgili birim yönetim kurulu kararı ile",
+     "sonuc": "özel öğrencilik statüsünde öğrenim görme ve ders alma izni verilebilir",
+     "istisna": "",
+     "alinti": "İlgili mevzuat hükümlerine göre yükseköğretim kurumlarında kayıtlı öğrencilere, sınıf mevcudu, fiziksel alt yapı, öğretim elemanı sayısı yeterliliği ve eğitim sisteminin uygunluğu vb. hususlar dikkate alınarak ilgili birim yönetim kurulu kararı ile özel öğrencilik statüsünde öğrenim görme ve ders alma izni verilebilir."
+    },
+    {
+     "kime": "Başka bir yükseköğretim kurumunda kayıtlı iken İTÜ’de özel öğrenci statüsünden yararlanmak isteyen öğrenciler ile İTÜ’de kayıtlı iken başka bir yükseköğretim kurumunda özel öğrenci statüsünden yararlanmak isteyen öğrenciler",
+     "kosul": "Kayıtlı oldukları programda en az bir yarıyılı tamamlamış olması ve genel not ortalamasının asgari, 4’lük sistemde 3 (üç) veya diğer not sistemlerinde İTÜ Muafiyet ve İntibak İşlemleri Not Dönüşüm Tablosu’nda bu ortalamaya karşılık gelen ortalamanın olması",
+     "sonuc": "İTÜ’de özel öğrenci statüsünden yararlanabilirler",
+     "istisna": "",
+     "alinti": "Başka bir yükseköğretim kurumunda kayıtlı iken İTÜ’de özel öğrenci statüsünden yararlanmak isteyen öğrenciler ile İTÜ’de kayıtlı iken başka bir yükseköğretim kurumunda özel öğrenci statüsünden yararlanmak isteyen öğrencilerin; a) Kayıtlı oldukları programda en az bir yarıyılı tamamlamış olması ve genel not ortalamasının asgari, 4’lük sistemde 3 (üç) veya diğer not sistemlerinde İTÜ Muafiyet ve İntibak İşlemleri Not Dönüşüm Tablosu’nda bu ortalamaya karşılık gelen ortalamanın olması,"
+    },
+    {
+     "kime": "Başka bir yükseköğretim kurumunda kayıtlı iken İTÜ’de özel öğrenci statüsünden yararlanmak isteyen öğrenciler ile İTÜ’de kayıtlı iken başka bir yükseköğretim kurumunda özel öğrenci statüsünden yararlanmak isteyen öğrenciler",
+     "kosul": "Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliği hükümleri gereğince disiplin cezası almamış olması",
+     "sonuc": "İTÜ’de özel öğrenci statüsünden yararlanabilirler",
+     "istisna": "",
+     "alinti": "b) Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliği hükümleri gereğince disiplin cezası almamış olması,"
+    },
+    {
+     "kime": "Yaz öğretiminden özel öğrenci statüsünde yararlanmak isteyen öğrenciler",
+     "kosul": "",
+     "sonuc": "İTÜ Yaz Öğretimi Yönetmeliği uygulanır",
+     "istisna": "",
+     "alinti": "Yaz öğretiminden özel öğrenci statüsünde yararlanmak isteyen öğrenciler için İTÜ Yaz Öğretimi Yönetmeliği uygulanır."
+    },
+    {
+     "kime": "Hazırlık sınıfları",
+     "kosul": "",
+     "sonuc": "Özel öğrenci kabul edilmez",
+     "istisna": "",
+     "alinti": "Hazırlık sınıflarına özel öğrenci kabul edilmez."
+    },
+    {
+     "kime": "Özel öğrenci statüsünden yararlanmak isteyen İTÜ öğrencisi",
+     "kosul": "başvurduğu yükseköğretim kurumunun ulusal ve/veya uluslararası kurumlar tarafından akredite edilmiş olması veya İTÜ ile anlaşmalı olması",
+     "sonuc": "İTÜ öğrencisi özel öğrenci statüsünden yararlanabilir",
+     "istisna": "",
+     "alinti": "Özel öğrenci statüsünden yararlanmak isteyen İTÜ öğrencisinin, a) başvurduğu yükseköğretim kurumunun ulusal ve/veya uluslararası kurumlar tarafından akredite edilmiş olması veya İTÜ ile anlaşmalı olması gerekir."
+    },
+    {
+     "kime": "Özel öğrenci statüsünden yararlanmak isteyen İTÜ öğrencisi",
+     "kosul": "başvurduğu yükseköğretim kurumundan almak istediği derslerin, kendi ders planındaki derslere içerik ve kredi bakımından denk olup olmadığı ve bu dersleri alıp alamayacağına kayıtlı olduğu birim yönetim kurulu karar verir",
+     "sonuc": "kayıtlı olduğu birim yönetim kurulu karar verir",
+     "istisna": "",
+     "alinti": "b) başvurduğu yükseköğretim kurumundan almak istediği derslerin, kendi ders planındaki derslere içerik ve kredi bakımından denk olup olmadığına ve bu dersleri alıp alamayacağına kayıtlı olduğu birim yönetim kurulu karar verir."
+    },
+    {
+     "kime": "Öğrenciler",
+     "kosul": "sağlık sebebiyle başvuru yapmak ve yaşamını tehdit eden kronik hastalıkları olduğunu tam teşekküllü bir hastaneden alınmış resmi sağlık kurulu raporuyla belgelemek",
+     "sonuc": "sağlık sebebiyle başvuru yapılabilir",
+     "istisna": "",
+     "alinti": "Sağlık sebebiyle başvuru; a) yaşamını tehdit eden kronik hastalıkları olduğunu tam teşekküllü bir hastaneden alınmış resmi sağlık kurulu raporuyla,"
+    },
+    {
+     "kime": "Öğrenciler",
+     "kosul": "eşi, çocukları, annesinin veya babasının sürekli bakıma muhtaç olması halini tam teşekküllü hastaneden alacakları resmi sağlık kurulu raporuyla belgelemek",
+     "sonuc": "sağlık sebebiyle başvuru yapılabilir",
+     "istisna": "",
+     "alinti": "b) eşi, çocukları, annesinin veya babasının sürekli bakıma muhtaç olması halini tam teşekküllü hastaneden alacakları resmi sağlık kurulu raporuyla belgelemiş olan öğrenciler tarafından yapılabilir."
+    },
+    {
+     "kime": "İTÜ’ye kayıtlı öğrenciler",
+     "kosul": "Can ve mal güvenliğini tehdit eden bir durumun varlığının savcılıktan resmi olarak belgelenmesi",
+     "sonuc": "güvenlik gerekçeli başvuru yapabilirler",
+     "istisna": "",
+     "alinti": "Can ve mal güvenliğini tehdit eden bir durumun varlığının savcılıktan resmi olarak belgelenmesi koşuluyla, İTÜ’ye kayıtlı öğrenciler güvenlik gerekçeli başvuru yapabilirler."
+    },
+    {
+     "kime": "Özel öğrencilik talebi",
+     "kosul": "İlgili birimin teklifi ve Üniversite Yönetim Kurulu’nun uygun gördüğü diğer haller",
+     "sonuc": "kabul edilebilir",
+     "istisna": "",
+     "alinti": "İlgili birimin teklifi ve Üniversite Yönetim Kurulu’nun uygun gördüğü diğer hallerde de özel öğrencilik talebi kabul edilebilir."
+    },
+    {
+     "kime": "Bu maddenin 6. ve 7. fıkralarında belirtilen sebeplerle başvuruda bulunan öğrenciler",
+     "kosul": "",
+     "sonuc": "2. fıkra koşulları aranmaz",
+     "istisna": "",
+     "alinti": "Bu maddenin 6. ve 7. fıkralarında belirtilen sebeplerle başvuruda bulunan öğrenciler için 2. fıkra koşulları aranmaz."
+    },
+    {
+     "kime": "Başka bir yükseköğretim kurumunda kayıtlı iken İTÜ’de özel öğrenci statüsünden yararlanmak isteyen öğrenciler",
+     "kosul": "İTÜ’de özel öğrenci statüsünden yararlanmak istiyor",
+     "sonuc": "Kayıtlı oldukları programda en az bir yarıyılı tamamlamış olması ve genel not ortalamasının asgari, 4’lük sistemde 3 (üç) veya diğer not sistemlerinde İTÜ Muafiyet ve İntibak İşlemleri Not Dönüşüm Tablosu’nda bu ortalamaya karşılık gelen ortalamanın olması gerekir",
+     "istisna": "",
+     "alinti": "(2) Başka bir yükseköğretim kurumunda kayıtlı iken İTÜ’de özel öğrenci statüsünden yararlanmak isteyen öğrenciler ile İTÜ’de kayıtlı iken başka bir yükseköğretim kurumunda özel öğrenci statüsünden yararlanmak isteyen öğrencilerin; a) Kayıtlı oldukları programda en az bir yarıyılı tamamlamış olması ve genel not ortalamasının asgari, 4’lük sistemde 3 (üç) veya diğer not sistemlerinde İTÜ Muafiyet ve İntibak İşlemleri Not Dönüşüm Tablosu’nda bu ortalamaya karşılık gelen ortalamanın olması,"
+    },
+    {
+     "kime": "Başka bir yükseköğretim kurumunda kayıtlı iken İTÜ’de özel öğrenci statüsünden yararlanmak isteyen öğrenciler",
+     "kosul": "İTÜ’de özel öğrenci statüsünden yararlanmak istiyor",
+     "sonuc": "Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliği hükümleri gereğince disiplin cezası almamış olması gerekir",
+     "istisna": "",
+     "alinti": "(2) Başka bir yükseköğretim kurumunda kayıtlı iken İTÜ’de özel öğrenci statüsünden yararlanmak isteyen öğrenciler ile İTÜ’de kayıtlı iken başka bir yükseköğretim kurumunda özel öğrenci statüsünden yararlanmak isteyen öğrencilerin;"
+    },
+    {
+     "kime": "İTÜ’de kayıtlı iken başka bir yükseköğretim kurumunda özel öğrenci statüsünden yararlanmak isteyen öğrenciler",
+     "kosul": "Başka bir yükseköğretim kurumunda özel öğrenci statüsünden yararlanmak istiyor",
+     "sonuc": "Kayıtlı oldukları programda en az bir yarıyılı tamamlamış olması ve genel not ortalamasının asgari, 4’lük sistemde 3 (üç) veya diğer not sistemlerinde İTÜ Muafiyet ve İntibak İşlemleri Not Dönüşüm Tablosu’nda bu ortalamaya karşılık gelen ortalamanın olması gerekir",
+     "istisna": "",
+     "alinti": "(2) Başka bir yükseköğretim kurumunda kayıtlı iken İTÜ’de özel öğrenci statüsünden yararlanmak isteyen öğrenciler ile İTÜ’de kayıtlı iken başka bir yükseköğretim kurumunda özel öğrenci statüsünden yararlanmak isteyen öğrencilerin; a) Kayıtlı oldukları programda en az bir yarıyılı tamamlamış olması ve genel not ortalamasının asgari, 4’lük sistemde 3 (üç) veya diğer not sistemlerinde İTÜ Muafiyet ve İntibak İşlemleri Not Dönüşüm Tablosu’nda bu ortalamaya karşılık gelen ortalamanın olması,"
+    },
+    {
+     "kime": "İTÜ’de kayıtlı iken başka bir yükseköğretim kurumunda özel öğrenci statüsünden yararlanmak isteyen öğrenciler",
+     "kosul": "Başka bir yükseköğretim kurumunda özel öğrenci statüsünden yararlanmak istiyor",
+     "sonuc": "Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliği hükümleri gereğince disiplin cezası almamış olması gerekir",
+     "istisna": "",
+     "alinti": "(2) Başka bir yükseköğretim kurumunda kayıtlı iken İTÜ’de özel öğrenci statüsünden yararlanmak isteyen öğrenciler ile İTÜ’de kayıtlı iken başka bir yükseköğretim kurumunda özel öğrenci statüsünden yararlanmak isteyen öğrencilerin;"
+    },
+    {
+     "kime": "Özel öğrenci statüsünden yararlanmak isteyen İTÜ öğrencisi",
+     "kosul": "Başvurduğu yükseköğretim kurumunun ulusal ve/veya uluslararası kurumlar tarafından akredite edilmiş olması veya İTÜ ile anlaşmalı olması",
+     "sonuc": "Başvuru yapılabilir",
+     "istisna": "",
+     "alinti": "(5) Özel öğrenci statüsünden yararlanmak isteyen İTÜ öğrencisinin, a) başvurduğu yükseköğretim kurumunun ulusal ve/veya uluslararası kurumlar tarafından akredite edilmiş olması veya İTÜ ile anlaşmalı olması gerekir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Başka üniversitede okuyorum, İTÜ’de özel öğrenci olabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Disiplin cezam varsa özel öğrenci olabilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Yaz döneminde özel öğrenci olarak ders alabilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Hazırlık sınıfında özel öğrenci olabilir miyim?",
+     "kural": 5
+    },
+    {
+     "soru": "Başka üniversiteden ders alıp İTÜ’ye aktarabilir miyim?",
+     "kural": 7
+    },
+    {
+     "soru": "Hastalık sebebiyle özel öğrenci olabilir miyim?",
+     "kural": 8
+    },
+    {
+     "soru": "Ailem bakıma muhtaçsa özel öğrenci olabilir miyim?",
+     "kural": 9
+    },
+    {
+     "soru": "Güvenlik sebebiyle özel öğrenci olabilir miyim?",
+     "kural": 10
+    }
+   ]
+  },
+  "ozel-ogrenci-yonerge_madde_6": {
+   "hash": "97d23e365eb1",
+   "etiket": "Madde 6",
+   "baslik": "Başvuru için gerekli belgeler ve başvuru süresi",
+   "kurallar": [
+    {
+     "kime": "Başka bir yükseköğretim kurumunda öğrenci olup İTÜ’ye başvuru yapacak özel öğrenci adayları",
+     "kosul": "İTÜ’ye özel öğrenci statüsünde başvuru yapmak",
+     "sonuc": "Alacağı dersleri belirtir dilekçe, not durum belgesi (transkript), 10/2. Maddesinde belirtilen yabancı dil yeterliliğine ilişkin belge, disiplin cezası bulunmadığına ilişkin belge ve kayıtlı olduğu yükseköğretim kurumunun kararını belirtir onaylı belge sunmak",
+     "istisna": "",
+     "alinti": "Başka bir yükseköğretim kurumunda öğrenci olup İTÜ’ye başvuru yapacakların; · Alacağı dersleri belirtir dilekçe, · Not durum belgesi (Transkript), · Bu yönergenin 10/2. Maddesinde belirtilen yabancı dil yeterliliğine ilişkin belge, · Disiplin cezası bulunmadığına ilişkin belge, · Kayıtlı olduğu yükseköğretim kurumunun kararını belirtir onaylı belge"
+    },
+    {
+     "kime": "Sağlık nedeniyle başvuru yapacak özel öğrenci adayları",
+     "kosul": "Sağlık nedeniyle başvuru yapmak",
+     "sonuc": "Tam teşekküllü bir hastaneden alınmış resmi sağlık kurulu raporu ile birlikte akademik takvimde ilan edilen süre içerisinde ilgili birime başvurmak",
+     "istisna": "",
+     "alinti": "Sağlık nedeniyle başvurular için; tam teşekküllü bir hastaneden alınmış resmi sağlık kurulu raporu ile birlikte akademik takvimde ilan edilen süre içerisinde ilgili birime başvurmaları gerekir."
+    },
+    {
+     "kime": "İTÜ öğrencisi olup başka bir yükseköğretim kurumuna başvuru yapacaklar",
+     "kosul": "Başka bir yükseköğretim kurumuna başvuru yapmak",
+     "sonuc": "Başvurduğu yükseköğretim kurumu ve alacağı dersleri belirtir dilekçe, başvurduğu programın ders içeriklerini gösterir belge, not durum belgesi (transkript) ve disiplin cezası bulunmadığına ilişkin belge sunmak",
+     "istisna": "",
+     "alinti": "İTÜ öğrencisi olup, başka bir yükseköğretim kurumuna başvuru yapacakların; · Başvurduğu yükseköğretim kurumu ve alacağı dersleri belirtir dilekçe, · Başvurduğu programın ders içeriklerini gösterir belge, · Not durum belgesi (Transkript), · Disiplin cezası bulunmadığına ilişkin belge"
+    },
+    {
+     "kime": "Sağlık nedeniyle başvuru yapacak İTÜ öğrencileri",
+     "kosul": "Sağlık nedeniyle başvuru yapmak",
+     "sonuc": "Tam teşekküllü bir hastaneden alınmış resmi sağlık kurulu raporu sunmak",
+     "istisna": "",
+     "alinti": "Sağlık nedeniyle başvurular için; tam teşekküllü bir hastaneden alınmış resmi sağlık kurulu raporu,"
+    },
+    {
+     "kime": "Güvenlik nedeniyle başvuru yapacak İTÜ öğrencileri",
+     "kosul": "Güvenlik nedeniyle başvuru yapmak",
+     "sonuc": "Can veya mal güvenliği tehdit altında olduğu için başka bir yerde ikamet etmesinin uygun olacağını belirtir savcılık yazısı sunmak",
+     "istisna": "",
+     "alinti": "Güvenlik nedeniyle başvurular için; can veya mal güvenliği tehdit altında olduğu için başka bir yerde ikamet etmesinin uygun olacağını belirtir savcılık yazısı."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Başka bir üniversitede okuyorum, İTÜ’ye özel öğrenci olarak başvurabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "İTÜ’ye özel öğrenci olarak başvururken hangi belgeleri vermem lazım?",
+     "kural": 1
+    },
+    {
+     "soru": "Sağlık sebebiyle başvuru yapacaksam ne yapmalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "İTÜ öğrencisiyim, başka bir üniversiteye başvurabilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Başka bir üniversiteye başvururken hangi belgeleri hazırlamalıyım?",
+     "kural": 3
+    },
+    {
+     "soru": "Güvenlik sebebiyle başka bir yerde ikamet etmem gerekiyorsa ne yapmalıyım?",
+     "kural": 5
+    }
+   ]
+  },
+  "ozel-ogrenci-yonerge_madde_7": {
+   "hash": "8d4ba1246d68",
+   "etiket": "Madde 7",
+   "baslik": "Başvuruların Değerlendirilmesi",
+   "kurallar": [
+    {
+     "kime": "birim yönetim kurulu",
+     "kosul": "",
+     "sonuc": "ilişki bölüm başkanlığının görüşü ile karar verir",
+     "istisna": "",
+     "alinti": "Başvuruların kabul edilip edilmeyeceğine, ilgili bölüm başkanlığının görüşü ile birim yönetim kurulu karar verir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Dersime başvurumu onaylayacak kim?",
+     "kural": 1
+    },
+    {
+     "soru": "Bölüm başkanı ne diyorsa ona göre mi olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönetim kurulu başvuruları nasıl değerlendiriyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Kabul kararı kim alıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Bölüm başkanlığına danışılmadan karar alınıyor mu?",
+     "kural": 1
+    }
+   ]
+  },
+  "ozel-ogrenci-yonerge_madde_8": {
+   "hash": "72d3cfb1c71e",
+   "etiket": "Madde 8",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İTÜ",
+     "kosul": "Her eğitim-öğretim yılı için İTÜ’ye gelen özel öğrenci kontenjanları",
+     "sonuc": "Başvuru yapılan yıla ait programın ÖSYS kontenjan sayısının %3 oran değerini geçemez",
+     "istisna": "",
+     "alinti": "Her eğitim-öğretim yılı için İTÜ’ye gelen özel öğrenci kontenjanları, başvuru yapılan yıla ait programın ÖSYS kontenjan sayısının %3 oran değerini geçemez."
+    },
+    {
+     "kime": "İlgili yönetim kurulu",
+     "kosul": "Kontenjanı aşan başvuru durumunda",
+     "sonuc": "Sıralama ve değerlendirme, öğrencilerin başarı durumu esas alınarak yapılır",
+     "istisna": "",
+     "alinti": "Kontenjanı aşan başvuru durumunda sıralama ve değerlendirme, öğrencilerin başarı durumu esas alınarak ilgili yönetim kurulu tarafından yapılır."
+    },
+    {
+     "kime": "Sağlık sorunu olan öğrenciler",
+     "kosul": "",
+     "sonuc": "Kontenjan sınırlaması uygulanmaz",
+     "istisna": "",
+     "alinti": "Sağlık sorunu olan öğrencilerde kontenjan sınırlaması uygulanmaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Özel öğrenci olarak ITÜ'ye girebilmek için en fazla kaç yüzde kontenjan olabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Kontenjan doluysa kimler sıralanır ve değerlendirilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Sağlık sorunu olan özel öğrencilerde kontenjan sınırı uygulanır mı?",
+     "kural": 3
+    }
+   ]
+  },
+  "ozel-ogrenci-yonerge_madde_9": {
+   "hash": "e7a888a8057b",
+   "etiket": "Madde 9",
+   "baslik": "Özel öğrencilik süresi",
+   "kurallar": [
+    {
+     "kime": "özel öğrenci",
+     "kosul": "",
+     "sonuc": "özel öğrencilik süresi aralıklı veya sürekli olarak iki yarıyıl ile sınırlıdır",
+     "istisna": "sağlık ve güvenlik sebepleri",
+     "alinti": "Sağlık ve güvenlik sebepleri haricinde, özel öğrencilik süresi aralıklı veya sürekli olarak iki yarıyıl ile sınırlıdır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Özel öğrenci olarak en fazla kaç yarıyıl okuyabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Özel öğrencilik sürem iki yarıyıl mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Sağlık sebebiyle özel öğrencilik süremi uzatabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Güvenlik sebebiyle özel öğrencilik süremi uzatabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Özel öğrencilik sürem aralıklı olabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Özel öğrencilik sürem sürekli olabilir mi?",
+     "kural": 1
+    }
+   ]
+  },
+  "ozel-ogrenci-yonerge_madde_10": {
+   "hash": "78e3be26a488",
+   "etiket": "Madde 10",
+   "baslik": "Eğitim-Öğretim",
+   "kurallar": [
+    {
+     "kime": "özel öğrenci",
+     "kosul": "kayıt olacağı programın ilgili yarıyılındaki dersleri almak istediğinde",
+     "sonuc": "alabileceği en fazla ders kredisi, kayıt olacağı programın ilgili yarıyılındaki derslerin kredisi kadardır",
+     "istisna": "",
+     "alinti": "Özel öğrencinin alabileceği en fazla ders kredisi, kayıt olacağı programın ilgili yarıyılındaki derslerin kredisi kadardır."
+    },
+    {
+     "kime": "özel öğrenci",
+     "kosul": "İTÜ’deki programlardan ders almak istediğinde",
+     "sonuc": "İstanbul Teknik Üniversitesi Senatosunca kabul edilen yeterlilik belgesi sunmalı veya İTÜ Yabancı Diller Yüksekokulu tarafından düzenlenen yeterlilik sınavında başarılı olmalıdır",
+     "istisna": "",
+     "alinti": "Özel öğrencilerin İTÜ’deki programlardan ders alabilmesi için yabancı dil düzeylerinin yeterli olduğunu gösterir İstanbul Teknik Üniversitesi Senatosunca kabul edilen yeterlilik belgesi sunmaları veya İTÜ Yabancı Diller Yüksekokulu tarafından düzenlenen yeterlilik sınavında başarılı olmaları gerekir."
+    },
+    {
+     "kime": "yeterlilik koşulunu yerine getiremeyen özel öğrenci",
+     "kosul": "",
+     "sonuc": "özel öğrencilik statüsünden yararlanamaz ve kayıtlı olduğu yükseköğretim kurumuna iade edilir",
+     "istisna": "",
+     "alinti": "Bu koşulu yerine getiremeyen öğrenci özel öğrencilik statüsünden yararlanamaz. Kayıtlı olduğu yükseköğretim kurumuna iade edilir."
+    },
+    {
+     "kime": "üniversitede kayıtlı öğrenci",
+     "kosul": "aynı düzeyde başka bir yükseköğretim kurumundan ders aldığında",
+     "sonuc": "ilişki birim yönetim kurulu kararı ile kayıtlı olduğu programdaki yükümlülüklerinin yerine sayılır",
+     "istisna": "",
+     "alinti": "Üniversitede kayıtlı bir öğrencinin, aynı düzeyde başka bir yükseköğretim kurumundan aldığı dersler, ilgili birim yönetim kurulu kararı ile kayıtlı olduğu programdaki yükümlülüklerinin yerine sayılır."
+    },
+    {
+     "kime": "üniversite öğrencisi",
+     "kosul": "diğer yükseköğretim kurumlarından aldığı derslerin intibakını istediğinde",
+     "sonuc": "ilişki birim yönetim kurulu kararı ile ders içerikleri, AKTS ve ulusal kredileri vb. hususlar dikkate alınarak İTÜ Muafiyet ve İntibak İşlemleri Not Dönüşüm Tablosu’na göre intibak yapılır",
+     "istisna": "",
+     "alinti": "Üniversite öğrencilerinin diğer yükseköğretim kurumlarından aldıkları derslerin intibakları ilgili birim yönetim kurulu kararı ile ders içerikleri, AKTS ve ulusal kredileri vb. hususlar dikkate alınarak İTÜ Muafiyet ve İntibak İşlemleri Not Dönüşüm Tablosu’na göre yapılır."
+    },
+    {
+     "kime": "özel öğrencilik statüsünde kayıtlı öğrenci",
+     "kosul": "kayıtlı olduğu yükseköğretim kurumunun ders, devam, sınav, başarı değerlendirmesi, disiplin ve diğer hususlarında",
+     "sonuc": "ilişki birimde uygulanan yönetmelik, yönerge ve diğer esaslara kayıtlı oldukları süre boyunca uymak zorundadır",
+     "istisna": "",
+     "alinti": "Öğrenciler, özel öğrencilik statüsünde kayıtlı olduğu yükseköğretim kurumunun ders, devam, sınav, başarı değerlendirmesi, disiplin ve diğer hususlarda, ilgili birimde uygulanan yönetmelik, yönerge ve diğer esaslara kayıtlı oldukları süre boyunca uymak zorundadır."
+    },
+    {
+     "kime": "özel öğrenci statüsünde Üniversiteden ders alan öğrenci",
+     "kosul": "",
+     "sonuc": "diploma verilmez, ancak aldıkları notlar kayıtlı oldukları yükseköğretim kurumlarına bildirilir",
+     "istisna": "",
+     "alinti": "Özel öğrenci statüsünde Üniversiteden ders alan öğrencilere diploma verilmez, ancak aldıkları notlar kayıtlı oldukları yükseköğretim kurumlarına bildirilir."
+    },
+    {
+     "kime": "bir yükseköğretim kurumunda kayıtlı olarak özel öğrencilikte geçirilen süre",
+     "kosul": "",
+     "sonuc": "öğretim süresine dâhildir",
+     "istisna": "",
+     "alinti": "Bir yükseköğretim kurumunda kayıtlı olarak özel öğrencilikte geçirilen süreler, öğretim süresine dâhildir."
+    },
+    {
+     "kime": "başka bir yükseköğretim kurumunda özel öğrenci olarak öğrenim görmekte olan İTÜ’ye kayıtlı öğrenci",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi’ndeki öğrencilik hakları devam eder",
+     "istisna": "",
+     "alinti": "Başka bir yükseköğretim kurumunda özel öğrenci olarak öğrenim görmekte olan İTÜ’ye kayıtlı öğrencilerin İstanbul Teknik Üniversitesi’ndeki öğrencilik hakları devam eder."
+    },
+    {
+     "kime": "İTÜ’ye özel öğrenci olarak kayıt yaptıran öğrenci",
+     "kosul": "",
+     "sonuc": "geçici öğrenci kimlik kartı verilir",
+     "istisna": "",
+     "alinti": "İTÜ’ye özel öğrenci olarak kayıt yaptıran öğrenciye geçici öğrenci kimlik kartı verilir."
+    },
+    {
+     "kime": "özel öğrencilik süresi sona eren öğrenci",
+     "kosul": "",
+     "sonuc": "geçici öğrenci kimlik kartını iade eder",
+     "istisna": "",
+     "alinti": "Özel öğrencilik süresi sona eren öğrenci, bu kimlik kartını iade eder."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "En fazla kaç kredi ders alabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Yabancı dil belgesi zorunlu mu?",
+     "kural": 2
+    },
+    {
+     "soru": "Dil sınavından başarısız olursam ne olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Başka üniversiteden aldığım dersler buradaki derslerim sayılır mı?",
+     "kural": 4
+    },
+    {
+     "soru": "Derslerimi intikap ettirebilir miyim?",
+     "kural": 5
+    },
+    {
+     "soru": "Diğer üniversitenin kurallarına uymam gerekir mi?",
+     "kural": 6
+    },
+    {
+     "soru": "Diploma alabilir miyim?",
+     "kural": 7
+    },
+    {
+     "soru": "Bu süre okul sürem sayılır mı?",
+     "kural": 8
+    },
+    {
+     "soru": "İTÜ öğrencimken başka yerde özel öğrenci olabilir miyim?",
+     "kural": 9
+    },
+    {
+     "soru": "Öğrenci kartı alabilir miyim?",
+     "kural": 10
+    }
+   ]
+  },
+  "ozel-ogrenci-yonerge_madde_11": {
+   "hash": "a2f5299b92a1",
+   "etiket": "Madde 11",
+   "baslik": "Özel öğrenci statüsünün sona ermesi",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliği hükümlerine göre suç teşkil eden bir fiil nedeniyle ceza alması",
+     "sonuc": "özel öğrencilik statüsü sona erer",
+     "istisna": "",
+     "alinti": "(1) Öğrencinin, özel öğrencilik statüsünden yararlanma şartlarının ortadan kalkması veya Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliği hükümlerine göre suç teşkil eden bir fiil nedeniyle ceza alması durumlarında, ilgili birim yönetim kurulunun teklifi ve üniversite yönetim kurulunun onayı ile özel öğrencilik statüsü sona erer."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Özel öğrenci hakkımın neden kaybolur?",
+     "kural": null
+    },
+    {
+     "soru": "Ceza alsam özel öğrenci olmaya devam edebilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Özel öğrenci statüsü nasıl biter?",
+     "kural": null
+    },
+    {
+     "soru": "Disiplin cezası yersen özel öğrenci misin?",
+     "kural": 1
+    },
+    {
+     "soru": "Özel öğrenci şartları kalmazsa ne olur?",
+     "kural": null
+    }
+   ]
+  },
+  "ozel-ogrenci-yonerge_madde_12": {
+   "hash": "6e932114a9bd",
+   "etiket": "Madde 12",
+   "baslik": "Katkı payı ve öğrenim ücretleri",
+   "kurallar": [
+    {
+     "kime": "Özel öğrenciler",
+     "kosul": "",
+     "sonuc": "katkı payı/öğrenim ücretlerini kayıtlı oldukları yükseköğretim kurumuna öderler",
+     "istisna": "",
+     "alinti": "Özel öğrenciler, katkı payı/öğrenim ücretlerini kayıtlı oldukları yükseköğretim kurumuna öderler."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Özel öğrenciler para nereye ödeyecek?",
+     "kural": 1
+    },
+    {
+     "soru": "Katkı payını kim ödemeli?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğrenim ücreti hangi okula bağlanıyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "ozel-ogrenci-yonerge_madde_13": {
+   "hash": "8aad16f73473",
+   "etiket": "Madde 13",
+   "baslik": "Hüküm bulunmayan haller",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Özel Öğrenci Yönergesi kapsamındaki ilgili taraflar",
+     "kosul": "Bu Yönergede hüküm bulunmayan haller",
+     "sonuc": "İlgili diğer mevzuat hükümleri ve senato kararları uygulanır",
+     "istisna": "",
+     "alinti": "Bu Yönergede hüküm bulunmayan hallerde, ilgili diğer mevzuat hükümleri ve senato kararları uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönergede yazmadığı bir durum olursa ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Kural yoksa hangi kurallar geçerli olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Senato ne zaman karar verir?",
+     "kural": 1
+    },
+    {
+     "soru": "Diğer mevzuat ne işe yarar?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönergede olmayan bir şey için başvurulur mu?",
+     "kural": 1
+    }
+   ]
+  },
+  "ozel-ogrenci-yonerge_madde_14": {
+   "hash": "f61df0e67889",
+   "etiket": "Madde 14",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Özel Öğrenci Yönergesi",
+     "kosul": "Senato tarafından onaylandığı 26.05.2017 tarihinden itibaren",
+     "sonuc": "Yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu Yönerge, Senato tarafından onaylandığı 26.05.2017 tarihinden itibaren yürürlüğe girer."
+    }
+   ],
+   "sorular": []
+  },
+  "ozel-ogrenci-yonerge_madde_15": {
+   "hash": "4a30c5718f1e",
+   "etiket": "Madde 15",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörü",
+     "kosul": "",
+     "sonuc": "Bu Yönerge hükümlerini yürütür.",
+     "istisna": "",
+     "alinti": "Bu Yönerge hükümlerini İstanbul Teknik Üniversitesi Rektörü yürütür."
+    },
+    {
+     "kime": "Bu Yönerge",
+     "kosul": "Üniversite Senatosunun 26.05.2017 günlü, 653 sayılı toplantısında kabul edilerek",
+     "sonuc": "yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu yönerge Üniversite Senatosunun 26.05.2017 günlü, 653 sayılı toplantısında kabul edilerek yürürlüğe girmiştir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu kuralları kim uyguluyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönetimi kim üstleniyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Kimin yetkisi var?",
+     "kural": 1
+    },
+    {
+     "soru": "Kim sorumlu?",
+     "kural": 1
+    }
+   ]
+  }
+ },
+ "baglar": []
+}

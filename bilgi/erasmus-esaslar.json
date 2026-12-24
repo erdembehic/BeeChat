@@ -1,0 +1,558 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ ERASMUS+ LİSANS DEĞİŞİM PROGRAMI SENATO ESASLARI",
+ "maddeler": {
+  "erasmus-esaslar_madde_1": {
+   "hash": "9085a3ca9fd7",
+   "etiket": "Madde 1",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Erasmus + değişim programıyla hareketlilik gerçekleştirmek isteyen öğrenciler",
+     "kosul": "ilan edilen tarihlerde",
+     "sonuc": "İstanbul Teknik Üniversitesi, Erasmus Ofisi'ne başvurur",
+     "istisna": "",
+     "alinti": "Erasmus + değişim programıyla hareketlilik gerçekleştirmek isteyen öğrenciler ilan edilen tarihlerde İstanbul Teknik Üniversitesi, Erasmus Ofisi'ne başvurur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Erasmus'a gitmek istiyorum, nerelere başvurmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Hangi tarihlere kadar Erasmus başvurusu yapabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Erasmus Ofisi'ne başvuru yapmak zorunda mıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Erasmus'a katılmak için ne zaman başvurmalıyım?",
+     "kural": 1
+    }
+   ]
+  },
+  "erasmus-esaslar_madde_2": {
+   "hash": "1d2145b64849",
+   "etiket": "Madde 2",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "Erasmus+ öğrenim değişimi için kurumlar arası anlaşmalarla belirlenen kotalara başvuran",
+     "sonuc": "İTÜ Senatosu ve Ulusal Ajans kuralları çerçevesinde ilan edilen kriterlere göre sıralanır ve kotalara yerleştirilir",
+     "istisna": "",
+     "alinti": "Erasmus + öğrenim değişimi için kurumlar arası anlaşmalarla belirlenen kotalara, staj değişimi için kendileri başvurup kabul aldıkları kurumlar için hibeye başvuran öğrenciler İTÜ Senatosu ve Ulusal Ajans kuralları çerçevesinde ilan edilen kriterlere göre sıralanır ve kotalara yerleştirilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "staj değişimi için kendileri başvurup kabul aldıkları kurumlar için hibeye başvuran",
+     "sonuc": "İTÜ Senatosu ve Ulusal Ajans kuralları çerçevesinde ilan edilen kriterlere göre sıralanır ve kotalara yerleştirilir",
+     "istisna": "",
+     "alinti": "staj değişimi için kendileri başvurup kabul aldıkları kurumlar için hibeye başvuran öğrenciler İTÜ Senatosu ve Ulusal Ajans kuralları çerçevesinde ilan edilen kriterlere göre sıralanır ve kotalara yerleştirilir."
+    },
+    {
+     "kime": "İTÜ Erasmus Ofisi",
+     "kosul": "",
+     "sonuc": "Asil ve varsa yedek liste ilan edilir",
+     "istisna": "",
+     "alinti": "Asil ve varsa yedek liste İTÜ Erasmus Ofisi tarafından ilan edilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Erasmus değişimine nasıl başvurabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj değişimi için nasıl sıralanırım?",
+     "kural": 2
+    },
+    {
+     "soru": "Asil ve yedek listeleri kim açıklıyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Değişim kriterleri nelerdir?",
+     "kural": 1
+    },
+    {
+     "soru": "Kotalara nasıl yerleştirilirim?",
+     "kural": 2
+    }
+   ]
+  },
+  "erasmus-esaslar_madde_3": {
+   "hash": "a869bbac7e37",
+   "etiket": "Madde 3",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Erasmus Ofisi",
+     "kosul": "",
+     "sonuc": "Öğrencilerin gidecekleri üniversitelere/işletmelere yapmaları gereken başvuru işlemi ile kendi fakültelerinde yapacakları işlemlere ilişkin bilgi ve formları sağlar",
+     "istisna": "",
+     "alinti": "Erasmus Ofisi öğrencilerin gidecekleri üniversitelere/işletmelere yapmaları gereken başvuru işlemi ile kendi fakültelerinde yapacakları işlemlere ilişkin bilgi ve formları sağlar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurtdışına gitmek için hangi formları alabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Başvuru işlemleriyle ilgili bilgi kimden alabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Fakültemde ne yapmam gerektiğini öğrenebilir miyim?",
+     "kural": 1
+    }
+   ]
+  },
+  "erasmus-esaslar_madde_4": {
+   "hash": "649eef304fdc",
+   "etiket": "Madde 4",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "ÇAP öğrencisi",
+     "kosul": "her iki ana dalından da Erasmus+ başvurusunda bulunur ve iki ayrı kotaya yerleştirilir",
+     "sonuc": "iki ayrı kotadan bir tanesi iptal edilir",
+     "istisna": "",
+     "alinti": "ÇAP öğrencileri her iki ana dalından da Erasmus+ başvurusunda bulunabilir ancak iki ayrı kotaya yerleştirilmeleri durumunda bir tanesi iptal edilecektir."
+    },
+    {
+     "kime": "1. ana daldan mezun olmuş ÇAP öğrencisi",
+     "kosul": "2. ana daldan Erasmus+ başvurusu yapar",
+     "sonuc": "değişimden yararlanabilir",
+     "istisna": "",
+     "alinti": "1. ana dalından mezun olmuş olan ÇAP öğrencisi 2. ana dalından Erasmus+ başvurusu yapabilir ve değişimden yararlanabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "İki bölümümden de Erasmus'a başvurabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "İki bölümden de yer alınırsam ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Bir bölümden mezun oldum, diğer bölümden Erasmus'a gidebilir miyim?",
+     "kural": 2
+    }
+   ]
+  },
+  "erasmus-esaslar_madde_5": {
+   "hash": "8925c2f3f946",
+   "etiket": "Madde 5",
+   "baslik": "Erasmus+ Öğrenci Öğrenim Değişimi",
+   "kurallar": [
+    {
+     "kime": "Erasmus Ofisi",
+     "kosul": "seçim gerçekleştirdikten sonra",
+     "sonuc": "15 günlük itiraz ve iptaller için seçim listesini askıda tutar",
+     "istisna": "",
+     "alinti": "Erasmus Ofisi, seçim gerçekleştirdikten sonra 15 günlük itiraz ve iptaller için seçim listesini askıda tutar."
+    },
+    {
+     "kime": "Erasmus Ofisi",
+     "kosul": "15 günün sonunda",
+     "sonuc": "kesinleşen listeyi ilgili üniversitelere iletir",
+     "istisna": "",
+     "alinti": "15 günün sonunda kesinleşen listeyi ilgili üniversitelere iletir."
+    },
+    {
+     "kime": "Erasmus Ofisi",
+     "kosul": "15 günün sonunda kesinleşen liste",
+     "sonuc": "öğrencinin bağlı olduğu Fakülte/Enstitü'nün öğrenci işlerine iletilerek öğrencinin başvuru yaptığı süre boyunca izinli sayılması sağlanır ve Öğrenci İşleri Daire Başkanlığı'na öğrencinin izinli olduğu yazısı iletilir",
+     "istisna": "",
+     "alinti": "Aynı liste öğrencinin bağlı olduğu Fakülte/Enstitü'nün öğrenci işlerine de iletilerek öğrencinin başvuru yaptığı süre boyunca izinli sayılması sağlanır ve Öğrenci İşleri Daire Başkanlığı'na öğrencinin izinli olduğu yazısı iletilir."
+    },
+    {
+     "kime": "Asil öğrenciler",
+     "kosul": "iptal gerçekleştirmedikleri surette",
+     "sonuc": "başvuru yapılan dönem/dönemler boyunca izinli sayılırlar",
+     "istisna": "",
+     "alinti": "Asil öğrenciler iptal gerçekleştirmedikleri surette, başvuru yapılan dönem/dönemler boyunca izinli sayılırlar."
+    },
+    {
+     "kime": "Erasmus Ofisi",
+     "kosul": "",
+     "sonuc": "İptal prosedürünü ilan eder",
+     "istisna": "",
+     "alinti": "İptal prosedürünü Erasmus Ofisi ilan eder."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Seçim sonucu açıklandıktan sonra ne kadar süre içinde itiraz edebilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Itiraz süresi bittikten sonra liste kesinleşiyor mu?",
+     "kural": 2
+    },
+    {
+     "soru": "Okulum bana izinli olarak nasıl gösterilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Değişime gittiğim sürece dersime devam etmem gerekir mi?",
+     "kural": 4
+    },
+    {
+     "soru": "Katılmayı iptal etmek istersem ne yapmalıyım?",
+     "kural": 5
+    }
+   ]
+  },
+  "erasmus-esaslar_madde_6": {
+   "hash": "5c0f7e5a8966",
+   "etiket": "Madde 6",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "karşı kurumda alacağı dersler ve o derslerin İTÜ'deki karşılıkları",
+     "sonuc": "öğrenim sözleşmesinde belirtilir ve güvence altına alınır",
+     "istisna": "",
+     "alinti": "Öğrencinin karşı kurumda alacağı dersler ve o derslerin İTÜ'deki karşılıkları öğrenim sözleşmesinde belirtilir ve güvence altına alınır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "öğrenim sözleşmesini hazırlayıp imzalayarak",
+     "sonuc": "önce Erasmus+ bölüm koordinatöründen imza alır ve belgeyi dekanlığa iletir",
+     "istisna": "",
+     "alinti": "Öğrenci öğrenim sözleşmesini hazırlayıp imzalayarak önce Erasmus+ bölüm koordinatöründen imza alır ve belgeyi dekanlığa iletir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Dersleri hangi belgeden öğren?",
+     "kural": 1
+    },
+    {
+     "soru": "Derslerimi kim onaylıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Belgeyi nereye vericem?",
+     "kural": 2
+    },
+    {
+     "soru": "Önce kimden imza almalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "Derslerimi nereye yazdırmalıyım?",
+     "kural": 1
+    }
+   ]
+  },
+  "erasmus-esaslar_madde_7": {
+   "hash": "ffeed05cfad5",
+   "etiket": "Madde 7",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Dekanlık",
+     "kosul": "öğrencinin öğrenim sözleşmesi mevcut olduğunda",
+     "sonuc": "öğrencinin öğrenim sözleşmesini Fakülte Değişim Programı Komisyonuna iletir",
+     "istisna": "",
+     "alinti": "Dekanlık öğrencinin öğrenim sözleşmesini, fakülte dekan yardımcısı, ilgili bölümün AKTS koordinatörü ve fakülte intibak komisyonu üyesinden oluşan Fakülte Değişim Programı Komisyonuna iletir."
+    },
+    {
+     "kime": "Fakülte Değişim Programı Komisyonu",
+     "kosul": "öğrencinin öğrenim sözleşmesi dekanlıktan iletildiğinde",
+     "sonuc": "öğrencinin öğrenim sözleşmesini değerlendirir",
+     "istisna": "",
+     "alinti": "Dekanlık öğrencinin öğrenim sözleşmesini, fakülte dekan yardımcısı, ilgili bölümün AKTS koordinatörü ve fakülte intibak komisyonu üyesinden oluşan Fakülte Değişim Programı Komisyonuna iletir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Öğrenim sözleşmem kime gidiyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Sözleşmemi kimler inceleyecek?",
+     "kural": 2
+    },
+    {
+     "soru": "Dekanlık sözleşmemi ne zaman iletir?",
+     "kural": 1
+    }
+   ]
+  },
+  "erasmus-esaslar_madde_8": {
+   "hash": "1f7e38cfa664",
+   "etiket": "Madde 8",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Fakülte Değişim Programı Komisyonu",
+     "kosul": "öğrenim sözleşmesini inceleyerek",
+     "sonuc": "arka sayfasında kendisine ayrılmış yeri imzalayarak dosyayı Fakülte Yönetim Kuruluna iletir",
+     "istisna": "",
+     "alinti": "Fakülte Değişim Programı Komisyonu öğrenim sözleşmesini inceleyerek arka sayfasında kendisine ayrılmış yeri imzalayarak dosyayı Fakülte Yönetim Kuruluna iletir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Öğrenim sözleşmesini inceleyen komisyon ne yapmalı?",
+     "kural": 1
+    },
+    {
+     "soru": "Sözleşmenin arka tarafındaki boşluğa ne yazılmalı?",
+     "kural": 1
+    },
+    {
+     "soru": "İmzalı dosya kime götürülür?",
+     "kural": 1
+    }
+   ]
+  },
+  "erasmus-esaslar_madde_9": {
+   "hash": "4166792fb8d4",
+   "etiket": "Madde 9",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Fakülte Yönetim Kurulu",
+     "kosul": "Öğrencinin Erasmus+ programına katılımı konusunda izin verildiğinde",
+     "sonuc": "İzin ve öğrenim sözleşmesinin bir kopyası Öğrenci İşleri Daire Başkanlığına iletilir",
+     "istisna": "",
+     "alinti": "Öğrencinin Erasmus + programına katılımı konusunda Fakülte Yönetim Kurulunca verilen izin ve öğrenim sözleşmesinin bir kopyası Öğrenci İşleri Daire Başkanlığına"
+    },
+    {
+     "kime": "Erasmus Ofisi",
+     "kosul": "Öğrencinin Erasmus+ programına katılımı konusunda Fakülte Yönetim Kurulunca izin verildiğinde",
+     "sonuc": "Öğrenim sözleşmesinin aslı iletilir",
+     "istisna": "",
+     "alinti": "ve öğrenim sözleşmesinin aslı Erasmus Ofisi'ne iletilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Fakülte izin verdiği zaman, benim öğrenim sözleşmem nereye gider?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğrenci İşleri'ne ne kopyalanır?",
+     "kural": 1
+    },
+    {
+     "soru": "Erasmus Ofisi'ne aslı nereye gider?",
+     "kural": 2
+    },
+    {
+     "soru": "Fakülte izin vermediği zaman ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğrenim sözleşmesinin bir kopyası kimden geliyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "erasmus-esaslar_madde_10": {
+   "hash": "598609022647",
+   "etiket": "Madde 10",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Erasmus Ofisi",
+     "kosul": "Erasmus Kurum Koordinatörü tarafından imzalanan öğrenim Sözleşmesi mevcut olduğunda",
+     "sonuc": "öğrenciye iletilir",
+     "istisna": "",
+     "alinti": "Erasmus Kurum Koordinatörünce imzalanan öğrenim Sözleşmesi Erasmus Ofisi tarafından öğrenciye iletilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Öğrenim sözleşmemi benimle nasıl paylaşırsınız?",
+     "kural": 1
+    },
+    {
+     "soru": "Sözleşmemi kiminle alabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Sözleşmemi nereden alabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Sözleşmemi kim bana verir?",
+     "kural": 1
+    },
+    {
+     "soru": "Sözleşmemi nasıl alırım?",
+     "kural": 1
+    }
+   ]
+  },
+  "erasmus-esaslar_madde_11": {
+   "hash": "6eac16cb58b3",
+   "etiket": "Madde 11",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "gidilen üniversitede alınacak derslerde dersin açılmaması, kontenjanın dolu olması vb. nedenlerden dolayı değişiklik olması durumunda",
+     "sonuc": "öğrenim sözleşmesini karşı kurumda ilgili akademik dönemde derslerin başlamasını takip eden en geç 7 hafta içinde değiştirmek için karşı kurumdan imza almalıdır",
+     "istisna": "",
+     "alinti": "Gidilen üniversitede alınacak derslerde, dersin açılmaması, kontenjanın dolu olması, vb. nedenlerden dolayı değişiklik olması durumunda öğrenci, öğrenim sözleşmesini karşı kurumda ilgili akademik dönemde derslerin başlamasını takip eden en geç 7 hafta içinde değiştirmek için karşı kurumdan imza almalıdır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "takip eden 2 hafta içinde",
+     "sonuc": "İTÜ tarafındaki gerekli tüm imzaları tamamlamakla yükümlüdür",
+     "istisna": "",
+     "alinti": "Takip eden 2 hafta içinde ise öğrenci, İTÜ tarafındaki gerekli tüm imzaları tamamlamakla yükümlüdür."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Dersim açılmadıysa öğrenim sözleşmesini ne zaman değiştirebilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Kontenjan doluysa diğer üniversiteden imza almak için kaç hafta sürem var?",
+     "kural": 1
+    },
+    {
+     "soru": "İTÜ'deki imzaları bitirmek için ne kadar süreim var?",
+     "kural": 2
+    },
+    {
+     "soru": "Dersleri değiştirmek için hangi üniversiteden imza almalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğrenim sözleşmesini değiştirmek için ne yapmalıyım?",
+     "kural": 1
+    }
+   ]
+  },
+  "erasmus-esaslar_madde_12": {
+   "hash": "0112c93a5b98",
+   "etiket": "Madde 12",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Dekanlık",
+     "kosul": "Öğrenciden gelen öneriler mevcut",
+     "sonuc": "Öğrenim sözleşmesi değişiklik belgesinin hazırlanması için önerileri AKTS bölüm koordinatörüne iletir",
+     "istisna": "",
+     "alinti": "Dekanlık öğrenim sözleşmesi değişiklik belgesinin hazırlanması için, öğrenciden gelen önerileri AKTS bölüm koordinatörüne iletir."
+    },
+    {
+     "kime": "AKTS bölüm koordinatörü",
+     "kosul": "Öğrenim Sözleşmesi yenilenmiş",
+     "sonuc": "6-9. maddelerin tekrar izlenmesi için fakülte dekanlığına iletilir",
+     "istisna": "",
+     "alinti": "AKTS bölüm koordinatörü tarafından yenilenmiş Öğrenim Sözleşmesi 6-9. maddelerin tekrar izlenmesi için fakülte dekanlığına iletilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ders programımı değiştirmek istiyorum, kim bana yardımcı olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğrenim sözleşmemde değişiklik yapmak için ne yapmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Derslerimi değiştirdim, bu değişiklikleri onaylamak için kimle görüşmeliyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Yeni ders programımın uygunluğunu kim kontrol ediyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Ders değişikliğimle ilgili işlemler hangi birimde bitiyor?",
+     "kural": 2
+    }
+   ]
+  },
+  "erasmus-esaslar_madde_13": {
+   "hash": "c81e1346d50d",
+   "etiket": "Madde 13",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "değişim sonrasında İTÜ'ye döndüğünde",
+     "sonuc": "gittiği üniversiteden aldığı derslerin not döküm belgesinin (transcript) aslını ve öğrenim sözleşmelerinin fotokopilerini İTÜ not döküm belgesine işlenmek üzere Öğrenci İşleri Daire Başkanlığına teslim eder",
+     "istisna": "",
+     "alinti": "Öğrenci değişim sonrasında İTÜ'ye döndüğünde, gittiği üniversiteden aldığı derslerin not döküm belgesinin (transcript) aslını ve öğrenim sözleşmelerinin fotokopilerini İTÜ not döküm belgesine işlenmek üzere Öğrenci İşleri Daire Başkanlığına teslim eder."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurtdışından dönünce notlarımı işletir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Dönüşte hangi belgeleri Öğrenci İşleri'ye vermek lazım?",
+     "kural": 1
+    },
+    {
+     "soru": "Not dökümünün aslı mı gerekir yoksa kopyası mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğrenim sözleşmesinin kopyasını da mı teslim etmem gerekiyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Dönüşte notlarımı kime veriyim?",
+     "kural": 1
+    }
+   ]
+  },
+  "erasmus-esaslar_madde_14": {
+   "hash": "52700517bf43",
+   "etiket": "Madde 14",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Öğrenci İşleri Daire Başkanlığı",
+     "kosul": "",
+     "sonuc": "öğrencinin değişim sırasında aldığı dersleri not döküm belgesine işleyerek Erasmus Ofisi'ne iletir",
+     "istisna": "",
+     "alinti": "Öğrenci İşleri Daire Başkanlığı öğrencinin değişim sırasında aldığı dersleri not döküm belgesine işleyerek Erasmus Ofisi'ne iletir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ders notlarımı kimin belgeden işlemesi lazım?",
+     "kural": 1
+    },
+    {
+     "soru": "Notlarımı nereye gönderiyorlar?",
+     "kural": 1
+    },
+    {
+     "soru": "Değişim sırasında aldığım dersler nerede yazılıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Not dökümüm kiminle ilgileniyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Derslerimi kimin iletmesi gerekiyor?",
+     "kural": 1
+    }
+   ]
+  }
+ },
+ "baglar": []
+}

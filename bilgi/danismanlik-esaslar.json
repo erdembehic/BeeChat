@@ -1,0 +1,510 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ LİSANS EĞİTİMİ ÖĞRENCİ DANIŞMANLIĞINA İLİŞKİN ESASLAR",
+ "maddeler": {
+  "danismanlik-esaslar_madde_1": {
+   "hash": "e6618e303afd",
+   "etiket": "Madde 1",
+   "baslik": "Kapsam",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi'ne bağlı fakültelerde ve konservatuarda lisans öğretiminde bulunan öğrenciler",
+     "kosul": "",
+     "sonuc": "Öğrencilerin yönlendirilmeleri için danışman seçimi ve çalışmaları bu esaslara göre yapılır",
+     "istisna": "",
+     "alinti": "İstanbul Teknik Üniversitesine bağlı fakültelerde ve konservatuarda lisans öğretiminde öğrencilerin yönlendirilmeleri için danışman seçimi ve çalışmaları bu esaslara göre yapılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Danışman seçimi nasıl yapılıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Danışmanlık çalışmaları hangi kurallara göre yürütülüyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu esaslar hangi okullarda geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "Lisans öğrencileri için danışmanlık zorunlu mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Konservatuar öğrencileri de bu esaslara dahil mi?",
+     "kural": 1
+    }
+   ]
+  },
+  "danismanlik-esaslar_madde_2": {
+   "hash": "d25c562906db",
+   "etiket": "Madde 2",
+   "baslik": "Tanım",
+   "kurallar": [
+    {
+     "kime": "danışman",
+     "kosul": "lisans öğretimi boyunca",
+     "sonuc": "öğrencinin başarı durumu ve gelişimini izler",
+     "istisna": "",
+     "alinti": "Danışman, lisans öğretimi boyunca öğrencinin başarı durumu ve gelişimini izler"
+    },
+    {
+     "kime": "danışman",
+     "kosul": "Lisans Öğretim Programı ile Çift Anadal Programları çerçevesinde öğrencinin alması gereken zorunlu ve seçmeli Türkçe ve İngilizce derslerle ilgili olarak",
+     "sonuc": "öğrenciye önerilerde bulunur ve alacağı dersleri onaylar",
+     "istisna": "",
+     "alinti": "Lisans Öğretim Programı ile Çift Anadal Programları çerçevesinde öğrencinin alması gereken zorunlu ve seçmeli Türkçe ve İngilizce derslerle ilgili olarak öğrenciye önerilerde bulunur ve alacağı dersleri onaylar"
+    },
+    {
+     "kime": "danışman",
+     "kosul": "",
+     "sonuc": "öğrencinin mesleki uygulamalara ya da yüksek lisans ve doktora programlarına yönlendirilmesine katkıda bulunur",
+     "istisna": "",
+     "alinti": "Öğrencinin mesleki uygulamalara ya da yüksek lisans ve doktora programlarına yönlendirilmesine katkıda bulunur"
+    },
+    {
+     "kime": "danışman",
+     "kosul": "daha iyi çalışmasına ve yetişmesine yönelik olarak öğrencinin karşılaştığı problemlerin çözümü veya ilgili mercilere iletilmesi için",
+     "sonuc": "yardımcı olur",
+     "istisna": "",
+     "alinti": "daha iyi çalışmasına ve yetişmesine yönelik olarak öğrencinin karşılaştığı problemlerin çözümü veya ilgili mercilere iletilmesi için yardımcı olur"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Danışmanım notlarımı ve gelişimimi mi takip ediyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Hangi dersleri almalıyım diye danışmanıma sorabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Danışmanım derslerimi onaylıyor mu?",
+     "kural": 2
+    },
+    {
+     "soru": "İş bulmamda veya yüksek lisansa hazırlanmamda danışmanım yardımcı olabilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Sorunlarımı çözmeme danışmanım mı destek oluyor?",
+     "kural": 4
+    }
+   ]
+  },
+  "danismanlik-esaslar_madde_3": {
+   "hash": "04f29c771b5e",
+   "etiket": "Madde 3",
+   "baslik": "Danışman Seçimi",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "üniversiteye ilk kaydolduğu kayıt döneminden sonraki ilk hafta içerisinde",
+     "sonuc": "ilişkili bölüm başkanlığı tarafından bir öğretim üyesi veya öğretim görevlisi danışman olarak atanır",
+     "istisna": "",
+     "alinti": "Her öğrenci için üniversiteye ilk kaydolduğu kayıt döneminden sonraki ilk hafta içerisinde ilgili bölüm başkanlığı tarafından bir öğretim üyesi veya öğretim görevlisi danışman olarak atanır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "danışmanlık öğrenci mezun oluncaya kadar devam eder",
+     "istisna": "",
+     "alinti": "Danışmanlık öğrenci mezun oluncaya kadar devam eder."
+    },
+    {
+     "kime": "bölümler",
+     "kosul": "kendi yapılarına uygun olarak",
+     "sonuc": "öğrenci dağıtım sistemlerini düzenlerler",
+     "istisna": "",
+     "alinti": "Bölümler kendi yapılarına uygun olarak öğrenci dağıtım sistemlerini düzenlerler."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Danışmanı kim seçer?",
+     "kural": 1
+    },
+    {
+     "soru": "Danışmanlık ne zaman biter?",
+     "kural": 2
+    },
+    {
+     "soru": "Öğrenciler nasıl dağıtılır?",
+     "kural": 3
+    }
+   ]
+  },
+  "danismanlik-esaslar_madde_4": {
+   "hash": "4956b395d594",
+   "etiket": "Madde 4",
+   "baslik": "Görevler",
+   "kurallar": [
+    {
+     "kime": "danışman",
+     "kosul": "geçerli bir mazereti nedeniyle üniversitede bulunamayacak",
+     "sonuc": "bu durumu bir yazı ile bölüm başkanlığına bildirir",
+     "istisna": "",
+     "alinti": "Geçerli bir mazereti nedeniyle üniversitede bulunamayacak olan danışman bu durumu bir yazı ile bölüm başkanlığına bildirir."
+    },
+    {
+     "kime": "bölüm başkanı",
+     "kosul": "danışman geçerli bir mazereti nedeniyle üniversitede bulunamayacak",
+     "sonuc": "bu danışman yerine geçici olarak danışman görevlendirir ve bunu ilgili öğrencilere duyurur",
+     "istisna": "",
+     "alinti": "Bölüm başkanı, bu danışman yerine geçici olarak danışman görevlendirir ve bunu ilgili öğrencilere duyurur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Danışmanım yoksa kim benim danışmanım olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Danışmanım üniversitede yoksa ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yeni danışmanım kim olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Danışmanım üniversitede yoksa bana kim haber verir?",
+     "kural": 2
+    },
+    {
+     "soru": "Danışmanım üniversitede yoksa ne yapmalı?",
+     "kural": 1
+    }
+   ]
+  },
+  "danismanlik-esaslar_madde_5": {
+   "hash": "253502559010",
+   "etiket": "Madde 5",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "danışman",
+     "kosul": "",
+     "sonuc": "eğitim öğretim ile ilgili en güncel yönetmelik ve esasları takip etmelidir",
+     "istisna": "",
+     "alinti": "Danışman, eğitim öğretim ile ilgili en güncel yönetmelik ve esasları takip etmeli"
+    },
+    {
+     "kime": "danışman",
+     "kosul": "",
+     "sonuc": "bu bilgileri öğrencinin yönlendirilmesi için kullanmalıdır",
+     "istisna": "",
+     "alinti": "ve bu bilgilerini öğrencinin yönlendirilmesi için kullanmalıdır"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Danışmanım yeni kuralları takip etmesi gerekir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Danışmanım bana en son bilgileri mi veriyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Danışmanım beni yol göstermek için bu bilgileri kullanmalı mı?",
+     "kural": 2
+    },
+    {
+     "soru": "Danışmanım yeni esasları öğrenmek zorunda mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Danışmanım bana doğru bilgiyi mi veriyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "danismanlik-esaslar_madde_6": {
+   "hash": "9cd6aaddc5b9",
+   "etiket": "Madde 6",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "izin başvurusu yapıyorsa",
+     "sonuc": "danışmanının görüşüne öncelik verilir",
+     "istisna": "",
+     "alinti": "Öğrencinin izin, burs, staj, bitirme çalışması, öğrenci asistanlık, yüksek lisans ve araştırma görevlisi başvurularında danışmanının görüşüne öncelik verilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "burs başvurusu yapıyorsa",
+     "sonuc": "danışmanının görüşüne öncelik verilir",
+     "istisna": "",
+     "alinti": "Öğrencinin izin, burs, staj, bitirme çalışması, öğrenci asistanlık, yüksek lisans ve araştırma görevlisi başvurularında danışmanının görüşüne öncelik verilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "staj başvurusu yapıyorsa",
+     "sonuc": "danışmanının görüşüne öncelik verilir",
+     "istisna": "",
+     "alinti": "Öğrencinin izin, burs, staj, bitirme çalışması, öğrenci asistanlık, yüksek lisans ve araştırma görevlisi başvurularında danışmanının görüşüne öncelik verilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bitirme çalışması başvurusu yapıyorsa",
+     "sonuc": "danışmanının görüşüne öncelik verilir",
+     "istisna": "",
+     "alinti": "Öğrencinin izin, burs, staj, bitirme çalışması, öğrenci asistanlık, yüksek lisans ve araştırma görevlisi başvurularında danışmanının görüşüne öncelik verilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "öğrenci asistanlık başvurusu yapıyorsa",
+     "sonuc": "danışmanının görüşüne öncelik verilir",
+     "istisna": "",
+     "alinti": "Öğrencinin izin, burs, staj, bitirme çalışması, öğrenci asistanlık, yüksek lisans ve araştırma görevlisi başvurularında danışmanının görüşüne öncelik verilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yüksek lisans başvurusu yapıyorsa",
+     "sonuc": "danışmanının görüşüne öncelik verilir",
+     "istisna": "",
+     "alinti": "Öğrencinin izin, burs, staj, bitirme çalışması, öğrenci asistanlık, yüksek lisans ve araştırma görevlisi başvurularında danışmanının görüşüne öncelik verilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "araştırma görevlisi başvurusu yapıyorsa",
+     "sonuc": "danışmanının görüşüne öncelik verilir",
+     "istisna": "",
+     "alinti": "Öğrencinin izin, burs, staj, bitirme çalışması, öğrenci asistanlık, yüksek lisans ve araştırma görevlisi başvurularında danışmanının görüşüne öncelik verilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "İzin almak için hocamın onayına mı ihtiyacım var?",
+     "kural": 1
+    },
+    {
+     "soru": "Burs başvuruda bulunurken danışmanımın görüşü önemli mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Staj yapmak için öğretim elemanımın görüşüne mi bakılır?",
+     "kural": 3
+    },
+    {
+     "soru": "Bitirme projemi başlatırken danışmanımın fikrine mi öncelik verilir?",
+     "kural": 4
+    },
+    {
+     "soru": "Öğrenci asistanı olmak için hocamın onayına mı ihtiyacım var?",
+     "kural": 5
+    },
+    {
+     "soru": "Yüksek lisansa başvururken öğretim elemanımın görüşüne mi bakılır?",
+     "kural": 6
+    },
+    {
+     "soru": "Araştırma görevlisi başvuruda bulunurken danışmanımın fikri önemli mi?",
+     "kural": 7
+    }
+   ]
+  },
+  "danismanlik-esaslar_madde_7": {
+   "hash": "dbc8493a4cc0",
+   "etiket": "Madde 7",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "danışman",
+     "kosul": "her yarıyıl",
+     "sonuc": "öğrencileri ile en az iki kez grup toplantısı düzenler, sorunlarını dinler, karşılaşılan sorunların çözümü ve öğrencilerin yönlendirilmesi için yardımcı olur",
+     "istisna": "",
+     "alinti": "Danışman, öğrencileri ile her yarıyıl en az iki kez grup toplantıları düzenleyerek sorunlarını dinler, karşılaşılan sorunların çözümü ve öğrencilerin yönlendirilmesi için yardımcı olur."
+    },
+    {
+     "kime": "danışman",
+     "kosul": "gerekli olduğunda",
+     "sonuc": "danışmanlık yaptığı öğrencilerle tek tek bir araya gelir ve kişisel problemlerinin çözümüne katkıda bulunmak için gayret gösterir",
+     "istisna": "",
+     "alinti": "Danışmanlık yaptığı öğrencilerle gerektiğinde tek tek bir araya gelerek kişisel problemlerinin çözümüne katkıda bulunmak için gayret gösterir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Danışmanımla kaç kez toplantı yapmalıyız?",
+     "kural": 1
+    },
+    {
+     "soru": "Grup toplantısında ne konuşulur?",
+     "kural": 1
+    },
+    {
+     "soru": "Tek tek danışmanımla görüşebilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Danışmanım kişisel sorunlarımda bana yardımcı olur mu?",
+     "kural": 2
+    },
+    {
+     "soru": "Danışmanlık toplantıları her yarıyıl mı yapılır?",
+     "kural": 1
+    }
+   ]
+  },
+  "danismanlik-esaslar_madde_8": {
+   "hash": "f819762dafd4",
+   "etiket": "Madde 8",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "danışman",
+     "kosul": "her yarıyıl sonunda",
+     "sonuc": "danışmanlık konusundaki yarıyıl faaliyetlerinin ve danışmanı olduğu öğrencilerin tek tek değerlendirildiği ve üniversite tarafından hazırlanan bir bilgi formunu doldurup bölüm başkanlığına sunar",
+     "istisna": "",
+     "alinti": "Danışman her yarıyıl sonunda danışmanlık konusundaki yarıyıl faaliyetlerinin ve danışmanı olduğu öğrencilerin tek tek değerlendirildiği ve üniversite tarafından hazırlanan bir bilgi formunu doldurup bölüm başkanlığına sunar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Danışmanlık işlerim ne zaman bitiyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yarıyıl sonu ne yapmam lazım?",
+     "kural": 1
+    },
+    {
+     "soru": "Formu kime vericem?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğrencilerimi tek tek değerlendirmem gerekir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Formu kim hazırlıyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "danismanlik-esaslar_madde_9": {
+   "hash": "0098b1774130",
+   "etiket": "Madde 9",
+   "baslik": "Denetim",
+   "kurallar": [
+    {
+     "kime": "bölüm başkanlıkları",
+     "kosul": "danışmanlık yapan öğretim üyelerinin karşılaştığı sorunların çözümü için",
+     "sonuc": "çalışmalar yapar",
+     "istisna": "",
+     "alinti": "Bölüm başkanlıkları danışmanlık yapan öğretim üyelerinin karşılaştıkları sorunların çözümüne yönelik çalışmalar yapar"
+    },
+    {
+     "kime": "bölüm başkanlıkları",
+     "kosul": "",
+     "sonuc": "danışmanlarla toplantılar düzenleyerek sistemin işler halde tutulmasını sağlar",
+     "istisna": "",
+     "alinti": "danışmanlarla toplantılar düzenleyerek sistemin işler halde tutulmasını sağlar"
+    }
+   ],
+   "sorular": []
+  },
+  "danismanlik-esaslar_madde_10": {
+   "hash": "088fd6c4d79a",
+   "etiket": "Madde 10",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "fakülteler",
+     "kosul": "danışmanlık sisteminin daha iyi çalışması için danışmanlardan gelen istemler doğrultusunda",
+     "sonuc": "fakültenin özelliğine göre ek tedbirler alırlar",
+     "istisna": "",
+     "alinti": "Fakülteler, danışmanlık sisteminin daha iyi çalışması için danışmanlardan gelen istemler doğrultusunda fakültenin özelliğine göre ek tedbirler alırlar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Danışmanlar bir şey isterse fakülte ne yapabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Fakülte, danışmanlık sistemini nasıl daha iyi çalıştırabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Fakültenin kendi özelliğine göre ek tedbir alıp almayacağını kim belirler?",
+     "kural": 1
+    }
+   ]
+  },
+  "danismanlik-esaslar_madde_11": {
+   "hash": "9c72bff89e3a",
+   "etiket": "Madde 11",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İTÜ Lisans Eğitimi Öğrenci Danışmanlığına İlişkin Esaslar",
+     "kosul": "",
+     "sonuc": "yürürlükten kaldırılmıştır",
+     "istisna": "",
+     "alinti": "İTÜ Lisans Eğitimi Öğrenci Danışmanlığına İlişkin Esasları yürürlükten kaldırılmıştır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Öğrenci danışmanlık esasları hala geçerli mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Danışmanlık esasları ne zaman iptal edildi?",
+     "kural": 1
+    },
+    {
+     "soru": "Eski danışmanlık kuralları artık uygulanıyor mu?",
+     "kural": 1
+    },
+    {
+     "soru": "İTÜ lisans öğrenci danışmanlığı esasları neden kaldırıldı?",
+     "kural": 1
+    }
+   ]
+  },
+  "danismanlik-esaslar_madde_12": {
+   "hash": "df763214919a",
+   "etiket": "Madde 12",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "",
+     "sonuc": "Bu esaslar, Üniversite Senatosunun 20.7.2000 günlü, 303 sayılı toplantısında kabul edilmiştir.",
+     "istisna": "",
+     "alinti": "Bu esaslar Üniversite Senatosunun 20.7.2000 günlü, 303 sayılı toplantısında kabul edilmiştir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu kurallar ne zaman onaylandı?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu esasları kim kabul etti?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu kuralların toplantı numarası kaçtı?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu esaslar hangi tarihte geçerli oldu?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu kuralları kim imzaladı?",
+     "kural": 1
+    }
+   ]
+  }
+ },
+ "baglar": []
+}

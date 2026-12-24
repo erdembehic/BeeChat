@@ -1,0 +1,169 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ MUAFİYET VE İNTİBAK İŞLEMLERİ NOT DÖNÜŞÜM TABLOSU",
+ "maddeler": {
+  "not-donusum-tablosu_madde_b1": {
+   "hash": "cf20a35e12a6",
+   "etiket": "Esaslar",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "İTÜ Sayısal notu 4,0 ise",
+     "sonuc": "İTÜ Harf notu AA olur; diğer karşılıklar 5, Excellent ve 4,00'tır",
+     "istisna": "",
+     "alinti": "İTÜ Sayısal: 4,0; İTÜ Harf: AA; Diğer Karşılıklar: 5; Diğer Karşılıklar: Excellent; Diğer Karşılıklar: 4,00"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "İTÜ Sayısal notu 3,75 ise",
+     "sonuc": "İTÜ Harf notu BA+ olur; diğer karşılıklar 3,75-3,99 arasıdır",
+     "istisna": "",
+     "alinti": "İTÜ Sayısal: 3,75; İTÜ Harf: BA+; Diğer Karşılıklar: 3,75-3,99"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "İTÜ Sayısal notu 3,50 ise",
+     "sonuc": "İTÜ Harf notu BA olur; diğer karşılıklar Very Good ve 3,50-3,74 arasıdır",
+     "istisna": "",
+     "alinti": "İTÜ Sayısal: 3,50; İTÜ Harf: BA; Diğer Karşılıklar: Very Good; Diğer Karşılıklar: 3,50-3,74"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "İTÜ Sayısal notu 3,25 ise",
+     "sonuc": "İTÜ Harf notu BB+ olur; diğer karşılıklar 3,25-3,49 arasıdır",
+     "istisna": "",
+     "alinti": "İTÜ Sayısal: 3,25; İTÜ Harf: BB+; Diğer Karşılıklar: 3,25-3,49"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "İTÜ Sayısal notu 3,00 ise",
+     "sonuc": "İTÜ Harf notu BB olur; diğer karşılıklar 4, Good ve 3,00-3,24 arasıdır",
+     "istisna": "",
+     "alinti": "İTÜ Sayısal: 3,00; İTÜ Harf: BB; Diğer Karşılıklar: 4; Diğer Karşılıklar: Good; Diğer Karşılıklar: 3,00-3,24"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "İTÜ Sayısal notu 2,75 ise",
+     "sonuc": "İTÜ Harf notu CB+ olur; diğer karşılıklar 2,75-2,99 arasıdır",
+     "istisna": "",
+     "alinti": "İTÜ Sayısal: 2,75; İTÜ Harf: CB+; Diğer Karşılıklar: 2,75-2,99"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "İTÜ Sayısal notu 2,50 ise",
+     "sonuc": "İTÜ Harf notu CB olur; diğer karşılıklar 3, Good-Satisfactory ve 2,50-2,74 arasıdır",
+     "istisna": "",
+     "alinti": "İTÜ Sayısal: 2,50; İTÜ Harf: CB; Diğer Karşılıklar: 3; Diğer Karşılıklar: Good-Satisfactory; Diğer Karşılıklar: 2,50-2,74"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "İTÜ Sayısal notu 2,25 ise",
+     "sonuc": "İTÜ Harf notu CC+ olur; diğer karşılıklar 2,25-2,49 arasıdır",
+     "istisna": "",
+     "alinti": "İTÜ Sayısal: 2,25; İTÜ Harf: CC+; Diğer Karşılıklar: 2,25-2,49"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "İTÜ Sayısal notu 2,00 ise",
+     "sonuc": "İTÜ Harf notu CC olur; diğer karşılıklar 2, Satisfactory ve 2,00-2,24 arasıdır",
+     "istisna": "",
+     "alinti": "İTÜ Sayısal: 2,00; İTÜ Harf: CC; Diğer Karşılıklar: 2; Diğer Karşılıklar: Satisfactory; Diğer Karşılıklar: 2,00-2,24"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "İTÜ Sayısal notu 1,75 ise",
+     "sonuc": "İTÜ Harf notu DC+ olur; diğer karşılıklar 1,75-1,99 arasıdır",
+     "istisna": "",
+     "alinti": "İTÜ Sayısal: 1,75; İTÜ Harf: DC+; Diğer Karşılıklar: 1,75-1,99"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "İTÜ Sayısal notu 1,50 ise",
+     "sonuc": "İTÜ Harf notu DC olur; diğer karşılıklar 1, Satisfactory-pass ve 1,50-1,74 arasıdır",
+     "istisna": "",
+     "alinti": "İTÜ Sayısal: 1,50; İTÜ Harf: DC; Diğer Karşılıklar: 1; Diğer Karşılıklar: Satisfactory-pass; Diğer Karşılıklar: 1,50-1,74"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "İTÜ Sayısal notu 1,25 ise",
+     "sonuc": "İTÜ Harf notu DD+ olur; diğer karşılıklar 1,25-1,49 arasıdır",
+     "istisna": "",
+     "alinti": "İTÜ Sayısal: 1,25; İTÜ Harf: DD+; Diğer Karşılıklar: 1,25-1,49"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "İTÜ Sayısal notu 1,00 ise",
+     "sonuc": "İTÜ Harf notu DD olur; diğer karşılıklar Pass ve 1,00-1,24 arasıdır",
+     "istisna": "",
+     "alinti": "İTÜ Sayısal: 1,00; İTÜ Harf: DD; Diğer Karşılıklar: Pass; Diğer Karşılıklar: 1,00-1,24"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "İTÜ Harf notu FF ise",
+     "sonuc": "diğer karşılık Fail'dır",
+     "istisna": "",
+     "alinti": "İTÜ Harf: FF; Diğer Karşılıklar: Fail"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "öğrenim belgesinde (transkript) yer alan ders notlarının 4'lük ve 100'lük sistemdeki karşılıkları belgede bulunmuyorsa",
+     "sonuc": "daha önce öğrenim gördüğü yükseköğretim kurumundan alınacak resmi onaylı karşılıklar değerlendirmeye alınır",
+     "istisna": "",
+     "alinti": "Notların dönüştürülmesi için öğrenim belgesinde (transkript) yer alan ders notlarının 4’lük ve 100’lük sistemdeki karşılıklarının belgede bulunmaması halinde, daha önce öğrenim gördüğü yükseköğretim kurumundan alınacak resmi onaylı karşılıklar da değerlendirmeye alınır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "notların 100'lük sistem karşılığı hesaplanacaksa",
+     "sonuc": "güncel YÖK Tablosu kullanılarak hesaplanır",
+     "istisna": "",
+     "alinti": "Notların 100’lük sistem karşılığı güncel YÖK Tablosu kullanılarak hesaplanacaktır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "kredisiz olduğu için (BL) harf notu ile değerlendilen derse karşılık sayılan ve harf notu BL (Başarılı), Geçti vb. olan dersin intibakı yapılacaksa",
+     "sonuc": "intibak yapılır",
+     "istisna": "",
+     "alinti": "(Üniversite Senatosu 21.09.2023-844) İTÜ'de kabul edildiği lisans programının ders planında kredisiz olduğu için(BL) harf notu ile değerlendirilen derse karşılık sayılan ve harf notu BL(Başarılı), Geçti vb. olan derslerin intibakları da yapılır."
+    },
+    {
+     "kime": "İTÜ",
+     "kosul": "Muafiyet ve İntibak İşlemleri Not Dönüşüm tablosunda değişiklik yapılacaksa",
+     "sonuc": "Universite Senatosu toplantısında görüşülür ve değişiklik yapılır",
+     "istisna": "",
+     "alinti": "Üniversite Senatosunun 28.09.2023 tarih, 845 sayılı toplantısında görüşülmüş ve Muafiyet ve İntibak İşlemleri Not Dönüşüm tablosunda değişiklikler yapılmıştır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Notumu 4'luk sistemden harfe nasıl çevirebilirsin?",
+     "kural": 1
+    },
+    {
+     "soru": "3,75'lik notum harf olarak ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "2,50'lik notum harf olarak ne olur?",
+     "kural": 7
+    },
+    {
+     "soru": "FF notu başka bir sistemde ne anlama geliyor?",
+     "kural": 14
+    },
+    {
+     "soru": "Transkriptimde not karşılığı yoksa ne olur?",
+     "kural": 15
+    },
+    {
+     "soru": "100'lük sistemdeki notum nasıl hesaplanır?",
+     "kural": 16
+    },
+    {
+     "soru": "BL notlu dersimi intibak ettirebilir miyim?",
+     "kural": 17
+    }
+   ]
+  }
+ },
+ "baglar": []
+}

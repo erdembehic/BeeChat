@@ -1,0 +1,779 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ SINAV UYGULAMA YÖNERGESİ",
+ "maddeler": {
+  "sinav-yonerge_madde_1": {
+   "hash": "0ef9af3105c8",
+   "etiket": "Madde 1",
+   "baslik": "Amaç",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi bünyesinde yürütülen sınavlar",
+     "kosul": "",
+     "sonuc": "adil, şeffaf, düzenli ve akademik dürüstlük ilkelerine uygun biçimde gerçekleştirilmesine ilişkin usul ve esasları düzenlemek",
+     "istisna": "",
+     "alinti": "Bu Yönergenin amacı, İstanbul Teknik Üniversitesi bünyesinde yürütülen sınavların adil, şeffaf, düzenli ve akademik dürüstlük ilkelerine uygun biçimde gerçekleştirilmesine ilişkin usul ve esasları düzenlemektir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Sınavlar nasıl düzenlenmeli?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınavlarda nelere dikkat edilmeli?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınavlar nasıl yapılmalı?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınav kuralları ne için var?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınavlar nasıl olmalı?",
+     "kural": 1
+    }
+   ]
+  },
+  "sinav-yonerge_madde_2": {
+   "hash": "927c9bd2d16e",
+   "etiket": "Madde 2",
+   "baslik": "Kapsam",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi'ne bağlı tüm fakülte, konservatuar ve yüksekokullarda yürütülen ön lisans ve lisans programları",
+     "kosul": "yazılı olarak yapılan ara sınavlar, yarıyıl sonu sınavları ve mazeret sınavları",
+     "sonuc": "bu Yönerge kapsar",
+     "istisna": "",
+     "alinti": "Bu Yönerge; İstanbul Teknik Üniversitesi’ne bağlı tüm fakülte, konservatuar ve yüksekokullarda yürütülen ön lisans ve lisans programlarındaki yazılı olarak yapılan ara sınavlar, yarıyıl sonu sınavları ve mazeret sınavlarını kapsar."
+    },
+    {
+     "kime": "farklı sınav türleri",
+     "kosul": "",
+     "sonuc": "genel kuralları bu Yönerge kapsar",
+     "istisna": "",
+     "alinti": "Ayrıca farklı sınav türlerindeki genel kuralları kapsar."
+    },
+    {
+     "kime": "havuz dersleri kapsamında yapılan sınavlar",
+     "kosul": "",
+     "sonuc": "bu Yönerge hükümlerine tabidir",
+     "istisna": "",
+     "alinti": "Havuz dersleri kapsamında yapılan sınavlar da bu Yönerge hükümlerine tabidir."
+    },
+    {
+     "kime": "Mimarlık Fakültesi bünyesinde yürütülen stüdyo sınavları, çizim/eskiz sınavları, uygulamalı sınavlar, jüri ve sözlü değerlendirmeler",
+     "kosul": "",
+     "sonuc": "bu Yönergenin ilgili hükümlerine kıyasen tabidir",
+     "istisna": "Bu sınavların uygulanma usul ve esasları ilgili fakülte kurulu tarafından belirlenir.",
+     "alinti": "Mimarlık Fakültesi bünyesinde yürütülen stüdyo sınavları, çizim/eskiz sınavları, uygulamalı sınavlar, jüri ve sözlü değerlendirmeler bu Yönergenin ilgili hükümlerine kıyasen tabidir. Bu sınavların uygulanma usul ve esasları ilgili fakülte kurulu tarafından belirlenir."
+    },
+    {
+     "kime": "Denizcilik Fakültesi bünyesinde yürütülen STCW Sözleşmesi kapsamında zorunlu olan uygulamalı ders sınavları, simülatör tabanlı sınavlar, beceri, yeterlik ve performans değerlendirmesine dayalı sınavlar",
+     "kosul": "",
+     "sonuc": "bu Yönerge hükümlerine kıyasen tabidir",
+     "istisna": "Bu sınavların uygulanma usul ve esasları; STCW Sözleşmesi, Gemiadamları ve Kılavuz Kaptanlar Eğitim ve Sınav Yönergesi ile ilgili fakülte kurul kararları doğrultusunda belirlenir.",
+     "alinti": "Denizcilik Fakültesi bünyesinde yürütülen Gemiadamlarının Eğitim, Belgelendirme ve Vardiya Tutma Standartları Hakkında Uluslararası Kod (STCW) Sözleşmesi kapsamında zorunlu olan uygulamalı ders sınavları, simülatör tabanlı sınavlar, beceri, yeterlik ve performans değerlendirmesine dayalı sınavlar bu Yönerge hükümlerine kıyasen tabidir. Bu sınavların uygulanma usul ve esasları; STCW Sözleşmesi, Gemiadamları ve Kılavuz Kaptanlar Eğitim ve Sınav Yönergesi ile ilgili fakülte kurul kararları doğrultusunda belirlenir."
+    },
+    {
+     "kime": "Mimarlık Fakültesi bünyesinde yürütülen stüdyo sınavları, çizim/eskiz sınavları, uygulamalı sınavlar, jüri ve sözlü değerlendirmeler",
+     "kosul": "",
+     "sonuc": "bu Yönergenin ilgili hükümlerine kıyasen tabidir",
+     "istisna": "",
+     "alinti": "Mimarlık Fakültesi bünyesinde yürütülen stüdyo sınavları, çizim/eskiz sınavları, uygulamalı sınavlar, jüri ve sözlü değerlendirmeler bu Yönergenin ilgili hükümlerine kıyasen tabidir."
+    },
+    {
+     "kime": "Denizcilik Fakültesi bünyesinde yürütülen Gemiadamlarının Eğitim, Belgelendirme ve Vardiya Tutma Standartları Hakkında Uluslararası Kod (STCW) Sözleşmesi kapsamında zorunlu olan uygulamalı ders sınavları, simülatör tabanlı sınavlar, beceri, yeterlik ve performans değerlendirmesine dayalı sınavlar",
+     "kosul": "",
+     "sonuc": "bu Yönerge hükümlerine kıyasen tabidir",
+     "istisna": "",
+     "alinti": "Denizcilik Fakültesi bünyesinde yürütülen Gemiadamlarının Eğitim, Belgelendirme ve Vardiya Tutma Standartları Hakkında Uluslararası Kod (STCW) Sözleşmesi kapsamında zorunlu olan uygulamalı ders sınavları, simülatör tabanlı sınavlar, beceri, yeterlik ve performans değerlendirmesine dayalı sınavlar bu Yönerge hükümlerine kıyasen tabidir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ara sınav bu kurallar kapsamında mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Yarıyıl sonu sınavı bu yönergeye girer mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Mazeret sınavı da bu kurallarla mı yapılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Havuz dersi sınavı bu yönergeye tabi mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Mimarlık stüdyo sınavı bu kurallarla mı yapılır?",
+     "kural": 4
+    },
+    {
+     "soru": "Denizcilik simülatör sınavı bu yönergeye girer mi?",
+     "kural": 5
+    }
+   ]
+  },
+  "sinav-yonerge_madde_3": {
+   "hash": "0851e9c07cb3",
+   "etiket": "Madde 3",
+   "baslik": "Dayanak",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "",
+     "sonuc": "Bu Yönerge, 2547 sayılı Yükseköğretim Kanunu'nun 14. maddesi ile İstanbul Teknik Üniversitesi'nin ilgili mevzuatına dayanılarak hazırlanmıştır.",
+     "istisna": "",
+     "alinti": "Bu Yönerge, 2547 sayılı Yükseköğretim Kanunu'nun 14. maddesi ile İstanbul Teknik Üniversitesi'nin ilgili mevzuatına dayanılarak hazırlanmıştır."
+    }
+   ],
+   "sorular": []
+  },
+  "sinav-yonerge_madde_4": {
+   "hash": "5dc85d3e08da",
+   "etiket": "Madde 4",
+   "baslik": "Genel Esaslar",
+   "kurallar": [
+    {
+     "kime": "sınav sorumluları (dersi veren öğretim elemanı) ve gözetmenler",
+     "kosul": "sınavların düzenli, güvenli ve sağlıklı şekilde yürütülmesi",
+     "sonuc": "birlikte sorumludurlar",
+     "istisna": "",
+     "alinti": "(1) Sınavların düzenli, güvenli ve sağlıklı şekilde yürütülmesinden sınav sorumluları (dersi veren öğretim elemanı) ve gözetmenler birlikte sorumludur."
+    },
+    {
+     "kime": "sınavlarda herkes",
+     "kosul": "akademik dürüstlük esastır",
+     "sonuc": "kopya ve benzeri fiillere kesinlikle izin verilmez",
+     "istisna": "",
+     "alinti": "(2) Sınavlarda akademik dürüstlük esastır; kopya ve benzeri fiillere kesinlikle izin verilmez."
+    },
+    {
+     "kime": "ölçme ve değerlendirme süreçlerinde ilgili herkes",
+     "kosul": "ölçme ve değerlendirme süreçlerinde",
+     "sonuc": "eşitlik, şeffaflık ve nesnellik ilkeleri gözetilir",
+     "istisna": "",
+     "alinti": "(3) Ölçme ve değerlendirme süreçlerinde eşitlik, şeffaflık ve nesnellik ilkeleri gözetilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Sınavı kimler düzenli ve güvenli yapmalı?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınavda kopya çekmek yasak mı?",
+     "kural": 2
+    },
+    {
+     "soru": "Sınavlarda adil ve şeffaf davranmak gerekir mi?",
+     "kural": 3
+    }
+   ]
+  },
+  "sinav-yonerge_madde_5": {
+   "hash": "13c41355bc50",
+   "etiket": "Madde 5",
+   "baslik": "Öğrencilerin Uyması Gereken Kurallar",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "sınavın ilk otuz (30) dakikasından sonra sınava girmek",
+     "sonuc": "öğrenci alınmaz",
+     "istisna": "",
+     "alinti": "Sınavın ilk otuz (30) dakikasından sonra sınava öğrenci alınmaz."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "sınavın başlamasından itibaren ilk otuz (30) dakika dolmadan sınav salonunu terk etmek",
+     "sonuc": "terk edemez",
+     "istisna": "",
+     "alinti": "Öğrenciler, sınavın başlamasından itibaren ilk otuz (30) dakika dolmadan sınav salonunu terk edemez."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "ilk otuz (30) dakikadan sonra, her ne sebeple olursa olsun, sınav salonunu terk etmek",
+     "sonuc": "sınav evrakı teslim alınır ve sınavı sona ermiş sayılır",
+     "istisna": "",
+     "alinti": "İlk otuz (30) dakikadan sonra, her ne sebeple olursa olsun, sınav salonunu terk eden öğrencinin sınav evrakı teslim alınır ve sınavı sona ermiş sayılır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "sınava devam etmek",
+     "sonuc": "sınav salonundan ayrılamaz",
+     "istisna": "",
+     "alinti": "Öğrenci sınava devam ettiği sürece sınav salonundan ayrılamaz."
+    },
+    {
+     "kime": "sınav salonunda",
+     "kosul": "her zaman",
+     "sonuc": "en az 2 öğrencinin bulunması gerekir",
+     "istisna": "",
+     "alinti": "Sınav salonunda her zaman en az 2 öğrencinin bulunması gerekir."
+    },
+    {
+     "kime": "Mimarlık Fakültesi bünyesindeki stüdyo, çizim, eskiz ve uygulamalı sınavlarda",
+     "kosul": "sınav süresine bağlı olarak",
+     "sonuc": "bu maddenin birinci, ikinci, üçüncü ve dördüncü fıkralarından muaf tutulabilir",
+     "istisna": "sınav süresi, ara verme ve salondan ayrılma usulleri sınav sorumlusu tarafından sınav öncesinde ilan edilir",
+     "alinti": "Mimarlık Fakültesi bünyesindeki stüdyo, çizim, eskiz ve uygulamalı sınavlarda sınav süresi, ara verme ve salondan ayrılma usulleri sınav sorumlusu tarafından sınav öncesinde ilan edilir. Bu sınavlar, sınav süresine bağlı olarak, bu maddenin birinci, ikinci, üçüncü ve dördüncü fıkralarından muaf tutulabilir."
+    },
+    {
+     "kime": "Mimarlık Fakültesi bünyesindeki stüdyo, çizim, eskiz ve uygulamalı sınavlarda sınav sorumlusu",
+     "kosul": "",
+     "sonuc": "sınav süresi, ara verme ve salondan ayrılma usulleri sınav öncesinde ilan edilir",
+     "istisna": "",
+     "alinti": "(5) Mimarlık Fakültesi bünyesindeki stüdyo, çizim, eskiz ve uygulamalı sınavlarda sınav süresi, ara verme ve salondan ayrılma usulleri sınav sorumlusu tarafından sınav öncesinde ilan edilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Sınava geç kalıp 30 dakikanın geçtiği zaman girebilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınava başlayıp 20 dakika sonra sınıftan çıkıp gidebilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Sınav 40. dakikasında sınıftan çıkarsam sınavım biter mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Sınav bitene kadar sınıfta kalmak zorunda mıyım?",
+     "kural": 4
+    },
+    {
+     "soru": "Sınav salonunda tek başıma kalabilir miyim?",
+     "kural": 5
+    },
+    {
+     "soru": "Mimarlık fakültesindeki stüdyo sınavında bu kurallar geçerli mi?",
+     "kural": 6
+    }
+   ]
+  },
+  "sinav-yonerge_madde_6": {
+   "hash": "348f2d29cd3c",
+   "etiket": "Madde 6",
+   "baslik": "Kimlik Kontrolü",
+   "kurallar": [
+    {
+     "kime": "öğrenciler",
+     "kosul": "sınavlarda",
+     "sonuc": "öğrenci kimlik kartına ek olarak geçerli bir resmi kimlik belgesi (T.C. kimlik kartı, ehliyet veya pasaport) ibraz etmek zorundadır",
+     "istisna": "",
+     "alinti": "Öğrenciler, sınavlarda öğrenci kimlik kartına ek olarak geçerli bir resmi kimlik belgesi (T.C. kimlik kartı, ehliyet veya pasaport) ibraz etmek zorundadır."
+    },
+    {
+     "kime": "öğrenci kimlik kartı ve resmî kimlik belgesinin her ikisini de ibraz edemeyen öğrenciler",
+     "kosul": "",
+     "sonuc": "sınava alınmaz",
+     "istisna": "",
+     "alinti": "Öğrenci kimlik kartı ve resmî kimlik belgesinin her ikisini de ibraz edemeyen öğrenciler sınava alınmaz."
+    },
+    {
+     "kime": "sınavdan hemen önce tüm kimlik belgelerini kaybettiğini beyan eden öğrenciler",
+     "kosul": "e-Devlet üzerinden alınmış geçici kimlik belgesi ve İTÜ portal uygulaması üzerinden ilgili derse kayıtlı olduklarını belgelendirmeleri halinde",
+     "sonuc": "sınav görevlilerince öğrencinin anlık fotoğrafı çekilerek tutanak düzenlenmek suretiyle sınava alınabilir",
+     "istisna": "",
+     "alinti": "Ancak sınavdan hemen önce tüm kimlik belgelerini kaybettiğini beyan eden öğrenciler, e-Devlet üzerinden alınmış geçici kimlik belgesi ve İTÜ portal uygulaması üzerinden ilgili derse kayıtlı olduklarını belgelendirmeleri halinde, sınav görevlilerince öğrencinin anlık fotoğrafı çekilerek tutanak düzenlenmek suretiyle sınava alınabilir."
+    },
+    {
+     "kime": "yalnızca öğrenci kimlik kartı veya yalnızca resmî kimlik belgesinden birini ibraz edebilen öğrenciler",
+     "kosul": "",
+     "sonuc": "sınava alınabilir; bu durum sınav esnasında tutanak altına alınır",
+     "istisna": "",
+     "alinti": "Yalnızca öğrenci kimlik kartı veya yalnızca resmî kimlik belgesinden birini ibraz edebilen öğrenciler sınava alınabilir; bu durum sınav esnasında tutanak altına alınır"
+    },
+    {
+     "kime": "tutanak ile sınava giren öğrenciler",
+     "kosul": "sınav tarihini izleyen beş (5) iş günü içinde",
+     "sonuc": "eksik olan kimlik belgelerini ilgili birime ibraz etmekle yükümlüdür",
+     "istisna": "",
+     "alinti": "Tutanak ile sınava giren bu öğrenciler, sınav tarihini izleyen beş (5) iş günü içinde eksik olan kimlik belgelerini ilgili birime ibraz etmekle yükümlüdür."
+    },
+    {
+     "kime": "süresi içinde ibraz etmeyen öğrenciler",
+     "kosul": "",
+     "sonuc": "sınav geçersiz sayılır",
+     "istisna": "",
+     "alinti": "Süresi içinde ibraz edilmemesi halinde sınav geçersiz sayılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Sınava giderken kimlik kartımı ve öğrenci belgemini beraberinde almalı mıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "İkimini de unutursam sınava girer miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Hepsini kaybolursa ne olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Sadece birini getirirsem sınava girebilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Eksik belgemizi kaç gün içinde vermem lazım?",
+     "kural": 5
+    },
+    {
+     "soru": "Süreyi geçerseniz sınavım geçerli olur mu?",
+     "kural": 6
+    }
+   ]
+  },
+  "sinav-yonerge_madde_7": {
+   "hash": "666e17cac082",
+   "etiket": "Madde 7",
+   "baslik": "Salon Düzeni ve Kurallar",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "sınav süresince",
+     "sonuc": "sıraların üzerinde veya altında mont, çanta, kalem kutusu ve benzeri kişisel eşyalar bulundurulamaz",
+     "istisna": "",
+     "alinti": "Sınav süresince sıraların üzerinde veya altında mont, çanta, kalem kutusu ve benzeri kişisel eşyalar bulundurulamaz."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "sınavlarda",
+     "sonuc": "kendi getirdikleri kâğıtları kullanmaları yasaktır",
+     "istisna": "",
+     "alinti": "Öğrencilerin sınavlarda kendi getirdikleri kâğıtları kullanmaları yasaktır"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "sınav başlamadan önce",
+     "sonuc": "cep telefonları, akıllı saatler, akıllı gözlükler, kulaklıklar ve benzeri tüm elektronik cihazlarını tamamen kapatmalı ve tüm eşyalarını (kitap, not, çanta, cep telefonu vb.) sınav sorumlusunun belirttiği şekilde kaldırmalıdırlar",
+     "istisna": "",
+     "alinti": "Sınav başlamadan önce öğrenciler, cep telefonları, akıllı saatler, akıllı gözlükler, kulaklıklar ve benzeri tüm elektronik cihazlarını tamamen kapatmalı ve tüm eşyalarını (kitap, not, çanta, cep telefonu vb.) sınav sorumlusunun belirttiği şekilde kaldırmalıdırlar."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "sınav yoklama tutanağında ilgili bilgiler bulunuyor",
+     "sonuc": "ilişkili bilgileri doldurmak ve imzalamakla yükümlüdür",
+     "istisna": "",
+     "alinti": "Öğrenciler, sınav yoklama tutanağında bulunan ilgili bilgileri doldurmak ve imzalamakla yükümlüdür."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "optik form verilen sınavlarda",
+     "sonuc": "yanıt kağıtlarındaki tüm bilgileri doğru, eksiksiz ve kurşun kalemle doldurmak zorunludur",
+     "istisna": "",
+     "alinti": "Optik form verilen sınavlarda, yanıt kağıtlarındaki tüm bilgileri doğru, eksiksiz ve kurşun kalemle doldurmak zorunludur."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "tutanağı imzalamaması veya optik formu yanlış veya eksik doldurması veya cevap kağıdını teslim etmemesi",
+     "sonuc": "sınavı geçersiz sayılır",
+     "istisna": "",
+     "alinti": "Öğrencinin tutanağı imzalamaması veya optik formu yanlış veya eksik doldurması veya cevap kağıdını teslim etmemesi halinde sınavı geçersiz sayılır."
+    },
+    {
+     "kime": "yoklama tutanağını imzalayan öğrenci",
+     "kosul": "",
+     "sonuc": "sınav kurallarını okumuş, anlamış ve kabul etmiş sayılır",
+     "istisna": "",
+     "alinti": "Yoklama tutanağını imzalayan öğrenci, sınav kurallarını okumuş, anlamış ve kabul etmiş sayılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Sınav sırasında sıramın üstünde çantamı tutabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınava kendi kağıdımı getirip kullanabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Sınavdan önce telefonumu kapatmalı mıyım?",
+     "kural": 3
+    },
+    {
+     "soru": "Sınav kağıdını kurşun kalemle doldurmalı mıyım?",
+     "kural": 5
+    },
+    {
+     "soru": "Yoklama formunu imzalamazsam sınavım geçerli olur mu?",
+     "kural": 6
+    },
+    {
+     "soru": "Yoklama imzasını attığımda kuralları kabul etmiş olur muyum?",
+     "kural": 7
+    }
+   ]
+  },
+  "sinav-yonerge_madde_8": {
+   "hash": "ec06a164d2d1",
+   "etiket": "Madde 8",
+   "baslik": "Yardımcı Araçların Kullanımı",
+   "kurallar": [
+    {
+     "kime": "sınavlara giren herkes",
+     "kosul": "hesap makinesi vb. cihazların kullanımı",
+     "sonuc": "izne tabidir",
+     "istisna": "",
+     "alinti": "Sınavlarda hesap makinesi vb. cihazların kullanımı izne tabidir."
+    },
+    {
+     "kime": "hesap makinesi kullanımına izin verilen sınavlardaki öğrenciler",
+     "kosul": "aksi belirtilmedikçe",
+     "sonuc": "alfabetik tuş takımı bulunan veya programlama, veri saklama ya da çalıştırmaya imkân veren hesap makineleri kullanılamaz",
+     "istisna": "",
+     "alinti": "Hesap makinesi kullanımına izin verilen sınavlarda, aksi belirtilmedikçe alfabetik tuş takımı bulunan veya programlama, veri saklama ya da çalıştırmaya imkân veren hesap makineleri kullanılamaz."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "hesap makinesi kullanımı sırasında",
+     "sonuc": "hesap makinesinin hafızasını sınav görevlilerinin gözetiminde temizlemekle yükümlüdürler",
+     "istisna": "",
+     "alinti": "Öğrenciler hesap makinesinin hafızasını sınav görevlilerinin gözetiminde temizlemekle yükümlüdür."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "hesap makinesi üzerinde ders içeriğiyle ilgili olsun veya olmasın herhangi bir el yazısı ya da yapışkan not bulunması",
+     "sonuc": "kopya sayılır",
+     "istisna": "",
+     "alinti": "Hesap makinesi üzerinde ders içeriğiyle ilgili olsun veya olmasın herhangi bir el yazısı ya da yapışkan not bulunması kopya sayılır."
+    },
+    {
+     "kime": "İngilizce sınavlardaki öğrenciler",
+     "kosul": "İngilizce sınavlarında",
+     "sonuc": "sözlük kullanılamaz",
+     "istisna": "",
+     "alinti": "İngilizce sınavlarda sözlük kullanılamaz."
+    },
+    {
+     "kime": "Yabancı Diller Yüksekokulu bünyesinde yürütülen lisans düzeyindeki İngilizce derslerinin sınavlarındaki öğrenciler",
+     "kosul": "dersin niteliğine bağlı olarak sınav sorumlusunun onayıyla",
+     "sonuc": "sözlük kullanımına izin verilebilir",
+     "istisna": "Öğrenciler bu hususta sınav öncesinde bilgilendirilir",
+     "alinti": "Yabancı Diller Yüksekokulu bünyesinde yürütülen lisans düzeyindeki İngilizce derslerinin sınavlarında, dersin niteliğine bağlı olarak sınav sorumlusunun onayıyla sözlük kullanımına izin verilebilir. Öğrenciler bu hususta sınav öncesinde bilgilendirilir."
+    },
+    {
+     "kime": "sınav sorumlusu",
+     "kosul": "dersin niteliğine göre",
+     "sonuc": "farklı yardımcı araçların kullanımını düzenleyebilir",
+     "istisna": "",
+     "alinti": "Dersin niteliğine göre sınav sorumlusu farklı yardımcı araçların kullanımını düzenleyebilir"
+    },
+    {
+     "kime": "Mimarlık Fakültesi bünyesindeki sınavlardaki öğrenciler",
+     "kosul": "sınav sorumlusunun onayıyla",
+     "sonuc": "çizim araçları, eskiz defterleri, pafta, rulo çizim, teknik şablonlar ve sınav kapsamında izin verilen diğer materyaller sınav salonunda bulundurulabilir",
+     "istisna": "",
+     "alinti": "Mimarlık Fakültesi bünyesindeki sınavlarda, çizim araçları, eskiz defterleri, pafta, rulo çizim, teknik şablonlar ve sınav kapsamında izin verilen diğer materyaller sınav sorumlusunun onayıyla sınav salonunda bulundurulabilir."
+    },
+    {
+     "kime": "Mimarlık Fakültesi bünyesindeki sınavlardaki öğrenciler",
+     "kosul": "sınav öncesinde üretilmiş çizim, model veya dijital içeriğin sınav sırasında kullanılması",
+     "sonuc": "kopya sayılır",
+     "istisna": "aksi sınav öncesinde ilan edilmedikçe",
+     "alinti": "Ancak sınav öncesinde üretilmiş çizim, model veya dijital içeriğin sınav sırasında kullanılması, aksi sınav öncesinde ilan edilmedikçe kopya sayılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Hesap makinesini sınava girebilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Programlanabilir hesap makinesi kullanabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Sınavdan önce hesap makinesinin hafızasını silmek zorunda mıyım?",
+     "kural": 3
+    },
+    {
+     "soru": "Hesap makinesine not yazabilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "İngilizce sınavında sözlük kullanabilir miyim?",
+     "kural": 5
+    },
+    {
+     "soru": "Mimarlık sınavında çizim aletlerini alabilir miyim?",
+     "kural": 8
+    },
+    {
+     "soru": "Sınavdan önce çizdiğim bir çizimi sınavda kullanabilir miyim?",
+     "kural": 9
+    }
+   ]
+  },
+  "sinav-yonerge_madde_10": {
+   "hash": "a9894447732e",
+   "etiket": "Madde 10",
+   "baslik": "Akademik Dürüstlük",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "sınav sırasında sınav düzenini bozma, kopya alma/verme, kopya çekme, kopya çekmeye teşebbüs etme, kopya çekmeye yardımcı olma, aldatma veya yanıltıcı davranışlarda bulunma; veya bu yönergede belirtilen esas ve usullere riayet edilmemesi",
+     "sonuc": "sınavı geçersiz sayılır ve hakkında 2547 sayılı Kanunun 54 üncü maddesi uyarınca işlem yapılır",
+     "istisna": "",
+     "alinti": "Sınav sırasında sınav düzenini bozma, kopya alma/verme, kopya çekme, kopya çekmeye teşebbüs etme, kopya çekmeye yardımcı olma, aldatma veya yanıltıcı davranışlarda bulunma; veya bu yönergede belirtilen esas ve usullere riayet edilmemesi halinde öğrencinin sınavı geçersiz sayılır ve hakkında 2547 sayılı Kanunun 54 üncü maddesi uyarınca işlem yapılır."
+    },
+    {
+     "kime": "ilgililer",
+     "kosul": "toplu kopya, organize kopya veya 5237 sayılı Türk Ceza Kanunu kapsamında suç teşkil eden diğer eylemlerin tespiti",
+     "sonuc": "hakkında adli işlemler yapılır",
+     "istisna": "",
+     "alinti": "Toplu kopya, organize kopya veya 5237 sayılı Türk Ceza Kanunu kapsamında suç teşkil eden diğer eylemlerin tespiti halinde ilgililer hakkında adli işlemler yapılır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "sınavın herhangi bir bölümüne katılmış",
+     "sonuc": "sonradan mazeret sınavı talebinde bulunamaz",
+     "istisna": "",
+     "alinti": "Sınavın herhangi bir bölümüne katılan öğrenci, sonradan mazeret sınavı talebinde bulunamaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Sınavda kopya çekersem ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınava girdikten sonra mazeret sınavı isteyebilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Sınav kurallarına uymazsam sınavım geçerli mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınavda aldatma yaparsam cezam ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınav düzenini bozursam ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınavdan sonra mazeret sınavı talep edebilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Kopya çekmeye yardım etmem ceza getirir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınavda yanlış davranırsam sınavım iptal olur mu?",
+     "kural": 1
+    }
+   ]
+  },
+  "sinav-yonerge_madde_11": {
+   "hash": "22bd0e46f3a9",
+   "etiket": "Madde 11",
+   "baslik": "Gözetmenlerin Yükümlülükleri",
+   "kurallar": [
+    {
+     "kime": "gözetmenler",
+     "kosul": "sınav başlama saatinden on beş (15) dakika önce",
+     "sonuc": "sınav yerine gelmek, öğrencileri oturma planına uygun şekilde yerleştirmek ve sınav kurallarını sınav başlamadan önce ilan etmek",
+     "istisna": "",
+     "alinti": "Gözetmenler sınav başlama saatinden on beş (15) dakika önce sınav yerine gelmek, öğrencileri oturma planına uygun şekilde yerleştirmek ve sınav kurallarını sınav başlamadan önce ilan etmekle yükümlüdür."
+    },
+    {
+     "kime": "gözetmenler",
+     "kosul": "ING kodlu derslerin sınavlarında",
+     "sonuc": "sınav başlama saatinden otuz (30) dakika önce sınav yerine gelmek",
+     "istisna": "",
+     "alinti": "Gözetmenlerin ING kodlu derslerin sınavlarında sınav başlama saatinden otuz (30) dakika önce sınav yerine gelmeleri gerekmektedir."
+    },
+    {
+     "kime": "gözetmenler",
+     "kosul": "sınav başlamadan önce",
+     "sonuc": "ikili kimlik kontrolü yapmak",
+     "istisna": "",
+     "alinti": "Sınav başlamadan önce ikili kimlik kontrolü yapılır"
+    },
+    {
+     "kime": "gözetmenler",
+     "kosul": "sınavın ilk otuz (30) dakikası içerisinde",
+     "sonuc": "imzalı yoklama alınması işleminin tamamlanması",
+     "istisna": "",
+     "alinti": "sınavın ilk otuz (30) dakikası içerisinde imzalı yoklama alınması işleminin tamamlanması gerekir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Sınava kaç dakika önce sınıfa gelmeliyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Yabancı dil dersinin sınavında ne zaman sınıfa girmeliyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Sınavdan önce kimlik kontrolü nasıl yapılır?",
+     "kural": 3
+    },
+    {
+     "soru": "Yoklamayı hangi sürede bitirmem lazım?",
+     "kural": 4
+    },
+    {
+     "soru": "Sınav kurallarını öğrencilere ne zaman söylemeliyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğrencileri nereye oturtmam gerekir?",
+     "kural": 1
+    }
+   ]
+  },
+  "sinav-yonerge_madde_13": {
+   "hash": "1731273b7a1f",
+   "etiket": "Madde 13",
+   "baslik": "Sınav Sonrası Yükümlülükler",
+   "kurallar": [
+    {
+     "kime": "sınav sonrası işlemleri",
+     "kosul": "sınav bittiğinde",
+     "sonuc": "tüm sınav evrakları eksiksiz toplanır, sayılır ve sınav sorumlusuna teslim edilir",
+     "istisna": "",
+     "alinti": "Sınav sonunda tüm sınav evrakları eksiksiz şekilde toplanır, sayılır ve sınav sorumlusuna teslim edilir."
+    },
+    {
+     "kime": "sınav evrakları",
+     "kosul": "havuz sınavlarında",
+     "sonuc": "ilişki birimlere teslim edilir",
+     "istisna": "",
+     "alinti": "Havuz sınavlarında sınav evrakları ilgili birimlere teslim edilir."
+    },
+    {
+     "kime": "mazeret bildirmeden sınav gözetmenlik görevine gelmeyen gözetmenler",
+     "kosul": "mazeret bildirmeden gelmeyen",
+     "sonuc": "ilgili mevzuat kapsamında işlem yapılır",
+     "istisna": "",
+     "alinti": "Sınav gözetmenlik görevine mazeret bildirmeden gelmeyen gözetmenler hakkında ilgili mevzuat kapsamında işlem yapılır."
+    },
+    {
+     "kime": "sınav sorumlusu",
+     "kosul": "sınav sırasında gözetmenler tarafından tutulan tüm tutanaklar için",
+     "sonuc": "gerekli işlemleri başlatır",
+     "istisna": "",
+     "alinti": "Sınav sorumlusu, sınav sırasında gözetmenler tarafından tutulan tüm tutanaklar için gerekli işlemleri başlatır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Sınav bittiğinde kağıtlar nereye verilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınav kağıtları sayılacak mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Havuz sınavında evraklar nereye gider?",
+     "kural": 2
+    },
+    {
+     "soru": "Gözetmen gelmezse ne olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Tutanaklar için kim işlem başlatır?",
+     "kural": 4
+    }
+   ]
+  },
+  "sinav-yonerge_madde_14": {
+   "hash": "4bb30ca07f26",
+   "etiket": "Madde 14",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Senatosu",
+     "kosul": "Bu Yönerge Senatosu tarafından kabul edildiği tarihte",
+     "sonuc": "Yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu Yönerge, İstanbul Teknik Üniversitesi Senatosu tarafından kabul edildiği tarihte yürürlüğe girer."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu kurallar ne zaman geçerli olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönerge hangi tarihte başlar?",
+     "kural": 1
+    },
+    {
+     "soru": "Senato onayladıktan sonra ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yürürlük tarihi kim tarafından belirlenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Kabul tarihiyle aynı mı başlangıç tarihi?",
+     "kural": 1
+    }
+   ]
+  },
+  "sinav-yonerge_madde_15": {
+   "hash": "927056391025",
+   "etiket": "Madde 15",
+   "baslik": "Hüküm bulunmayan haller",
+   "kurallar": [
+    {
+     "kime": "ilişkin diğer mevzuat, Senato, ilgili birimler",
+     "kosul": "Bu Yönergede hüküm bulunmayan haller",
+     "sonuc": "ilişkin diğer mevzuat hükümleri ile Senato ve ilgili birimlerin kurul kararları uygulanır",
+     "istisna": "",
+     "alinti": "Bu Yönergede hüküm bulunmayan hallerde ilgili diğer mevzuat hükümleri ile Senato ve ilgili birimlerin kurul kararları uygulanır."
+    }
+   ],
+   "sorular": []
+  },
+  "sinav-yonerge_madde_16": {
+   "hash": "f4bf36b27d22",
+   "etiket": "Madde 16",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörü",
+     "kosul": "",
+     "sonuc": "Bu Yönerge hükümlerini yürütür",
+     "istisna": "",
+     "alinti": "Bu Yönerge hükümlerini İstanbul Teknik Üniversitesi Rektörü yürütür"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu kuralları kim uygular?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönetimi kim üstlenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınav kurallarını kim yürütür?",
+     "kural": 1
+    }
+   ]
+  }
+ },
+ "baglar": []
+}

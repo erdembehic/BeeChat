@@ -1,0 +1,92 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ MEZUNİYET TARİHLERİNDEN SONRA STAJINI TAMAMLAYAN ÖĞRENCİLERİN MEZUNİYETLERİ İLE İLGİLİ KOŞULLAR",
+ "maddeler": {
+  "mezuniyet-staj-kosullar_madde_b1": {
+   "hash": "dac70d8afd37",
+   "etiket": "Esaslar",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "ders planındaki tüm derslerini ve bitirme projesini tamamlamış ancak stajını tamamlamamış veya tamamlayamamış öğrenci",
+     "kosul": "Akademik Takvimde belirtilen mezuniyet tarihinden sonra stajını tamamlaması ve staj komisyonu tarafından stajının kabul edilmesi",
+     "sonuc": "Bulunduğu yarıyıl içinde Akademik takvimde o yarıyıl için ilan edilmiş olan yarıyıl sonu bitimi tarihine kadar Öğrenci İşleri Daire Başkanlığı'na şahsen başvurması durumunda mezun olma işlemleri başlatılacaktır",
+     "istisna": "",
+     "alinti": "Akademik Takvimde Belirtilen Mezuniyet Tarihlerinden Sonra Stajını Tamamlayan ve Mezun Durumda Olan Öğrencilerin Mezuniyetleri İle İlgili Düzenlemeler ve Koşullar 1- Her Eğitim-Öğretim yılının Akademik Takviminde ilan edilen Güz/Bahar yarıyılları ve Yaz Öğretimi mezuniyet tarihinden sonra, ders planındaki tüm derslerini, bitirme projesini tamamlamış ancak stajını tamamlamamış veya tamamlayamamış olması nedeniyle mezun olamamış öğrencinin, Bulunduğu yarıyıl içinde stajını yapması ve staj komisyonu tarafından stajının kabul edilmesi şartıyla; Akademik takvimde o yarıyıl için ilan edilmiş olan yarıyıl sonu bitimi tarihine kadar, Öğrenci İşleri Daire Başkanlığı'na şahsen başvurması durumunda mezun olma işlemleri başlatılacaktır."
+    },
+    {
+     "kime": "bu haktan faydalanmak isteyen öğrenci",
+     "kosul": "bulunulan yarıyıl için ders kaydı yapmamış olması",
+     "sonuc": "mezun olma işlemleri başlatılacaktır",
+     "istisna": "programın öğrenim süresini aşmış ise derecelendirme ile ilgili değerlendirmeye alınmayacaktır",
+     "alinti": "2- Bu öğrencinin, bulunulan yarıyıl için ders kaydı yapmamış olması gerekmektedir. Bu haktan faydalanmak isteyen öğrenci, programın öğrenim süresini aşmış ise derecelendirme ile ilgili değerlendirmeye alınmayacaktır."
+    },
+    {
+     "kime": "talep sahibi öğrenci",
+     "kosul": "stajı kalmasına rağmen döneme ait yatırmış olduğu öğrenci katkı payı/öğrenim ücreti",
+     "sonuc": "iadesi yapılmayacaktır",
+     "istisna": "",
+     "alinti": "3- Talep sahibi öğrenciye stajı kalmasına rağmen döneme ait yatırmış olduğu öğrenci katkı payı/öğrenim ücreti iadesi yapılmayacaktır."
+    },
+    {
+     "kime": "talep sahibi öğrenci",
+     "kosul": "Fakülte Yönetim Kurulu Kararı ile mezun olduğu tarih itibarıyla",
+     "sonuc": "öğrencilik haklarından yararlanamayacaktır",
+     "istisna": "",
+     "alinti": "4- Talep sahibi öğrenci, Fakülte Yönetim Kurulu Kararı ile mezun edildiği tarih itibarıyla öğrencilik haklarından yararlanamayacaktır."
+    },
+    {
+     "kime": "Yarıyıl Başlangıcından sonra, yarıyıl bitim tarihinden önce mezun olan bu durumdaki öğrenci",
+     "kosul": "",
+     "sonuc": "mezuniyeti bir önceki yarıyıl olarak kabul edilecektir",
+     "istisna": "",
+     "alinti": "5- Yarıyıl Başlangıcından sonra, yarıyıl bitim tarihinden önce mezun olan bu durumdaki öğrencilerin mezuniyeti bir önceki yarıyıl olarak kabul edilecektir."
+    },
+    {
+     "kime": "bu haktan faydalanmak isteyen öğrenci",
+     "kosul": "bulunduğu yarıyılın bitiminden sonraki final sınav dönemi ve sonrası",
+     "sonuc": "bu yöndeki talebi kesinlikle değerlendirmeye alınmayacaktır; söz konusu tarihten sonraki mezuniyet işlemi o yarıyılın mezuniyet işlemleri sırasında değerlendirilecektir",
+     "istisna": "",
+     "alinti": "6- Bu haktan faydalanmak isteyen öğrencinin bulunduğu yarıyılın bitiminden sonraki final sınav dönemi ve sonrası bu yöndeki talebi kesinlikle değerlendirmeye alınmayacak, söz konusu tarihten sonraki mezuniyet işlemi o yarıyılın mezuniyet işlemleri sırasında değerIendirilecektir,"
+    },
+    {
+     "kime": "Bahar yarıyılı sonunda yapılan bölüm 1.,2., ve 3. lerinin belirlendiği derece tespiti ve İlanından sonra stajım tamamlayarak mezuniyet için başvuran öğrenci",
+     "kosul": "",
+     "sonuc": "dereceye alınmayacaktır",
+     "istisna": "",
+     "alinti": "7- Bahar yarıyılı sonunda yapılan bölüm 1.,2., ve 3. lerinin belirlendiği derece tespiti ve İlanından sonra stajım tamamlayarak mezuniyet için başvuran öğrenci dereceye alınmayacaktır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Stajımı bitirdim ama mezun olamadım, ne yapmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Ders kaydı yapmadan stajımı bitirip mezun olabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Öğrenim ücreti iade edilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Mezun oldum ama öğrenci haklarım devam eder mi?",
+     "kural": 4
+    },
+    {
+     "soru": "Yarıyıl bitmeden mezun olursam hangi yarıyıl olarak kaydedilirim?",
+     "kural": 5
+    },
+    {
+     "soru": "Final sınavından sonra başvuru yapabilir miyim?",
+     "kural": 6
+    },
+    {
+     "soru": "Bahar sonu derece ilanından sonra staj bitirip mezun olabilir miyim?",
+     "kural": 7
+    }
+   ]
+  }
+ },
+ "baglar": []
+}

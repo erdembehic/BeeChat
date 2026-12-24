@@ -1,0 +1,496 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ STAJ GENEL ESASLARI",
+ "maddeler": {
+  "staj-esaslar_madde_2": {
+   "hash": "21df5f447fa1",
+   "etiket": "Madde 2",
+   "baslik": "KAPSAM",
+   "kurallar": [
+    {
+     "kime": "Üniversitemiz öğrencileri",
+     "kosul": "mesleki bilgi ve becerilerini geliştirmek amacıyla yapmaları gereken zorunlu/zorunlu olmayan staj uygulamasında",
+     "sonuc": "staj genel esasları kapsamında izlenecek usul ve esaslara ilişkin hükümler uygulanır",
+     "istisna": "",
+     "alinti": "Staj genel esasları, Üniversitemiz öğrencilerinin mesleki bilgi ve becerilerini geliştirmek amacıyla, yapmaları gereken zorunlu/zorunlu olmayan staj uygulamasında izlenecek usul ve esaslara ilişkin hükümleri kapsar."
+    },
+    {
+     "kime": "üniversitemiz öğrencileri",
+     "kosul": "yurtiçi veya yurtdışında, kamu ve/veya özel sektöre ait kurum ve kuruluşlarda staj yapacak",
+     "sonuc": "staj genel esasları uygulanır",
+     "istisna": "",
+     "alinti": "Stajlarını, yurtiçi veya yurtdışında, kamu ve/veya özel sektöre ait kurum ve kuruluşlarda yapacak üniversitemiz öğrencilerine staj genel esasları uygulanır."
+    },
+    {
+     "kime": "Yurtiçinde/Türk bayraklı gemilerde Staj yapan öğrenciler",
+     "kosul": "İ.T.Ü. Rektörlüğü tarafından 5510 sayılı kanunun 5. Maddesi (b) fıkrası uyarınca iş kazası ve meslek hastalıkları sigorta türü kapsamında sigortalanacak",
+     "sonuc": "sigorta işlemleri Kariyer ve Staj Merkezi vasıtası ile yürütülür",
+     "istisna": "",
+     "alinti": "Yurtiçinde/Türk bayraklı gemilerde Staj yapan öğrenciler İ.T.Ü. Rektörlüğü tarafından 5510 sayılı kanunun 5. Maddesi (b) fıkrası uyarınca iş kazası ve meslek hastalıkları sigorta türü kapsamında sigortalanırlar, sigorta işlemleri Kariyer ve Staj Merkezi vasıtası ile yürütülür"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Zorunlu staj yapmak zorunda mıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurtdışında staj yapabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Özel sektörde staj yapabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Staj yaparken sigortalanır mıyım?",
+     "kural": 3
+    },
+    {
+     "soru": "Sigorta işlemlerini kim yapıyor?",
+     "kural": 3
+    }
+   ]
+  },
+  "staj-esaslar_madde_3": {
+   "hash": "d74ad5ad1609",
+   "etiket": "Madde 3",
+   "baslik": "TANIM",
+   "kurallar": [
+    {
+     "kime": "önlisans, lisans ve lisansüstü öğrenciler",
+     "kosul": "meslek bilgilerinin çalışma hayatında uygulanışını görmek için",
+     "sonuc": "öğretim süreci içinde zamanı, süresi ve konusu belirtilen ilkeler doğrultusunda yapılan uygulama çalışması olarak staj öngörülür",
+     "istisna": "",
+     "alinti": "Staj, önlisans, lisans ve lisansüstü eğitiminde alınan meslek bilgilerinin çalışma hayatında uygulanışını görmek için öngörülmüş ve öğretim süreci içinde zamanı, süresi ve konusu belirtilen ilkeler doğrultusunda yapılan uygulama çalışmasıdır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Staj ne işe yarar?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj ne zaman yapılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Stajın süresi nasıl belirlenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj konusu kim tarafından belirlenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj hangi dersle ilgili?",
+     "kural": 1
+    }
+   ]
+  },
+  "staj-esaslar_madde_4": {
+   "hash": "dc5b3dac5752",
+   "etiket": "Madde 4",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "\"işgünü\" tanımı, öğrencinin staj çalışmasını gerçekleştireceği kurum/kuruluşun faaliyet gösterdiği iş gününü ifade eder",
+     "istisna": "",
+     "alinti": "Staj Genel Esaslarında kullanılan \"işgünü\" tanımı, öğrencinin staj çalışmasını gerçekleştireceği kurum/kuruluşun faaliyet gösterdiği iş gününü (Cumartesi Pazar günleri de dahil) ifade etmektedir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Stajda işgünü ne demek?",
+     "kural": 1
+    },
+    {
+     "soru": "Cumartesi ve pazar staj günü sayılır mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj günü hangi günleri kapsar?",
+     "kural": 1
+    },
+    {
+     "soru": "İşgünü stajyerin staj yapacağı yerin çalışma günü mü?",
+     "kural": 1
+    }
+   ]
+  },
+  "staj-esaslar_madde_5": {
+   "hash": "5ea02e70ca0b",
+   "etiket": "Madde 5",
+   "baslik": "Staj Komisyonlarının Yapısı ve Görevleri Staj Komisyonlarının Yapısı",
+   "kurallar": [
+    {
+     "kime": "Fakülte veya meslek yüksek okulu akademik staj çalışmaları",
+     "kosul": "eğitim-öğretim işlerinden sorumlu Dekan Yardımcısı veya Müdür Yardımcısı koordinatörlüğünde",
+     "sonuc": "her bölümün staj sorumlusu öğretim üyesi/elemanı ile temsil edildiği Fakülte Staj Komisyonu veya Meslek Yüksek Okulu Staj Komisyonu tarafından yürütülür",
+     "istisna": "",
+     "alinti": "Fakülte veya meslek yüksek okulu akademik staj çalışmaları, eğitim-öğretim işlerinden sorumlu \"Dekan Yardımcısı\" veya “Müdür Yardımcısı” koordinatörlüğünde, her bölümün \"staj sorumlusu öğretim üyesi/elemanı\" ile temsil edildiği \"Fakülte Staj Komisyonu\" veya “Meslek Yüksek Okulu Staj Komisyonu” tarafından yürütülür."
+    },
+    {
+     "kime": "Bölümler",
+     "kosul": "staj ile ilgili işlerini yürütmek için",
+     "sonuc": "kendi staj komisyonlarını kurarlar",
+     "istisna": "",
+     "alinti": "Bölümler, staj ile ilgili işlerini yürütmek için kendi staj komisyonlarını kurarlar."
+    },
+    {
+     "kime": "Bölüm staj komisyonu başkanı olan öğretim üyesi/elemanı",
+     "kosul": "",
+     "sonuc": "o bölümün Dekanlık veya Müdürlük nezdindeki bölüm staj sorumlusudur",
+     "istisna": "",
+     "alinti": "Bölüm staj komisyonu başkanı olan öğretim üyesi/elemanı, o bölümün Dekanlık veya Müdürlük nezdindeki bölüm staj sorumlusudur."
+    },
+    {
+     "kime": "Fakülte veya Meslek Yüksek Okulu Staj Komisyonu",
+     "kosul": "eğitim-öğretim işlerinden sorumlu Dekan Yardımcısının veya Müdür Yardımcısının koordinatörlüğünde",
+     "sonuc": "en az üç üye olmak üzere, üç yıl süre için seçilen, Bölüm Staj Komisyonu Başkanlarından oluşturulur",
+     "istisna": "",
+     "alinti": "Fakülte veya Meslek Yüksek Okulu Staj Komisyonu, eğitim-öğretim işlerinden sorumlu Dekan Yardımcısının veya Müdür Yardımcısının koordinatörlüğünde, en az üç üye olmak üzere, üç yıl süre için seçilen, Bölüm Staj Komisyonu Başkanlarından oluşturulur."
+    },
+    {
+     "kime": "Fakülte veya Meslek Yüksek Okulu Yönetim Kurulu",
+     "kosul": "Fakülte veya Meslek Yüksek Okulunda üç bölümden az bölüm varsa",
+     "sonuc": "Bölüm Staj Komisyonu üyeleri arasından üç üye seçilerek Fakülte veya Meslek Yüksek Okulu Staj Komisyonu oluşturulur",
+     "istisna": "",
+     "alinti": "Üç bölümden az bölümü olan fakültelerde veya Meslek Yüksek Okullarında, Fakülte veya Meslek Yüksek Okulu Yönetim Kurulu'nca Bölüm Staj Komisyonu üyeleri arasından üç üye seçilerek oluşturulur."
+    },
+    {
+     "kime": "Eski üye",
+     "kosul": "yeniden seçilmek isterse",
+     "sonuc": "yeniden seçilebilir",
+     "istisna": "",
+     "alinti": "Eski üyenin yeniden seçilmesi mümkündür."
+    },
+    {
+     "kime": "Görev süresi bitmeden ayrılan bir üyenin yerine",
+     "kosul": "",
+     "sonuc": "kalan süreyi tamamlamak üzere bir başka üye seçilir",
+     "istisna": "",
+     "alinti": "Görev süresi bitmeden ayrılan bir üye yerine, kalan süreyi tamamlamak üzere bir başka üye seçilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Staj komisyonu başkanı olur muyum?",
+     "kural": 3
+    },
+    {
+     "soru": "Staj komisyonunda kaç kişi olur?",
+     "kural": 4
+    },
+    {
+     "soru": "Staj komisyonu ne kadar süre görev alır?",
+     "kural": 4
+    },
+    {
+     "soru": "Staj komisyonu üyesi ayrılırsa kim gelir?",
+     "kural": 7
+    },
+    {
+     "soru": "Eski komisyon üyesi tekrar seçilir mi?",
+     "kural": 6
+    },
+    {
+     "soru": "Bölüm staj komisyonu kim kurar?",
+     "kural": 2
+    },
+    {
+     "soru": "Fakülte staj komisyonu kimler olur?",
+     "kural": 4
+    }
+   ]
+  },
+  "staj-esaslar_madde_6": {
+   "hash": "ff88f1550ee4",
+   "etiket": "Madde 6",
+   "baslik": "Bölüm Staj Komisyonunun Görevleri",
+   "kurallar": [
+    {
+     "kime": "Bölüm Staj Komisyonu",
+     "kosul": "Her öğrencinin Staj Başvuru Formu ve Staj Raporu incelemek",
+     "sonuc": "Stajın kabul edilip edilmeyeceğine karar vermek",
+     "istisna": "",
+     "alinti": "a) Her öğrencinin Staj Başvuru Formu ve Staj Raporunu inceleyerek stajın kabul edilip edilmeyeceğine karar vermek"
+    },
+    {
+     "kime": "Bölüm Staj Komisyonu",
+     "kosul": "Kamu ve özel sektörden gelen staj yerleri mevcut olduğunda",
+     "sonuc": "Bu staj yerlerini öğrencilere duyurmak",
+     "istisna": "",
+     "alinti": "b) Kamu ve özel sektörden gelen staj yerlerini öğrencilere duyurmak"
+    },
+    {
+     "kime": "Bölüm Staj Komisyonu",
+     "kosul": "Gerektiğinde",
+     "sonuc": "Staja hazırlık eğitimleri düzenlemek",
+     "istisna": "",
+     "alinti": "c) Gerektiğinde staja hazırlık eğitimleri düzenlemek."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Staj başvuru formumu ve raporumu kim onaylıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj yerleri bana nasıl duyurulacak?",
+     "kural": 2
+    },
+    {
+     "soru": "Staja hazırlık eğitimi alabilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Stajım kabul edilecek mi bunu kim karar veriyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Hangi firmalarda staj yapabilirim?",
+     "kural": 2
+    }
+   ]
+  },
+  "staj-esaslar_madde_7": {
+   "hash": "bff5740c4c38",
+   "etiket": "Madde 7",
+   "baslik": "Kariyer ve Staj Merkezinin Yapısı",
+   "kurallar": [
+    {
+     "kime": "Kariyer ve Staj Merkezi",
+     "kosul": "",
+     "sonuc": "Rektörlüğe bağlı olarak hizmet verecektir",
+     "istisna": "",
+     "alinti": "Kariyer ve Staj Merkezi, Rektörlüğe bağlı olarak hizmet verecektir."
+    }
+   ],
+   "sorular": []
+  },
+  "staj-esaslar_madde_8": {
+   "hash": "0c7b63df59a6",
+   "etiket": "Madde 8",
+   "baslik": "Kariyer ve Staj Merkezinin Görevleri",
+   "kurallar": [
+    {
+     "kime": "Kariyer ve Staj Merkezi",
+     "kosul": "yurtiçinde yapılacak staj sürelerini kapsayacak şekilde",
+     "sonuc": "öğrencinin Üniversite sorumluluğunda bulunan 5510 sayılı kanunun 5. Maddesi (b) fıkrası uyarınca sigorta işlemlerini yapar",
+     "istisna": "",
+     "alinti": "a) Yurtiçinde yapılacak staj sürelerini kapsayacak şekilde, öğrencinin Üniversitemiz sorumluluğunda bulunan 5510 sayılı kanunun 5. Maddesi (b) fıkrası uyarınca sigorta işlemlerini yapar."
+    },
+    {
+     "kime": "Kariyer ve Staj Merkezi",
+     "kosul": "staj başvurularında",
+     "sonuc": "staj süreci ile ilgili sigorta ve diğer idari işlemleri elektronik olarak yürütür",
+     "istisna": "",
+     "alinti": "b) Staj başvurularında staj süreci ile ilgili sigorta ve diğer idari işlemleri elektronik olarak yürütür."
+    },
+    {
+     "kime": "Kariyer ve Staj Merkezi",
+     "kosul": "",
+     "sonuc": "öğrencilere çevrimiçi ve yüz yüze görüşmeler yaparak, süreçler hakkında danışmanlık hizmeti verir",
+     "istisna": "",
+     "alinti": "Öğrencilere çevrimiçi ve yüz yüze görüşmeler yaparak, süreçler hakkında danışmanlık hizmeti verir."
+    },
+    {
+     "kime": "Kariyer ve Staj Merkezi",
+     "kosul": "öğrencilerin staj yapabileceği firmalarla iletişimi kolaylaştırmak amacıyla",
+     "sonuc": "her yıl Kariyer Zirvesi gibi etkinlikler düzenler ve firma yöneticileri ile öğrencileri bir araya getirir",
+     "istisna": "",
+     "alinti": "c) Öğrencilerin staj yapabileceği firmalarla iletişimi kolaylaştırmak amacıyla, her yıl Kariyer Zirvesi gibi etkinlikler düzenler ve firma yöneticileri ile öğrencileri bir araya getirir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Stajım için sigortamı kim yapıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj başvurularını internetten mi yapıyorum?",
+     "kural": 2
+    },
+    {
+     "soru": "Staj süreci hakkında danışmanlık alabilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Staj firmasıyla nasıl tanışabilirim?",
+     "kural": 4
+    }
+   ]
+  },
+  "staj-esaslar_madde_10": {
+   "hash": "eb89149dbae2",
+   "etiket": "Madde 10",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "staj yapmak istiyorsa",
+     "sonuc": "en az 30 krediyi tamamlamış olması gerekmektedir",
+     "istisna": "",
+     "alinti": "Öğrencinin staj yapabilmek için en az 30 krediyi tamamlamış olması gerekmektedir."
+    },
+    {
+     "kime": "bölüm",
+     "kosul": "",
+     "sonuc": "öğrencinin staja başlayabilecek dönemleri veya ön şartları ek esaslarda belirtir",
+     "istisna": "",
+     "alinti": "Öğrencinin staja başlayabilecekleri dönemler veya ön şartlar bölümlerin hazırlayacağı ek esaslarında belirtilecektir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Staj yapmak için en az kaç ders kredisi bitmiş olmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Kaç kredi aldığımda staja başlayabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Staja başlayabilmem için hangi dönemde olmalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "Staja başlamadan önce hangi dersleri bitirmem gerekiyor?",
+     "kural": 2
+    }
+   ]
+  },
+  "staj-esaslar_madde_13": {
+   "hash": "f85504610ad2",
+   "etiket": "Madde 13",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Öğrenci",
+     "kosul": "Başvuru sırasında staj yapacağı günleri beyan etmek",
+     "sonuc": "Öğrenci staj çalışma takvimi ile beyan etmek zorundadır",
+     "istisna": "",
+     "alinti": "Öğrenci, başvuru sırasında staj yapacağı günleri, öğrenci staj çalışma takvimi ile beyan etmek zorundadır."
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Staj yapmak",
+     "sonuc": "Yarım gün staj yapılamaz",
+     "istisna": "",
+     "alinti": "Yarım gün staj yapılamaz."
+    },
+    {
+     "kime": "Kariyer ve Staj Merkezi",
+     "kosul": "Staja ilişkin süre ve tarih değişiklikleri ile sigortaya ilişkin her türlü işlemler",
+     "sonuc": "Ancak Kariyer ve Staj Merkezi tarafından yürütülür",
+     "istisna": "",
+     "alinti": "Staja ilişkin süre ve tarih değişiklikleri ile sigortaya ilişkin her türlü işlemler ancak Kariyer ve Staj Merkezi tarafından yürütülür."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Staj başvurusunda hangi günleri çalışacağımı nasıl beyan ederim?",
+     "kural": 1
+    },
+    {
+     "soru": "Stajımı yarım gün olarak yapabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Staj tarihlerimi kim değiştirebilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Staj sigortası işlemlerini kim yapıyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Staj çalışma takvimimi başvuru esnasında vermem gerekir mi?",
+     "kural": 1
+    }
+   ]
+  },
+  "staj-esaslar_madde_14": {
+   "hash": "b2a1822550cf",
+   "etiket": "Madde 14",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "tüm staj çalışmaları",
+     "kosul": "17.06.2021 tarihli Yüksek Öğretimde Uygulamalı Eğitimler Çerçeve Yönetmeliği gereği",
+     "sonuc": "AKTS kredisi verilmesi zorunludur; transkript ile diploma ekinde AKTS kredilerinin gösterilmesi zorunludur",
+     "istisna": "",
+     "alinti": "17.06.2021 tarihli Yüksek Öğretimde Uygulamalı Eğitimler Çerçeve Yönetmeliği gereği tüm staj çalışmaları için AKTS kredisi verilmesi; transkript ile diploma ekinde AKTS kredilerinin gösterilmesi zorunludur."
+    },
+    {
+     "kime": "20 işgünü uzunluğundaki her staj çalışması",
+     "kosul": "",
+     "sonuc": "minimum 6 (altı) AKTS verilir",
+     "istisna": "",
+     "alinti": "Bu kapsamda, 20 işgünü uzunluğundaki her staj çalışması için minimum 6 (altı) AKTS verilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Stajımın notu transkriptimde görünür mü?",
+     "kural": 1
+    },
+    {
+     "soru": "Diploma ekimde staj kredisi yazılı mı?",
+     "kural": 1
+    },
+    {
+     "soru": "20 günlük staj için en az kaç AKTS alırım?",
+     "kural": 2
+    },
+    {
+     "soru": "Staj kredisi diploma ekinde gösterilmek zorunda mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Kısa staj için de AKTS verilir mi?",
+     "kural": 2
+    }
+   ]
+  },
+  "staj-esaslar_madde_19": {
+   "hash": "7206ba70c5b4",
+   "etiket": "Madde 19",
+   "baslik": "Staj Yeri Temini",
+   "kurallar": [
+    {
+     "kime": "komisyon",
+     "kosul": "yurtiçi ve yurtdışı kamu ve/veya özel işyerlerinden bölümlere staj yeri imkanı sağlanması halinde",
+     "sonuc": "söz konusu imkanlar komisyon tarafından incelenir ve uygun bulunan staj yerleri öğrencilere duyurulur",
+     "istisna": "",
+     "alinti": "Yurtiçi ve yurtdışı kamu ve/veya özel işyerlerinden bölümlere staj yeri imkanı sağlanması halinde, söz konusu imkanlar komisyon tarafından incelenir ve uygun bulunan staj yerleri öğrencilere duyurulur"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Staj yapabileceğim yerleri kim seçer?",
+     "kural": 1
+    },
+    {
+     "soru": "Hangi işyerlerinden staj yeri bulunabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Uygun staj yerleri nasıl öğrenebilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj yerleri bana mı duyurulur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurtdışından staj yeri olabilir mi?",
+     "kural": 1
+    }
+   ]
+  }
+ },
+ "baglar": []
+}

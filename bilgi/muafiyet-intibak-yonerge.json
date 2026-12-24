@@ -1,0 +1,832 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ MUAFİYET VE İNTİBAK İŞLEMLERİ YÖNERGESİ",
+ "maddeler": {
+  "muafiyet-intibak-yonerge_madde_1": {
+   "hash": "45d52e16537e",
+   "etiket": "Madde 1",
+   "baslik": "Amaç",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi'ne yeni kayıt yaptıran öğrenciler",
+     "kosul": "daha önce, İstanbul Teknik Üniversitesi dâhil olmak üzere herhangi bir Yükseköğretim Kurumundan alıp başardığı dersler",
+     "sonuc": "bu derslerin muafiyet ve yarıyıl/yıl intibak esasları ile muafiyet sınavı yapılacak derslerle ilgili esasların belirlenmesi",
+     "istisna": "uzaktan eğitim programları",
+     "alinti": "Bu Yönergenin amacı, İstanbul Teknik Üniversitesi'ne yeni kayıt yaptıran öğrencilerin daha önce, uzaktan eğitim programları hariç, İstanbul Teknik Üniversitesi dâhil olmak üzere herhangi bir Yükseköğretim Kurumundan alıp başardığı derslerin muafiyet ve yarıyıl/yıl intibak esasları ile muafiyet sınavı yapılacak derslerle ilgili esasları belirlemektir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Dersden muaf olabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Başarılı aldığım dersi geçirebilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Yarıyıl intibak nasıl olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yıl intibak nasıl olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Muafiyet sınavı hangi dersler için yapılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Uzaktan eğitimden gelen dersler için muafiyet alabilir miyim?",
+     "kural": 1
+    }
+   ]
+  },
+  "muafiyet-intibak-yonerge_madde_2": {
+   "hash": "df2a88a12783",
+   "etiket": "Madde 2",
+   "baslik": "Kapsam",
+   "kurallar": [
+    {
+     "kime": "Öğrenci",
+     "kosul": "Yatay geçiş yaparak veya af kanunundan yararlanarak öğrenimine devam etmek isteyen, daha önce herhangi bir Yükseköğretim Kurumunda öğrenci iken ilişiği kesilen veya mezun iken İstanbul Teknik Üniversitesi'ne yeniden kayıt yaptırmaya hak kazanan, benzeri durumda olup öğrenimine devam edecek öğrenci",
+     "sonuc": "Daha önce alıp başarılı olduğu derslerden muafiyeti ve intibakıyla ilgili işlemler yapılır",
+     "istisna": "",
+     "alinti": "Bu yönerge, yatay/dikey geçiş yaparak veya af kanunundan yararlanarak öğrenimlerine devam etmek isteyen, daha önce herhangi bir Yükseköğretim Kurumunda öğrenci iken ilişiği kesilen veya mezun iken İstanbul Teknik Üniversitesi'ne yeniden kayıt yaptırmaya hak kazanan, benzeri durumda olup öğrenimlerine devam edecek öğrencilerin daha önce alıp, başarılı oldukları derslerden muafiyetleri ve intibaklarıyla ilgili işlemleri ile muafiyet sınavı yapılacak derslerle ilgili işlemleri kapsar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Eski okulumdan geçtiğim dersleri buradan onaylatabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Eski okulda aldığım derslerden muaf olabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Yeni okula geçince derslerimi intikap edebilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Muafiyet sınavı veren dersler için ne yapmalıyım?",
+     "kural": null
+    },
+    {
+     "soru": "Hangi dersler için muafiyet sınavı girilir?",
+     "kural": null
+    }
+   ]
+  },
+  "muafiyet-intibak-yonerge_madde_3": {
+   "hash": "5f9a7b39becb",
+   "etiket": "Madde 3",
+   "baslik": "Dayanak",
+   "kurallar": [
+    {
+     "kime": "yönerge",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Eğitim-Öğretim Yönetmelikleri ve ilgili diğer mevzuat hükümlerine dayanılarak hazırlanmıştır",
+     "istisna": "",
+     "alinti": "Bu yönerge İstanbul Teknik Üniversitesi Eğitim-Öğretim Yönetmelikleri ve ilgili diğer mevzuat hükümlerine dayanılarak hazırlanmıştır."
+    }
+   ],
+   "sorular": []
+  },
+  "muafiyet-intibak-yonerge_madde_4": {
+   "hash": "db46d890b946",
+   "etiket": "Madde 4",
+   "baslik": "Tanımlar",
+   "kurallar": [
+    {
+     "kime": "Bu Yönerge",
+     "kosul": "",
+     "sonuc": "Üniversite/İTÜ ifadesi İstanbul Teknik Üniversitesi'ni ifade eder.",
+     "istisna": "",
+     "alinti": "a) Üniversite/İTÜ: İstanbul Teknik Üniversitesini,"
+    },
+    {
+     "kime": "Bu Yönerge",
+     "kosul": "",
+     "sonuc": "Rektör ifadesi İstanbul Teknik Üniversitesi Rektörünü ifade eder.",
+     "istisna": "",
+     "alinti": "b) Rektör: İstanbul Teknik Üniversitesi Rektörünü,"
+    },
+    {
+     "kime": "Bu Yönerge",
+     "kosul": "",
+     "sonuc": "Senato ifadesi İstanbul Teknik Üniversitesi Senatosunu ifade eder.",
+     "istisna": "",
+     "alinti": "c) Senato: İstanbul Teknik Üniversitesi Senatosunu,"
+    },
+    {
+     "kime": "Bu Yönerge",
+     "kosul": "",
+     "sonuc": "Üniversite Yönetim Kurulu ifadesi İstanbul Teknik Üniversitesi Yönetim Kurulunu ifade eder.",
+     "istisna": "",
+     "alinti": "d) Üniversite Yönetim Kurulu: İstanbul Teknik Üniversitesi Yönetim Kurulunu,"
+    },
+    {
+     "kime": "Bu Yönerge",
+     "kosul": "",
+     "sonuc": "İlgili yönetim kurulu ifadesi İstanbul Teknik Üniversitesi Meslek Yüksekokulu/Fakülte/Konservatuar/Enstitü yönetim kurulunu ifade eder.",
+     "istisna": "",
+     "alinti": "e) (Değişik:ÜS - 25.06.2026 - 915) İlgili yönetim kurulu: İstanbul Teknik Üniversitesi Meslek Yüksekokulu/Fakülte/Konservatuar/Enstitü yönetim kurulunu,"
+    },
+    {
+     "kime": "Bir öğrenci",
+     "kosul": "kayıtlı olduğu bir diploma programından Üniversite içinde aynı düzeydeki diğer diploma programına geçmek istediğinde",
+     "sonuc": "Bu durum 'Kurum içi yatay geçiş' olarak tanımlanır.",
+     "istisna": "",
+     "alinti": "f) Kurum içi yatay geçiş: Bir öğrencinin kayıtlı olduğu bir diploma programından Üniversite içinde aynı düzeydeki diğer diploma programına geçişini,"
+    },
+    {
+     "kime": "Bir öğrenci",
+     "kosul": "başka bir yükseköğretim kurumundan üniversitenin aynı düzeydeki diploma programına geçmek istediğinde",
+     "sonuc": "Bu durum 'Kurumlar arası yatay geçiş' olarak tanımlanır.",
+     "istisna": "",
+     "alinti": "g) Kurumlar arası yatay geçiş: Başka bir yükseköğretim kurumundan üniversitenin aynı düzeydeki diploma programına geçişi,"
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "almış olduğu ve ortalamaya katılan tüm derslere ait kredilerin başarı notları ile çarpımından oluşan toplam değerin kredi toplamına bölümü hesaplandığında",
+     "sonuc": "Bu değer 'Ağırlıklı Genel Not Ortalaması (AGNO)' olarak tanımlanır.",
+     "istisna": "",
+     "alinti": "h) Ağırlıklı Genel Not Ortalaması (AGNO): Öğrencinin almış olduğu ve ortalamaya katılan tüm derslere ait kredilerin başarı notları ile çarpımından oluşan toplam değerin kredi toplamına bölümünü,"
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Üniversitede aldığı derslere ait bütün notları ve işaretleri gösteren bir belge gerektiğinde",
+     "sonuc": "Bu belge 'Öğrenim Belgesi (Transkript)' olarak tanımlanır.",
+     "istisna": "",
+     "alinti": "i) Öğrenim Belgesi (Transkript): Öğrencinin Üniversitede aldığı derslere ait bütün notları ve işaretleri gösteren belgeyi,"
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "Öğrenci İşleri Daire Başkanlığı'na ait elektronik bilgi yönetim sistemi kullanıldığında",
+     "sonuc": "Bu sistem 'Öğrenci Bilgi Sistemi' olarak tanımlanır.",
+     "istisna": "",
+     "alinti": "j) Öğrenci Bilgi Sistemi: Üniversitenin Öğrenci İşleri Daire Başkanlığı’na ait elektronik bilgi yönetim sistemini,"
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "öğrenci işleri resmi internet adresi kullanıldığında",
+     "sonuc": "Bu adres 'Üniversitenin Resmi İnternet Adresi' olarak tanımlanır.",
+     "istisna": "",
+     "alinti": "k) Üniversitenin Resmi İnternet Adresi: Üniversitenin öğrenci işleri resmi internet adresini (www.sis.itu.edu.tr),"
+    },
+    {
+     "kime": "Eğitim-öğretim yılı",
+     "kosul": "başlama ve bitiş tarihleri ile kayıt ve sınav tarihleri gibi önemli tarihleri içeren bir takvim ifade edildiğinde",
+     "sonuc": "Bu takvim 'Akademik takvim' olarak tanımlanır.",
+     "istisna": "",
+     "alinti": "l) Akademik takvim: Eğitim-öğretim yılının başlama ve bitiş tarihleri ile kayıt ve sınav tarihleri gibi önemli tarihleri içeren takvimi ifade eder."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "İTÜ kısaltması ne anlama geliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Rektör kimdir?",
+     "kural": 2
+    },
+    {
+     "soru": "Senato nedir?",
+     "kural": 3
+    },
+    {
+     "soru": "Üniversite Yönetim Kurulu ne işe yarar?",
+     "kural": 4
+    },
+    {
+     "soru": "İlgili yönetim kurulu hangi birimlere ait?",
+     "kural": 5
+    },
+    {
+     "soru": "Aynı üniversitede bölüm değiştirmek ne adla anılır?",
+     "kural": 6
+    },
+    {
+     "soru": "Başka bir üniversiteden buraya geçiş nasıl adlandırılır?",
+     "kural": 7
+    },
+    {
+     "soru": "AGNO nasıl hesaplanır?",
+     "kural": 8
+    },
+    {
+     "soru": "Transkript nedir?",
+     "kural": 9
+    },
+    {
+     "soru": "Öğrenci Bilgi Sistemi ne işe yarar?",
+     "kural": 10
+    }
+   ]
+  },
+  "muafiyet-intibak-yonerge_madde_5": {
+   "hash": "5e65397653d7",
+   "etiket": "Madde 5",
+   "baslik": "Başvuru",
+   "kurallar": [
+    {
+     "kime": "Daha önceki bir yükseköğretim kurumunda ders almış öğrenci",
+     "kosul": "Önlisans/Lisans/Lisansüstü programına kesin kaydı yaptırılmış, İngilizce Hazırlık Programı tamamlanmış veya İngilizce yeterlilik sınavı geçilmiş ve programdan ders alınmaya başlamadan önceki yarıyılda",
+     "sonuc": "Üniversitenin resmi internet adresinde ilan edilen tarihlerde intibak başvurusunu yapmak zorundadır",
+     "istisna": "",
+     "alinti": "Daha önceki bir yükseköğretim kurumunda almış olduğu derslerin intibakını talep eden öğrenci, Önlisans/Lisans/Lisansüstü programına kesin kaydını yaptırıp, İngilizce Hazırlık Programını tamamladıktan veya İngilizce yeterlilik sınavını geçtikten sonra, önlisans/lisans/lisansüstü programından ders almaya başlamadan önceki yarıyılda Üniversitenin resmi internet adresinde ilan edilen tarihlerde başvurusunu yapmak zorundadır."
+    },
+    {
+     "kime": "Merkezi yerleştirme puanı ile yatay geçiş yapmak isteyen öğrenci",
+     "kosul": "Ek Madde 1 kapsamında yatay geçiş yapmak istiyorsa",
+     "sonuc": "Intibak işlemi başvuru esnasında yapılır",
+     "istisna": "",
+     "alinti": "Merkezi yerleştirme puanı ile yatay geçiş (Ek Madde 1) yapmak isteyen öğrencilerin intibak işlemi başvuru esnasında yapılır."
+    },
+    {
+     "kime": "Önlisans/Lisans/Lisansüstü programından ders almaya başlayan öğrenci",
+     "kosul": "Programdan ders almaya başladıktan sonra",
+     "sonuc": "Ders intibakı başvurusu kabul edilmez",
+     "istisna": "",
+     "alinti": "Önlisans/Lisans/Lisansüstü programından ders almaya başladıktan sonra ders intibakı başvurusu kabul edilmez."
+    },
+    {
+     "kime": "İlgili ders",
+     "kosul": "“İTÜ Muafiyet ve İntibak işlemleri Not Dönüşüm Tablosu”nda eşlenik not karşılığı bulunmuyorsa",
+     "sonuc": "Muafiyet ve intibak işlemleri yapılmaz",
+     "istisna": "",
+     "alinti": "“İTÜ Muafiyet ve İntibak işlemleri Not Dönüşüm Tablosu ” nda eşlenik not karşılığı bulunmayan ders notu tipleri için ilgili dersin muafiyet ve intibak işlemleri yapılmaz."
+    },
+    {
+     "kime": "Açık Öğretim Fakültelerinde öğrenim görülen ders",
+     "kosul": "",
+     "sonuc": "Muafiyet ve intibak işlemleri yapılmaz",
+     "istisna": "",
+     "alinti": "Açık Öğretim Fakültelerinde öğrenim görülen dersler için muafiyet ve intibak işlemleri yapılmaz."
+    },
+    {
+     "kime": "Daha önce mezun olunan bir yükseköğretim kurumundan alınan ve başarılı olan ders",
+     "kosul": "Mezuniyet ortalamasında kullanılmışsa",
+     "sonuc": "Muafiyet ve intibak işlemleri yapılmaz",
+     "istisna": "",
+     "alinti": "Daha önce mezun olunan bir yükseköğretim kurumundan alınıp başarılan ve mezuniyet ortalamasında kullanılan derslerin muafiyet ve intibak işlemleri yapılmaz."
+    },
+    {
+     "kime": "Ön lisans eğitimi sırasında alınmış ders",
+     "kosul": "MAT, FIZ, KIM ve ING kodlu genel havuz dersleri için",
+     "sonuc": "Intibak işlemi yapılmaz",
+     "istisna": "",
+     "alinti": "Ön lisans eğitimi sırasında alınmış derslerin MAT, FIZ, KIM ve ING kodlu genel havuz derslerine intibak işlemleri yapılmaz."
+    },
+    {
+     "kime": "Ders",
+     "kosul": "Atatürk İlkeleri ve İnkılap Tarihi ve Türk Dili hariç olmak üzere en çok 5 akademik yıl öncesine kadar alınmış ve başarılıysa",
+     "sonuc": "Muafiyet istenebilir",
+     "istisna": "Yabancı dil dersleri için de bu süre 5 akademik yıldır",
+     "alinti": "Atatürk İlkeleri ve İnkılap Tarihi ve Türk Dili dersleri hariç olmak üzere en çok 5 akademik yıl öncesine kadar alınıp başarılmış dersler için muafiyet istenebilir. Yabancı dil dersleri için de bu süre 5 akademik yıldır."
+    },
+    {
+     "kime": "Başvuru yapan öğrenci",
+     "kosul": "Başvuru ekine daha önce öğrenim görülen yükseköğretim kurumu tarafından onaylanmış ders içerikleri ve öğrenim belgesi (transkript) eklenmişse",
+     "sonuc": "Başvuru işleme alınır",
+     "istisna": "Fotokopi, faks, onaysız belge ve eksik belge olması durumunda başvuru işleme alınmaz",
+     "alinti": "Başvuru ekine daha önce öğrenim görülen yükseköğretim kurumu tarafından onaylanmış (mühürlü, kaşeli ve imzalı veya e-imzalı) ders içerikleri ve öğrenim belgesi (transkript) eklenmesi gerekir. Bu konuda, fotokopi, faks, onaysız belge ve eksik belge olması durumunda başvuru işleme alınmaz."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Atatürk İlkeleri ve İnkılap Tarihi ve Türk Dili dersleri hariç olmak üzere en çok 5 akademik yıl öncesine kadar alınmış ve başarılmış bir ders varsa",
+     "sonuc": "bu ders için muafiyet istenebilir",
+     "istisna": "Atatürk İlkeleri ve İnkılap Tarihi ve Türk Dili dersleri",
+     "alinti": "(7) Atatürk İlkeleri ve İnkılap Tarihi ve Türk Dili dersleri hariç olmak üzere en çok 5 akademik yıl öncesine kadar alınıp başarılmış dersler için muafiyet istenebilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "daha önce öğrenim görülen yükseköğretim kurumu tarafından onaylanmış (mühürlü, kaşeli ve imzalı veya e-imzalı) ders içerikleri ve öğrenim belgesi (transkript) başvuru ekine eklenmişse",
+     "sonuc": "başvuru işleme alınır",
+     "istisna": "",
+     "alinti": "(8) Başvuru ekine daha önce öğrenim görülen yükseköğretim kurumu tarafından onaylanmış (mühürlü, kaşeli ve imzalı veya e-imzalı) ders içerikleri ve öğrenim belgesi (transkript) eklenmesi gerekir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Dersimi geçtiğim için intibak alabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınıfa başladığımdan sonra ders intibakı yapabilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Eski not sistemimde eşdeğer not yoksa dersimi intibak ettirebilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Açık öğretimden aldığım dersi intibak ettirebilir miyim?",
+     "kural": 5
+    },
+    {
+     "soru": "Mezun olduğum okuldan aldığım dersi intibak ettirebilir miyim?",
+     "kural": 6
+    },
+    {
+     "soru": "Ön lisans aldığım matematik dersini intibak ettirebilir miyim?",
+     "kural": 7
+    },
+    {
+     "soru": "Beş yıl önce aldığım dersi muafiyet alabilir miyim?",
+     "kural": 8
+    },
+    {
+     "soru": "Belgem onaylı değilse başvurumu kabul eder mi?",
+     "kural": 9
+    }
+   ]
+  },
+  "muafiyet-intibak-yonerge_madde_6": {
+   "hash": "dd184783fd29",
+   "etiket": "Madde 6",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Fakülte Dekanlığı / Konservatuvar / Meslek Yüksekokulu / Enstitü Müdürlüğü Muafiyet ve İntibak Komisyonları",
+     "kosul": "Öğrencinin muafiyet istediği dersler ile ilgili gerekli incelemeler yapıldığında",
+     "sonuc": "Daha önce alınan, başarılı olunan ve muafiyet talep edilen tüm dersler için kararını bir kerede verirler",
+     "istisna": "Enstitülerde söz konusu işlemi Program Yürütme Kurulu gerçekleştirir",
+     "alinti": "(1) Fakülte Dekanlığı /Konservatuvar/Meslek Yüksekokulu/Enstitü Müdürlüğü Muafiyet ve İntibak Komisyonları, öğrencinin muafiyet istediği dersler ile ilgili gerekli incelemeleri yaparak, daha önce alınan, başarılı olunan ve muafiyet talep edilen tüm dersler için kararını bir kerede verir. Enstitülerde söz konusu işlemi “Program Yürütme Kurulu” gerçekleştirir."
+    },
+    {
+     "kime": "Öğrenciler",
+     "kosul": "Muafiyet talebi ilgili yönetim kurulu tarafından karara bağlanıncaya kadar",
+     "sonuc": "Muafiyet talebinde bulunduğu ders/derslere devam ederler",
+     "istisna": "",
+     "alinti": "(2) Muafiyet talebi ilgili yönetim kurulu tarafından karara bağlanıncaya kadar öğrenciler, muafiyet talebinde bulunduğu ders/derslere devam ederler."
+    },
+    {
+     "kime": "Fakülte Dekanlığı / Konservatuvar / Meslek Yüksekokulu / Enstitü Müdürlüğü",
+     "kosul": "Muafiyet talebinde bulunduğu ders/derslere devam eden öğrenciler için başvuru süresinin bitiminden itibaren",
+     "sonuc": "İki hafta içinde muafiyet ve intibak işlemleri sonuçlandırılır",
+     "istisna": "",
+     "alinti": "Öğrencilerin muafiyet ve intibakları ile ilgili işlemler fakülte dekanlığı/konservatuvar/ meslek yüksekokulu /enstitü müdürlüğüne başvuru süresinin bitiminden itibaren iki hafta içinde sonuçlandırılır."
+    },
+    {
+     "kime": "Öğrenciler",
+     "kosul": "Sonraki yarıyıllarda",
+     "sonuc": "Muafiyet ve intibak talebinde bulunamazlar",
+     "istisna": "",
+     "alinti": "Öğrenciler, sonraki yarıyıllarda muafiyet ve intibak talebinde bulunamaz."
+    },
+    {
+     "kime": "Muafiyet ve İntibak Komisyonları ve Program Yürütme Kurulları",
+     "kosul": "ATA ve TUR kodlu dersler hariç, muafiyet istenen dersin eşit ve daha yüksek kredili olması şartıyla, zorunlu veya seçmeli olması durumunda ve öğrenim dili fark etmeksizin ders içeriği uyumu/yeterliliği incelendiğinde",
+     "sonuc": "Hazırlanan rapor ilgili yönetim kurulunca değerlendirilerek karara bağlanır ve öğrencilerin intibakları ilgili yarıyıla yapılır",
+     "istisna": "ATA ve TUR kodlu dersler hariç",
+     "alinti": "3) ATA ve TUR kodlu dersler hariç, Muafiyet istenen dersin; eşit ve daha yüksek kredili olması şartıyla, zorunlu veya seçmeli olması durumuna ve öğrenim diline bakılmaksızın ders içeriği uyumu/yeterliliği Muafiyet ve intibak komisyonları ve program yürütme kurullarınca incelenerek hazırlanan rapor ilgili yönetim kurulunca değerlendirilerek karara bağlanır ve öğrencilerin intibakları ilgili yarıyıla yapılır."
+    },
+    {
+     "kime": "Muafiyet ve İntibak Komisyonları ve Program Yürütme Kurulları",
+     "kosul": "ATA ve TUR kodlu derslerin kredilerine bakılmaksızın ders notunun CC veya üzeri olması koşuluyla",
+     "sonuc": "Intibak işlemi yapılır",
+     "istisna": "",
+     "alinti": "(4) ATA ve TUR kodlu derslerin kredilerine bakılmaksızın ders notunun CC veya üzeri olması koşuluyla Muafiyet ve intibak komisyonları ve program yürütme kurullarınca intibak işlemi yapılır."
+    },
+    {
+     "kime": "İTÜ'de kabul edildiği önlisans/lisans/lisansüstü programının ders planında kredisiz olduğu için (BL) harf notu ile değerlendirilen derse karşılık sayılan ve harf notu BL (Başarılı), Geçti vb. olan dersler",
+     "kosul": "İTÜ'de kabul edildiği önlisans/lisans/lisansüstü programının ders planında kredisiz olduğu için (BL) harf notu ile değerlendirilmiş olması",
+     "sonuc": "Intibakları yapılır",
+     "istisna": "",
+     "alinti": "İTÜ'de kabul edildiği önlisans/lisans/lisansüstü programının ders planında kredisiz olduğu için(BL) harf notu ile değerlendirilen derse karşılık sayılan ve harf notu BL (Başarılı), Geçti vb. olan derslerin intibakları yapılır."
+    },
+    {
+     "kime": "İTÜ’de alınan ve Senato tarafından birbirine denk sayılan dersler",
+     "kosul": "Senato tarafından birbirine denk sayılmış olması",
+     "sonuc": "Intibak işlemi yapılır",
+     "istisna": "",
+     "alinti": "(5) İTÜ’de alınan ve Senato tarafından birbirine denk sayılan derslerin intibak işlemi yapılır."
+    },
+    {
+     "kime": "BIL101E dersi muafiyet sınavından başarılı olan öğrenciler",
+     "kosul": "BIL101E dersi muafiyet sınavından başarılı olmak",
+     "sonuc": "BIL101E dersine intibakı yapılır",
+     "istisna": "",
+     "alinti": "(6) İTÜ’deki BIL101E dersi muafiyet sınavından başarılı olan öğrencilerin BIL101E dersine intibakı yapılır."
+    },
+    {
+     "kime": "Ders öğrenme çıktıları, kredi ve içerik bakımından muafiyeti ilgili intibak komisyonunca uygun bulunan, ilgili yönetim kurulunca onaylanan ve harf notu bu yönerge ekinde yer alan “İTÜ Muafiyet ve İntibak İşlemleri Not Dönüşüm Tablosu”na göre CC ve üzeri olan dersler",
+     "kosul": "Muafiyeti ilgili intibak komisyonunca uygun bulunmuş, ilgili yönetim kurulunca onaylanmış ve harf notu CC ve üzeri olmak",
+     "sonuc": "Intibakı yapılır",
+     "istisna": "İTÜ'de kabul edildiği önlisans/lisans/lisansüstü programının ders planında kredisiz olduğu için (BL) harf notu ile değerlendirilen derse karşılık sayılan ve harf notu BL (Başarılı), Geçti vb. olan derslerin intibakları yapılır. Muafiyeti istenen dersin adının, eşdeğer sayılacak ders ile birebir aynı olması gerekmez.",
+     "alinti": "(7) Ders öğrenme çıktıları, kredi ve içerik bakımından muafiyeti ilgili intibak komisyonunca uygun bulunan, ilgili yönetim kurulunca onaylanan ve harf notu bu yönerge ekinde yer alan “İTÜ Muafiyet ve İntibak İşlemleri Not Dönüşüm Tablosu”na göre CC ve üzeri olan derslerin intibakı yapılır. İTÜ'de kabul edildiği önlisans/lisans/lisansüstü programının ders planında kredisiz olduğu için(BL) harf notu ile değerlendirilen derse karşılık sayılan ve harf notu BL(Başarılı), Geçti vb. olan derslerin intibakları yapılır. Muafiyeti istenen dersin adının, eşdeğer sayılacak ders ile birebir aynı olması gerekmez."
+    },
+    {
+     "kime": "Birden fazla dersin bir derse eşdeğer sayılması durumunda bu dersler",
+     "kosul": "Birden fazla dersin bir derse eşdeğer sayılması",
+     "sonuc": "Ağırlıklı Genel Not Ortalaması (AGNO) dikkate alınarak intibak yapılır",
+     "istisna": "",
+     "alinti": "(8) Birden fazla dersin bir derse eşdeğer sayılması durumunda bu derslerin Ağırlıklı Genel Not Ortalaması (AGNO) dikkate alınarak intibak yapılır."
+    },
+    {
+     "kime": "Fizik ve Kimya dersleri hariç olmak üzere, bir ders",
+     "kosul": "Birden fazla derse muafiyet işleminde kullanılmak istenildiğinde",
+     "sonuc": "Birden fazla derse muafiyet işleminde kullanılamaz",
+     "istisna": "Fizik ve Kimya dersleri hariç olmak üzere",
+     "alinti": "(9) Fizik ve Kimya dersleri hariç olmak üzere, bir ders birden fazla derse muafiyet işleminde kullanılamaz."
+    },
+    {
+     "kime": "İTÜ dışından alınmış Fizik ve Kimya genel havuz dersleri gibi teori ve laboratuvarın birlikte işlendiği bir ders",
+     "kosul": "Kredisinin ve içeriğinin yeterli olması",
+     "sonuc": "Teori ve laboratuvar derslerine intibakı yapılır",
+     "istisna": "",
+     "alinti": "İTÜ dışından alınmış Fizik ve Kimya genel havuz dersleri gibi teori ve laboratuvarın birlikte işlendiği bir dersin, kredisinin ve içeriğinin yeterli olması koşuluyla, teori ve laboratuvar derslerine intibakı yapılır."
+    },
+    {
+     "kime": "Daha önce İTÜ’de veya farklı üniversitelerde öğrenim görmüş olan öğrenciler",
+     "kosul": "Öğrenim gördükleri program tarafından muafiyet verilen derslerden muaf olmak istemesi durumunda",
+     "sonuc": "Bu yönergenin 5. Maddesi yedinci fıkrasındaki süreler dikkate alınarak, ilgili dersleri okudukları yıl ve o üniversitedeki ders içerikleri esas alınır",
+     "istisna": "",
+     "alinti": "(10) Daha önce İTÜ’de veya farklı üniversitelerde öğrenim görmüş olan öğrencilerin, öğrenim gördükleri program tarafından muafiyet verilen derslerden muaf olmak istemesi durumunda, bu yönergenin 5. Maddesi yedinci fıkrasındaki süreler dikkate alınarak, ilgili dersleri okudukları yıl ve o üniversitedeki ders içerikleri esas alınır."
+    },
+    {
+     "kime": "Başka bir üniversite tarafından yapılan muafiyet işlemi",
+     "kosul": "İçerikler ve kredi uyumları incelenmeden",
+     "sonuc": "Değerlendirmeye alınmaz",
+     "istisna": "",
+     "alinti": "Bu içerikler ve kredi uyumları incelenmeden başka bir üniversite tarafından yapılan muafiyet işlemi değerlendirmeye alınmaz."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "muaf olunan ders kredi sayısı",
+     "sonuc": "ilişki programın ders planındaki derslerin toplam kredisinin yüzde ellisini geçemez",
+     "istisna": "",
+     "alinti": "(11) Muaf olunan ders kredi sayısı ilgili programın ders planındaki derslerin toplam kredisinin yüzde ellisini geçemez."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "muafiyet istenen dersler, toplam derslerin yarısından fazla ise",
+     "sonuc": "öğrencinin muafiyet istediği derslerden en yüksek nottan başlayarak muaf edilecek dersler belirlenir",
+     "istisna": "",
+     "alinti": "Muafiyet istenen dersler, toplam derslerin yarısından fazla ise, öğrencinin muafiyet istediği derslerden en yüksek nottan başlayarak muaf edilecek dersler belirlenir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "notların eşit olması halinde",
+     "sonuc": "kredi yüksekliği dikkate alınır",
+     "istisna": "",
+     "alinti": "Notların eşit olması halinde ise kredi yüksekliği dikkate alınır."
+    },
+    {
+     "kime": "Enstitü yönetim kurulu",
+     "kosul": "Aynı Enstitünün aynı anabilim dalındaki aynı isimli lisansüstü programları arasındaki yatay geçiş muafiyet ve intibak işlemlerinde, kredinin yüzde elli sınırını aşması durumu",
+     "sonuc": "değerlendirilir",
+     "istisna": "",
+     "alinti": "Aynı Enstitünün aynı anabilim dalındaki aynı isimli lisansüstü programları arasındaki yatay geçiş muafiyet ve intibak işlemlerinde, kredinin yüzde elli sınırını aşması durumu, Enstitü yönetim kurulunca değerlendirilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "muafiyet/intibak sonuçlarına itiraz",
+     "sonuc": "muafiyet işleminin kesinleşip öğrenciye bildirildiği tarihten itibaren en geç 1 hafta içinde ilgili Fakülte Dekanlığı /Konservatuvar/Meslek Yüksekokulu/Enstitü Müdürlüğüne yapılır",
+     "istisna": "",
+     "alinti": "(12) (Değişik:ÜS - 25.06.2026 - 915) Yapılan muafiyet/intibak sonuçlarına itirazlar, muafiyet işleminin kesinleşip öğrenciye bildirildiği tarihten itibaren en geç 1 hafta içinde ilgili Fakülte Dekanlığı /Konservatuvar/Meslek Yüksekokulu/Enstitü Müdürlüğüne yapılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ders muafiyeti için başvurduğumda, devam etmem gerekir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Muafiyet sonucu ne zaman öğrenebilirim?",
+     "kural": 3
+    },
+    {
+     "soru": "Sonraki dönemde tekrar muafiyet isteyebilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Farklı üniversitede aldığım dersin muafiyeti geçerli mi?",
+     "kural": 14
+    },
+    {
+     "soru": "Bir dersi birden fazla derse muafiyet için kullanabilir miyim?",
+     "kural": 12
+    },
+    {
+     "soru": "Fizik ve kimya dersleri için özel bir kural var mı?",
+     "kural": 13
+    },
+    {
+     "soru": "Muafiyet talebimde tüm dersler için tek seferde karar verilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "En fazla kaç ders kredisi muaf olabilir?",
+     "kural": 16
+    },
+    {
+     "soru": "Çok fazla ders muafiyet isterse hangi dersler muaf edilir?",
+     "kural": 17
+    },
+    {
+     "soru": "Notlar aynıysa neye bakılır?",
+     "kural": 18
+    },
+    {
+     "soru": "Yüzde 50 sınırı aşıldığında kim karar verir?",
+     "kural": 19
+    },
+    {
+     "soru": "Muafiyet sonucuna itiraz edebilir miyim?",
+     "kural": 20
+    },
+    {
+     "soru": "Itirazı ne zaman yapmalıyım?",
+     "kural": 20
+    },
+    {
+     "soru": "Itirazı nereye yazmalıyım?",
+     "kural": 20
+    }
+   ]
+  },
+  "muafiyet-intibak-yonerge_madde_7": {
+   "hash": "ee19a700636a",
+   "etiket": "Madde 7",
+   "baslik": "Hazırlık Sınıfı Muafiyet Esasları",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi'ne kayıt yaptıran öğrenciler",
+     "kosul": "Hazırlık Sınıfından muaf olmak istiyorlar",
+     "sonuc": "o yılki akademik takvimde ilan edilen İngilizce Yeterlilik Sınavına girip başarılı olmaları veya İTÜ Senatosu tarafından eşdeğerliği kabul edilen uluslararası sınavlardan geçerli puanı elde etmeleri gerekir",
+     "istisna": "",
+     "alinti": "İstanbul Teknik Üniversitesi'ne kayıt yaptıran öğrencilerin Hazırlık Sınıfından muaf olabilmeleri için, o yılki akademik takvimde ilan edilen İngilizce Yeterlilik Sınavına girip başarılı olmaları veya İTÜ Senatosu tarafından eşdeğerliği kabul edilen uluslararası sınavlardan geçerli puanı elde etmeleri gerekir."
+    },
+    {
+     "kime": "Bu maddenin birinci fıkrasındaki koşulları sağlayan öğrenciler",
+     "kosul": "önlisans/lisans/lisansüstü programlarına başlayacaklar",
+     "sonuc": "önlisans/lisans/lisansüstü programlarına başlayabilirler",
+     "istisna": "",
+     "alinti": "Bu maddenin birinci fıkrasındaki koşulları sağlayan öğrenciler önlisans/lisans/lisansüstü programlarına başlayabilirler."
+    },
+    {
+     "kime": "Başarısız olan önlisans/lisans öğrencileri",
+     "kosul": "Birinci fıkradaki koşulları sağlamazlarsa",
+     "sonuc": "Hazırlık Sınıfına devam ederler",
+     "istisna": "",
+     "alinti": "Başarısız olan önlisans/lisans öğrencileri Hazırlık Sınıfına devam ederler."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "İngilizce sınavından geçtiysem hazırlık sınıfından muaf olabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Uluslararası sınavdan aldığım puanla hazırlık sınıfından geçebilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Hazırlık sınıfı sınavından başarısız olursam ne olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Sınavdan geçtiysem direkt bölüme başlayabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Hazırlık sınıfından muaf olmak için hangi sınava girmeliyim?",
+     "kural": 1
+    }
+   ]
+  },
+  "muafiyet-intibak-yonerge_madde_8": {
+   "hash": "4380bf59daef",
+   "etiket": "Madde 8",
+   "baslik": "Dikey Geçişe İlişkin Muafiyet ve İntibak Esasları",
+   "kurallar": [
+    {
+     "kime": "Dikey Geçiş Sınavı ile lisans öğrenimine başlama hakkını elde eden öğrenciler",
+     "kosul": "",
+     "sonuc": "Dikey geçişler hakkında Meslek Yüksek Okulları ve Açık öğretim Ön Lisans Programları Mezunlarının Lisans Öğrenimine Devamları Hakkında Yönetmelik hükümleri uygulanır",
+     "istisna": "",
+     "alinti": "Dikey Geçiş Sınavı ile lisans öğrenimine başlama hakkını elde eden öğrencilere, Dikey geçişler hakkında Meslek Yüksek Okulları ve Açık öğretim Ön Lisans Programları Mezunlarının Lisans Öğrenimine Devamları Hakkında Yönetmelik hükümleri uygulanır."
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi'nde Yabancı dille öğretim yapılan lisans programlarına kayıt yaptırma hakkı kazanan öğrenciler",
+     "kosul": "lisans programına başlayabilmek için",
+     "sonuc": "o yılki akademik takvimde ilan edilen İngilizce Yeterlilik Sınavına girip başarılı olmaları veya İTÜ Senatosu tarafından eşdeğerliği kabul edilen uluslararası sınavlardan geçerli puanı elde etmeleri gerekir",
+     "istisna": "",
+     "alinti": "İstanbul Teknik Üniversitesi'nde Yabancı dille öğretim yapılan lisans programlarına kayıt yaptırma hakkı kazanan öğrencilerin lisans programına başlayabilmeleri için, o yılki akademik takvimde ilan edilen İngilizce Yeterlilik Sınavına girip başarılı olmaları veya İTÜ Senatosu tarafından eşdeğerliği kabul edilen uluslararası sınavlardan geçerli puanı elde etmeleri gerekir."
+    },
+    {
+     "kime": "Bu koşulu sağlayamayan öğrenciler",
+     "kosul": "",
+     "sonuc": "İngilizce Hazırlık sınıfına devam ederler",
+     "istisna": "",
+     "alinti": "Bu koşulu sağlayamayan öğrenciler İngilizce Hazırlık sınıfına devam ederler."
+    },
+    {
+     "kime": "Yabancı dil koşulunu sağlayarak Lisans öğrenimine başlama hakkı elde eden öğrenciler",
+     "kosul": "ön lisans eğitimi sırasında almış ve başarmış oldukları derslerin MAT, FIZ, KIM ve ING kodlu genel havuz dersleri olması",
+     "sonuc": "intibak işlemleri yapılmaz",
+     "istisna": "",
+     "alinti": "Yabancı dil koşulunu sağlayarak Lisans öğrenimine başlama hakkı elde eden öğrencilerin ön lisans eğitimi sırasında almış ve başarmış oldukları derslerin MAT, FIZ, KIM ve ING kodlu genel havuz derslerine intibak işlemleri yapılmaz."
+    },
+    {
+     "kime": "söz konusu dersler dışındaki dersler",
+     "kosul": "ders öğrenme çıktıları, kredi ve içerik bakımından muafiyeti ilgili intibak komisyonunca uygun bulunması, ilgili yönetim kurulu tarafından onaylanması ve harf notunun bu yönerge ekinde yer alan “İTÜ Muafiyet ve İntibak İşlemleri Not Dönüşüm Tablosu”na göre CC ve üzeri olması",
+     "sonuc": "intibak yapılır",
+     "istisna": "",
+     "alinti": "Ancak, söz konusu dersler dışında, ders öğrenme çıktıları, kredi ve içerik bakımından muafiyeti ilgili intibak komisyonunca uygun bulunan, ilgili yönetim kurulunca onaylanan ve harf notu bu yönerge ekinde yer alan “İTÜ Muafiyet ve İntibak İşlemleri Not Dönüşüm Tablosu”na göre CC ve üzeri olan derslerin intibakı yapılır."
+    },
+    {
+     "kime": "Muafiyet ve İntibak işlemlerine ilişkin diğer hususlar",
+     "kosul": "",
+     "sonuc": "bu yönergenin 5. ve 6. maddelerinde bulunan ilgili hükümlere göre uygulanır",
+     "istisna": "",
+     "alinti": "Muafiyet ve İntibak işlemlerine ilişkin diğer hususlar bu yönergenin 5. ve 6. maddelerinde bulunan ilgili hükümlere göre uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "İngilizce sınavından başarılı olmazsam ne olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Hazırlık sınıfına zorla mı girerim?",
+     "kural": 3
+    },
+    {
+     "soru": "Yabancı dil şartını sağlayınca derslerimi geçti sayabilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "MAT, FIZ, KIM veya ING derslerimi intikap ettirebilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Diğer derslerimi intikap ettirebilir miyim?",
+     "kural": 5
+    },
+    {
+     "soru": "Notum CC'den aşağıysa dersimi geçti sayabilir miyim?",
+     "kural": 5
+    }
+   ]
+  },
+  "muafiyet-intibak-yonerge_madde_9": {
+   "hash": "83f98f528187",
+   "etiket": "Madde 9",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "ilişki dekanlık/müdürlük muafiyet ve intibak komisyonları",
+     "kosul": "muafiyet işlemleri yürütüleceği zaman",
+     "sonuc": "muafiyet işlemleri yürütülür",
+     "istisna": "",
+     "alinti": "(1) Muafiyet işlemleri ilgili dekanlık/müdürlük muafiyet ve intibak komisyonları tarafından yürütülür."
+    },
+    {
+     "kime": "ilişki komisyon",
+     "kosul": "muafiyet işlemleri yürütülür",
+     "sonuc": "komisyon raporu ilgili Yönetim Kuruluna sunulur",
+     "istisna": "",
+     "alinti": "Komisyon raporunu ilgili Yönetim Kuruluna sunar."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "Yönetim Kurulu karar sonuçları oluşur",
+     "sonuc": "öğrenci bilgi sisteminden duyurulur",
+     "istisna": "",
+     "alinti": "Yönetim Kurulu karar sonuçları öğrencilere, öğrenci bilgi sisteminden duyurulur."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "karar verilir",
+     "sonuc": "bu derse karşılık muaf olunan dersin adı, kodu ve kredisi belirtilir",
+     "istisna": "",
+     "alinti": "... bu derse karşılık muaf olunan dersin adı, kodu ve kredisi belirtilir."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Kararında muaf olunan dersin belirlendiğinde",
+     "sonuc": "Muaf olunan dersin adı, kodu ve kredisi belirtilir",
+     "istisna": "",
+     "alinti": "bu derse karşılık muaf olunan dersin adı, kodu ve kredisi belirtilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Dersimi muaf ettirmek için kimle ilgilenmeliyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Sonuçları nereden öğrenebilirim?",
+     "kural": 3
+    },
+    {
+     "soru": "Kararda hangi bilgiler yer alır?",
+     "kural": null
+    },
+    {
+     "soru": "Eski dersimin notu yazılı mı?",
+     "kural": null
+    },
+    {
+     "soru": "Muaf olan dersin kredi bilgisi var mı?",
+     "kural": 4
+    }
+   ]
+  },
+  "muafiyet-intibak-yonerge_madde_10": {
+   "hash": "b4c69c9bf6ac",
+   "etiket": "Madde 10",
+   "baslik": "Hüküm Bulunmayan Haller",
+   "kurallar": [
+    {
+     "kime": "Üniversite Senatosu",
+     "kosul": "Bu yönergede yer almayan konularda",
+     "sonuc": "2547 sayılı Yükseköğretim Kanunu, İstanbul Teknik Üniversitesi Eğitim-Öğretim Yönetmelikleri ve ilgili diğer mevzuat hükümlerine aykırı olmamak şartı ile kararlar uygulanır",
+     "istisna": "",
+     "alinti": "Bu yönergede yer almayan konularda 2547 sayılı Yükseköğretim Kanunu, İstanbul Teknik Üniversitesi Eğitim-Öğretim Yönetmelikleri ve ilgili diğer mevzuat hükümlerine aykırı olmamak şartı ile Üniversite Senatosunun kararları uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yönergede yoksa kim karar verir?",
+     "kural": 1
+    },
+    {
+     "soru": "Senato neye uygun karar verebilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Yoksa olan konularda ne olur?",
+     "kural": 1
+    }
+   ]
+  },
+  "muafiyet-intibak-yonerge_madde_11": {
+   "hash": "b72c0089edbe",
+   "etiket": "Madde 11",
+   "baslik": "Yürürlükden Kaldırılan Yönerge",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Muafiyet ve İntibak İşlemleri Yönergesi",
+     "kosul": "Üniversite Senatosu'nun 29.03.2012 tarih ve 552 sayılı toplantısında kabul edilmiş olması",
+     "sonuc": "yürürlükten kaldırılmıştır",
+     "istisna": "",
+     "alinti": "Üniversite Senatosu'nun 29.03.2012 tarih ve 552 sayılı toplantısında kabul edilen \" İstanbul Teknik Üniversitesi Muafiyet ve İntibak İşlemleri Yönergesi ” yürürlükten kaldırılmıştır."
+    }
+   ],
+   "sorular": []
+  },
+  "muafiyet-intibak-yonerge_madde_12": {
+   "hash": "cf54e6a02a9b",
+   "etiket": "Madde 12",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "Yönerge, Üniversite Senatosu'nun 26.05.2017 tarihli 653 sayılı toplantısında kabul edilmiştir",
+     "sonuc": "Yürürlüğe girmiştir",
+     "istisna": "",
+     "alinti": "Bu yönerge, Üniversite Senatosu'nun 26.05.2017 tarihli 653 sayılı toplantısında kabul edilerek yürürlüğe girmiştir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu kurallar ne zaman geçerli oldu?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönergeyi kim onayladı?",
+     "kural": 1
+    },
+    {
+     "soru": "Kabul toplantısı hangi tarihte yapıldı?",
+     "kural": 1
+    },
+    {
+     "soru": "Kurallar hangi toplantı numarasıyla kabul edildi?",
+     "kural": 1
+    }
+   ]
+  },
+  "muafiyet-intibak-yonerge_madde_13": {
+   "hash": "5c98eecf7e9c",
+   "etiket": "Madde 13",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörü",
+     "kosul": "",
+     "sonuc": "Bu yönerge hükümlerini yürütür",
+     "istisna": "",
+     "alinti": "Bu yönerge hükümlerini İstanbul Teknik Üniversitesi Rektörü yürütür."
+    }
+   ],
+   "sorular": []
+  }
+ },
+ "baglar": []
+}

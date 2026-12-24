@@ -1,0 +1,1127 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ BÜTÜNLEŞİK YÜKSEK LİSANS (MASTERBEE) PROGRAMI UYGULAMA ESASLARI",
+ "maddeler": {
+  "masterbee-esaslar_madde_1": {
+   "hash": "3ded4c5627d0",
+   "etiket": "Madde 1",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Lisans programında kayıtlı ve genel not ortalaması belirli bir seviyenin üzerinde olan başarılı öğrenci",
+     "kosul": "Bütünleşik program kapsamında",
+     "sonuc": "Lisans öğrenimi esnasında yüksek lisans seviyesinde bazı dersler alınır, uygulamalı mesleki deneyim kazanılır ve yüksek lisans öğrenimine ilişkin planlama lisans mezuniyetinden önce yapılır",
+     "istisna": "",
+     "alinti": "Bütünleşik program kapsamında, Lisans programında kayıtlı iken, genel not ortalaması belirli bir seviyenin üzerinde olan başarılı öğrencinin lisans öğrenimi esnasında yüksek lisans seviyesinde bazı dersleri alması, uygulamalı mesleki deneyim kazanması ve yüksek lisans öğrenimine ilişkin planlamayı lisans mezuniyetinden önce yapmasını sağlayarak zaman kazanması ve yüksek lisans öğrenimi yapması için teşvik edilmesi amaçlanmaktadır."
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "Bu esaslar; 2547 Sayılı Yüksek Öğretim Kanunu, YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği, İTÜ Lisans ve Lisansüstü Eğitim ve Öğretim Yönetmelikleri ile diğer mevzuat hükümleri çerçevesinde hazırlanmıştır",
+     "istisna": "",
+     "alinti": "Bu esaslar; 2547 Sayılı Yüksek Öğretim Kanunu, YÖK Lisansüstü Eğitim ve Öğretim Yönetmeliği, İTÜ Lisans ve Lisansüstü Eğitim ve Öğretim Yönetmelikleri ile diğer mevzuat hükümleri çerçevesinde hazırlanmıştır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Not ortalamam yeterliyse lisans okuyken yüksek lisans dersine girebilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Lisans bitirmeden önce yüksek lisans için plan yapabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Lisans eğitimi sırasında iş deneyimi kazanabilir miyim?",
+     "kural": 1
+    }
+   ]
+  },
+  "masterbee-esaslar_madde_2": {
+   "hash": "87851f6555ba",
+   "etiket": "Madde 2",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "anadal not ortalaması en az 3.00 olan",
+     "sonuc": "öğrenimlerinin en erken yedinci yarıyılının başında MasterBee programına başvuruda bulunabilirler",
+     "istisna": "",
+     "alinti": "Anadal not ortalaması en az 3.00 olan öğrenciler, öğrenimlerinin en erken yedinci yarıyılının başında MasterBee programına başvuruda bulunabilirler."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "8. yarıyılın başında başvuru yapan",
+     "sonuc": "anadal ders planlarında bulunan ilk 7 yarıyıldaki tüm dersleri başarıyla tamamlamış olmalıdır",
+     "istisna": "",
+     "alinti": "8. yarıyılın başında başvuru yapan öğrenciler, anadal ders planlarında bulunan ilk 7 yarıyıldaki tüm dersleri başarıyla tamamlamış olmalıdır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "akademik takvimde belirtilen tarihlerde",
+     "sonuc": "Güz ve Bahar yarıyılları başında olmak üzere yılda 2 kez başvurular gerçekleştirilir",
+     "istisna": "",
+     "alinti": "Başvurular Güz ve Bahar yarıyılları başında olmak üzere akademik takvimde belirtilen tarihlerde yılda 2 kez gerçekleştirilir"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Not ortalamam 3.00 veya üzerse hangi yarıyılın başından başvuru yapabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "7. yarıyılın başında başvuru yapmak için kaç yarıyıldaki tüm dersleri bitirmem lazım?",
+     "kural": null
+    },
+    {
+     "soru": "8. yarıyılın başında başvuru yapmak için kaç yarıyıldaki tüm dersleri bitirmem lazım?",
+     "kural": 2
+    },
+    {
+     "soru": "Yılda kaç kez ve hangi dönemlerin başında başvuru yapabilirim?",
+     "kural": 3
+    }
+   ]
+  },
+  "masterbee-esaslar_madde_3": {
+   "hash": "2ac198289c36",
+   "etiket": "Madde 3",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenciler",
+     "kosul": "kayıtlı oldukları lisans programı için bütünleşik programa uygun olarak belirlenen ve bilimsel hazırlık süreci gerektirmeyen yüksek lisans programında öğrenim görmek üzere",
+     "sonuc": "bütünleşik program başvurusu yapabilirler",
+     "istisna": "",
+     "alinti": "Öğrenciler, sadece kayıtlı oldukları lisans programı için bütünleşik programa uygun olarak belirlenen ve bilimsel hazırlık süreci gerektirmeyen yüksek lisans programında öğrenim görmek üzere bütünleşik program başvurusu yapabilirler."
+    },
+    {
+     "kime": "çift ana dal programına kayıtlı olan öğrenciler",
+     "kosul": "",
+     "sonuc": "birinci ana dallarına göre başvuru yaparlar",
+     "istisna": "",
+     "alinti": "Çift ana dal programına kayıtlı olan öğrenciler birinci ana dallarına göre başvuru yaparlar."
+    },
+    {
+     "kime": "Uluslararası Ortak Lisans Programına kayıtlı olan öğrenciler",
+     "kosul": "programın devam koşulları nedeniyle",
+     "sonuc": "bütünleşik yüksek lisans programına başvuramazlar",
+     "istisna": "",
+     "alinti": "Uluslararası Ortak Lisans Programına kayıtlı olan öğrenciler, programın devam koşulları nedeniyle, bütünleşik yüksek lisans programına başvuramazlar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Hangi programda okuyorsam, bütünleşik yüksek lisansa başvurabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "İki ana dalda kayıtlıyım, hangi dal üzerinden başvurayım?",
+     "kural": 2
+    },
+    {
+     "soru": "Uluslararası ortak lisans programında okuyorum, bütünleşik mastere başvurabilir miyim?",
+     "kural": 3
+    }
+   ]
+  },
+  "masterbee-esaslar_madde_4": {
+   "hash": "2a54ab28f2ec",
+   "etiket": "Madde 4",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Senato",
+     "kosul": "İlgili lisansüstü programın kontenjanının %20'si kadar bütünleşik yüksek lisans programı kontenjanı belirlenmek istendiğinde",
+     "sonuc": "Enstitü kurullarının önerisi üzerine Senato tarafından bütünleşik yüksek lisans programı kontenjanı belirlenir",
+     "istisna": "",
+     "alinti": "Bütünleşik yüksek lisans programı kontenjanı enstitü kurullarının önerisi üzerine Senato tarafından, ilgili lisansüstü programın kontenjanının %20'si olacak şekilde belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bütünleşik yüksek lisans programı için en fazla kaç kişi alınabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Yüksek lisans kontenjanı yüzde kaç oranda belirlenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Kaç tane öğrenci kabul edilebilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Kontenjanı kimler önerir?",
+     "kural": 1
+    },
+    {
+     "soru": "Kontenjanı kim onaylar?",
+     "kural": 1
+    }
+   ]
+  },
+  "masterbee-esaslar_madde_5": {
+   "hash": "d697dde7543d",
+   "etiket": "Madde 5",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "kayıtlı olduğu lisans programı için belirlenmiş birden fazla yüksek lisans programı olması",
+     "sonuc": "birden fazla program tercihinde bulunabilir",
+     "istisna": "",
+     "alinti": "Öğrencilerin kayıtlı oldukları lisans programı için belirlenmiş birden fazla yüksek lisans programı olması durumunda, öğrenciler birden fazla program tercihinde bulunabilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bir programa kabul alması",
+     "sonuc": "yüksek lisans programında değişiklik yapamaz",
+     "istisna": "",
+     "alinti": "Öğrenci bir programa kabul almasından sonra, yüksek lisans programında değişiklik yapamaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Birden fazla yüksek lisans programına aynı anda başvurabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Bir programa kabul alındıktan sonra programı değiştirebilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Kayıtlı olduğum lisans için birden fazla yüksek lisans seçeneği varsa hepsine mi başvurabilirim?",
+     "kural": 1
+    }
+   ]
+  },
+  "masterbee-esaslar_madde_6": {
+   "hash": "da74d710f8a7",
+   "etiket": "Madde 6",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Başvurular",
+     "kosul": "",
+     "sonuc": "Öğrenci İşleri Daire Başkanlığı’nın başvuru sistemi kullanılarak yürütülür",
+     "istisna": "",
+     "alinti": "Başvurular, Öğrenci İşleri Daire Başkanlığı’nın başvuru sistemi kullanılarak yürütülür."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Başvuruları nereye yapıyorum?",
+     "kural": 1
+    },
+    {
+     "soru": "Başvuru sistemi kimden?",
+     "kural": 1
+    },
+    {
+     "soru": "Başvurular nasıl yürütülüyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "masterbee-esaslar_madde_7": {
+   "hash": "55383a091163",
+   "etiket": "Madde 7",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "değerlendirme işlemi",
+     "sonuc": "lisans anadal not ortalaması dikkate alınarak gerçekleştirilir",
+     "istisna": "",
+     "alinti": "Değerlendirme işlemi öğrencinin lisans anadal not ortalaması dikkate alınarak gerçekleştirilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yerleştirme",
+     "sonuc": "birden fazla programda aynı anda yerleştirilemez",
+     "istisna": "",
+     "alinti": "Öğrenci aynı anda, birden fazla programa yerleştirilemez."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "tercih sırası ve programın belirlenen kontenjanı göz önünde bulundurularak",
+     "sonuc": "yerleştirme yapılır",
+     "istisna": "",
+     "alinti": "Öğrencinin tercih sırası ve programın belirlenen kontenjanı göz önünde bulundurularak yerleştirme yapılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Not ortalamam değerlendirmede hesaba katılır mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Aynı anda iki farklı programa kayıt olabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Hangi sırayla tercihimi yapmalıyım?",
+     "kural": 3
+    },
+    {
+     "soru": "Kontenjan doluysa yerleşebilir miyim?",
+     "kural": 3
+    }
+   ]
+  },
+  "masterbee-esaslar_madde_8": {
+   "hash": "89f1544a7fe8",
+   "etiket": "Madde 8",
+   "baslik": "Programın Yürütülmesi",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "programına kabul almış ve lisans eğitimi sırasında",
+     "sonuc": "ilgili Yüksek Lisans programının koordinatörü akademik danışman olarak belirlenir ve yüksek lisans ders seçimi danışman onayı ile yapılır",
+     "istisna": "",
+     "alinti": "Öğrencinin programa kabul almasını takiben Lisans eğitimi sırasında, ilgili Yüksek Lisans programının koordinatörü akademik danışman olarak belirlenir ve yüksek lisans ders seçimi danışman onayı ile yapılır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "lisans eğitimini tamamlayıp lisansüstü programa geçiş yaptıktan sonra",
+     "sonuc": "Lisansüstü Eğitim ve Öğretim Yönetmeliği'nde belirtildiği şekilde danışman ataması yapılır",
+     "istisna": "",
+     "alinti": "Öğrenciler lisans eğitimini tamamlayıp lisansüstü programa geçiş yaptıktan sonra Lisansüstü Eğitim ve Öğretim Yönetmeliği'nde belirtildiği şekilde danışman ataması yapılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Danışmanım kim olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Ders seçiminde onay kimden alınır?",
+     "kural": 1
+    },
+    {
+     "soru": "Lisans bitince danışmanım değişir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Yüksek lisansa geçtiğimde kim benim danışmanım olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Danışman ataması nasıl yapılır?",
+     "kural": 2
+    }
+   ]
+  },
+  "masterbee-esaslar_madde_9": {
+   "hash": "fcca5b688a7a",
+   "etiket": "Madde 9",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Programa dahil olan öğrenciler",
+     "kosul": "Lisans eğitimi boyunca her yarıyıl",
+     "sonuc": "En az bir, en fazla iki yüksek lisans dersine kaydolur",
+     "istisna": "Erasmus öğrenci değişim programında bulunan veya katılan öğrenciler programda bulundukları sürede; Denizcilik Fakültesi öğrencileri açık deniz stajı yaptıkları dönemlerde bu yükümlülükten muaftır",
+     "alinti": "(1) Lisans eğitimi boyunca her yarıyıl en az bir, en fazla iki yüksek lisans dersine kaydolur. Erasmus öğrenci değişim programında bulunan veya Erasmus öğrenci değişim programına katılan öğrenciler, programda bulundukları sürede; Denizcilik Fakültesi öğrencileri ise açık deniz stajı yaptıkları dönemlerde bu yükümlülükten muaftır."
+    },
+    {
+     "kime": "Her yarıyıl en az bir yüksek lisans dersine kayıt olmayan öğrenci",
+     "kosul": "Her yarıyıl en az bir yüksek lisans dersine kayıt olmazsa",
+     "sonuc": "Programdan çıkarılır",
+     "istisna": "",
+     "alinti": "(2) Her yarıyıl en az bir yüksek lisans dersine kayıt olmayan öğrenci programdan çıkarılır."
+    },
+    {
+     "kime": "Bir yarıyılda iki yüksek lisans dersi alan öğrenciler",
+     "kosul": "Bir yarıyılda iki yüksek lisans dersi alır ve Lisans 4. Sınıf seviyesinde bulunan Mühendislik Tasarımı seçmeli derslerinden birini Yüksek Lisans programında saydırmak isterse",
+     "sonuc": "Lisans programı mezuniyetlerine ve ortalamalarına katılmaksızın, Yüksek Lisans program koordinatörünün onayı ile kredisiz olarak alabilirler",
+     "istisna": "",
+     "alinti": "(3) Bir yarıyılda iki yüksek lisans dersi alan öğrenciler ayrıca; Lisans programı mezuniyetlerine ve ortalamalarına katılmaksızın, Yüksek Lisans programında saydırmak üzere, Lisans 4. Sınıf seviyesinde bulunan Mühendislik Tasarımı seçmeli derslerinden birini Yüksek Lisans program koordinatörünün onayı ile kredisiz olarak alabilirler."
+    },
+    {
+     "kime": "Öğrenciler",
+     "kosul": "Lisans programından mezun olana kadar",
+     "sonuc": "Seminer veya doktora derslerine kayıt yaptıramazlar",
+     "istisna": "",
+     "alinti": "(4) Öğrenciler Lisans programından mezun olana kadar seminer veya doktora derslerine kayıt yaptıramazlar."
+    },
+    {
+     "kime": "Bu madde kapsamında alınan Lisans ve Yüksek Lisans dersleri",
+     "kosul": "Bu madde kapsamında alınan Lisans ve Yüksek Lisans dersleri",
+     "sonuc": "Transkriptte \"kredisiz olarak\" bulunur ve Lisans ortalamasına katılmaz",
+     "istisna": "",
+     "alinti": "(5) Bu madde kapsamında alınan Lisans ve Yüksek Lisans dersleri transkriptte \"kredisiz olarak\" bulunur ve Lisans ortalamasına katılmaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Her dönem en az kaç yüksek lisans dersi almalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Bir dönemde en çok kaç yüksek lisans dersi alabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Erasmus'ta iken yüksek lisans dersi almam zorunlu mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Bir dönem hiç yüksek lisans dersi almazsam ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "İki yüksek lisans dersi alırsam lisans dersimi kredisiz alabilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Lisans bitirmeden doktora dersi alabilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Bu dersler not ortalamama girer mi?",
+     "kural": 5
+    }
+   ]
+  },
+  "masterbee-esaslar_madde_10": {
+   "hash": "6b2ff435092c",
+   "etiket": "Madde 10",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "lisans mezuniyetine hak kazanan öğrenci",
+     "kosul": "lisans öğrenimine ilişkin gereklilikleri Lisans Eğitim ve Öğretim Yönetmeliğine uygun şekilde tamamlamış",
+     "sonuc": "lisans mezuniyet işlemleri gerçekleştirilir",
+     "istisna": "",
+     "alinti": "Lisans öğrenimine ilişkin gereklilikleri Lisans Eğitim ve Öğretim Yönetmeliğine uygun şekilde tamamlayarak mezuniyete hak kazanan öğrenci için lisans mezuniyet işlemleri gerçekleştirilir."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "lisans programını tamamlamak",
+     "sonuc": "sekiz yarıyılda tamamlamakla yükümlüdürler",
+     "istisna": "",
+     "alinti": "Öğrenciler lisans programını sekiz yarıyılda tamamlamakla yükümlüdür."
+    },
+    {
+     "kime": "lisans öğrenimini en fazla sekiz yarıyılda tamamlayamayan öğrenciler",
+     "kosul": "lisans öğrenimini en fazla sekiz yarıyılda tamamlayamamak",
+     "sonuc": "programdan çıkarılırlar",
+     "istisna": "",
+     "alinti": "Lisans öğrenimini en fazla sekiz yarıyılda tamamlayamayan öğrenciler programdan çıkarılır."
+    },
+    {
+     "kime": "lisans öğrenimini tamamladığı dönemi takip eden ilk yarıyılda yüksek lisans programına geçiş yapmayan öğrenciler",
+     "kosul": "lisans öğrenimini tamamladığı dönemi takip eden ilk yarıyılda yüksek lisans programına geçiş yapmamak",
+     "sonuc": "MasterBee programından çıkartılırlar",
+     "istisna": "",
+     "alinti": "Lisans öğrenimini tamamladığı dönemi takip eden ilk yarıyılda yüksek lisans programına geçiş yapmayan öğrenciler, MasterBee programından çıkartılır."
+    },
+    {
+     "kime": "yüksek lisans programına kesin kayıt yaptıramayan bütünleşik yüksek lisans öğrencileri",
+     "kosul": "yüksek lisans programına kesin kayıt yaptıramamak",
+     "sonuc": "Madde 9 kapsamında aldığı dersler transkriptte \"kredisiz olarak\" bulunur ve Lisans ortalamasına katılmaz",
+     "istisna": "",
+     "alinti": "Yüksek lisans programına kesin kayıt yaptıramayan bütünleşik yüksek lisans öğrencilerinin Madde 9 kapsamında aldığı dersler transkriptte \"kredisiz olarak\" bulunur ve Lisans ortalamasına katılmaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Lisansı bitirdim ama 8 yarıyıl içinde bitiremedim, ne olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Lisansı bitirdikten sonra yüksek lisansa geçiş yapmazsam çıkarıldıyım mı?",
+     "kural": 4
+    },
+    {
+     "soru": "Yüksek lisansa kesin kayıt yapamazsam derslerim notuma girer mi?",
+     "kural": 5
+    },
+    {
+     "soru": "Lisans mezuniyet işlemleri nasıl yapılıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Lisansı kaç yarıyıl içinde bitirmem lazım?",
+     "kural": 2
+    }
+   ]
+  },
+  "masterbee-esaslar_madde_11": {
+   "hash": "4faae1817a2d",
+   "etiket": "Madde 11",
+   "baslik": "Yüksek Lisans Öğrenimine Devam Koşulları",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "aşağıdaki şartları sağlamış olması gerekir",
+     "istisna": "",
+     "alinti": "Öğrencinin lisans mezuniyetinin ardından bütünleşik program kapsamında yüksek lisans öğrenimine devam edebilmesi için aşağıdaki şartları sağlamış olması gerekir:"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "lisans öğrenimini tamamlamış olması",
+     "istisna": "",
+     "alinti": "8 yarıyıl sonunda lisans öğrenimini tamamlamış olması"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "anadal not ortalamasının asgari 3.00 olması",
+     "istisna": "",
+     "alinti": "Anadal not ortalamasının asgari 3.00 olması"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "Lisansüstü Eğitim ve Öğretim Yönetmeliği Senato Esaslarına uygun şekilde minimum yabancı dil ve ALES (Uluslararası düzeyde kabul gören GRE ve GMAT puanları ALES eşdeğeri olarak kullanılabilir.) puan koşullarını sağlaması",
+     "istisna": "",
+     "alinti": "Öğrencinin kayıt olduğu yüksek lisans programına kabul için gereken minimum yabancı dil ve ALES (Uluslararası düzeyde kabul gören GRE ve GMAT puanları ALES eşdeğeri olarak kullanılabilir.) puan koşullarını Lisansüstü Eğitim ve Öğretim Yönetmeliği Senato Esaslarına uygun şekilde sağlaması"
+    },
+    {
+     "kime": "bu koşulları sağlayamayan öğrenci",
+     "kosul": "",
+     "sonuc": "yüksek lisans programına kaydı, bütünleşik program kapsamında yapılmaz",
+     "istisna": "",
+     "alinti": "Bu koşulları sağlayamayan öğrencinin yüksek lisans programına kaydı, bütünleşik program kapsamında yapılmaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Lisansı bitirdikten sonra yüksek lisansa devam edebilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Sekiz yarıyıl sonunda bitirmek zorunda mıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "Not ortalamam en az kaç olmalı?",
+     "kural": 3
+    },
+    {
+     "soru": "Yabancı dil ve ALES sınavından kaç almalıyım?",
+     "kural": 4
+    },
+    {
+     "soru": "Şartları sağlayamazsam kayıt olur muyum?",
+     "kural": 5
+    }
+   ]
+  },
+  "masterbee-esaslar_madde_12": {
+   "hash": "b091a92c3f12",
+   "etiket": "Madde 12",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "bütünleşik programın lisans eğitimi boyunca, program kapsamında kredisiz olarak alınmış ve başarıyla tamamlanmış lisans ve yüksek lisans dersleri",
+     "sonuc": "yüksek lisans öğrenimine sayılır",
+     "istisna": "",
+     "alinti": "Bütünleşik programın lisans eğitimi boyunca, öğrencinin program kapsamında “kredisiz olarak” alıp başarmış olduğu lisans ve yüksek lisans dersleri yüksek lisans öğrenimine sayılır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bütünleşik program kapsamında alınan lisans ve yüksek lisans dersleri",
+     "sonuc": "lisans ortalamasına katılmaz",
+     "istisna": "",
+     "alinti": "Öğrencinin bu program kapsamında aldığı lisans ve yüksek lisans dersleri lisans ortalamasına katılmaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Kredisiz aldığım dersler yüksek lisans için geçerli mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu dersler not ortalamama girer mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Lisans derslerim yüksek lisansa sayılır mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Yüksek lisans derslerim lisans notuma etki eder mi?",
+     "kural": 2
+    }
+   ]
+  },
+  "masterbee-esaslar_madde_13": {
+   "hash": "554664907cd1",
+   "etiket": "Madde 13",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Bütünleşik program kapsamında yüksek lisans programına kaydı yapılan öğrenci",
+     "kosul": "",
+     "sonuc": "Yüksek Lisans sırasında yatay geçiş yapamaz",
+     "istisna": "",
+     "alinti": "Bütünleşik program kapsamında yüksek lisans programına kaydı yapılan öğrenci, Yüksek Lisans sırasında yatay geçiş yapamaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yüksek lisansa kayıtlıyım, bölüm değiştirebilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Bütünleşik programdayken yüksek lisans sırasında başka bölüme geçebilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Yüksek lisans sırasında yatay geçiş yapabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Bölüm değişikliği yapabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Yüksek lisans sırasında başka programa geçiş yapabilir miyim?",
+     "kural": 1
+    }
+   ]
+  },
+  "masterbee-esaslar_madde_14": {
+   "hash": "cd95bbc76ef0",
+   "etiket": "Madde 14",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "bütünleşik programın tezli yüksek lisans kısmı",
+     "kosul": "",
+     "sonuc": "yedi adet dersten az olmamak kaydıyla en az yirmi bir kredilik dersler, bir seminer dersi ve tez çalışmasından oluşur",
+     "istisna": "",
+     "alinti": "Bütünleşik programın tezli yüksek lisans kısmı; yedi adet dersten az olmamak kaydıyla en az yirmi bir kredilik dersler, bir seminer dersi ve tez çalışmasından oluşur."
+    },
+    {
+     "kime": "bütünleşik programın tezli yüksek lisans kısmındaki dersler",
+     "kosul": "",
+     "sonuc": "yedi adet dersten az olmamak kaydıyla en az yirmi bir kredilik dersler",
+     "istisna": "",
+     "alinti": "yedi adet dersten az olmamak kaydıyla en az yirmi bir kredilik dersler"
+    },
+    {
+     "kime": "bütünleşik programın tezli yüksek lisans kısmı",
+     "kosul": "",
+     "sonuc": "bir seminer dersi",
+     "istisna": "",
+     "alinti": "bir seminer dersi"
+    },
+    {
+     "kime": "bütünleşik programın tezli yüksek lisans kısmı",
+     "kosul": "",
+     "sonuc": "tez çalışması",
+     "istisna": "",
+     "alinti": "tez çalışmasından oluşur"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "En az kaç ders almalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "Toplam en az kaç kredi ders almalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "Seminer dersi zorunlu mu?",
+     "kural": 3
+    },
+    {
+     "soru": "Tez çalışması yapmak zorunda mıyım?",
+     "kural": 4
+    },
+    {
+     "soru": "Ders sayısı azalabilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Kredi miktarı azaltılabilir mi?",
+     "kural": 2
+    }
+   ]
+  },
+  "masterbee-esaslar_madde_15": {
+   "hash": "f604adf95582",
+   "etiket": "Madde 15",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "yüksek lisans öğrenimine devamı uygun görülen öğrenci",
+     "kosul": "bütünleşik programın dokuzuncu yarıyılında ve yüksek lisans öğreniminin ilk yarıyılında",
+     "sonuc": "lisans öğrenimi sırasında almadığı geri kalan yüksek lisans derslerine kaydolur",
+     "istisna": "",
+     "alinti": "Yüksek lisans öğrenimine devamı uygun görülen öğrenci bütünleşik programın dokuzuncu, yüksek lisans öğreniminin ilk yarıyılında, lisans öğrenimi sırasında almadığı geri kalan yüksek lisans derslerine kaydolur."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "gerekli koşulları sağlaması (zorunlu ders kredilerini başarıyla tamamlaması) halinde",
+     "sonuc": "bütünleşik programın dokuzuncu, yüksek lisans programının birinci yarıyılında tez çalışmasına kaydolabilir",
+     "istisna": "",
+     "alinti": "Öğrenci, gerekli koşulları sağlaması (zorunlu ders kredilerini başarıyla tamamlaması) halinde bütünleşik programın dokuzuncu, yüksek lisans programının ise birinci yarıyılında tez çalışmasına kaydolabilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "isteğe bağlı olarak",
+     "sonuc": "eş zamanlı sanayi/sektör stajı (BUS) görebilir",
+     "istisna": "",
+     "alinti": "Öğrenci isteğe bağlı olarak eş zamanlı sanayi/sektör stajı (BUS) görebilir."
+    },
+    {
+     "kime": "tüm yeterlilikleri tamamlayan öğrenci",
+     "kosul": "tüm süreç sonunda yüksek lisans mezuniyeti için tez çalışması da dahil tüm yeterlilikleri tamamlaması",
+     "sonuc": "mezuniyet işlemlerine başlanır",
+     "istisna": "",
+     "alinti": "Tüm süreç sonunda yüksek lisans mezuniyeti için tez çalışması da dahil tüm yeterlilikleri tamamlayan öğrencinin mezuniyet işlemlerine başlanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Dersleri bitirdikten sonra tez çalışmasına başlayabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Staj yapmak zorunlu mu?",
+     "kural": 3
+    },
+    {
+     "soru": "Hangi dersleri almalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Ne zaman mezun olabilirim?",
+     "kural": 4
+    }
+   ]
+  },
+  "masterbee-esaslar_madde_16": {
+   "hash": "4cea0430f53f",
+   "etiket": "Madde 16",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "programa dahil olan öğrenci",
+     "kosul": "kredisiz olarak alınan yüksek lisans düzeyindeki dersler",
+     "sonuc": "öğrencinin MasterBee programından ayrılması durumunda ve sonrasında İstanbul Teknik Üniversitesi bünyesindeki bir lisansüstü programa resmi kayıt yaptırması hâlinde, ilgili lisansüstü programın ders yüküne dahil edilebilir",
+     "istisna": "ilişki program koordinatörünün uygun görüşü ve ilgili Enstitü Yönetim Kurulu'nun onayı",
+     "alinti": "Programa dâhil olan öğrenciler tarafından kredisiz olarak alınan yüksek lisans düzeyindeki dersler, öğrencinin MasterBee programından ayrılması durumunda ve sonrasında İstanbul Teknik Üniversitesi bünyesindeki bir lisansüstü programa resmi kayıt yaptırması hâlinde; ilgili program koordinatörünün uygun görüşü ve ilgili Enstitü Yönetim Kurulu’nun onayı ile, ilgili lisansüstü programın ders yüküne dâhil edilebilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Kredisiz aldığım dersleri başka bir yüksek lisans programına aktarabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Programdan ayrılınca daha önce aldığım dersler yeni programda geçerli olur mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Dersimi yeni programa eklemek için kimden onay almalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Enstitü yönetim kurulu onayı gerekli mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Yeni kayıt yaptırmam şart mı?",
+     "kural": 1
+    }
+   ]
+  },
+  "masterbee-esaslar_madde_17": {
+   "hash": "cc328e3ca3a4",
+   "etiket": "Madde 17",
+   "baslik": "Sanayi/Sektör Odaklı Bütünleşik Uygulama Stajı (BUS",
+   "kurallar": [
+    {
+     "kime": "Bütünleşik programdaki lisans ve yüksek lisans öğrencileri",
+     "kosul": "",
+     "sonuc": "tez çalışmalarını Sanayi/Sektör Odaklı olarak gerçekleştirebilirler",
+     "istisna": "",
+     "alinti": "Bütünleşik programdaki lisans ve yüksek lisans öğrencileri tez çalışmalarını Sanayi/Sektör Odaklı olarak da gerçekleştirebilirler."
+    },
+    {
+     "kime": "Bütünleşik programdaki öğrenciler",
+     "kosul": "",
+     "sonuc": "uygulama stajları program boyunca toplam 200 işgününe kadar sürebilir",
+     "istisna": "",
+     "alinti": "Bu kapsamdaki uygulama stajları, program boyunca toplam 200 işgününe kadar sürebilir."
+    },
+    {
+     "kime": "Bütünleşik programdaki öğrenciler",
+     "kosul": "",
+     "sonuc": "uygulama stajları lisans programındaki zorunlu stajlar yerine sayılabilir",
+     "istisna": "",
+     "alinti": "Programdaki uygulama stajları, lisans programındaki zorunlu stajlar yerine sayılabilir."
+    },
+    {
+     "kime": "Bütünleşik programdaki öğrenciler",
+     "kosul": "akademik danışmanın aktif olarak içinde bulunması",
+     "sonuc": "bitirme projesi ve yüksek lisans tez çalışmasına yönelik olarak Sanayi/Araştırma Kurumu/Kamu Kurumu ile Üniversite işbirliği çerçevesinde bütünleşik uygulama stajları gerçekleştirilebilir",
+     "istisna": "",
+     "alinti": "Bütünleşik uygulama stajları, öğrencinin akademik danışmanının aktif olarak içinde bulunacağı bitirme projesi ve yüksek lisans tez çalışmasına yönelik olarak Sanayi/Araştırma Kurumu/Kamu Kurumu ile Üniversite işbirliği çerçevesinde gerçekleştirilebilir."
+    },
+    {
+     "kime": "öğrencinin staj yaptığı sanayi/araştırma/kamu kurumu",
+     "kosul": "",
+     "sonuc": "kurum içi bir sorumlu belirlenir",
+     "istisna": "",
+     "alinti": "Öğrencinin staj yaptığı sanayi/araştırma/kamu kurumu tarafından da kurum içi bir sorumlu belirlenir."
+    },
+    {
+     "kime": "Bu kapsamdaki uygulama stajları",
+     "kosul": "",
+     "sonuc": "program boyunca toplam 200 işgününe kadar sürebilir",
+     "istisna": "",
+     "alinti": "Bu kapsamdaki uygulama stajları, program boyunca toplam 200 işgününe kadar sürebilir."
+    },
+    {
+     "kime": "Programdaki uygulama stajları",
+     "kosul": "",
+     "sonuc": "lisans programındaki zorunlu stajlar yerine sayılabilir",
+     "istisna": "",
+     "alinti": "Programdaki uygulama stajları, lisans programındaki zorunlu stajlar yerine sayılabilir."
+    },
+    {
+     "kime": "Bütünleşik uygulama stajları",
+     "kosul": "öğrencinin akademik danışmanının aktif olarak içinde bulunacağı bitirme projesi ve yüksek lisans tez çalışmasına yönelik olarak Sanayi/Araştırma Kurumu/Kamu Kurumu ile Üniversite işbirliği çerçevesinde",
+     "sonuc": "gerçekleştirilebilir",
+     "istisna": "",
+     "alinti": "Bütünleşik uygulama stajları, öğrencinin akademik danışmanının aktif olarak içinde bulunacağı bitirme projesi ve yüksek lisans tez çalışmasına yönelik olarak Sanayi/Araştırma Kurumu/Kamu Kurumu ile Üniversite işbirliği çerçevesinde gerçekleştirilebilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Stajımı ne kadar sürebilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Stajım zorunlu stajımın yerine geçer mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Danışmanım stajda mı yer alacak?",
+     "kural": 4
+    },
+    {
+     "soru": "Staj yerinde kim sorumlu olacak?",
+     "kural": 5
+    },
+    {
+     "soru": "Tezimi sektörle ilgili yapabilir miyim?",
+     "kural": 1
+    }
+   ]
+  },
+  "masterbee-esaslar_madde_18": {
+   "hash": "ecb150c54a42",
+   "etiket": "Madde 18",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Uzun dönem stajların resmi iş ve işlemleri",
+     "kosul": "",
+     "sonuc": "Kariyer ve Staj Merkezi ve ilgili Fakültenin staj komisyonlarının koordinasyonunda yürütülür",
+     "istisna": "",
+     "alinti": "Uzun dönem stajların resmi iş ve işlemleri, Kariyer ve Staj Merkezi ve ilgili Fakültenin staj komisyonlarının koordinasyonunda yürütülür."
+    },
+    {
+     "kime": "Bütünleşik uygulama stajlarına ilişkin olanaklar",
+     "kosul": "daha önceden Üniversite tarafından, sanayi/sektör şirketleriyle ve araştırma/kamu kurumlarıyla sağlanan irtibatlar doğrultusunda belirlenir",
+     "sonuc": "imzalanan protokol ile resmiyet kazanır ve öğrencilere sunulur",
+     "istisna": "",
+     "alinti": "Bütünleşik uygulama stajlarına ilişkin olanaklar daha önceden Üniversite tarafından, sanayi/sektör şirketleriyle ve araştırma/kamu kurumlarıyla sağlanan irtibatlar doğrultusunda belirlenir, imzalanan protokol ile resmiyet kazanır ve öğrencilere sunulur."
+    },
+    {
+     "kime": "Bütünleşik program öğrencisinin kurumdaki uzun dönemli staj, bitirme projesi ve yüksek lisans tezine yönelik çalışmalarıyla ilgili danışman öğretim üyesinin ve öğrencinin fikri mülkiyet hakları",
+     "kosul": "",
+     "sonuc": "Üniversite ile kurum arasında imzalanan protokolle güvence altına alınır",
+     "istisna": "",
+     "alinti": "Bütünleşik program öğrencisinin kurumdaki uzun dönemli staj, bitirme projesi ve yüksek lisans tezine yönelik çalışmalarıyla ilgili danışman öğretim üyesinin ve öğrencinin fikri mülkiyet hakları Üniversite ile kurum arasında imzalanan protokolle güvence altına alınır."
+    },
+    {
+     "kime": "Bütünleşik programa kabul edilen öğrenciler",
+     "kosul": "staj süresi boyunca",
+     "sonuc": "burs veya maaş ödemesi, staj yapılan sanayi/araştırma/kamu kurumu tarafından gerçekleştirilir",
+     "istisna": "",
+     "alinti": "Bütünleşik programa kabul edilen öğrenciler için staj süresi boyunca burs veya maaş ödemesi, staj yapılan sanayi/araştırma/kamu kurumu tarafından gerçekleştirilir."
+    },
+    {
+     "kime": "Maaş ve SGK ile ilgili hükümler",
+     "kosul": "",
+     "sonuc": "Üniversite ve ilgili kurum arasında imzalanan protokolle belirlenir",
+     "istisna": "",
+     "alinti": "Maaş ve SGK ile ilgili hükümler Üniversite ve ilgili kurum arasında imzalanan protokolle belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Staj işleri kimle beraber yürütülür?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj yerleri nasıl belirlenir?",
+     "kural": 2
+    },
+    {
+     "soru": "Fikir hakları kimle güvenceye alınır?",
+     "kural": 3
+    },
+    {
+     "soru": "Staj sırasında para kim öder?",
+     "kural": 4
+    },
+    {
+     "soru": "Maaş ve SGK kuralları kimle belirlenir?",
+     "kural": 5
+    }
+   ]
+  },
+  "masterbee-esaslar_madde_19": {
+   "hash": "72edd87147ea",
+   "etiket": "Madde 19",
+   "baslik": "Diğer Hükümler",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "lisans mezuniyetini elde etene kadar",
+     "sonuc": "tüm süreç, ilgili Fakülte Öğrenci İşleri ve Öğrenci İşleri Daire Başkanlığı tarafından yürütülür",
+     "istisna": "",
+     "alinti": "Öğrenci lisans mezuniyetini elde edene kadar tüm süreç, ilgili Fakülte Öğrenci İşleri ve Öğrenci İşleri Daire Başkanlığı tarafından yürütülür"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Lisans bitene kadar işlemlerimi kim yapıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Lisans mezuniyetim olana kadar işlemlerimi nerede takip edebilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Lisans bitene kadar işlemlerimi kim yürütüyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "masterbee-esaslar_madde_20": {
+   "hash": "4fee0ecda1b4",
+   "etiket": "Madde 20",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "lisans mezuniyetine hak kazanmak istiyorsa",
+     "sonuc": "Lisans Eğitim ve Öğretim Yönetmeliği hükümlerine göre tüm yeterliliklerini tamamlamış olması gerekir",
+     "istisna": "",
+     "alinti": "Öğrencinin lisans mezuniyetine hak kazanabilmesi için Lisans Eğitim ve Öğretim Yönetmeliği hükümlerine göre tüm yeterliliklerini tamamlamış olması gerekir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bitirme için hangi şartları tamamlamam lazım?",
+     "kural": 1
+    },
+    {
+     "soru": "Lisans diploması almak için ne yapmam gerekiyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Mezun olabilmek için hangi kurallara uymam gerekir?",
+     "kural": 1
+    }
+   ]
+  },
+  "masterbee-esaslar_madde_21": {
+   "hash": "f4db0571d470",
+   "etiket": "Madde 21",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Enstitüler ve Öğrenci İşleri Daire Başkanlığı",
+     "kosul": "Lisans öğrenimini tamamlamış bütünleşik program öğrencisinin yüksek lisansa devamı için başvuru işlemleri",
+     "sonuc": "yürütülür",
+     "istisna": "",
+     "alinti": "Lisans öğrenimini tamamlamış bütünleşik program öğrencisinin yüksek lisansa devamı için başvuru işlemleri, Enstitüler ve Öğrenci İşleri Daire Başkanlığı tarafından yürütülür."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Lisansı bitirmiş bir bütünleşik program öğrencisi yüksek lisansa devam etmek için başvuru yapacak mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Bütünleşik programdan mezun olan bir öğrenci yüksek lisansa devam etmek için başvuru işlemlerini kim yapıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Lisansını bitiren bütünleşik program öğrencisi yüksek lisansa devam etmek için başvuru işlemlerini nerede yapıyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "masterbee-esaslar_madde_22": {
+   "hash": "6cee164a3fd6",
+   "etiket": "Madde 22",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Enstitüler ve Öğrenci İşleri Daire Başkanlığı",
+     "kosul": "Öğrenci yüksek lisans mezuniyetini elde edene kadar",
+     "sonuc": "Tüm süreç yürütülür",
+     "istisna": "",
+     "alinti": "Öğrenci yüksek lisans mezuniyetini elde edene kadar tüm süreç, Enstitüler ve Öğrenci İşleri Daire Başkanlığı tarafından yürütülür."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bitirme işlemimi kimler yürütüyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Ne zaman kadar işlemler devam ediyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Enstitüler ve Öğrenci İşleri Daire Başkanlığı ne iş yapıyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "masterbee-esaslar_madde_23": {
+   "hash": "8420f4a846eb",
+   "etiket": "Madde 23",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "lisansüstü mezuniyetine hak kazanmak istiyorsa",
+     "sonuc": "Lisansüstü Eğitim ve Öğretim Yönetmeliği ile buna ilişkin Senato Esasları hükümlerine göre tüm yeterliliklerini tamamlamış olması gerekir",
+     "istisna": "",
+     "alinti": "Öğrencinin lisansüstü mezuniyetine hak kazanabilmesi için Lisansüstü Eğitim ve Öğretim Yönetmeliği ile buna ilişkin Senato Esasları hükümlerine göre tüm yeterliliklerini tamamlamış olması gerekir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bitirme için hangi şartları tamamlamam lazım?",
+     "kural": 1
+    },
+    {
+     "soru": "Ne zaman mezun olabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Hangi kurallara uygun olmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Diploma almak için ne yapmam gerekiyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "masterbee-esaslar_madde_24": {
+   "hash": "30eb6f946f9a",
+   "etiket": "Madde 24",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "kendi isteği ile ayrılmaya karar veren öğrenciler",
+     "kosul": "programdan ayrılmak istiyor",
+     "sonuc": "ayrılma gerekçelerini içeren bir dilekçe ile beraber Öğrenci İşleri Daire Başkanlığına başvuruda bulunurlar",
+     "istisna": "",
+     "alinti": "Programdan kendi isteği ile ayrılmaya karar veren öğrenciler, ayrılma gerekçelerini içeren bir dilekçe ile beraber Öğrenci İşleri Daire Başkanlığına başvuruda bulunurlar."
+    },
+    {
+     "kime": "programdan ayrılan bütünleşik yüksek lisans öğrencileri",
+     "kosul": "Madde 9 kapsamında aldığı dersler varsa",
+     "sonuc": "dersler transkriptte \"kredisiz olarak\" bulunur ve Lisans ortalamasına katılmaz",
+     "istisna": "",
+     "alinti": "Programdan ayrılan bütünleşik yüksek lisans öğrencilerinin Madde 9 kapsamında aldığı dersler transkriptte \"kredisiz olarak\" bulunur ve Lisans ortalamasına katılmaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Okulu terk etmek istiyorum, nereye başvurmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Ayrılma dilekçesine ne yazmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Ayrıldığımda aldığım dersler not ortalamama girer mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Transkriptimde dersler nasıl görünür?",
+     "kural": 2
+    }
+   ]
+  },
+  "masterbee-esaslar_madde_25": {
+   "hash": "67789d660d2c",
+   "etiket": "Madde 25",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İTÜ Senatosu",
+     "kosul": "ihtiyaç duyulduğu takdirde",
+     "sonuc": "Bütünleşik Yüksek Lisans Programı Uygulama Esasları'nda değişiklik yapma hakkını saklı tutar",
+     "istisna": "",
+     "alinti": "İTÜ Senatosu, ihtiyaç duyulduğu takdirde, Bütünleşik Yüksek Lisans Programı Uygulama Esasları'nda değişiklik yapma hakkını saklı tutar."
+    },
+    {
+     "kime": "İTÜ Senatosu",
+     "kosul": "Esaslarda belirtilmeyen tüm hususlarda",
+     "sonuc": "karar yetkisi İTÜ Senatosu'na aittir",
+     "istisna": "",
+     "alinti": "Esaslarda belirtilmeyen tüm hususlarda karar yetkisi İTÜ Senatosu'na aittir."
+    },
+    {
+     "kime": "İTÜ Rektörü",
+     "kosul": "",
+     "sonuc": "Bu Usul ve Esaslar yürütülür",
+     "istisna": "",
+     "alinti": "Bu Usul ve Esaslar, İTÜ Rektörü tarafından yürütülür."
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "30.10.2025 Tarihli 895 Sayılı Senato Toplantısı ile yürürlüğe girmiştir",
+     "istisna": "",
+     "alinti": "30.10.2025 Tarihli 895 Sayılı Senato Toplantısı ile yürürlüğe girmiştir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu kuralları kim değiştirebilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Kurallarda yazmayan bir konuda kim karar verir?",
+     "kural": 2
+    },
+    {
+     "soru": "Bu kuralları kim uygular?",
+     "kural": 3
+    },
+    {
+     "soru": "Bu kurallar ne zaman geçerli oldu?",
+     "kural": 4
+    }
+   ]
+  }
+ },
+ "baglar": []
+}
