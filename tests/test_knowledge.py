@@ -88,10 +88,16 @@ def test_student_question_finds_article_with_no_shared_word(retr, bilgi, monkeyp
     monkeypatch.setattr(indexer, "embed_queries", lambda texts: [_vec(t) for t in texts])
     assert indexer.index_questions(retr.client, retr.cfg, CHUNKS) == 1
     assert indexer.index_questions(retr.client, retr.cfg, CHUNKS) == 1  # ikinci çalıştırma yinelemez
-    retr.cfg.rerank_top_k = 1
-    hits = retr.retrieve("okula ara verebilir miyim")
-    assert hits[0].chunk.id == "100_madde_1"
-    assert "100_madde_2" in {rc.chunk.id for rc in hits if rc.source == "ref_expansion"}  # bağlı madde de geldi
+    retr.cfg.retrieve_top_k = 1
+    assert "100_madde_1" in retr.candidates("okula ara verebilir miyim")
+    retr.cfg.question_slots_unknown = 0
+    assert "100_madde_1" not in retr.candidates("okula ara verebilir miyim")
+
+
+def test_linked_article_comes_along(retr, bilgi):  # noqa: F811
+    retr.cfg.retrieve_top_k = retr.cfg.rerank_top_k = 1
+    hits = {rc.chunk.id: rc.source for rc in retr.retrieve("kayıt dondurma süresi")}
+    assert hits["100_madde_1"] == "dense" and hits["100_madde_2"] == "ref_expansion"
 
 
 def test_removed_questions_leave_the_index(bilgi, monkeypatch):
@@ -132,7 +138,7 @@ def test_hint_brings_the_linked_clause_of_another_article(monkeypatch):
     assert all("Başka bir konu" not in c for _, c in found)
 
 
-def test_glossary_and_scope_come_from_the_documents(tmp_path):
+def test_scope_comes_from_the_documents(tmp_path):
     def doc(baslik, genel, quote, grup=""):
         return {"baslik": baslik, "profil": {"genel": genel, "grup": grup, "anahtar": []}, "baglar": [], "maddeler": {
             f"{baslik}_madde_1": {"etiket": "Madde 1", "kurallar": [rule(1, "x", quote)], "sorular": []}}}
@@ -140,13 +146,8 @@ def test_glossary_and_scope_come_from_the_documents(tmp_path):
              "2": doc("DENİZCİLİK FAKÜLTESİ LİSANS YÖNETMELİĞİ", False, "uniforma giyilir")}
     for no, d in files.items():
         (tmp_path / f"{no}.json").write_text(json.dumps(d), encoding="utf-8")
-    (tmp_path / "sozluk.json").write_text(json.dumps([
-        {"ogrenci": "final", "terim": "yarıyıl sonu sınavı", "oy": 3}, {"ogrenci": "harç", "terim": "katkı payı", "oy": 2},
-        {"ogrenci": "gider", "terim": "tekrar al", "oy": 1}]), encoding="utf-8")
     scope = {no: [" ".join(x) for x in v] for no, v in knowledge.derive_scope(files).items()}
     (tmp_path / "kapsam.json").write_text(json.dumps(scope), encoding="utf-8")
     k = knowledge.load(tmp_path)
-    assert k.expand("Finale girmedim, harcımı ödedim") == "Finale girmedim, harcımı ödedim (yarıyıl sonu sınavı, katkı payı)"
-    assert k.expand("okula gider") == "okula gider"  # tek oylu öneri kullanılmaz
     assert k.off_program("kaç ders alabilirim", "2") and not k.off_program("denizcilikte kaç ders alabilirim", "2")
     assert not k.off_program("kaç ders alabilirim", "1")

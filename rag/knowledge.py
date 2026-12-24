@@ -35,20 +35,6 @@ class Knowledge:
 
     programs: dict[str, list[tuple[str, ...]]] = field(default_factory=dict)  # özel belge → onu andıran kelime kökleri
 
-    glossary: dict[tuple[str, ...], list[tuple[str, int]]] = field(default_factory=dict)  # öğrenci sözü → [(terim, oy)]
-
-    def expand(self, query: str, per_word: int = 2, limit: int = 6) -> str:
-        """Sorguya, öğrencinin kullandığı kelimelerin belgelerdeki resmî karşılıklarını ekler (yalnızca arama için)."""
-        words, text = _words(query), " ".join(_words(query))
-        found: dict[str, int] = {}
-        for key, terms in self.glossary.items():
-            if _has(words, key):
-                for term, votes in terms[:per_word]:
-                    if term not in text:
-                        found[term] = max(found.get(term, 0), votes)
-        extra = sorted(found, key=lambda t: -found[t])
-        extra = [t for t in extra if not any(o != t and t in o for o in extra)][:limit]
-        return f"{query} ({', '.join(extra)})" if extra else query
 
     def off_program(self, question: str, law: str) -> bool:
         """Belge yalnızca belirli bir düzeye/birime ait (Kapsam maddesinden) ve soru onu anmıyor mu?"""
@@ -132,21 +118,15 @@ def derive_scope(docs: dict[str, dict]) -> dict[str, list[tuple[str, ...]]]:
         heads = Counter(w for k in keys if len(k) > 1 for w in set(k))
         keys |= {(w,) for w, n in heads.items() if n > 1 and w not in plain and typical(no, (w,), 4)}
         out[no] = sorted(k for k in keys if not any((x,) in keys for x in k if len(k) > 1))
+    # Birkaç özel belgenin paylaştığı kelime en genel olanına (kısa adlı) kalır: "hazırlık" hazırlık yönetmeliğini
+    # andırır, çift diploma hazırlığını değil; o belge kendi adıyla ("çift diploma", "uolp") anılır.
+    for key in {k for v in out.values() for k in v}:
+        rate = {no: sum(_has(t, key) for t in texts[no]) / max(1, len(texts[no])) for no, v in out.items() if key in v}
+        owner = min((no for no in rate if rate[no] >= max(rate.values()) / 2), key=lambda no: len(docs[no]["baslik"]))
+        for no in rate:
+            if no != owner and len(out[no]) > 1:
+                out[no].remove(key)
     return out
-
-
-def _glossary(path: Path, docs: dict[str, dict], min_votes: int = 2) -> dict[tuple[str, ...], list[tuple[str, int]]]:
-    """Resmî metinde zaten sık geçen öğrenci sözü (ör. "ders kredisi") çeviri gerektirmez, alınmaz."""
-    if not path.exists():
-        return {}
-    texts = [_words(" ".join(r["alinti"] for r in a["kurallar"])) for d in docs.values()
-             if d.get("profil", {}).get("genel") for a in d["maddeler"].values()]
-    out: dict[tuple[str, ...], list[tuple[str, int]]] = defaultdict(list)
-    for x in json.loads(path.read_text(encoding="utf-8")):
-        key = tuple(w[:6] for w in _words(x["ogrenci"]))
-        if x["oy"] >= min_votes and key and sum(_has(t, key) for t in texts) <= 1:
-            out[key].append((x["terim"], x["oy"]))
-    return {k: sorted(v, key=lambda t: -t[1]) for k, v in out.items()}
 
 
 def _article(ref: str) -> str:
@@ -162,7 +142,6 @@ def load(path: Path = DIR) -> Knowledge:
     scope = path / "kapsam.json"  # üretimde hesaplanır (derive_scope)
     if scope.exists():
         k.programs = {no: [tuple(x.split()) for x in v] for no, v in json.loads(scope.read_text(encoding="utf-8")).items()}
-    k.glossary = _glossary(path / "sozluk.json", by_no)
     for d in docs:
         for pid, a in d["maddeler"].items():
             k.labels[pid] = (d["baslik"], a["etiket"])

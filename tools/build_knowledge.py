@@ -112,34 +112,11 @@ def verified(model: str, links: list[dict], by_id: dict) -> list[dict]:
     return [x for i, x in enumerate(links, 1) if i in yes]
 
 
-def glossary(model: str, workers: int, articles: list[tuple[str, str]], guarded) -> None:
-    """Öğrenci kelimesi → resmî terim sözlüğü (bilgi/sozluk.json). Öneriler oylanır: kaç madde grubunda çıktığı saklanır."""
-    groups, size = [[]], 0
-    for _, text in articles:
-        if size > 2500:
-            groups.append([])
-            size = 0
-        groups[-1].append(text)
-        size += len(text)
-    votes: Counter = Counter()
-
-    def one(text: str, heat: float) -> None:
-        votes.update(set(ask(model, kb.TERMS_SYSTEM, text, 3000, lambda raw: kb.parse_terms(raw, text), heat)))
-
-    with ThreadPoolExecutor(workers) as ex:
-        for i, g in enumerate(groups):
-            for heat in (0.0, 0.6, 0.6):  # bağımsız okumalar: tek seferlik uydurma kelime düşük oy alır
-                ex.submit(guarded, f"sözlük {i}", lambda g=g, heat=heat: one("\n\n".join(g), heat))
-    rows = [{"ogrenci": w, "terim": t, "oy": n} for (w, t), n in sorted(votes.items(), key=lambda x: (x[0][0], -x[1]))]
-    (OUT / "sozluk.json").write_text(json.dumps(rows, ensure_ascii=False, indent=0), encoding="utf-8")
-    print(f"sözlük: {len(rows)} eşleme, {len(groups)} grup", flush=True)
-
-
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--belge", nargs="*")
     ap.add_argument("--model", default=DEFAULT_LLM_MODEL)
-    ap.add_argument("--asama", choices=("kural", "profil", "sozluk", "bag", "hepsi"), default="hepsi")
+    ap.add_argument("--asama", choices=("kural", "profil", "bag", "hepsi"), default="hepsi")
     ap.add_argument("--workers", type=int, default=14)
     args = ap.parse_args()
     OUT.mkdir(exist_ok=True)
@@ -199,13 +176,6 @@ def main() -> int:
         scope = {no: [" ".join(k) for k in v] for no, v in sorted(derive_scope(docs_all).items())}
         (OUT / "kapsam.json").write_text(json.dumps(scope, ensure_ascii=False, indent=1), encoding="utf-8")
     if args.asama == "profil":
-        print(f"BİTTİ hata {len(failed)}: {failed[:20]}")
-        return 1 if failed else 0
-
-    if args.asama in ("sozluk", "hepsi"):
-        glossary(args.model, args.workers, [(p, texts[p]) for d in todo if for_students(d) for p in docs[d]
-                                            if data[d]["maddeler"].get(p, {}).get("sorular")], guarded)
-    if args.asama == "sozluk":
         print(f"BİTTİ hata {len(failed)}: {failed[:20]}")
         return 1 if failed else 0
 

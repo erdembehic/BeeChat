@@ -8,7 +8,6 @@ from __future__ import annotations
 import re
 
 from . import jargon
-from .config import PROGRAM_DOCS
 from .context import label_items
 from .knowledge import knowledge
 from .lexical import BM25
@@ -44,8 +43,7 @@ def clauses(text: str) -> dict[str, int]:
 
 
 def _other_program(q: str, rc: RetrievedChunk) -> bool:
-    kws = PROGRAM_DOCS.get(str(rc.chunk.metadata.get("mevzuatNo", "")))
-    return bool(kws) and not any(k in q for k in kws)
+    return knowledge().off_program(q, str(rc.chunk.metadata.get("mevzuatNo", "")))
 
 
 _KINDS = ("istisna", "sonraki", "-istisna", "-tanim", "tanim", "derece")

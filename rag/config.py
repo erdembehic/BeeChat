@@ -68,24 +68,6 @@ süreleri kısaca ekle. Soruyla ilgisi olmayan maddelerden söz etme. Son satır
 değildir; kesin işlem için ilgili birime (Öğrenci İşleri, Enstitü veya Fakülte) başvurun."""
 
 
-# Belirli bir programa ait yönetmelikler. Soru bu programı anmıyorsa (varsayılan kitle: lisans
-# öğrencisi) skorları PROGRAM_PENALTY kadar düşürülür; aksi halde neredeyse aynı maddeleri olan
-# Önlisans/MYO/Hazırlık yönetmelikleri Lisans yönetmeliğinin önüne geçiyor.
-PROGRAM_DOCS: dict[str, tuple[str, ...]] = {
-    "23368": ("lisansüstü", "lisans üstü", "yüksek lisans", "yükseklisans", "doktora", "tez", "sanatta yeterlik",
-              "enstitü", "bilimsel hazırlık", "yeterlik sınav", "master"),
-    "15846": ("önlisans", "ön lisans", "meslek yüksekokul", "myo"),
-    "40469": ("siber", "meslek yüksekokul", "myo", "önlisans", "ön lisans"),
-    "15900": ("konservatuar", "musiki", "müzik"),
-    "8036": ("konservatuar", "musiki", "müzik", "lise"),
-    "17218": ("denizcilik", "gemi", "deniz"),
-    "24445": ("ortak lisans", "çift diploma", "uluslararası ortak", "suny"),
-    "42633": ("çift diploma", "ortak lisans", "uolp"),
-    "42634": ("hazırlık", "ingilizce yeterlik", "proficiency"),
-    "10336": ("ingilizce geliştirme",),
-}
-
-
 @dataclass
 class Config:
     # Veri dizinleri
@@ -107,7 +89,8 @@ class Config:
     max_ref_laws:   int  = 2    # madde numarası olmayan atıflarda en fazla kaç kanunda arama yapılır
     ref_law_hits:   int  = 2    # her atıf yapılan kanundan alınacak en alakalı madde sayısı
     refs_without_rerank: int = 3  # rerank kapalıyken bağlama eklenecek en fazla atıf maddesi
-    question_weight: float = float(os.environ.get("QUESTION_WEIGHT", "1.0"))  # öğrenci sorusu eşleşmesinin sıradaki payı
+    question_slots: int  = 3    # benzer öğrenci sorusuyla eklenen en fazla aday
+    question_slots_unknown: int = 10  # sorudaki kelimeler sözlükte yoksa
     pool:           int  = 60   # vektör ve kelime aramasının her birinden alınan sonuç
     other_law_penalty: float = float(os.environ.get("OTHER_LAW_PENALTY", "3.0"))  # 2547 dışındaki kanunlar
     article_chars:  int  = 6000  # LLM'e giden madde metninin üst sınırı

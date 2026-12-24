@@ -175,21 +175,6 @@ olduğu anlaşılmalı: birimin/programın kısa adı ve kısaltması, o düzeyi
 sınav, çalışma ve kurullar. Belge adını, "yönetmelik", "üniversite", "itü", "öğrenci", "ders", "sınav", "not", "kurul", \
 "müdür" gibi her belgede geçen kelimeleri yazma."""
 
-TERMS_SYSTEM = """\
-Bir üniversitenin mevzuatından maddeler veriliyor. Öğrenciler resmî terimleri bilmez; "sınavın adı", "ödenen ücret", "okuldan \
-çıkarılma", "derse ara verme" gibi kavramlara günlük hayatta başka adlar verirler. Bu maddelerde geçen, öğrencinin farklı \
-söylediği resmî terimleri bul.
-
-Yalnızca JSON döndür: {"terimler": [{"terim": "", "ogrenci": ["", ""]}]}
-- terim: maddede HARFİ HARFİNE geçen resmî terim ya da eylem adı, 1-5 kelime.
-- ogrenci: Türkiye'deki üniversite öğrencilerinin bu kavram için konuşurken kullandığı kelimeler, 2-8 adet; her biri 1-3 \
-kelime. Argo, kısaltma, yabancı kökenli söyleyiş ve günlük fiiller dahil. Resmî terimin kendisini, çekimini ya da bir \
-parçasını yazma.
-- Yalnızca adları değil, öğrencinin yaptığı ya da başına gelen İŞLEMLERİ de tara: ödeme, kayıt, ara verme, ayrılma, \
-çıkarılma, başarısızlık, devam etmeme, itiraz, belge alma, geçiş. Öğrenci sözü fiil ise mastar yaz.
-- Suç ve ceza sayan maddelerde öğrencinin o fiili anlatırken kullanacağı günlük fiilleri de yaz.
-- Öğrencinin de aynı kelimeyi kullandığı terimleri atla. En çok 25 terim."""
-
 GENERIC = {"itü", "istanbul", "teknik", "üniversite", "üniversitesi", "yönetmelik", "yönetmeliği", "öğrenci", "ders",
             "sınav", "not", "kurul", "müdür", "lisans", "merkez", "fakülte", "program", "eğitim", "öğretim",
            "yönetim", "enstitü", "usul", "esas", "ilişkin", "geçici", "çalışma", "programı", "öğrencileri", "yönelik"}
@@ -233,18 +218,3 @@ def parse_links(raw: str, keys: dict[str, str]) -> list[dict]:
 
 def user_message(title: str, label: str, heading: str, text: str) -> str:
     return f'<madde belge="{title}" no="{label}" baslik="{heading}">\n{text}\n</madde>'
-
-
-def parse_terms(raw: str, text: str) -> list[tuple[str, str]]:
-    """[(öğrenci kelimesi, resmî terim)]: terim metinde geçmeli, öğrenci kelimesi terimin kendisi olmamalı."""
-    body, out = norm(text), []
-    for x in json.loads(raw[raw.index("{"): raw.rindex("}") + 1], strict=False)["terimler"]:
-        term = norm(str(x.get("terim", "")))
-        if len(term) < 4 or len(term.split()) > 6 or term not in body:
-            continue
-        roots = {w[:5] for w in term.split()}
-        for w in x.get("ogrenci") or []:
-            w = norm(str(w))
-            if 3 <= len(w) <= 30 and len(w.split()) <= 3 and not {v[:5] for v in w.split()} <= roots:
-                out.append((w, term))
-    return out
