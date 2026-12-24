@@ -1,0 +1,1630 @@
+{
+ "meta": {
+  "mevzuatNo": "irtifak-hakki-yonerge",
+  "tur": "esas",
+  "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ TAŞINMAZLAR ÜZERİNDE İRTİFAK HAKKI TESİSİ YÖNERGESİ",
+  "kaynak": "https://yaziisleri.itu.edu.tr/docs/librariesprovider22/default-document-library/istanbul-teknik-%C3%BCniversitesi-ta%C5%9F%C4%B1nmazlar-%C3%BCzerinde-irtifak-hakk%C4%B1-tesisi-y%C3%B6nergesi---709.pdf?sfvrsn=32f09444_0",
+  "senato": "29.08.2019 / 709",
+  "erisim": "24.12.2026"
+ },
+ "bolumler": [
+  {
+   "sira": 2,
+   "baslik": "BİRİNCİ BÖLÜM",
+   "altBaslik": "Amaç, Kapsam, dayanak ve Tanımlar Amaç ve Kapsanı",
+   "maddeler": [
+    {
+     "no": 1,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu Yönergenin amacı ve kapsamı;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "İstanbul Teknik Üniversitesi mülkiyetinde bulunan taşınmazlar üzerinde, irtifak hakkı tesis edilmesi işlemlerine ilişkin usul ve esasları düzenlemektir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 2,
+     "gecici": false,
+     "baslik": "Dayanak",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu yönerge 04.11.1981 tarih ve 2547 sayılı Yükseköğretim Kanununa, 08.09.1983tarihli ve 2886 sayılı Devlet İhale Kanunu ve 10.12.2003 tarih ve 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu'na dayanılarak hazırlanmıştır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "2547 sayılı Yükseköğretim Kanunu",
+       "no": "2547",
+       "ad": "Yükseköğretim Kanunu",
+       "kaynakMadde": 2
+      },
+      {
+       "tip": "sayili",
+       "ham": "2886 sayılı Devlet İhale Kanunu",
+       "no": "2886",
+       "ad": "Devlet İhale Kanunu",
+       "kaynakMadde": 2
+      },
+      {
+       "tip": "sayili",
+       "ham": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu",
+       "no": "5018",
+       "ad": "Kamu Mali Yönetimi ve Kontrol Kanunu",
+       "kaynakMadde": 2
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "gecici": false,
+     "baslik": "Tanımlar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu Yönergede geçen;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) İrtifak Hakkı: Bir taşınmaz üzerinde yararlanmayı ve kullanıma rıza göstermeyi veya mülkiyete ilişkin bazı hakların kullanılmasından vazgeçmeyi kapsayan ve diğer bir taşınmaz veya kişi lehine ayni hak olarak kurulan yükümlülüğü,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) İdare: İstanbul Teknik Üniversitesi Rektörlüğünü,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Üniversite: İstanbul Teknik Üniversitesini,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d) İhale: Bu Yönergede yer alan usul ve şartlarla, işin istekliler arasından seçilecek birisi üzerine bırakıldığını gösteren ve yetkili mercilerin onayı ile tamamlanan sözleşmeden önceki işlemleri,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e) İta Amiri: İstanbul Teknik Üniversitesi Rektörünü ya da yetki devrini yaptığı kişiyi, f İhale Komisyonu: Bu Yönergede belirtilen ihale ile ilgili işleri yürütmek üzere ita amiri tarafından seçilen üyelerden oluşan komisyonu,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "g) Bedel Tespit Komisyonu: Bu Yönergede yer alan, tahmin edilen bedel tespit işlemlerini yapmak ve İdarece verilecek diğer görevleri yürütmek üzere ita amiri tarafından İdarenin taşınmaz ve değerleme konusunda işin ehli veya uzmanı olan personeli arasından seçilen ve en az üç kişiden oluşan komisyonu.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "h) İstekli: İhaleye katılan gerçek ve tüzel kişileri,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "i) Yüklenici: İhale sonrası sözleşme yapılan istekli veya isteklileri,",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "i) Ön İzin: İrtifak hakkı kurulmadan önce: tescil, ifraz, tevhit, terk gibi işlemlerin yapılması veya imar planının yaptırılması, değiştirilmesi ya da uygulama projelerinin hazırlanması ve onaylatılması gibi işlemlerin yerine getirilebilmesi için İdarece verilen izni,",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "İJ) Şartname: Yapılacak işlerin genel, özel, teknik ve idari usul ve esaslarını gösteren belge veya belgeleri,",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "k) Tahmin edilen bedel: Üniversite taşınmazının, taşınmaza bağlı hakların, sorumlulukların ve kısıtlılıkların ya da bir taşınmaz projesinin değerleme günündeki tanımlı değerinin objektif ölçülere dayanarak belirlenen bedeli, D Taşınmaz: Yönerge hükümlerine göre irtifak hakkı tesis edilecek taşınmazı,",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "m) Uygun bedel: Tahmin edilen bedelden aşağı olmamak üzere, teklif edilen bedellerin en yükseğini,",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "n) Avan Proje: Asıl projeden önce, yapılacak projeye esas olmak üzere hazırlanan taslak projeyi,",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "o) Uygulama Projesi: Taşınmazın üzerinde yapılacak olan yapı veya tesislerin inşaatına esas olacak ayrıntıda düzenlenen, yatırım aşamalarını ve temrin planını da içeren, inşa edilecek bölümlerin biçimlerinin ve boyutlarının uygulamaya esas teşkil edecek şekilde açık ve kesin olarak belirtildiği projeyi,",
+       "bentler": []
+      },
+      {
+       "no": 16,
+       "metin": "ö) Yönerge: Bu Yönergeyi,",
+       "bentler": []
+      },
+      {
+       "no": 17,
+       "metin": "p) Yönetmelik: Hazine Taşınmazlarının İdaresi Hakkında Yönetmeliği,",
+       "bentler": []
+      },
+      {
+       "no": 18,
+       "metin": "r) Sözleşme: Üniversite ile Yüklenici arasında yapılan ve ihale yetkilisince imzalanan yazılı anlaşmayı, ifade eder.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 3,
+   "baslik": "İKİNCİ BÖLÜM",
+   "altBaslik": "Diğer Genel Esaslar Tapu işleminde yetkililer",
+   "maddeler": [
+    {
+     "no": 4,
+     "gecici": false,
+     "baslik": "Diğer Genel Esaslar Tapu işleminde yetkililer",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversitenin taşınmazlarıyla ilgili olarak tapu sicil işlemlerinde, İstanbul Teknik Üniversitesi Rektörü veya Rektör tarafından usulüne uygun yetki devri yapılmış personel yetkilidir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 5,
+     "gecici": false,
+     "baslik": "İhaleye katılabilme şartları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu Yönergeye göre yapılacak ihalelere katılabilmek için;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Kanuni ikametgah sahibi olmak,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Tebligat için Türkiye'de adres göstermek,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Gerçek kişilerin T.C. kimlik numarasını, tüzel kişilerin ise vergi kimlik numarasını bildirmeleri,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Bu Yönergede istisna edilen işler dişında geçici teminatı yatırmış olmak,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) İdarece tespit edilecek diğer belgeleri vermek,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e) Gerekli nitelik ve yeterliliği haiz bulunmak, £) Özel hukuk tüzel kişilerinin ise bu maddede sayılan şartlara ilave olarak, siciline kayıtlı bulunduğu ticaret ve sanayi odasından veya benzeri mesleki kuruluştan, ihalenin yapıldığı yıl içinde alınmış sicil kayıt belgesi ile tüzel kişilik adına ihaleye katılacak veya teklifte bulunacak kişilerin tüzel kişiliği temsile tam yetkili olduklarını gösterir noterlikçe tasdik edilmiş imza sirkülerini veya vekaletnameyi vermeleri; kamu tüzel kişilerinin ise, yukarıdaki (b). (ç) ve (d) bentlerinde belirtilen şartlardan ayrı olarak tüzel kişilik adına haleye katılacak veya teklifte bulunacak kişilerin tüzel kişiliği temsile yetkili olduğunu belirtir belgeyi vermeleri, şarttır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 6,
+     "gecici": false,
+     "baslik": "İsteklilerde aranacak nitelikler ve istenecek belgeler",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İdarece, ihalelerin en elverişli şartlarla sonuçlandırılmasını sağlamak amacıyla, isteklilerde belirli mali ve teknik yeterlik ve nitelikler aranabilir. Bunları tespite yarayan belgelerin neler olduğu şartnamede gösterilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) İstekliler, şartnamelerde yazılı belgeleri eksiksiz vermek ve Türkiye'de tebligat için adres göstermek zorundadır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 7,
+     "gecici": false,
+     "baslik": "İhaleye katılamayacak olanlar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Aşağıdaki kişiler doğrudan veya dolaylı olarak ihalelere katılamazlar.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Üniversitenin ita amiri,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Üniversitede ihale işlemlerini hazırlamak, yürütmek, sonuçlandırmak ve denetlemekle görevli olanlar,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "6) (a) ve (b) bentlerinde belirtilen kişilerin eşleri ve ikinci dereceye kadar (ikinci derece dahil) kan ve kayın hısımları,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) (a), (b) ve (6) bentlerinde belirtilen kişilerin, yönetim kurullarında görevli olmadıkları anonim ortaklıklar hariç olmak üzere ortakları,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) 2886 sayılı Kanun ile diğer kanunlardaki hükümler gereğince geçici veya sürekli olarak kamu ihalelerine katılmaktan yasaklanmış olanlar.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "2886 sayılı Kanun ile diğer kanunla",
+       "no": "2886",
+       "ad": "Kanun ile diğer kanunla",
+       "kaynakMadde": 7
+      }
+     ]
+    },
+    {
+     "no": 8,
+     "gecici": false,
+     "baslik": "Şartnameler",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İhale konusu işlerin her türlü özelliğini gösteren şartname ve varsa ekleri İdarece hazırlanır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Bu şartnamelerde işin mahiyetine göre konulacak özel ve teknik şartlardan başka genel olarak aşağıdaki hususların da gösterilmesi zorunludur.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "a) İşin niteliği, nevi ve miktarı",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "b) Taşınmazın tapuda kayıtlı olduğu mahalle veya köyü, mevkii, sokağı, cinsi, yüzölçümü, hisse ve imar durumu, varsa tapu tarihi, pafta, ada, parsel veya cilt, sahife veya sıra numaraları ve fiili durumu,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "c) Tahmin edilen bedeli, geçici teminat miktarı ve kesin teminata ait şartlar,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "ç) İşin yapılma yeri, taşınmazın teslim etme ve alma şekli ve şartları,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "d) İşe başlama ve işi bitirme tarihi, gecikme halinde alınacak cezalar,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "e) İsteklilerde aranılan şartlar ve belgeler, ©) İhaleyi yapıp yapmamakta İdarenin serbest olduğuna dair ibare,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "g) İhale kararının karar tarihinden itibaren en geç onbeş iş günü içinde ita amiri tarafından onaylanacağı veya iptal edilebileceği,",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "ğ) Vergi, resim ve harçlarla sözleşme giderlerinin kimin tarafından ödeneceği,",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "h) Ödeme yeri ve şartları, 0 İhtilafların çözüm şekli ve yeri.",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "(3) Şartnamelerde tekniğe uygun olmayan veya gerçekleşmesi mümkün bulunmayan kayıt ve şartların bulunduğu anlaşıldığı takdirde ihale komisyonu, İdareye şartnameyi düzelttirmek üzere ihaleyi erteler.",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "Bu durumda ihale, yeniden düzenlenecek şartnameye ve bu Yönergenin ilan ile ilgili hususları uyarınca yapılacak ilana göre yürütülür.",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "(4) Şartname ve varsa eklerinin tasdikli örnekleri bedelsiz veya özelliklerine göre İdarece takdir edilecek bir bedel karşılığında isteyenlere verilir ya da İdarede bedelsiz olarak görülebilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 5,
+   "baslik": "BİRİNCİ BÖLÜM",
+   "altBaslik": "İhaleye Hazırlık İhale işlem dosyasının düzenlenmesi",
+   "maddeler": [
+    {
+     "no": 9,
+     "gecici": false,
+     "baslik": "İhaleye Hazırlık İhale işlem dosyasının düzenlenmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "İhale suretiyle yapılacak işler için bir işlem dosyası düzenlenir. Bu dosyada onay belgesi, varsa tahmin edilen bedele ilişkin hesap tutanağı, şartname ve ekleri, ilana ilişkin belge ve gazete nüshaları, sözleşme tasarısı ile saklanmasında yarar görülen diğer belgeler bulunur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 10,
+     "gecici": false,
+     "baslik": "Bedel tespit komisyonlarının oluşumu ve çalışması",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bedel tespit komisyonlarına, ita amiri tarafından;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Başkan olarak, Üniversite personelinden biri,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Üye olarak, konu ile ilgili yeterli bilgi sahibi olmak şartıyla Üniversiteden en az iki personel görevlendirilir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(2) Bedel tespit komisyonu başkan ve üyeleri; İdarenin taşınmaz ve değerleme konusunda işin ehli veya uzmanı personeli arasından seçilir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(3) Bedel tespit komisyonu program dahilinde çalışır. Komisyon, eksiksiz olarak toplanır. Kararlarda çekimser kalınamaz. Komisyon, Tahmin Edilen Bedel Tespit Raporunu düzenlemek ve imzalamak suretiyle karar alır. Muhalif kalan üye, karşı oy gerekçesini yazarak rapora ekler. Komisyon başkanı ve üyeleri oy ve kararlarından sorumludur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 11,
+     "gecici": false,
+     "baslik": "Tahmin edilen bedel tespiti",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Tahmin edilen bedel, bedel Tespit Komisyonunca tespit edilir ve karara bağlanır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Karara bağlanan bu komisyon raporu ihale dosyasına ayrıca konur. Bedel tespit ve takdirinde, taşınmazın konumu ve özellikleri göz önünde bulundurulmak suretiyle rayiç bedel esas alınır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(2) Ancak bu bedel;",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "a) İrtifak hakkı kurulmasında ilk yıl için, taşınmazın rayiç bedelinin yüzde biri esas alınarak tespit ve takdir edilir. Bu bedel hiçbir şekilde emlak vergisine esas asgari metrekare birim değerinin yüzde birinden aşağı olamaz.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "b) İdarece bedel tespit ve takdir edilirken gerektiğinde bedel veya bedelin hesabında kullanılacak fiyatlar, ilgili kuruluşlardan veya bilirkişilerden de araştırılabilir.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "c) Tahmin edilen bedel; 06.12.2012 tarihli ve 6362 sayılı Sermaye Piyasası Kanununa tabi gayrimenkul değerleme şirketlerine tespit ettirilebilir. Bu şekilde tespit ettirilen bedel, tahmini bedel olarak dikkate alınabilir. İdarenin takdirine bağlı olarak bu şekilde tespit ettirilen bedel, komisyonca ayrıca karar alınmasına gerek olmaksızın, tahmin edilen bedel olarak dikkate alınabilecektir.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "ç) Tespit ve hesaplamalar bunun dayanaklarının da eklendiği ön izin/irtifak hakkı bedeli tespitine ait hesap tutanağında gösterilir, tutanak asıl evrak arasında saklanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "6362 sayılı Sermaye Piyasası Kanunu",
+       "no": "6362",
+       "ad": "Sermaye Piyasası Kanunu",
+       "kaynakMadde": 11
+      }
+     ]
+    },
+    {
+     "no": 12,
+     "gecici": false,
+     "baslik": "Onay belgesi düzenleme",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İhalesi yapılacak her iş için ihale onay belgesi hazırlanır. Onay belgesinde; ihale konusu olan işin nevi, niteliği, miktarı, tahmin edilen bedeli, ihalede kullanılacak usul, yapılacaksa ilanın şekli ve adedi, alınacaksa geçici teminat miktarı, şartname ve sözleşme gerekip gerekmediği, şartname ve eklerinin bir bedel karşılığında verilip verilmeyeceği, bedel karşılığı verilecekse bedelin ne olacağı gösterilir,",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Onay belgesi İdarece hazırlanır ve ita amiri tarafından onaylanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 13,
+     "gecici": false,
+     "baslik": "İhale komisyonlarının oluşumu ve çalışması",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İhale komisyonları, ita amiri tarafından;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Başkan olarak görevlendirilen, Üniversite personelinden birinin,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Üye olarak görevlendirilenlerin konu ile ilgili yeterli bilgi sahibi olması ve biri mali uzman olması şartıyla Üniversiteden en az iki personelin, katılımıyla en az üç kişiden oluşur.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(2) İta amiri veya komisyon başkanınca lüzum görüldüğü takdirde komisyonlara yardımcı olmak üzere, İhale kararlarına katılmamak şartıyla yeteri kadar ve konu ile ilgili yeterli bilgi sahibi personel görevlendirilir. Bu takdirde İdarece, ihale gün ve saatinde hazır bulunacak şekilde görevlendirilecek personele tebligat yapılır. Onay belgesinde ihaleye katılacak olan personelin adı, soyadı ve unvanı belirtilir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(3) İhale komisyonları eksiksiz olarak toplanır. Komisyon kararları çoğunlukla alınır. Oyların eşit olması halinde, Komisyon Başkanının kullandığı oy yönünde çoğunluk sayılmış sayılır. Kararlarda çekimser kalınamaz. Muhalif kalan üye, karşı oy gerekçesini kararın altına yazarak imzalar.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "(9) Komisyon başkanı ve üyeleri oy ve kararlarından sorumludur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 14,
+     "gecici": false,
+     "baslik": "İhalenin İlanı",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "İhale konusu olan işler, aşağıdaki usul ve esaslara göre isteklilere ilan yoluyla duyurulur:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "() İhalenin yapılacağı yerdeki ilanlar:",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Günlük gazete çıkan yerlerde ihaleler, ihalenin yapılacağı yerde çıkan gazetelerde en az bir gün aralıkla yayınlanmak suretiyle iki defa duyurulur. Gazetede yapılacak ilk ilan ile ihale günü arası on günden, son ilan ile ihale günü arası beş günden az olamaz.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(2) Resmi Gazete ile yapılacak ilanlar:",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "Tahmin edilen bedeli her yıl Genel Bütçe kanunu ile belirlenecek miktarın üç katını aşan ihale konusu işler, ihale tarihinden en az 10 gün önce bir defada Resmi Gazete'de ilan edilir.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "(3) İdare, işin önem ve özelliğine göre bu ilanları yurt içinde ve yurt dışında çıkan başka gazeteler veya öteki yayın araçları ile de ayrıca yayımlatabilir.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "(4) Sürelerin hesabında, ilanın yapıldığı gün ile ihale günü hesaba katılmaz.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "(5) Pazarlık usulü ile yapılacak ihaleler için İdareler, ilan yapıp yapmamakta serbesttirler.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 15,
+     "gecici": false,
+     "baslik": "İlanlarda bulunması zorunlu hususlar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "İlanlarda aşağıdaki hususlar belirtilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) İhale konusu taşınmazın niteliği, yeri, miktarı, ada ve parsel bilgileri,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Şartname ve eklerin nereden ve hangi şartlarla alınacağı veya görülebileceği,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) İhalenin nerede, hangi tarih ve saatte ve hangi usulle yapılacağı,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Tahmin edilen bedel ve alınacaksa geçici teminat miktarı,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) İsteklilerin aranılan belgelerin neler olduğu,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e) Kapalı teklif usulüyle yapılacak ihalelerde, tekliflerin hangi tarih ve saate kadar nereye verileceği, Pazarlık usulü ihale",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 16,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Pazarlık usulü ihale halinde de rekabet ilkesine uyulacak, idarenin gelirini artırıcı mahiyette ihale gerçekleştirilecektir. İlan yapılmayan durumlarda da istekliler ile yapılacak pazarlıklarda göz önüne alınması amacıyla, aşağıdaki hususlar belirtilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) İhale konusu taşınmazın niteliği, yeri, miktarı, ada ve parsel bilgileri,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Şartname ve eklerin nereden ve hangi şartlarla alınacağı veya görülebileceği,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) İhalenin nerede, hangi tarih ve saatte yapılacağı,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Tahmin edilen bedel ve alınacaksa geçici teminat miktarı,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) İsteklilerden aranılan belgelerin neler olduğu,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e) İstenilen bilgi ve belgelerin hangi saatte ne şekilde teslim edileceği, Şartname ve eklerinde değişiklik halinde ilan",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 17,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "İlan yapıldıktan sonra, şartname ve eklerinde değişiklik yapılamaz. Ancak, değişiklik yapılmasının zorunlu olduğu hallerde, bunu gerektiren sebepler ve zorunluluklar bir tutanakla tespit edilerek önceki ilanlar geçersiz sayılır ve yeniden aynı şekilde ilan olunur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 18,
+     "gecici": false,
+     "baslik": "İlanın uygun olmaması",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönergenin ilan ile ilgili maddelerinde belirtilen hükümlere uygun olmayan ilanlar geçersizdir. Bu durumda ilan yenilenmedikçe ihale yapılamaz.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) İlanların geçersizliği ihale yapıldıktan sonra anlaşılırsa, ihale veya sözleşme feshedilir",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) İhalenin veya sözleşmenin bozulması halinde, müşterinin fesih tarihine kadar yapmış olduğu gerçek masrafları verilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 19,
+     "gecici": false,
+     "baslik": "İhalenin tatil günlerine rastlaması",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "İhale için tespit olunan tarih, tatil gününe rastlamışsa ihale; tekrar ilana gerek kalmaksızın tatili takip eden ilk iş gününde aynı yer ve saatte yapılır. İlandan sonra çalışma saati değişse de ihale ilan edilen saatte yapılır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 20,
+     "gecici": false,
+     "baslik": "Tekliflerin açılma zamanı",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Tekliflerin açılma zamanı, Üniversitenin çalışma saati içinde olmak üzere tespit edilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Açılma zamanı için Türkiye Radyo ve Televizyon Kurumu veya Posta ve Telgraf Teşkilatı Genel Müdürlüğünün saat ayarı esas alınır. Teklifler açılmaya başlandıktan sonra çalışma saatine bağlı kalmaksızın işleme devam olunur. Tekliflerin açılma zamanından sonra İhale Komisyonuna ulaşan teklifler dikkate alınmaz.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 21,
+     "gecici": false,
+     "baslik": "Geçici Teminat",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Yönergeye göre yapılacak ihalelerde, tahmin edilen bedelin yüzde onundan az olmamak üzere yüzde otuzuna kadar, işin niteliğine göre ita amirince belirlenecek miktarda geçici teminat alınır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 22,
+     "gecici": false,
+     "baslik": "Teminat olarak kabul edilecek değerler",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Geçici veya kesin teminat olarak kabul edilecek değerler aşağıda belirtilmiştir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Tedavüldeki Türk parası,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Bankalar ve özel finans kurumlarının verecekleri kesin ve süresiz teminat mektupları",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Hazine Müsteşarlığınca ihraç edilen Devlet İç Borçlanma Senetleri veya bu senetler yerine düzenlenen belgeler, (Nominal bedele faiz dahil edilerek ihraç edilmiş ise, bu işlemlerde anaparaya tekabül eden satış değerleri esas alınır)",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(2) Mevzuata aykırı olarak düzenlenmiş teminat mektupları kabul edilmez. Üzerinde suç unsuru tespit edilen teminat mektupları, gerekli kovuşturma yapılması için Rektörlüğe intikal ettirilir.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "(3) Mevduat veya katılım bankalarınca verilen teminat mektupları dışındaki teminatların istekliler tarafından ilgili muhasebe birimine yatırılması zorunlu olup, bunlar ihale komisyonlarınca teslim alınamaz. Üzerlerine ihale yapılanların teminat mektupları, ihaleden sonra ilgili muhasebe birimine teslim edilir ve üzerlerine ihale yapılmayan isteklilerin geçici teminatları hemen geri verilir.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "(4) Her ne suretle olursa olsun Üniversite tarafından alınan teminatlar haczedilemez ve üzerine ihtiyati tedbir konulamaz.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 23,
+     "gecici": false,
+     "baslik": "Teminat mektupları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bankalar ve özel finans kurumlarının bu Yönerge kapsamındaki işler için verecekleri geçici ve kesin teminat mektuplarında 2886 Sayılı Kanunun 27 nci maddesindeki şekil ve şartlar aranır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 6,
+   "baslik": "İKİNCİ BÖLÜM",
+   "altBaslik": "İhale Usulleri İhale usulleri",
+   "maddeler": [
+    {
+     "no": 24,
+     "gecici": false,
+     "baslik": "İhale Usulleri İhale usulleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Yönergeye göre yapılacak ihaleler işin niteliğine göre, kapalı teklif usulü, açık teklif usulü, Pazarlık Usulü, Belli istekliler arasında kapalı teklif usulü ile yapılır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 7,
+   "baslik": "ÜÇÜNCÜ BÖLÜM",
+   "altBaslik": "Tekliflerin Değerlendirilmesi ve İhale Kararları Uygun bedelin tespiti",
+   "maddeler": [
+    {
+     "no": 25,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Uygun bedel, tahmin edilen bedelden aşağı olmamak üzere, teklif edilen bedellerin en yükseğidir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 26,
+     "gecici": false,
+     "baslik": "Komisyonun ihalenin yapılmasında takdiri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Komisyon, gerekçesini belirtmek suretiyle, ihaleyi yapıp yapmamakta serbesttir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Komisyonun ihaleyi yapmama kararı kesindir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 27,
+     "gecici": false,
+     "baslik": "Kararlarda belirtilmesi gereken hususlar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İhale komisyonlarınca alınan kararlar, komisyon başkan ve üyelerinin adları, soyadları belirtilerek imzalanır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Kararlarda; isteklilerin isimleri, adresleri, teklif ettikleri bedeller, ihalenin hangi tarihte ve hangi istekli üzerine hangi gerekçelerle yapıldığı, ihale yapılmamış ise nedenleri belirtilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 28,
+     "gecici": false,
+     "baslik": "İhale kararlarının kesinleşmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İhale komisyonları tarafından karara bağlanan ihale Kararları, ita amiri tarafından karar tarihinden itibaren en geç onbeş gün içinde onaylanır veya iptal edilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) İta amiri tarafından karar iptal edilirse ihale hükümsüz sayılır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 29,
+     "gecici": false,
+     "baslik": "Kesinleşen ihale kararlarının bildirilmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İta amiri tarafından onaylanan ihale kararları, onaylandığı günden itibaren en geç beş iş günü içinde üzerine ihale yapılana veya vekiline, imzası alınmak suretiyle tebliğ edilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) İhale kararlarının ita amiri tarafından iptal edilmesi halinde de durum istekliye aynı usulde bildirilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 30,
+     "gecici": false,
+     "baslik": "İhalede hazır bulunmayan istekliler",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "İhale sırasinda hazır bulunmayan veya noterden tasdikli vekaletnameyi haiz bir vekil göndermeyen istekliler, ihalenin yapılış tarzına ve sonucuna itiraz edemezler.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 31,
+     "gecici": false,
+     "baslik": "Zam ve indirim teklifleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Teklifler verildikten sonra ilgili Kanunda yazılan haller dışında zam veya indirim teklifleri kabul edilmez.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 8,
+   "baslik": "DÖRDÜNCÜ BÖLÜM",
+   "altBaslik": "Sözleşme İhalenin sözleşmeye bağlanması",
+   "maddeler": [
+    {
+     "no": 32,
+     "gecici": false,
+     "baslik": "Sözleşme İhalenin sözleşmeye bağlanması",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu Yönerge uyarınca yapılan ve onaylanan ihaleler bir sözleşmeye bağlanır. Sözleşme, İdare adına ita amiri tarafından imzalanır. İrtifak hakkı tesisinde, idare ile müşteri arasında sözleşme imzalandıktan sonra tapu müdürlüğünde resmi senet işlemleri tamamlanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 33,
+     "gecici": false,
+     "baslik": "Notere tasdik ve tescili zorunlu olmayan sözleşmeler",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Her yıl merkezi yönetim bütçe kanunuyla belirlenen parasal sınırın yüzde onunu aşmayan sözleşmelerin, notere tasdik ve tescili zorunlu değildir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 34,
+     "gecici": false,
+     "baslik": "Bedellerin ödenme şekli",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Ön izin bedeli, ihale bedelinin; birinci ve ikinci yıllar için yüzde yirmisi, üçüncü yıl için yüzde otuzu, dördüncü yıl için yüzde kırkı olarak belirlenir. Bu şekilde belirlenen ön izin bedeli ikinci, üçüncü ve dördüncü yıllar için; ihale bedeli Türkiye İstatistik Kurumunca yayımlanan Tüketici Fiyat Endeksi (TÜFE — oniki aylık ortalamalara göre yüzde değişim) oranında, tarımsal amaçlı sözleşmelerde ise ikinci ve izleyen Yıllar bedelleri, Tarım Ürünleri Üretici Fiyat Endeksi (Tarım ÜFE — oniki aylık ortalamalara göre yüzde değişim) oranında artırılması sonucunda oluşacak bedel üzerinden hesaplanır. Fiili kullanım olması halinde bu alana isabet eden ön izin bedeli, irtifak hakkı veya kullanma izni ihale bedelidir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Ön izin verilen hallerde, ilk yıl irtifak hakkı bedeli; ihale ile belirlenen bedelin ön izinde geçen süre dikkate alınarak Türkiye İstatistik Kurumunca yayımlanan Tüketici Fiyat Endeksi (TÜFE — oniki aylık ortalamalara göre yüzde değişim) oranında, tarımsal amaçlı sözleşmelerde ise ikinci ve izleyen yıllar bedelleri, Tarım Ürünleri Üretici Fiyat Endeksi (Tarım ÜFE — oniki aylık ortalamalara göre yüzde değişim) oranında artırılınası suretiyle tespit edilecek bedeldir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) İkinci ve daha sonraki yıllar için irtifak hakkı bedelleri, bir önceki yıl irtifak hakkı bedelinin, Türkiye İstatistik Kurumunca yayımlanan Tüketici Fiyat Endeksi (TÜFE — oniki aylık ortalamalara göre yüzde değişim) oranında, tarımsal amaçlı sözleşmelerde ise ikinci ve izleyen yıllar bedelleri, Tarım Ürünleri Üretici Fiyat Endeksi (Tarım ÜFE — oniki aylık ortalamalara göre yüzde değişim) oranında artırılması suretiyle bulunacak bedeldir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) İlk yıl irtifak hakkı ve ön izin bedelleri ihalenin onaylanmasına ilişik kararın müşteriye tebliğ tarihinden itibaren onbeş gün içerisinde peşin olarak ödenir. Müteakip yıllar irtifak hakkı bedelleri ise, sözleşmede belirtilen tarihte peşin olarak ödenir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 35,
+     "gecici": false,
+     "baslik": "Vadesinde ödenmeyen bedeller ve hasılat payları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Vadesinde ödenmeyen irtifak hakkı bedelleri ve/veya hasılat payları ve diğer alacaklara diğer alacaklara, Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 51 maddesine göre belirlenen oranda gecikme faizi uygulanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 36,
+     "gecici": false,
+     "baslik": "Kesin teminat",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Taahhüdün, sözleşme ve şartname hükümlerine uygun olarak yerine getirilmesini sağlamak amacıyla, sözleşme yapılmasından önce veya İrtifak hakkı tesisinde, idare ile müşteri arasında sözleşme imzalanmaksızın irtifak hakkına ilişkin hükümler, doğrudan tapu müdürlüğünde düzenlenen resmi senet düzenlemeden, müşteriden ihale bedeli üzerinden %6 oranında kesin teminat alınır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Müşterinin kesin teminat vermemesi durumunda, protesto çekmeye ve hüküm almaya gerek kalmaksızın ihale bozulur ve varsa geçici teminat gelir kaydedilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Verilen kesin teminat, teminat olarak kabul edilen diğer değerlerle değiştirilebilir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) Sözleşmenin yapılmasından sonra varsa geçici teminat iade edilir ya da sözleşme ile belirtilmiş ise kesin teminata dönüştürülebilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 37,
+     "gecici": false,
+     "baslik": "Kesin teminatın geri verilmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Kesin teminat, taahhüdün sözleşme ve şartname hükümlerine uygun biçimde yerine getirildiği anlaşıldıktan ve müşterinin bu işten dolayı İdareye herhangi bir borcunun olmadığı tespit edildikten sonra Sosyal Güvenlik Kurumundan ilişiksiz belgesinin getirilmesi halinde, müşteriye iade edilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 38,
+     "gecici": false,
+     "baslik": "Sözleşme yapılmasında yüklenicinin görev ve sorumluluğu",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Sözleşme yapılması gerekli olan hallerde müşteri, onaylanan ihale kararının bildirilmesini izleyen günden itibaren onbeş gün içinde kesin teminatı vererek, İdarece düzenlenecek sözleşmeyi imzalamak zorundadır. Yüklenici, zorunlu ise aynı süre içinde sözleşmeyi notere tasdik ve tescil ettirerek idareye vermekle hükümlüdür. İrtifak hakkına ilişkin sözleşmelerde ise tapuda düzenlenen resmi senedi onbeş gün içinde idareye vermekle yükümlüdür.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Yüklenici aynı süre içinde ihale bedelini, varsa yükleniciye ait bulunan vergi, resim ve harçları yatırması, diğer giderleri ödemesi ve varsa diğer yükümlülükleri yerine getirmesi gerekir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Bu zorunluluklara uyulmadığı takdirde, protesto çekmeye ve hüküm almaya gerek kalmaksızın ihale bozulur ve varsa geçici teminat gelir kaydedilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 39,
+     "gecici": false,
+     "baslik": "Taşınmazların yüklenici tarafından adına tescil ettirilmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bedeli, vergi, resim, harç ve diğer masrafları ödemiş olmak şartıyla, yüklenici, şartnamede yazılı süre içinde taşınmaz malları namına tescil ettirmeye mecburdur. Aksi takdirde müşteri, vukua gelecek hasar, zarar, fuzuli işgal ve diğer sebeplerle Üniversiteden bir talepte bulunamaz.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 40,
+     "gecici": false,
+     "baslik": "İdarenin görev ve sorumluluğu",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "İdare, bu Yönergenin 38 nci maddesinde belirtilen süre içinde sözleşme yapılması hususunda kendisine düşen görevleri yapmak ve irtifak hakkı kurulan taşınmazları teslim etmekle yükümlüdür. Bu yükümlülüğün yerine: getirilmemesi halinde yüklenici, sürenin bitiminden itibaren onbeş gün içinde, on gün müddetli bir noter ihtarnamesiyle bildirmek şartıyla taahhüdünden vazgeçebilir. Bu takdirde teminat geri verilir. Yüklenici, ihaleye girmek ve teminat vermek için yaptığı masrafları istemeye hak kazanır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Tebligatın 29 ncu maddedeki sürede yapılmamasından dolayı Üniversitenin zararına sebep olanlar hakkında kanuni işlem yapılır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 41,
+     "gecici": false,
+     "baslik": "Yüklenicinin sözleşme yükümlülüklerine aykırı davranması",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Sözleşme yapıldıktan sonra yüklenicinin taahhüdünden vazgeçmesi veya taahhüdünü, şartname ve sözleşme hükümlerine uygun olarak yerine getirmemesi, üzerinde irtifak hakkı kurulan taşınmazı sözleşmesinde öngörülen amaç dışında kullanması ve İdarenin en az otuz gün süreli ve nedenleri açıkça belirtilen ihtarına rağmen aynı durumu devam ettirmesi halinde, ayrıca protesto çekmeye ve hüküm almaya gerek kalmaksızın kesin teminatı gelir kaydedilir. Yükleniciden veya hak sahibinden cari yıl kullanma izni veya irtifak hakkı bedelinin yüzde yirmibeşi tutarında tazminat alınır ve sözleşme feshedilerek hesabı genel hükümlere göre tasfiye edilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Gelir kaydedilen kesin teminat, yüklenicinin borcuna mahsup edilemez.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 42,
+     "gecici": false,
+     "baslik": "Sözleşmenin devri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "İhale süresi ile sınırlı olmak şartıyla sözleşme, ita amirinin yazılı izni ile başkasına devredilebilir veya sözleşmeye ortak alınabilir. Ancak, devralacak veya ortak olacak olanlarda ilk ihaledeki şartlar aranır. İzinsiz devir yapılması veya ortak alınması halinde sözleşme idare tarafından haklı nedenle fesih sebebi yapılarak feshedilir ve müşteri hakkında bu Yönergenin 41 inci maddesi hükümleri uygulanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 43,
+     "gecici": false,
+     "baslik": "Yüklenicinin ölümü",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Yüklenicinin ölümü halinde, ita amirinin onayıyla, ölüm tarihinden itibaren otuz gün içinde kesin teminatın yenilenmesi şartıyla kanuni mirasçılardan istekli olanlara sözleşme devredilebilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Aksi halde yüklenicinin İdareye borcu varsa mahsup edildikten sonra teminatı kanuni mirasçılarına verilebilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 44,
+     "gecici": false,
+     "baslik": "Yüklenicinin iflası hali",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Yüklenicinin iflas etmesi halinde sözleşme feshedilir. Bundan bir zarar doğarsa bu Yönergenin 41 inci maddesine göre işlem yapılır, Yüklenicinin ağır hastalığı, tutukluluk veya mahkumiyeti hali",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 45,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Yüklenici, sözleşmenin yerine getirilmesine engel olacak derecede sağlık raporu ile belirlenecek ağır hastalık, tutukluluk veya hürriyeti bağlayıcı bir ceza nedeniyle taahhüdünü yerine getiremeyecek duruma düşerse, bu hallerin oluşundan itibaren otuz gün içinde İdarenin kabul edeceği birini vekil tayin etmek şartıyla taahhüdüne devam edebilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Yüklenici, kendi serbest iradesi ile vekil tayin etmek imkanından mahrumsa, yerine ilgililerce aynı süre içinde genel hükümlere göre bir kayyım tayin edilmesi istenebilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Yukarıdaki hükümlerin uygulanamaması halinde sözleşme feshedilir, Bundan bir zarar doğarsa bu Yönergenin 41 inci maddesine göre işlem yapılır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 46,
+     "gecici": false,
+     "baslik": "Yüklenicinin birden fazla olması hali",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Birden fazla gerçek veya tüzel kişi tarafından müşterek ve müteselsil sorumluluk esasına göre yapılan taahhütlerde, yüklenicilerden birinin ölümü, iflası, tutuklu veya mahkum olması gibi haller sözleşmenin devamına engel olmaz, Kalan yüklenicinin devam etmek istememesi halinde sözleşme feshedilebilir, teminat mektubu borçların mahsubu ile iade edilir ve 51.maddenin 3.bendi uygulanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 9,
+   "baslik": "BEŞİNCİ BÖLÜM",
+   "altBaslik": "Ön İzin, İrtifak Hakkı İzin alınması",
+   "maddeler": [
+    {
+     "no": 47,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversite taşınmazları üzerinde ön izin verilmesi, irtifak hakkı kurulmasından önce Üniversite Yönetim Kurulundan izin alınır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 48,
+     "gecici": false,
+     "baslik": "Ön izin verilmesi ve süre",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İrtifak hakkı ihalesi sonucunda, yapılacak yatırım için ön izne ihtiyaç duyulması halinde, lehine irtifak hakkı tesis edilecek yatırımcıya; fiili kullanım olmaksızın tescil, ifraz, tevhit, terk ve benzeri işlemlerin yapılması veya imar planının yaptırılması, değiştirilmesi ya da uygulama projelerinin hazırlanması ve onaylatılması gibi işlemlerin yerine getirilebilmesi için, bir yıla kadar ön izin verilir. Bu süre içerisinde belirtilen işlemlerin tamamlanamaması durumunda, buna ilişkin belgelerle birlikte ve bu işlemlerin tamamlanmama nedenleri de belirtilmek suretiyle talep edilmesi ve talebin idare tarafında uygun görülmesi halinde bu süre bedeli karşılığında bir yıl uzatılabilir. Verilen ve uzatılan ön izin süreleri içinde de belirtilen işlemleri kendi kusurları dışından kaynaklanan ve/veya idarece kabul edilebilir sebeplerle yerine getiremeyenlere; talep etmeleri ve bu talebin idare tarafından uygun görülmesi halinde birer yıllık olmak üzere iki yıl süre daha verilebilir, Verilen ve uzatılan ön izin sürelerinin toplamı dört yılı geçemez.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Ön izin süresi içerisinde yükümlülüklerin yerine getirilmesi halinde, bu Yönergenin 34 üncü maddesinin ikinci fıkrası uyarınca tespit edilecek bedel üzerinden İrtifak Hakkı Sözleşmesinin düzenlenmesi suretiyle irtifak hakkı tesis edilir. Ancak, ön izin süresi bitmeden önce irtifak hakkı kurulmasının talep edilmesi halinde, ön izin sözleşmesinde öngörülen yükümlülüklerin yerine getirilmiş olması kaydıyla, ön izin süresinin kalan kısmına ilişkin bedel, kurulacak irtifak hakkı bedelinden mahsup edilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Ön izin süresi içinde yükümlülüklerin ilgilinin kusuru dışında yerine getirilmesinin mümkün olamayacağının anlaşılması halinde, İdareye yapılacak başvuru üzerine sözleşme feshedilir ve teminat ile kalan süreye ilişkin ön izin bedeli iade edilir. Ön izin hak sahibi tarafından faydalı ve zaruri işlerin bedeli talep edilemez.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) Önizin sahibinin sözleşme süresi sona ermeden taahhüdünden vazgeçmesi halinde, İdarece sözleşme feshedilir. Bu durumda teminatı gelir kaydedilir ve kalan süreye ilişkin ön izin bedeli iade edilmez. Ön izin hak sahibi tarafından faydalı ve zaruri işlerin bedeli talep edilemez.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(5) Ön izin verilmesi amacıyla ayrı bir ihale yapılmaz.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 49,
+     "gecici": false,
+     "baslik": "İrtifak hakkı kurulması",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Üniversitenin özel mülkiyetindeki taşınmazlar üzerinde 22.11.2001 tarihli ve 4721 sayılı Türk Medeni Kanununa göre en fazla otuzdokuz yıla kadar, oturma hakkı hariç olmak üzere, taşınmazın değerini artıracak, üniversiteye sürekli ve düzenli gelir sağlayacak projeler, işler için ilgili mercilerden izin alınarak irtifak hakkı kurulabilir. Bu taşınmazlar üzerinde kural olarak taşınmaz yükü ve taşınmaz rehni tesis edilemez. Ancak Türk Medeni Kanununun 826 ncı maddesi hükümleri uyarınca, sözleşmede belirtilmek sureti ile irtifak hakkı üçüncü kişilere devir ve temlik edilebilir. Medeni Kanun Hükümleri ve irtifak hakkı süresi dikkate alınarak üzerinde bankalar, finans kuruluşları ve diğer ilgililer lehine ipotek tesis edilebilir. İrtifak hakkı tesisinde irtifak hakkı şartnamesi düzenlenir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) İrtifak hakkı lehtarının kusuru dışında kamudan kaynaklanan, hakkın tamamen kullanılmasını ve işin yürütülmesini en az otuz gün süreyle engelleyen hukuki veya fiili bir imkansızlık durumunun ortaya çıkması ya da mücbir sebeplerin varlığı halinde, irtifak hakkı lehtarının talebi üzerine irtifak hakkı süresi, kamudan kaynaklanan fiili veya hukuki imkansızlık durumunun veya mücbir sebeplerin ortadan kalkmasına kadar geçecek süre kadar dondurulur. Dondurulan süre için bedel alınınaz. Sürenin yeniden işlemeye başladığı tarihte alınacak bedel, dondurulan yıl bedelinin geçen süre kadar sözleşmesinde belirtilen oranda artırılması suretiyle tespit edilir. Ancak, dondurulan yıl için ödenmiş olan bedelin dondurulan süreye isabet eden kısını sözleşmesinde belirtilen oranda artırılmak suretiyle yeni tespit edilen bedelden mahsup edilir. Dondurulan süre sözleşme süresine eklenir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) İrtifak hakkı kurulmasında ilgili kanunlar ve diğer ilgili mevzuattaki hükümler saklıdır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "4721 sayılı Türk Medeni Kanunu",
+       "no": "4721",
+       "ad": "Türk Medeni Kanunu",
+       "kaynakMadde": 49
+      }
+     ]
+    },
+    {
+     "no": 50,
+     "gecici": false,
+     "baslik": "Hasılattan pay alınması",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İrtifak hakkı kurulan Üniversite taşınmazı üzerinde yapılacak tesisin bizzat hak lehtarınca işletilmesi hâlinde, irtifak bedeline ilaveten bu tesisin işletilmesinden elde edilen toplam yıllık cironun yüzde biri oranında pay alınır. İrtifak hakkı lehtarı veya kullanma izni sahibinin bu yerler üzerinde yürüttüğü faaliyetin niteliği gereği toplam yıllık hasılatının tespit edilememesi durumunda; hak lehtarından, cari yıl irtifak hakkı veya kullanma izni bedelinin yüzde yirmisi hasılat payı olarak alınır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) İrtifak hakkı kurulan Üniversite taşınmazı üzerinde bulunan tesisin tamamının veya bir kısmının hak lehtarınca üçüncü kişilere kiraya verilmesi hâlinde; hak lehtarından irtifak bedeline ilaveten brüt kiranın yüzde biri oranında, kiracıdan/kiracılardan ise, tesisin işletilmesinden elde edilecek toplam yıllık hasılattan hak lehtarına ödenen kira bedeli düşüldükten sonra, kalan tutar üzerinden yüzde bir oranında ayrıca pay alınır. Brüt kira bedeli tespitinde rayiç kira bedelleri, yıllık hasılat hesabında bilanço ve gerçek gelir dikkate alınır. Ancak, tesisin bizzat hak lehtarınca işletilmesine veya üçüncü kişilere kiraya verildiğine bakılmaksızın bu maddede ve ilgili mevzuatında belirtilen indirim ve muafiyetler ayrıca dikkate alınır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Hak lehtarı ile kiracılar arasında düzenlenen kira sözleşmesinin bir örneği ile bunlardan alınacak kira/hasılat paylarının ödeneceğinin kabul ve taahhüt edildiğine dair taahhütnameler kiralama işleminin yapıldığı tarihten itibaren bir ay içerisinde İdareye verilir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) Hak lehtarı ve kiracılara ait olan yıllık hasılatı gösteren ve ilgili vergi dairesine yıllık beyanname ekinde verilen gelir tablosu, 01.06.1989 tarihli ve 3568 sayılı Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanununa göre yetkili kılınanlara tasdik ettirilerek, her yılın yıllık beyanname verme dönemini takip eden ay içinde ilgili defterdarlığa/mal müdürlüğüne verilir ve kira/hasılat payları aynı süre içerisinde ilgili muhasebe birimine yatırılır. Kiracılardan alınamayan hasılat payları hak lehtarından alınır.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(5) İrtifak hakkı kurulan taşınmazın üzerinde yürütülen faaliyetle ilgili olarak toplam yıllık hasılatın tespitinde; ilgili mevzuat hükümleri uygulanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "3568 sayılı Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu",
+       "no": "3568",
+       "ad": "Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu",
+       "kaynakMadde": 50
+      }
+     ]
+    },
+    {
+     "no": 51,
+     "gecici": false,
+     "baslik": "İrtifak haklı sözleşmesinin sona ermesi veya feshi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İrtifak hakkı ve kullanma izni sözleşmesi, sözleşme süresinin bitiminde sona erer.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Sözleşme hükümlerine aykırı davranılması, taşınmazın sözleşmede öngörülen amaç dışında kullanılması veya adına kullanma izni verilen ya da lehine irtifak hakkı kurulan tarafından talep edilmesi hâlinde sözleşme İdarece feshedilir. Bu durumda, izin sahibinden veya hak lehtarından cari yıl kullanma izni veya irtifak hakkı bedelinin yüzde yirmibeşi tutarında tazminat alınır ve ayrıca, alınan teminatlar Üniversiteye gelir kaydedilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) İrtifak hakkı sözleşmesinin sona ermesi veya feshedilmesi halinde, özel hükümler saklı kalmak kaydıyla, taşınmazın üzerindeki tüm yapı ve tesisler sağlam ve işler durumda tazminat veya bedel Gİ ödenmeksizin Üniversiteye intikal eder ve bundan dolayı lehine irtifak hakkı kurulan tarafından veya üçüncü kişilerce her hangi bir hak ve talepte bulunulamaz.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 11,
+   "baslik": "BİRİNİ BÖLÜM",
+   "altBaslik": "İhale İşlerinde Yasaklar Yasak fiil ve davranışlar",
+   "maddeler": [
+    {
+     "no": 52,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İhale işlemlerinin hazırlanması, yürütülmesi ve sonuçlandırılması sırasında;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Hile, desise, vaat, tehdit, nüfuz kullanma ve çıkar sağlama suretiyle veya başka yollarla ihaleye ilişkin işlemlere fesat karıştırmak veya buna teşebbüs etmek,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Açık teklif veya pazarlık usulü ile yapılan ihalelerde isteklileri tereddüde düşürecek veya rağbeti kıracak söz söylemek ve istekliler arasında anlaşmaya çağrıyı ima edecek işaret ve davranışlarda bulunmak veya ihalenin doğruluğunu bozacak biçimde görüşme ve tartışma yapmak,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) ihale işlemlerinde sahte belge veya sahte teminat kullanmak veya kullanmaya teşebbüs etmek, taahhüdünü kötü niyetle yerine getirmemek, taahhüdünü yerine getirirken İdareye zarar verecek işler yapmak veya işin yapılması ya da teslimi sırasında hileli malzeme, araç veya usuller kullanmak, yasaktır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 53,
+     "gecici": false,
+     "baslik": "İhalelere katılmaktan geçici yasaklama",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İdare; bu Yönergenin 52 nci maddesinde belirtilen fiil ve davranışlar, ihale safhasında vaki olmuşsa bunları yapanları ihaleye iştirak ettirmez.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Ayrıca, üzerine ihale yapıldığı halde usulüne göre sözleşme yapmayan istekliler ile sözleşme yapıldıktan sonra taahhüdünden vazgeçen ve mücbir sebepler dışında taahhüdünü sözleşme ve şartname hükümlerine uygun olarak yerine getirmeyen müşteriler hakkında da, ilgili mevzuat hükümlerine göre haklarında bir yıla kadar bütün ihalelere katılmaktan yasaklama kararı verilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Yasaklama kararları, Resmi Gazete”de ilan ettirilir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) Haklarında yasaklama işlemi yapılmış kişilerin sermayesinin çoğunluğuna sahip bulunduğu tüzel kişilere de aynı müeyyide uygulanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 12,
+   "baslik": "İKİNCİ BÖLÜM",
+   "altBaslik": "Sorumluluk Görevlilerin sorumluluğu",
+   "maddeler": [
+    {
+     "no": 54,
+     "gecici": false,
+     "baslik": "Sorumluluk Görevlilerin sorumluluğu",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "İhale komisyonu başkanı ve üyeleri ile diğer ilgililerin, görevlerini kanuni gereklere göre tarafsizlıkla yapmadıkları veya taraflardan birinin zararına yol açacak ihmal veya kusurlu hareketlerde bulunduklarının tespiti halinde, haklarında ceza kovuşturması saklı olmak üzere disiplin cezası uygulanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 14,
+   "baslik": "BİRİNCİ BÖLÜM",
+   "altBaslik": "Çeşitli Hükümler Kullanılacak formlar",
+   "maddeler": [
+    {
+     "no": 55,
+     "gecici": false,
+     "baslik": "Çeşitli Hükümler Kullanılacak formlar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Yönergede yer alan işlere ait gerekli görülecek formlar İdarece ayrıca hazırlanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 56,
+     "gecici": false,
+     "baslik": "Hüküm bulunmayan hususlar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu Yönergede hüküm bulunmayan hallerde;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) 11.01.2011 tarihli ve 6098 sayılı Türk Borçlar Kanunu ilgili hükümleri,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Yapılacak tebligatlar hakkında 11.02.1959 tarihli 7201 sayılı Tebligat Kanunu ve 20.08.1959 tarihli ve 4/12059 sayılı Bakanlar Kurulu Kararıyla yürürlüğe konulan Tebligat Tüzüğü hükümleri,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Diğer hallerde 2886 sayılı Kanunun ilgili hükümleri ve irtifak hakkına yönelik olarak çıkarılan Milli Emlak Genel Tebliğleri ve ilgili diğer mevzuat hükümleri uygulanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "6098 sayılı Türk Borçlar Kanunu",
+       "no": "6098",
+       "ad": "Türk Borçlar Kanunu",
+       "kaynakMadde": 56
+      },
+      {
+       "tip": "sayili",
+       "ham": "7201 sayılı Tebligat Kanunu",
+       "no": "7201",
+       "ad": "Tebligat Kanunu",
+       "kaynakMadde": 56
+      },
+      {
+       "tip": "sayili",
+       "ham": "12059 sayılı Bakanlar Kurulu Kararı",
+       "no": "12059",
+       "ad": "Bakanlar Kurulu Kararı",
+       "kaynakMadde": 56
+      },
+      {
+       "tip": "sayili",
+       "ham": "2886 sayılı Kanunun ilgili hükümleri ve irtifak hakkına yönelik olarak çıkarılan Milli Emlak Genel Tebliğle",
+       "no": "2886",
+       "ad": "Kanunun ilgili hükümleri ve irtifak hakkına yönelik olarak çıkarılan Milli Emlak Genel Tebliğle",
+       "kaynakMadde": 56
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sira": 15,
+   "baslik": "İKİNCİ BÖLÜM",
+   "altBaslik": "Son Hükümler Yürürlük",
+   "maddeler": [
+    {
+     "no": 57,
+     "gecici": false,
+     "baslik": "Son Hükümler Yürürlük",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu Yönerge İstanbul Teknik Üniversitesi Senatosunda kabul edildiği tarihte yürürlüğe girer.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 58,
+     "gecici": false,
+     "baslik": "Yürütme",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu Yönerge hükümlerini İstanbul Teknik Üniversitesi Rektörü yürütür.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  }
+ ],
+ "atiflar": [
+  {
+   "tip": "sayili",
+   "ham": "2547 sayılı Yükseköğretim Kanunu",
+   "no": "2547",
+   "ad": "Yükseköğretim Kanunu",
+   "kaynakMadde": 2
+  },
+  {
+   "tip": "sayili",
+   "ham": "2886 sayılı Devlet İhale Kanunu",
+   "no": "2886",
+   "ad": "Devlet İhale Kanunu",
+   "kaynakMadde": 2
+  },
+  {
+   "tip": "sayili",
+   "ham": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu",
+   "no": "5018",
+   "ad": "Kamu Mali Yönetimi ve Kontrol Kanunu",
+   "kaynakMadde": 2
+  },
+  {
+   "tip": "sayili",
+   "ham": "2886 sayılı Kanun ile diğer kanunla",
+   "no": "2886",
+   "ad": "Kanun ile diğer kanunla",
+   "kaynakMadde": 7
+  },
+  {
+   "tip": "sayili",
+   "ham": "6362 sayılı Sermaye Piyasası Kanunu",
+   "no": "6362",
+   "ad": "Sermaye Piyasası Kanunu",
+   "kaynakMadde": 11
+  },
+  {
+   "tip": "sayili",
+   "ham": "4721 sayılı Türk Medeni Kanunu",
+   "no": "4721",
+   "ad": "Türk Medeni Kanunu",
+   "kaynakMadde": 49
+  },
+  {
+   "tip": "sayili",
+   "ham": "3568 sayılı Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu",
+   "no": "3568",
+   "ad": "Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu",
+   "kaynakMadde": 50
+  },
+  {
+   "tip": "sayili",
+   "ham": "6098 sayılı Türk Borçlar Kanunu",
+   "no": "6098",
+   "ad": "Türk Borçlar Kanunu",
+   "kaynakMadde": 56
+  },
+  {
+   "tip": "sayili",
+   "ham": "7201 sayılı Tebligat Kanunu",
+   "no": "7201",
+   "ad": "Tebligat Kanunu",
+   "kaynakMadde": 56
+  },
+  {
+   "tip": "sayili",
+   "ham": "12059 sayılı Bakanlar Kurulu Kararı",
+   "no": "12059",
+   "ad": "Bakanlar Kurulu Kararı",
+   "kaynakMadde": 56
+  },
+  {
+   "tip": "sayili",
+   "ham": "2886 sayılı Kanunun ilgili hükümleri ve irtifak hakkına yönelik olarak çıkarılan Milli Emlak Genel Tebliğle",
+   "no": "2886",
+   "ad": "Kanunun ilgili hükümleri ve irtifak hakkına yönelik olarak çıkarılan Milli Emlak Genel Tebliğle",
+   "kaynakMadde": 56
+  }
+ ]
+}

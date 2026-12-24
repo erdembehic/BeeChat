@@ -1,0 +1,1201 @@
+{
+ "meta": {
+  "mevzuatNo": "bap-yonerge",
+  "tur": "esas",
+  "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ BİLİMSEL ARAŞTIRMA PROJELERİ UYGULAMA YÖNERGESİ",
+  "kaynak": "https://yaziisleri.itu.edu.tr/docs/librariesprovider22/default-document-library/istanbul-teknik-%C3%BCniversitesi-bilimsel-ara%C5%9Ft%C4%B1rma-projeleri-uygulama-y%C3%B6nergesi---855.pdf?sfvrsn=65b5ae33_0",
+  "senato": "29.02.2024 / 855",
+  "erisim": "24.12.2026"
+ },
+ "bolumler": [
+  {
+   "sira": 1,
+   "baslik": "BİRİNCİ BÖLÜM",
+   "altBaslik": "AMAÇ, KAPSAM VE DAYANAK Amaç ve Kapsam",
+   "maddeler": [
+    {
+     "no": 1,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu yönerge; İstanbul Teknik Üniversitesi’nin öğretim üyeleri ile doktora ya da sanatta yeterlik eğitimini tamamlamış araştırmacıları tarafından yönetilen bilimsel araştırma projesi tekliflerinin değerlendirilmesi, kabulü, desteklenmesi, bunlara ilişkin hizmetlerin yürütülmesi, izlenmesi ve sonuçlarının değerlendirilmesi ile ulusal veya uluslararası kuruluşlar tarafından desteklenen projelere kaynak aktarımının yapılmasıyla ilgili usul ve esasları düzenlemek amacıyla hazırlanmıştır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 2,
+     "gecici": false,
+     "baslik": "Dayanak",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu yönerge; “2547 Sayılı Yükseköğretim Kanunu’nun 4684 Sayılı Kanun’la değişik 58.maddesi” ile “Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmelik” hükümlerine dayanılarak düzenlenmiştir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "2547 Sayılı Yükseköğretim Kanunu",
+       "no": "2547",
+       "ad": "Yükseköğretim Kanunu",
+       "kaynakMadde": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sira": 2,
+   "baslik": "İKİNCİ BÖLÜM",
+   "altBaslik": "TANIMLAR",
+   "maddeler": [
+    {
+     "no": 3,
+     "gecici": false,
+     "baslik": "TANIMLAR",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu yönergede geçen tanımlar aşağıda belirtilmiştir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a. Araştırmacı: Bilimsel araştırma projesinin yürütülebilmesi için proje yürütücüsü tarafından proje ekibinde yer verilen; öğretim üyeleri ve öğretim elemanları, proje konusu ile ilgili lisans ve/veya lisansüstü öğrenim görmekte olan öğrenciler ile eğitimlerini tamamlamış olup uzmanlığı nedeniyle projede görev verilen kişilerdir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b. Bilimsel Araştırma Projesi: Tamamlandığında sonuçları ile alanında bilime katkı yapması, ülkenin teknolojik, ekonomik, sosyal ve kültürel kalkınmasına katkı sağlaması beklenen bilimsel içerikli, yükseköğretim kurumu içi ve/veya dışı, ulusal ve/veya uluslararası kurum ya da kuruluşların katılımlarıyla da yapılabilecek projeler ile bilim insanı yetiştirme ve araştırma altyapısı kurma ve geliştirme projeleridir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c. Bilimsel Araştırma Projeleri (BAP) Koordinasyon Birimi: Bilimsel Araştırma Projeleri Komisyonu’nun sekretarya hizmetlerinin yürütülmesi, bütçe ödeneklerinin özel hesaba aktarılması, özel hesaba ilişkin iş ve işlemlerin yürütülmesi ve yükseköğretim kurumu araştırmacılarının görev aldığı ulusal ve uluslararası organizasyonlarca desteklenen projelerin ilgili mevzuatla belirlenen süreçlerinin yürütülmesi, izlenmesi ve üst yöneticinin bilimsel araştırma projeleri ile ilgili olarak vereceği diğer görevleri ilgili birimlerle koordine halinde yürütmekle sorumlu birimdir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç. BAP Komisyonu: Bilimsel araştırma projelerinin değerlendirilmesi, kabulü, desteklenmesi, teşvik ve koordine edilmesi, yükseköğretim kurumu araştırma performansının artırılması için tedbirler alınması ile araştırma performansının ölçülmesi, değerlendirilmesi ve araştırma politikalarının belirlenmesiyle ilgili faaliyetlerin yürütülmesi ve üst yöneticinin bilimsel araştırmalarla ilgili olarak vereceği diğer görevleri yürütmek amacıyla oluşturulan komisyondur.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d. BAP Komisyonu Başkanı: Komisyona yükseköğretim kurumu adına başkanlık etmekten ve komisyon faaliyetlerinin yürütülmesinden sorumlu, üst yönetici tarafından öğretim üyeleri arasından görevlendirilen ve üst yöneticiye karşı sorumlu olan öğretim üyesidir.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e. BAP Koordinasyon Birimi Koordinatörü: Bilimsel Araştırma Projeleri Koordinasyon Birimi’nin faaliyetlerinin yükseköğretim kurumu adına yürütülmesinden sorumlu, üst yönetici tarafından memuriyet veya çalışma unvanına bağlı kalmaksızın, bilimsel araştırma projelerine ait faaliyetleri, ilgili Yönetmelikte belirtilen usule uygun şekilde yapabilecek bilgi ve niteliklere sahip personel arasından görevlendirilen ve üst yöneticiye karşı sorumlu kişidir.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "f. Bursiyer: İstanbul Teknik Üniversitesi’nde yürütülen bilimsel araştırma projelerinde burslu görevlendirilecek tezli yüksek lisans veya doktora programlarındaki öğrencidir.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "g. Doktora Sonrası Araştırmacı: Devlet yükseköğretim kurumlarının uygulama/araştırma merkezlerinde ve araştırma enstitülerinde sadece Ar-Ge faaliyetlerinde bulunmak veya öğretim üyelerinin yürüttükleri Ar-Ge kapsamındaki projelere yardımcı olmak üzere görevlendirilen doktora unvanına sahip araştırmacılardır.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "ğ. Gerçekleştirme görevlisi: Özel hesap kapsamında yapılacak harcamalarda harcama yetkilisinin talimatı üzerine işin yaptırılması, mal veya hizmetin alınması, teslim almaya ilişkin işlemlerin yapılması, belgelendirilmesi ve ödeme için gerekli belgelerin hazırlanması ve kontrolü görevlerini yürütmek üzere harcama yetkilisi tarafından görevlendirilen kişilerdir.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "h. Harcama Yetkilisi: Özel hesaptan harcama yetki ve sorumluluğuna sahip bilimsel araştırma projeleri koordinasyon birimi koordinatörüdür.",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "ı. Kaynak Aktarımı: Ulusal veya uluslararası kurum ve kuruluşlar tarafından desteklenen bilimsel araştırma projelerinde kullanılmak üzere, proje bedelinin yüzde otuzunu aşmaması kaydıyla komisyon tarafından önerilen ve üst yönetici tarafından onaylanan nakdi veya ayni katkıdır.",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "i. Öncelikli Araştırma Alanları: Bilim, Teknoloji ve Yenilik Kurulu, İstanbul Teknik Üniversitesi Yönetim Kurulu ve BAP Komisyonu’nun önerileri de dikkate alınarak Rektör tarafından belirlenecek öncelikli araştırma alanlarıdır.",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "j. Özel Hesap: Yükseköğretim kurumları bütçelerinde bilimsel ve teknolojik araştırma hizmetleri için öz gelir ve hazine yardımı karşılığı olarak tefrik edilen bilimsel araştırma projelerine ilişkin ödeneklerin, ilgisine göre cari veya sermaye ekonomik kodlarından tahakkuka bağlanmak suretiyle aktarıldığı 7/3/2019 tarihli ve 810 sayılı Cumhurbaşkanı Kararıyla yürürlüğe konulan Kamu Haznedarlığı Yönetmeliği hükümleri çerçevesinde muhasebe birimi adına açtırılan banka hesabıdır.",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "k. Proje Değerlendirmesi Yapacak Uzman: Yükseköğretim kurumu içinden veya dışından, ilgili bilimsel araştırma projesi alanında uzman ve en az doktora derecesine sahip hakemdir.",
+       "bentler": []
+      },
+      {
+       "no": 16,
+       "metin": "l. Proje Ekibi: Proje yürütücüsü ve araştırmacılarıdır.",
+       "bentler": []
+      },
+      {
+       "no": 17,
+       "metin": "m. Proje Protokolü: Desteklenmesine karar verilen projeler için Rektör veya görevlendireceği Rektör Yardımcısı ile proje ekibi tarafından imzalanan, projelerin yürütülmesi, sonuçlandırılması ve proje sonuçlarının yayımlanması gibi hususlarda uyulacak ilke, usul ve sorumlulukların belirtildiği sözleşme protokolüdür.",
+       "bentler": []
+      },
+      {
+       "no": 18,
+       "metin": "n. Proje Sözleşmesi: Üniversite-Kamu-Sanayi-Özel Sektör İş Birliği Projesi taraflar arasında imzalanan, proje detaylarının yer aldığı ve üniversite adına üst yöneticinin imzaladığı sözleşmedir.",
+       "bentler": []
+      },
+      {
+       "no": 19,
+       "metin": "o. Proje Yürütücüsü: Projeyi teklif eden, hazırlanmasından ve yürütülmesinden sorumlu olan İstanbul Teknik Üniversitesi öğretim üyeleri ile doktora ya da sanatta yeterlik eğitimini tamamlamış olan kurum mensubu araştırmacılardır.",
+       "bentler": []
+      },
+      {
+       "no": 20,
+       "metin": "ö. Senato: İstanbul Teknik Üniversitesi Senatosu’dur.",
+       "bentler": []
+      },
+      {
+       "no": 21,
+       "metin": "p. Üst Yönetici: Yükseköğretim kurumu rektörüdür.",
+       "bentler": []
+      },
+      {
+       "no": 22,
+       "metin": "r. YÖKSİS: Yükseköğretim Kurulu Başkanlığı ortak veri tabanıdır.",
+       "bentler": []
+      },
+      {
+       "no": 23,
+       "metin": "s. Yükseköğretim Kurumu: İstanbul Teknik Üniversitesi’dir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "tarihli_sayili",
+       "ham": "7/3/2019 tarihli ve 810 sayılı Cumhurbaşkanı Kararı",
+       "tarih": "7/3/2019",
+       "no": "810",
+       "ad": "Cumhurbaşkanı Kararı",
+       "kaynakMadde": 3
+      },
+      {
+       "tip": "sayili",
+       "ham": "810 sayılı Cumhurbaşkanı Kararı",
+       "no": "810",
+       "ad": "Cumhurbaşkanı Kararı",
+       "kaynakMadde": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sira": 3,
+   "baslik": "ÜÇÜNCÜ BÖLÜM",
+   "altBaslik": "ORGANLAR, GÖREV, YETKİ VE SORUMLULUKLAR BAP Komisyonu",
+   "maddeler": [
+    {
+     "no": 4,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "a. BAP Komisyonu, üst yönetici tarafından görevlendirilen bir komisyon başkanının başkanlığında, senatonun önerisiyle üst yönetici tarafından görevlendirilen on bir öğretim üyesinden oluşur.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "b. Üniversitenin var olan bilim dalları arasında denge gözetilmek suretiyle seçilen BAP Komisyonu üyelerinin görev süresi 4 yıldır. Görev süresi biten başkan ve komisyon üyesi aynı usulle yeniden görevlendirilebilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "c. BAP Komisyonu üyeleri; görev, yetki ve sorumluluklarını yerine getirmediklerinin tespit edilmesi halinde, Senato’nun önerisi üzerine Rektör tarafından görev süreleri dolmadan görevden alınabilirler. Herhangi bir nedenle görevinden ayrılan komisyon üyesinin yerine aynı usul ile yeni bir üye görevlendirilir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "ç. Komisyon Üyeleri başvurusu yapılan ve değerlendirilen projeler kapsamındaki tüm bilgilerin gizliliği, etik ilkelere uygun olarak hareket edilmesi ve ilgili mevzuatın gerektirdiği hususlara uygun olarak görevlerini yürütmekle sorumludur.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d. BAP Komisyonu ihtiyaç olması halinde belirleyeceği görevler kapsamında çalışmak üzere alt komisyonlar oluşturabilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 5,
+     "gecici": false,
+     "baslik": "BAP Komisyonu’nun Toplantı ve Karar Yeter Sayısı",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "BAP Komisyonu, Komisyon Başkanı’nın çağrısı üzerine toplanır. BAP Komisyonu salt çoğunlukla toplanır ve kararlar açık oylama ve oy çokluğu ile alınır. Oyların eşit olması halinde, BAP Komisyonu Başkanı’nın kullandığı oy belirleyicidir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 6,
+     "gecici": false,
+     "baslik": "BAP Komisyonunun Yetki, Görev ve Sorumlulukları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "BAP Komisyonu aşağıda belirtilen yetki, görev ve sorumlulukları yerine getirir:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a. Proje sonuçlarının yüksek katma değerli çıktılar oluşturmasını teşvik edecek ve kaynakların verimli ve etkinli bir şekilde kullanılmasını destekleyecek politikaları da göz önünde bulundurarak desteklenecek proje türlerini ve uygulama esaslarını belirler.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b. Proje başvuru takvimini hazırlar.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c. Desteklenecek proje türlerini ve uygulama esaslarını belirler.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç. Projelerle ilgili kullanılacak formları hazırlar.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d. Projeler için sağlanacak destek limitlerini belirler.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e. Desteklenmesine karar verilen projeler için kullanılacak proje protokolünü hazırlar.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "f. Proje başvurularının gerçekleştirilmesi, değerlendirilmesi, projelerin yürütülmesi, izlenmesi ve sonuçlandırılması ile ilgili uygulama usul ve esaslarını belirler.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "g. Proje başvurularını değerlendirerek karara bağlar. Gerekli gördüğü proje önerilerini uzmanlara gönderir ve gelen raporları da değerlendirerek projenin desteklenip desteklenmeyeceğine karar verir.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "ğ. Yürütülmekte olan projelerin yürütücülerinden alınan ve projelerin ilgili dönemini kapsayan ara raporları değerlendirir.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "h. Proje yürütücülerinden gelen ek süre, ek bütçe ve diğer tüm talepleri değerlendirerek karara bağlar.",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "ı. Gerekli gördüğü hallerde proje çalışmalarını yerinde inceleyebilir ve/veya konunun uzmanlarına inceletebilir, proje yürütücülerini değiştirebilir, projeyi yürürlükten kaldırabilir.",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "i. Sözleşme ve yönerge maddelerine aykırı durumlarda gerekli yaptırımlara karar verir.",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "j. Bilim, Teknoloji ve Yenilik Kurulu ile İstanbul Teknik Üniversitesi Yönetim Kurulu önerilerini dikkate alarak öncelikli araştırma alanlarını ve konularını belirler ve Rektör’e önerir.",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "k. Her yılın sonunda desteklenen, incelemeye alınan, devam eden ve tamamlanan projeler hakkında Rektörlük’e rapor sunar.",
+       "bentler": []
+      },
+      {
+       "no": 16,
+       "metin": "l. İstanbul Teknik Üniversitesi araştırma performansının artırılması için tedbirler alınması ile araştırma performansının ölçülmesi, değerlendirilmesi ve araştırma politikalarının belirlenmesiyle ilgili faaliyetleri yürütür.",
+       "bentler": []
+      },
+      {
+       "no": 17,
+       "metin": "m. Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmelik kapsamında, Rektör tarafından verilen diğer görevleri yerine getirir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 7,
+     "gecici": false,
+     "baslik": "BAP Koordinasyon Birimi Koordinatörü",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "BAP Koordinasyon Birimi Koordinatörü, üst yöneticiye karşı sorumludur.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Koordinatörün Görevleri:",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 8,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Koordinatör aşağıdaki görevleri yerine getirir:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a. BAP Koordinasyon Birimi’nin program ve faaliyetlerini ilgili mevzuat, yönerge ve BAP Komisyonu kararları doğrultusunda düzenlemek ve yürütmek.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b. Projelerle ilgili duyuruları hazırlamak, yazışmaları yapmak.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c. BAP Komisyonu toplantıları için gündemi hazırlamak.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç. BAP Komisyonu toplantılarında raportörlük yapmak.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d. BAP Koordinasyon Birimi ve BAP Komisyonu faaliyetlerinde iletişim ve koordinasyonu sağlamak.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e. Proje satın alma işlemleri ile ilgili olarak gerçekleştirme görevlisi atamak.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 4,
+   "baslik": "DÖRDÜNCÜ BÖLÜM",
+   "altBaslik": "PROJE TÜRLERİ VE KAYNAK AKTARIMI",
+   "maddeler": [
+    {
+     "no": 9,
+     "gecici": false,
+     "baslik": "PROJE TÜRLERİ VE KAYNAK AKTARIMI",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "BAP Koordinasyon Birimi tarafından desteklenen proje türleri aşağıda listelenmiştir. Bu proje türleri için başvuru koşulları, başvuruların değerlendirilmesi, projelerin yürütülmesi ve sonuçlandırılmasına yönelik ilkeler BAP Komisyonu tarafından belirlenerek duyurulur. BAP Komisyonu belirtilen bu projelerin kapsamında ve uygulama ilkelerinde değişiklik yapabilir, gerekli gördüklerini uygulamadan kaldırabilir, yeni proje türleri oluşturabilir. İTÜ’nün işbirliği yaptığı üniversiteler ve araştırma enstitüleri ile ortak araştırma projeleri yapabilmek amacıyla BAP Komisyonu yeni proje tipleri oluşturabilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a. Araştırma Başlangıç Destek Projesi (ABP): Üniversitemize son bir yıl içerisinde ilk defa atanmış bulunan öğretim üyelerinin yürütecekleri araştırmaların desteklenmesine yönelik projelerdir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b. Disiplinler Arası Araştırma Projesi (DAP): Üniversitemizde farklı disiplinlerden en az üç bölüm veya anabilim dalından öğretim üyelerinin birlikte hazırlayacağı ve yürüteceği araştırma projeleridir. Disiplinler Arası Araştırma Projeleri’nde bir proje yürütücüsü belirlenir. Bu proje türünde üniversitemiz bünyesinde farklı disiplinlerde çalışan araştırmacıların iş birliği yaparak disiplinler arası ortak çalışmaların sayısının ve kalitesinin artırılması amaçlanmaktadır.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "Disiplinler Arası Araştırma Projesi’nde katma değeri yüksek ürün/sanat eseri/tasarım elde etme potansiyeli yüksek olan projeler öncelikli olarak desteklenecektir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "c. Doktora Sonrası Araştırmacı Projesi (DOSAP): Üniversitemiz mensubu öğretim üyelerinin gerçekleştirecekleri bilimsel araştırmalarda görev yapmak üzere, doktora unvanına sahip araştırmacıların desteklenmesi için sunulan projelerdir. Bu proje türünde, yaptığı çalışmalarla bilime gelecekte uluslararası düzeyde önemli katkılarda bulunabileceğini kanıtlamış yüksek nitelikli araştırmacıların desteklenmesi amaçlanmaktadır.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "ç. Eşik Üstü Destek Projesi (EÜDEP): TÜBİTAK tarafından desteklenen projelere, 500.000 TL ve üstü bütçe ile başvuru yapmış fakat orta ve üzeri puan almasına rağmen kabul edilmeyen projelerin başvuru sahiplerinin önerebileceği proje türüdür. Bu tür projelere İstanbul Teknik Üniversitesi öğretim üyeleri ile doktora ya da sanatta yeterlik eğitimini tamamlamış araştırmacıları başvurabilir.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "d. Genel Araştırma Projeleri (GAP): İstanbul Teknik Üniversitesi öğretim üyeleri ile doktora ya da sanatta yeterlik eğitimini tamamlamış araştırmacıların bilimsel araştırma ve geliştirme faaliyetlerini içeren projelerdir. Genel Araştırma Projeleri;",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "• Mühendislik-Mimarlık",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "• Temel Bilimler",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "• Sosyal ve Beşeri Bilimler olmak üzere üç ayrı grupta değerlendirilir.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "e. Üniversite-Kamu-Sanayi-Özel Sektör İş birliği Projesi (ÜKSÖS): Üniversitemiz mensubu araştırmacıların kamu ve/veya sanayi/özel sektör kurum/kuruluşlarının katılımı ile birlikte hazırlayacakları araştırma projeleridir. Bu tür projelerde, en az bir kamu ve/veya bir sanayi/özel sektör kurum/kuruluşunun projede yer alması gerekmektedir. İş birliği yapılan kamu ve/veya sanayi/özel sektör kurum/kuruluşlarının proje bütçesine katkıda bulunması ve/veya insan kaynağı desteği sağlaması ve/veya üniversitemizde bulunmayan araştırma altyapılarını proje kapsamında kullandırması gibi ayni veya nakdi katkı sağlaması gerekmektedir. Bu tür projelerde katma değeri yüksek ürün ve/veya sınai hak elde etme potansiyeli yüksek olan projeler desteklenecektir.",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "ÜKSÖS kapsamında aşağıdaki proje başvuruları desteklenecektir:",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "• ÜKSÖS-A: 3-6 Teknoloji Hazırlık Seviyesi’ne (THS) sahip sınai hak tescili veya olumlu araştırma raporu gelmiş proje başvuruları.",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "• ÜKSÖS-B: 7-9 THS’ye sahip sınai hak tescili ve yüksek teknoloji alanlarını içeren proje başvuruları",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "f. Lisans Öğrencisi Katılımlı Araştırma Projesi (LÖKAP): Üniversitemizin lisans düzeyinde eğitim verilen birimlerinin örgün öğretim programlarına kayıtlı olan öğrencilerinin araştırma faaliyetlerine özendirilmesi ve araştırma yapmaya teşvik edilmesi amacıyla, proje takımlarına yönelik oluşturulmuş araştırma projeleridir. Bu proje türüne başvuru, proje takım danışmanı tarafından yapılır. Bu proje türüne başvuru yapılabilmesi için başvuruda bulunacak takımın proje süresi içerisinde üniversitemizi uluslararası bir organizasyonda temsil etmesi zorunludur. Bu proje türünde en az üç lisans öğrencisi araştırmacı olarak yer almak zorundadır.",
+       "bentler": []
+      },
+      {
+       "no": 16,
+       "metin": "g. Lisansüstü Tez Projesi (LTP): Lisansüstü tezlerini kapsayan ve tez danışmanı olan öğretim üyesinin öğrencileri ile yürüttüğü araştırma projeleridir. Bu kapsamda doktora tez projeleri ve yüksek lisans tez projeleri için iki ayrı destek verilmektedir. Lisansüstü Tez Projesi’nde; proje yürütücüsünün kurumdan ayrılması durumunda ve/veya eş danışmanın İTÜ mensubu olmaması durumunda, kurumdan ayrılmadan önce yerine bir proje yürütücüsü önermesi ve önerinin BAP Komisyonu tarafından kabul edilmesi gerekmektedir. Bu yolla proje yürütücüsü olan öğretim üyelerinin; lisansüstü proje kotaları, bu projeler hariç hesaplanır.",
+       "bentler": []
+      },
+      {
+       "no": 17,
+       "metin": "ğ. Öncelikli Alan Araştırma Projesi (ÖNAP): Bilim, Teknoloji ve Yenilik Kurulu ile İstanbul Teknik Üniversitesi Yönetim Kurulu önerileri dikkate alınarak BAP Komisyonu tarafından her yıl önerilen ve Rektör tarafından onaylanan beş öncelikli alanda desteklenen araştırma projeleridir. Bu destek programı için başvuru yapacak araştırmacının daha önce en az bir büyük ölçekli projeyi (TÜBİTAK 1001, 1003, AB destekli araştırma projesi veya dengi) yürütmüş ve başarıyla kapatmış olması zorunludur. Öncelikli Alan Araştırma Projesi’nde, ilgili öncelikli alanda bilimsel yenilikler getirilmesi ve proje konusunu kapsayan alana uluslararası seviyede bilimsel katkı sağlaması amaçlanmaktadır.",
+       "bentler": []
+      },
+      {
+       "no": 18,
+       "metin": "h. Yetkin Alan Araştırma Projesi (YAP): Yükseköğretim Kurulu (YÖK) Başkanlığı tarafından yürütülmekte olan Araştırma Odaklı Misyon Farklılaşması ve İhtisaslaşma Programı kapsamında yapılan alan eşleştirmesi neticesinde belirlenen, Üniversitemizin yetkin olduğu alanlarda desteklenen araştırma projeleridir.",
+       "bentler": []
+      },
+      {
+       "no": 19,
+       "metin": "ı. Performansa Dayalı Araştırma Projesi (PEDAP): Öğretim üyelerimizin akademik performansları dikkate alınarak hesaplanacak bir performans puanı üzerinden öğretim üyelerimize verilecek performans desteği projesidir. Bu proje türüyle, üniversitemizde görev yapan öğretim üyelerimizin bireysel performanslarının yükselmesi ve üniversite içi rekabetçiliğin en üst düzeyde sürdürülmesi amaçlanmaktadır.",
+       "bentler": []
+      },
+      {
+       "no": 20,
+       "metin": "i. Uluslararası Araştırma İş Birliği Projesi (UAİP): Üniversitemiz mensubu öğretim üyelerinin, BAP Komisyonu tarafından belirlenecek uluslararası derecelendirme kuruluşları tarafından ilan edilen dünyanın önde gelen üniversitelerine mensup araştırmacılarla iş birliği içerisinde yürütecekleri araştırma projeleridir. Bu proje türünde, belirlenecek uluslararası derecelendirme listesine göre genel dünya sıralamasında ilk 200’de (proje başvuru tarihinde en güncel liste dikkate alınır) veya projenin konusunu kapsayan araştırma alanında ilk 100’de (proje başvuru tarihinde en güncel liste dikkate alınır) yer alan üniversiteler ile yapılacak araştırma iş birliği projeleri desteklenir. İş birliği yapılan üniversitenin, desteklenecek proje bütçesinin en az %25’i kadar ilave bütçe ile projeye destek olması gerekir. Bu proje türü ile dünya çapında önde gelen üniversiteler ile üniversitemizin iş birliği olanaklarını arttırmak ve yüksek kalitede bilimsel çalışmalar yapılması amaçlanmaktadır.",
+       "bentler": []
+      },
+      {
+       "no": 21,
+       "metin": "j. Üstün Başarılı Bilim İnsanı Destek Projesi (ÜBİD): Üniversitemizde üstün nitelikli akademisyenlerin desteklenmesini, bilimsel olarak ulusal öncülüğünü muhafaza etmesini ve uluslararası alanda tanınırlığını artıracak araştırmacıların yetiştirilmesini hedefleyen projelerdir.",
+       "bentler": []
+      },
+      {
+       "no": 22,
+       "metin": "Bu projelere; TÜBA ve TÜBİTAK tarafından verilen Bilim, Teşvik ve Genç Bilim İnsanı ödüllerinden birini almış akademisyenler başvurabilir. Bu proje kapsamında; teçhizat, sarf malzemesi, hizmet, doktora öğrencisine burs ve seyahat gibi harcama kalemlerine destek sağlanacaktır.",
+       "bentler": []
+      },
+      {
+       "no": 23,
+       "metin": "k. Hızlı Destek Projesi (HIZDEP): İstanbul Teknik Üniversitesi öğretim üyeleri ile doktora ya da sanatta yeterlik eğitimini tamamlamış araştırmacıların yürütecekleri acil, kısa süreli, küçük bütçeli araştırma ve geliştirme projeleridir.",
+       "bentler": []
+      },
+      {
+       "no": 24,
+       "metin": "l. Eş Finansmanlı Bilimsel Araştırma Projesi (EFAP): Üniversitemiz öğretim üyelerinin yürütücü olarak görev aldığı ve nakdi eş finansman desteğinin zorunlu tutulduğu kurum dışı araştırma projeleri için kaynak aktarımı sağlanabilmesine yönelik destek projesidir. Bu kapsamda desteklenecek projelerin bilimsel araştırma projesi niteliğinde olması zorunludur. Araştırma altyapısı oluşturulması, girişimcilik, araştırmacıların ve öğrencilerin araştırma kültürünün desteklenmesine yönelik projeler, yerel kalkınma, topluma hizmet, mesleki eğitim, sosyal sorumluluk ve benzeri amaçlara yönelik projeler, Avrupa Birliği katılım öncesi mali yardım vb.",
+       "bentler": []
+      },
+      {
+       "no": 25,
+       "metin": "projeler için aktarım yapılamaz. Mevzuat gereğince EFAP’ın desteklenmesi BAP Komisyonu’nun olumlu görüşüne ve bu görüşün Rektör tarafından onaylanmasına bağlıdır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 5,
+   "baslik": "BEŞİNCİ BÖLÜM",
+   "altBaslik": "BAŞVURU VE DEĞERLENDİRME Proje Başvurusu",
+   "maddeler": [
+    {
+     "no": 10,
+     "gecici": false,
+     "baslik": "BAŞVURU VE DEĞERLENDİRME Proje Başvurusu",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "a. Proje başvuruları İstanbul Teknik Üniversitesi BAP Koordinasyon Birimi Proje Süreçleri Yönetim Sistemi kullanılarak gerçekleştirilir. Başvuru koşulları ile başvuruda uyulacak usul ve esaslar BAP Koordinatörü’nün BAP Komisyonu kararları doğrultusunda hazırlayacağı duyurular ile ilan edilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "b. Süresi bitmesine rağmen sonuçlandırılmamış projesi bulunan proje yürütücüleri, ilgili projelerini başarıyla sonuçlandırmadan, herhangi bir türde yeni bir proje başvurusu gerçekleştiremez ve yeni projelerde araştırmacı olarak görev alamazlar.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "c. Araştırmacıların eş zamanlı olarak yürütücü veya araştırmacı olarak görev alabileceği proje sayıları uygulama usul ve esaslarında belirlenir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "ç. Normal sürelerini aşmış tez çalışmaları ile tezsiz yüksek lisans çalışmaları destek kapsamı dışındadır.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d. Lisans Öğrencisi Katılımlı Araştırma Projesi’nde araştırmacı olarak görev alacak öğrencilerin en az 2,00 not ortalamasına sahip olmaları zorunludur. Proje süresi en az 6 ay, en fazla 12 ay olmalıdır.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e. Etik kurul ve/veya yetkili mercilerden yasal izin alınması zorunlu olan projeler için gerekli onay ve izin belgelerinin alınması proje yürütücüsünün sorumluluğundadır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 11,
+     "gecici": false,
+     "baslik": "Projelerin Değerlendirilmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "a. BAP Koordinasyon Birimi’ne sunulan proje önerileri, gerekli koşulları sağlayıp sağlamadığının incelenmesi amacıyla ön değerlendirmeye alınır. Ön değerlendirme aşamasında şartları sağlayan proje önerileri, Koordinatör tarafından BAP Komisyonu değerlendirmesine sunulur. Gerekli koşulları sağlamayan proje önerileri ise gerekçesi belirtilmek suretiyle ilgili başvuru sahibine iade edilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "b. Değerlendirmeye alınan proje önerileri, proje türü dikkate alınarak BAP Komisyonu tarafından doğrudan karara bağlanabilir veya gerekli görülen projeler için sayı ve nitelikleri BAP Komisyonu tarafından belirlenen uzmanlara gönderilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "c. BAP Komisyonu, gerekli gördüğü hallerde proje ekibinden sözlü sunumda bulunmalarını isteyebilir ve/veya panel düzenleyebilir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "ç. BAP Komisyonu, varsa uzman ve panel raporlarını, dikkate alarak projenin desteklenip desteklenmeyeceğine karar verir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d. BAP Komisyonu üyeleri, kendilerinin görev aldığı projeler görüşülürken komisyon toplantısında yer alamazlar. Ayrıca önerilen projede yer alan proje ekibiyle çıkar ilişkisi veya çıkar çatışması olan komisyon üyesi, ilgili proje görüşülürken komisyon toplantısında yer alamaz.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e. BAP Komisyonu tarafından desteklenmesine karar verilen projeler için, proje yürütücüsü ve Komisyon tarafından proje ile ilgili ayrıntıların belirlendiği bir protokol hazırlanır. Projenin uygulamaya geçirilmesi, hazırlanan protokolün üst yönetici veya yazılı olarak yetki devri yapacağı BAP Komisyonu Başkanı tarafından onaylanmasına bağlıdır.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "f. Bilimsel araştırma projelerinin seçimi ve desteklenmesinde; yükseköğretim kurumları tarafından YÖKSİS’te duyurulan, yapılmış ve yapılmakta olan projeler de dikkate alınarak, temel bilimler içerikli, sonuçları uygulamaya dönük, kaynakları ve faaliyetleri bakımından çok katılımlı, çok merkezli, kurumlar arası, uluslararası ve disiplinler arası nitelikteki projelere öncelik verilebilir.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "g. Bilimsel araştırma projelerinin kabulü öncesinde, proje değerlendirmesinde görevlendirilen uzmana, proje bazında 10.000 gösterge rakamının görevlendirmenin yapıldığı tarihteki memur aylık katsayısı ile çarpımı sonucu bulunacak tutarı geçmemek üzere, Komisyon tarafından projelerin nitelikleri de dikkate alınarak belirlenen tutarda ücret ödenir. Bu madde kapsamında ödeme yapılacak uzman ücreti sayısı bir takvim yılında altıyı geçemez.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 6,
+   "baslik": "ALTINCI BÖLÜM",
+   "altBaslik": "PROJELERİN YÜRÜTÜLMESİ VE İZLENMESİ Proje Protokolü ve Proje Sözleşmesi",
+   "maddeler": [
+    {
+     "no": 12,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Desteklenmesine karar verilen projeler için üst yönetici veya yazılı olarak yetki devri yapacağı BAP Komisyonu Başkanı ile proje ekibi tarafından proje protokolü imzalanır. ÜKSÖS türünde desteklenen projelerde protokol yerine proje sözleşmesi imzalanır. ÜKSÖS projelerinde sözleşme üniversite adına üst yönetici tarafından imzalanır. Proje yürütücüleri protokolde/sözleşmede belirtilen tüm hususlara uymakla yükümlüdür. Projelerin başlama tarihi olarak protokolün/sözleşmenin imzalandığı tarih kabul edilir. Projesi kabul edilen yürütücülerin, proje türüne göre belirlenerek duyurulan belgeleri ve dokümanları BAP Koordinasyon Birimi’ne teslim etmeleri zorunludur. Evrakları teslim edilmeyen projeler için BAP Koordinasyon Birimi tarafından herhangi bir harcama gerçekleştirilmez. Projelerin onaylanmasından sonra yasal bir mazereti olmaksızın 1 ay içerisinde proje protokolü/sözleşmesi imzalamayan ve en geç altı ay içerisinde çalışmaları başlatılmayan projeler iptal edilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 13,
+     "gecici": false,
+     "baslik": "Ara Raporlar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Proje yürütücüleri, proje kapsamında yapılan çalışmaları ve gelişmeleri içeren ara raporları, sözleşme tarihinden itibaren altı aylık dönemlerde, duyurulacak formata uygun olarak BAP Koordinasyon Birimine sunmakla yükümlüdür. BAP Komisyonu projenin türüne ve özelliğine göre ara rapor sunma sürelerini ve koşullarını değiştirebilir. Ara raporlar BAP Komisyonu tarafından değerlendirilir. BAP Komisyonu gerekli gördüğü hallerde konunun uzmanlarının görüşlerine başvurarak değerlendirme sürecini tamamlayabilir. Projelerin maddi desteğinin devamı BAP Komisyonu’nun olumlu görüşüne tabidir. Yüksek Lisans Tez Projesi’nde ara rapor hazırlanmasına gerek yoktur. Doktora Tez Projesi’nde her altı ayda bir ara rapor olarak, Lisansüstü Eğitim Enstitüsü’nden alınmış Tez İzleme Komitesi raporu Proje Süreçleri Yönetim Sistemi aracılığı ile BAP Koordinasyon Birimi’ne sunulur.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Doktora Tez Projesi’nin ara rapor değerlendirmesi Tez İzleme Komitesi raporu dikkate alınarak yapılır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 14,
+     "gecici": false,
+     "baslik": "Sonuç Raporu",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Proje yürütücüsü, protokolde/sözleşmede belirtilen bitiş tarihini izleyen en geç 3 ay içerisinde, araştırma sonuçlarını içeren ve BAP Komisyonu tarafından belirlenen formata uygun olarak hazırlanmış Proje Sonuç Raporu’nu, Proje Süreçleri Yönetim Sistemi aracılığı ile BAP Koordinasyon Birimi’ne sunar. Lisansüstü Tez Projesi yürütücülerinin aşağıdaki iki dokümanı birime sunmaları zorunludur:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a. Tezin başarılı bulunarak tamamlandığına dair Lisansüstü Eğitim Enstitüsü’nden alınmış belge.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b. İlgili birimlerce onaylanmış tezin elektronik ortamdaki nüshası (sonuç raporu yerine geçmektedir).",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "Ayrıca, var ise proje kapsamında gerçekleştirilmiş yayınlar da Proje Süreçleri Yönetim Sistemi üzerinden Birime sunulur. Çalışmanın BAP Koordinasyon Birimi tarafından desteklendiğine dair bir ibareye (Madde 16’da belirtildiği şekilde) yer verilmeyen rapor ve tezler için Madde 33’te yer alan yaptırımlar uygulanır. Lisansüstü Tez Projesi kapsamında yapılan yayınlarda BAP Koordinasyon Birimi tarafından desteklendiğine dair bir ibareye yer verilmesi yeterlidir. Sonuç raporları BAP Komisyonu tarafından değerlendirilerek projenin başarılı sayılıp sayılmayacağına karar verilir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "Komisyon gerekli gördüğü hallerde konunun uzmanlarının görüşlerine başvurarak değerlendirme sürecini tamamlayabilir. Ulusal veya uluslararası kuruluşlar tarafından desteklenen projelere (EFAP) kaynak aktarımının yapılması durumunda, ara raporların ve sonuç raporlarının verilme dönemleri ve süreleri proje sözleşmeleri dikkate alınarak BAP Komisyonu tarafından belirlenir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 15,
+     "gecici": false,
+     "baslik": "Proje Sonuçlarının Yayınlanması",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "BAP destekli projelerden elde edilen sonuçların uluslararası seviyede yüksek kalitede yayınlanması ve katma değeri yüksek çıktılara dönüştürülmesi esastır. Proje sonuçlarının yayınlanmasında uygulama esaslarında belirtilen ilkeler uygulanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 16,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "a. BAP Koordinasyon Birimi tarafından desteklenen projeler kapsamında (HIZDEP projeleri hariç) gerçekleştirilen her türlü yayında, “Bu çalışma İstanbul Teknik Üniversitesi Bilimsel Araştırma Projeleri Koordinasyon Birimince Desteklenmiştir. Proje Numarası: ….” (“This work was supported by Scientific Research Projects Department of Istanbul Technical University. Project Number: ….”) şeklinde veya benzer anlama gelecek bir ibarenin bulunması zorunludur.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "b. BAP Koordinasyon Birimi tarafından desteklenen projeler kapsamında gerçekleştirilen yayınların bir nüshasının Proje Süreçleri Yönetim Sistemi üzerinden BAP Komisyonu’na sunulması zorunludur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 17,
+     "gecici": false,
+     "baslik": "Telif Hakları ve Proje Çıktıları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "a. Projelerden elde edilen bilimsel sonuçların telif ve fikri mülkiyet hakları İstanbul Teknik Üniversitesi’ne aittir. ÜKSÖS kapsamında desteklenen projelerde telif ve fikri mülkiyet hakları proje sözleşmesi ile belirlenir. Proje sonuçlarından yapılacak gelir getirici herhangi bir yayın veya uygulama için İstanbul Teknik Üniversitesi Rektörlüğü’nden izin alınması zorunludur.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "b. Gelir getirici, patent, buluş veya ürün ortaya çıkması durumunda ortaya çıkacak gelirin dağılımı İstanbul Teknik Üniversitesi Yönetim Kurulu tarafından belirlenen ilkelere uygun olarak gerçekleştirilir. Konuyla ilgili mevzuatta hak sahiplerine ödenmesi öngörülen oranlar hakkında bir düzenleme bulunması halinde ise ilgili mevzuat hükümleri uygulanır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "c. Proje yürütücüsü, proje süresince ve tamamlandıktan sonra veri ve kayıtları saklamakla yükümlüdür ve bu verileri BAP Komisyonu’nun talep etmesi durumunda; araştırma sürecinde/sonucunda elde edilen/geliştirilen veri, bilgi, belge, yazılım, materyal, örnek, numune, sonuç vb. tüm unsurları BAP Komisyonu’na teslim etmek zorundadır.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "ç. BAP Koordinasyon Birimi, tamamlanan projelere ait her türlü bilgiyi, sonuçları, verileri, raporları ve proje ekibine yönelik bilgileri BAP Komisyonunun yürürlükteki mevzuatları da dikkate alarak belirleyeceği ilkelere uygun olarak, kısmen veya tümüyle, basılı olarak veya elektronik ortamda yayımlayabilir/yayımlatabilir ve diğer kurum ve kuruluşlarla paylaşabilir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d. BAP Koordinasyon Birimi tarafından desteklenen projeler kapsamında yürütülen çalışmaların sonuçlarından üretilen/elde edilen patent, faydalı model, buluş, ürün, tasarım, lisans, tasarım, şirket oluşumu veya yayın gibi her türlü çıktının BAP Koordinasyon Birimi’ne bildirilmesi zorunludur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 18,
+     "gecici": false,
+     "baslik": "Projelerin Süresi ve Sonuçlandırılması",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "a. Bilimsel araştırma projeleri ek süreler de dahil olmak üzere en fazla otuz altı ay içerisinde tamamlanır. Proje yürütücülerinin gerekçeli talebi üzerine, BAP Komisyonu kararı ile projeler için otuz altı aylık süre aşılmamak koşuluyla ek süre verilebilir. Ancak Lisansüstü Tez Projeleri’nde öğrencinin mezun olmaması durumunda, proje bitiş tarihi geçmiş olsa dahi ek süre talebinde bulunulabilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "b. Lisansüstü Tez Projesi için verilen süreler, yetkili birimler tarafından tezler için verilen yasal ek süreleri kapsayacak şekilde uzatılabilir. Ancak lisansüstü tez projeleri için sağlanacak mali destekler, ilgili lisansüstü eğitim ve öğretim mevzuatında belirlenen normal öğrenim süreleri ile sınırlıdır. Süre uzatımı verilen tez projeleri için sağlanacak mali destekler, doktora tez projelerinde tez izleme komitesinin onayıyla, yüksek lisans tez projelerinde ise yürütücünün talebiyle ve BAP Komisyonu’nun uygun bulması halinde en fazla altı aya kadar devam ettirilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 19,
+     "gecici": false,
+     "baslik": "Projelerin Bütçesi ve Uygulama Esasları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Proje türlerine göre sağlanacak destek miktarları BAP Komisyonu tarafından belirlenerek ilan edilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "BAP Komisyonu, bilgisayar, yazıcı, kırtasiye, fotokopi, seyahat, hizmet alımı ve benzeri yaygın olarak gerçekleştirilen talepler için sınırlama getirebilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 20,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversitemizde gerçekleştirilebilen test, analiz ve hizmetler öncelikle kurum içerisinden karşılanır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Üniversitemiz dışından karşılanması öngörülen test, hizmet ve analizler için ilgili bütçe kalemlerinin kurum dışından karşılanmasına yönelik gerekçenin başvuru aşamasında kapsamlı olarak izah edilmesi ve BAP Komisyonu tarafından gerekçenin yerinde görülmesi zorunludur. Devam eden projeler kapsamında bu tür zorunlulukların ortaya çıkması durumunda ise, söz konusu alımların gerçekleştirilebilmesi için proje yürütücülerinin gerekçesi ile birlikte BAP Komisyonuna başvuru yapması ve gerekçelerinin BAP Komisyonu tarafından yerinde görülmesi zorunludur. Bu koşullara uygun olarak gerçekleştirilmeyen alımlar için herhangi bir ödeme yapılmaz.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 21,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Projeler esas olarak BAP Komisyonu tarafından kabul edilen bütçe ve harcama planına göre tamamlanır. Proje yürütücüsünün gerekçeli talebi üzerine, BAP Komisyonu kararı ile projeler için ilgili yönetmelikte belirtilen oranları aşmamak üzere ek bütçe sağlanabilir. Proje türlerine göre sağlanabilecek ek bütçe miktarı uygulama esaslarında belirlenir. Ek bütçe taleplerinin sözleşmede belirtilen bitiş tarihinden en geç 1 ay önce gerçekleştirilmesi gerekir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 22,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "a. Projeden elde edilen sonuçlarla üretilmiş ve sunulması kabul edilmiş bir bildirinin ulusal/uluslararası olarak düzenlenen bir kongre veya sempozyumda sunulması için gerekli olan seyahat ve katılım giderleri BAP Komisyonu tarafından belirlenecek uygulama esaslarına uygun olarak karşılanabilir. Araştırma veya kongre/sempozyum katılımı amacına yönelik seyahat giderlerinin karşılanabilmesi için, proje başvurusunda ilgili seyahat bütçesinin öngörülmüş ve BAP Komisyonu tarafından onaylanmış olması zorunludur.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "b. Yürütülen proje kapsamında gerçekleştirilen çalışmalardan üretilmemiş olan bildirilerin sunulması amacıyla ilgili projeden kongre/sempozyum katılımına yönelik seyahat desteği kullanılamaz. Bu kapsamdaki davranışlar etik ihlal olarak kabul edilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "c. Proje başvuru aşamasında belirlenen bütçe kalemlerine sadık kalınması beklenir. Proje yürütücüsü gerekçesini belirtmek kaydıyla kalemler arası bütçe aktarımı talebinde bulunabilir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "Talebin ilgili komisyon üyesi tarafından değerlendirilmesi sonucunda, BAP Komisyonu toplantısında görüşülerek karara bağlanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 7,
+   "baslik": "YEDİNCİ BÖLÜM",
+   "altBaslik": "GENEL HÜKÜMLER VE YAPTIRIMLAR Genel Hükümler",
+   "maddeler": [
+    {
+     "no": 23,
+     "gecici": false,
+     "baslik": "GENEL HÜKÜMLER VE YAPTIRIMLAR Genel Hükümler",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Projeler için BAP Koordinasyon Birimi'nce sağlanan makine, teçhizat ve donanımların mülkiyeti Birime aittir. Söz konusu makine-teçhizatlar, ilgili proje tamamlanıncaya kadar proje yürütücülerinin kontrol ve kullanımındadır; bunların korunmasından, bakım ve onarımından proje yürütücüleri sorumludur. Tamamlanan projelere ait, özellik arz eden makine ve teçhizatlar ise ihtiyaç duyan üniversitemiz araştırmacılarının kullanımına açıktır. BAP Komisyonu, bu tür makine ve teçhizatlar ile ilgili olarak, ortak bir alanda kullanıma sunulmaları, başka projelerde kullanılmak üzere geri alınmaları veya gerekli göreceği diğer tasarruflarda bulunmaya yetkilidir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 24,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Proje yürütücüsü, projeye ait tüm kayıt ve verileri projenin sonuçlandığı tarihten itibaren 5 yıl süreyle saklamak zorundadır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 25,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "BAP Komisyonu, gerekli gördüğü hallerde veya proje yürütücüsünün gerekçeli talebini yerinde bulması durumunda proje ekibinde değişiklik yapabilir. Sağlık sorunu veya önceden öngörülmeyen zorunlu hallerde BAP Komisyonu, projenin normal süresinden sayılmamak üzere çalışmayı toplamda en fazla 6 aya kadar askıya alabilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 26,
+     "gecici": false,
+     "baslik": "Yaptırımlar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Projeler yürütülürken veya bitiminden sonra, üniversitemiz etik kurulu tarafından bilimsel etiğe aykırılık veya BAP Komisyonu tarafından mali kaynakların etik ilkelere aykırı kullanıldığının saptanması durumunda aşağıdaki yaptırımlar uygulanır:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a. Yürütülmekte olan proje BAP Komisyonu kararı ile iptal edilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b. Proje kapsamında satın alınan demirbaşlardan bir problemi veya arızası olmayan ve kullanılabilir durumda olanlar geri alınır. Aksi takdirde bu demirbaşların bedelleri dahil olmak üzere, gerçekleştirilen tüm harcamaların bedelleri yasal faizi ile birlikte proje yürütücüsünden geri alınır.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c. Proje ekibindeki, etik kurallara aykırı durumları gerçekleştiren kişi veya kişilere 5 yıla kadar herhangi bir proje desteğinden yararlanmama cezası BAP komisyonu tarafından verilir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç. BAP Komisyonu, yasal işlem yapılması hususunda Rektör’e görüş bildirebilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 27,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "BAP Komisyonu gerekli gördüğü hallerde proje çalışmasını doğrudan inceleyebilir veya konunun uzmanlarına inceletebilir. Aşağıdaki durumlarda, projeler BAP Komisyonu kararı ile iptal edilerek, proje kapsamında satın alınan demirbaşlardan bir problemi veya arızası olmayan ve kullanılabilir durumda olanlar geri alınır. Aksi takdirde bu demirbaşların da bedelleri dahil olmak üzere, gerçekleştirilen tüm harcamaların bedelleri yasal faizi ile birlikte proje yürütücüsünden geri alınır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Ayrıca ilgili proje yürütücüsü 3 yıl süre ile BAP Birimi desteklerinden faydalandırılmaz.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "a. Proje ekibinin ihmali veya kusuru nedeniyle, onaylanan projenin proje önerisinde belirtilen amacına uygun olarak yürütülmemesi.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "b. Proje kapsamında gerçekleştirilen seyahat faaliyetlerinin içeriğinin BAP Komisyonu tarafından projenin amacına uygun bulunmaması.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "c. Proje ekibinde, BAP Komisyonu tarafından onaylanmadan değişiklik yapılması.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 28,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "BAP Komisyonu, aşağıdaki durumlarda projenin içeriğinde düzeltme yapılmasına, proje ekibinde değişiklik yapılmasına veya projenin iptal edilmesine karar verebilir. Aşağıdaki nedenlerle projenin iptal edilmesi durumunda satın alınan tüm mal ve malzemeler BAP Koordinasyon Birimi’ne iade edilir. Bu malzemeler diğer araştırmalarda kullanılmak üzere BAP Komisyonu tarafından ilgili araştırmacılara veya uygun görülecek birim veya bölümlere tahsis edilebilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a. Proje ekibinin sağlık sorunları veya yasal zorunluluklar nedeniyle projenin yürütülemez hale gelmesi.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b. Lisansüstü Tez Projeleri için ilgili lisansüstü öğrencisinin eğitimini bırakması nedeniyle çalışmanın yürütülemez hale gelmesi.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c. Proje ekibinin çoğunluğunun üniversite ile ilişiğinin kesilmesi nedeniyle çalışmanın yürütülemez hale gelmesi.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç. Proje ekibinin ihmali olmaksızın ortaya çıkan ve BAP Komisyonu tarafından uygun görülen diğer zorunlu nedenlerle çalışmanın yürütülemez hale gelmesi.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 29,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Başarısızlıkları nedeniyle projenin iptal edilmesine veya projenin yürütücüsü tarafından çalışmanın tamamlanmamasına neden olan lisansüstü öğrencileri, süresiz olarak BAP Koordinasyon Birimi desteklerinden faydalandırılmazlar.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 30,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Proje ara raporunun, BAP Komisyonu tarafından kabul edilen bir mazeret gösterilmeden 1 aydan fazla geciktirilmesi durumunda, rapor teslim edilinceye kadar proje yürütücülerinin yürütmekte olduğu tüm projelere ait işlemler durdurulur. Yapılan uyarıya rağmen ara raporun teslim edilmemesi durumunda, BAP Komisyonu proje çalışmasının iptal edilmesine karar verebilir. Projenin iptal edilmesi durumunda, proje kapsamında satın alınan demirbaşlar geri alınır ve proje yürütücüsü 2 yıl süre ile BAP Koordinasyon Birimi desteklerinden faydalandırılmaz.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 31,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Proje sonuç raporunu süresi içinde sunmayan proje yürütücülerinin yürütmekte olduğu tüm projelere ait işlemler rapor teslim edilip BAP Komisyonu tarafından karara bağlanıncaya kadar durdurulur.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Yapılan uyarıya rağmen sonuç raporunun teslim edilmemesi durumunda, BAP Komisyonu proje çalışmasının iptal edilmesine karar verebilir. Projenin iptal edilmesi durumunda, proje kapsamında satın alınan demirbaşlar geri alınır ve proje yürütücüsü 2 yıl süre ile BAP Koordinasyon Birimi desteklerinden faydalandırılmaz. Sonuç raporu yetersiz bulunan ve başarısız sonuçlanan projenin yürütücüsüne ise 2 yıl süre ile herhangi bir türde yeni bir proje desteği verilmez. Ancak, sonuç raporu yetersiz bulunan projeler için, proje yürütücülerinin talepte bulunması ve BAP Komisyonu’nun uygun bulması durumunda, bazı çalışmaların yeniden yapılabilmesi veya sonuç raporun yeniden düzenlenmesi için ek süre verilebilir. Ancak, verilecek ek süre ile proje için kullanılmış önceki sürelerin toplamı 36 aydan fazla olamaz.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 32,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Öngörülen süre dolmasına rağmen usul ve esaslarda belirtilen yayın (Madde 16’da belirtilen ibareyi içerecek şekilde) ve/veya diğer çıktı şartlarını yerine getirmeyen proje yürütücülerine 3 yıl süreyle herhangi bir türde yeni bir proje desteği verilmez.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 33,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Lisansüstü Tez Projesi desteği kapsamında yapılan tezlerde Madde 16’da belirtilen ibarenin bulunmaması halinde, proje yürütücüsü 1 yıl süre ile herhangi bir türde BAP projesi desteğinden faydalanamaz. Madde 16’da belirtilen ibarenin bulunmadığı bir lisansüstü tezden çıkan uluslararası yayında (yayının GAP proje türü yayın şartını sağlayacak özellikte olması gereklidir) ilgili ibarenin bulunması halinde proje yürütücüsüne yaptırım uygulanmaz.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 34,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Madde 27 ve/veya Madde 28’de belirtilen durumlar nedeniyle BAP Komisyonu tarafından ikinci kez yaptırım uygulanan araştırmacılar BAP Koordinasyon Birimi’nin sağladığı desteklerden süresiz olarak yararlanamazlar.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 35,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Proje yürütücüsü, projeyi bilimsel, teknik, idari, hukuki ve mali yönlerden, bu Yönetmelik ve ilgili diğer mevzuata uygun bir şekilde yürütmekten sorumludur. Yürütücü ve diğer proje görevlileri proje ödeneğinin proje amaçlarına uygun, etkin ve verimli olarak kullanılmamasından doğacak her türlü zararı kusuru ölçüsünde gidermekle yükümlüdür.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 36,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Yönergede belirtilmeyen hususlarda “Yükseköğretim Kurumları Bilimsel Araştırma Projeleri Hakkında Yönetmelik” hükümleri ile genel mevzuat hükümleri uygulanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 37,
+     "gecici": false,
+     "baslik": "Yürürlükten Kaldırma",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "İstanbul Teknik Üniversitesi Senatosunun 15.06.2017 Tarih ve 654 sayılı toplantı kararı ile kabul edilen “İstanbul Teknik Üniversitesi Bilimsel Araştırma Projeleri Uygulama Yönergesi” ve ilgili değişiklikleri yürürlükten kaldırılmıştır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "654 sayılı toplantı kararı",
+       "no": "654",
+       "ad": "toplantı kararı",
+       "kaynakMadde": 37
+      }
+     ]
+    },
+    {
+     "no": 38,
+     "gecici": false,
+     "baslik": "Yürürlük",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "İlgili yönetmelik, esas ve usuller gereği düzenlenen bu yönerge, İstanbul Teknik Üniversitesi Senatosu’nun onayladığı tarihte yürürlüğe girer.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 39,
+     "gecici": false,
+     "baslik": "Yürütme",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu yönerge hükümleri İstanbul Teknik Üniversitesi Rektörü tarafından yürütülür.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  }
+ ],
+ "atiflar": [
+  {
+   "tip": "sayili",
+   "ham": "2547 Sayılı Yükseköğretim Kanunu",
+   "no": "2547",
+   "ad": "Yükseköğretim Kanunu",
+   "kaynakMadde": 2
+  },
+  {
+   "tip": "tarihli_sayili",
+   "ham": "7/3/2019 tarihli ve 810 sayılı Cumhurbaşkanı Kararı",
+   "tarih": "7/3/2019",
+   "no": "810",
+   "ad": "Cumhurbaşkanı Kararı",
+   "kaynakMadde": 3
+  },
+  {
+   "tip": "sayili",
+   "ham": "810 sayılı Cumhurbaşkanı Kararı",
+   "no": "810",
+   "ad": "Cumhurbaşkanı Kararı",
+   "kaynakMadde": 3
+  },
+  {
+   "tip": "sayili",
+   "ham": "654 sayılı toplantı kararı",
+   "no": "654",
+   "ad": "toplantı kararı",
+   "kaynakMadde": 37
+  }
+ ]
+}

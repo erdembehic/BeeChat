@@ -1,0 +1,574 @@
+{
+ "meta": {
+  "mevzuatNo": "surdurulebilirlik-ofisi-yonerge",
+  "tur": "esas",
+  "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ SÜRDÜRÜLEBİLİRLİK OFİSİ YÖNERGESİ",
+  "kaynak": "https://yaziisleri.itu.edu.tr/docs/librariesprovider22/default-document-library/istanbul-teknik-%C3%BCniversitesi-s%C3%BCrd%C3%BCr%C3%BClebilirlik-ofisi-y%C3%B6nergesi.pdf?sfvrsn=c3427c68_0",
+  "senato": "23.07.2026 / 917",
+  "erisim": "24.12.2026"
+ },
+ "bolumler": [
+  {
+   "sira": 1,
+   "baslik": "BİRİNCİ BÖLÜM",
+   "altBaslik": "Amaç, Kapsam, Dayanak ve Tanımlar Amaç",
+   "maddeler": [
+    {
+     "no": 1,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönergenin amacı; İstanbul Teknik Üniversitesi Rektörlüğüne bağlı olarak kurulan İstanbul Teknik Üniversitesi Sürdürülebilirlik Ofisinin çalışma ve yönetim ilkeleri ve görevlerine ilişkin usul ve esasları düzenlemektir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 2,
+     "gecici": false,
+     "baslik": "Kapsam",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönerge; İstanbul Teknik Üniversitesi Sürdürülebilirlik Ofisinin amacına, faaliyet alanlarına ve işleyişine ilişkin hükümleri kapsar.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 3,
+     "gecici": false,
+     "baslik": "Dayanak",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönerge, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 14.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "maddesine dayanılarak hazırlanmıştır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "tarihli_sayili",
+       "ham": "4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanunu",
+       "tarih": "4/11/1981",
+       "no": "2547",
+       "ad": "Yükseköğretim Kanunu",
+       "kaynakMadde": 3
+      },
+      {
+       "tip": "sayili",
+       "ham": "2547 sayılı Yükseköğretim Kanunu",
+       "no": "2547",
+       "ad": "Yükseköğretim Kanunu",
+       "kaynakMadde": 3
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "gecici": false,
+     "baslik": "Tanımlar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönergede geçen;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Üniversite: İstanbul Teknik Üniversitesini,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Rektör: Üniversite Rektörünü,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Rektör Yardımcısı: Araştırmadan sorumlu Rektör Yardımcısını,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Genel Sekreterlik: Üniversite Genel Sekreterliğini,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) Ofis: Üniversite Sürdürülebilirlik Ofisini,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e) Ofis Yönetim Kurulu: Bu Yönerge kapsamındaki faaliyetleri yürütmek üzere ilgili oluşturulan kurulu,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "f) Koordinatör: Ofisin koordinatörünü,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "g) Koordinatör Yardımcısı: Ofisin koordinatör yardımcısını,",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "ğ) Ofis Koordinasyon Sorumlusu: Ofisin ana faaliyetlerinin yürütülmesinden sorumlu tam zamanlı öğretim görevlisini,",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "h) Tematik Komisyonlar: Ofis tarafından koordine edilen tematik komisyonları,",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "ı) Odak Çalışma Grubu: Komisyonların arasında yer almamakla birlikte dönemsel öneme sahip konularda ilgili akademisyenlerden oluşturulan ihtiyaca yönelik kısa süreli çalışma grupları,",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "i) SKA: Sürdürülebilir Kalkınma Amaçlarını,",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "j) THE Sustainability Impact Rating: Times Higher Education Sürdürülebilirlik Etki derecelendirme sistemini,",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "k) UI GreenMetric: University of Indonesia Yeşil Metrik derecelendirme sistemini, ifade eder.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 2,
+   "baslik": "İKİNCİ BÖLÜM",
+   "altBaslik": "Ofisin Amaçları ve Faaliyet Alanları Ofisin Amaçları",
+   "maddeler": [
+    {
+     "no": 5,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Ofisin amaçları şunlardır:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Sürdürülebilirliği üniversitenin eğitim, araştırma, uluslararasılaşma ve yönetim süreçlerinin temel bir ilkesi olarak bütünleşik bir yapıda yaygınlaştırmak,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Üniversitenin tüm birimlerinde sürdürülebilirlik değerlerini benimseterek yerel ve küresel ölçekte model teşkil edecek bir sorumluluk kültürü oluşturmak,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Öğrencilerin sürdürülebilirlik konusundaki farkındalığını artırmak,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Ekolojik ayak izini en aza indiren bir kampüsün tasarlanmasını sağlamak, inşa edilmesini ve uygulanmasını desteklemek,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) Enerji, ulaşım, su, atık ve gıda sistemlerinde yenilikçi uygulamaları desteklemek amacıyla stratejiler geliştirmek ve önermek,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e) Üniversite politikalarında yer alan yönetişim ve sosyal ilkeleri benimsemek ve yaygınlaştırmak,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "f) Toplumsal katkı faaliyetlerin planlanması ve faaliyetlerin ölçülen etkilerinin değerlendirilmesi süreçlerini desteklemek.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 6,
+     "gecici": false,
+     "baslik": "Ofisin Faaliyet Alanları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Ofis, Üniversitenin tüm yerleşkelerinde faaliyet göstermeyi hedefler. Ofisin faaliyet alanları şunlardır:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Üniversitenin çevre, ekonomi ve insanlar üzerindeki etkilerini araştırmak,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Üniversitenin SKA’lara yönelik faaliyetlerini önermek ve izlemek,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Araştırma, eğitim ve iç/dış paydaş faaliyetleri yoluyla SKA'ların uygulanmasında sektörler arası ve uluslararası ortaklıkları/işbirliği olanaklarını geliştirmek,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) SKA'lar doğrultusunda tematik komisyonlar/odak çalışma grupları oluşturmak,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) Ofisin amaçlarına ulaşmasına yardımcı olacak faaliyet ve etkinlikleri planlamak ve düzenlemek adına ilgili birimlerle koordinasyon sağlamak,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e) Sürdürülebilirlikle ilgili konularda yürütülen çalışmalara ve ilgili dış paydaşlar arasındaki koordinasyona destek olmak, taraflar arasında karşılıklı bilgi ve deneyim paylaşımını sağlamak,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "f) Ofisin faaliyet alanlarıyla ilgili konularda ulusal ve uluslararası bilimsel yayınlar hazırlamak ve yayınlamak,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "g) Her yıl 1 Ocak–30 Aralık dönemini kapsayan Üniversite Sürdürülebilirlik Raporunu yayımlamak ve gerektiğinde revizyonları yapmak,",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "ğ) SKA’ları dikkate alan THE Sustainability Impact Rating ve UI GreenMetric gibi ilgili sıralamalara katılmak için gerekli çalışmaları yapmak.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 3,
+   "baslik": "ÜÇÜNCÜ BÖLÜM",
+   "altBaslik": "Yönetim Yapısı ve Sorumlulukları Ofis Yönetim Kurulu",
+   "maddeler": [
+    {
+     "no": 7,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Ofisin yönetim kurulu aşağıdaki üyelerden oluşur:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Rektör Yardımcısı,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Koordinatör,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) İki Koordinatör Yardımcısı,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Ofis Koordinasyon Sorumlusu.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "(2) Ofis Yönetim Kurulu, Ofisin faaliyet alanlarına yönelik strateji, hedef belirleme, üst yönetime raporlayarak önerme, süreç takibi odaklı faaliyetlerden sorumludur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 8,
+     "gecici": false,
+     "baslik": "Koordinatör ve Görevleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Koordinatör, Rektör Yardımcısının önerisi üzerine Rektör tarafından Üniversite Öğretim Elemanları arasından atanır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Koordinatör üç (3) yıl için atanır. Uygun görülmesi hâlinde yeniden atanabilir. Atama süresi dolmadan Rektör Yardımcısı teklifi ve/veya Rektörün uygun görmesi durumunda görevden alınabilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Koordinatörün görevinden ayrılması veya görevine son verilmesi hâlinde, yeni Koordinatör aynı usulle atanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 9,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Koordinatörün başlıca görevleri şunlardır:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Ofisin faaliyet alanına giren tüm çalışmaları yürütmek ve koordine etmek,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Ofis Yönetim Kurulu ile toplantıları düzenlemek ve yürütmek,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Ofisin faaliyetlerine katkı sağlayan ve konusu açısından uyumlu tematik komisyonlar ve/veya odak çalışma grupları aracılığıyla kurum içi işbirliğini yürütür,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Ofisin yıllık faaliyet raporunu ve bir sonraki yıla ilişkin çalışma programını hazırlayarak Rektörlüğe sunmak,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) İklim elçileri ile görüşerek süreçlere öğrenci katılımını sağlamak,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e) Derecelendirme sistemleri başvurularını Rektörlüğe sunmak.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 10,
+     "gecici": false,
+     "baslik": "Koordinatör Yardımcıları ve Görevleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İki Koordinatör Yardımcısı, Ofisin amaç ve faaliyet alanlarında çalışan Üniversite öğretim elemanları arasından, Rektör Yardımcısının ve/veya Koordinatörün önerisi üzerine Rektör tarafından atanır. Atama süresi dolmadan Rektör Yardımcısı teklifi ve/veya Rektörün uygun görmesi durumunda görevden alınabilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Koordinatör Yardımcılarından birinin görevinden ayrılması veya görevine son verilmesi hâlinde, yeni Koordinatör Yardımcısı aynı usulle atanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 11,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Koordinatör Yardımcılarının başlıca görevleri şunlardır:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Koordinatör Yardımcıları, çalışma alanlarına göre Koordinatör tarafından kendilerine verilen görevleri yürütür ve koordine eder,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Ofisin amaçları doğrultusunda gerekli faaliyetlerin yürütülmesi için tematik komisyonlar/odak çalışma gruplarını koordine etmek ve paydaşlarla iletişim kurmak,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Derecelendirme sistemleri başvurularını hazırlamak.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 12,
+     "gecici": false,
+     "baslik": "Ofis Koordinasyon Sorumlusu ve Görevleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Rektör Yardımcısı ve/veya Koordinatör tarafından önerilen ve Rektör tarafından görevlendirilen ofis koordinasyon sorumlusu, koordinatör tarafından verilen görevleri yerine getirir ve Ofis Yönetim Kurulunun sekreteryasını yürütür.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Yıllık faaliyet raporu ve Üniversite Sürdürülebilirlik Raporlarının hazırlanmasını gerçekleştirir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Derecelendirme sistemleri başvuruları için kanıt içeren dosyaları hazırlar.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 13,
+     "gecici": false,
+     "baslik": "Tematik Komisyonlar/Odak Çalışma Grupları ve Görevleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Tematik Komisyonlar; Üniversitenin sürdürülebilirlik yönetişimini desteklemek amacıyla çevresel, ekonomik ve sosyal sürdürülebilirlik alanlarında faaliyet göstermek üzere alanında uzman akademisyenlerden oluşturulur. Komisyonların yönetim yapısı, üyelik esasları, görev, yetki ve sorumlulukları ile çalışma usul ve esasları, ilgili Komisyon Yönergeleri ile düzenlenir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Komisyon başkanları ve üyeleri, Rektör Yardımcısı ve/veya Koordinatör tarafından önerilir ve Rektör tarafından atanır. Ayrılan veya görevine son verilen başkan ve üyelerin yerine yeni üyeler aynı usulle belirlenir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Odak Çalışma Grupları, dönemsel öneme sahip konularda uzman akademisyenlerden oluşturan gruplar olup üye adedi ve tanımları Ofis Yönetim Kurulu tarafından belirlenir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 14,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Tematik Komisyonların görevleri şunlardır:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Toplumda çevresel, ekonomik ve sosyal sürdürülebilirlik konusunda farkındalık oluşturmak; komisyonun ilgi alanına giren konuda sürdürülebilirliğin benimsenmesine ve uygulanmasına hizmet edecek farkındalık faaliyetleri yürütmek,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Konusuna ilişkin Üniversite verilerini tanımlamak, temin etmek, kaydetmek ve izlemek,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Yılda iki kez (Mayıs ve Ekim aylarında) tüm çalışmalarını Ofise raporlamak.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(2) Odak Çalışma Grupları, amaca yönelik çalışmalarını doğrultusunda dönemsel öneme sahip konularda tematik komisyonlar gibi faaliyetlerini yürütür ve çalışma döneminin sonunda tek seferlik raporlama yapar.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 4,
+   "baslik": "DÖRDÜNCÜ BÖLÜM",
+   "altBaslik": "Çeşitli ve Son Hükümler Hüküm Bulunmayan Hâller",
+   "maddeler": [
+    {
+     "no": 15,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönergede hüküm bulunmayan hâllerde, ilgili diğer mevzuat hükümleri ve Senato kararları uygulanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 16,
+     "gecici": false,
+     "baslik": "Yürürlük",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönerge yayımı tarihinde yürürlüğe girer.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 17,
+     "gecici": false,
+     "baslik": "Yürütme",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönerge hükümlerini İstanbul Teknik Üniversitesi Rektörü yürütür.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  }
+ ],
+ "atiflar": [
+  {
+   "tip": "tarihli_sayili",
+   "ham": "4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanunu",
+   "tarih": "4/11/1981",
+   "no": "2547",
+   "ad": "Yükseköğretim Kanunu",
+   "kaynakMadde": 3
+  },
+  {
+   "tip": "sayili",
+   "ham": "2547 sayılı Yükseköğretim Kanunu",
+   "no": "2547",
+   "ad": "Yükseköğretim Kanunu",
+   "kaynakMadde": 3
+  }
+ ]
+}

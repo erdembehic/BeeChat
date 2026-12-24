@@ -1,0 +1,375 @@
+{
+ "meta": {
+  "mevzuatNo": "personel-servis-yonerge",
+  "tur": "esas",
+  "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ PERSONEL SERVİS YÖNERGESİ",
+  "kaynak": "https://yaziisleri.itu.edu.tr/docs/librariesprovider22/default-document-library/istanbul-teknik-%C3%BCniversitesi-personel-servis-y%C3%B6nergesi.pdf?sfvrsn=83b451ec_0",
+  "senato": "",
+  "erisim": "24.12.2026"
+ },
+ "bolumler": [
+  {
+   "sira": 1,
+   "baslik": "BİRİNCİ BÖLÜM",
+   "altBaslik": "",
+   "maddeler": [
+    {
+     "no": 1,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "İstanbul Teknik Üniversitesi personel servis hizmetinin düzenli ve güvenli şekilde yürütülmesi.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Kapsam;",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 2,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "İstanbul Teknik Üniversitesi personel servis hizmetini kapsar.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Dayanak;",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 3,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu yönerge 237 Sayılı Taşıt Kanunu, Kamu Kurum ve Kuruluşları Personel Servis Hizmet Yönetmeliği, 2918 Sayılı Karayolları Trafik Kanunu ve Yönetmeliği, İstanbul Büyükşehir Belediye Başkanlığı Ulaşım Koordinasyon Merkezi Kararları çerçevesinde hazırlanmıştır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Tanımlar;",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "237 Sayılı Taşıt Kanunu",
+       "no": "237",
+       "ad": "Taşıt Kanunu",
+       "kaynakMadde": 3
+      },
+      {
+       "tip": "sayili",
+       "ham": "2918 Sayılı Karayolları Trafik Kanunu",
+       "no": "2918",
+       "ad": "Karayolları Trafik Kanunu",
+       "kaynakMadde": 3
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu yönergede yer alan;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Üniversite : İstanbul Teknik Üniversitesi Rektör : İstanbul Teknik Üniversitesi Rektörü Genel Sekreterliği : İstanbul Teknik Üniversitesi Genel Sekreterini ve Yardımcıları Daire Başkanlığı : İdari ve Mali İşler Daire Başkanlığı İdare : İstanbul Teknik Üniversitesi Rektörlüğü, Genel Sekreterliği, İdari ve Mali İşler Daire Başkanlığı Personel Servis Ofisi : İstanbul Teknik Üniversitesi İdari ve Mali İşler Daire Başkanlığına bağlı İdari Hizmetler Şube Müdürlüğü bünyesinde bulunan, personel servis hizmetinin takip ve kontrolünden sorumlu ofis.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Araç Muayene Komisyonu : İstanbul Teknik Üniversitesi Rektörlüğünce görevlendirilen, servis araçlarının Teknik Şartnameye uygunluğunu denetlemek amacıyla, kurum personelinden oluşturulan komisyon.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "Servis Sorumlusu : İstanbul Teknik Üniversitesi Rektörlüğü tarafından servis sorumlusu olarak görevlendirilen, söz konusu güzergahta hizmet veren araç, sürücü ve kullanıcı personel bilgilerinin takibinden sorumlu personel.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "Servis Komisyonu : İstanbul Teknik Üniversitesi Rektörlüğü tarafından servis hizmeti ile ilgili gelen talep ve şikayetleri değerlendirmek ve karara bağlamak üzere görevlendirilen kurum personelinden oluşturulan komisyon.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "Yüklenici : Üzerine ihale yapılan ve sözleşme imzalanan istekli.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "Taşıma : İstanbul Teknik Üniversitesi personelinin, kamuya açık karayolunda personelin ikamet yerinden yerleşkelere, yerleşkelerden ikamet yerine getirilip götürülmesi.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "Personel : Sürücü dışında taşıtta bulunan ve servis hizmetinden yararlanan İstanbul Teknik Üniversitesi personeli.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "Güzergah : İstanbul Teknik Üniversitesi personel servis hizmetinde kullanılan araçların kalkış noktası ile varış noktası arasında kalan yollar.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "Durak : Personel servis hizmetinde kullanılan araçların, İstanbul Teknik Üniversitesi personelini bindirmek ve indirmek için belirlenmiş yer.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 2,
+   "baslik": "İKİNCİ BÖLÜM",
+   "altBaslik": "",
+   "maddeler": [
+    {
+     "no": 5,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Görev Yetki ve Sorumluluklar Kontrol Teşkilatı:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "1-İdari ve Mali İşler Daire Başkanlığı:",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(1.1) Servis ihdasının hangi yerleşim yerleri arasında yapılacağını belirten güzergah çalışmasının bütçe imkanları dahilinde yapılması, (1.2) Servis hizmetinden yararlanacak personel sayısının belirlenmesi, (1.3) Kullanılacak servis aracı sayısı, modeli ve koltuk kapasitesinin belirlenmesi, (1.4) Servis komisyon gündeminin belirlenmesi, komisyonda alınan kararların uygulamaya konulması, (1.5) Servis sorumlusu ve araç muayene komisyonundan gelen raporların incelenmesi, değerlendirilmesi ve raporda belirtilen eksikliklerin giderilmesi sürecinin takibinden sorumludur.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "2-Araç Muayene Komisyonu :",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(2.1) Yüklenici firma tarafından yerleşkelerimizde çalıştırılacak olan tüm servis araçlarının Teknik Şartnameye uygunluğunu denetleyerek rapor halinde İdareye sunmak, (2.2) İhale süresi içerisinde değiştirilen servis araçlarını hizmete başlamadan önce Teknik Şartnameye uygunluğunu denetleyerek rapor halinde İdareye sunmak, (2.3) İhale süresi içerisinde yüklenici firma tarafından çalıştırılan tüm servis araçlarını periyodik aralıklarla Teknik Şartnameye uygunluğunu denetleyerek rapor halinde İdareye sunmakla sorumludur.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "3-Servis Komisyonu :",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "(3.1) Servis güzergahı ile ilgili personelimizden gelen talep ve şikayetleri değerlendirerek karara bağlamakla sorumludur.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "4-Servis Sorumlusu :",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "(4.1) Güzergahta hizmet veren araç, sürücü, kullanıcı personel değişikliklerini, İstanbul Teknik Üniversitesi Personel Servisleri Genel Kurallarına uyulmasını takip etmek ve İdareye yazılı bilgi vermekle sorumludur. Araçta idarenin temsilcisi olarak görev yapmaktadır.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "5-Personel Servis Ofisi :",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "(5.1) İstanbul Teknik Üniversitesi personel servis hizmetinin yürütülmesinden ve kontrolünden sorumludur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 3,
+   "baslik": "ÜÇÜNCÜ BÖLÜM",
+   "altBaslik": "",
+   "maddeler": [
+    {
+     "no": 6,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Personel Servis Araçlarında Aranacak Şartlar (6.1) Personel servis aracı olarak hizmet veren taşıtların sahip olması gereken özellikler Üniversitemiz Personel Servis Hizmetinin Teknik Şartnamesinde belirtilmiş olup uyulması esastır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 7,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Yüklenici Firma ve Araç Sürücülerinin Yükümlülükleri (7.1) 237 Sayılı Taşıt Kanunu, Kamu Kurum ve Kuruluşları Personel Servis Hizmet Yönetmeliği, 2918 Sayılı Karayolları Trafik Kanunu ve Yönetmeliği, İstanbul Büyükşehir Belediye Başkanlığı Ulaşım Koordinasyon Merkezi Kararları, İstanbul Teknik Üniversitesi Üniversite Yönetim Kurulu Kararları, İdareyle yapılan servis hizmeti sözleşmesi ve eklerinde belirtilen hükümlere uyulacaktır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "237 Sayılı Taşıt Kanunu",
+       "no": "237",
+       "ad": "Taşıt Kanunu",
+       "kaynakMadde": 7
+      },
+      {
+       "tip": "sayili",
+       "ham": "2918 Sayılı Karayolları Trafik Kanunu",
+       "no": "2918",
+       "ad": "Karayolları Trafik Kanunu",
+       "kaynakMadde": 7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sira": 4,
+   "baslik": "DÖRDÜNCÜ BÖLÜM",
+   "altBaslik": "",
+   "maddeler": [
+    {
+     "no": 8,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Diğer Hususlar (8.1) Servis araçlarından İstanbul Teknik Üniversitesinde çalışan personel yararlanır. Personel kurum kimlik kartlarını yanında bulundurmak zorundadır. Personel kimliği, kimlik okuma ünitesine okutarak servise binilebilecektir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(8.2) Personel servislerinden yararlandırılması İstanbul Teknik Üniversitesi Üniversite Yönetim Kurulu Kararı ile uygun görülen kişiler personel servislerinden yararlandırılır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(8.3) Servis aracında boş yer olması durumunda, servis kullanım hakkı bulunan personel geçici bir süre başka servisten yararlandırılır.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(8.4) Misafir olarak servisi kullanacak personelin portal üzerinden kendisini servis listesine eklemesi gereklidir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(8.5) Güzergahlar, ana arterlerden geçecek şekilde düzenlenir.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "(8.6) Yeni güzergahın hizmete girebilmesi için en az 12 (oniki) personelin o güzergahtan yararlanacak olması halinde, servis bütçe imkanları dikkate alınarak servis komisyonunca değerlendirilir.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "(8.7) Bir güzergahı kullanan idari personel sayısı 8 (sekiz) kişinin altına düşmesi halinde, İdarece güzergah hattı iptal edilir.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "(8.8) Servis durak noktaları; iki durak arasında asgari 300 metre mesafe olacak şekilde belirlenecektir. (Sağlık Rapor’unu kuruma ibraz eden, yürüme ve görme engelli personeli kapsamaz.) (8.9) Trafik açısından uygun olmayan, tehlike arz eden noktalar servis durak noktası olarak belirlenemez.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 9,
+     "gecici": false,
+     "baslik": "YÜRÜRLÜK",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu Yönerge Üniversite Yönetim Kurulu tarafından onaylandığı tarihten itibaren yürürlüğe girer.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 10,
+     "gecici": false,
+     "baslik": "YÜRÜTME",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu Yönerge hükümlerini İstanbul Teknik Üniversitesi Rektörü veya yetkilendireceği personel yürütür.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  }
+ ],
+ "atiflar": [
+  {
+   "tip": "sayili",
+   "ham": "237 Sayılı Taşıt Kanunu",
+   "no": "237",
+   "ad": "Taşıt Kanunu",
+   "kaynakMadde": 3
+  },
+  {
+   "tip": "sayili",
+   "ham": "2918 Sayılı Karayolları Trafik Kanunu",
+   "no": "2918",
+   "ad": "Karayolları Trafik Kanunu",
+   "kaynakMadde": 3
+  },
+  {
+   "tip": "sayili",
+   "ham": "237 Sayılı Taşıt Kanunu",
+   "no": "237",
+   "ad": "Taşıt Kanunu",
+   "kaynakMadde": 7
+  },
+  {
+   "tip": "sayili",
+   "ham": "2918 Sayılı Karayolları Trafik Kanunu",
+   "no": "2918",
+   "ad": "Karayolları Trafik Kanunu",
+   "kaynakMadde": 7
+  }
+ ]
+}

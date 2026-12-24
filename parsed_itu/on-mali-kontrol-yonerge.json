@@ -1,0 +1,907 @@
+{
+ "meta": {
+  "mevzuatNo": "on-mali-kontrol-yonerge",
+  "tur": "esas",
+  "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ ÖN MALİ KONTROL YÖNERGESİ",
+  "kaynak": "https://yaziisleri.itu.edu.tr/docs/librariesprovider22/default-document-library/istanbul-teknik-%C3%BCniversitesi-%C3%B6n-mali-kontrol-y%C3%B6nergesi---883d88f3addb2fa4bafa5a167773c230ff4.pdf?sfvrsn=3ada3b50_0",
+  "senato": "04.06.2025 / 883",
+  "erisim": "24.12.2026"
+ },
+ "bolumler": [
+  {
+   "sira": 1,
+   "baslik": "BİRİNCİ BÖLÜM",
+   "altBaslik": "Başlangıç Hükümleri Amaç ve Kapsam",
+   "maddeler": [
+    {
+     "no": 1,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu Yönergenin amacı, İstanbul Teknik Üniversitesi’nin harcama birimleri ile Strateji Geliştirme Daire Başkanlığınca yürütülecek ön malî kontrol faaliyetlerine ilişkin ilke, iş, işlem ve süreçleri belirlemektir. Yönerge, İstanbul Teknik Üniversitesi’nin harcama birimleri ve malî hizmetler birimi (Strateji Geliştirme Daire Başkanlığı) tarafından gerçekleştirilen ön malî kontrol işlemlerini kapsar.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 2,
+     "gecici": false,
+     "baslik": "Dayanak",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu Yönerge, 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanununun 58’inci maddesi ile Kamu Ön Malî Kontrol Yönetmeliği hükümlerine uygun olarak düzenlenmiştir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu",
+       "no": "5018",
+       "ad": "Kamu Mali Yönetimi ve Kontrol Kanunu",
+       "kaynakMadde": 2
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "gecici": false,
+     "baslik": "Tanımlar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu Yönergede geçen;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "• Bakanlık: Hazine ve Maliye Bakanlığını,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "• Bütçe Tertibi: Program sınıflandırmasının ilk düzeyi, kurumsal ve finansman tipi sınıflandırmanın bütün düzeyleri ile ekonomik sınıflandırmanın ilk iki düzeyini,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "• Daire Başkanlığı: Strateji Geliştirme Daire Başkanlığını (malî hizmetler birimini),",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "• Daire Başkanı: Strateji Geliştirme Daire Başkanını (malî hizmetler birim yöneticisini),",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "• E-bütçe: Bütçe Yönetim Enformasyon Sistemini,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "• Gerçekleştirme Görevlisi: Harcama talimatı üzerine; işin yaptırılması, mal veya hizmetin alınması, teslim almaya ilişkin işlemlerin yapılması, belgelendirilmesi ve ödeme için gerekli belgelerin hazırlanmasına yönelik iş ve işlem süreçlerinde görev yapan kişileri,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "• Görüş Yazısı: Ön malî kontrol sonucunda malî karar ve işlemlerin uygun bulunup bulunmadığı yönünde fizikî veya elektronik ortamda verilen yazılı görüşü veya dayanak belge üzerine yazılan şerhi,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "• Harcama Birimi: Ödenek gönderme belgesi ile ödenek gönderilen birimleri,",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "• Harcama Talimatı: Kamu ihale mevzuatına tabi olmayan bir giderin İdare adına geçici veya kesin olarak ödenebilmesi için düzenlenen; giderin konusunu, gerekçesini, yapılacak iş veya hizmetin süresini, hukuki dayanaklarını, tutarını, kullanılabilir ödeneğini, tertibini, gerçekleştirme usulünü ve gerçekleştirilecek görevliye ilişkin bilgileri içeren ve harcama yetkilisinin imzasını taşıyan belgeyi,",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "• Harcama Yetkilisi: Ödenek gönderme belgesi ile ödenek gönderilen her bir harcama biriminin en üst yöneticisini,",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "• HYS: Harcama Yönetim Sistemini,",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "• İç Kontrol Birimi: Strateji Geliştirme Daire Başkanlığı bünyesindeki İç Kontrol Birimini,",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "• İdare: İstanbul Teknik Üniversitesini,",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "• Kanun: 10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununu,",
+       "bentler": []
+      },
+      {
+       "no": 16,
+       "metin": "• Muhasebe Yetkilisi: Muhasebe hizmetlerinin yürütülmesinden ve muhasebe biriminin yönetiminden sorumlu, usulüne göre atanmış sertifikalı yöneticiyi,",
+       "bentler": []
+      },
+      {
+       "no": 17,
+       "metin": "• Onay Belgesi: İhale usulüyle yapılacak alımlarda, kamu ihale mevzuatında standart form olarak belirlenen ihale onay belgelerini; doğrudan temin suretiyle veya kamu ihale mevzuatında belirtilen istisnai alımlarda ise alım konusu işin nev’i, niteliği, varsa proje numarası, miktarı, gereken hallerde yaklaşık maliyeti, kullanılabilir ödeneği ve tertibi, alımda uygulanacak usulü, avans ve fiyat farkı verilecekse şartlarını gösteren ve harcama yetkilisinin imzasını taşıyan belgeyi,",
+       "bentler": []
+      },
+      {
+       "no": 18,
+       "metin": "• Ön Malî Kontrol: İdarenin gelir, gider, varlık ve yükümlülüklerine ilişkin malî karar ve işlemlerinin, İTÜ bütçesi, bütçe tertibi, kullanılabilir ödenek tutarı, ayrıntılı harcama programı ve ayrıntılı finansman programı, merkezi yönetim bütçe kanunu ve diğer malî mevzuat hükümlerine uygunluğu ile kaynakların etkili, ekonomik ve verimli bir şekilde kullanılması yönlerinden yapılan kontrolünü,",
+       "bentler": []
+      },
+      {
+       "no": 19,
+       "metin": "• Üst Yönetici: İstanbul Teknik Üniversitesi Rektörünü,",
+       "bentler": []
+      },
+      {
+       "no": 20,
+       "metin": "• Yönerge: İstanbul Teknik Üniversitesi Ön Mali Kontrol Yönergesini,",
+       "bentler": []
+      },
+      {
+       "no": 21,
+       "metin": "• Yönetmelik: Kamu Ön Mali Kontrol Yönetmeliğini, ifade eder.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "tarihli_sayili",
+       "ham": "10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+       "tarih": "10/12/2003",
+       "no": "5018",
+       "ad": "Kamu Malî Yönetimi ve Kontrol Kanunu",
+       "kaynakMadde": 3
+      },
+      {
+       "tip": "sayili",
+       "ham": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+       "no": "5018",
+       "ad": "Kamu Malî Yönetimi ve Kontrol Kanunu",
+       "kaynakMadde": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sira": 2,
+   "baslik": "İKİNCİ BÖLÜM",
+   "altBaslik": "Ön Malî Kontrolün Kapsamı, Niteliği, Süreci ve Usulü Ön malî kontrolün kapsamı",
+   "maddeler": [
+    {
+     "no": 4,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Ön malî kontrol görevi, yönetim sorumluluğu çerçevesinde, Daire Başkanlığı ve harcama birimleri tarafından yerine getirilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Daire Başkanlığı tarafından yapılacak ön malî kontrol; bu Yönergede belirtilen kontroller ile harcama birimlerinin talebi veya Daire Başkanlığının risk değerlendirmesi sonucunda ön malî kontrole tabi tutulmasında yarar görülen malî karar ve işlemlerden, Üst Yönetici tarafından uygun görülen kontrollerden meydana gelir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Daire Başkanlığı ve harcama birimleri tarafından yapılacak ön malî kontrol; idarenin bütçesi, bütçe tertibi, kullanılabilir ödenek tutarı, ayrıntılı finansman programı, Merkezi Yönetim Bütçe Kanunu, yılı yatırım programı, tasarruf tedbirleri ve diğer mali mevzuat hükümlerine uygunluk yönünden gerçekleştirilir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "Ayrıca, malî karar ve işlemler harcama birimleri tarafından, kaynakların etkili, ekonomik ve verimli bir şekilde kullanılması açısından da kontrol edilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 5,
+     "gecici": false,
+     "baslik": "Ön malî kontrolün niteliği",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Ön malî kontrol sonucunda uygun görüş verilip verilmemesi, danışma ve önleyici niteliğe haiz olup, malî karar ve işlemlerin harcama yetkilisi tarafından uygulanmasında bağlayıcı değildir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Ön malî kontrol sonucunda malî hizmetler birimince uygun görüş verilmeyen malî karar ve işlemlerin uygulanmasına karar verilmesi halinde harcama yetkilisi tarafından gerekçeli bir yazı malî hizmetler birimine gönderilir ve söz konusu yazı, ödeme emri belgesine veya ön malî kontrole tabi malî karar ve işlem dosyasına eklenir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Malî karar ve işlemlerin ön malî kontrole tabi tutulmuş olması ve ön malî kontrol sonucunda uygun görüş verilmiş olması, harcama yetkililerinin ve gerçekleştirme görevlilerinin kendi sorumluluklarını ortadan kaldırmaz.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 6,
+     "gecici": false,
+     "baslik": "Daire Başkanlığınca yapılacak ön mali kontrol süreci ve usulü",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu Yönergede belirtilen malî karar ve işlemlerin ön malî kontrolü, malî hizmetler birimi tarafından gerçekleştirilir. Yapılacak kontrolleri gösteren ön malî kontrol listeleri, Daire Başkanlığı tarafından hazırlanır ve üst yönetici onayıyla yürürlüğe konulur. Uygulama sonuçları, idare tarafından belirlenecek periyotlarda Daire Başkanlığınca takip edilir ve üst yöneticiye raporlanır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Daire Başkanlığının ön malî kontrolüne tabi malî karar ve işlemler ile eki belgeler, harcama yetkilisince imzalanmadan önce, kontrol edilmek üzere Daire Başkanlığına gönderilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Daire Başkanlığınca yapılan kontroller sonucunda görüş yazısı düzenlenir ve yapılan kontrolleri gösteren ön malî kontrol listesi ile birlikte ilgili harcama birimine gönderilir. Görüş yazısında, yapılan kontrol sonucunda malî karar ve işlemin uygun görülüp görülmediği açıkça belirtilir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "Malî karar ve işlemin uygun görülmemesi halinde ise nedenleri açıkça belirtilen bir görüş yazısı yazılarak kontrole tâbi malî karar ve işlem belgeleri eklenmek suretiyle ilgili birimine gönderilir. Mevzuatına uygun olarak giderilebilecek nitelikte eksiklikleri bulunan malî karar ve işlemlerde, bu eksiklikler ve nasıl düzeltilebileceği hususları belirtilmek ve bunların düzeltilmesi kaydıyla işlemin uygun görüldüğü şeklinde yazılı görüş düzenlenebilir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "Daire Başkanlığının görüş yazısı, ilgili işlem dosyasına ve ödeme emri belgesine eklenir.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "Daire Başkanlığında ön malî kontrol işlemini gerçekleştirenler, Daire Başkanlığının ön malî kontrolüne tabi malî karar ve işlemlerin; idarenin bütçesi, bütçe tertibi, kullanılabilir ödenek tutarı, yılı yatırım programı, ayrıntılı finansman programı, merkezi yönetim bütçe kanununa ve diğer malî mevzuat hükümleri ile tasarruf tedbirlerine uygunluğuna ilişkin verdikleri görüşlerden dolayı sadece idari olarak sorumludur. Bu sorumluluk, Daire Başkanlığınca hazırlanacak ön malî kontrol listelerinde yer alan hususlarla sınırlıdır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 7,
+     "gecici": false,
+     "baslik": "Harcama birimlerinde ön malî kontrol süreci ve usulü",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Harcama birimlerince yerine getirilecek ön malî kontrol işlemi ise süreç kontrolü olarak yapılır. Süreç kontrolünde, her bir işlem daha önceki işlemlerin kontrolünü içerecek şekilde tasarlanır ve uygulanır. Malî işlemlerin yürütülmesinde görev alanlar, yapacakları işlemden önceki işlemleri de kontrol ederler. Süreç kontrolünü sağlamak amacıyla yapılacak kontrolleri gösteren ön malî kontrol listelerini de içeren işlem yönergeleri ve süreç akış şemaları hazırlanır ve harcama yetkilisi tarafından yürürlüğe konulur.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Bakanlık tarafından belirlenen düzenlemeler doğrultusunda malî karar ve işlemlerin kamu iç kontrol bileşenlerine ve standartlarına uyumu sağlanır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Harcama yetkilileri, harcama talimatlarının bütçe ilke ve esaslarına, Kanuna ve diğer mevzuata uygun olmasından, ödeneklerin etkili, ekonomik ve verimli bir şekilde kullanılmasından ve Kanun çerçevesinde yapmaları gereken işlemlerden sorumludur.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "Gerçekleştirme görevlileri, harcama talimatı üzerine; işin yaptırılması, mal veya hizmetin alınması, teslim almaya ilişkin işlemlerin yapılması, belgelendirilmesi ve ödeme için gerekli belgelerin hazırlanması görevlerini yürütür. Gerçekleştirme görevlileri, düzenledikleri belgelerin doğruluğundan, mevzuata uygunluğundan ve kaynakların etkili, ekonomik ve verimli bir şekilde kullanılmasından sorumludur.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "Ödeme emri belgesi düzenlemekle görevli gerçekleştirme görevlisi, harcama yetkilileri tarafından yardımcıları veya hiyerarşik olarak kendisine en yakın üst kademe yöneticileri arasından bir veya daha fazla sayıda olmak üzere görevlendirilir. Harcama birimlerinde ödeme emri belgesi ve eki belgeler üzerinde yapılacak ön malî kontrol görevi, ödeme emri belgesi düzenlemekle görevlendirilen gerçekleştirme görevlisi tarafından yerine getirilir.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "Harcama birimlerinde ödeme emri belgesi ve eki belgeler üzerinde ödeme emri belgesi düzenlemekle görevli gerçekleştirme görevlisi tarafından yapılan ön malî kontrol sonucunda, ödeme emri belgesi üzerine “Kontrol edilmiş ve uygun görülmüştür” şerhi düşülür. Ödeme emri belgesi düzenlemekle görevli gerçekleştirme görevlisi, yaptığı kontrolleri gösteren ön malî kontrol listesini ödeme emri belgesine ekler.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 8,
+     "gecici": false,
+     "baslik": "Kontrol yetkisi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Daire Başkanlığında ön malî kontrol yetkisi, Daire Başkanına aittir. Kontrol sonucunda düzenlenen görüş yazısı Daire Başkanı tarafından imzalanır. Daire Başkanı, bu yetkisini sınırlarını açıkça belirtmek şartıyla yazılı olarak yardımcısına veya birimin ön malî kontrol görevini yürüten alt birim yöneticisine devredebilir. Ancak, mal ve hizmet alımları ile yapım işlerinde Yönetmelikte belirlenen sınırı aşan taahhüt evrakı ve sözleşme tasarılarına ilişkin ön malî kontrol yetkisi devredilemez.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Daire Başkanının harcama yetkilisi veya muhasebe yetkilisi olması durumunda ön malî kontrol görevi, yukarıdaki parasal sınır dikkate alınmadan ön malî kontrol görevini yürüten alt birim yöneticisi tarafından yürütülür.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Daire Başkanlığının ön malî kontrolüne tabi malî karar ve işlemlerin kontrolü, birimin ön malî kontrol görevini yürüten alt birimi tarafından yerine getirilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 9,
+     "gecici": false,
+     "baslik": "Görevler ayrılığı ilkesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Harcama yetkilisi ile muhasebe yetkilisi görevi aynı kişide birleşemez. Daire Başkanlığında ön malî kontrol görevini yürütenler onay belgesi ve ekleri ile şartname ve sözleşme tasarılarının hazırlanması, malî karar ve işlemlerin belgelendirilmesi, mal ve hizmetlerin teslim alınması gibi malî karar ve işlemlerin hazırlanması ve uygulanması aşamalarında görevlendirilemezler. Aynı şekilde bu personel, ihale komisyonu ile muayene ve kabul komisyonlarında başkan veya üye olarak görev alamaz.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 3,
+   "baslik": "ÜÇÜNCÜ BÖLÜM",
+   "altBaslik": "",
+   "maddeler": [
+    {
+     "no": 10,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Harcama birimlerinin, ihale kanunlarına tabi olsun veya olmasın, harcamayı gerektirecek taahhüt evrakı ve sözleşme tasarılarından, tutarı Yönetmelikte belirlenen, katma değer vergisi hariç parasal limitleri aşanlar ön malî kontrole tabidir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Bu kapsamda, mal ve hizmet alımları ile yapım işlerinde, anılan tutarı aşan taahhüt ve sözleşmeler, ön malî kontrol yapılmak üzere Daire Başkanlığı’na gönderilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Belirlenen tutarlar içinde kalmak ve Üst Yöneticiden onay almak kaydıyla, harcama birimleri bazında risk analizleri çerçevesinde farklı tutarlar da belirlenebilir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "Bu madde kapsamında Daire Başkanlığının ön malî kontrolüne tabi mal ve hizmet alımları ile yapım işlerine ilişkin iki süreç de gerçekleştirilir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "Öncelikle harcama talimatı veya onay belgesi, harcama yetkilisi tarafından imzalanmadan önce dayanak teşkil eden belgelerle birlikte ilgili mevzuatı çerçevesinde kontrol edilmek üzere Daire Başkanlığına gönderilir.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "Daha sonra kontrole tabi taahhüt evrakı ve sözleşme tasarıları, ön mali kontrol listesinde belirtilenleri içerecek şekilde oluşturulan iki nüsha işlem dosyası halinde, harcama yetkilisi tarafından sözleşme imzalanmadan ve İdare herhangi bir taahhüt altına girmeden önce Daire Başkanlığına gönderilir.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "Harcama talimatı veya onay belgesinin harcama yetkilisi tarafından onaylanmasından önce yapılacak ön malî kontrol işlemi ile sonrasında yapılacak taahhüt evrakı ve sözleşme tasarılarına ilişkin ön malî kontrol işlemi, her ikisi de ayrı ayrı olmak üzere en geç on (10) iş günü içinde sonuçlandırılır ve aynı süre içinde düzenlenen görüş yazısı, işlem dosyası ile birlikte ilgili harcama birimine gönderilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 11,
+     "gecici": false,
+     "baslik": "Ödenek gönderme belgeleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bütçe ödeneklerinin dağıtımı, Ödenek Gönderme Belgesi ile yapılır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Yükseköğretim Kurumlarının Bütçe Ödeneklerinin Birimlere Dağılımı, Ödenek Gönderme Belgesine Bağlanması Ve Kullanılmasına İlişkin Usul Ve Esaslar’ın 6’ ıncı maddesinin 3’ üncü fıkrası gereği ödenek gönderme belgeleri Daire Başkanlığının Bütçe ve Performans Programı alt birimi tarafından e-bütçe sistemi üzerinden gönderilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Bu nedenle bu Birim tarafından yılı merkezi yönetim bütçe kanununa, İdare bütçesine, bütçe tertibine, ayrıntılı finansman programlarına, bütçe ödeneklerinin dağıtım ve kullanımına ilişkin usul ve esaslara uygunluk yönlerinden değerlendirilip “e-bütçe” sistemi üzerinden düzenlenen ödenek gönderme belgesinin elektronik ortamda onaylanması halinde ön malî kontrol yapılmış ve uygun görüş verilmiş sayılır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 12,
+     "gecici": false,
+     "baslik": "Ödenek aktarma işlemleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Kanun ve merkezi yönetim bütçe kanunu uyarınca İdare bütçesi içerinde yapılacak aktarmalar harcama birimlerinin talebi üzerine Daire Başkanlığının Bütçe ve Performans Programı alt birimi tarafından en geç iki iş günü içinde ön malî kontrole tabi tutularak, aynı süre içerisinde Daire Başkanlığının Bütçe ve Performans Programı alt birimi tarafından e-bütçe sisteminden hazırlanıp onaylanır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Elektronik ortamda yapılan bu işlem ile ön malî kontrol yapılmış ve uygun görüş verilmiş sayılır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Mevzuatına aykırı bulunan aktarma talepleri, gerekçeli bir görüş yazısıyla harcama yetkilisine gönderilir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "Ayrıca, programlar düzeyinde ihtiyaç duyulması hâlinde ve ekonomik kod düzeyinde yapılan aktarmalarda, işlemler Üst Yönetici onayı ile Daire Başkanlığı tarafından re’sen gerçekleştirilebilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 13,
+     "gecici": false,
+     "baslik": "Kadro ve pozisyon dağılım cetvelleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "İdareye tahsis edilen kadrolara ilişkin dağılım cetvelleri, 2 sayılı Genel Kadro ve Usulü Hakkında Cumhurbaşkanlığı Kararnamesine Cumhurbaşkanlığı Kararnamesi hükümleri çerçevesinde kontrole tabidir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Kadro ve pozisyon dağılım cetvelleri malî hizmetler birimince en geç beş iş günü içinde kontrol edilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "İlgili personele yapılacak ödemeler, kadro dağılım cetvellerine göre gerçekleştirilir. Bu cetvellerde sonradan yapılacak değişiklikler de aynı şekilde Daire Başkanlığı kontrolüne tabidir. Değişiklikler, en geç beş iş günü içinde kontrol edilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "2 sayılı Genel Kadro ve Usulü Hakkında Cumhurbaşkanlığı Kararname",
+       "no": "2",
+       "ad": "Genel Kadro ve Usulü Hakkında Cumhurbaşkanlığı Kararname",
+       "kaynakMadde": 13
+      }
+     ]
+    },
+    {
+     "no": 14,
+     "gecici": false,
+     "baslik": "Seyahat kartı listeleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "6245 sayılı Harcırah Kanunu’nun 48 inci maddesi uyarınca, İçişleri Bakanlığı ile Hazine ve Maliye Bakanlığı ve Ulaştırma ve Altyapı Bakanlığı tarafından müştereken belirlenen esaslar çerçevesinde seyahat kartı verilecek personel listesi, harcama birimlerinin teklifleri üzerine Daire Başkanlığı tarafından kontrol edilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Bu listeler, ilgili mevzuat ve anılan Bakanlıklarca yapılan düzenlemelere uygunluk ve bütçe ödeneğinin yeterliliği yönlerinden incelenir. Seyahat kartı listelerine ilişkin talepler, Daire Başkanlığınca en geç üç (3) iş günü içinde kontrol edilerek sonuçlandırılır. Uygun görülmeyen talepler, gerekçeli bir yazıyla aynı süre içinde ilgili harcama birimine gönderilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "6245 sayılı Harcırah Kanunu",
+       "no": "6245",
+       "ad": "Harcırah Kanunu",
+       "kaynakMadde": 14
+      }
+     ]
+    },
+    {
+     "no": 15,
+     "gecici": false,
+     "baslik": "Yan ödeme cetvelleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "657 sayılı Devlet Memurları Kanunu ile bu Kanunun ek geçici 9 uncu maddesi kapsamına giren idarelerde istihdam edilen Devlet memurlarından, hangi işi yapanlara ve hangi görevde bulunanlara zam ve tazminat ödeneceği, ödenecek zam ve tazminatın miktarları ile ödeme usul ve esaslarına ilişkin olarak, 657 sayılı Kanun’un 152’nci maddesine dayanılarak yürürlüğe konulan Cumhurbaşkanı Kararı uyarınca hazırlanan zam ve tazminat cetvelleri, Daire Başkanlığınca kontrol edilir. Bu cetveller, zam ve tazminat ödemesi yapılacak personelin kadro veya görev unvanlarını, sınıflarını, derecelerini, sayılarını, hizmet yerlerini ve bunlara uygun olarak ödenecek zam ve tazminat miktarlarını gösteren listelerden oluşur.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Serbest kadro durumu esas alınarak hazırlanan ana cetvel ve birimler itibarıyla dağılım listeleri, harcama birimlerince hazırlanarak kontrol için Daire Başkanlığına sunulur.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Ana cetvel Daire Başkanlığınca, ilgili Cumhurbaşkanı Kararının yayımı tarihinden itibaren bir",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(1) ay içerisinde kontrol edilebilmesi için, bu sürenin bitiminden en az 10 işgünü önce gönderilmesi gerekmektedir. Kontrol sonucunda uygun görülen ana cetvel, Üst Yönetici tarafından en geç 5 iş günü içinde onaylanarak yürürlüğe konulur.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "Ana cetvel üst yönetici tarafından onaylandıktan sonra, her birim için ayrı ayrı düzenlenen dağılım listeleri, en geç 10 iş günü içinde Daire Başkanlığınca ayrıca kontrol edilir. Personele ödemeler bu listeler esas alınarak yapılır.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "Kontrol sonucunda uygun görülmeyen cetveller, gerekçeli bir görüş yazısıyla ilgili birime iade edilir. Kontrol süreci ve cetvellerin üst yönetici tarafından onaylanması hususlarında, anılan Cumhurbaşkanı kararında belirlenen usul ve esaslar ile 160 seri numaralı Devlet Memurları Kanunu Genel Tebliğine uygun hareket edilir.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "Kontrol işlemi serbest kadro üzerinden ve yılda bir defa yapılır. Serbest bırakılan ve yeni ihdas edilen kadrolar hariç, yıl içindeki değişiklikler kontrole tabi değildir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "657 sayılı Devlet Memurları Kanunu",
+       "no": "657",
+       "ad": "Devlet Memurları Kanunu",
+       "kaynakMadde": 15
+      }
+     ]
+    },
+    {
+     "no": 16,
+     "gecici": false,
+     "baslik": "Sözleşmeli personel pozisyon sayıları ve sözleşmeleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "İlgili mevzuatı uyarınca Üniversitemiz için ihdas edilen ve alım izni verilen sözleşmeli personel pozisyonlarına ilişkin cetveller ile vize edilmiş tip sözleşme esaslarına uygun olarak çalıştırılacak personelin sözleşmeleri, Daire Başkanlığı tarafından ön malî kontrole tabi tutulur.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Bu kontrol, sözleşmelerin ihdas edilen ve izin verilen pozisyon cetvellerine ve vize edilen tip sözleşmeye uygunluğu, ilgili kanun ve diğer mevzuat hükümleri ile bütçede öngörülen ödenek ve sınırlamalara uygunluğu yönlerinden yapılır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Daire Başkanlığı, sözleşmeli personel sözleşmelerine ilişkin ön malî kontrol işlemini en geç beş 5 iş günü içinde sonuçlandırır. Uygun bulunan sözleşmeler için onay süreci tamamlanır; uygun görülmeyen sözleşmeler ise gerekçeli bir yazıyla ilgili harcama birimine gönderilir. Harcama birimi, gerekçeli yazı doğrultusunda düzeltmeleri yaparak gerekirse sözleşmeyi yeniden düzenler ve tekrar kontrol için sunabilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 17,
+     "gecici": false,
+     "baslik": "Gelir getirici işlemler",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "8/9/1983 tarihli ve 2886 sayılı Devlet İhale Kanunu kapsamındaki satım, kiraya verme, trampa ve mülkiyetin gayri ayni hak tesisine ilişkin işlemlerden Hazinenin özel mülkiyetindeki taşınmazlar ve Devletin hüküm ve tasarrufu altındaki yerlere ait olanlar hariç olmak üzere, sözleşme tasarısı tutarı, Yönetmelik hükümleri uyarınca belirlenen parasal tutarı aşanlar ön malî kontrole tabidir. Bu madde kapsamında Daire Başkanlığının ön malî kontrolüne tabi gelir getirici işlemlere ilişkin onay belgesine dayanak teşkil eden belgeler, onay alınmadan önce Daire Başkanlığına gönderilir. Söz konusu işlemlere ilişkin görüş talepleri, en geç yedi iş günü içinde sonuçlandırılır ve aynı süre içinde ilgili harcama birimine görüş yazısı gönderilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Birinci fıkra kapsamındaki işlemlere ilişkin ihale işlem dosyası, ihale komisyonu kararının alınmasını müteakip Daire Başkanlığına gönderilir. Daire Başkanlığı tarafından en geç yedi iş günü içinde 2886 sayılı Kanun hükümleri çerçevesinde kontrol edilen ihale işlem dosyası, aynı süre içinde ilgili harcama birimine görüş yazısı ile birlikte gönderilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "tarihli_sayili",
+       "ham": "8/9/1983 tarihli ve 2886 sayılı Devlet İhale Kanunu",
+       "tarih": "8/9/1983",
+       "no": "2886",
+       "ad": "Devlet İhale Kanunu",
+       "kaynakMadde": 17
+      },
+      {
+       "tip": "sayili",
+       "ham": "2886 sayılı Devlet İhale Kanunu",
+       "no": "2886",
+       "ad": "Devlet İhale Kanunu",
+       "kaynakMadde": 17
+      }
+     ]
+    },
+    {
+     "no": 18,
+     "gecici": false,
+     "baslik": "Yurt dışı geçici görev harcırahı ödemeleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "6245 sayılı Kanun uyarınca yurt dışı geçici görevlendirmelerle ilgili ödeme emri belgeleri ve eki belgeler, Daire Başkanlığının ön malî kontrolüne tabidir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Ödeme emri belgesi, harcama yetkilisince imzalanmadan önce ekleriyle birlikte Daire Başkanlığına gönderilir. Ödeme emri belgesi ve ekleri, 6245 sayılı Kanunun 34’üncü maddesi uyarınca çıkarılan Kuzey Kıbrıs Türk Cumhuriyeti’ne Yapılacak Yolculuklarda Verilecek Gündeliklere Dair Karar ile Yurtdışı Gündeliklerine Dair Karar hükümleri çerçevesinde Daire Başkanlığı tarafından en geç on iş günü içinde kontrol edilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Kontrol sonucunda uygun görülmeyenler gerekçeli bir görüş yazısıyla ilgili harcama birimine gönderilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 19,
+     "gecici": false,
+     "baslik": "Yapım işlerinde hakediş ödemeleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "4/1/2002 tarihli ve 4734 sayılı Kamu İhale Kanunu kapsamında ihalesi gerçekleştirilen (bu Kanunun 2 nci ve 3 üncü maddeleri ile diğer kanunlarla bu Kanundan istisna edilenler dâhil) yapım işi sözleşmelerine ilişkin Yönetmelikte belirtilen parasal tutarı aşan hakediş ödemeleri, Daire Başkanlığının ön malî kontrolüne tabidir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Söz konusu hakediş ödemelerine ilişkin ödeme emri belgesi harcama yetkilisince imzalanmadan önce ekleriyle birlikte Daire Başkanlığına gönderilir. Ödeme emri belgesi ve ekleri, ilgili mevzuat hükümleri çerçevesinde Daire Başkanlığı tarafından en geç on iş günü içinde kontrol edilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Kontrol sonucunda uygun görülmeyen talepler gerekçeli bir görüş yazısıyla ilgili harcama birimine gönderilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "tarihli_sayili",
+       "ham": "4/1/2002 tarihli ve 4734 sayılı Kamu İhale Kanunu",
+       "tarih": "4/1/2002",
+       "no": "4734",
+       "ad": "Kamu İhale Kanunu",
+       "kaynakMadde": 19
+      },
+      {
+       "tip": "sayili",
+       "ham": "4734 sayılı Kamu İhale Kanunu",
+       "no": "4734",
+       "ad": "Kamu İhale Kanunu",
+       "kaynakMadde": 19
+      }
+     ]
+    },
+    {
+     "no": 20,
+     "gecici": false,
+     "baslik": "Mevzuat taslaklarının bütçeye etkisinin hesaplanması",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Gelir azaltıcı veya gider artırıcı ve idareye yükümlülük getirecek mevzuat taslakları için ilgili mevzuatı gereğince görüş alınması sürecinde 23/2/2022 tarihli ve 5210 sayılı Cumhurbaşkanı Kararıyla yürürlüğe konulan Mevzuat Hazırlama Usul ve Esasları Hakkında Yönetmelik kapsamında hazırlanması zorunlu olan bütçe etki formu malî hizmetler birimince kontrole tabi tutulur ve orta vadeli program çerçevesinde, İdarenin stratejik planı, performans programı ve bütçesi üzerindeki etkileri açısından değerlendirilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "tarihli_sayili",
+       "ham": "23/2/2022 tarihli ve 5210 sayılı Cumhurbaşkanı Kararı",
+       "tarih": "23/2/2022",
+       "no": "5210",
+       "ad": "Cumhurbaşkanı Kararı",
+       "kaynakMadde": 20
+      },
+      {
+       "tip": "sayili",
+       "ham": "5210 sayılı Cumhurbaşkanı Kararı",
+       "no": "5210",
+       "ad": "Cumhurbaşkanı Kararı",
+       "kaynakMadde": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sira": 4,
+   "baslik": "DÖRDÜNCÜ BÖLÜM",
+   "altBaslik": "Çeşitli Hükümler İdarelerce yapılacak ek düzenlemeler",
+   "maddeler": [
+    {
+     "no": 21,
+     "gecici": false,
+     "baslik": "Çeşitli Hükümler İdarelerce yapılacak ek düzenlemeler",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Yönergede belirlenen malî karar ve işlemlerin dışında kalan diğer malî karar ve işlemlerin de aynı şekilde Daire Başkanlığı tarafından ön malî kontrole tabi tutulmasına yönelik düzenlemeler yapılabilir. Bu konuda yapılacak ilave düzenlemeler, ilgili harcama biriminin Daire Başkanlığına önerisi veya Daire Başkanlığının talebi üzerine, Üst Yöneticinin onayıyla yürürlüğe konulur. Üst Yönetici onayı ile belirlenen bu ek kontrole tabi malî karar ve işlemler, riskli alanlar dikkate alınmak suretiyle tür, tutar ve konu itibarıyla belirlenir ve yılda bir kez tekrar gözden geçirilir. Üst Yöneticinin onayını izleyen 10 iş günü içinde bu yapılan düzenlemeler Hazine ve Maliye Bakanlığı’na bildirilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 22,
+     "gecici": false,
+     "baslik": "Uygun görüş verilmeyen malî karar ve işlemler",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Ön malî kontrol sonucunda uygun görüş verilmediği halde harcama yetkilileri tarafından gerçekleştirilen işlemlerin kayıtları, Daire Başkanlığınca tutulur ve aylık dönemler itibarıyla Üst Yöneticiye bildirilir. Söz konusu kayıtlar, iç ve dış denetim sırasında denetçilere de sunulur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 23,
+     "gecici": false,
+     "baslik": "Kontrol süresi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Strateji Geliştirme Daire Başkanlığı, ön malî kontrol ve uygun görüş işlemlerini bu Yönergede belirlenen süreler içinde sonuçlandırır. Yönergede belirtilen sürelerin başlangıç tarihinin belirlenmesinde, Daire Başkanlığı evrak giriş kayıt tarihini izleyen iş günü esas alınır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Daire Başkanlığının talebi ve Üst Yöneticinin onayı üzerine, bu Yönergede belirtilen süreler bir katına kadar arttırılabilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 24,
+     "gecici": false,
+     "baslik": "Elektronik ortamda gerçekleştirilen iş ve işlemler",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu Yönerge kapsamında yer alan iş ve işlemler elektronik ortamda da gerçekleştirilebilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 25,
+     "gecici": false,
+     "baslik": "Tereddütlerin giderilmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu Yönergede hüküm bulunmayan hallerde, Bakanlık tarafından yayımlanan Yönetmelik ve konuya ilişkin düzenleyici işlemler esas alınır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Daire Başkanlığı, bu Yönergenin uygulanması sırasında ortaya çıkabilecek tereddütleri gidermeye yetkilidir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 26,
+     "gecici": false,
+     "baslik": "Yürürlük",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu Yönerge, İdare Senatosunda kabul edildiği tarihte yürürlüğe girer. Daha önce, aynı konuda yürürlükte bulunan İTÜ Ön Malî Kontrol İşlemleri Yönergesi yürürlükten kaldırılmıştır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 27,
+     "gecici": false,
+     "baslik": "Yürütme",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu Yönerge hükümlerini Üst Yönetici yürütür.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  }
+ ],
+ "atiflar": [
+  {
+   "tip": "sayili",
+   "ham": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu",
+   "no": "5018",
+   "ad": "Kamu Mali Yönetimi ve Kontrol Kanunu",
+   "kaynakMadde": 2
+  },
+  {
+   "tip": "tarihli_sayili",
+   "ham": "10/12/2003 tarihli ve 5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+   "tarih": "10/12/2003",
+   "no": "5018",
+   "ad": "Kamu Malî Yönetimi ve Kontrol Kanunu",
+   "kaynakMadde": 3
+  },
+  {
+   "tip": "sayili",
+   "ham": "5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanunu",
+   "no": "5018",
+   "ad": "Kamu Malî Yönetimi ve Kontrol Kanunu",
+   "kaynakMadde": 3
+  },
+  {
+   "tip": "sayili",
+   "ham": "2 sayılı Genel Kadro ve Usulü Hakkında Cumhurbaşkanlığı Kararname",
+   "no": "2",
+   "ad": "Genel Kadro ve Usulü Hakkında Cumhurbaşkanlığı Kararname",
+   "kaynakMadde": 13
+  },
+  {
+   "tip": "sayili",
+   "ham": "6245 sayılı Harcırah Kanunu",
+   "no": "6245",
+   "ad": "Harcırah Kanunu",
+   "kaynakMadde": 14
+  },
+  {
+   "tip": "sayili",
+   "ham": "657 sayılı Devlet Memurları Kanunu",
+   "no": "657",
+   "ad": "Devlet Memurları Kanunu",
+   "kaynakMadde": 15
+  },
+  {
+   "tip": "tarihli_sayili",
+   "ham": "8/9/1983 tarihli ve 2886 sayılı Devlet İhale Kanunu",
+   "tarih": "8/9/1983",
+   "no": "2886",
+   "ad": "Devlet İhale Kanunu",
+   "kaynakMadde": 17
+  },
+  {
+   "tip": "sayili",
+   "ham": "2886 sayılı Devlet İhale Kanunu",
+   "no": "2886",
+   "ad": "Devlet İhale Kanunu",
+   "kaynakMadde": 17
+  },
+  {
+   "tip": "tarihli_sayili",
+   "ham": "4/1/2002 tarihli ve 4734 sayılı Kamu İhale Kanunu",
+   "tarih": "4/1/2002",
+   "no": "4734",
+   "ad": "Kamu İhale Kanunu",
+   "kaynakMadde": 19
+  },
+  {
+   "tip": "sayili",
+   "ham": "4734 sayılı Kamu İhale Kanunu",
+   "no": "4734",
+   "ad": "Kamu İhale Kanunu",
+   "kaynakMadde": 19
+  },
+  {
+   "tip": "tarihli_sayili",
+   "ham": "23/2/2022 tarihli ve 5210 sayılı Cumhurbaşkanı Kararı",
+   "tarih": "23/2/2022",
+   "no": "5210",
+   "ad": "Cumhurbaşkanı Kararı",
+   "kaynakMadde": 20
+  },
+  {
+   "tip": "sayili",
+   "ham": "5210 sayılı Cumhurbaşkanı Kararı",
+   "no": "5210",
+   "ad": "Cumhurbaşkanı Kararı",
+   "kaynakMadde": 20
+  }
+ ]
+}

@@ -1,0 +1,402 @@
+{
+ "meta": {
+  "mevzuatNo": "yari-zamanli-ogrenci-esaslar",
+  "tur": "esas",
+  "baslik": "YÜKSEKÖĞRETİM KURUMLARI KISMİ ZAMANLI ÖĞRENCİ ÇALIŞTIRMA USUL VE ESASLARI",
+  "kaynak": "https://yarizamanli.itu.edu.tr/Esaslar.aspx",
+  "senato": "",
+  "erisim": "24.12.2026"
+ },
+ "bolumler": [
+  {
+   "sira": 1,
+   "baslik": "",
+   "altBaslik": "",
+   "maddeler": [
+    {
+     "no": 1,
+     "gecici": false,
+     "baslik": "BİRİNCİ BÖLÜM Amaç, kapsam, dayanak ve tanımlar Amaç ve kapsam",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Usul ve Esaslar, yükseköğretim kurumlarında 2547 sayılı Yükseköğretim Kanununun 46.maddesine göre kısmi zamanlı olarak geçici işlerde çalıştırılabilecek öğrencilerin sayılarının belirlenmesi, öğrencilerin seçimi, işe başlatılması, haftalık çalışma süreleri ile diğer hususları belirlemek amacıyla düzenlemiştir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "2547 sayılı Yükseköğretim Kanunu",
+       "no": "2547",
+       "ad": "Yükseköğretim Kanunu",
+       "kaynakMadde": 1
+      }
+     ]
+    },
+    {
+     "no": 2,
+     "gecici": false,
+     "baslik": "Dayanak",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Usul ve Esaslar, 2547 sayılı Kanunun 46 ncı maddesinin 5917 sayılı Kanunun 20 nci maddesiyle değişik son fıkrası hükmüne dayanılarak hazırlanmıştır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "2547 sayılı Kanunun 46 ncı maddesinin 5917 sayılı Kanunu",
+       "no": "2547",
+       "ad": "Kanunun 46 ncı maddesinin 5917 sayılı Kanunu",
+       "kaynakMadde": 2
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "gecici": false,
+     "baslik": "Tanımlar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Usul ve Esaslarda geçen;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Daire Başkanlığı: Yükseköğretim kurumlarının Sağlık, Kültür ve Spor Daire Başkanlığını",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Birim: Kısmi zamanlı öğrencilerin çalıştığı birimleri,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Birim Yöneticisi: Kısmi zamanlı öğrencilerin çalıştığı birimlerin yöneticilerini.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Kısmi Zamanlı Öğrenci: Yükseköğretim kurumlarında kısmi zamanlı olarak geçici işlerde çalıştırılan ve işçi sayılmayan öğrenciyi,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) Yükseköğretim Kurumu: Üniversiteler ve Yüksek Teknoloji Enstitülerini ifade eder.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 4,
+     "gecici": false,
+     "baslik": "Kısmi zamanlı olarak çalıştırılacak öğrencilerin sayılarının belirlenmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Birimler, kısmi zamanlı olarak geçici işlerde çalıştırmak istedikleri öğrenci ihtiyaçlarını çalıştırma gerekçeleri ile birlikte Eylül ayı sonuna kadar SKS Daire Başkanlığına bildirirler.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Birimlerin kısmi zamanlı çalıştıracakları öğrenci sayıları; birimlerin yerine getirmek zorunda oldukları görevler, birimlerin özelliği, insan kaynakları ihtiyacı ile kısmi zamanlı öğrenci çalıştırma maliyeti ve bütçe imkânları dikkate alınarak Daire Başkanlığınca birimler itibariyle belirlenerek Rektörün onayına sunulur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 5,
+     "gecici": false,
+     "baslik": "Duyuru",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Yükseköğretim kurumlarının kısmi zamanlı öğrenci ihtiyacı, alınacak öğrencinin ve işin niteliğine göre, Ekim ayı başında veya bu Usul ve Esasların 4 üncü maddesinin ikinci fıkrası hükmüne uyularak ihtiyaç duyulan dönemlerde Daire Başkanlığınca her yükseköğretim kurumunun Web sitesi ile birimlerin ilan panolarında yayınlanır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Duyuruda, hangi birimlerde ve ne tür işlerde kaç kısmi zamanlı öğrenci çalıştırılacağı, çalıştırılacak işin niteliği, çalıştırılacak öğrencilerde aranan şartlar, haftalık çalışma süreleri ve bir saatlik çalışma karşılığı ödenecek ücret, başvuru için gerekli belgeler, başvuru yeri ve tarihi açıkça belirtilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 6,
+     "gecici": false,
+     "baslik": "Kısmi zamanlı olarak çalıştırılacak öğrencilerde aranacak şartlar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Yüksek Öğrenim Kredi ve Yurtlar Kurumu tarafından kendilerine burs verilmekte olan veya burs alma şartlarına haiz öğrencilere öncelik verilmek suretiyle aşağıda belirtilen şartları taşıyan öğrenciler, yükseköğretim kurumlarında kısmi zamanlı öğrenci olarak geçici işlerde çalıştırılabilir:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Tezsiz yüksek lisans öğrencisi ve özel öğrenci hariç olmak üzere, çalıştırılacağı yükseköğretim kurumunun kayıtlı öğrencisi olmak,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Disiplin cezası almamış olmak,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Yetim maaşı ve nafaka dışında, asgari ücret düzeyinde gelire sahip olmamak,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Kısmi zamanlı çalıştırılan öğrenci ile yükseköğretim kurumu arasında yapılan sözleşmeye aykırılık nedeniyle sözleşmesi feshedilmemiş olmak,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) Çalıştırılacak iş için yeterli bilgi, beceri ve yeteneğe sahip olmak,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e) Kayıt donduran öğrenci ve yabancı uyruklu öğrenci olmamak,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "f) Normal eğitim-öğretim süresi içerisinde öğrenim görüyor olmak.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "(2) Deprem, sel gibi doğal afetlerden zarar gördüğünü, şehit ve gazi çocuğu olduğunu belgeleyen öğrenciler ile engelli öğrencilerden normal eğitim-öğretim süresi içinde okuyor olmak, yabancı uyruklu öğrenci olmamak ve disiplin cezası almamış olmak dışında yukarıdaki şartlar aranmaz.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 7,
+     "gecici": false,
+     "baslik": "Öğrencilerin seçimi ve onaya sunulması",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Yükseköğretim kurumlarında çalıştırılacak kısmi zamanlı öğrenciler; bu Usul ve Esasların 6 ncı maddesindeki şartları taşıyıp taşımadıkları, maddi durumları, çalıştırılacakları işe beceri ve yetenekleri açısından uygunlukları, haftalık ders programının çalışacakları işe uygunluğu gibi hususlar yönünden çalıştırılacağı birimde oluşturulan komisyon tarafından değerlendirilerek belirlenir ve Daire Başkanlığına bildirilir. Anılan Başkanlıkça kısmi zamanlı olarak çalıştırılacakların listesi Rektörün onayına sunulur. Rektör tarafından onaylanan liste, her yükseköğretim kurumunun Web sitesi ile birimlerin ilan panolarında duyurulur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 8,
+     "gecici": false,
+     "baslik": "Sözleşme yapılması",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Kısmi zamanlı çalıştırılmasına karar verilen öğrenci ile Rektörlük arasında “Kısmi Zamanlı Öğrenci Çalıştırma Sözleşmesi” imzalanır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Öğrenci ile yapılan sözleşme, öğrencinin talep etmesi ve yükseköğretim kurumunun uygun görmesi halinde yenilenebilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 9,
+     "gecici": false,
+     "baslik": "Günlük, haftalık iş süresi, idari ve mali hükümler",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Kısmi zamanlı olarak çalıştırılan öğrencilerin çalışma süresi haftada en çok 15 saattir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Çalışma süresinin haftanın günlerine dağılımı, işin başlama ve bitim saatleri birim yöneticilerince belirlenir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Kanunlarda milli bayram ve genel tatil olarak kabul edilen günlerde çalışılmaması esas olmakla birlikte, hafta sonu, gece ve resmi tatil günlerinde açık olan birimlerde işin gerektirdiği durumlarda kısmi zamanlı öğrenci, birim yöneticisinin isteği üzerine bu günlerde çalışmak zorundadır.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) Kısmi zamanlı olarak çalıştırılan öğrenciler, bu çalışmalarından dolayı işçi olarak kabul edilemez.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(5) Kısmi zamanlı öğrenciler, sosyal güvenlik yönünden 5510 sayılı Sosyal sigortalar ve Genel Sağlık sigortası Kanununun 4 üncü maddesinin birinci fıkrasının (a) bendi kapsamında sigortalı sayılır ve hakkında sadece iş kazası ve meslek hastalığı sigortası hükümleri uygulanır. Kısmi zamanlı öğrencilerin sigortalılık ve sigortalılığının sona ermesine ilişkin bildirimleri Daire Başkanlığı tarafından yapılır.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "(6) Kısmi zamanlı olarak çalıştırılan öğrencilere bir saatlik çalışma karşılığı ödenecek ücret, 4857 sayılı İş Kanunu gereğince 16 yaşından büyük işçiler için belirlenmiş olan günlük brüt asgari ücretin dörtte birini geçmemek üzere, üniversite yönetim kurulu tarafından belirlenir.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "(7) Kısmi zamanlı öğrencilere ödemeler, aylık olarak Daire başkanlığı bütçesinden yapılır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "5510 sayılı Sosyal sigortalar ve Genel Sağlık sigortası Kanunu",
+       "no": "5510",
+       "ad": "Sosyal sigortalar ve Genel Sağlık sigortası Kanunu",
+       "kaynakMadde": 9
+      },
+      {
+       "tip": "sayili",
+       "ham": "4857 sayılı İş Kanunu",
+       "no": "4857",
+       "ad": "İş Kanunu",
+       "kaynakMadde": 9
+      }
+     ]
+    },
+    {
+     "no": 10,
+     "gecici": false,
+     "baslik": "İş tanımı ve iş değişikliği",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Kısmi zamanlı öğrencinin yapacağı iş ve işlemler, çalıştığı birim tarafından önceden tanımlanarak belirlenir ve hazırlanan çalışma planı öğrenciye bildirilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Birim yöneticileri gerek gördüğünde kısmi zamanlı öğrencilerin birimdeki iş değişikliğini yapabilir. Ancak kısmi zamanlı öğrenciler birimlerde temizlik, taşıma vb. gibi ağır işlerde çalıştırılamazlar.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 11,
+     "gecici": false,
+     "baslik": "İşe devam zorunluluğu",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Kısmi zamanlı öğrenciler, belirlenen iş saatlerinde işinin başında olmakla yükümlüdür ve iş saatleri bitmeden izinsiz olarak işyerinden ayrılamazlar.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 12,
+     "gecici": false,
+     "baslik": "Kısmi zamanlı öğrencilerin davranış, görev ve sorumlulukları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Kısmi zamanlı öğrenciler, çalıştığı birimin itibarını ve saygınlığını veya görev haysiyetini zedeleyici fiil ve davranışlarda bulunamaz.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Kısmi zamanlı öğrenciler, amirleriyle ve çalışma arkadaşlarıyla olan ilişkilerde saygılı olmak, işlerini tarafsızlıkla, tam ve zamanında yapmakla yükümlüdür.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Kısmi zamanlı öğrenciler, kendilerine verilen görevleri ilgili mevzuat esasları ve amirleri tarafından verilen talimatlar doğrultusunda yerine getirmekle yükümlü ve sorumludur.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) Kısmi zamanlı öğrenciler, işyerinde belirlenmiş bulunan çalışma şartlarına, iş disiplinine, iş sağlığı ve güvenliği kurallarına, yönetmelik, genelge, talimat gibi düzenlemelere uymak zorundadır.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(5) Kısmi zamanlı öğrenciler işlerini dikkat ve itina ile yerine getirmek ve kendilerine teslim edilen Devlet malını korumak ve her an hizmete hazır halde bulundurmak zorundadır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 13,
+     "gecici": false,
+     "baslik": "Yürürlük",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Usul ve Esaslar, 01.09.2009 tarihinden geçerli olmak üzere imzalandığı tarihte yürürlüğe girer.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 14,
+     "gecici": false,
+     "baslik": "Yürütme",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Usul ve Esasları, Yükseköğretim Kurulu Başkanı yürütür.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "İTÜ Bilgi İşlem Daire Başkanlığı © 2026",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  }
+ ],
+ "atiflar": [
+  {
+   "tip": "sayili",
+   "ham": "2547 sayılı Yükseköğretim Kanunu",
+   "no": "2547",
+   "ad": "Yükseköğretim Kanunu",
+   "kaynakMadde": 1
+  },
+  {
+   "tip": "sayili",
+   "ham": "2547 sayılı Kanunun 46 ncı maddesinin 5917 sayılı Kanunu",
+   "no": "2547",
+   "ad": "Kanunun 46 ncı maddesinin 5917 sayılı Kanunu",
+   "kaynakMadde": 2
+  },
+  {
+   "tip": "sayili",
+   "ham": "5510 sayılı Sosyal sigortalar ve Genel Sağlık sigortası Kanunu",
+   "no": "5510",
+   "ad": "Sosyal sigortalar ve Genel Sağlık sigortası Kanunu",
+   "kaynakMadde": 9
+  },
+  {
+   "tip": "sayili",
+   "ham": "4857 sayılı İş Kanunu",
+   "no": "4857",
+   "ad": "İş Kanunu",
+   "kaynakMadde": 9
+  }
+ ]
+}

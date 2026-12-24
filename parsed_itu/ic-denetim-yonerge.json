@@ -1,0 +1,2202 @@
+{
+ "meta": {
+  "mevzuatNo": "ic-denetim-yonerge",
+  "tur": "esas",
+  "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ İÇ DENETİM YÖNERGESİ",
+  "kaynak": "https://yaziisleri.itu.edu.tr/docs/librariesprovider22/default-document-library/istanbul-teknik-%C3%BCniversitesi-i%C3%A7-denetim-y%C3%B6nergesi---2569---2017.pdf?sfvrsn=c0721a9d_0",
+  "senato": "02.11.2017 / 2569",
+  "erisim": "24.12.2026"
+ },
+ "bolumler": [
+  {
+   "sira": 1,
+   "baslik": "BİRİNCİ BÖLÜM",
+   "altBaslik": "Genel Hükümler Amaç ve kapsam",
+   "maddeler": [
+    {
+     "no": 1,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönergenin amacı, İstanbul Teknik Üniversitesi İç Denetim Birimi Başkanlığının işleyişi ve yönetimi ile iç denetçilerin ve Üst Yöneticinin iç denetime ilişkin görev, yetki ve sorumluluklarına, iç denetim faaliyetlerinin yürütülmesine ilişkin esas ve usulleri düzenlemektir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Bu Yönerge, İç Denetim Birimi Başkanlığı tarafından hazırlanır, İç Denetim Koordinasyon Kurulu'nun uygun görüşü alındıktan sonra Üst Yöneticinin onayıyla yürürlüğe konulur.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Bu Yönerge, iç denetim faaliyetlerini, iç denetçileri ve denetlenen birimleri kapsar.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 2,
+     "gecici": false,
+     "baslik": "Hukuki dayanak",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönerge İç Denetçilerin Çalışma Usul ve Esasları Hakkında Yönetmeliğin 13 üncü maddesi uyarınca ve İç Denetim Koordinasyon Kurulu tarafından yayımlanan Kamu İç Denetim Genel Tebliği, Kamu İç Denetim Standartları, İç Denetim Kalite Güvence ve Geliştirme Programı ve Kamu İç Denetim Rehberi esas alınarak hazırlanmıştır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 3,
+     "gecici": false,
+     "baslik": "Tanımlar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönergede geçen;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Üniversite : İstanbul Teknik Üniversitesini,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Üst Yönetici : İstanbul Teknik Üniversitesi Rektörünü,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "e) Başkan: İç Denetim Birimi Başkanını",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d) Başkanlık: İç Denetimi Birimi Başkanlığını,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e) Denetim Gözetim Sorumlusu (DGS): Her iç denetim faaliyetinin denetim standartlarına uygun olarak planlanması, yürütülmesi ve raporlanmasını gözetmek amacıyla Başkan tarafından görevlendirilen iç denetçiyi,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "f) İç Denetçi: Bu Yönerge ve ilgili mevzuat çerçevesinde iç denetim faaliyetlerini gerçekleştirmekle görevli, yetkili ve sorumlu İstanbul Teknik Üniversitesi iç denetçilerini,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "g) İç Denetim; Üniversitenin çalışmalarına değer katmak ve geliştirmek için kaynakların ekonomiklik, etkililik ve verimlilik esaslarına göre yönetilip yönetilmediğini değerlendirmek ve rehberlik yapmak amacıyla yapılan bağımsız, nesnel güvence sağlama ve danışmanlık faaliyetini,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "h) İç Denetim Birimi Başkanı: Üst Yönetici tarafından görevlendirilen ve iç denetim faaliyetinin yönetiminden sorumlu olan İç Denetçiyi",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "i) İç Denetim Birimi Başkanlığı: Başkan ve iç denetçiler ile idari büro personelinden oluşan organizasyonu,",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "j) Kanun: 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanununu,",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "k) Kurul: İç Denetim Koordinasyon Kurulunu,",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "I) Rehber: Kamu İç Denetim Rehberini,",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "m) Meslek Ahlak Kuralları: Kamu İç Denetçileri Meslek Ahlak Kurallarını,",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "n) Sertifika: 5018 sayılı Kanun uyarınca verilen kamu iç denetçi sertifikasını,",
+       "bentler": []
+      },
+      {
+       "no": 16,
+       "metin": "o) Yönetmelik: İç Denetçilerin Çalışma Usul ve Esasları Hakkında Yönetmeliğini,",
+       "bentler": []
+      },
+      {
+       "no": 17,
+       "metin": "ö) Yönerge: İstanbul Teknik Üniversitesi İç Denetim Yönergesini,",
+       "bentler": []
+      },
+      {
+       "no": 18,
+       "metin": "p) İçDen: Kamu İç Denetim Yazılımını, ifade eder.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu",
+       "no": "5018",
+       "ad": "Kamu Mali Yönetimi ve Kontrol Kanunu",
+       "kaynakMadde": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sira": 2,
+   "baslik": "İKİNCİ BÖLÜM",
+   "altBaslik": "İç Denetimin Amacı, Kapsamı ve Standartları İç denetimin amacı",
+   "maddeler": [
+    {
+     "no": 4,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İç denetim faaliyeti; Üniversitenin faaliyetlerinin amaç ve politikalara, kalkınma planına, programlara, Üniversite Stratejik Planına, performans programlarına ve mevzuata uygun olarak planlanmasını ve yürütülmesini; kaynakların etkili, ekonomik ve verimli kullanılmasını;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "bilgilerin güvenilirliğini, bütünlüğünü ve zamanında elde edilebilirliğini sağlamayı amaçlar.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(2) İç denetim faaliyeti sonucunda, Üniversitenin varlıklarının güvence altına alınması, iç kontrol sisteminin etkinliği ve risklerin asgariye indirilmesi için Üniversitenin faaliyetlerini olumsuz etkileyebilecek risklerin tanımlanması, gerekli önlemlerin alınması, sürekli gözden geçirilmesi ve mümkünse sayısallaştırılması konularında yönetime önerilerde bulunulur. İç denetim, nesnel güvence sağlamanın yanında, özellikle risk yönetimi, kontrol ve yönetim süreçlerini geliştirmede Üniversiteye yardımcı olmak üzere bağımsız ve tarafsız bir danışmanlık hizmeti sağlar.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(3) İç denetim faaliyeti; sistematik, disiplinli ve risk esaslı bir yaklaşımla, kurumsal yönetim, risk yönetimi ve kontrol süreçlerini değerlendirir ve bu süreçlerin iyileştirilmesine katkıda bulunur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 5,
+     "gecici": false,
+     "baslik": "İç denetimin kapsamı",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Üniversitenin bütün birimlerinin tüm işlem ve faaliyetleri iç denetim kapsamındadır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) İç denetim, risk esaslı denetim plan ve programları kapsamında sistematik, sürekli ve disiplinli bir yaklaşımla denetim standartlarına uygun olarak yapılır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 6,
+     "gecici": false,
+     "baslik": "Kamu iç denetim standartları ve meslek ahlak kuralları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İç denetim faaliyetleri, iç denetimin tanımına, ilgili mevzuat ve Kurul tarafından belirlenen Kamu İç Denetim Standartları ve Kamu İç Denetçileri Meslek Ahlak Kurallarına uygun olarak yürütülür, açıklık bulunmayan hallerde ise uluslararası denetim standartları ile etik kurallar dikkate alınır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 3,
+   "baslik": "ÜÇÜNCÜ BÖLÜM",
+   "altBaslik": "İç Denetim Birimi Başkanlığının Yapısı, Yönetimi ve Görevleri Başkanlığın yapısı",
+   "maddeler": [
+    {
+     "no": 7,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Başkanlık; Başkan ve İç Denetçiler ile ihtiyaca göre görevlendirilen büro personelinden oluşur.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Başkanlık idari yönden doğrudan Üst Yöneticiye bağlı olarak faaliyetlerini yürütür ve Üst Yönetici altındaki makam veya mercilerle ilişkilendirilemez. Üst Yönetici, iç denetim faaliyetlerine ilişkin rol ve sorumluluklarını astlarına devredemez.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) İç denetim faaliyetinin denetim standartları ve etik kurallara uygun ve etkili bir şekilde yürütülmesi için Üst Yönetici ve Başkan tarafından gerekli önlemler alınır.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) Başkanlıkta özellikli alanlarda yapılacak denetim faaliyetleri kapsamında; Üniversite içinden ya da diğer idarelerden teknik veya uzman personel geçici süreli görevlendirilebilir. Bu görevlendirmeler, Kurul düzenlenmelerinde belirlenen esaslara göre yapılır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 8,
+     "gecici": false,
+     "baslik": "Başkanlığın görevleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Başkanlık aşağıdaki görevleri yürütür:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Üniversite kaynaklarının ekonomiklik, etkililik ve verimlilik esaslarına göre yönetilip yönetilmediğini, nesnel risk analizlerine dayalı olarak değerlendirmek, rehberlik ve danışmanlık yapmak,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Üniversitenin kurumsal yönetim, risk yönetimi ve kontrol süreçlerinin etkinlik ve yeterliliğini değerlendirmek,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Risk analizlerine dayalı iç denetim plan ve programlarını hazırlamak ve geliştirmek,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Denetim ve danışmanlık faaliyetlerini yürütmek, Üst Yönetici tarafından talep edilen ve görev alanına giren program dışı görevleri gerçekleştirmek,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) İç Denetim Birimi Başkanlığının işleyişi ve yönetimi ile iç denetim faaliyetlerinin yürütülmesine ilişkin diğer usul ve esaslarının belirlendiği iç denetim yönergesini ihtiyaç olması halinde dönemsel olarak gözden geçirmek,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e) İç denetim faaliyetlerinin sonuçları hakkında Üst Yöneticiye belirli aralıklarla bilgi sunmak, iç denetim alanındaki gelişmeler ve en iyi uluslararası uygulamalar konusunda Üst Yöneticiyi bilgilendirmek,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "f) Denetim raporlarının bir örneğini Başkanlıkta muhafaza etmek,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "g) İç denetim faaliyeti ve iç denetçilerle ilgili diğer işlemleri yürütmek.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 9,
+     "gecici": false,
+     "baslik": "Üst Yöneticinin görev ve yetkileri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Üst Yöneticinin görev ve yetkileri şunlardır:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Başkanlık tarafından hazırlanan iç denetim plan ve programlarını onaylamak, iç denetimin görev alanına giren konularda program dışı görev vermek,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) İç denetim plan ve programlarının hazırlanması sürecinde plan ve programa dahil edilmesini gerekli gördüğü konuları Başkanlığa bildirmek,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) İç Denetim Yönergesi ile Yönerge değişikliklerini Kurulun uygun görüşü alındıktan sonra onaylamak ve bir örneğini Kurula göndermek,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Başkanı görevlendirmek,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) Sertifika derecelendirilmesine ilişkin puanlamayı, Başkanın teklifi üzerine yapmak,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e) Başkanlık ile denetlenen birim yönetimi arasındaki uyuşmazlıkları çözümlemek ve nihai kararı vermek,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "f) Denetlenen birimlerin yönetici ve personelinden denetim faaliyetinin yürütülmesini engelleyici fiil ve tavır sergileyenler hakkında gerekli tedbir ve müeyyideleri uygulamak,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "g) İç denetim raporlarını değerlendirerek gereği için ilgili birimler ile Strateji Geliştirme Başkanlığına göndermek, &) İç denetim raporları ile bunlar üzerine yapılan işlemleri iki ay içerisinde Kurulagöndermek,",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "h) Başkanlık tarafından hazırlanan yıllık iç denetim faaliyet raporunu Kurula göndermek, Üst Yöneticinin sorumluluğu",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 10,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Üst Yönetici, iç denetim faaliyetlerinin yerine getirilmesinde;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) İç denetçilerin görevlerini bağımsız bir şekilde yerine getirmeleri için gereken tüm önlemleri alır,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) İç denetçilere, Üniversitenin faaliyetlerini olumsuz etkileyebilecek risklerin belirlenmesi çalışmalarında gerekli imkânı sağlar,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) İç denetim faaliyeti kapsamına giren konularda, iç denetçilere gerekli bilgi ve belgelerin sağlanması amacıyla, Üniversite birimleri arasında etkili iletişim kurulmasını sağlar,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) İç denetim raporlarında düzeltilmesi ve iyileştirilmesi önerilen konuları değerlendirir ve gerekli önlemleri alır,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) İç kontrol sürecinden elde ettiği bilgilerle, iç denetimden elde edilen bilgileri karşılaştırır ve kaynakların etkili, ekonomik ve verimli kullanımına ilişkin tedbirleri gerektiğinde Başkan ile görüşerek belirler,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e) İç denetçilerin mesleki yeterliliğinin geliştirilmesi için gerekli tedbirleri alır,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "f) İç denetim faaliyetinin kalitesini gözetir ve dış değerlendirme sonuçlarına ilişkin düzeltici önlemlerin alınmasını sağlar,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "g) İç denetim faaliyetlerinden beklenen faydanın en yüksek düzeyde elde edilmesi için ilgili mevzuatta belirlenen her türlü katkıyı sağlar.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 11,
+     "gecici": false,
+     "baslik": "Başkanın görevlendirilmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Başkan, iç denetçiler arasından Üst Yöneticinin onayı ile 2 yıl süreyle görevlendirilir. Bu süre, Üst Yönetici tarafından | yıl uzatılabilir. Görevlendirme en geç 10 iş günü içinde Kurula bildirilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Başkanın izinli, raporlu veya geçici olarak görevi başında bulunmadığı hallerde İç Denetçilerden biri Başkanlığa vekâlet eder.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 12,
+     "gecici": false,
+     "baslik": "Başkanın görev, yetki ve sorumlulukları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Başkanın görev, yetki ve sorumlulukları şunlardır;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Başkanlığı mevzuata, denetim ve raporlama standartlarına ve Kurulun diğer düzenlemelerine uygun olarak yönetmek.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) İç denetçilerin de katılımıyla iç denetim planı ve iç denetim programını hazırlamak, ihtiyaç halinde iç denetim yönergesini gözden geçirerek varsa değişiklik önerilerini Kurulun uygun görüşü alınmak üzere Üst Yöneticinin onayına sunmak.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) İç denetçilerin program kapsamında ve program dışı görevlendirmelerini yapmak.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) İç denetçilerin, iç denetim plan ve programlarına uygun olarak faaliyet yürütmelerini sağlamak ve bu yönde gerekli tedbirleri almak.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) İç denetim raporlarının, Kurul tarafından belirlenen raporlama standartlarına uygunluğunu kontrol etmek.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e) Denetim sonuçlarını izlemek, denetlenen birim yöneticisi ile mutabık kalınan hususların yerine getirilip getirilmediğini doğrudan veya görevlendireceği iç denetçiler vasıtasıyla takip etmek.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "f) Yıllık iç denetim faaliyet raporunu, iç kontrol sistemine ilişkin genel değerlendirmeyi de kapsayacak şekilde hazırlamak.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "g) Kurulun düzenlemeleriyle uyumlu olarak, iç denetim faaliyetinin kalitesini gözetmek ve bu amaçla kalite güvence ve geliştirme programını oluşturmak, iç denetçilerin performansını takip etmek.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "ğ) Dış değerlendirme sonuçlarına ilişkin düzeltici ve iyileştirici önlemleri almak.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "h) İç denetçilerin, meslek içi eğitim programına uygun bir şekilde, bilgi ve becerilerini düzenli olarak artırmalarını sağlamak.",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "ı) Gerekli görülmesi durumunda, iç denetim faaliyetlerine yönelik olarak başka bir iç denetçiden veya konunun uzmanından görüş veya yardım alınmasını sağlamak.",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "i) İç denetçilerin görevlerini yaparken bağımsızlık veya tarafsızlığının tehlikeye girdiği veya ihlal edildiği durumlarda, gerekli tedbirleri almak ve Üst Yöneticiyi bilgilendirmek.",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "j) İdari ve/veya cezai yönden suç teşkil eden, soruşturma veya ön inceleme yapılmasını gerektiren durumlara ilişkin iç denetçilerin tespitlerini Üst Yöneticiye bildirmek.",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "k) Kurul tarafından belirlenen ilkeler çerçevesinde, teftiş, soruşturma ve benzer faaliyetleri yürüten diğer teftiş ve denetim birimleri ve Sayıştay ile Başkanlık arasındaki iletişim ve koordinasyonu sağlamak, ) Başkanlık bütçesine ilişkin işlemleri ve harcama yetkililiği görevini yürütmek, Başkanlık personelinin ihtiyacı olan mesleki araç, gereç ve malzemeyi temin etmek için gerekli tedbirleri almak,",
+       "bentler": []
+      },
+      {
+       "no": 16,
+       "metin": "m) İç denetçilerin sertifika derecelendirmelerine esas puanlamayı Üst Yöneticiye teklifetmek,",
+       "bentler": []
+      },
+      {
+       "no": 17,
+       "metin": "n) İç denetime ilişkin mevzuatın ve Kurul kararlarının uygulanmasında ortaya çıkan tereddütleri ve sorunları Kurulun bilgisine sunmak.",
+       "bentler": []
+      },
+      {
+       "no": 18,
+       "metin": "o) Mevzuatla verilen diğer görevler ile iç denetim faaliyetleriyle ilgili olarak Üst Yönetici tarafından verilen diğer görevleri yapmak.",
+       "bentler": []
+      },
+      {
+       "no": 19,
+       "metin": "(2) Başkanın iç denetim dışında kalan görev ve/veya sorumlulukları olduğu veya olmasının beklendiği durumlarda, bağımsızlığın ya da tarafsızlığının korunmasına yönelik tedbirlerin bulunması zorunludur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 13,
+     "gecici": false,
+     "baslik": "İdari büro",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Başkanlık faaliyetlerine ilişkin iş ve işlemlerin yürütülmesi amacıyla büro oluşturulur. Büroda yeterli nitelik ve sayıda personel görevlendirilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) İdari görevlerin mahiyeti ve kapsamı ile personelin görev, yetki ve sorumlulukları Başkanlıkça yazılı olarak belirlenir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 4,
+   "baslik": "DÖRDÜNCÜ BÖLÜM",
+   "altBaslik": "İç Denetçilerin Atanması, Görev, Yetki ve Sorumlulukları İç denetçilerin atanması",
+   "maddeler": [
+    {
+     "no": 14,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İç denetçiler, Başkanlığın görüşü üzerine Üst Yönetici tarafından atanır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Başkanlık, sertifika sahibi iç denetçi adayları veya belli bir süre iç denetçilik yaptıktan sonra başka görevlere atananlar arasından iç denetçi kadrolarına atama yapılmasından önce, ilgililerin sertifikalarının kullanılabilirliğini Kuruldan teyit ettirir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 15,
+     "gecici": false,
+     "baslik": "İç denetçinin görevleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İç denetçiler aşağıdaki görevleri yürütür;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Risk analizlerine dayanarak Üniversitenin yönetim ve kontrol yapılarını değerlendirmek,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Kaynakların etkili, ekonomik ve verimli kullanılması bakımından incelemeler yapmak ve önerilerde bulunmak,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Üniversitenin faaliyet ve işlemlerinin ilgili kanun, tüzük, yönetmelik ve diğer mevzuata uygunluğunu denetlemek ve harcama sonrasında yasal uygunluk denetimini yapmak,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Üniversitenin harcamalarının, mali işlemlere ilişkin karar ve tasarruflarının amaç ve politikalara, kalkınma planına, programlara, stratejik planlara ve performans programlarına uygunluğunu denetlemek ve değerlendirmek,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) Mali yönetim ve kontrol süreçlerinin sistem denetimini yapmak ve bu konularda önerilerde bulunmak,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e) Üniversitenin bilgi teknolojisi sistem ve uygulamalarının yeterlilik, güvenilirlik ve etkinliğini denetlemek ve değerlendirmek,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "f) İç denetim faaliyeti sırasında veya iç denetim faaliyeti sonuçlarına göre soruşturma açılmasını gerektirecek bir duruma rastlanıldığında, bu durumu Üst Yöneticiye iletilmek üzere Başkana bildirmek,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "g) Üniversite birimlerince üretilen bilgilerin doğruluğunu denetlemek,",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "ğ) Üst Yönetici tarafından gerekli görülen hallerde performans göstergelerini belirlemede yardımcı olmak, belirlenen performans göstergelerinin uygulanabilirliğini değerlendirmek,",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "h) Suç teşkil eden durumlara ilişkin tespitlerini Başkan aracılığıyla Üst Yöneticiye bildirmek.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 16,
+     "gecici": false,
+     "baslik": "İç denetçinin yetkileri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İç denetçiler aşağıdaki yetkilere sahiptir;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) İç denetim faaliyetleriyle ilgili olarak elektronik ortamdakiler dâhil her türlü bilgi, belge ve dokümanlar ile nakit, kıymetli evrak ve diğer varlıkların ibrazını talep etmek,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Denetlenen birim çalışanlarından veya yürütülen görevin ilgili olduğu birim personelinden iç denetim faaliyetlerinin gereği olarak yardım almak, yazılı ve sözlü bilgi istemek,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) İç denetim faaliyetinin gerektirdiği konularda uzman yardımı almak veya görüşünden yararlanmak,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) İç denetim faaliyetlerinin gerektirdiği araç, gereç ve diğer imkânlardan yararlanmak,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) Denetimi engelleyici tutum, davranış ve hareketleri Başkan kanalıyla Üst Yöneticiye bildirmek.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 17,
+     "gecici": false,
+     "baslik": "İç denetçinin sorumlulukları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İç denetçi, görevlerini yerine getirirken aşağıdaki hususlara riayet eder:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Mevzuata, İç Denetim Yönergesine, denetim standartlarına ve etik kurallara uygun hareket etmek,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Mesleki bilgi ve becerilerini sürekli olarak geliştirmek,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Yetki ve ehliyetini aşan durumlarda Başkanı haberdar etmek,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Verilen görevin tarafsız ve bağımsız olarak yapılmasına engel olan durumların bulunması halinde, durumu Başkana bildirmek,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) Denetim raporlarında kanıtlara dayanmak ve değerlendirmelerinde tarafsız olmak,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e) Denetim esnasında elde ettiği bilgilerin gizliliğini korumak,",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 5,
+   "baslik": "BEŞİNCİ BÖLÜM",
+   "altBaslik": "Bağımsızlık, Tarafsızlık ve Mesleki Güvence İç denetim faaliyetinin bağımsızlığı",
+   "maddeler": [
+    {
+     "no": 18,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İç denetim faaliyeti Üniversitenin günlük işleyişinden bağımsızdır. İç denetçiler görevlerini Kanun, Yönetmelik ve Yönerge kapsamında tam bir bağımsızlık içinde gerçekleştirir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) İç denetim faaliyetinin kapsamına, denetim uygulamalarına müdahale edilemez ve iç denetçilerin görüşlerini değiştirmeleri istenemez. İç denetçilerin görevlerini bağımsız ve hiç bir etki altında kalmadan yapmaları Başkanın ve Üst Yöneticinin sorumluluğundadır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) İç denetim faaliyeti, iç denetimin kapsamının belirlenmesi, yürütülmesi ve sonuçlarının paylaşılması ve raporlanması hususunda her türlü müdahaleden uzak ve serbesttir. Başkan böyle bir durumu Üst yöneticiye bildirir ve etkilerini açıklar,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) İç denetimin bağımsızlığı Kalite Güvence ve Geliştirme Programı kapsamında Kurul tarafından düzenli olarak değerlendirilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 19,
+     "gecici": false,
+     "baslik": "İç denetçinin tarafsızlığı",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İç denetçiler görevlerini yerine getirirken tarafsızlık ilkesiyle hareket eder. İç denetçiler; denetimin belirlenen amaçlarına ulaşılması için denetim faaliyetlerinde gerekli tüm denetim tekniklerini uygular, ihtiyaç duyacağı tüm bilgi-belgeleri toplar, tarafsız, yeterli bilgi ve tecrübeye sahip her denetçinin aynı sonuçlara ulaşmasını sağlayacak şekilde bu bilgi ve belgeleri değerlendirir, denetim kalitesinden ödün vermeden, başkalarının düşünce ve telkinlerinden etkilenmeden görüşünü oluşturur.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "©) İç denetçiler, görevlerini yürütürken bağımsızlık ve tarafsızlıklarını zedeleyebilecek bir durumla karşılaşmaları halinde, bu durumu derhal Başkana yazılı olarak bildirir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(8) Başkan, iç denetçilerin görevlendirilmesinde, tarafsızlıklarını zedeleyebilecek hususları dikkate alır.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) İç denetçiliğe ilk defa atananlar ile idari görevlerde iken iç denetçiliğe dönenler, daha önce sorumlu oldukları işlerle ilgili olarak bir yıl geçmeden iç denetim faaliyeti yürütemez. Yürütülen danışmanlık ve benzeri faaliyetlerle ilgili olarak da bir yıl geçmeden denetim yapılamaz.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(9) İç denetçi görev emrini aldıktan sonra, göreve başlamadan evvel Tarafsızlık ve Gizlilik Belgesi doldurur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 20,
+     "gecici": false,
+     "baslik": "İç denetçilerin mesleki güvencesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İç denetçilere 5018 Sayılı Kanunun 64 üncü maddesi ile iç denetçilerin Çalışma Usul ve Esasları Hakkında Yönetmeliğin 15 inci maddesi ve Yönergede belirtilen görevler dışında hiçbir görev verilemez ve yaptırılamaz.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(1) İç denetçiler, Yönetmeliğin 24 üncü maddesinin ikinci fıkrası hükmü saklı kalmak kaydıyla, istekleri dışında hiçbir şekilde başka bir göreve atanamaz. Ancak, rızalarının aranması şartıyla vekâlet, tedvir veya görevlendirme suretiyle başka görevlere görevlendirilebilirler.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) İç denetçilerin istekleri dâhilinde idareleri içinde denetim kurulu üyeliği, idareleri dışında ise gerek yönetim kurulu gerekse denetim kurulu üyeliği yapabilirler.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) İç denetçiler Kurul bünyesinde oluşturulacak çalışma ekipleri hariç olmak üzere, diğer kamu idarelerinde değişik görevleri yürütmek üzere geçici olarak görevlendirilemezler.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 21,
+     "gecici": false,
+     "baslik": ": ALTINCI BÖLÜM İç Denetim Faaliyetlerinin Planlanması İç denetim stratejisi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Başkanlık tarafından iç denetim plan ve programının hazırlanması ve uygulanmasında, Kurul tarafından üç yılda bir oluşturulan Kamu İç Denetim Strateji Belgesi dikkate alınır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 22,
+     "gecici": false,
+     "baslik": "Denetimde risk odaklılık",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İç denetim, Üniversitenin iş ve işlemlerinde karşı karşıya olduğu riskler esas alınarak hazırlanan risk odaklı iç denetim plan ve programı çerçevesinde yapılır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Başkan tarafından, Üniversitenin organizasyon yapısının ne düzeyde ele alınacağına ve faaliyet, süreç veya projelerin hangi detayda denetim evrenine dâhil edileceğine karar verilmek suretiyle, denetlenebilecek alanların tamamını ifade eden denetim evreni iç denetçilerin de katılımıyla oluşturulur.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Denetim evreninde yer alan her bir faaliyet/süreç/proje, risk faktörleri doğrultusunda değerlendirmeye tabi tutularak denetim öncelikleri belirlenir. Denetim evreninin hazırlanmasında süreç bazlı yaklaşım esas alınır ve yapılan risk analizi sonucunda yüksek ve orta riskli olarak belirlenen denetim alanlarının tamamı bir plan dönemine dahil edilir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) Plan ve programın hazırlanmasında, Üst Yöneticinin riskli gördüğü ve öncelik verilmesini istediği hususlar dikkate alınır.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(5) Yeni birim ve faaliyetler, yeniden yapılandırma projeleri, teşkilat yapısı ve insan kaynaklarındaki önemli değişiklikler, denetim sıklığının yetersiz olması gibi hususlar denetim programına öncelikle alınır.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "(6) Denetim sonuçlarına göre mevcut riskler yıl sonlarında yeniden gözden geçirilir.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "(7) Risk değerlendirmesi, Rehberde belirlenen esas ve usullere göre yürütülür.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 23,
+     "gecici": false,
+     "baslik": "İç denetim planı",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İç denetim planı; iç denetim faaliyetinin etkili, ekonomik ve verimli bir şekilde yürütülmesini sağlamak amacıyla denetimin kapsamını, denetlenecek alan ve konuları, ihtiyaç duyulan işgücü ve diğer kaynaklar ile eğitim faaliyetlerini içerecek şekilde, birim yöneticileriyle görüşülerek ve Kurulca hazırlanan Kamu İç Denetim Strateji Belgesi de dikkate alınarak, üç yıllık dönemler için Başkanlık tarafından hazırlanır. Bu plan, Başkanlıkça her yıl risk değerlendirmesi sonuçlarına göre gözden geçirilerek, gerektiğinde değiştirilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Başkanlık tarafından hazırlanan plan, Üst Yöneticinin onayına sunulur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 24,
+     "gecici": false,
+     "baslik": "İç denetim programı",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) En riskli alan ve konulara öncelik verilmek ve denetim maliyeti de dikkate alınmak suretiyle, Üniversitenin birim yöneticileri ve gerektiğinde çalışanlarla da görüşülerek iç denetim planıyla uyumlu bir iç denetim programı hazırlanır. Bir yıllık süreyi geçmemek üzere hazırlanacak iç denetim programlarında; denetlenecek alanlar ve konular ile bu konuları denetleyecek iç denetçilerin ve denetim gözetim sorumlularının isimleri ile her bir denetim faaliyeti için tahsis edilecek çalışma süreleri belirlenir. Başkanlık tarafından hazırlanan program Üst Yöneticinin onayına sunulur.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) İç denetim programının hazırlanması ve son şeklinin verilmesinde Yönergenin 22 nci maddesindeki usule uyulur.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) İç denetim plan ve programının hazırlanmasında ve uygulanmasında Kurul düzenlemeleri esas alınır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 6,
+   "baslik": "YEDİNCİ BÖLÜM",
+   "altBaslik": "Denetim Faaliyetlerinin Yürütülmesi Görevlendirme",
+   "maddeler": [
+    {
+     "no": 25,
+     "gecici": false,
+     "baslik": "Denetim Faaliyetlerinin Yürütülmesi Görevlendirme",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "İç denetim programı Üst Yönetici tarafından onaylandıktan sonra, Başkan tarafından iç denetim programında yer alan görevlendirmeler, iç denetçilere bildirilir. Program dışı görevlendirmelerde de aynı usul uygulanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 26,
+     "gecici": false,
+     "baslik": "Denetim gözetim sorumlusu",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Başkan her bir denetim görevinin Kamu İç Denetim Standartları ile Kamu İç Denetim Rehberine uygun olarak yürütülmesini sağlamak amacıyla A-3 ve A- 4 sertifika düzeyindeki kıdemli bir iç denetçiyi, iç denetim programı ile denetim gözetim sorumlusu olarak görevlendirir. Başkanlıkta yeterli sayı ve sertifika düzeyine sahip iç denetçinin bulunmaması halinde, denetimin gözetimi faaliyeti, bizzat Başkan tarafından veya Yönetmeliğin 30. Maddesine göre A-2 sertifika düzeyine yükselmiş iç denetçiler tarafından da yürütülebilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Denetim gözetim sorumlusu olarak görevlendirilen iç denetçi, aynı anda başka bir iç denetim faaliyetinde de görevlendirilebilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 27,
+     "gecici": false,
+     "baslik": "Denetim gözetim faaliyetinin kapsamı",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Denetimi gözetim sorumluluğu;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) İç denetçi tarafından hazırlanan çalışma planının yeterli risk analizine dayandırılıp dayandırılmadığı,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Görev iş programında belirlenen denetim testlerinin denetim amaçlarının gerçekleştirilmesi için yeterli olup olmadığı,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "o) Denetim sonucunda varılan kanaatleri destekleyecek kanıtların yeterli olup olmadığı ve ilave inceleme yapılmasına gerek olup olmadığı,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Görev iş programında yer alan testlerin uygulanıp uygulanmadığı ve denetim sonuçlarına dayanak teşkil eden bilgilerin kayıtlı hale getirilip getirilmediği, d& Raporda uygulanabilir önerilere ve eylem planlarına yer verilip verilmediği, hususlarında değerlendirme yapmak ve gerekli düzeltmelerin yapılmasını istemek görev ve yetkisini kapsar.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "(2) Denetim görevinin yürütülmesi ve raporlanması aşamalarında denetim gözetim sorumlusunun önerileri göz önünde bulundurularak gerekli çalışmalar ve düzeltmeler yapılır. İç denetçi ile denetim gözetim sorumlusu arasında görüş ayrılığı bulunması halinde, Başkanın vereceği karar doğrultusunda işlem yapılır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 28,
+     "gecici": false,
+     "baslik": "Denetim görevinin bildirilmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Başkan, denetim görevinin yürütüleceği birimlere denetimin amacını, kapsamını, tarihini, görevlendirilen denetim ekibini, birimden beklenenleri ve gerek görülen diğer hususları içeren bir yazılı bildirim yapar.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Gizlilik veya nakit ve diğer kıymetli evrakların sayımı gereken hallerde bu bildirimin yapılması zorunlu değildir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 29,
+     "gecici": false,
+     "baslik": "Denetime hazırlık ve başlama",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Denetim faaliyeti, İçDen yazılım programı çerçevesinde gerçekleştirilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Denetim faaliyetlerinin hazırlık aşaması “Ön Çalışma” olarak adlandırılır. Denetim Gözetim Sorumlusu, denetim ekibinde yer alan İç Denetçilerin de görüşlerini dikkate alarak denetim süre planı formunu doldurur. Denetim süre planı formunun doldurulmasının ardından İç Denetçiler, denetlenecek alan hakkında yeterli ve güncel bilgi sahibi olmak amacıyla ön araştırmalara başlarlar. İç denetçiler görevlendirildikleri konu ile ilgili gerekli inceleme ve araştırmaları yaparak denetimin amaç ve kapsamını tespit eder.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) İç denetçiler, denetim konusuna göre belirleyecekleri toplantı, mülakat, anket, yerinde gözlem gibi yöntemler ile denetlenecek birim veya süreç hakkında bilgi toplayarak mevcut risk ve kontrolleri tespit eder ve bunların değerlendirmesini yapar.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 30,
+     "gecici": false,
+     "baslik": "Açılış toplantısı",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Denetim ekibi, ön çalışma aşamasında denetlenecek birimin yöneticisi/yöneticileriyle bir açılış toplantısı yapar. Bu toplantıya ihtiyaç duyulması halinde denetlenen birimdeki diğer personel de katılabilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Açılış toplantısında, denetim ekibi, ilgili birim yöneticisi ve diğer personel ile denetimin amacı, kapsamı, denetimde kullanılacak yöntemler, tahmini denetim süresi, denetime yardımcı olacak personel, denetim sırasında çalışanlardan beklentiler, idarenin denetimden beklentileri, denetim ekibi ile birim arasındaki iletişimin nasıl gerçekleştirileceği, denetimin sağlayacağı faydalar, denetim sonuçlarının raporlanması gibi konuları görüşür. Toplantıda ele alınan konular, bir çalışma kağıdıyla kayıt altına alınır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 31,
+     "gecici": false,
+     "baslik": "Çalışma planı",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Tüm denetim adımlarını ve izlenecek yöntemleri gösteren çalışma planının hazırlanmasıyla ön çalışma tamamlanır. İlgili birimin yöneticisi ve diğer personelle görüşmelerin ve Üniversitenin stratejileri, hedefleri ve göreve ilişkin risklerin sonuçlarına göre hazırlanan çalışma planında;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Denetimin amaç ve hedefleri,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Denetimin kapsamı,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Denetimin icrasında bilgilerin elde edilmesi, analizi ve değerlendirilmesine ilişkin yöntemler,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Tahmini denetim süresi, yer alır.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "(2) Çalışma planının ekinde görev iş programı ve risk kontrol matrisi bulunur.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "(3) Görev iş programında hangi denetim testlerinin kim tarafından, nerede, hangi tarihler arasında yapılacağı belirtilir.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "(4) Testlerin uygulanacağı lokasyonlar belirlenirken, uygun örneklem büyüklükleri esas alınır.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "(5) Çalışma planı Başkana sunulur. Başkan kendisine sunulan çalışma planını en geç 2 iş günü içerisinde değerlendirir ve onaylar. Onaylanmasını uygun bulmadığı çalışma planını düzeltilmesi için, süre vermek suretiyle gerekçeli bir şekilde ilgili denetim ekibine iletir. Çalışma planı onaylanmadan test çalışmalarına başlanamaz.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 32,
+     "gecici": false,
+     "baslik": "Denetimin yürütülmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İç denetçi, Rehberden de yararlanarak denetim faaliyetini yürütür, İç denetçi, yıllık denetim programı ve çalışma planında belirlenen denetim hedeflerine ulaşmak için, risk ve kontrol değerlendirmelerinde tespit edilen hususlarla ilgili olarak yeterli ve güvenilir bilgi ve belgeleri elde eder, inceler ve değerlendirir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(1) Denetimin yürütülmesi sırasında uygulanacak testler, iç kontrol uygulamalarının yeterliliğine dair değerlendirme yapılabilmesine de olanak verecek şekilde tasarlanır ve en riskli alanlara öncelik verilir. Gerçekleştirilen testlerin tamamı; izlenen yöntem, yapılan gözlem, incelenen belge, görüşme ve diğer adımlar da belirtilmek suretiyle “Çalışma Kâğıtları” ve denetim kanıtları ile belgelendirilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) İç denetçi tarafından yürütülen çalışmalar raporlama aşamasına geçilmeden önce denetim gözetim sorumlusu tarafından Yönergenin 27 nci maddesi çerçevesinde gözden geçirilir. Denetim gözetim sorumlusunun önerileri doğrultusunda gerekli çalışma ve düzeltmeler yapıldıktan sonra kapanış toplantısı yapılır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 33,
+     "gecici": false,
+     "baslik": "Çalışma kâğıtları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Denetime hazırlık, risk ve kontrol değerlendirmeleri, yapılan testler, bunların sonucunda elde edilen bilgi ve kanıtlar ile raporlama ve izleme faaliyetleri gibi denetim süresince yapılan tüm çalışmalar çalışma kâğıtları ile belgelendirilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Denetim sonuçlarının takibinde ve kalite güvence ve geliştirme faaliyetleri çerçevesinde yapılan değerlendirmelerde bu çalışma kâğıtlarından yararlanılır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Gerekli olması halinde çalışma kâğıtlarına konuyu destekleyici belgeler eklenebilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 34,
+     "gecici": false,
+     "baslik": "Bulgular ve Bulgu Paylaşımı",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İç denetçiler tarafından hazırlanan bulgular, Denetim gözetim sorumlusu tarafından 2 iş günü içerisinde gözden geçirilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Denetim gözetim sorumlusu tarafından nihai hali verilen bulgular denetlenen birime/birimlere gönderilmeden önce Başkan tarafından; bulguların önem düzeylerinin, daha önce yürütülen benzer denetimlerdeki bulgu önem düzeyleri ile uyumlaştırılması, bulgulardaki maddi ve mevzuata ilişkin hatalar açısından gözden geçirilir. Başkan, bu konularda bir sorun görmesi halinde ilgili denetim ekibinden gerekli düzeltmelerin yapılmasını talep eder. Bu şekilde nihai hali verilen denetim bulguları, Bulgu Paylaşım Formları aracılığı ile Denetim gözetim sorumlusu tarafından denetlenen birime/birimlere gönderilir. Bildirimde, kapanış toplantısının tarihi, yeri, kimlerin katılmasının faydalı olacağı hususu ile toplantının gündemi belirtilir. Ayrıca bu bildirimde Bulgu Paylaşım Formlarının, ne kadar süre içerisinde cevaplanarak Başkanlığa iletilmesi gerektiği de belirtilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Bulgu Paylaşım Formlarındaki tespit ve öneri dışında kalan diğer alanların birimlerle paylaşılıp paylaşılmayacağı kararı Denetim Gözetim Sorumlusu tarafından verilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 35,
+     "gecici": false,
+     "baslik": "Kapanış toplantısı",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Denetim tespitleri, öneriler, bulguların önem düzeyi ile gerçekleştirilecek eylemler ve uygulama takvimi denetlenen birim yöneticilerinin katılımıyla gerçekleştirilecek kapanış toplantısında ele alınır. Toplantıda yapılan görüşmeler ve yöneticilerin varsa aykırı görüşleri toplantı tutanağına bağlanır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Kapanış toplantısı dikkate alınarak bulgulara son hali verilir, Raporlama İşlemleri",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 36,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Denetim faaliyetinin sonuçları, düzenlenecek raporla kayıt altına alınır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Denetim raporları işe ait amaç ve kapsam ile uygulanabilir sonuçları, sorumlulukları ve denetlenen birimlerce alınacak tedbirleri de içerecek şekilde hazırlanır. Denetim sonuçlarının raporlanması zorunludur. İç Denetçi, ulaştığı görüşü, görüşe ulaşamamışsa bunun nedenlerini raporunda açıkça belirtir. İç denetim raporları kısa, açık, kolay anlaşılır ve tekrara yer vermeyecek bir tarzda yazılır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Raporlar, Kurulun belirlediği raporlama standartlarına uygun, yeterli kanıtlara dayalı ve tutarlı olarak düzenlenir. Herhangi bir kanıta dayanmayan ve denetlenen birimle paylaşılmayan bir öneriye raporda yer verilemez. Denetim raporunda; denetimin amacı, denetimin kapsamı, denetim yöntemi, tespitler (mevcut durum), uygulanabilir öneriler, eylem planı, bulgunun önem düzeyi ve iyi uygulamalar ve başarılı performans unsurları bulunur.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "Eli",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(2) Denetlenen birimin denetim ekibi ile aynı görüşte olup olmadığı hususlarına denetim raporunda yer verilir,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "(3) Denetlenen birimin denetim ekibi ile aynı görüşte olmadığı bulgularda Denetim gözetim sorumlusu bu konuda denetlenen birimin görüşüne katılıyorsa bu bulgulara denetim raporunda yer verilmez.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "(4) Denetlenen birimin denetim ekibi ile aynı görüşte olmadığı bulgularla ilgili olarak, Başkan denetlenen birimin görüşüne katılıyorsa, bulgularda Başkanın görüşü doğrultusunda değişiklikler yapılarak denetim raporunda yer verilir.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "(5) Denetlenen birimin Başkan ve denetim ekibi ile aynı görüşte olmadığı bulgu ve eylem planlarıyla ilgili olarak, İç Denetim Birimi Başkanlığı bu konuda denetlenen birimin görüşüne katılmıyorsa konu uzlaşılamayan husus olarak Üst Yöneticiye sunulur. Üst Yöneticinin talimatı doğrultusunda işlem tesis edilir.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "(6) Üst Yöneticinin uzlaşılamayan hususlara ilişkin olarak İç Denetim Birimi Başkanlığının değerlendirmesine katılması halinde, denetlenen birimden uzlaşmazlık konusu hususlarla ilgili eylem planı alınarak bulguya son hali verilir. Üst Yöneticinin uzlaşılamayan hususlara ilişkin olarak tespite katılmakla birlikte farklı bir öneri getirmesi halinde, bu öneri doğrultusunda bulguda gerekli değişiklikler yapılır ve denetlenen birimden bu doğrultuda eylem planı alınır.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "(7) Denetim Raporu Başkan tarafından Rapor Gözden Geçirme Kontrol Listesi aracılığıyla gözden geçirilir. 2 sayfayi geçmeyen yönetici özeti ile birlikte Rapor, Başkan tarafından Üst Yöneticiye sunulur.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "(8) Raporlar Üst Yönetici tarafından değerlendirildikten sonra gereği için raporda belirtilen birimlere ve bilgi için Strateji Geliştirme Başkanlığına gönderilir.",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "(9) Denetim ve danışmanlık faaliyetleri sonucunda “İçDen” çerçevesinde hazırlanan raporlar ile bunlar üzerine yapılan işlemler, Üst Yönetici tarafından izleme sonuçlarının kesinleştiği tarihten itibaren iki ay içinde Kurula gönderilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 37,
+     "gecici": false,
+     "baslik": "Denetim sonuçlarının izlenmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İç Denetim Birimi Başkanlığında, denetim raporlarının uygulanmasını izlemek ve takip etmek üzere “İçDen” programı kullanılır. Başkan, ayrıca bir işleme gerek kalmaksızın bulguların izlenmesi maksadıyla “İçDen” üzerinden iç denetçi görevlendirir. Söz konusu görevlendirme uyarınca izlemeye ilişkin iş ve işlemler ilgili iç denetçi tarafından yürütülür. Başkan bu kapsamda raporlarda yer alan düzeltici tedbirlerin ve tavsiyelerin uygulanmasını sağlar.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Denetim faaliyetleri sonucunda eylem planına bağlanan hususların denetlenen birimce, eylem planında belirtilen tarihe kadar altı aylık dönemler halinde Başkanlığa bildirilmesi istenir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Denetlenen birim yöneticileri, denetim raporlarında yer alan önerilere ilişkin gerekli düzeltici veya düzenleyici tedbirleri alır. Denetlenen birim tarafından gerçekleşmelere ilişkin gönderilen bilgi ve belgelerden, eylem planında belirtilen hususların yerine getirildiği kanaatine varılır ise Başkan veya izlemeyle görevlendirilen iç denetçi tarafından bulgu kapatılır. Tüm bulgular kapanmadan izleme süreci bitmiş sayılmaz. Raporda yer alan tavsiyelerin gerçekleştirilmemesi ve gerekli önlemlerin alınmaması halinde, Başkan yapılması gerekenler ve sorumlular hakkında Üst Yöneticiyi bilgilendirir. Denetim sonuçlarının izlenmesi, Rehber çerçevesinde yürütülür.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 7,
+   "baslik": "SEKİZİNCİ BÖLÜM",
+   "altBaslik": "Danışmanlık Faaliyetleri Danışmanlık faaliyetlerinin niteliği",
+   "maddeler": [
+    {
+     "no": 38,
+     "gecici": false,
+     "baslik": "Danışmanlık Faaliyetleri Danışmanlık faaliyetlerinin niteliği",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Danışmanlık faaliyetleri; bir idari sorumluluk üstlenmeksizin yürütülen, icrai konularla ilgili görüş, eğitim, analiz, değerlendirme, performans göstergelerinin tespiti, proje görevleri gibi idari faaliyetlere değer katmak, kolaylaştırmak, geliştirmek ve yol göstermek amacıyla gerçekleştirilen hizmetlerdir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Danışmanlık faaliyetleri;",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "a) Üniversitenin risk yönetimi, kontrol ve yönetim süreçlerinin tasarımı ve geliştirilmesi,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "b) Mevzuat oluşturulması veya değişikliklerine yönelik çalışmalar,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "e) Üniversite birimlerinin yeniden yapılandırılmasına yönelik çalışmalar,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "ç) Universite birimlerinin yürüttüğü yurt içi ve yurt dışı projelere katkı sağlama,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "d) Üniversite işlem ve uygulamalarında gözetilecek kriter ve göstergelerin tespit edilmesi,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "e) Üniversite birimlerinin temel iş süreçlerinin yeterliliği ve etkinliğinin değerlendirilmesi,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "f) Başkanın uygun görmesi halinde eğitim faaliyetlerine eğitici olarak iştirak edilmesi, gibi hususlar üzerinden yürütülür.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "(3) Danışmanlık faaliyetleri, acil ve özel durumları da kapsayan yazılı ve yazılı olmayan faaliyetler olarak gerçekleştirilir.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "(4) Danışmanlık faaliyetinin Rektörlük Makamından veya birimlerden gelen talepler üzerine gerçekleştirilmesi esastır. Bununla birlikte, iç denetim planının hazırlanması sürecinde gerek kurumsal düzeyde gerekse birim/süreç düzeyinde danışmanlık faaliyetlerinin katma değer yaratabileceği alanların olup olmadığı araştırılır ve birim yöneticilerinin görüş ve önerileri de dikkate alınarak danışmanlık hizmeti verilebilecek alanlar Rektörlük Makamına sunulur ve iç denetim programına dâhil edilir.",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "(5) Program dışı danışmanlık hizmeti talep edilmesi durumunda Başkan tarafından Rehberde belirtilen hususlar göz önünde bulundurularak değerlendirme yapılır ve ihtiyati denetim kaynağından danışmanlık hizmeti verilir.",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "(6) Üniversite birimlerinden danışmanlık faaliyetlerine ilişkin talepler, İç Denetim Birimi Başkanlığına Ust Yönetici aracılığıyla yazılı olarak iletilir.",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "(7) Danışmanlık faaliyetlerinin yürütülmesi, raporlanması ve raporda yer alan önerilerin izlenmesi, Rehberde belirtilen esas ve usullere göre yerine getirilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 39,
+     "gecici": false,
+     "baslik": "Danışmanlık faaliyetlerinin yürütülme esasları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Danışmanlık faaliyetleri, ilgili birim ile birlikte hazırlanacak olan mutabakat metni esas alınarak Kamu İç Denetim Standartlarına uygun bir şekilde yürütülür. Mutabakat metninde asgari olarak danışmanlık faaliyetinin; amaçları, kapsamı, süresi, İç Denetim Birimi Başkanlığının ve ilgili birimin karşılıklı rol ve sorumlulukları, raporlama biçimi ve görev sonuçlarının nasıl izleneceği belirlenir. Raporlama yapılmayan danışmanlık faaliyetlerinde (eğitim, proje, toplantılarına gözlemci olarak katılım vb.) mutabakat metni düzenlenmez.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) İç denetçiler tarafından yürütülecek danışmanlık faaliyetlerinde aşağıdaki hususlar dikkate alınır:",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "a) Faaliyetin kapsamı, açık olarak tanımlanmış bir çalışma planına dayanır.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "b) Faaliyet iç denetçinin bağımsızlık ve tarafsızlığını etkilemez.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "e) Faaliyetin süresi, iç denetçinin sertifika puanlamasını engellemeyecek, mevcut ve gelecekteki denetim görevlerinin sürekli aksamasına neden olmayacak şekilde Başkan tarafından belirlenir.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "ç) Daha önce yürütülen danışmanlık faaliyetleriyle ilgili olarak bir yıl geçmeden aynı iç denetçi tarafından aynı konuda denetim yapılamayacağı hususunda Başkan ve iç denetçi gerekli özeni gösterir.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "d) İç denetçiler, daha önce sorumlusu oldukları idari faaliyetlere ilişkin danışmanlık hizmeti verebilir.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "e) Yürütülen bu faaliyetlerin sonuçları Başkan tarafından Üst Yöneticiye bildirir.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "(3) Danışmanlık faaliyetleriyle ilgili olarak iç denetçinin herhangi bir icrai sorumluluğu yoktur.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "Danışmanlık faaliyetleri sonucunda Üniversite birimlerince yapılacak uygulamaların sorumluluğu ilgili birimlerin yöneticilerine âittir.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "(4) Danışmanlık görevlerinden elde edilen risk bilgileri, iç denetim planı ve programı çalışmalarında dikkate alınır.",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "(5) Danışmanlık görevleri sırasında, kurumsal yönetim, risk yönetimi ve kontrol sorunları tespit edilmesi halinde bu durum Bakanlık için önemli hale geldiğinde Başkan, Üst Yöneticiye ve üst düzey yöneticilere bildirmek zorundadır.",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "(6) İç denetim faaliyeti, daha önce danışmanlık hizmetleri gerçekleştirdiği yere güvence hizmeti sunabilir, ancak verilmiş olan bu danışmanlık hizmetinin niteliğinin tarafsızlığı zedelememesi ve görevlendirme sırasında tarafsızlığın sağlanması zorunludur.",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "(7) Danışmanlık raporunda somut ve belli bir takvime bağlanan önerilerin olması durumunda ve danışmanlık hizmeti talep eden birimle mutabık kalındığı ölçüde, görev sonuçları izlemeye alınır.",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "Danışmanlık faaliyetlerine ilişkin izleme sonuçları da Başkan tarafından Üst Yöneticiye ayrıca raporlanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 8,
+   "baslik": "DOKUZUNCU BÖLÜM",
+   "altBaslik": "Diğer Faaliyetler Yolsuzluk ve usulsüzlüklere ilişkin incelemeler",
+   "maddeler": [
+    {
+     "no": 40,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İç denetçi, yolsuzluğa ilişkin delilleri tespit edebilecek bilgi, beceri ve donanım ile denetim faaliyetini sürdürür. Denetim görevi sırasında bir yolsuzluk veya usulsüzlük bulgusuna ulaşıldığında, tespitler ve elde edilen deliller, düzenlenen raporla ivedilikle Başkan aracılığıyla Üst Yöneticiye intikal ettirilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Üst Yönetici veya Başkanlığa gelen ihbar ve şikâyetlerden, iç denetçilerin görev alanına girenler Üst Yöneticiden alınacak onay üzerine denetim programı kapsamında veya program dışı olarak incelenir. İç denetçilerin görev alanına girmeyen açık ihbar ve şikâyetler ise incelenmek üzere Üniversitenin ilgili birimlerine Üst Yönetici aracılığıyla gönderilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Başkanlığa intikal eden ihbar ve şikâyetlerde iddia edilen konular, risk analizlerinde dikkate alınarak denetim planlamasında ve denetimde göz önünde bulundurulur. Şikâyetçisi belli ve şikâyet konusu açık olan ve acil olarak incelenmesi gereken konular Üst Yöneticiye bildirilir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) Suç teşkil eden fiillere ilişkin raporların yetkili mercilere sunulmasıyla ilgili olarak mevzuatta öngörülen özel hükümler saklıdır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 9,
+   "baslik": "ONUNCU BÖLÜM",
+   "altBaslik": "Raporlama Raporlama",
+   "maddeler": [
+    {
+     "no": 41,
+     "gecici": false,
+     "baslik": "Raporlama Raporlama",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Her iç denetim faaliyeti, İçDen yazılım programı kapsamında ve Kamu İç Denetim Rehberinde yer alan şablona uygun olarak düzenlenecek raporla kayıt altına alınır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "© Raporların düzenlenmesi, ilgili mercilere sunulması, sonuçların takibi ve diğer hususlar Kurulun düzenlemeleri çerçevesinde yürütülür,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "6) İç denetim raporları, Üst Yöneticinin izni olmaksızın Üniversite dışına verilemez.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) Rapordaki ifadeler; tam, doğru, açık, anlaşılır, öz, yapıcı ve tarafsız olarak yazılır, ©) ) Raporun önemli bir hata veya eksiklik içerdiği sonradan anlaşılırsa; Başkan, ilgili iç denetçi tarafından yazılan düzeltilme notunu, dağıtım yapılan bütün taraflara iletir,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(6) Düzenlenen raporların birer örneği İç Denetim Birimi Başkanlığında saklanır. Raporlar, yetkisiz kişilerin erişimini engellemek için gizlilik içinde muhafaza edilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 42,
+     "gecici": false,
+     "baslik": "Rapor çeşitleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İç denetim faaliyetleri sonucunda ilgisine göre aşağıdaki raporlar düzenlenir;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) İç denetçiler tarafından yapılan her türlü uygunluk, performans, mali, bilgi teknolojisi ve sistem denetimi faaliyetleri sonucunda “Denetim Raporu”,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) İç denetçiler tarafından danışmanlık faaliyetleri kapsamında yapılan inceleme ve araştırmalar sonucunda “Danışmanlık Raporu”,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Yolsuzluk ve usulsüzlük iddia ve tespitlerine ilişkin olarak yapılan incelemeler sonucunda “İnceleme Raporu”,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) İç Denetim Birimi Başkanlığının yıllık faaliyet sonuçlarını içeren “İç Denetim Faaliyet Raporu”,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) İç Denetim Birimi Başkanlığının performansının değerlendirilmesine ilişkin olarak “Dönemsel Rapor”.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 43,
+     "gecici": false,
+     "baslik": "Denetim görüşü",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Denetim görüşü, denetim görevi sırasında toplanan bilgi ve kanıtlar doğrultusunda, görevin amaç ve kapsamına uygun bir şekilde denetim konusu hususlarla ilgili genel bir kanaate ulaşılmasıdır. Denetim Raporunun son kısmında yer alır. Bu görüşle, Üst Yönetici ve denetlenen birim yöneticisine, denetim alanının genel durumu hakkında bilgi sunulur.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Oluşturulan denetim görüşü her durumda, yeterli, güvenilir ve ilgili bilgilere dayanmalı ve mümkün olduğunca olumlu bir şekilde ifade edilmelidir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Denetim görüşü verilebilmesi için gerek ön çalışmalar gerekse saha çalışması sırasında, görüşün içeriğinde yer alan hususlarla ilgili olarak yapılması gereken testlerin belirlenmesi gereklidir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "Güvence beyanı bu kapsamda ele alınır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 44,
+     "gecici": false,
+     "baslik": "Denetim görüşünün oluşturulmasına ilişkin usul ve esaslar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Denetim görüşünün oluşturulmasında dikkate alınan önemli ölçütlerden biri bulguların sayısı ve önem düzeyidir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Bulguların önem düzeyi; Kritik, Yüksek, Orta ve Düşük olarak dört şekilde ele alınır. Bu çerçevede denetlenen bir faaliyet sonucu tespit edilen;",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "a) Kritik önem düzeyli bulgu: Faaliyetin yürütülmesini veya istenilen çıktı, ürün ya da hizmetin sunulmasını engelleyecek tüm bulgular bu grupta değerlendirilir. Risk ve etkileri değerlendirildiğinde, can kayıplarına veya bedensel bütünlüğe zarar vermesi ya da Üniversitenin faaliyetlerini durdurması veya büyük mali kayıplara neden olacak bulgulardır.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "b) Yüksek önem düzeyli bulgu: Faaliyetin yürütülmesinde uzun süreli gecikmelere ve ciddi sorunlara neden olabilecek bulgular bu grupta değerlendirilir. Risk ve etkileri değerlendirildiğinde, Üniversite faaliyetlerini sekteye uğratacak veya kurumun önemli mali kayıplarla karşılaşmasına neden olacak bulgulardır.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "9 Orta önem düzeyli bulgu: Faaliyetin çıktılarının kalitesini etkileyen, yürütülmesinde gecikmelere ve sorunlara neden olabilecek bulgular bu grupta değerlendirilir.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "ç) Düşük önem düzeyli bulgu: Faaliyetin genel işleyişini etkilemeyen ancak daha iyi bir hizmet sunulmasını sağlamaya yönelik bulgular bu grupta değerlendirilir.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "(3) Üniversitede denetlenen süreç veya faaliyetler için verilecek denetim görüşü; 1-5 kodları ile aşağıda belirtilen şekilde sınıflandırılacaktır.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "a) 1-Başlangıç:",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "Açıklama: İç kontrol ihtiyacının farkına varılmıştır. Risk ve kontrollerin belirlenmesine yönelik gelişi güzel ve kişilere bağlı bir yaklaşım söz konusudur. Kontrol zayıflıkları belirlenmemektedir. Kontrollere ilişkin sorumlulukların belirlenmesinde yetersizlikler bulunmaktadır.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "Kurallar: Denetlenen faaliyetle ilgili olarak “1— Başlangıç” değerlendirmesi yapılabilmesi için, iki veya daha fazla kritik önem düzeyine sahip bulgunun olması gerekir.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "b)2— Sınırlı / Sistematik Olmayan Açıklama: Kontroller uygulanmakla birlikte, dokümantasyonunda eksiklikler bulunmaktadır.",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "Kontrollerin çalışması, ilgili kişilerin bilgi ve motivasyonlarına bağlı olarak değişmektedir.",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "Kontrollerin etkililiği değerlendirilmemektedir. Kontrol zayıflıkları tam olarak ortaya konamamakta ve öncelik sırasına göre çözüme kovuşturulmamaktadır. Kontrollere ilişkin sorumluluklar kısmen belirlenmiştir.",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "Kurallar: Denetlenen faaliyetle ilgili olarak “2—Sınırlı/Sistematik Olmayan” değerlendirmesi yapılabilmesi için, bir kritik veya iki ve daha fazla yüksek önem düzeyine sahip bulgunun olması gerekir.",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "c) 3 — Gelişime açık Açıklama: Kontrol uygulanmakta ve yeterli düzeyde dokümante edilmektedir. Düzenli olarak kontrollerin çalışıp çalışmadığı kontrol edilmektedir. Ancak bu değerlendirme süreci yazılı olarak belirlenmemiştir. Yönetim, büyük ölçüde kontrolleri takip edebilmekte, ancak gözden kaçan hususlar olabilmektedir. Çalışanlar, kontrollerle ilgili sorumluluklarının farkındadır.",
+       "bentler": []
+      },
+      {
+       "no": 16,
+       "metin": "Kurallar: Denetlenen faaliyetle ilgili olarak “3—Gelişime açık” değerlendirmesinin yapılabilmesi için, kritik önem düzeyine sahip bulgu bulunmaması ve en fazla bir yüksek önem düzeyine sahip bulgunun olması gerekir.",
+       "bentler": []
+      },
+      {
+       "no": 17,
+       "metin": "d) 4-Yeterli Açıklama: Etkili bir risk yönetimi ve iç kontrol ortamı bulunmaktadır. Yazılı olarak tanımlanmış ve düzenli olarak yürütülen bir kontrol değerlendirme süreci bulunmaktadır. Yönetim kontrollerle ilgili sorunları hızla tespit ederek öncelik sırasına uygun ve tutarlı bir şekilde çözüme kovuşturabilmektedir.",
+       "bentler": []
+      },
+      {
+       "no": 18,
+       "metin": "Kurallar: Denetlenen faaliyetle ilgili olarak “4 — Yeterli” değerlendirmesinin yapılabilmesi için kritik, yüksek veya orta düzeyde bir bulgunun bulunmaması gerekir.",
+       "bentler": []
+      },
+      {
+       "no": 19,
+       "metin": "e) 5-Gelişmiş Açıklama: Risk ve kontrol değerlendirme faaliyetleri, kurum düzeyinde birbirine entegre olarak yürütülmektedir. Kontroller sürekli olarak takip edilmekte ve BT destekli olarak yürütülmektedir. Sorun tespit edilen alanlarda kök neden analizleri yapılarak gerçekçi çözümler üretilebilmektedir. Çalışanlar kontrollerin geliştirilmesi ve iyileştirilmesi sürecine aktif olarak katılmaktadır.",
+       "bentler": []
+      },
+      {
+       "no": 20,
+       "metin": "Kurallar: Denetlenen faaliyetle ilgili olarak “5 — Gelişmiş” değerlendirmesinin yapılabilmesi için, her hangi bir bulgunun bulunmaması gerekir.",
+       "bentler": []
+      },
+      {
+       "no": 21,
+       "metin": "(4 Bir faaliyet tüm Üniversite çapında yürütülüyorsa ve denetim görevi kapsamında denetlenmişse, buna ilişkin görüş verilebilmesi için Üniversitenin genel durumunu yansıtacak düzeyde bir örneklem seçilmiş olmasına bağlıdır. Aksi halde yanıltıcı görüş verilmesi söz konusu olabilecektir.",
+       "bentler": []
+      },
+      {
+       "no": 22,
+       "metin": "Kaynak yetersizliğinden dolayı Üniversitenin genel durumunu yansıtacak ölçüde örneklem yapılamıyorsa, bu durumda verilen görüşün, sadece test uygulanan birimlerle sınırlı olduğu belirtilecektir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 45,
+     "gecici": false,
+     "baslik": "Danışmanlık ve inceleme raporları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Aşağıdaki hallerde danışmanlık ve inceleme raporu düzenlenir:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Danışmanlık Raporu: Danışmanlık faaliyetleri kapsamında yapılan incelemeler ve araştırmalar.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) İnceleme Raporu: Yolsuzluk ve usulsüzlük iddia ve tespitlerine ilişkin olarak yapılan incelemeler.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(2) Danışmanlık raporlarının düzenlenmesinde Kamu İç Denetim Rehberinde belirtilen esaslara uyulur. Usulsüzlük ve yolsuzluklara ilişkin olarak düzenlenen inceleme raporlarında aşağıdaki hususlara yer verilir;",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "a) Usulsüzlük ve yolsuzluklara ilişkin bulgular, deliller ve diğer bilgiler,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "b) Bilgisine başvurulanların açıklamaları,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "c) Usulsüzlük ve yolsuzluğun niteliği ve boyutu,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "ç) Tespit ve değerlendirmeler çerçevesinde varılan sonuçlar, tavsiyeler, alınması gereken önlemler ve yapılması gereken diğer işlemler,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "d) İnceleme konusuyla bağlantılı olarak tespit edilen ve denetim programının hazırlanmasında değerlendirilebilecek risk ve kontrol bilgileri ile bunlara ilişkin denetçi görüşü.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 46,
+     "gecici": false,
+     "baslik": "Yıllık iç denetim faaliyet raporu",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İç denetim faaliyetleri sonucunda Başkan tarafından yıllık iç denetim faaliyet raporu düzenlenir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Başkan tarafından düzenlenen iç denetim faaliyet raporu Üst Yöneticiye sunulur. Bu rapor Üst Yönetici tarafından her yıl Şubat ayı sonuna kadar Kurula gönderilir. İç denetim faaliyet raporu, Rehberde belirtilen kapsam ve formatta hazırlanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 47,
+     "gecici": false,
+     "baslik": "Raporların gözden geçirilmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Düzenlenen raporlar ilgili birimlere gönderilmeden önce Başkan tarafından gözden geçirilir. Bu gözden geçirmede, sadece mevzuata açık aykırılık ve maddi hata ile diğer biçimsel eksikliklere bakılır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Gerektiği hallerde Başkan tarafından değişiklik ve düzeltmeler yapılmak üzere rapor, makul bir süre verilerek ilgili iç denetçiye/Denetim ekibine iade edilir. İç denetçi /Denetim ekibi verilen süre içerisinde gerekli düzeltmeleri yaparak raporu Başkanlığa sunar.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 10,
+   "baslik": "ONBİRİNCİ BÖLÜM",
+   "altBaslik": "İç Denetim Kaynaklarının Yönetimi ve Geliştirilmesi İç Denetim Kaynaklarının Yönetimi",
+   "maddeler": [
+    {
+     "no": 48,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İç denetim için gerekli kaynakların yönetiminden Başkan sorumludur.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Başkan, Başkanlığın bütçesini yönetir ve denetimin ihtiyacı olan uygun niteliklere sahip personel de dâhil tüm kaynakları temin eder, Mesleki yeterliliğin geliştirilmesi ve meslek içi eğitim",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 49,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Üst Yönetici ve Başkan, iç denetçilerin mesleki niteliklerini geliştirmeleri için uygun ortamı hazırlar. Bu amaçla yönetmelikte belirlenen bilgi, yetenek ve niteliklerin oluşturulması yanında, her türlü eğitim, konferans, seminer gibi faaliyetlere katılma konusunda iç denetçilere gerekli olanak sağlanır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Başkanlık, gerektiğinde mesleki kuruluşlar, üniversiteler ve bilimsel alanda etkinlikte bulunan diğer kurum ve kuruluşlarla işbirliği yapmak suretiyle kurs, seminer ve benzeri etkinliklerde bulunabilir. Meslek içi eğitim etkinliklerine iç denetim plan ve programında yer verilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Meslek içi eğitim programları en az bir ay önce iç denetçilere duyurulur.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) Başkanlık tarafından iç denetçi olarak göreve başlayanlara bir haftadan az olmamak üzere intibak eğitimi verilir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(5) Üst Yönetici ve Başkan, iç denetçilerin uluslararası iç denetçi sertifikalarına sahip olmaları için gerekli imkan ve kurumsal altyapıyı oluşturur; iç denetçilerin görevlerini ifa ederken ihtiyaç duyacakları özel ihtisas alanlarına ilişkin gerekli bilgi, beceri ve deneyim sahibi uzmanlardan yardım alınmasını sağlar.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 50,
+     "gecici": false,
+     "baslik": "İç denetçilikte derecelendirme",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Kamu iç denetçi sertifikası; kıdem ve kadro şartları yanında iç denetçinin yeterliliği, mesleki bilgi birikimi ve temsil yeteneği dikkate alınarak Üst Yöneticinin teklifi ile Kurul tarafından derecelendirilir. Sertifika derecelendirilmesine ilişkin puanlama Başkanının teklifi üzerine Üst Yönetici tarafından yapılır. Üst Yönetici puanlamaya ilişkin değerlendirmelerini; iç denetçilerin çalışmaları, hizmet içi eğitim etkinliklerine katılımı ve başarısını dikkate alarak Kurulun düzenlemelerine uygun olarak yapar.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 51,
+     "gecici": false,
+     "baslik": "Sertifika derecesine uygun görevlendirme",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Üniversitenin iç denetime tâbi tutulacak faaliyetleri birim, konu ve süreçleri itibariyle Başkan tarafından sınıflandırılır. İç denetçilerin denetim alanlarının üç yılda bir değiştirilmesi esastır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) İç denetçiler, çalışma süresince edindikleri tecrübe, mesleki bilgi, birikim ile sertifika derecelerine uygun olarak görevlendirilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) A-I ve A-2 sertifika düzeyindeki iç denetçiler; uygunluk denetimi, mali denetim ve sistem denetimi yaparlar.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) A-3 ve A-4 sertifika düzeyindeki iç denetçiler ilave olarak, performans denetimi ve denetimin gözetimi faaliyeti yürütürler.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(5) Bilgi teknolojileri denetimi, bu konuda özel uzmanlığı olan veya bu alanda yeterli sürede eğitim alan iç denetçiler tarafından yürütülür.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "(6) Denetimin sonuçlarına ilişkin olarak yürütülecek izleme denetimlerinin, denetimi yapan iç denetçiler tarafından yürütülmesi esastır.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "(7) Ekip halindeki görevlendirmelerde, sertifika derecesi yüksek olan iç denetçi esas alınır.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "(8) Danışmanlık faaliyeti, Yönetmeliğin 30. Maddesine göre A-2 sertifika düzeyine yükselmiş iç denetçiler ile A-3 ve A-4 sertifika düzeyindeki iç denetçiler tarafından yürütülür.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "(9) Yeterli sertifika düzeyine sahip iç denetçi bulunmaması halinde, denetimin gözetimi faaliyeti, Başkan veya Yönetmeliğin 30. Maddesine göre A-2 sertifika düzeyine yükselmiş iç denetçiler tarafından da yürütülebilir.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "(10) Yapılacak denetim faaliyetinin birden fazla alanı kapsaması veya görev alanının birden fazla iç denetçinin çalışmasını gerektirecek ölçüde geniş olması halinde denetim, farklı sertifika derecesine sahip iç denetçilerden oluşan bir grup tarafından ifa edilebilir.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "(11) Birden fazla kamu idaresini ilgilendiren konularda iç denetçilerin yapacakları ortak çalışmalarda Kurulun düzenlemelerine uyulur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 52,
+     "gecici": false,
+     "baslik": "Kalite güvence ve geliştirme programı",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Başkan tarafından, iç denetim faaliyetlerinin tüm yönleriyle değerlendirilmesi ile iç denetimin tanımına, Kamu İç Denetim Standartları ve Meslek Ahlak Kurallarına uygun olarak yürütülmesinin sağlanması için kalite güvence ve geliştirme programı oluşturulur. Bu programın oluşturulmasında ve uygulanmasında İç Denetim Kalite Güvence ve Geliştirme Programı ile Kamu İç Denetim Kalite Güvence ve Geliştirme Rehberi esas alınır. Kalite güvence ve geliştirme programı ve güncellemeleri üst yönetici onayıyla yürürlüğe konulur ve iç denetçiler ile ilgili taraflar kalite güvence ve geliştirme programı hakkında bilgilendirilir. Üst Yönetici, Başkan ve iç denetçilerin kalite güvence ve geliştirme programına uymaları zorunludur.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Kalite güvence ve değerlendirme süreci iç ve dış değerlendirmelerden oluşur. İç değerlendirmeler, iç denetim faaliyetinin performansının sürekli izlenmesi ve dönemsel gözden geçirme olmak üzere iki kısımdan oluşur. Dış değerlendirmeler, Kurul tarafından 5 yılda bir yürütülen değerlendirmelerdir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Kalite güvence ve geliştirme programının iç değerlendirmelere ilişkin bölümünde sürekli izlenme ve dönemsel geçirme çalışmalarının kapsamına, değerlendirmeyi yapacak kişilere ilişkin niteliklere, yürütülecek işlemlere, sonuçların raporlanması ve izlenmesine ilişkin süreçlere yer verilir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "Ayrıca, programda iç değerlendirmeye esas olacak performans göstergeleri ve hedefleri de yer alır.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "Başkan, hem iç hem de dış değerlendirmelerin kapsamı ve sıklığı, potansiyel çıkar çatışmaları da dâhil olmak üzere, değerlendiren(ler)in ya da değerlendirme ekibinin nitelikleri ve bağımsızlığı, değerlendirenlerin vardığı sonuçları ve eylem planlarını içeren iç değerlendirme çalışmalarının sonuçlarını Üst Yöneticiye ve Kurula yılda en az bir defa yazılı olarak raporlar. Başkan tarafından, yıllık iç denetim faaliyet raporunda kalite güvence ve geliştirme programı çerçevesinde yapılan değerlendirme sonuçlarına yer verilir. İç ve dış değerlendirmelerin İçDen kullanılarak yapılması esastır.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "(4) Dönemsel gözden geçirmeler, Başkanın görevlendireceği kıdemli bir iç denetçi (öz değerlendirme) tarafından yürütülür. Ancak, aynı iç denetçi tarafından iki yıl üst üste dönemsel gözden geçirme faaliyeti yürütülmemesi esastır. Yıllık iç denetim programlarının hazırlanması sırasında toplam denetim kaynağının en az on iş günü dönemsel gözden geçirme faaliyetlerine ayrılır. Dönemsel gözden geçirme raporları ile eylem planının bir örneği bir ay içerisinde Kurula gönderilir.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "(5) İç denetimin etkinliğinin artırılması amacıyla, denetim faaliyetleri, denetlenen birimlerde yaptırılacak anketlerle değerlendirilebilir.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "(6) Başkan, dış değerlendirme sonuçlarını dönemsel raporlar aracılığıyla Üst Yöneticiye de sunmak zorundadır. Başkan gerek iç değerlendirme gerekse de dış değerlendirme sonucunda belirlenen iyileştirmeye açık alanlarla ilgili gerekli tedbirleri alır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 11,
+   "baslik": "ONİKİNCİ BÖLÜM",
+   "altBaslik": "Diğer Hususlar Denetlenen birimlerin sorumluluğu",
+   "maddeler": [
+    {
+     "no": 53,
+     "gecici": false,
+     "baslik": "Diğer Hususlar Denetlenen birimlerin sorumluluğu",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Faaliyet ve işlemlere ilişkin her türlü kayıt, bilgi ve belgeler, Üniversitenin birimleri tarafından düzenli olarak muhafaza edilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Denetlenen birim yetkilileri; iç denetçi tarafından talep edilen, mali olan ve olmayan her türlü işlem ve faaliyetlere ait bilgi ve belgeleri iç denetçilere ibraz etmek, görevin sağlıklı yapılmasını sağlayacak önlemleri almak ve her türlü yardım ve kolaylığı göstermek zorundadırlar. Bu kapsamda;",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "iç denetçiler için uygun araç, gereç, gerekli fiziki şart ve donanımı temin ederler.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(3) İç denetim faaliyetleri, denetlenen birim yönetimlerinin kendi görev alanındaki risk yönetimi, kontrol ve yönetim süreçlerinin kurulması, uygulanması ve geliştirilmesi konularındaki sorumluluklarını kaldırmaz.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 54,
+     "gecici": false,
+     "baslik": "Kurul ile ilişkiler",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İç denetim faaliyetlerinde Kurul tarafından belirlenen standart, rehber, esas ve usuller ile diğer düzenlemelere uyulur.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) İç denetim sisteminin fonksiyonel bağımsızlığının sağlanması ve sürdürülmesi, bilgi paylaşımı, görüş ayrılıklarının giderilmesi, iyi uygulama örneklerinin yaygınlaştırılması, Kurul kararlarının uygulanmasının izlenmesi gibi konularda Kurulla işbirliği sağlanır. i Dış denetim ve diğer denetim birimleri ile ilişkiler",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 55,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Denetimin planlanması ve koordinasyonu, mükerrer denetimin önlenmesi, denetimde verimliliğin artırılması, ortak eğitim olanakları gibi hususlar ile karşılıklı olarak denetim faaliyetine ilişkin bilgi ve belgelere ulaşılması konularında, Başkan tarafından Kurulun belirlediği politikalar çerçevesinde dış denetimle gerekli işbirliği sağlanır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Başkanlık ve Sayıştay arasındaki ilişkiler aşağıdaki çerçevede yürütülür:",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "a) Sayıştay ile Başkanlık arasındaki iletişim ve koordinasyon Başkan tarafından sağlanır.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "b) Başkanlık tarafından hazırlanarak Üst Yöneticiye sunulan raporların sorumluluğu Üst Yöneticiye aittir. Sayıştay tarafından bu tür raporlara erişim talep edildiğinde bu talep doğrudan Üst Yöneticiye yönlendirilir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(3) Başkan, Kurul tarafından belirlenen ilkeler çerçevesinde, teftiş, soruşturma ve benzer faaliyetleri yürüten diğer teftiş ve denetim birimleri ile gereken işbirliğini sağlar.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 56,
+     "gecici": false,
+     "baslik": "Yurt içi ve yurt dışında inceleme, eğitim ve akademik çalışma",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İç denetçilere, mesleki ve bilimsel gelişmeleri takip etmek ve kendilerini geliştirmek amacıyla, Başkan ve Üst Yönetici tarafından uygun görülecek konularda yurtiçi ve yurtdışında lisansüstü eğitim, inceleme, araştırma ve staj yaptırılabilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) İç denetçiler, yurtdışı lisansüstü eğitim hariç diğer görevlendirmelerde yurtiçine dönüşlerinde inceleme ve staja ilişkin 3 ay içerisinde bir rapor hazırlarlar ve Başkanlığa sunar.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 57,
+     "gecici": false,
+     "baslik": "Kimlik belgesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İç denetçilere; Üst Yönetici tarafından imzalanan, unvan ve yetkilerini belirten bir kimlik belgesi verilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 58,
+     "gecici": false,
+     "baslik": "Haberleşme, yazışmalar ve dosya düzeni",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Denetim görevinin yürütülmesi sürecindeki ön çalışma, testlerin uygulanması (saha çalışması) ve bulguların paylaşılması hariç olmak üzere, tüm yazışmaların Başkan aracılığıyla yapılması esastır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) İç denetçiler, geçici görev yolluğu bildirimi ile Başkanlık veya diğer birimlerden gönderilen yazıları özel dosyalarında saklarlar.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) İç denetçilere gelen ve giden yazılar ve evrak kayıt işlemleri PAPİRÜS ortamında yapılır.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) Başkanlık tarafından yapılan kurum içi ve dışı yazışmalar PAPİRÜS yönetim sistemi üzerinden yürütülür.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(5) Başkanlık ile iç denetçiler arasındaki haberleşmeler yazılı yapılır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 59,
+     "gecici": false,
+     "baslik": "Yönergenin gözden geçirilmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönerge Başkanlık tarafından her yıl gözden geçirilir. İhtiyaçlar doğrultusunda yapılan değişiklikler, Kurulun uygun görüşü alınarak yürürlüğe konulması için Üst Yöneticiye sunulur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 60,
+     "gecici": false,
+     "baslik": "Hüküm bulunmayan haller",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönergede hüküm bulunmayan hallerde, Kanun, Yönetmelik ve Kurul tarafından çıkarılmış veya çıkarılacak düzenlemelere uyulur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 62,
+     "gecici": false,
+     "baslik": "Yürürlük",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönerge, Kurulun uygun görüşü alınarak Üst Yönetici tarafından onaylandığı tarihte yürürlüğe girer.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 63,
+     "gecici": false,
+     "baslik": "Yürütme",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönerge hükümleri, Üst Yönetici tarafından yürütülür.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  }
+ ],
+ "atiflar": [
+  {
+   "tip": "sayili",
+   "ham": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu",
+   "no": "5018",
+   "ad": "Kamu Mali Yönetimi ve Kontrol Kanunu",
+   "kaynakMadde": 3
+  }
+ ]
+}

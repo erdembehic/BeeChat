@@ -1,0 +1,482 @@
+{
+ "meta": {
+  "mevzuatNo": "saglik-hizmetleri-yonerge",
+  "tur": "esas",
+  "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ SAĞLIK HİZMETLERİ ŞUBE MÜDÜRLÜĞÜ YÖNERGESİ",
+  "kaynak": "https://sks.itu.edu.tr/docs/librariesprovider99/yonergeler/saglik-mudurlugu-yonergesi.pdf?sfvrsn=17f743b8_6",
+  "senato": "06.07.2023 / 838",
+  "erisim": "24.12.2026"
+ },
+ "bolumler": [
+  {
+   "sira": 1,
+   "baslik": "BİRİNCİ BÖLÜM",
+   "altBaslik": "Amaç, Kapsam, Dayanak ve Tanımlar Amaç",
+   "maddeler": [
+    {
+     "no": 1,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu yönergenin amacı, İstanbul Teknik Üniversitesi Sağlık Kültür ve Spor Daire Başkanlığı’na bağlı olarak hizmet vermekte olan Sağlık Hizmetleri Şube Müdürlüğü (Mediko- Sosyal Merkezleri) çalışma usul ve esaslarını düzenlemektir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 2,
+     "gecici": false,
+     "baslik": "Kapsam",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu yönerge, İstanbul Teknik Üniversitesinin bütün öğrencileri ile çalışanları, emeklileri ve çalışanların bakmakla yükümlü olduğu aile bireylerine birinci basamak sağlık hizmeti sunan Sağlık Hizmetleri Şube Müdürlüğü (Mediko-Sosyal Merkezleri) çalışma usul ve esaslarına ilişkin hükümleri kapsamaktadır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 3,
+     "gecici": false,
+     "baslik": "Dayanak",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu yönerge 2547 sayılı Yükseköğretim Kanununun 2880 Sayılı Kanunla değişik 46. ve 47. Maddeleri uyarınca Yükseköğretim Kurulu Başkanlığı tarafından 03.02.1984 tarih ve 18301 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren “Yükseköğretim Kurumları, Mediko-Sosyal Sağlık, Kültür ve Spor İşleri Dairesi Uygulama Yönetmeliği”ne dayanılarak hazırlanmıştır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "2547 sayılı Yükseköğretim Kanunu",
+       "no": "2547",
+       "ad": "Yükseköğretim Kanunu",
+       "kaynakMadde": 3
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "gecici": false,
+     "baslik": "Tanımlar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu yönergede geçen;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Üniversite: İstanbul Teknik Üniversitesini,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Rektör: İstanbul Teknik Üniversitesi Rektörünü,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Daire Başkanı: İstanbul Teknik Üniversitesi Sağlık Kültür ve Spor Daire Başkanını,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d) Şube Müdürlüğü: İstanbul Teknik Üniversitesi Sağlık Kültür ve Spor Daire Başkanlığına bağlı Sağlık Hizmetleri Şube Müdürlüğünü,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e) Mediko-Sosyal Merkezi: İstanbul Teknik Üniversitesi Sağlık Kültür ve Spor Daire Başkanlığına bağlı olarak, sağlık hizmetleri ile danışmanlık hizmetlerine ilişkin görevleri yerine getirmek üzere, üniversitenin Fakülte ve Enstitülerinin coğrafi yerleşimine ve nüfus yoğunluğuna göre uygun yerlerde kurulan, Şube Müdürü yönetimindeki birinci basamak sağlık hizmeti verilen birim/birimlerini,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "f) Öğrenci: İstanbul Teknik Üniversitesi Fakülte ve Enstitülerinde kayıtlı bulunan tüm öğrencileri,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "g) Şube Müdürü: Rektör tarafından görevlendirilen sağlık hizmetlerinin koordinasyonu, yürütülmesi ve denetiminden sorumlu, Daire Başkanına karşı sorumlu olan kişiyi,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "h) Sorumlu Hemşire: Daire Başkanı tarafından görevlendirilen, sorumlu olduğu birimde, kendisine bağlı personelin doğru ve verimli şekilde hizmet vermesini sağlayan, hemşirelik hizmetleri, gerekli tıbbi malzeme ve ekipmanların denetlenmesi ve takibinden, doğru etkin ve verimli bir şekilde kullanılmasından, tıbbi atık yönetiminden, Şube Müdürüne karşı sorumlu olan kişileri,",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "i) Hizmet Verilen Kesim: Üniversitenin bütün öğrencileri ile çalışanları, emeklileri ve çalışanların bakmakla yükümlü olduğu aile bireylerini,",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "j) Üniversitenin Çalışanları: 2547 Sayılı Yükseköğretim Kanunu ile 657 Sayılı Devlet Memurları Kanununa tabii çalışanları, sürekli işçi kadrolu personeli ve geçici işçi personeli ifade eder.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "2547 Sayılı Yükseköğretim Kanunu",
+       "no": "2547",
+       "ad": "Yükseköğretim Kanunu",
+       "kaynakMadde": 4
+      },
+      {
+       "tip": "sayili",
+       "ham": "657 Sayılı Devlet Memurları Kanunu",
+       "no": "657",
+       "ad": "Devlet Memurları Kanunu",
+       "kaynakMadde": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sira": 2,
+   "baslik": "İKİNCİ BÖLÜM",
+   "altBaslik": "Görev ve Sorumluluklar ile Sunulan Hizmetler Görev ve Sorumluluklar",
+   "maddeler": [
+    {
+     "no": 5,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Mediko-Sosyal Merkezlerinin görev ve sorumlulukları; kuruluş amacı kapsamında hizmet verdiği kesimin sağlığını korumak, geliştirmek, tanı ve tedavi amaçlı birinci basamak sağlık hizmeti ve danışmanlık hizmeti sunmak, gereken durumlarda bireyleri ilgili sağlık kuruluşlarına yönlendirmektir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 6,
+     "gecici": false,
+     "baslik": "Birinci Basamak Sağlık Hizmetleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Mediko-Sosyal Merkezlerinde birinci basamak sağlık kuruluşları ile ilgili prosedürlere uygun şekilde ve imkânlar dâhilinde sunulan sağlık hizmetleri;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Hizmet verdiği kesim için birinci basamak tanı ve tedavi hizmetlerinin yerine getirilmesinde; pratisyen hekimler, uzman hekimler, diş hekimleri ve psikolog aracılığıyla poliklinik hizmeti ve psikolojik danışmanlık hizmetleri sunulur.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Mevcut imkânlar dâhilinde tıbbi laboratuvar ve radyoloji hizmetleri sunulur.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Üniversitemiz öğrencilerinin kayıt işlemleri ve yurt başvuruları için “Durum Bildirir Tek Hekim Raporu” düzenlenir, gereken durumlarda kişiler diğer sağlık kuruluşlarına yönlendirilir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d) Hizmet verilen kesimin sağlığını korumak, bu konuda bilgilerini arttırmak amacıyla talep doğrultusunda eğitimler verilir.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e) Mediko-Sosyal Merkezlerine başvuran öğrenci ve Üniversite çalışanlarının muayeneleri, tedavileri ve laboratuvar tetkikleri mevcut imkânlar dâhilinde, sosyal güvenlik durumlarına bakılmaksızın ücretsiz olarak yapılır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 7,
+     "gecici": false,
+     "baslik": "Tıbbi Müdahale Hizmetleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Mediko-Sosyal Merkezlerinde, hizmet verilen kesime yönelik, enjeksiyon uygulamaları, serum takma, tansiyon, ateş ve nabız ölçümleri, EKG çekimi, pansuman, cerrahi müdahale sonrası dikişlerin alınması gibi dar kapsamlı birinci basamak sağlık hizmetleri verilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Hizmet sunumu sırasında, Mediko-Sosyal Merkezlerimiz için önceden hazırlanmış matbu dokümanlar ve yazılı talimatlar uygulanır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Acil Tıbbi Müdahale Hizmetleri:",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 8,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Mediko-Sosyal Merkezlerinde acil tıbbi müdahale hizmetlerinin olanaklar ölçüsünde verilebilmesi için birinci basamak sağlık kuruluşlarının prosedürlerine uygun gerekli tıbbi donanım, gerektiğinde ambulans ve yetkin personel bulundurulur. Acil tıbbi müdahale gereken hastaların ilk müdahalesi yapılarak, hasta nakil ambulansı personeli ve ilgili hekim tarafından değerlendirilmesi yapılarak hastanın en yakın sağlık kuruluşuna sevki gerçekleştirilir. Hastanın durumu stabil değilse, 112 Acil Çağrı Merkezi aranır ve hasta 112 sağlık ekibine teslim edilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 9,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Üniversite bünyesinde düzenlenen spor karşılaşmaları, kültürel etkinlikler vb.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "faaliyetler ile diğer görevlendirmelerde acil tıbbi müdahale hizmetlerinin planlaması, Daire Başkanının onayı ile Şube Müdürlüğü tarafından düzenlenir ve yürütülür. Tatil günleri ve mesai saatleri dışındaki etkinliklerde Daire Başkanının yazılı onayı ile sağlık ekibi görevlendirilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 10,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Mediko-Sosyal Merkezlerinde acil tıbbi müdahale gerektiren başvurular dikkate alınarak hizmetin sürekliliğini sağlamak üzere; gerekli görüldüğü hallerde mesai saatlerinde yapılacak düzenlemeye tüm personel uymak zorundadır. Mesai günlerinde, acil başvuruların karşılanabilmesi için öğle tatili süresinde nöbetçi personel birimde hazır bulundurulabilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 11,
+     "gecici": false,
+     "baslik": "Psikolojik Danışmanlık Hizmetleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Psikolojik Danışma Hizmetleri kapsamında, bireylerin karşılaştıkları duygusal, davranışsal ve düşünsel sorunları fark etmesi ve çözümü için onlara danışmanlık yapmak, çevresiyle daha etkili ilişkiler kurma becerilerini geliştirmesine yardımcı olmak.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Danışanlar gerekli durumlarda ilgili kurumlara yönlendirilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 3,
+   "baslik": "ÜÇÜNCÜ BÖLÜM",
+   "altBaslik": "Sunulan Hizmetlerden Yararlanma ve Başvuru Yararlanma",
+   "maddeler": [
+    {
+     "no": 12,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Mediko-Sosyal Merkezlerinde sunulan birinci basamak sağlık hizmetlerinden;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "İstanbul Teknik Üniversitesinin bütün öğrencileri ile çalışanları (2547 Sayılı Yükseköğretim Kanunu ile 657 Sayılı Devlet Memurları Kanununa tabi çalışanları ve sürekli işçi kadrolu personeli ve geçici işçi personeli) emeklileri ve çalışanların bakmakla yükümlü olduğu aile bireyleri yararlanabilir. İleri tetkik ve tedavinin gerektiği durumlarda ilgili kurumlara yönlendirme yapılır. Acil tıbbi müdahalenin gerekli olduğu vakalarda ise hizmetten yararlanabilme durumu sorgulanmadan herkese acil sağlık hizmeti verilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "2547 Sayılı Yükseköğretim Kanunu",
+       "no": "2547",
+       "ad": "Yükseköğretim Kanunu",
+       "kaynakMadde": 12
+      },
+      {
+       "tip": "sayili",
+       "ham": "657 Sayılı Devlet Memurları Kanunu",
+       "no": "657",
+       "ad": "Devlet Memurları Kanunu",
+       "kaynakMadde": 12
+      }
+     ]
+    },
+    {
+     "no": 13,
+     "gecici": false,
+     "baslik": "Başvuru",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Mediko- Sosyal Merkezleri Hasta Kayıt Bölümüne müracaat eden kişi;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "İstanbul Teknik Üniversitesi öğrencisi, çalışanı, emeklisi veya çalışanların bakmakla yükümlü olduğu aile bireylerinden olduğunu belgelemekle yükümlüdür. Müracaatta İTÜ Kimlik Kartı veya T.C. Kimlik Kartı ile başvurarak, istediği polikliniğe randevulu veya randevusuz kayıt işlemini yaptırarak sağlık hizmetinden yararlanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 14,
+     "gecici": false,
+     "baslik": "Kayıt Sistemi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "a) Mediko-Sosyal Merkezlerinde sunulan sağlık hizmetleri ile ilgili kayıtlar İTÜ Sagmer Sistemi üzerinden elektronik ortamda ve hasta kayıt defterleri aracılığı ile kayıt altına alınır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "b) Reçeteler, e-reçete sistemi üzerinden yazılır. Hasta görülmeden reçete yazılmaz.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 15,
+     "gecici": false,
+     "baslik": "Diğer Konular",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "a) Mediko-Sosyal Merkezlerinde görevli sağlık personeli görevlerini tıbbi deontoloji ilkelerine uygun olarak sürdürür.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "b) Birim içerisinde kullanılan ilaç, sarf malzeme temini, stok miktarlarının ve istatistik çalışmaları Sorumlu Hemşire tarafından yapılır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "c) Öğrencilerin sorunlarını saptamak, verilen hizmet kalitesini ve aksaklıkları saptamak için Üniversite Yönetiminin onayı ile anket, toplantı vb. etkinlikler sürdürülür. Sorunların saptanması ve çözümü için gerektiğinde ilgili kurumlarla işbirliği yapılır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 16,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) İhtiyaç ve hizmetin gerektirdiği hallerde, sağlık hizmetinin doğru, etkin ve verimli bir şekilde sürdürülmesi için personeller arasında rotasyon uygulanabilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 4,
+   "baslik": "DÖRDÜNCÜ BÖLÜM",
+   "altBaslik": "Çeşitli ve Son Hükümler Yönergede Hüküm Bulunmayan Haller",
+   "maddeler": [
+    {
+     "no": 17,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Mevcut koşulların değişmesi durumunda ya da bu yönergede yer almayan hususlarla ilgili olarak mevzuata uygun olmak koşulu ile Daire Başkanlığının önerisi üzerine Üniversite Yönetimi tarafından alınacak kararlar doğrultusunda işlem tesis edilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 18,
+     "gecici": false,
+     "baslik": "Yürürlük",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu yönerge İstanbul Teknik Üniversitesi Senatosunda kabul edildiği tarihten itibaren yürürlüğe girer.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 19,
+     "gecici": false,
+     "baslik": "Yürütme",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu yönerge hükümleri İstanbul Teknik Üniversitesi Rektörü tarafından yürütülür.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  }
+ ],
+ "atiflar": [
+  {
+   "tip": "sayili",
+   "ham": "2547 sayılı Yükseköğretim Kanunu",
+   "no": "2547",
+   "ad": "Yükseköğretim Kanunu",
+   "kaynakMadde": 3
+  },
+  {
+   "tip": "sayili",
+   "ham": "2547 Sayılı Yükseköğretim Kanunu",
+   "no": "2547",
+   "ad": "Yükseköğretim Kanunu",
+   "kaynakMadde": 4
+  },
+  {
+   "tip": "sayili",
+   "ham": "657 Sayılı Devlet Memurları Kanunu",
+   "no": "657",
+   "ad": "Devlet Memurları Kanunu",
+   "kaynakMadde": 4
+  },
+  {
+   "tip": "sayili",
+   "ham": "2547 Sayılı Yükseköğretim Kanunu",
+   "no": "2547",
+   "ad": "Yükseköğretim Kanunu",
+   "kaynakMadde": 12
+  },
+  {
+   "tip": "sayili",
+   "ham": "657 Sayılı Devlet Memurları Kanunu",
+   "no": "657",
+   "ad": "Devlet Memurları Kanunu",
+   "kaynakMadde": 12
+  }
+ ]
+}

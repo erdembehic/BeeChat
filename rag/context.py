@@ -81,7 +81,7 @@ def build_context(chunks: list[RetrievedChunk], max_chars: int = MAX_CONTEXT_CHA
         belge = m["baslik"].replace('"', "'")
         konu = (m.get("maddeBaslik") or "").replace('"', "'")
         konu = f' baslik="{konu}"' if konu else ""
-        konu += ' tur="web rehberi"' if m.get("tur") == "rehber" else ""
+        konu += {"rehber": ' tur="web rehberi"', "yok": ' tur="YÖK çerçeve yönetmeliği"'}.get(m.get("tur"), "")
         block = (
             f'<kaynak no="{nos[source_label(rc)]}" belge="{belge}" madde="{_etiket(m)}"{konu}{xref}>\n'
             f"{_escape(label_items(rc.chunk.content))}\n</kaynak>"
@@ -101,6 +101,8 @@ sayılarını yazma.
 - Lisans yönetmeliğindeki kuralı yüksek lisans veya doktora sorusunun yanıtı olarak verme.
 - tur="web rehberi" olan kaynak bilgi sayfasıdır: yönetmelik veya Senato esası başka bir şey söylüyorsa onu yaz. \
 Kural hem esasta hem rehberde varsa esası kaynak göster; rehberi başvuru adımları ve belgeler için kullan.
+- tur="YÖK çerçeve yönetmeliği" olan kaynak bütün üniversiteler için alt sınırı koyar: aynı konuda İTÜ yönetmeliği veya \
+Senato esası varsa yanıtı ondan ver.
 - Olumlu ve olumsuz fiilleri karıştırma (ödemek / ödememek, girmek / girmemek).
 - Aynı fiil veya durum bir maddenin birden çok bendinde farklı sonuca bağlanmışsa hepsini yaz; süreç aşamalıysa bütün \
 aşamaları koşullarıyla yaz.

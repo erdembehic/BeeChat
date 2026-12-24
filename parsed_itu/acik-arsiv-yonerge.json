@@ -1,0 +1,631 @@
+{
+ "meta": {
+  "mevzuatNo": "acik-arsiv-yonerge",
+  "tur": "esas",
+  "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ AKADEMİK AÇIK ARŞİV YÖNERGESİ",
+  "kaynak": "https://yaziisleri.itu.edu.tr/docs/librariesprovider22/default-document-library/istanbul-teknik-%C3%BCniversitesi-akademik-a%C3%A7%C4%B1k-ar%C5%9Fiv-y%C3%B6nergesi---900.pdf?sfvrsn=2024c761_0",
+  "senato": "26.12.2025 / 900",
+  "erisim": "24.12.2026"
+ },
+ "bolumler": [
+  {
+   "sira": 1,
+   "baslik": "BİRİNCİ BÖLÜM",
+   "altBaslik": "Başlangıç Hükümleri Amaç",
+   "maddeler": [
+    {
+     "no": 1,
+     "gecici": false,
+     "baslik": "Başlangıç Hükümleri Amaç",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu yönerge ile,",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a. İstanbul Teknik Üniversitesi (İTÜ) mensuplarının bilim ve teknolojiyi üretme ve geliştirme odaklı bilgi birikimine ait çıktıların erişilebilirliğini, görünürlüğünü, kullanımını ve etkisini arttırmak,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b. İTÜ adresli bilimsel çıktıları korumak, arşivlemek ve telifine uygun olarak açık erişime sunmak ve toplumla paylaşarak bilginin etkinliğinin artırmak,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c. Açık Arşivler Girişimi Üst Veri Harmanlama Protokolü (Protocol for Metadata Harvesting (OAI-PMH)) standartlarına uygun olarak ulusal ve uluslararası harmanlama sistemlerine üst veri sağlamak amaçlanmaktadır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 2,
+     "gecici": false,
+     "baslik": "Kapsam",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "İTÜ Akademik Açık Arşiv, üniversite mensuplarının, üniversitede çalıştıkları süre içinde ürettikleri, üniversitemizce doğrudan veya dolaylı olarak desteklenen tüm akademik çalışmaları ve verilerini kapsar. İTÜ Akademik Açık Arşiv içeriği;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a. Bilimsel dergilerde yayımlanmış makaleler,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b. Yayımlanma aşamasında olan makaleler,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c. Tezler (yüksek lisans, doktora),",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d. Konferans bildirisi ve sunumlar,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e. Kitaplar,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "f. Kitap bölümleri,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "g. Seminer metinleri,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "h. Araştırma raporları,",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "i. Proje raporları,",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "j. Teknik dokümanlar,",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "k. Araştırma verileri ve setleri,",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "l. Patent belgeleri,",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "m. Açık ders materyalleri,",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "n. Video ve ses kayıtları,",
+       "bentler": []
+      },
+      {
+       "no": 16,
+       "metin": "o. Yaratıcı çalışmaların görselleri,",
+       "bentler": []
+      },
+      {
+       "no": 17,
+       "metin": "p. Kurumsal resim, haber, etkinlik afişi ve fotoğrafları,",
+       "bentler": []
+      },
+      {
+       "no": 18,
+       "metin": "q. Müzik materyalleri,",
+       "bentler": []
+      },
+      {
+       "no": 19,
+       "metin": "r. Tasarım çalışmalarından oluşmaktadır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 3,
+     "gecici": false,
+     "baslik": "Dayanak",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu yönerge, 2547 sayılı Yükseköğretim Kanunu'nun 4/c, 12/c, 42/c ve 42/d maddeleri ile Yüksek Öğretim Kurulu (YÖK) Açık Bilim Politikasına dayanılarak hazırlanmıştır. İlgili yasa maddeleri;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "• 4/c: Yükseköğretim kurumları olarak yüksek düzeyde bilimsel çalışma ve araştırma yapmak, bilgi ve teknoloji üretmek, bilim verilerini yaymak, ulusal alanda gelişme ve kalkınmaya destek olmak, yurt içi ve yurt dışı kurumlarla iş birliği yapmak suretiyle bilim dünyasının seçkin bir üyesi haline gelmek, evrensel ve çağdaş gelişmeye katkıda bulunmaktır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "• 12/c: Türk toplumunun yaşam düzeyini yükseltici ve kamuoyunu aydınlatıcı bilim verilerini söz, yazı ve diğer araçlarla yaymak.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "• 42/c: Her öğretim elemanı, bilimsel araştırmalarının, yayınlarının ve verdiği dersleriyl yönettiği seminerlerin ve uygulamaların listesini, yurt içinde ve dışında yapılan bilimsel kongrelerdeki tebliğlerin birer örneğini, bağlı bulunduğu birim yöneticisinin aracılığıyla rektörlüğe sunmak zorundadır. Yayımlanmayan eserlerin daktilo ile yazılmış birer kopyası verilir. 5846 sayılı Fikir ve Sanat Eserleri Kanununun eser sahibine tanıdığı haklar saklıdır.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "• 42/d: (Değişik: 17/8/1983 - 2880/23 md.): Öğretim elemanlarının bilimsel yayınları için üniversitelerde ve Yükseköğretim Kurulu'nda özel arşiv tutulur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "2547 sayılı Yükseköğretim Kanunu",
+       "no": "2547",
+       "ad": "Yükseköğretim Kanunu",
+       "kaynakMadde": 3
+      },
+      {
+       "tip": "sayili",
+       "ham": "5846 sayılı Fikir ve Sanat Eserleri Kanunu",
+       "no": "5846",
+       "ad": "Fikir ve Sanat Eserleri Kanunu",
+       "kaynakMadde": 3
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "gecici": false,
+     "baslik": "Tanımlar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu yönergede adı geçen;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a. Açık arşiv: İTÜ Akademik Açık Arşivi,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b. Açık erişim: Genel anlamda araştırmacıların, kamu kaynakları ile üretilmiş bilimsel yayınların tam metinlerine finansal, yasal ve teknik engeller olmaksızın kamuya açık internet aracılığıyla ücretsiz erişebilmelerini ifade eder. İTÜ açık erişim arşivi ise üniversite mensubu tarafından üretilmiş akademik çalışmaların dijital kopyalarına herhangi bir ücret ödemeden, engelsiz bir biçimde erişimi ifade eder. İlgili çalışmalar öncelikle hakem değerlendirmesinden geçerek yayımlanma hakkı kazanmış makaleleri, konferans bildirilerini, proje çıktılarını, açık ders materyallerini vb.,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c. Akademik çalışmalar: Bir üniversite mensubunun araştırma faaliyetleri sonucu ortaya çıkan tüm çalışmalarını,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d. İdari birimler: İTÜ'nün Daire Başkanlıkları ve Genel Sekreterliğe bağlı birimleri,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e. İTÜ Akademik Açık Arşiv: İTÜ'nün ürettiği, bilimsel çıktıların elektronik ortamda toplandığı, saklandığı, indekslendiği, uzun dönem korunduğu ve telifine uygun olarak dağıtımının sağlandığı hizmetler bütününü,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "f. Kütüphane: İTÜ Kütüphane ve Dokümantasyon Daire Başkanlığını,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "g. Üniversite: İstanbul Teknik Üniversitesini,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "h. Üniversite mensubu: İTÜ akademik ve idari personelini, doktora, yüksek lisans ve lisans öğrencileri,",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "i. Açık erişim: Genel anlamda araştırmacıların, kamu kaynakları ile üretilmiş eğitim ve bilimsel yayınların tam metinlerine finansal, yasal ve teknik engeller olmaksızın kamuya açık internet aracılığıyla ücretsiz erişebilmelerini ifade eder. İTÜ açık erişim arşivi ise üniversite mensubu tarafından üretilmiş akademik çalışmaların dijital kopyalarına herhangi bir ücret ödemeden, engelsiz bir biçimde erişimi ifade eder.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "j. Akademik çalışmalar: Bir üniversite mensubunun araştırma faaliyetleri sonucu ortaya çıkan tüm çalışmalarını,",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "k. Arşivleme: Bir üniversite mensubunun bilimsel katkı sağladığı akademik çalışmasının Akademik Açık Arşiv'de depolanması sürecini ifade etmektedir.",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "1. İvedi arşivleme: Akademik çalışmaların hakem denetiminden geçmiş biçimlerinin ivedilikle depolamasını ve depolanan bu akademik çalışmanın ambargo yoksa hemen, ambargo varsa ambargo süresinin bitiminden sonra otomatik olarak erişime açılmasını ifade eder (ambargo süresi altı [6] ayı geçmeyecektir).",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "2. Kişisel arşivleme: Üniversite mensubunun, bilimsel dergilerde yayımladığı, kongre- konferans gibi farklı etkinliklerde sunduğu çalışmalarının birer kopyasını Akademik Açık Arşiv’e koyması ve açık erişime açması sürecini ifade eder.",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "3. Ambargo: Araştırma sonuçlarının telif ve ulusal güvenlik gibi gerekçelerle belli bir süre erişime kapalı olmasıdır Eserlerin tam metinlerinin üniversite tarafından kabul edilen nedenlerle belli sürelerle (en az 6, en çok 36 aya kadar) Akademik Açık Arşiv'de erişime açılmaktan muaf tutulmasını ifade eder.",
+       "bentler": []
+      },
+      {
+       "no": 16,
+       "metin": "Açık Erişimde; meta veri ve tam metin, web ortamında görünür ve erişilebilir.",
+       "bentler": []
+      },
+      {
+       "no": 17,
+       "metin": "Ambargolu erişimde; meta veriler görünür, erişilebilir, ancak tam metin ambargo sürecinin sonuna kadar erişilebilir değildir.",
+       "bentler": []
+      },
+      {
+       "no": 18,
+       "metin": "l. Avrupa Açık Bilim Bulutu (European Open Science Cloud – EOSC): Avrupa Komisyonu’nun Nisan 2018’de ayrıntılarını açıkladığı, Avrupa Birliği’ndeki araştırmacılar ve bilim-teknoloji uzmanlarının akademik dergi ve kitaplarda “gömülü” verisinin toplanmasını ve bu verilerin herkesin kullanımına açılmasını hedefleyen bir projedir.",
+       "bentler": []
+      },
+      {
+       "no": 19,
+       "metin": "m. FAIR prensipleri: Araştırma verisi yönetiminde veya Avrupa Açık Bilim Bulutu ile ilgili girişimlerde yer alan bir kısaltmadır. Verinin Findable (bulunabilir), Accessible (erişilebilir), Interoperable (birlikte çalışabilir) ve Reusable (yeniden kullanılabilir) olması prensiplerine dayanmaktadır.",
+       "bentler": []
+      },
+      {
+       "no": 20,
+       "metin": "n. Open Policy Finder: Açık Politika Bulucu, açık erişim arşivleme ve uyumluluk bilgileri konusunda güvenilir bir kaynaktır. Dergi ve kitaplar için yayıncı politikalarının ve arşivleme ve yayınlama için fon sağlayıcı gereksinimlerinin net ve doğru özetlerini sunar.",
+       "bentler": []
+      },
+      {
+       "no": 21,
+       "metin": "o. ORCID (Open Researcher and Contributor ID): Bilim insanları ve akademik otoriteleri benzersiz olarak tanımlamak için kullanılan tescilsiz alfa nümerik koddur. ORCID açık, kâr amacı olmayan, topluluk temelli bir araştırmacı kimlik sağlayıcısıdır.",
+       "bentler": []
+      },
+      {
+       "no": 22,
+       "metin": "Araştırmacıların farklı veritabanlarında ve kaynaklarda bulunan tüm bilimsel araştırma yayınlarını ve aktivitelerini bir kimlik altında birleştirmesine yarar. Scopus Author ID'sinde (ya da ID'lerinde) bulunan tüm bilimsel yayınlar ORCID oluşturularak bu ID altında birleştirilebilmektedir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 2,
+   "baslik": "İKİNCİ BÖLÜM",
+   "altBaslik": "Genel Esaslar, Yürütme Esasları, Yönetim Birimleri, Görev ve Yükümlülükler Genel esaslar",
+   "maddeler": [
+    {
+     "no": 5,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Aşağıda belirtilen esasların düzenlenmesi ile;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a. Üniversite, mensuplarının yayınlarının telif haklarını korur.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b. İTÜ, Açık Arşiv’de arşivlenen araştırma sonuçlarının derlenmesini, düzenlenmesini ve korunmasını güvence altına alır. Açık Arşiv’in yürütülmesinden ve yönetiminden Kütüphane ve Dokümantasyon Daire Başkanlığı (KDDB); teknolojik alt yapı hizmetlerinden Bilgi İşlem Daire Başkanlığı (BİDB) sorumludur.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c. Yönerge üniversite mensuplarının İTÜ'de görev yaptığı süre içerisinde baş yazar veya yardımcı yazar olduğu bütün akademik çalışmalarına uygulanır.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d. Yayına kabul edilen hakemli dergi makalelerine ve yayımlanmış konferans bildirilerine ait üst veriler (başlık, yazarlar, kurumsal bağlantı, makaleyi kabul eden derginin adı vb.) Açık Arşiv’de telife uygun olarak arşivlenir.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e. İTÜ yüksek lisans ve doktora öğrencilerinin tezleri YÖK Tez’de yayımlandıktan sonra Açık Arşiv’de arşivlenir.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "f. İTÜ, Üniversite mensuplarının kamuya açık araştırma raporlarında kanıt işlevi gören ve/veya hakemli yayınlarda referans verilen tüm araştırma veri setlerinin Açık Arşiv’de depolanmasını sağlar.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "g. Üniversite mensupları, yayınlarının Açık Arşiv’de arşivlenebilmesi için telif hakkı sahipliğini koruyabilir ve sadece yayınlama için gerekli olan haklar konusunda yayıncılara lisans verebilir ya da yayınlarına en geniş erişim hakkı sağlayacak lisansları üniversiteye teklif edebilir.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "h. Üniversite mensuplarının tüm hakemli dergi makalelerinin ve konferans bildirilerinin bir kopyası yayına kabul edilir edilmez; tezlerinin, araştırma raporlarının, çalışma belgelerinin ve akademik nitelikli diğer eserlerinin ise bir kopyası kabul edilince veya yayımlanınca Açık Arşiv’de arşivlenir.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "i. Üniversite mensupları yayınlarının tam metinlerinin, gerekçelerini (örneğin; patent alma, ulusal güvenlik vb. gibi) belgelemek kaydıyla belirlenen süreler dahilinde Açık Arşiv aracılığıyla yayınına ambargo uygulatabilirler. Süre bittiğinde yayınlar otomatik olarak erişime açılır.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "j. Üniversite mensuplarının birden fazla kurumdan birden fazla yazarın iş birliği ile yaptıkları çalışmalar Açık Arşiv’de arşivlenir.",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "k. Üniversite mensupları akademik çalışmalarının son sürümlerini, ambargo ve benzeri koşullar nedeniyle sınırlandırılmış veya tamamen engellenmiş olmadığı sürece Açık Arşiv’de arşivlenmesini kabul eder.",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "l. Yayıncı ambargosu olduğu durumlarda, yayınların görünürlüklerini artırmak amacıyla yayının üst verilerinin açık bir şekilde erişilebilir olması gerekir. Bununla birlikte, yayıncıların koşulları izin verir vermez yayınların tam metinleri akademik açık arşivde erişime açılır.",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "m. Yayın yılına bakılmaksızın kitap, kitap bölümü, rapor, çalışma belgesi vb. gibi İTÜ adresli tüm yayınlar ve araştırma çıktıları Açık Arşiv’de arşivlenir.",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "n. Yayınlar arşivlenirken mümkün olan en kısa zamanda erişime açılır. Açık Arşiv’deki sınırlı erişim ve yayınlara erişim izni verme hakkı yayının yazarına aittir.",
+       "bentler": []
+      },
+      {
+       "no": 16,
+       "metin": "o. Yayınların Açık Arşiv’de arşivlenmesini sağlama işi yazara/üniversite mensuplarına aittir.",
+       "bentler": []
+      },
+      {
+       "no": 17,
+       "metin": "p. Birden fazla üniversite mensubu tarafından gerçekleştirilmiş çok yazarlı çalışmalarda kaynağın arşivlenmesi sorumluluğu başyazara aittir.",
+       "bentler": []
+      },
+      {
+       "no": 18,
+       "metin": "q. Üniversite, araştırmacıları mevcut yönergenin yürürlüğe girdiği tarihten önce yazdıkları yayınları akademik açık arşive koymaya ve bu yayınları mümkün olan en kısa sürede açık bir şekilde erişilebilir kılmaya zorunlu tutar.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 6,
+     "gecici": false,
+     "baslik": "Yürütme Esasları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu yönerge İTÜ Açık Bilim Komisyonu tarafından yürütülür. Konu ile ilgili işlerin yürütülmesi, Rektörlük tarafından görevlendirilecek personelle karşılanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 7,
+     "gecici": false,
+     "baslik": "Sorumluluk, Görevler ve Yükümlülükler Üniversite",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversite’nin görev ve sorumlulukları aşağıda belirtilmiştir:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a. Açık Arşiv’in yönetilmesi için gerekli olan yazılım ve donanım altyapısını sağlar.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b. Üniversite mensuplarını içeren eğitim, öğretim programları ve bilinçlendirme faaliyetleri yoluyla açık bilim/açık erişim anlayışını benimser ve iyileştirme projelerine destek verir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c. Hedeflenen anlayışı gerçekleştirmek amacıyla Kütüphane ve Dokümantasyon Daire Başkanlığı (KDDB) altında açık bilim uygulamalarını koordine edecek ve sürdürülebilirliğini sağlayacak en az bir (1) veri yöneticisi, bir (1) akademik açık arşiv sistemi yöneticisi ve bir (1) açık bilim ve bilimsel iletişim sorumlusundan oluşacak ekip oluşturur.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d. Benzersiz tanımlayıcıların (DOI, ORCID veya diğerleri gibi) kullanımının zorunluluğunu sağlar.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 8,
+     "gecici": false,
+     "baslik": "Açık Bilim Komisyonu",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Yönergenin yürütülmesini sağlamak, komisyon toplantıları ile gerekli kararları almak ve yönergede revizyon sağlamaktan sorumludur. Yönergenin doğru ve etkin bir şekilde uygulanmasından Rektöre karşı sorumludur. Komisyon, bu sorumluluğu, Rektörlük Makamından aldığı yetkiyle yerine getirir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 9,
+     "gecici": false,
+     "baslik": "Lisansüstü Eğitim Enstitüleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Enstitülerin görevi, lisansüstü tezlerinin Açık Arşiv’de depolanması ve telif hakkına uygun olarak açık erişime sunulması için tez müelliflerini teşvik etmek olarak belirlenmiştir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 10,
+     "gecici": false,
+     "baslik": "Kütüphane",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Kütüphanenin görev ve sorumlulukları aşağıda belirtilmiştir:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a. Kütüphane, Açık Arşiv sürecinin oluşturulması ve yönetilmesinden sorumludur.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b. Kütüphane, Açık Arşiv’in uluslararası standartlara sahip uygun arşivlerle OpenAIRE Üst Veri Şeması aracılığıyla birlikte çalışabilir olmasını, FAIR prensipleri ve Avrupa Açık Bilim Bulutu teknik özellikleriyle ilgili sertifika gerekliliklerine uygunluğunu sağlar.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c. Kütüphane, üniversite mensuplarını Açık Arşiv’den haberdar etmek amacıyla, bilgilendirme kılavuzları hazırlar, videolar, sosyal medya tanıtım içerikleri vb. gerekli tanıtım ve bilgilendirme çalışmalarını yapar.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d. Kütüphane, üniversite bölümleri ve diğer ilgili kurumlarla iş birliği içerisinde, açık bilimin benimsenmesini kolaylaştırmak ve üniversite mensuplarına gerekli beceri ve uzmanlığı sağlamak için eğitim programları koordine eder. Bu tür eğitimler, açık erişim yayıncılığı, açık veri, veri yönetimi, araştırma verisi ve araştırma etiği için gerekli becerileri içerir.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e. Açık arşiv çalışmalarına yönelik olarak diğer üniversite ve ilgili kurumlarla yapılacak anlaşma ve iş birliği çalışmaları Kütüphane tarafından yürütülür.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "f. Kütüphane, üniversite mensuplarının Açık Arşiv’e aktardıkları bilimsel çalışmaların üst verilerini Açık Arşivler Girişimi Üst Veri Harmanlama Protokolü standartlarına göre kontrol eder. Gerekli durumlarda düzeltme için yazarlarla birlikte çalışır.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "g. Kütüphane, Açık Arşiv’in içeriğini sistem tarafından sağlanan istatistiklerce izler, İTÜ Açık Bilim Politikası ve ilgili yönerge ile uyumluluğunu takip eder.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 11,
+     "gecici": false,
+     "baslik": "Bilgi İşlem Daire Başkanlığı",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Açık Arşiv yazılımının kurulumu, güncellenmesi, yedeklenmesi, uzun dönem korunarak saklanması, güvenliğinin sağlanması ve ulusal ve uluslararası harmanlama sistemlerine veri sağlanması süreçlerini yürütür.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 12,
+     "gecici": false,
+     "baslik": "Yayımlama ve Yararlanma Hakkı",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Açık Arşiv’de bilgi kaynaklarını yayımlama ve onlardan yararlanma hakkı aşağıda belirlenen koşullarda gerçekleştirilir:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a. Açık Arşiv’deki çalışmaların tam metinlerine serbest erişim, yazarın kararına ve yayının telif hakkı durumuna bağlıdır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b. Herhangi bir dergide yayımlanmış veya yayımlanma kararı alınmış çalışmalar, telif hakları doğrultusunda, dergideki biçimi dışında Açık Arşiv’de arşivlenebilir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c. Telif hakkı üçüncü kişi veya kurumlarda olan İTÜ adresli yayınlar, telif hakkı koşullarına göre Açık Arşiv’de arşivlenir. Uluslararası yayınların telif koşulları için “Open Policy Finder” referans alınır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 3,
+   "baslik": "ÜÇÜNCÜ BÖLÜM",
+   "altBaslik": "Yürürlük ve Yürütme Yürürlülük",
+   "maddeler": [
+    {
+     "no": 13,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu yönerge, Üniversite Senatosu tarafından kabul edildiği tarihte yürürlüğe girer.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 14,
+     "gecici": false,
+     "baslik": "Yürütme",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu yönerge hükümlerini Rektör yürütür.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  }
+ ],
+ "atiflar": [
+  {
+   "tip": "sayili",
+   "ham": "2547 sayılı Yükseköğretim Kanunu",
+   "no": "2547",
+   "ad": "Yükseköğretim Kanunu",
+   "kaynakMadde": 3
+  },
+  {
+   "tip": "sayili",
+   "ham": "5846 sayılı Fikir ve Sanat Eserleri Kanunu",
+   "no": "5846",
+   "ad": "Fikir ve Sanat Eserleri Kanunu",
+   "kaynakMadde": 3
+  }
+ ]
+}

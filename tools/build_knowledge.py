@@ -32,7 +32,9 @@ from rag.retriever import CORE_LAW, _join  # noqa: E402
 
 OUT = ROOT / "bilgi"
 STATS: Counter = Counter()
-GUIDES: dict[str, dict] = {}  # enstitü rehberleri: kural çıkarılmaz, yalnızca kapsamları türetilir
+# Personel ve yönetim belgeleri: aranır ve yanıtlanır, ama öğrenci sorusu ve kural çıkarılmaz (yalnızca kapsamı belirlenir)
+STAFF = {d["ad"] for d in json.loads((ROOT / "itu" / "belgeler.json").read_text(encoding="utf-8")) if d.get("idari")}
+GUIDES: dict[str, dict] = {}  # enstitü rehberleri ve YÖK çerçeve yönetmelikleri: kural çıkarılmaz, yalnızca kapsamları türetilir
 
 
 def ask(model: str, system: str, user: str, max_tokens: int, parse, temperature: float = 0.0):
@@ -58,9 +60,9 @@ def articles() -> dict[str, list]:
     parts = defaultdict(list)
     for c in load_all_chunks(cfg):
         m = c.metadata
-        if m["tur"] == "rehber":
+        if m["tur"] in ("rehber", "yok"):
             GUIDES[m["mevzuatNo"]] = {"baslik": m["baslik"]}
-        if m["tur"] != "rehber" and (m["tur"] != "kanun" or m["mevzuatNo"] == CORE_LAW) and not m["gecici"]:
+        if m["tur"] not in ("rehber", "yok") and (m["tur"] != "kanun" or m["mevzuatNo"] == CORE_LAW) and not m["gecici"]:
             parts[m["parent_id"]].append(c)
     return {k: sorted(v, key=lambda c: c.metadata["part"]) for k, v in parts.items()}
 
@@ -191,7 +193,7 @@ def main() -> int:
     with ThreadPoolExecutor(args.workers) as ex:
         for d in todo:
             data[d]["maddeler"] = {p: v for p, v in data[d]["maddeler"].items() if p in texts}
-            for p in docs[d]:
+            for p in () if d in STAFF else docs[d]:
                 if data[d]["maddeler"].get(p, {}).get("hash") != kb.text_hash(texts[p]):
                     ex.submit(guarded, p, lambda d=d, p=p: one(d, p))
     print(f"kurallar bitti [{time.time() - t0:.0f} sn] {dict(STATS)}", flush=True)

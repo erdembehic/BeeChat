@@ -1,0 +1,1689 @@
+{
+ "meta": {
+  "mevzuatNo": "muhasebe-birimi-yonerge",
+  "tur": "esas",
+  "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ MUHASEBE KESİN HESAP VE RAPORLAMA BİRİMİNİN ÇALIŞMA USUL VE ESASLARI YÖNERGESİ",
+  "kaynak": "https://yaziisleri.itu.edu.tr/docs/librariesprovider22/default-document-library/istanbul-teknik-%C3%BCniversitesi-muhasebe-kesin-hesap-ve-raporlama-biriminin-%C3%A7al%C4%B1%C5%9Fma-usul-ve-esaslar%C4%B1-y%C3%B6nergesi---2013.pdf?sfvrsn=6eb913a4_0",
+  "senato": "",
+  "erisim": "24.12.2026"
+ },
+ "bolumler": [
+  {
+   "sira": 1,
+   "baslik": "BİRİNCİ BÖLÜM",
+   "altBaslik": "Amaç ve Kapsam, Dayanak ve Tanımlar Amaç ve kapsam",
+   "maddeler": [
+    {
+     "no": 1,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu yönergenin amacı; Muhasebe, Kesin Hesap ve Raporlama Biriminin çalışma usul ve esaslarını düzenlemektir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 2,
+     "gecici": false,
+     "baslik": "Dayanak",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu yönerge, 10/12/2003 tarih ve 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanununun 60 ıncı ve 61 inci maddesi, 22/12/2005 tarihli ve 5436 sayılı Kanunun 15 inci maddesi, Strateji Geliştirme Birimlerinin Çalışma Usul ve Esasları Hakkında Yönetmeliğin 9 uncu maddesi, Muhasebe Yetkililerinin Eğitimi, Sertifika Verilmesi ile Çalışma Usul ve Esasları Hakkında Yönetmeliğe dayanılarak hazırlanmıştır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu",
+       "no": "5018",
+       "ad": "Kamu Mali Yönetimi ve Kontrol Kanunu",
+       "kaynakMadde": 2
+      }
+     ]
+    },
+    {
+     "no": 3,
+     "gecici": false,
+     "baslik": "Tanımlar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu yönergede geçen;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Kanun: 10/12/2003 tarih ve 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanununu,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Bakanlık; Maliye Bakanlığını,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "e) Üst yönetici: İstanbul Teknik Üniversitesi Rektörünü,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d) Harcama birimi: Ödenek Gönderme Belgesi ile kendisine ödenek gönderilen birimi,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e) Harcama yetkilisi: Ödenek Gönderme Belgesi ile ödenek gönderilen harcama biriminin en üst yöneticisini,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "f) Daire Başkanlığı: Strateji Geliştirme Daire Başkanlığını,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "g) Muhasebe hizmeti: Gelir ve alacakların tahsili, giderlerin ve borçların hak sahiplerine ödenmesi, para ve parayla ifade edilebilen değerler ile emanetlerin alınması, saklanması, ilgililere verilmesi, gönderilmesi ve diğer tüm mali işlemlerin kayıtlarının yapılması ve raporlanması işlemlerini,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "h) Muhasebe birimi: Muhasebe hizmetlerinin yapıldığı birimi,",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "i) Muhasebe yetkilisi: Muhasebe hizmetlerinin yürütülmesinden ve muhasebe biriminin yönetiminden sorumlu, usulüne göre atanmış sertifikalı yöneticiyi,",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "j) Muhasebe yetkilisi yardımcısı: Her yıl Maliye Bakanlığınca yayınlanan ““Parasal Sınırlar ve Oranlar Hakkında Genel Tebliği” nde belirlenen limitler çerçevesinde Muhasebe Yetkilileri tarafından devredilen işlemleri yürüten Muhasebe Yetkililerinin Yardımcılarını,",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "k) Muhasebe yetkilisi mutemedi: Muhasebe yetkilisi adına ve hesabına para ve parayla ifade edilebilen değerleri geçici olarak almaya, muhafaza etmeye, vermeye, göndermeye yetkili ve bu işlemlerle ilgili olarak doğrudan muhasebe yetkilisine karşı sorumlu olan kamu görevlilerini ve yetkili memurları,",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "İ) Vezne: Muhasebe birimine teslim edilen tedavüldeki Türk parası, döviz, çek, senet, menkul kıymetler ve teminat mektuplarının muhafaza edildiği yeri, m)Ambar: Muhasebe birimine teslim edilen ve parayla ifade edilen değerli kağıtlar ile muhasebe birimince kullanılacak seri ve sıra numaralı alındı, teslimat müzekkeresi, çek ve benzeri basılı evrakın muhafaza edildiği yeri,",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "n) Mali Yıl: Takvim yılını, ifade eder.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu",
+       "no": "5018",
+       "ad": "Kamu Mali Yönetimi ve Kontrol Kanunu",
+       "kaynakMadde": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "sira": 2,
+   "baslik": "İKİNCİ BÖLÜM",
+   "altBaslik": "Fonksiyonları, Görev, Yetki ve Sorumlulukları Fonksiyonları",
+   "maddeler": [
+    {
+     "no": 4,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Muhasebe, kesin hesap ve raporlama birimi aşağıdaki fonksiyonların yerine getirilmesinden sorumludur.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "1) Üniversitemiz muhasebe hizmetlerini yürütmek,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "2) Bütçe kesin hesabını hazırlamak,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "3) Mal yönetim dönemine ilişkin icmal cetvellerini hazırlamak,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "4) Mali istatistikleri hazırlamak.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 5,
+     "gecici": false,
+     "baslik": "Muhasebe hizmetlerinin yürütülmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversitemiz muhasebe hizmetleri Strateji Geliştirme Daire Başkanlığı Muhasebe, Kesin Hesap ve Raporlama Birimi tarafından yürütülür. Muhasebe hizmetleri, Kanun ve ilgili mevzuat çerçevesinde, muhasebe yetkilisi tarafından yerine getirilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 6,
+     "gecici": false,
+     "baslik": "Muhasebe yetkilisinin görev ve yetkileri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Muhasebe yetkilisinin görev ve yetkileri aşağıda belirtilmiştir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Gelirleri ve alacakları ilgili mevzuatına göre tahsil etmek, yersiz ve fazla tahsil edilenleri ilgililerine iade etmek.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Giderleri ve borçları hak sahiplerine ödemek.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Para ve parayla ifade edilebilen değerler ile emanetleri almak, saklamak ve ilgililere vermek veya göndermek.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d) Yukarıdaki bentlerde sayılan işlemlere ve diğer mali işlemlere ilişkin kayıtları usulüne uygun, saydam ve erişilebilir şekilde tutmak, mali rapor ve tabloları her türlü müdahaleden bağımsız olarak düzenlemek.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e) Gerekli bilgi ve raporları, Bakanlığa, hizmet verilen ilgili kamu idaresinin harcama yetkilisi ile üst yöneticisine ve yetkili kılınmış diğer mercilere muhasebe yönetmeliklerinde belirtilen sürelerde düzenli olarak vermek.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "f) Vezne ve ambarların kontrolünü ilgili mevzuatında öngörülen sürelerde yapmak.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "g) Muhasebe hizmetlerine ilişkin defter, kayıt ve belgeleri ilgili mevzuatında belirtilen sürelerle muhafaza etmek ve denetime hazır bulundurmak.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "h) Muhasebe yetkilisi mutemetlerinin hesap, belge ve işlemlerini ilgili mevzuatında öngörülen zamanlarda denetlemek veya muhasebe yetkilisi mutemedinin bulunduğu yerdeki birim yöneticisinden kontrol edilmesini istemek.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "1) Hesabını kendinden sonra gelen muhasebe yetkilisine devretmek, devredilen hesabı devralmak.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "j) Muhasebe birimini yönetmek.",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "k) Diğer mevzuatla verilen görevleri yapmak.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 7,
+     "gecici": false,
+     "baslik": "Muhasebe yetkilisinin sorumlulukları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Muhasebe yetkilileri;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Bu Yönergenin 6 ıncı maddesinde sayılan hizmetlerin zamanında yapılmasından ve muhasebe kayıtlarının usulüne uygun, saydam ve erişilebilir şekilde tutulmasından,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Mutemetleri aracılığıyla aldıkları ve elden çıkardıkları para ve parayla ifade edilen değerler ile bunlarda meydana gelen kayıplardan,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Ön ödeme ile kesin ödemelerin yapılması ve ön ödemelerin mahsubu aşamalarında ödeme emri belgesi ve eki belgelerin usulünce incelenmesi ve kontrolünden,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d) Yersiz ve fazla tahsil edilen tutarların ilgililerine geri verilmesinde, geri verilecek tutarın, düzenlenen belgelerde öngörülen tutara uygun olmasından,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e) Ödemelerin, ilgili mevzuatın öngördüğü öncelik sırası da göz önünde bulundurularak, muhasebe kayıtlarına alınma sırasına göre yapılmasından,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "f) Rücu hakkı saklı kalmak kaydıyla, kendinden önceki muhasebe yetkilisinden hesabı devralırken göstermediği noksanlıklardan,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "g) Muhasebe yetkilisi mutemetlerinin hesap, belge ve işlemlerini ilgili mevzuata göre kontrol etmekten,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "h) Yetkili mercilere hesap vermekten, sorumludurlar.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "Muhasebe yetkililerinin Kanuna göre yapacakları kontrollere ilişkin sorumlulukları, görevleri gereği incelemeleri gereken belgelerle sınırlıdır.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "Muhasebe yetkililerinin ret ve iadeler ile ayrılıp gönderilmesi gereken paylara ilişkin fazla ve yersiz ödemelerde sorumluluğu, bu yönergenin 10 uncu maddesi uyarınca yapması gereken kontrollerle sınırlıdır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 3,
+   "baslik": "ÜÇÜNCÜ BÖLÜM",
+   "altBaslik": "İş ve İşlemler Para ve para ile ifade edilen değerlerin muhafazası",
+   "maddeler": [
+    {
+     "no": 8,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Muhasebe yetkilileri, muhasebe birimlerine teslim edilen para ve parayla ifade edilen değerlerin ilgili mevzuatında öngörüldüğü şekilde alınmasını, vezne ve ambarlarında muhafaza edilmesini ve gerekli güvenlik tedbirlerinin alınmasını sağlamak zorundadırlar. Muhasebe yetkilileri, ilgili mevzuatında öngörülen süreler içinde ve belirsiz günlerde vezne ve ambarlarını kontrol ederek kayıp ve noksanlık olmaması için gerekli önlemleri almakla yükümlüdürler. Bu görevin gereği gibi yerine getirilmemesi nedeniyle meydana gelecek kayıp ve noksanlıklardan genel hükümlere göre sorumludurlar.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Yangın, sel, deprem, yer kayması, çığ düşmesi gibi afet halleri ile savaş veya askeri ve idari sebeplerle tahliye ya da hırsızlık gibi nedenlerle vezne ve ambarlarda kayıp veya noksanlık meydana gelmesi halinde, muhasebe yetkililerince durum derhal en yakın amire yazılı olarak bildirilir. Ayrıca, olaya ilişkin delillerin kaybolmaması için gerekli tedbirleri alır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Sorumluluğun ibrası için, olayın öğrenildiği günden itibaren en geç 15 gün içinde, üst yöneticiye başvurur. Bu durumda muhasebe yetkilisinin sorumluluğu, üst yöneticisinin görüşleri alınarak Sayıştay tarafından hükme bağlanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 9,
+     "gecici": false,
+     "baslik": "Mali işlemlerin muhasebeleştirilmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bir ekonomik değerin yaratılması, başka bir şekle dönüştürülmesi, mübadeleye konu edilmesi, el değiştirmesi veya yok olması mali işlem olarak kabul edilir ve bütün mali işlemler muhasebe yetkililerince muhasebeleştirilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Her muhasebe kaydının bir belgeye dayandırılması zorunludur. Muhasebeleştirme işlemleri Merkezi Yönetim Muhasebe Yönetmeliğinde belirtilen muhasebeleştirme belgeleri ile yapılır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Muhasebeleştirme işlemi, mali işlemin tamamlanmasını takiben geciktirilmeden en geç izleyen iş gününde yapılır. Ancak, mali yılın bitimine kadar mal alınmış, hizmet veya iş yapılmış olmasına rağmen mahsup belgeleri mali yılın bitimine kadar muhasebe birimine verilememiş ön ödemelere ilişkin mali işlemler ile bütçe gelir ve giderini ilgilendirmeyen diğer mali işlemler, ilgili mevzuat hükümleri dikkate alınarak mahsup dönemi sonuna kadar muhasebeleştirilebilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 10,
+     "gecici": false,
+     "baslik": "Ödeme emri belgesi ve ekleri üzerinde yapılacak kontroller",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Muhasebe yetkilileri ödeme emri belgesi ve ekleri üzerinde;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Yetkililerin imzasını,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Ödemenin çeşidine göre ilgili mevzuatında belirlenen belgelerin tamam olmasını,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Maddi hata bulunup bulunmadığını,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d) Hak sahibinin kimliğine ilişkin bilgileri, kontrol etmekle yükümlüdürler.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "Muhasebe yetkilileri, yukarıda belirtilen kontroller dışında kontrol ve inceleme yapamaz; ödemelerde ilgili mevzuatında düzenlenmiş belgeler dışında belge arayamaz.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "Yukarıda sayılan konulara ilişkin hata veya eksiklik bulunması halinde ödeme yapamaz ve ödemeye zorlanamaz.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "Muhasebe yetkilileri, ödeme emri eki belgelerin, ödemesi yapılacak giderin çeşidine ve alım şekline göre Merkezi Yönetim Harcama Belgeleri Yönetmeliğinde ve özel mevzuatında öngörülen belgelerden olmasını ve bu belgelerin eksiksiz olarak ödeme emri belgesi ekine bağlanmasını kontrol etmekle sorumlu olup, belgelerin alınan mal veya hizmet yada yapılan iş bazında miktar veya ara toplam olarak bütçedeki tertiplerine uygunluğunun kontrolünden ve doğruluğundan sorumlu değildir.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "Muhasebe yetkililerinin maddi hataya ilişkin sorumlulukları; bir mali işlemin muhasebeleştirilmesine dayanak teşkil eden karar, onay, sözleşme, hak ediş raporu, bordro, fatura, alındı ve benzeri belgelerde; gelir, alacak, gider ya da borç tutarının tespit edilmesine esas rakamların hiçbir farklı yoruma yer vermeyecek biçimde, bilerek veya bilmeyerek yanlış seçilmesi, oranların yanlış uygulanması, aritmetik işlemlerin yanlış yapılması ve muhasebeleştirmeye esas toplamlarının muhasebeleştirme belgesinde ilgili hesaplara noksan veya fazla kaydedilmek suretiyle yapılan yersiz ve fazla alma, verme, ödeme ve gönderilmesiyle sınırlıdır. Teknik nitelikteki belgelerde, bu niteliğe ilişkin olarak yapılmış maddi hatalardan bu belgeleri düzenleyen ve onaylayan gerçekleştirme görevlileri sorumlu olup, muhasebe yetkililerinin bu belgelere ilişkin sorumlulukları aritmetik işlemlerdeki yanlışlıklarla sınırlıdır.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "Muhasebe yetkilileri, ön ödemeler ile geri verilecek para ve para ile ifade edilen değerlere ilişkin olarak düzenlenen muhasebeleştirme belgeleri ve ekleri üzerinde de birinci fıkradaki hususları kontrol etmekle yükümlüdürler.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 11,
+     "gecici": false,
+     "baslik": "Ödeme öncesi kontrol süresi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Ödeme emirleri, muhasebe birimine geliş tarihinden itibaren, en geç dört iş günü içinde incelenir, uygun bulunanlar muhasebeleştirilerek tutarları hak sahiplerinin banka hesabına aktarılır. Eksik veya hatalı olan ödeme emri belgesi ve eki belgeler, düzeltilmek veya tamamlanmak üzere en geç, hata veya eksikliğin tespit edildiği günü izleyen iş günü içinde gerekçeleriyle birlikte harcama yetkilisine yazılı olarak gönderilir. Hata veya eksiklikleri tamamlanarak tekrar muhasebe birimine verilenler, en geç iki iş günü sonuna kadar incelenerek muhasebeleştirme ve ödeme işlemi gerçekleştirilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Hak sahiplerinin banka hesaplarına aktarılmaksızın kasadan veya çek düzenlenmek suretiyle bankadan yapılabilecek ödeme tür ve tutarları ile kontrol, muhasebeleştirme ve ödeme süresini dört iş gününden daha az olarak belirlemeye, üst yönetici yetkilidir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 12,
+     "gecici": false,
+     "baslik": "Ödemelerin yapılmasında öncelik",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversitemiz nakit mevcudunun tüm ödemeleri karşılayamaması halinde giderler, muhasebe kayıtlarına alınma sırasına göre ödenir. Ancak, bu ödemelerin yapılması sırasında sırasıyla;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Kanunları gereğince diğer kamu idarelerine ödenmesi gereken vergi, resim, harç, prim, fon kesintisi, pay ve benzeri tutarlara,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Tarifeye bağlı ödemelere,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) İlama bağlı borçlara,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d) Ödenmemesi halinde gecikme zammı ve faiz doğuracak ödemelere,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e) Ödenmesi talep edilen emanet hesaplarındaki tutarlara, öncelik verilir.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "Üniversitemiz nakit mevcudunun yeterli olması durumunda ödemeler, ödeme emri belgelerinin muhasebe biriminin kayıtlarına giriş sırasına göre yapılır. Ödeme emri belgesi ve eki belgeler üzerinde 10 uncu maddeye göre yapılan kontroller sonucunda noksanlığı tespit edilerek tamamlanmak üzere ilgili birimine iade edilen ödeme emri belgeleri tamamlanarak muhasebe birimi kayıtlarına girdikten sonra, yeni giriş sırasına göre ödenir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 13,
+     "gecici": false,
+     "baslik": "Alacakların tahsil sorumluluğu",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Muhasebe yetkilileri, ilgili kanunlara göre tarh ve tahakkuk ettirilerek tahsil edilebilir hale gelmiş kamu gelir ve alacaklarının yükümlüleri ve sorumluları adına ilgili hesaplara kaydedilerek tahsil edilmesinden sorumludurlar.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Muhasebe yetkilileri, tahsili Üniversitemize ait kamu alacaklarından borçlusu başka bir yerde olduğu anlaşılanların tahsilini, borçlunun bulunduğu yerdeki Üniversite muhasebe biriminden isterler. Diğer muhasebe birimlerince tahsili istenen alacak tutarı, ilgili muhasebe birimi adına kayıtlara alınarak izlenir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Bu alacaklardan nakden yada mahsuben yapılan tahsilat, alacağın kayıtlı bulunduğu muhasebe birimine nakden veya hesaben ödenir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "Kendisinden izlenmesi istenilen bir alacağın tahsilinde ihmali görülen muhasebe yetkilileri, alacaklı kamu idaresince, ihmali görülen muhasebe yetkilisinin bağlı olduğu kamu idaresi üst yöneticisine bildirilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 14,
+     "gecici": false,
+     "baslik": "Taşınır ve taşınmaz kayıtlarının tutulması",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversitemiz mülkiyetinde veya Üniversitemize tahsisli olan ya da Üniversitemizin kullanımında bulunan taşınır ve taşınmazlar ile bunlara ilişkin işlemlerin kaydı ilgili mevzuatında belirlenen kişiler tarafından tutulur. Taşınır kayıtları idarenin birimleri bazında düzenlenerek mevzuatında belirlenen sürede Strateji Geliştirme Daire Başkanlığı Muhasebe, Kesin Hesap ve Raporlama Şube Müdürlüğüne gönderilir. Strateji Geliştirme Daire Başkanlığı Muhasebe, Kesin Hesap ve Raporlama Birimi tarafından bu kayıtlar Üniversite bazında konsolide edilir ve taşınmaz kayıtları da eklenerek icmal cetvelleri hazırlanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 15,
+     "gecici": false,
+     "baslik": "Bütçe kesin hesabının hazırlanması",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bütçe kesin hesabı, Üniversitemiz bütçe uygulama sonuçları dikkate alınarak Strateji Geliştirme Daire Başkanlığı Muhasebe, Kesin Hesap ve Raporlama Birimi tarafından hazırlanarak, Rektör ve Milli Eğitim Bakanı tarafından onaylanır ve kesin hesap kanun tasarısına dahil edilmek üzere Maliye Bakanlığına gönderilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 16,
+     "gecici": false,
+     "baslik": "Bütçe uygulama sonuçlarının raporlanması",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bütçe uygulama sonuçlarına ilişkin her türlü rapor, cetvel ve belge Strateji Geliştirme Daire Başkanlığı tarafından hazırlanır. Üniversitemiz muhasebe hizmetleri sonucunda düzenlenen mali tabloların bir örneği ilgili birimlere gönderilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 17,
+     "gecici": false,
+     "baslik": "Mali istatistiklerin hazırlanması",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversitemiz mali istatistiklerinin hazırlanmasına dayanak teşkil eden bilgi ve belgelerin ilgili makamlara verilmesinden Muhasebe, Kesin Hesap ve Raporlama Birimi sorumludur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 18,
+     "gecici": false,
+     "baslik": "Mali iş ve işlemlerin diğer idareler nezdinde izlenmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversitemizin, diğer idareler nezdindeki alacak ve borçlarının izlenmesinden ve sonuçlandırılmasından, Muhasebe, Kesin Hesap ve Raporlama Şube Müdürlüğü sorumludur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 19,
+     "gecici": false,
+     "baslik": "Yetkisiz tahsil ve ödeme yapılamayacağı ve birleşemeyecek görevler",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Kanunların öngördüğü şekilde yetkili kılınmamış hiçbir gerçek veya tüzel kişi kamu adına tahsilat ve ödeme yapamayacağı gibi muhasebe hizmeti de veremez.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Usulüne göre atanmadığı halde muhasebe hizmetlerinden bir kısmını veya tamamını kendiliğinden yapanlar ile yapılması konusunda emir veren yöneticiler hakkında, Sayıştay tarafından belirlenecek mali sorumlulukları saklı kalmak üzere, adli ve idari yönden de ayrıca işlem yapılır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Harcama yetkilisi ile muhasebe yetkilisi görevi aynı kişide birleşemez.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 20,
+     "gecici": false,
+     "baslik": "Görev, yetki ve sorumlulukların devri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Muhasebe yetkilisi, kanunlarla kendilerine verilen görev ve yetkilerinden bir kısmını Maliye Bakanlığınca belirlenen usul ve esaslara göre yardımcılarına devredebilirler.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Muhasebe yetkilisi hakkındaki sorumluluk, devredilen işlerle ilgili olarak görev ve yetki devri yapılanlar hakkında da uygulanır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Muhasebe yetkilisi devrettikleri görev ve sorumlulukların, yardımcılar tarafından usulüne uygun olarak yerine getirilip getirilmediğini gözetmekle yükümlüdür.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "Devredilen görev ve yetki sınırları içerisinde olmakla birlikte, yardımcılar tarafından tereddüde düşülen konulardaki işlemler, uygun bulunması halinde muhasebe yetkilisi tarafından sonuçlandırılır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 21,
+     "gecici": false,
+     "baslik": "Danışmanlık hizmeti sunma ve bilgilendirme yükümlülüğü",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Strateji Geliştirme Daire Başkanlığı, harcama birimlerince istenilen bilgileri sağlamak ve mali konularda danışmanlık hizmeti vermekle yükümlüdür. Bu amaçla Muhasebe, Kesin Hesap ve Raporlama Şube Müdürlüğü, mali yönetim ve kontrol ile denetim konularında gerekli bilgi ve dokümantasyonu, yetki ve görevleri çerçevesinde oluşturmak ve izlemekle sorumludur.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Harcama birimleri, görev alanına ait mali mevzuatta meydana gelen değişiklikler konusunda zamanında bilgilendirilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Mali konulardaki düzenleme ve kararlara ilişkin muhasebe kayıtları ve raporlama esasları ile uygulanması konusunda, gerektiğinde ilgili birimlerin görüşü de alınmak suretiyle, uygulamaya açıklık getirici ve yönlendirici yazılı bilgilendirme yapılabilir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "DÖRDÜNCÜ BÖLÜM.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "Muhasebe Dönemi, Dönem Başı İşlemleri, Dönem Sonu İşlemleri ve Yönetim Dönemi Kamu gelir ve giderlerinin yılı ve mahsup dönemi",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 22,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Faaliyet gelir ve giderleri tahakkuk ettirildikleri mali yılın hesaplarında — gösterilir. Bütçe gelirleri nakden veya mahsuben tahsil edildiği, bütçe giderleri ise ödendiği yılda muhasebeleştirilir. Hesaplar mali yıl esasına göre tutulur. Mali yılın bitimine kadar fiilen yapılmış olan ödemelerden mahsup edilememiş olanların, ödenekleri saklı tutulmak suretiyle, mahsup işlemleri mali yılın bitimini izleyen bir ay içinde yapılabilir. Zorunlu hallerde bu süre, Maliye Bakanlığı tarafından bütçe giderleri için bir ay, diğer işlemlerde ise beş ayı geçirmemek üzere uzatılabilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 23,
+     "gecici": false,
+     "baslik": "Dönem sonu işlemleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Dönem sonu işlemleri mali yılın sonunda geçici mizanın çıkarılmasının ardından yapılan aşağıdaki işlemlerden oluşur.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Bütçe ve ödenek hesaplarına ilişkin dönem sonu işlemleri:",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "1-15 Aralık -31 Aralık tarihlerine ilişkin hesaplanan işçi ücretleri bir taraftan giderler hesabına borç, bütçe emanetleri hesabına alacak; diğer taraftan bütçe giderleri hesabına borç, gider yansıtma hesabına alacak kaydedilir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "2-Bütçe emanetleri hesabında kayıtlı olan tutarlardan zamanaşımı süresi dolanlar bir taraftan bütçe emanetleri hesabına borç, gelirler hesabına alacak; diğer taraftan bütçe gelirleri hesabına alacak, gelir yansıtma hesabına borç kaydedilir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "3-Bütçe gelirleri hesabının alacak bakiyesi bütçe gelirleri hesabına borç, bütçe uygulama sonuçları hesabına alacak kaydedilir.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "4-Bütçe giderleri hesabının borç bakiyesi bütçe giderleri hesabına alacak, bütçe uygulama sonuçları hesabına borç kaydedilir.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "5-Bütçe gelirlerinden ret ve iadeler hesabının borç bakiyesi bütçe gelirlerinden ret ve iadeler hesabına alacak, bütçe uygulama sonuçları hesabına borç kaydedilir.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "6-Gider yansıtma hesabının alacak bakiyesi gider yansıtma hesabına borç, bütçe uygulama sonuçları hesabına alacak kaydedilir.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "7-Gelir yansıtma hesabının borç bakiyesi gelir yansıtma hesabına alacak, bütçe uygulama sonuçları hesabına borç kaydedilir. Gelir yansıtma hesabının alacak bakiyesi verdiği durumlarda gelir yansıtma hesabına borç, bütçe uygulama sonuçları hesabına alacak kaydedilir.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "8-Mahsup dönemine devreden ön ödemeler karşılığı saklı tutulacak ödenekler, bir taraftan gönderilecek bütçe ödenekleri hesabına alacak, mahsup dönemine aktarılan kullanılacak ödenekler hesabına borç; diğer taraftan bütçe ödenekleri hesabına borç, mahsup dönemine aktarılan ödenekler hesabına alacak kaydedilerek devredilir.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "9-Bütçe ödenekleri hesabının alacak artığından, ödenekli giderler hesabının borç artığı çıkarılarak bulunacak kullanılmamış ödenekler tenkis edilmek üzere bütçe ödenekleri hesabına borç, gönderilecek bütçe ödenekleri hesabına alacak kaydedilir.",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "10-Ödenekli giderler hesabının borç bakiyesi bütçe ödenekleri hesabına borç, ödenekli giderler hesabına alacak kaydedilir.",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "11-Muhasebe Birimi, yılsonu ödenek tenkis işlemlerine ilişkin olarak, gönderilecek bütçe ödenekleri hesabına borç, bütçe ödenek hareketleri hesabına alacak kaydedilir.",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "12-İptal edilmesi gereken bütçe ödenekleri merkez muhasebe birimlerince, gönderilecek bütçe ödenekleri hesabına alacak, bütçe ödenekleri hesabına borç kaydedilerek iptal edilir.",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "13- Muhasebe Birimi, yılsonu iptallerinden sonra gönderilecek bütçe ödenekleri hesabının ayrıntı kodları itibarıyla; borç bakiyesi gönderilecek bütçe ödenekleri hesabına alacak, bütçe ödenekleri hesabına borç; alacak bakiyesi bütçe ödenekleri hesabına alacak, gönderilecek bütçe ödenekleri hesabına borç kaydedilir.",
+       "bentler": []
+      },
+      {
+       "no": 16,
+       "metin": "Bu işlemden sonra bütçe hesapları ana hesap grubu ile ödenek hesapları hesap grubunda yer alan tüm hesaplar kapanır.",
+       "bentler": []
+      },
+      {
+       "no": 17,
+       "metin": "b) Bütçe ve ödenek hesapları dışındaki dönem sonu işlemleri:",
+       "bentler": []
+      },
+      {
+       "no": 18,
+       "metin": "I- Duran varlıklar ana hesap grubu içerisinde yer alan, gelirlerden alacaklar hesabında kayıtlı tutarlardan dönen varlıklar ana hesap grubundaki ilgili hesaplara aktarılması gereken tutarlar, bu hesaplara alacak, dönen varlıklar ana hesap grubundaki ilgili hesaplara borç kaydedilerek aktarma işlemleri tamamlanır.",
+       "bentler": []
+      },
+      {
+       "no": 19,
+       "metin": "2- Yılı bütçesinden karşılanmak üzere verilen ön ödemelerden mahsup dönemine aktarılması gereken tutarlar, bir taraftan bu hesaplara alacak, mahsup dönemine aktarılan avans ve krediler hesabına borç kaydedilir. Bu işlemler sonucunda iş avans ve kredileri hesabı ile personel avansları hesabı kesin mizanda bakiye vermez.",
+       "bentler": []
+      },
+      {
+       "no": 20,
+       "metin": "3- Bütçe emanetleri hesabında kayıtlı olan tutarlar, zamanaşımı süresine göre bütçe emanetleri hesabının ilgili yardımcı hesabına aktarılması gerektiğinden bu hesaba borç ve alacak kaydedilir.",
+       "bentler": []
+      },
+      {
+       "no": 21,
+       "metin": "4- Dönem sonunda ilgili varlık ve yabancı kaynak hesaplarında kayıtlı olup, yabancı para cinsinden izlenen tutarlar değerlemeye tabi tutulur ve raporlama tarihindeki gerçek değerleri ile mali raporlarda gösterilir.",
+       "bentler": []
+      },
+      {
+       "no": 22,
+       "metin": "5- Yeniden değerlemeye tabi tutulması gerekli olan taahhüt ve garantiler değerlemeye tabi tutulur.",
+       "bentler": []
+      },
+      {
+       "no": 23,
+       "metin": "6- Maddi ve maddi olmayan duran varlıklar hesap gruplarında yer alan hesaplarda kayıtlı değerlerden yeniden değerleme işlemine tabi tutulması gerekenler, bu Yönergenin ilgili hükümleri uyarınca yeniden değerlemeye tabi tutulur.",
+       "bentler": []
+      },
+      {
+       "no": 24,
+       "metin": "7- Maddi ve maddi olmayan duran varlıklar hesap gruplarında yer alan hesaplarda kayıtlı amortismana tabi tutulması gereken varlıklara ilişkin amortisman işlemleri yapılır.",
+       "bentler": []
+      },
+      {
+       "no": 25,
+       "metin": "8- Gelirler hesabının alacak bakiyesi, dönem sonunda faaliyet sonuçları hesabına alacak, gelirler hesabına borç kaydedilir.",
+       "bentler": []
+      },
+      {
+       "no": 26,
+       "metin": "9- Giderler hesabının borç bakiyesi, dönem sonunda faaliyet sonuçları hesabına borç, giderler hesabına alacak kaydedilir.",
+       "bentler": []
+      },
+      {
+       "no": 27,
+       "metin": "10- Faaliyet sonuçları hesabının alacak veya borç bakiyesi öz kaynaklar hesap grubu içerisinde yer alan dönem olumlu faaliyet sonuçları hesabı veya dönem olumsuz faaliyet sonuçları hesabıyla kapatılır.",
+       "bentler": []
+      },
+      {
+       "no": 28,
+       "metin": "11- Geçmiş yıllar olumlu faaliyet sonuçları hesabında kayıtlı tutarlar, bu hesapların ilgili alt bölümüne aktarılması için bu hesaba borç ve alacak kaydı yapılır.",
+       "bentler": []
+      },
+      {
+       "no": 29,
+       "metin": "12- Geçmiş yıllar olumsuz faaliyet sonuçları hesabında kayıtlı tutarlar, bu hesapların ilgili alt bölümüne aktarılması için bu hesaba alacak ve borç kaydı yapılır.",
+       "bentler": []
+      },
+      {
+       "no": 30,
+       "metin": "Bu işlemlerden sonra faaliyet hesapları ana hesap grubunda yer alan tüm hesaplar kapanır.",
+       "bentler": []
+      },
+      {
+       "no": 31,
+       "metin": "Her faaliyet döneminin sonunda, muhasebe yetkilileri dönem sonu işlemlerini yaparak yeni faaliyet döneminin açılış kaydına esas alınacak kesin mizanı çıkarırlar. Hazırlanan kesin mizanda borç ve alacak kalanı veren hesaplar yeni faaliyet döneminin açılış kaydına esas teşkil eder.",
+       "bentler": []
+      },
+      {
+       "no": 32,
+       "metin": "Kesin mizanın düzenlenmesini takiben, dönem sonunda son yevmiye olarak borç ve alacak bakiyesi veren hesapların kapatılmasını sağlamak için kesin mizanda borç bakiyesi veren hesaplar alacak kaydı yapılarak, alacak bakiyesi veren hesaplar ise borç kaydı yapılarak muhasebe dönemi kapatılır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 24,
+     "gecici": false,
+     "baslik": "Dönem başı işlemleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Mali yılın başında muhasebe kayıtlarının açılmasını sağlamak üzere önceki faaliyet döneminin son yevmiyesinde borç kaydedilerek kapatılan hesaplara ilişkin tutarlar alacak kaydı yapılarak; alacak kaydedilerek kapatılan hesaplara ilişkin tutarlar ise borç kaydı yapılarak dönem başlatılır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Açılış kaydını takiben önceki yıl olumlu veya olumsuz faaliyet sonucu geçmiş yıllar olumlu faaliyet sonuçları hesabı veya geçmiş yıllar olumsuz faaliyet sonuçları hesabına aktarılır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 25,
+     "gecici": false,
+     "baslik": "Yönetim dönemi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Yönetim dönemi, bir mali yılın başından sonuna kadar yapılan bütün işlemler ile mali yıl geçirildikten sonra, mahsup dönemi içerisinde önceki mali yıla ilişkin olarak yapılan mahsup işlemlerini kapsar.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Yönetim dönemi hesabı, yönetim döneminde yapılan bütün mali işlemleri kapsayan mali tablo, rapor, defter ve cetveller ile sayım tutanaklarından oluşur. Görev başındaki muhasebe yetkilisi tarafından düzenlenen yönetim dönemi hesabı, mahsup dönemini takip eden bir aylık süre içinde yetkili mercilere gönderilir. Yönetim dönemi hesabı dosyasının bir örneği de muhasebe biriminde muhafaza edilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 26,
+     "gecici": false,
+     "baslik": "Yönetim dönemi hesabı ile ilgili hükümler",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Düzenlenen yönetim dönemi hesabı defter ve raporları ile bu yönerge uyarınca düzenlenmesi gereken yıl sonu sayım tutanakları, mahsup dönemi sonu itibarıyla görev başında bulunan muhasebe yetkilisi tarafından yönetim dönemi hesabı adı altında oluşturulacak bir dosya ile en geç mahsup dönemini izleyen bir ay içinde Sayıştay Başkanlığına gönderilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Yönetim dönemi hesabı aşağıda sayılan defter ve raporlardan oluşur.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "1) Yevmiye defteri,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "2) Mizan cetveli,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "3) Bütçe gelirlerinin ekonomik sınıflandırılması tablosu,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "4) Bütçe giderlerinin kurumsal sınıflandırılması tablosu,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "5) Bütçe giderlerinin fonksiyonel sınıflandırılması tablosu,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "6) Bütçe giderlerinin finans sınıflandırılması tablosu,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "7) Bütçe giderlerinin ekonomik sınıflandırılması tablosu,",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "8) Bütçe giderleri ve ödenekler tablosu,",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "9) Bütçe gelirleri tahakkuk artıklarından zamanaşımına uğramış olanlara ilişkin ayrıntı cetveli,",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "10) Sayıştay ilamları cetveli, Yönetim dönemi hesabı dosyasına yukarıda açıklanan defter, rapor ve sayım tutanakları ile birlikte yönetim döneminde görev yapan muhasebe yetkilisine ait liste eklenecektir.",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "Yönetim dönemi hesabı dosyasının Sayıştay Başkanlığına gönderilmesinden sonra, tespit edilecek hata ve noksanlıklara ilişkin olarak yapılması gereken düzeltmeler için Maliye Bakanlığından izin alınır.",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "a) Bütçe Gelirleri Tahakkuk Artıklarından Zamanaşımına Uğramış Olanlara İlişkin Ayrıntı Cetveli Bu cetvele, yönetim dönemi hesabı verilen mali yılın sonuna kadar zamanaşımına uğramış tahakkuk artıkları ayrıntılı olarak kaydedilir.",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "Zamanaşımına uğramış tahakkuk artıkları cetvele, gelir çeşitlerine göre kaydedilir.",
+       "bentler": []
+      },
+      {
+       "no": 16,
+       "metin": "b) Sayıştay ilamları cetveli Bu cetvele, Sayıştay Başkanlığınca tazmin hükmedilen tutarlara ilişkin ilamın yılı ve numarası, borçlunun adı ve soyadı, (sorumlular adına ortaklaşa veya zincirleme hüküm verilen hallerde sorumluların ad ve soyadları) borç tutarı, ilamın kesinleştiği yıl, yapılan tahsilât, silme, düşme veya terkin işlemleri ile kalan borç tutarı sütun başlıklarına göre kaydedilir. Borçların izlenmesine ait son durum açıklama sütununda belirtilir.",
+       "bentler": []
+      },
+      {
+       "no": 17,
+       "metin": "Yukarıda belirtilen raporlar birer nüsha fazla düzenlenerek en geç mahsup dönemini izleyen bir ay içerisinde yönetim dönemi hesabı dosyasından ayrı olarak bir yazı ile Sayıştay Başkanlığına gönderilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 27,
+     "gecici": false,
+     "baslik": "Aylık hesap belgeleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Aylık hesap belgeleri, aşağıda açıklandığı şekilde sınıflandırılarak ayrı ayrı zarflara konulur. Zarfların üzerlerine Üniversitemizin adı, belgelerin çeşidi, ilgili olduğu ay ve yıl ile adedi yazılır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Bütçe giderleri ile geçen yıl bütçe mahsuplarına ait belgeler (daireler itibarıyla),",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Kasa veya bankaca yapılan tahsilâta ait belgeler ile bankadan alınan banka hesap özet cetvelleri,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Ön ödemelere ait belgeler,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d) Kişilerden alacaklar hesabına borç kaydedilen paralara ait belgeler ve kayıt silme emirleri,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e) Alınan depozito ve teminatlar hesabı, emanetler hesabı, ödenecek sosyal güvenlik kesintileri hesabı, fonlar veya diğer kamu idareleri adına yapılan tahsilât hesabından yapılan ödemelere ait belgeler,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "f) Menkul kıymetler, teminat ve garanti mektupları ile şahsi kefalete ilişkin belgelerin alınması ve iadesine ilişkin belgeler,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "g) Diğer hesaplara ait belgeler.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 28,
+     "gecici": false,
+     "baslik": "Defter, rapor ve aylık hesap belgelerinin gönderilmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Sayıştay Başkanlığı ve Maliye Bakanlığınca türleri ve gönderilme esasları belirlenen aylık hesap belgeleri, cetvel ve tablolar doğrudan Sayıştay Başkanlığına gönderilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Ancak, hesapları Sayıştayca yerinde incelemeye alınacağı duyurulan muhasebe birimlerince, aylık hesap belgeleri ile cetvel ve tablolar görevli Sayıştay denetçisine teslim edilmek üzere mühürlü torbalar içerisinde bekletilir, BEŞİNCİ BÖLÜM:",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 29,
+     "gecici": false,
+     "baslik": "Mali Raporlama Mali raporlama",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Mali tablolar, Genel Yönetim Muhasebe Yönetmeliğinde belirlenen ilkelere ve standartlara uygun olarak hazırlanır ve belirlenen sürelerde Maliye Bakanlığına gönderilir ve ilgililerin bilgisine sunulur.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Mali tablolar, bütünlük, güvenilirlik, kullanışlılık, yöntemsel geçerlilik ve ulaşılabilirlik ilkeleri çerçevesinde; yeterli mesleki eğitimi almış personel tarafından muhasebe kayıtlarındaki verilere dayanılarak ve istatistiksel yöntemler kullanılarak hazırlanır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Dipnotların ve açıklamaların, belirli bir olayın veya işlemin Üniversitemiz mali durumu ve faaliyetleri üzerindeki etkisinin değerlendirilmesinde yetersiz kalması halinde ilave açıklamalara yer verilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 30,
+     "gecici": false,
+     "baslik": "Mali raporlamanın amaçları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Mali raporlama ile genel olarak kaynakların dağıtımı, uygulanan mali politikaların etkileri ile ileriye yönelik politika oluşturulması ve karar verilmesinde, Üniversitemizin mali durumu, performansı ve nakit akımları hakkında kullanıcılara kapsamlı bilgi sağlanır. Mali tablolar kamu idaresinin;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Kaynaklarının dağılımı ve kullanımını,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Faaliyetlerinin nasıl finanse edildiği ve nakit ihtiyacının nasıl karşılandığını,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Faaliyetlerini finanse edebilme ve sorumlulukları ile taahhütlerini yerine getirebilme yeteneğini,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d) Mali durumu ve mali durumundaki değişiklikleri,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e) Faaliyetlerindeki performans, etkinlik ve başarısını,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "f) Kendilerine sağlanan kaynakları bütçelerine uygun ve yasal şekilde kullanıp kullanmadıklarını,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "g) Mali işlemlerinde saydam olup olmadıklarını ve hesap verilebilirliğini, Gösterir.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "Mali tablolar, bu amaçların gerçekleştirilebilmesi için; Üniversitemizin varlıkları, yabancı kaynakları, öz kaynakları, gelirleri, giderleri ve nakit akımları hakkında bilgi verir.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "Mali tabloların, kullanıcıların karşılaştırma yapabilmelerini mümkün kılmak için son üç dönemin verilerini de içermeleri ve herkes tarafından anlaşılmalarını sağlayacak şekilde ve açıklamaları ile birlikte hazırlanmaları esastır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 31,
+     "gecici": false,
+     "baslik": "Mizan cetveli ve düzenlenecek mali tablolar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Merkezi Yönetim Muhasebe Yönetmeliğinde tanımlanan ve ekinde düzenlenen mizan cetveli ve mali tablolar, Maliye Bakanlığınca belirlenecek süre, esas ve usullere göre muhasebe birimi tarafından hazırlanır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Mizan cetveli,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Bilânço,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Faaliyet sonuçları tablosu,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d) Bütçe uygulama sonuçları tablosu,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e) Nakit akım tablosu,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "f) Mali varlık ve yükümlülükler değişim tablosu,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "i) Şarta bağlı varlık ve yükümlülükler tablosu,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "j) Gelirlerin ekonomik sınıflandırılması tablosu,",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "k) Giderlerin kurumsal sınıflandırılması tablosu,",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "İ) Giderlerin fonksiyonel sınıflandırılması tablosu,",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "m) Giderlerin ekonomik sınıflandırılması tablosu,",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "n) Bütçe gelirlerinin ekonomik sınıflandırılması tablosu,",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "o) Bütçe giderlerinin kurumsal sınıflandırılması tablosu,",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "p) Bütçe giderlerinin fonksiyonel sınıflandırılması tablosu,",
+       "bentler": []
+      },
+      {
+       "no": 16,
+       "metin": "r) Bütçe giderlerinin finans sınıflandırılması tablosu,",
+       "bentler": []
+      },
+      {
+       "no": 17,
+       "metin": "s) Bütçe giderlerinin ekonomik sınıflandırılması tablosu, t Bütçe giderleri ve ödenekler tablosu.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 4,
+   "baslik": "ALTINCI BÖLÜM",
+   "altBaslik": "Yıl Sonu Sayımları Sayımı yapılacak değerler ve sayım kurulları",
+   "maddeler": [
+    {
+     "no": 32,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Kasa ve veznede bulunan hazır değerler, menkul kıymet ve varlıklar ile teminat mektubu gibi değerleri, mali yılın son günü itibarıyla, muhasebe yetkilisinin Başkanlığı altında muhasebe yetkilisi yardımcısı veya şef ve veznedardan oluşturulacak sayım kurulları tarafından sayılır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 33,
+     "gecici": false,
+     "baslik": "Sayımlarda kullanılacak tutanaklar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Muhasebe Biriminde ve muhasebe yetkilisi mutemetliklerinde yıl sonunda yapılan sayımlarda; paralar için Kasa Sayımı ve Banka Mevcudu Tespit Tutanağı, alınan çekler için Alınan Çekler Sayım Tutanağı, menkul kıymet ve varlıklar ( kişilere ait olanlar dahil ) ve teminat mektupları sayımında Menkul Kıymet ve Varlıklar / Teminat Mektupları Sayım Tutanağı kullanılır. Örneğine uygun olarak ikişer nüsha düzenlenen bu tutanaklar yönetim dönemi hesabı dosyasına bağlanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 5,
+   "baslik": "YEDİNCİ BÖLÜM",
+   "altBaslik": "",
+   "maddeler": [
+    {
+     "no": 34,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Muhasebe yetkilileri, görevlerinden her ne suretle ayrılırsa ayrılsın, yerine asil veya vekil olarak gelen ya da bırakılan memura yönetim dönemine ait hesaplar ile kendisinden önceki muhasebe yetkilisinden aldığı hesaplara ait devri, aşağıdaki hükümler doğrultusunda vermek zorundadır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Muhasebe yetkilileri, yerlerine vekil tayin edilmeden görevlerinden ayrılamazlar.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Ancak, zorunlu nedenler veya görev alanları içerisinde yapacakları denetim ve incelemeler için işlemlerden doğacak sorumluluk kendilerine ait olmak üzere en çok bir gün süre ile vekil tayin edilmeden görevlerinden ayrılabilirler.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "a) Kesin veya uzun süreli ayrılmalarda devir işlemleri ve devir cetvelinin düzenlenmesi Tayin, emeklilik gibi haller ile geçici görev, kısa süreli askerlik, aylıksız izin, hastalık izni gibi iki aylık süreyi aşacağı önceden bilinen ayrılmalarda görevinden ayrılan muhasebe yetkilisi, yerine asil veya vekil olarak gelen muhasebe yetkilisine “Devir Cetveli” düzenleyerek ayrıntılı devir vermek zorundadır.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "Devir cetvelinin düzenlenmesinden önce asil veya vekil olarak göreve başlayan muhasebe yetkilisi; hazır değerler, değerli kâğıtlar, menkul kıymet ve varlıklar ile teminat mektubu gibi değerleri sayarak teslim alır. Sayımda çıkan miktarlar, bu değerlere ait defterler üzerinde gösterilmekle beraber durum sayım tutanakları ile de tespit edilir. Sayımlarda, bu Yönergenin ilgili maddelerinde belirtilen sayım tutanakları beşer nüsha düzenlenerek devir cetveline eklenir. Defter ve tutanaklar, devir veren ve alan tarafından imzalanır. Bundan sonra bir yazı ile o günün sonu itibarıyla banka mevcudu sorularak bankadan bildirilen miktarın, banka hesabı defteri kayıtlarına uygunluğu sağlandıktan sonra her iki muhasebe yetkilisi tarafından imzalanır. Aynı gün bankaya ikinci bir yazı yazılarak, devir tarihinden itibaren görevinden ayrılan muhasebe yetkilisinin yerine asil veya vekil olarak atanan muhasebe yetkilisinin kimliği ile tatbiki imzası bildirilir.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "Ayrılan muhasebe yetkilisi, ayrıldığı tarih itibarıyla yevmiye ve defter kayıtlarını tamamlatarak her ikisi arasında uygunluk sağlar. Bir ay önceye ait belgeler ilgili yerlere gönderilmemiş ise o aya ait belgeleri gönderir. Muhasebe hesaplarına ilişkin önceki aylara ait belgeler, düzenlenecek beş nüsha tutanakla mühürlü torbalar içinde yeni muhasebe yetkilisine teslim edilir ve tutanaklar devir cetvellerine eklenir. İçinde bulunulan aya ait belgeler ise kayıtlarla karşılaştırılarak yeni muhasebe yetkilisine teslim edilir.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "Yukarıda belirtilen işlemler yapılıp kasa, vezne ve ambar sayımları sonucu kayıtlara göre noksan veya fazla çıkan tutarlar, ilgili hesaplara kaydedilerek kayıtlar günlük hale getirilir ve bu kayıtlara göre aşağıda açıklandığı şekilde devir cetveli düzenlenir.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "1- Devrin yapıldığı günün sonu esas alınarak, her hesabın devir tarihine kadar olan borç ve alacak toplamları ile artıkları alınır. Bu artıkların yevmiye ve yardımcı defter kayıtlarına uygun olması gerekir.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "2- Devrin yapıldığı aybaşından devir tarihine kadar olan tahsilât, harcama, mahsup ve göndermeye ilişkin belgelerden noksan çıkanlar yevmiye tarih ve numarasına göre kaydedilir.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "3- Ön ödemeler hesap isimlerine göre kaydedilir.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "4- Üç numaralı tabloda belirtilen ön ödemelerden süresinde mahsup edilmeyenlerin ayrıntısı sütun başlıklarına göre kaydedilir.",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "5- Kişilerden alacaklar hesabında kayıtlı alacaklar; bunlardan tahsil, terkin, nakil ve mahsuplar ile henüz tahsil edilmeyen alacak artıkları, sütun başlıklarına göre kaydedilir.",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "Alacaklara ilişkin teslim edilen ve teslim alınan alacak izleme dosyalarının sayısı, tablonun altındaki ilgili kısımda belirtilir.",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "6- Beş numaralı tabloda belirtilen alacaklardan zamanaşımına uğramış olanların ayrıntısı sütun başlıklarına göre kaydedilir.",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "7- Bu tabloya, bütçe gelirlerine ait tahakkuk toplamı, tahsilât toplamı ve tahakkuk artıkları kaydedilir.",
+       "bentler": []
+      },
+      {
+       "no": 16,
+       "metin": "8- Muhasebe biriminde mevcut olan ve alındı kayıt defterinde kayıtlı bulunan alındı ve benzeri belgelerden kullanılmış ve kullanılmamış olanlar sütun başlıklarına göre kaydedilir. 5 yıl öncesine kadar kullanılmış olan alındı ve benzeri belgelerin dipkoçanları teslim edilir ve alınır.",
+       "bentler": []
+      },
+      {
+       "no": 17,
+       "metin": "9- Adli ve idari yargı nezdinde açılmış olan ve devam eden dava dosyaları sütun başlıklarına göre kaydedilir.",
+       "bentler": []
+      },
+      {
+       "no": 18,
+       "metin": "10- Denetim elemanları tarafından yapılan denetimler sonucunda düzenlenen ve denetim raporları dosyasında saklanması gereken rapor ve yazılar ile kitap ve benzeri yayınlar sütun başlıklarına göre kaydedilir.",
+       "bentler": []
+      },
+      {
+       "no": 19,
+       "metin": "Tabloların yeterli olmayacağının anlaşılması halinde, aynı bilgileri taşıyan liste düzenlenerek cetvele bağlanır ve bu husus ilgili tabloda “listesi eklidir” şeklinde belirtilir.",
+       "bentler": []
+      },
+      {
+       "no": 20,
+       "metin": "b) Geçici ayrılmalarda devir işlemleri Kesin veya uzun süreli ayrılma sayılmayan ve iki aydan kısa süreli geçici görev ya da hastalık gibi nedenlerle ayrılmalarda ayrıntılı devir yapılmaz ve devir cetveli düzenlenmez.",
+       "bentler": []
+      },
+      {
+       "no": 21,
+       "metin": "Bu gibi ayrılmalarda, ayrılan muhasebe yetkililerinin yerlerine bırakacakları vekil memurlar, vekâlet edecekleri süre içindeki işlemlerden sorumlu olacaklarından, kayıtlara göre kasa, veznede bulunan değerleri sayarak teslim alırlar. Sayım işi, bu değerlere ait yardımcı defterlerin devir tarihine rastlayan sayfasına tutanak şeklinde yazılarak devir veren ve devir alan muhasebe yetkilisi ile veznedar tarafından imzalanır. Mührü tutanakla teslim alan yeni muhasebe yetkilisi fiilen görevine başlar. Geçici ayrılmalarda bankaya yazılacak yazı ayrılan muhasebe yetkilisi tarafından imzalanır.",
+       "bentler": []
+      },
+      {
+       "no": 22,
+       "metin": "Geçici ayrılma, herhangi bir nedenle uzun süreli ayrılmaya dönüştüğü takdirde, üst yönetici tarafından bildirilmesi üzerine devir kurulunca devir cetveli düzenlenerek kesin devir yapılır.",
+       "bentler": []
+      },
+      {
+       "no": 23,
+       "metin": "c) Devir vermeden ayrılmalarda yapılacak işlemler Muhasebe yetkililerinin devir vermeden ayrılmamaları; devir alan muhasebe yetkilisinin de, devir aldığı hesaplarda bir noksanlık görüldüğü takdirde kendisi sorumlu olacağından, devir sırasında hesaplar üzerinde ayrıntılı inceleme yapması ve ayrılan muhasebe yetkilisinin devir vermemesi halinde bu durumu maaş nakil ilmühaberinde belirtmesi gerekir.",
+       "bentler": []
+      },
+      {
+       "no": 24,
+       "metin": "Hastalık, ölüm ve tutuklanma gibi nedenlerden dolayı veya devir vermekten kaçınma hallerinde, ayrılanın yerine gelen asil yada vekil muhasebe yetkilisinin başkanlığında; üst yönetici tarafından seçilecek bir üye ile veznedardan oluşan devir kurulu eliyle kasa, vezne ve ambarlarda bulunan değerler yeni muhasebe yetkilisine teslim edilir. Devir kurulu önünde devir vermeyen veya veremeyen muhasebe yetkilisi varmış gibi ayrıntılı devir cetveli düzenlenerek devir işlemleri tamamlanır, Veznedarlar arasındaki devir işlemleri",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 35,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Veznedarların ayrılmalarında günlük kasa hesabı defteri toplamı alınarak veznede bulunması gereken para, eski veznedar tarafından yeni veznedara devredilir ve yardımcı defter toplamını gösteren son sayfasında gerekli açıklama yapılarak altı, muhasebe yetkilisi ve veznedarlar tarafından imzalanır. Bu işlem veznede tüm değerler için yapılır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Ayrılan memura bu devrin onaylı bir örneği verilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 36,
+     "gecici": false,
+     "baslik": "Vezne ve ambarların kontrolü",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Vezne ve ambarların kontrolü, muhasebe yetkilisi tarafından, 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanununun 6lİ inci maddesine göre hazırlanan yönetmelik hükümlerine göre yapılır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu",
+       "no": "5018",
+       "ad": "Kamu Mali Yönetimi ve Kontrol Kanunu",
+       "kaynakMadde": 36
+      }
+     ]
+    },
+    {
+     "no": 37,
+     "gecici": false,
+     "baslik": "Kaybedilen alındılar için verilecek kayıt örnekleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Nakden yada mahsuben tahsil olunan paralar ile her ne suretle olursa olsun teslim alınan her türlü değerlere karşılık verilmiş olan alındıların, ilgilileri tarafından kaybedildiği bir dilekçe ile bildirildiği takdirde, ilgili defterdeki kayıtları karşısına ve dipkoçanının arkasına açıklama yapılmak sureti ile kaybedilen alındının bir örneği dilekçeleri altına veya arkasına yazıldıktan ve onaylandıktan sonra kendilerine verilir. Yatırılan para veya değerlerin geri verilmesi gerektiği takdirde, bu kayıt örneği alındı yerine kabul edilerek gereken işlem yapılır. Kaybedilen alındının tutarı Maliye Bakanlığınca tespit edilecek tutarı geçtiği takdirde, kaybedilen alındının hükmü olmadığı, ilgilileri tarafından gazete ile duyurulur ve gazetenin bir nüshası dilekçeye bağlanır. Kaybedilen alındı banka teminat mektubu için verilmiş ise gazete ilanına gerek yoktur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 38,
+     "gecici": false,
+     "baslik": "Hak sahipleri tarafından kaybedilen çekler",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Herhangi bir kimsenin alacağına karşılık verilen çekler, ilgilileri tarafından kaybedildiği bir dilekçe ile bildirildiği takdirde, ibrazında ödenmemesi için, kaybedilen çekin gün ve sayısı ile tutarı derhal ilgili bankaya bir yazı ile bildirilir. Gerekli tedbirlerin alındığının banka tarafından muhasebe birimine bildirilmesini müteakip söz konusu tutar ilgilisine ödenir, Kaybedilen veya kullanılmayacak hale gelen alındı ve çekler hakkında yapılacak işlem",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 39,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Kullanılmamış her türlü alındı ve çek ciltleri yada yaprakları kaybedildiği veya kullanılamayacak hale geldiğinde, durum bir tutanakla tespit edilir. Konuyla ilgili olarak yapılan inceleme sonucu belirtilerek, söz konusu alındı ve çeklerin numaraları gösterilmek suretiyle üst yöneticiye bildirilir ve alınacak cevaba göre işlem yapılır. Ayrıca çeklerin numaraları gösterilmek suretiyle durum Başkanlığımız hesabının bulunduğu bankaya da bildirilir. Kullanılamayacak hale gelen çekler düzenlenecek bir tutanakla imha edilmek üzere bankaya teslim edilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 40,
+     "gecici": false,
+     "baslik": "Alındı, çek ve benzeri belgelerin iptali",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Sıra numarası sistem tarafından düzenlenme anında verilenler dahil seri ve sırta numarası taşıyan alındı, çek ve benzeri belgelerden hatalı düzenlenme nedeniyle iptal edilmesi gerekenler; sol alt köşeden sağ üst köşeye doğru çizilen iki paralel çizgi arasına “iptal” ibaresi yazılmak suretiyle iptal edilir. Ayrıca, iptal edilen bu belgelerin arkasına iptal gerekçesi de yazılarak muhasebe yetkilisi ve belgeyi düzenleyen tarafından imzalanır. İptal edilen dip koçanlı alındı, çek ve benzeri belgeler dipkoçanına iliştirilmek, sıra numarası sistem tarafından düzenlenme anında verilenler ise ayrı bir dosyada muhafaza edilmek suretiyle saklanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 41,
+     "gecici": false,
+     "baslik": "İncelenmek üzere merkezden istenilecek belgeler",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Aylık belgelerin, Sayıştay Başkanlığına gönderilmesinden sonra denetim elemanları, adli ve idari mahkemeler ile soruşturmacılar tarafından incelemeleri gerekli görüldüğü takdirde, belgeler; ait oldukları yıl, ay ve yevmiye numaraları ile tutarlarını gösteren bir yazı ile Sayıştay Başkanlığından istenir. Bu yazıya, mahkeme karar veya tutanağının bir sureti ile denetim elemanları dışındaki soruşturmacıların soruşturma onayının bir sureti bağlanır. İnceleme işi tamamlanan belgeler hiç bir surette alıkonulmayarak aynen Sayıştay Başkanlığına geri gönderilir. Konuyla ilgili olarak düzenlenen rapor veya verilen kararın bir sureti de üst yöneticiye verilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "İdari inceleme nedeniyle yada muhasebe kayıtlarındaki herhangi bir yanlışlığın düzeltilmesi için bazı bilgilerin alınması veya aranılmasına gerek görüldüğü takdirde yapılacak incelemenin niteliği, yazılacak yazıda ayrıntılı olarak açıklanır ve buna ait belge ve cetvelin hangi yıl ve aya ait olduğu ve yevmiye numarası ile tutarı gösterilmek suretiyle istenir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 42,
+     "gecici": false,
+     "baslik": "Kayıt yanlışlıklarının düzeltilmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Kurumsal, fonksiyonel ve finans kodlarında yapılan kayıt hatalarının düzeltilmesi durumu hariç olmak üzere, yevmiye kayıtlarında meydana gelebilecek her türlü yanlışlık ancak muhasebe kaydıyla düzeltilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 43,
+     "gecici": false,
+     "baslik": "Defter ve belgelerin bilgisayarla düzenlenmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu yönergede düzenlenen defter ve belgeler, belirtilen bilgileri kapsamak kaydıyla adedine bağlı kalınmaksızın bilgisayarla düzenlenebilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 44,
+     "gecici": false,
+     "baslik": "Denetim defteri ve denetim raporları dosyası",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Muhasebe birimince, yapılan denetimlere ilişkin olarak Denetim Defteri tutulur. Denetimin kapsamı, dönemi, süresi ve denetim sonucunda düzenlenen rapor veya yazının tarih ve sayısını gösteren bu defter, denetim bitiminde ilgili denetim elemanı tarafından sütun başlıklarına göre doldurularak imzalanır ve mühürlenir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Denetim elemanları tarafından yapılan denetimler sonunda düzenlenen ve denetim defterine kaydedilerek Üst Yönetici ya da Başkanlığa gönderilen rapor veya yazılar ile bunlara verilen cevaplar aşağıdaki şekilde saklanır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Denetim elemanları tarafından iki nüsha olarak tebliğ edilen raporların bir nüshası ve bu rapor üzerine ilgili memurlar ile üst memurlar tarafından verilecek cevapların birer nüshası bir araya getirilerek üzerine raporun tarih ve numarası ile sayfa sayısının yazıldığı bir dosya içerisine konulur. Dosyalar, denetim raporları adıyla açılacak bir klasörde denetim defterindeki kayıt sırasına uygun biçimde saklanır.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "Denetim defteri ve denetim raporları, ilgili memurların görevlerinden ayrılmaları halinde yerlerine atanan asil yada vekil memurlara aynen teslim edilir. Ayrılan memurun bu defter ve dosyaları teslim etmesi ve yerine gelen memurun da bunu araması gerekir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 6,
+   "baslik": "SEKİZİNCİ BÖLÜM",
+   "altBaslik": "Diğer Hükümler Sorumluluk",
+   "maddeler": [
+    {
+     "no": 45,
+     "gecici": false,
+     "baslik": "Diğer Hükümler Sorumluluk",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Muhasebe Yetkilisi, muhasebe birimine ait görevlerinin zamanında yerine getirilmesinden Strateji Geliştirme Daire Başkanı?na karşı sorumludur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 46,
+     "gecici": false,
+     "baslik": "Hesap Devri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Muhasebe yetkilileri, yerlerine atanan veya görevlendirilen asil veya vekil Muhasebe yetkilisi göreve başlamadan ve hesabını bunlara devretmeden görevlerinden ayrılamazlar. Ancak, görev alanları içerisinde yapacakları kontrol ve incelemeler için, işlemlerden doğacak sorumluluk kendilerine ait olmak üzere en çok bir gün süre ile yerlerine vekil tayin edilmeden görevlerinden ayrılabilirler.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Mali yıl sona ermeden herhangi bir nedenle görevinden ayrılan muhasebe yetkilisi hesabını, yerine gelen muhasebe yetkilisine devreder. Muhasebe yetkililerinin hesaplarını görevi devralanlara devir süresi yedi gündür.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Hastalık, ölüm, tutukluluk ve benzeri haller ile kendinden sonraki muhasebe yetkilisine hesabını devretmekten kaçınma durumunda muhasebe yetkilisinin hesabı; yerine görevlendirilen asil yada vekil muhasebe yetkilisine, devir alacak yeni muhasebe yetkilisinin başkanlığında en az üç kişiden oluşan bir devir kurulu aracılığı ile devredilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 47,
+     "gecici": false,
+     "baslik": "Muhasebe Yetkililerinin Sayıştaya bildirilmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversitemiz, her hesap dönemi başında muhasebe yetkilisinin adı ve soyadını Sayıştay Başkanlığına bildirmekle yükümlüdür. Yıl içinde yapılan değişiklikler, değişiklik tarihinden itibaren en çok bir ay içinde aynı şekilde Sayıştay Başkanlığına bildirilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 48,
+     "gecici": false,
+     "baslik": "Çalışmalarda işbirliği ve uyum",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Muhasebe Yetkilisi, faaliyet ve çalışmalarını değerlendirmek ve gerekli önlemleri almak amacıyla servis şeflerinin katılımı ile her ay değerlendirme toplantısı yapar.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Bu toplantılarda, Muhasebe Biriminin faaliyetleri ve gerçekleştirilen işlemler, sorunlar, görüş ve öneriler değerlendirilerek bilgi paylaşımı, işbirliği ve uyum sağlanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 49,
+     "gecici": false,
+     "baslik": "Tereddütlerin giderilmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu yönergenin uygulanmasında ortaya çıkabilecek tereddütleri gidermeye Daire Başkanlığı yetkilidir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 50,
+     "gecici": false,
+     "baslik": "Yürürlük",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu yönerge, 11.02.2013 tarihinden itibaren yürürlüğe girer.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 51,
+     "gecici": false,
+     "baslik": "Yürütme",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu yönergeyi İstanbul Teknik Üniversitesi Rektörü yürütür.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  }
+ ],
+ "atiflar": [
+  {
+   "tip": "sayili",
+   "ham": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu",
+   "no": "5018",
+   "ad": "Kamu Mali Yönetimi ve Kontrol Kanunu",
+   "kaynakMadde": 2
+  },
+  {
+   "tip": "sayili",
+   "ham": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu",
+   "no": "5018",
+   "ad": "Kamu Mali Yönetimi ve Kontrol Kanunu",
+   "kaynakMadde": 3
+  },
+  {
+   "tip": "sayili",
+   "ham": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu",
+   "no": "5018",
+   "ad": "Kamu Mali Yönetimi ve Kontrol Kanunu",
+   "kaynakMadde": 36
+  }
+ ]
+}

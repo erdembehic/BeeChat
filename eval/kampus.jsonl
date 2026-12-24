@@ -1,0 +1,24 @@
+{"q": "Yurt başvurusu nasıl yapılıyor, hangi belgeler gerekiyor?", "expect": ["yurt-yonerge_madde_12"]}
+{"q": "yurda en geç kaçta girmem lazım", "expect": ["yurt-yonerge_madde_14"]}
+{"q": "Üniversiteyi yeni kazandım yurt çıkar mı, öncelik kimde?", "expect": ["yurt-yonerge_madde_13"]}
+{"q": "Mezun oldum, yurttan ne zaman ayrılmam gerekiyor?", "expect": ["yurt-yonerge_madde_16"]}
+{"q": "yurtta hırsızlık yapanı yurttan atarlar mı", "expect": ["yurt-yonerge_madde_22"]}
+{"q": "Seneye de yurtta kalmak istiyorum ne yapmam lazım?", "expect": ["yurt-yonerge_madde_15"]}
+{"q": "İhtiyaç bursuna nasıl başvurulur?", "expect": ["burs-yonerge_madde_4.3"]}
+{"q": "yemek bursu almak istiyorum", "expect": ["burs-yonerge_madde_4.4"]}
+{"q": "Ortalamam kaçın altına düşerse yurt bursum kesilir?", "expect": ["burs-yonerge_madde_4.5"]}
+{"q": "Kınama cezası aldım, bursum kesilir mi?", "expect": ["burs-yonerge_madde_5.1"]}
+{"q": "Öğrenci kulübü kurmak için kaç kişi gerekiyor?", "expect": ["kulup-yonerge_madde_15", "kulup-yonerge_madde_14"]}
+{"q": "Bir kulübe nasıl üye olurum?", "expect": ["kulup-yonerge_madde_18"]}
+{"q": "kütüphaneden kaç kitap alabilirim lisans öğrencisiyim", "expect": ["kutuphane-yonerge_madde_3.2.2"]}
+{"q": "Kütüphaneden aldığım kitabı kaç gün tutabilirim?", "expect": ["kutuphane-yonerge_madde_3.2.3"]}
+{"q": "kitabı geç getirirsem ceza var mı", "expect": ["kutuphane-yonerge_madde_3.2.9"]}
+{"q": "Kütüphane kitabını kaybettim ne olacak?", "expect": ["kutuphane-yonerge_madde_3.2.10"]}
+{"q": "Görme engelliyim, sınavlarda nasıl destek alabilirim?", "expect": ["ozel-gereksinim-yonerge_madde_5"]}
+{"q": "Okulda yarı zamanlı çalışmak istiyorum, şartları neler?", "expect": ["yari-zamanli-ogrenci-esaslar_madde_6"]}
+{"q": "Kısmi zamanlı öğrenci haftada kaç saat çalışabilir?", "expect": ["yari-zamanli-ogrenci-esaslar_madde_9"]}
+{"q": "Kampüse arabayla girmek için öğrenci aboneliği var mı?", "expect": ["arac-gecis-esaslar_madde_3"]}
+{"q": "kampüste nerede sigara içmek yasak", "expect": ["dumansiz-hava-yonerge_madde_8"]}
+{"q": "Proje takımına kimler üye olabilir?", "expect": ["proje-takimlari-yonerge_madde_2-7"]}
+{"q": "Tezimle ödüle başvurabilir miyim, hangi ödüller var?", "expect": ["tez-odul-yonerge_madde_5", "tez-odul-yonerge_madde_6", "tez-odul-yonerge_madde_2"]}
+{"q": "İTÜ havuzunu kullanmak için kurallar neler?", "expect": ["spor-tesisleri-yonerge_madde_10"]}

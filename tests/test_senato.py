@@ -1,5 +1,6 @@
 """Senato esasları, yönergeler ve enstitü rehberleri (parse_itu.py → parsed_itu/)."""
 import json
+import re
 from pathlib import Path
 
 import pytest
@@ -11,6 +12,7 @@ from rag.context import _url
 from rag.knowledge import Knowledge, inherit_scope
 from rag.links import internal_refs
 
+EXTRA = json.loads(Path("itu/belgeler.json").read_text(encoding="utf-8"))
 CHUNKS = load_chunks(cfg.parsed_senato_dir, tur="senato")
 
 
@@ -21,15 +23,30 @@ def article(pid):
 
 def test_every_document_is_parsed_and_typed():
     assert {c.metadata["mevzuatNo"] for c in CHUNKS} == set(parse_itu.DOCS)
-    assert {c.metadata["tur"] for c in CHUNKS} == {"esas", "rehber"}
+    assert {c.metadata["tur"] for c in CHUNKS} == {"esas", "rehber", "yok", "yonetmelik"}
     assert not any("_" in slug for slug in parse_itu.DOCS)  # kimlikler "_" ile ayrılır
 
 
 @pytest.mark.parametrize("path", sorted(Path("parsed_itu").glob("*.json")), ids=lambda p: p.stem)
 def test_article_numbers_have_no_gap(path):
     arts = [m for b in json.loads(path.read_text(encoding="utf-8"))["bolumler"] for m in b["maddeler"]]
-    nos = [m["no"] for m in arts if not m["gecici"] and isinstance(m["no"], int)]
-    assert sorted(nos) == list(range(1, len(nos) + 1))
+    nos = {m["no"] for m in arts if not m["gecici"] and isinstance(m["no"], int)}
+    absent = {d["ad"]: set(d.get("atlanan", ())) for d in EXTRA}.get(path.stem, set())  # resmî metnin kendisinde olmayanlar
+    assert nos | absent == set(range(1, max(nos | absent, default=0) + 1)) and not nos & absent
+
+
+def test_scanned_percentages_are_read_right():
+    text = "\n".join(c.content for c in CHUNKS if c.metadata["mevzuatNo"] == "kktc-kayit-esaslar")
+    assert "ücretin %25'ini" in text
+    scanned = {d["ad"] for d in EXTRA if d.get("ocr")}
+    bad = [c.id for c in CHUNKS if c.metadata["mevzuatNo"] in scanned
+           and re.search(r"[“”]0?[1-9]0 ?(?:['’]|oran|burs|ü?ndan)|\b9[06](?:[1-9]\d|50) ?(?:['’]|oran|burs)", c.content)]
+    assert not bad
+
+
+def test_national_framework_is_marked():
+    marks = {c.metadata["tur"] for c in CHUNKS if c.metadata["mevzuatNo"].startswith("yok-")}
+    assert marks == {"yok"}
 
 
 def test_graduate_english_rules_are_complete():

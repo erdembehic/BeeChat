@@ -1,0 +1,753 @@
+{
+ "meta": {
+  "mevzuatNo": "kalite-yonerge",
+  "tur": "esas",
+  "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ KALİTE GÜVENCESİ YÖNERGESİ",
+  "kaynak": "https://yaziisleri.itu.edu.tr/docs/librariesprovider22/default-document-library/istanbul-teknik-%C3%BCniversitesi-kalite-g%C3%BCvencesi-y%C3%B6nergesi---875.pdf?sfvrsn=a7a3a951_0",
+  "senato": "06.02.2025 / 875",
+  "erisim": "24.12.2026"
+ },
+ "bolumler": [
+  {
+   "sira": 1,
+   "baslik": "BİRİNCİ BÖLÜM",
+   "altBaslik": "Başlangıç Hükümleri Amaç",
+   "maddeler": [
+    {
+     "no": 1,
+     "gecici": false,
+     "baslik": "Başlangıç Hükümleri Amaç",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönergenin amacı İstanbul Teknik Üniversitesinin eğitim-öğretim ve araştırma faaliyetleri ile idari hizmetlerinin iç ve dış kalite güvencesi, akreditasyon süreçleri ve bu kapsamda tanımlanan görev, yetki ve sorumluluklara ilişkin esasları düzenlemek ve İstanbul Teknik Üniversitesi Kalite Komisyonunun çalışma usul ve esaslarını belirlemektir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 2,
+     "gecici": false,
+     "baslik": "Kapsam",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönerge, İstanbul Teknik Üniversitesinde 23.07.2015 tarih ve 29423 sayılı Resmî Gazete ’de yayınlanarak yürürlüğe giren Yükseköğretim Kalite Güvencesi Yönetmeliği hükümleri gereğince yürütülecek kalite, akreditasyon, denetim çalışma usul ve esaslarına ilişkin hükümleri kapsar.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 3,
+     "gecici": false,
+     "baslik": "Dayanak",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönerge, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 14. ve ek35.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "maddeleri ile 23/11/2018 tarih ve 30604 sayılı Resmi Gazete’de yayınlanan Yükseköğretim Kalite Güvencesi ve Yükseköğretim Kalite Kurulu Yönetmeliği’nin 16’ncı maddesine dayanılarak hazırlanmıştır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "tarihli_sayili",
+       "ham": "4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanunu",
+       "tarih": "4/11/1981",
+       "no": "2547",
+       "ad": "Yükseköğretim Kanunu",
+       "kaynakMadde": 3
+      },
+      {
+       "tip": "sayili",
+       "ham": "2547 sayılı Yükseköğretim Kanunu",
+       "no": "2547",
+       "ad": "Yükseköğretim Kanunu",
+       "kaynakMadde": 3
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "gecici": false,
+     "baslik": "Tanımlar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönergede geçen;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Akademik Birim: İstanbul Teknik Üniversitesine bağlı tüm akademik birimleri,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Akreditasyon: Bir dış değerlendirici kurum tarafından belirli bir alanda önceden belirlenmiş akademik ve alana özgü standartların bir yükseköğretim programı tarafından karşılanıp karşılanmadığını ölçen değerlendirme ve dış kalite güvence sürecini,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Dış Değerlendirme: Üniversitenin veya bir programının, eğitim-öğretim ve araştırma faaliyetleri ile idari hizmetlerinin kalitesinin, Yükseköğretim Kalite Kurulu tarafından yetkilendirilen dış değerlendiriciler veya Yükseköğretim Kurulunca tanınan, bağımsız kalite değerlendirme tescil belgesine sahip dış değerlendirme kuruluşları tarafından yürütülen dış değerlendirme sürecini,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d) Genel Sekreter: İstanbul Teknik Üniversitesi Genel Sekreterini,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e) İç Değerlendirme: Eğitim-öğretim ve araştırma faaliyetleri ile idari hizmetlerin kalitesinin ve kurumsal kalite geliştirme çalışmalarının, Kalite Komisyonu tarafından değerlendirilmesini,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "f) İdari Birim: İstanbul Teknik Üniversitesine bağlı tüm idari birimleri,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "g) Kalite Değerlendirme Tescil Belgesi: Yükseköğretim Kalite Kurulu’nun önerisi üzerine Yükseköğretim Kurulu tarafından onaylanan, bağımsız kurum veya kuruluşların Üniversite’de eğitim-öğretim ve araştırma etkinlikleri ile idari hizmetlerinin kalite düzeyini ve kalite geliştirme çalışmalarını değerlendirmeye yetkili olduğunu gösteren belgeyi,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "h) Kalite Güvencesi: Üniversitenin veya bir programının, iç ve dış kalite standartları ile uyumlu kalite ve performans süreçlerini tam olarak yerine getirdiğine dair güvence sağlayabilmek için yapılan planlı ve sistemli işlemleri,",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "ı) Kalite Komisyonu: Üniversitede kalite değerlendirme ve kalite güvencesi çalışmaları ile akreditasyon çalışmalarının düzenlenmesi ve yürütülmesinden sorumlu komisyonu,",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "i) Kalite Komisyonu Öğrenci Temsilcileri: İstanbul Teknik Üniversitesi öğrenci temsilcisini,",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "j) Kalite Komisyonu Danışma Kurulu: İTÜ Kalite Komisyonu Danışma Kurulunu,",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "k) Kalite Koordinatörü: İstanbul Teknik Üniversitesi Kalite ve Akreditasyon çalışmalarını koordine eden akademik personeli,",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "l) Rektör: İstanbul Teknik Üniversitesi Rektörünü,",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "m) Senato: İstanbul Teknik Üniversitesi Senatosunu,",
+       "bentler": []
+      },
+      {
+       "no": 16,
+       "metin": "n) Strateji Geliştirme Daire Başkanı: İstanbul Teknik Üniversitesi Strateji Geliştirme Daire Başkanını,",
+       "bentler": []
+      },
+      {
+       "no": 17,
+       "metin": "o) Stratejik Planlama: Üniversitenin; kalkınma planları, programlar, ilgili mevzuat ve benimsediği temel ilkeler çerçevesinde geleceğe ilişkin misyon ve vizyonlarını oluşturmak, stratejik amaçlar ve ölçülebilir hedefler belirlemek, performanslarını önceden belirlenmiş olan göstergeler doğrultusunda ölçmek ve bu sürecin izleme ve değerlendirmesini yapmak amacıyla katılımcı yöntemlerle stratejik plan hazırlama ve ilgili performans göstergelerini sürekli izleme sürecini,",
+       "bentler": []
+      },
+      {
+       "no": 18,
+       "metin": "p) Türkiye Yükseköğretim Yeterlilikler Çerçevesi (TYYÇ): Yükseköğretim için tanımlanan Ulusal Yeterlilikler Çerçevesini",
+       "bentler": []
+      },
+      {
+       "no": 19,
+       "metin": "r) Üniversite: İstanbul Teknik Üniversitesini, ifade eder.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 2,
+   "baslik": "İKİNCİ BÖLÜM",
+   "altBaslik": "Kalite Komisyonu Kalite Komisyonunun oluşturulması ve organizasyon yapısı Kalite Komisyonu",
+   "maddeler": [
+    {
+     "no": 5,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Kalite Komisyonu:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Rektör",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Rektör Yardımcıları",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Genel Sekreter,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d) Kalite Koordinatörü,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e) Öğrenci Dekanı",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "f) Araştırma Dekanı",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "g) Senato tarafından belirlenmek üzere, üniversitenin farklı akademik ve idari birimlerinden belirlenen öğretim elemanları ve idari personel,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "h) Strateji Geliştirme Daire Başkanı",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "i) Öğrenci Temsilcisi’nden oluşur.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "(2) Kalite Komisyonu’nun başkanlığını Rektör, Rektörün bulunmadığı zamanlarda Rektörün görevlendireceği rektör yardımcısı yapar.",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "(3) Komisyon üyeleri Üniversite web sayfasında ilan edilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 6,
+     "gecici": false,
+     "baslik": "Kalite Komisyonu’nun çalışma usul ve esasları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Komisyon, aşağıda belirtilen usul ve esaslara göre çalışır:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Komisyon, her akademik yılda en az iki kez, ayrıca başkanın veya koordinatörün çağrısı veya kurul üyelerinin salt çoğunluğunun yazılı isteği ile toplanır. Toplantı çağrısı Başkan tarafından yapılır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Komisyon, üye tam sayısının salt çoğunluğu ile toplanır ve toplantıya katılanların salt çoğunluğu ile karar alır. Oyların eşit olması durumunda başkanın oyu doğrultusunda karar verilmiş sayılır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 7,
+     "gecici": false,
+     "baslik": "Görevleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Komisyonun görevleri şunlardır:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Üniversitenin stratejik planı ve hedefleri doğrultusunda, eğitim-öğretim ve araştırma faaliyetleri ile idari hizmetlerin değerlendirilmesi ve kalitesinin geliştirilmesi ile ilgili iç ve dış kalite güvence sistemini kurmak, kurumsal göstergeleri belirlemek ve bu kapsamda yapılacak çalışmaları Yükseköğretim Kalite Kurulu tarafından belirlenen usul ve esaslar doğrultusunda yürütmek ve bu çalışmaları Senato onayına sunmak,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) İç değerlendirme çalışmalarını yürütmek ve kurumsal değerlendirme ve kalite geliştirme çalışmalarının sonuçlarını içeren yıllık kurumsal değerlendirme raporunu hazırlamak ve Senatoya sunmak, onaylanan yıllık kurumsal değerlendirme raporunun, kamuoyuna duyurulmasını sağlayacak şekilde Üniversitenin web sayfasında yer almasını sağlamak,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Dış değerlendirme sürecinde gerekli hazırlıkları yapmak, Yükseköğretim Kalite Kurulu ile dış değerlendirici kurumlara her türlü desteği vermek,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d) Her yıl düzenli olarak, bir sonraki takvim yılının başlangıcına kadar, kendi yıllık iç değerlendirme raporunu, bir sonraki yılın iş takvimini ve iyileştirme planlarını oluşturmak ve yürütmek,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e) Çalışmalarında ve raporlamalarında Üniversite düzeyinde standardı sağlamak için form, cetvel, tablo",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "vb. geliştirmek,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "f) İç ve dış değerlendirme raporları sonucuna göre ortaya çıkacak ve iyileştirmeye gereksinim duyulan alanlarla ilgili gerekli çalışmaların yapılması için önerilerde bulunmak ve koordinasyonu sağlamak,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "g) Kalite Yönetim Sistemi için gerekli süreçleri belirlemek, uygulamak ve sürdürülmesini sağlamak,",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "h) Kalite Yönetim Sistemi performansı ve iyileştirme için ihtiyaçları raporlamak,",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "ı) Kalite Yönetim Sistemi ile ilgili konularda dış kuruluşlarla ilişkileri yürütmek,",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "j) Akademik birimlerin Kalite Temsilcileri ile yapılan toplantıları koordine etmek,",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "l) Kalite iç denetim planını hazırlamak ve iç denetimlerin yapılmasını sağlamak,",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "m) Kalite temsilcilerinin, iç denetçilerin, süreç sorumlularının ve çalışanların Kalite Yönetim Sistemleri ile ilgili eğitim almalarını sağlamak, konuyla ilgili eğitimler vermek,",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "n) Kalite hedeflerinin belirlenmesini ve hedef bazlı performans ölçümlerinin yapılmasını sağlamaktır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 3,
+   "baslik": "ÜÇÜNCÜ BÖLÜM",
+   "altBaslik": "Kalite Koordinatörlüğü Kalite Koordinatörlüğünün Oluşturulması",
+   "maddeler": [
+    {
+     "no": 8,
+     "gecici": false,
+     "baslik": "Kalite Koordinatörlüğü Kalite Koordinatörlüğünün Oluşturulması",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Kalite Koordinatörlüğü, Kalite Koordinatörü, Kalite Koordinatör Yardımcıları, yeterli sayıda akademik ve idari personelden oluşur.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Koordinatör, Üniversite öğretim üyeleri arasından Rektör tarafından 3 yıl için görevlendirilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Koordinatör, kendisine en fazla iki yardımcı seçer. Koordinatör yardımcısı, Rektör oluru ile görevlendirilir. Koordinatörün görev süresi dolduğunda veya görevinden ayrıldığında yardımcılarının da görevi sona erer. Görev süresi biten Koordinatör ve Koordinatör Yardımcıları aynı usul ile tekrar görevlendirilebileceği gibi Rektör tarafından gerekli görülen hallerde atanmalarındaki usule uygun olarak görevden alınabilirler.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(3) Koordinatörlüğün sekretaryasını yürütmek üzere Rektör tarafından yeterli sayıda personel görevlendirilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 9,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Kalite Koordinatörlüğünün görevleri şunlardır:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Kalite Koordinatörlüğünün görevleriyle ilgili olarak Üniversitenin tüm akademik ve idari birimleri arasında koordinasyonu sağlamak,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Komisyonun sekretarya ve personel destek hizmetlerini yürütmek.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Yönetimin gözden geçirme toplantısı için girdileri hazırlamak, toplantının yapılması, alınan kararların yazılması ve birimlere dağıtımını yapmak,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d) Koordinatörlüğün büro çalışmalarını yönetmektir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 10,
+     "gecici": false,
+     "baslik": "Kalite Komisyonu Danışma Kurulu Oluşturulması, Görev ve Sorumlulukları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Komisyon Danışma Kurulu, komisyon başkanı tarafından görevlendirilen üniversite içi veya üniversite dışından akademik ya da idari çalışanlardan oluşur. Komisyon Danışma Kurulu'nun görev ve sorumlulukları şunlardır:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Kalite güvencesi politika ve stratejilerinin kurum içinde uygulanmasına yönelik görüş ve önerilerde bulunmak,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Ulusal ve uluslararası akran kurum ve kuruluşlardaki iyi uygulamaları izlemek ve komisyonu bilgilendirmek,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Gerekli durumlarda komisyon ile birlikte iç ve dış paydaşlara yönelik bilgilendirme yapmak ve eğitim faaliyetleri düzenlemek,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Kalite güvencesi kültürünün yaygınlaştırılması kapsamında Rektör ve üst yönetime görüş ve önerilerde bulunmaktır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 4,
+   "baslik": "DÖRDÜNCÜ BÖLÜM",
+   "altBaslik": "Birim Kalite Komisyonu Birim Kalite Komisyonu",
+   "maddeler": [
+    {
+     "no": 11,
+     "gecici": false,
+     "baslik": "Birim Kalite Komisyonu Birim Kalite Komisyonu",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Her fakültede/enstitü/konservatuar/yüksekokul/ birimin kalite komisyonu bulunmalıdır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(1) Bu komisyon, Dekan veya Enstitü/Konservatuar/Yüksekokul Müdürü başkanlığında, Dekan Yardımcısı veya Enstitü/Konservatuvar/Yüksekokul Müdür Yardımcısı, Fakülte/Enstitü/Konservatuvar/ Yüksekokul Sekreteri, Bölümleri temsilen Bölüm Başkan Yardımcısı, Enstitülerde anabilim dalı başkanlarından en fazla üç tanesi ve birimlerin araştırma görevlisi temsilcisinden oluşur.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Fakülte/Enstitü/Konservatuvar/Yüksekokul Sekreteri, komisyonda raportörlük görevini yürütür.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "Laboratuvarların kalite yönetim temsilcileri de bu komisyonunun doğal üyesidir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(2) Bu komisyonda görevli Dekan Yardımcısı veya Enstitü/Konservatuvar/Yüksekokul Müdür Yardımcısı, Birim Kalite Komisyonunun doğal üyesidir.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "(3) Bölümlerde, daha önceden mevcut ise, Akreditasyon Komisyonunun adı, Kalite ve Akreditasyon Komisyonu olarak değiştirilir. Bu komisyonun mevcut olmadığı bölümlerde en az üç üye ile oluşturulur.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "(4) İdari birimlerin yönetimi ile ilgili komisyon, Genel Sekreter, Genel Sekreter Yardımcıları, Strateji Geliştirme Daire Başkanı, Bilgi İşlem Daire Başkanı, Personel Daire Başkanı, Hukuk Müşaviri ve Genel Sekreter tarafından seçilecek dört fakülte sekreterinden oluşur.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "(2) Her idari birimde kalite süreçlerini takip etmek üzere, bir birim amiri, bir kalite temsilcisi ve bir dokümantasyon memurundan oluşan kalite alt komisyonları oluşturulur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 5,
+   "baslik": "BEŞİNCİ BÖLÜM",
+   "altBaslik": "Değerlendirme Süreçleri İç değerlendirme süreci ve takvimi",
+   "maddeler": [
+    {
+     "no": 13,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Üniversite, eğitim-öğretim ve araştırma faaliyetlerini ve bunları destekleyen idarî hizmetlerin tümünü içine alacak şekilde stratejik plan ve yıllık olarak, performans programı ve faaliyet raporu ile bütünleşik yapıda bir iç değerlendirme raporu hazırlar.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Kalite koordinatörlüğü, iç değerlendirme çalışmalarını her yıl Şubat ayı sonuna kadar tamamlar ve Kalite Komisyonu’na gönderir. Kalite Komisyonu, Kalite koordinatörlüğünün iç değerlendirme çalışmalarını değerlendirir ve İç Değerlendirme Raporunu Mart ayında tamamlar. Üniversite, Hazırlanan İç Değerlendirme Raporunu Nisan ayının sonuna kadar bilgi amaçlı olarak Yükseköğretim Kalite Kuruluna gönderir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 14,
+     "gecici": false,
+     "baslik": "İç değerlendirme raporlarının kapsamı",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Üniversite’de yapılacak iç değerlendirmeler;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Üniversite’nin ulusal strateji ve hedefleri ışığında belirlenmiş misyonu, vizyonu ve stratejik hedefleri ile kalite güvencesine yönelik olarak belirlenen politika ve süreçlerini,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Akademik birimlerin ölçülebilir nitelikteki hedeflerini, bu hedeflerle ilgili performans göstergelerini ve bunların düzenli olarak gözden geçirilmesini, c)Programların Türkiye Yükseköğretim Yeterlilikler Çerçevesi (TYYÇ) ile ilişkili ve öğrenme çıktılarına dayalı olarak yapılandırılması ve akreditasyon sürecinin gereklerinin yerine getirilmesi konusundaki çalışmalarını, d)Bir önceki iç ve dış değerlendirmede ortaya çıkan ve iyileştirilmeye gereksinim duyulan alanlarla ilgili çalışmalarını içerir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 15,
+     "gecici": false,
+     "baslik": "Dış değerlendirme süreci ve takvimi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Üniversite, en az beş yılda bir, Yükseköğretim Kalite Kurulu tarafından yürütülecek düzenli bir kurumsal dış değerlendirme süreci kapsamında değerlendirilmekle yükümlüdür.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Üniversite’nin dış değerlendirme takvimi, Yükseköğretim Kalite Kurulu tarafından hazırlanır ve ilan edilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(2) Üniversite’nin dış değerlendirilmesi, Yükseköğretim Kalite Kurulu tarafından yetkilendirilen dış değerlendiriciler veya Yükseköğretim Kurulu tarafından Kalite Değerlendirme Tescil Belgesi verilmiş bağımsız kurum ve kuruluşlarca gerçekleştirilir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(3) Birim/program düzeyinde akreditasyona yönelik dış değerlendirme hizmeti, Kalite Değerlendirme Tescil Belgesine sahip ulusal veya uluslararası bağımsız bir kurumca gerçekleştirilir ve birim/program ile sınırlı olur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 16,
+     "gecici": false,
+     "baslik": "Dış değerlendirme raporlarının kapsamı",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Üniversite’nin kurumsal dış değerlendirilmesi, bu Yönergenin 11’inci maddesinde belirtilen kapsam ve konuları içerecek şekilde gerçekleştirilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Dış değerlendirmenin birim/program düzeyinde yapılması durumunda değerlendirme konuları, değerlendirilecek olan birim/programın faaliyet/hizmet alanı konuları ile sınırlıdır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 17,
+     "gecici": false,
+     "baslik": "İç ve dış değerlendirme sonuçlarının kamuoyuna açıklanması",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Üniversite’nin iç ve dış değerlendirmelerinin sonuçları kamuoyuna açıktır. Yıllık iç ve dış değerlendirme raporları Üniversite’nin internet sitesinden yayımlanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 18,
+     "gecici": false,
+     "baslik": "Kalite geliştirme ve kalite güvencesi çalışmaları kapsamındaki harcamalar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönerge kapsamında, Üniversite tarafından gerçekleştirilecek çalışmalara ilişkin her türlü harcama, Üniversite’nin bütçesine ilgili konuda tahsis edilecek ödenekle karşılanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 19,
+     "gecici": false,
+     "baslik": "Dış Değerlendirme Kuruluşları ve Tanınma Süreci",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Yükseköğretim Kalite Kurulu’nun dışında, kurum, birim veya program bazında, Kalite Değerlendirme Tescil Belgesine sahip bağımsız kalite güvencesi kurum ve kuruluşları da değerlendirme faaliyetleri gösterebilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Yükseköğretim Kalite Kurulu dışındaki bağımsız kalite güvencesi kurum ve kuruluşlarının raporlarının değerlendirilmesi, Kalite Değerlendirme Tescil Belgesine başvuru, düzenli değerlendirilme süreçleri ve etkinliklerine ilişkin ilkeler Yükseköğretim Kalite Kurulu tarafından belirlenir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 6,
+   "baslik": "ALTINCI BÖLÜM",
+   "altBaslik": "Diğer Hükümler Hüküm bulunmayan haller",
+   "maddeler": [
+    {
+     "no": 20,
+     "gecici": false,
+     "baslik": "Diğer Hükümler Hüküm bulunmayan haller",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönergede hüküm bulunmayan hallerde ilgili mevzuat hükümleri ve Senato kararları uygulanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 21,
+     "gecici": false,
+     "baslik": "Yürürlükten Kaldırılan Yönerge",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "İstanbul Teknik Üniversitesi Senatosu’nun 30.11.2017 tarih ve 665 sayılı toplantı kararı ile kabul edilen “Kalite Güvencesi Yönergesi” yürürlükten kaldırılmıştır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "665 sayılı toplantı kararı",
+       "no": "665",
+       "ad": "toplantı kararı",
+       "kaynakMadde": 21
+      }
+     ]
+    },
+    {
+     "no": 22,
+     "gecici": false,
+     "baslik": "Yürürlük",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu yönerge Üniversite Senatosunun 06.02.2025 günlü, 875 sayılı toplantısında kabul edilerek yürürlüğe girmiştir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 23,
+     "gecici": false,
+     "baslik": "Yürütme",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönerge hükümleri Rektör tarafından yürütülür.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Değ.2: Madde 8-(1)-b) Bu bent uygulama esasları metnine eklenmiştir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  }
+ ],
+ "atiflar": [
+  {
+   "tip": "tarihli_sayili",
+   "ham": "4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanunu",
+   "tarih": "4/11/1981",
+   "no": "2547",
+   "ad": "Yükseköğretim Kanunu",
+   "kaynakMadde": 3
+  },
+  {
+   "tip": "sayili",
+   "ham": "2547 sayılı Yükseköğretim Kanunu",
+   "no": "2547",
+   "ad": "Yükseköğretim Kanunu",
+   "kaynakMadde": 3
+  },
+  {
+   "tip": "sayili",
+   "ham": "665 sayılı toplantı kararı",
+   "no": "665",
+   "ad": "toplantı kararı",
+   "kaynakMadde": 21
+  }
+ ]
+}

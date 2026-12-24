@@ -1,0 +1,711 @@
+{
+ "meta": {
+  "mevzuatNo": "toplumsal-katki-yonerge",
+  "tur": "esas",
+  "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ TOPLUMSAL KATKI YÖNETİŞİMİ YÖNERGESİ",
+  "kaynak": "https://yaziisleri.itu.edu.tr/docs/librariesprovider22/default-document-library/istanbul-teknik-%C3%BCniversitesi-toplumsal-katk%C4%B1-y%C3%B6neti%C5%9Fimi-y%C3%B6nergesi.pdf?sfvrsn=dd733acb_0",
+  "senato": "24.09.2026 / 923",
+  "erisim": "24.12.2026"
+ },
+ "bolumler": [
+  {
+   "sira": 1,
+   "baslik": "BİRİNCİ BÖLÜM",
+   "altBaslik": "Amaç, Kapsam, Dayanak ve Tanımlar Amaç",
+   "maddeler": [
+    {
+     "no": 1,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönergenin amacı; İstanbul Teknik Üniversitesi’nde yürütülen toplumsal katkı faaliyetlerinin planlanması, uygulanması, izlenmesi, etki değerlendirmesinin yapılması, görünür kılınması ve desteklenmesine ilişkin usul ve esasları belirlemek; bu kapsamda Rektörlük, Toplumsal Katkı Koordinasyon Kurulu, Sürdürülebilirlik Ofisi, akademik ve idari birimler ile ilgili diğer birimlerin görev, yetki ve sorumluluklarını düzenlemektir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 2,
+     "gecici": false,
+     "baslik": "Kapsam",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönerge; İstanbul Teknik Üniversitesi bünyesindeki tüm akademik ve idari birimlerin yürüttüğü veya destek verdiği toplumsal katkı faaliyetlerini, öğrenci toplulukları ve proje takımlarının ilgili faaliyetlerini, paydaş katılımını, destek mekanizmalarını, veri toplama ve raporlama süreçlerini, etki değerlendirmesini, izleme-değerlendirme ve sürekli iyileştirme süreçlerini kapsar.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 3,
+     "gecici": false,
+     "baslik": "Dayanak",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönerge, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanunu’nun 14.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "maddesine dayanılarak hazırlanmıştır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "tarihli_sayili",
+       "ham": "4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanunu",
+       "tarih": "4/11/1981",
+       "no": "2547",
+       "ad": "Yükseköğretim Kanunu",
+       "kaynakMadde": 3
+      },
+      {
+       "tip": "sayili",
+       "ham": "2547 sayılı Yükseköğretim Kanunu",
+       "no": "2547",
+       "ad": "Yükseköğretim Kanunu",
+       "kaynakMadde": 3
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "gecici": false,
+     "baslik": "Tanımlar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönergede geçen;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Üniversite: İstanbul Teknik Üniversitesini,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Rektör: İstanbul Teknik Üniversitesi Rektörünü,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Rektör Yardımcısı: Araştırmadan sorumlu Rektör Yardımcısını,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Kurul: İlgili birimlerden temsilcilerin bir araya gelmesiyle oluşturulan Toplumsal Katkı Koordinasyon Kurulunu,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) Koordinatör: Toplumsal Katkı Koordinasyon Kurulu Koordinatörünü,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e) Birim: Üniversiteye bağlı fakülte, enstitü, yüksekokul, araştırma merkezi, ofis, koordinatörlük, daire başkanlığı ve benzeri akademik/idari birimleri,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "f) Birim Toplumsal Katkı Sorumlusu: Birim tarafından toplumsal katkı faaliyetlerinin koordinasyonu, veri takibi ve raporlanması amacıyla görevlendirilen kişiyi,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "g) Toplumsal Katkı Faaliyeti: Üniversitenin bilgi, araştırma, eğitim, insan kaynağı, altyapı ve diğer kaynaklarını toplum yararına sunduğu etkinlik, proje, danışmanlık, eğitim, sosyal sorumluluk, kültür-sanat, girişimcilik, öğrenci projesi ve benzeri faaliyetleri,",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "ğ) Toplumsal Etki: Bir toplumsal katkı faaliyetinin hedeflediği birey, grup, kurum veya çevre üzerinde oluşturduğu ölçülebilir sosyal, çevresel, ekonomik, eğitimsel veya araştırma etkisini,",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "h) Paydaş: Öğrenciler, akademik ve idari personel, mezunlar, kamu kurumları, yerel yönetimler, sivil toplum kuruluşları, sektör temsilcileri ve toplumsal katkı faaliyetlerinden etkilenen veya faaliyetlere katkı sunan diğer kişi ve kuruluşları,",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "ı) ARDEK: Üniversite Araştırma Dekanlığını,",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "i) Kalite Koordinatörlüğü: Üniversite Kalite Koordinatörlüğü Birimini,",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "j) Sürdürülebilirlik Ofisi: Üniversite Sürdürülebilirlik Ofisini,",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "k) PUKÖ: Planla–Uygula–Kontrol Et–Önlem Al sistemini,",
+       "bentler": []
+      },
+      {
+       "no": 16,
+       "metin": "l) SKA: Birleşmiş Milletler Sürdürülebilir Kalkınma Amaçlarını,",
+       "bentler": []
+      },
+      {
+       "no": 17,
+       "metin": "m) Etki İzleme Sistemi: Toplumsal katkı ve sürdürülebilirlik faaliyetlerine ilişkin faaliyet, çıktı, sonuç ve etki göstergelerinin standart biçimde toplanması, izlenmesi ve raporlanmasını sağlayan kurumsal sistemi, ifade eder.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 2,
+   "baslik": "İKİNCİ BÖLÜM",
+   "altBaslik": "",
+   "maddeler": [
+    {
+     "no": 5,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Toplumsal katkı faaliyetleri aşağıdaki ilke ve amaçlar doğrultusunda yürütülür:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Katılımcı, kapsayıcı, ölçülebilir ve uygulanabilir yönetişim yapısının oluşturulması,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Toplumsal katkı faaliyetlerinin Üniversitenin stratejik planı, ilgili politika belgeleri, performans göstergeleri ve SKA’lar ile ilişkilendirilmesi; birimler düzeyinde ölçülebilir hedefler belirlenmesi,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Toplumsal katkı faaliyetlerinin sosyal, çevresel, ekonomik, eğitimsel ve araştırma etkileriyle birlikte değerlendirilmesi,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Halka yönelik toplum-bilim ve toplum-sanat buluşmalarının düzenli olarak gerçekleştirilmesi ve bilimsel bilginin toplumla paylaşılması,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) Öğrencilerin toplumsal katkı süreçlerine aktif katılımının sağlanması;",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e) Disiplinler arası toplumsal katkı projelerinin yıllık çağrı ve proje destek programları yoluyla teşvik edilmesi,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "f) Üniversite bünyesindeki girişim kuluçka merkezleri ve araştırma merkezleri arasında toplumsal etki odaklı iş birliğinin geliştirilmesi ve afet yönetimi, engelsiz yaşam, fırsat eşitliği ve benzeri alanlarda faaliyet gösteren girişimlerin desteklenmesi,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "g) Dış paydaşlar, yerel yönetimler, kamu kurumları, sivil toplum kuruluşları, sektör temsilcileri ve mezunlarla kurumsal iş birliklerinin geliştirilmesi; toplumun ihtiyaç ve taleplerinin planlama süreçlerine yansıtılması,",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "ğ) Engelsiz kampüs, dezavantajlı gruplar, eğitimde fırsat eşitliği ve iç paydaşların sosyo-ekonomik refahını destekleyen uygulamaların Üniversite genelinde yaygınlaştırılması,",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "h) Toplumsal katkı faaliyetlerinin ulusal ve uluslararası fonlarla desteklenmesinin sağlanması ve kaynak tahsisinde etki odaklı önceliklendirme yapılması,",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "ı) Toplumsal katkı faaliyetlerinin PUKÖ döngüsünün tüm aşamalarını kapsayacak şekilde sistematik olarak yürütülmesi ve sürekli iyileştirilmesi,",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "i) Toplumsal katkının ödül ve teşvik mekanizmalarında görünür ve ölçülür hale getirilmesi için ilgili birimlerle çalışmalar yürütülmesi,",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "j) Toplumsal katkı faaliyetlerinin kurumsal görünürlüğünün artırılması; toplumsal etki raporlaması, iyi uygulama örneklerinin paylaşımı ve uygun dijital iletişim kanalları aracılığıyla sonuçların kamuoyuyla paylaşılması,",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "k) Kampüs ölçeğinde enerji, su, gıda, atık, ulaşım, erişilebilirlik ve benzeri sürdürülebilirlik uygulamalarının toplumsal katkı yaklaşımıyla ele alınması ve iyi uygulamaların yaygınlaştırılması.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 3,
+   "baslik": "ÜÇÜNCÜ BÖLÜM",
+   "altBaslik": "",
+   "maddeler": [
+    {
+     "no": 6,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Toplumsal katkı yönetişim yapısı aşağıdaki birimlerden/kişilerden oluşur:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Rektör Yardımcısı,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) ARDEK Dekanı,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Toplumsal Katkı Koordinasyon Kurulu Başkanı,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Sürdürülebilirlik Ofisi Koordinatörü,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) Üniversitenin akademik ve idari birimlerinden görevlendirilen toplumsal katkı temsilcileri/sorumluları,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e) Gerektiğinde dahil edilmek üzere öğrenci, mezun, kamu, yerel yönetim, sivil toplum ve sektör temsilcileri ile konuya özgü uzmanlar.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "(2) Toplumun ihtiyaç ve taleplerinin yalnızca faaliyet sonuçlarının değerlendirilmesinde değil, faaliyetlerin planlanması aşamasında da dikkate alınması esastır. Paydaş katılımı; ihtiyaç analizi, ortak proje geliştirme, danışma, geri bildirim ve etki değerlendirmesi gibi uygun mekanizmalar aracılığıyla sağlanır.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "(3) Kurulun çalışma usul ve esasları, üyelerin görev süreleri ve ihtiyaç halinde oluşturulacak çalışma grupları Rektörlük tarafından belirlenir.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "(4) Yönetişim yapısında yatay koordinasyon, paydaş katılımı ve kararların uygulanabilirliği esas alınır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 7,
+     "gecici": false,
+     "baslik": "Rektör Yardımcısının Görev, Yetki ve Sorumlulukları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Rektör Yardımcısının görev, yetki ve sorumlulukları şunlardır:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Üniversitenin toplumsal katkı politikasını, stratejilerini ve ilgili hedeflerini onaylanmak üzere ilgili Üniversite organlarına sunmak,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Toplumsal Katkı Koordinasyon Kurulu üyeleri arasından Rektör tarafından görevlendirilmek üzere Kurul Başkanı adaylarını önermek,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Toplumsal katkı faaliyetleri için gerekli insan kaynağı, bütçe ve altyapı taleplerini Üniversite Yönetimine dönemsel olarak iletmek,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Kurul tarafından hazırlanan dönemsel izleme, değerlendirme ve iyileştirme raporlarını değerlendirmek ve gerekli kurumsal kararların alınmasını koordine etmek.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 8,
+     "gecici": false,
+     "baslik": "ARDEK’in Görev, Yetki ve Sorumlulukları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) ARDEK’in bu Yönerge kapsamındaki görev, yetki ve sorumlulukları şunlardır:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Toplumsal katkı projelerine yönelik iç ve dış fon ve bütçe desteği alternatifleri oluşturmak ve yaygınlaşmasını desteklemek,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Birimlerin ulusal ve uluslararası fon kaynaklarına erişimini desteklemek,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Toplumsal etki hedefi ve etki değerlendirmesi içeren araştırma projelerinin geliştirilmesini teşvik etmek,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Toplumsal katkının ödül ve teşvik mekanizmalarında görünürlüğünün artırılmasına yönelik ilgili birimlerle çalışma yürütmek.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 9,
+     "gecici": false,
+     "baslik": "Sürdürülebilirlik Ofisinin Görev, Yetki ve Sorumlulukları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Sürdürülebilirlik Ofisinin bu Yönerge kapsamındaki görev, yetki ve sorumlulukları şunlardır:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Toplumsal katkı faaliyetlerinin Üniversitenin sürdürülebilirlik stratejisiyle uyumlu şekilde yürütülmesine katkı sağlamak,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Kurul ile birlikte dış paydaşlar, yerel yönetimler ve sivil toplum kuruluşlarıyla kurumsal iş birliklerinin kurulmasını desteklemek,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Toplumsal katkı ve sürdürülebilirliğe ilişkin uluslararası endeks ve sıralama süreçlerini takip etmek ve ilgili verilerin sağlanmasını koordine etmek,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Toplumsal katkı faaliyetlerine ilişkin çıktı, sonuç ve etki verilerinin Üniversite Sürdürülebilirlik Raporuna dahil edilmesini sağlamak,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) Toplumsal katkı faaliyetlerinin görünürlüğünü artırmaya yönelik çalışmaları desteklemek.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 10,
+     "gecici": false,
+     "baslik": "Toplumsal Katkı Koordinasyon Kurulunun Görev, Yetki ve Sorumlulukları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Kurulun görev, yetki ve sorumlulukları şunlardır:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Üniversite genelinde yürütülen toplumsal katkı faaliyetlerini koordine etmek, izlemek ve değerlendirmek ve Sürdürülebilirlik Ofisine raporlamak,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Toplumsal katkının faaliyet, çıktı, sonuç ve etki düzeyinde ölçülmesine ilişkin standart veri setlerini, göstergeleri ve raporlama formatlarını tanımlamak,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Birimlerden gelen yıllık toplumsal katkı verilerini toplamak, Etki İzleme Sistemine entegre etmek, analiz etmek ve Sürdürülebilirlik Ofisine raporlamak,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Birimlerin faaliyetlerini Üniversitenin stratejik planı, performans göstergeleri ve SKA’lar ile ilişkilendirmesine yönelik metodolojik destek sunmak,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) Toplumsal katkı faaliyetlerinde PUKÖ döngüsünün sistematik olarak uygulanmasını sağlamak,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e) Disiplinler arası proje çağrıları ve diğer destek mekanizmalarının geliştirilmesine ilişkin öneriler hazırlamak ve ilgili birimlerle koordinasyonu sağlamak,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "f) Toplumsal katkı faaliyetlerinin etki ve görünürlüğünü artırmak amacıyla belirlenecek dönemler için Toplumsal Etki Raporu ve iyi uygulama çıktılarının hazırlanmasını koordine etmek,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "g) İTÜ Toplumsal Katkı Ödülleri sürecinde ARDEK’in ilgili birimine destek sunmak ve ödüllendirme ölçütlerinin etki odaklı geliştirilmesine katkı sağlamak,",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "ğ) Paydaşların karar alma, proje geliştirme ve sonuç değerlendirme süreçlerine katılımını sağlayacak mekanizmalar geliştirmek,",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "h) Belirlenen dönemlerde (3 aylık süreçte yılda 4 toplantı) gerçekleştirilecek toplantıların tutanaklarını Sürdürülebilirlik Ofisine ve bilgi için Rektör Yardımcısına iletmek,",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "ı) İzleme ve değerlendirme sonuçlarına göre iyileştirme önerileri geliştirmek ve uygulamaların Üniversite geneline yaygınlaştırılmasını desteklemek.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 11,
+     "gecici": false,
+     "baslik": "Üniversite Birimlerinin Görev, Yetki ve Sorumlulukları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Üniversitenin ilgili birimlerinin görev, yetki ve sorumlulukları şunlardır:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Birim bünyesinde bir toplumsal katkı temsilcisi/sorumlusu görevlendirmek,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Yürütülen toplumsal katkı faaliyetlerine ilişkin standart veri setini yılda en az bir kez Kurula raporlamak,",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Faaliyetleri mümkün olduğu ölçüde Üniversitenin stratejik planı, ilgili performans göstergeleri ve SKA’lar ile ilişkilendirmek,",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ç) Faaliyetlerin çıktı, sonuç ve etki göstergelerini izlemek ve gerekli kanıtları muhafaza etmek,",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) Toplumsal katkı faaliyetlerinin PUKÖ aşamalarını birim düzeyinde tamamlamak,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "e) Öğrencilerin, akademik ve idari personelin toplumsal katkı faaliyetlerine katılımını desteklemek,",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "f) Engelsiz kampüs, dezavantajlı gruplar ve fırsat eşitliğine yönelik uygulamaları kendi birimlerinde yaygınlaştırmak,",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "g) Birimlerinin faaliyet ve performans sonuçlarına ilişkin iyileştirme önerileri geliştirmek.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 4,
+   "baslik": "DÖRDÜNCÜ BÖLÜM",
+   "altBaslik": "İzleme, Etki Değerlendirmesi ve Raporlama İzleme, Etki Değerlendirmesi ve Raporlama",
+   "maddeler": [
+    {
+     "no": 12,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Her birim, bu Yönerge kapsamında yürüttüğü toplumsal katkı faaliyetlerine ilişkin bir önceki yıla ait verileri her yıl Şubat ayında Kurul tarafından belirlenen standart formatta raporlar. Raporlama; mümkün olduğu ölçüde faaliyet, çıktı, sonuç ve etki göstergelerini kapsar.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Kurul, birimlerden gelen verileri birleştirerek Üniversite genelinde toplumsal katkının mevcut durumunu, hedeflere göre performansını, iyi uygulamalarını ve iyileştirme alanlarını içeren yıllık izleme ve değerlendirme raporu hazırlar.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Kurul, her yıl Ekim ayında Üniversiteye yönelik anket veya uygun geri bildirim mekanizmaları uygulayarak farkındalık, katılım, memnuniyet ve yönetişim algısındaki gelişimi izler.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "(4) Toplumsal katkı faaliyetlerinin sonuç ve etkilerinin ölçülmesinde faaliyet sayısı ve katılımcı sayısının yanı sıra sosyal, çevresel, ekonomik, eğitimsel ve araştırma etkilerine ilişkin uygun göstergeler kullanılır.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "(5) İzleme ve değerlendirme sonuçları, sonraki dönem hedefleri, kaynak önceliklendirmesi ve iyileştirme çalışmalarına girdi oluşturur.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "(6) Yıllık raporun uygun bölümleri Üniversitenin internet sitesi, sürdürülebilirlik raporu veya diğer kurumsal iletişim kanalları aracılığıyla kamuoyuyla paylaşılabilir.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "(7) Önceki maddelerde yer alan raporlamalar öncellikle Sürdürülebilirlik Ofisine sunulur ve Rektör Yardımcısına bilgi olarak iletir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 13,
+     "gecici": false,
+     "baslik": "Sürdürülebilirlik ve Etki İzleme Sistemi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Üniversite genelinde toplumsal katkı ve sürdürülebilirlik faaliyetlerinin ilgili SKA’larla ilişkilendirilmesi, faaliyet/çıktı/sonuç/etki göstergelerinin izlenmesi ve raporlanması amacıyla kurumsal bir Sürdürülebilirlik ve Etki İzleme Sistemi oluşturulması esastır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Sistemin veri seti ve göstergeleri Kurul tarafından, ilgili birimlerin görüşleri alınarak belirlenir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Sistemden elde edilen bulgular; iyileştirme hedefleri, kaynak tahsisi ve Üniversite genelinde yaygınlaştırma kararlarında kullanılabilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 14,
+     "gecici": false,
+     "baslik": "Sürekli İyileştirme",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Toplumsal katkı yönetişim sistemi PUKÖ döngüsü esas alınarak Kalite Koordinatörlüğüyle uyumlu çalışmak suretiyle, Üniversite kurum içi ve stratejik raporlarına katkı sağlayacak şekilde sürekli iyileştirilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(2) Kurul, izleme ve değerlendirme sonuçları doğrultusunda yönerge uygulamalarına, göstergelere, destek mekanizmalarına ve yönetişim süreçlerine ilişkin iyileştirme önerileri geliştirir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "(3) Yönergenin uygulanmasına ilişkin genel değerlendirme en az üç yılda bir yapılır ve gerekli görülen değişiklikler Kurul tarafından Rektör Yardımcısına sunulur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 5,
+   "baslik": "ALTINCI BÖLÜM",
+   "altBaslik": "Çeşitli ve Son Hükümler Hüküm Bulunmayan Haller",
+   "maddeler": [
+    {
+     "no": 15,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönergede hüküm bulunmayan hallerde, ilgili diğer mevzuat hükümleri ve Senato kararları uygulanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 16,
+     "gecici": false,
+     "baslik": "Yürürlük",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönerge yayımı tarihinde yürürlüğe girer.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 17,
+     "gecici": false,
+     "baslik": "Yürütme",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönerge hükümlerini İstanbul Teknik Üniversitesi Rektörü yürütür.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  }
+ ],
+ "atiflar": [
+  {
+   "tip": "tarihli_sayili",
+   "ham": "4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanunu",
+   "tarih": "4/11/1981",
+   "no": "2547",
+   "ad": "Yükseköğretim Kanunu",
+   "kaynakMadde": 3
+  },
+  {
+   "tip": "sayili",
+   "ham": "2547 sayılı Yükseköğretim Kanunu",
+   "no": "2547",
+   "ad": "Yükseköğretim Kanunu",
+   "kaynakMadde": 3
+  }
+ ]
+}

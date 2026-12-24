@@ -1,0 +1,1847 @@
+{
+ "meta": {
+  "mevzuatNo": "bap-uygulama-esaslar",
+  "tur": "esas",
+  "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ BİLİMSEL ARAŞTIRMA PROJELERİ KOORDİNASYON BİRİMİ UYGULAMA ESASLARI",
+  "kaynak": "https://bap.itu.edu.tr/docs/librariesprovider95/y%C3%B6nerge-ve-esaslar/e25-bap-uygulama-esaslar%C4%B1_15-09-2026.pdf?sfvrsn=ec0cffec_0",
+  "senato": "",
+  "erisim": "24.12.2026"
+ },
+ "bolumler": [
+  {
+   "sira": 1,
+   "baslik": "",
+   "altBaslik": "",
+   "maddeler": [
+    {
+     "no": "b0",
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "İSTANBUL TEKNİK ÜNİVERSİTESİ BİLİMSEL ARAŞTIRMA PROJELERİ KOORDİNASYON BİRİMİ UYGULAMA ESASLARI BİRİNCİ BÖLÜM TANIM KAPSAM VE DAYANAK Tanım ve Kapsam: BAP Koordinasyon Birimi tarafından sağlanan proje destekleri bu belgede belirtilen uygulama esaslarına bağlı kalınarak yürütülür. BAP Komisyonu gerekli gördüğü hallerde uygulama esaslarında değişiklik yapabilir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Proje destek başvurusu yapacak araştırmacıların öncelikle bu belgede verilen açıklamaları ve BAP Koordinasyon Birimi Uygulama Yönergesini dikkatle okumaları önerilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "Giriş"
+    },
+    {
+     "no": "b2",
+     "gecici": false,
+     "baslik": "Dayanak",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu Uygulama Esasları İstanbul Teknik Üniversitesi Senatosunun 10/02/2021 tarihli ve 761 sayılı toplantısında onaylanarak yürürlüğe giren İstanbul Teknik Üniversitesi Bilimsel Araştırma Projeleri Uygulama Yönergesinin ilgili maddelerindeki hükümlere dayanılarak hazırlanmıştır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Dayanak” bölümü"
+    },
+    {
+     "no": "b3",
+     "gecici": false,
+     "baslik": "TANIMLAR Proje Yürütücüsü",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Projeyi teklif eden, hazırlanmasından ve yürütülmesinden sorumlu olan öğretim üyeleri ile doktora, sanatta yeterlik ya da eşdeğer eğitimini tamamlamış üniversitemiz mensubu araştırmacılardır. Lisansüstü tez projelerinin yürütücüsü ilgili enstitünün yetkili kurullarında tez danışmanı olarak görevlendirilen öğretim üyesidir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“TANIMLAR Proje Yürütücüsü” bölümü"
+    },
+    {
+     "no": "b4",
+     "gecici": false,
+     "baslik": "Araştırmacı",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bilimsel araştırma projesinin yürütülebilmesi için proje yürütücüsü tarafından proje ekibinde yer verilen;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "öğretim elemanları, proje konusu ile ilgili lisans ve lisansüstü öğrenim görmekte olan öğrenciler ile eğitimlerini tamamlamış olup uzmanlığı nedeniyle projede görev verilen kişilerdir. Lisansüstü Tez Projelerinin araştırmacısı yalnızca ilgili lisansüstü öğrenim öğrencisi ve var ise ilgili enstitüler tarafından ikinci danışman olarak tayin edilen öğretim üyeleridir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Araştırmacı” bölümü"
+    },
+    {
+     "no": "b5",
+     "gecici": false,
+     "baslik": "Bursiyer",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bilimsel araştırma projelerinde, proje kapsamında burslu olarak yer alacak yüksek lisans veya doktora programlarındaki öğrencidir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Bursiyer” bölümü"
+    },
+    {
+     "no": "b6",
+     "gecici": false,
+     "baslik": "Doktora Sonrası Araştırmacı",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Doktora veya sanatta yeterlik eğitimi sonrasındaki yedi yıl içerisinde kalmak kaydıyla sözleşmeli olarak çalışan araştırmacıdır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Doktora Sonrası Araştırmacı” bölümü"
+    },
+    {
+     "no": "b7",
+     "gecici": false,
+     "baslik": "Makale",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Editöre mektup, özet, derleme, teknik not ve kitap kritiği hariç olmak üzere Scopus (CiteScore/SNIP) indeksi kapsamında yer alan tam metin araştırma makalesi Proje Ekibi: Proje yürütücüsü, araştırmacıları, doktora sonrası araştırmacılar ve bursiyerlerdir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Makale” bölümü"
+    },
+    {
+     "no": "b8",
+     "gecici": false,
+     "baslik": "Scopus (CiteScore/SNIP) Veritabanında Taranan Dergilerin Çeyreklik (Quartile, Q) Değeri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bir derginin etki faktörüne göre aynı konudaki dergiler arasındaki yerini gösterir ve dergilerin yer aldığı kategori Q1: birinci çeyrek, Q2: ikinci çeyrek olarak tanımlanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Scopus (CiteScore/SNIP) Veritabanında Taranan Dergilerin Çeyreklik (Quartile, Q) Değeri” bölümü"
+    },
+    {
+     "no": "b9",
+     "gecici": false,
+     "baslik": "Proje Değerlendirmesi Yapacak Uzman",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Yükseköğretim kurumu içinden veya dışından, ilgili bilimsel araştırma projesi alanında uzman ve en az doktora derecesine sahip hakemdir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "PROJE TÜRLERİ İLE İLGİLİ İLKELER",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Proje Değerlendirmesi Yapacak Uzman” bölümü"
+    },
+    {
+     "no": "b10",
+     "gecici": false,
+     "baslik": "Araştırma Başlangıç Destek Projesi (ABP)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversitemize son bir yıl içerisinde ilk defa atanmış bulunan öğretim üyelerinin yürütecekleri araştırmaların desteklenmesine yönelik projelerdir. Bu tür projeler, ek süreler de dahil olmak üzere, en fazla 24 ay süre ile desteklenir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Araştırma Başlangıç Destek Projesi (ABP)” bölümü"
+    },
+    {
+     "no": "b11",
+     "gecici": false,
+     "baslik": "Disiplinler Arası Araştırma Projesi (DAP)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversitemizde farklı disiplinlerden en az üç bölüm veya anabilim dalından öğretim üyelerinin birlikte hazırlayacağı ve yürüteceği araştırma projeleridir. Disiplinler Arası Araştırma Projeleri’nde bir proje yürütücüsü belirlenir. Bu proje türünde üniversitemiz bünyesinde farklı disiplinlerde çalışan araştırmacıların iş birliği yaparak disiplinler arası ortak çalışmaların sayısının ve kalitesinin artırılması amaçlanmaktadır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Disiplinler Arası Araştırma Projesi’nde katma değeri yüksek ürün/fikir/tasarım elde etme potansiyeli yüksek olan projeler öncelikli olarak desteklenecektir. Bu tür projeler, ek süreler de dahil olmak üzere, en fazla 36 ay süre ile desteklenir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Disiplinler Arası Araştırma Projesi (DAP)” bölümü"
+    },
+    {
+     "no": "b12",
+     "gecici": false,
+     "baslik": "Genel Araştırma Projeleri (GAP)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "İstanbul Teknik Üniversitesi öğretim üyeleri ile doktora ya da sanatta yeterlik eğitimini tamamlamış araştırmacıların bilimsel araştırma ve geliştirme faaliyetlerini içeren projelerdir. Bu tür projeler, ek süreler de dahil olmak üzere, en fazla 24 ay süre ile desteklenir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Öğretim üyelerinin ilk kez GAP yürütücüsü olana kadar yapacakları GAP başvurularında herhangi bir ön koşul aranmayacaktır. Daha önceden tamamlanmış bir GAP projesi yürütücülüğü yapmış olan öğretim üyesinin yeniden bir GAP proje başvurusunda bulunabilmesi için, bir önceki GAP proje başvuru tarihi ile yeni GAP proje başvuru tarihi arasında geçen süre zarfında, proje yürütücüsü olarak aşağıda sıralanan koşullara uygun en az bir proje önerisinin kabul edilmiş veya bir projeye başlamış olması gerekmektedir:",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "I. BAP Birimi tarafında yürütülmek üzere kabul edilmiş bir adet dış kaynaklı proje (TÜBİTAK, TÜSEB, AB Projeleri v.b.)",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "II. Döner Sermaye İşletme Müdürlüğü tarafında yürütülmek üzere ve ilgili komisyonca Ar-Ge Projesi olarak kabul edilmiş en az 1.500.000 TL bütçesi olan proje III. Teknoloji Transfer Ofisi (TTO) tarafında yürütülmek üzere başlamış en az 1.500.000 TL bütçesi olan ve en az bir bursiyer veya İTÜ'lü araştırmacının yer aldığı proje.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "IV. Avrupa Birliği proje çağrılarına başvuru yapılmış ancak desteklenmemiş olmak kaydıyla, aşağıdaki başarı ölçütlerinden en az birinin sağlanması:",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "✓ Çok Ortaklı Horizon Avrupa Projeleri kapsamında yapılan başvurularda en az 10/15 puan alınmış olması ve her bir değerlendirme kriterinden eşik puanı geçmiş olması gerekir, ✓ ERC (European Research Council) proje başvurularında ilk aşamada A ve B değerlendirme notu alınmış olmasına rağmen desteklenmemiş olması, ✓ Marie Skłodowska-Curie Actions (MSCA) proje başvurularında 80 ve üzeri puan almış olmasına rağmen desteklenmemiş olması.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Genel Araştırma Projeleri (GAP)” bölümü"
+    },
+    {
+     "no": "b13",
+     "gecici": false,
+     "baslik": "Üniversite-Kamu-Sanayi-Özel Sektör İş Birliği Projesi (ÜKSÖS)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversitemiz mensubu araştırmacıların kamu ve/veya sanayi/özel sektör kurum/kuruluşlarının katılımı ile birlikte hazırlayacakları araştırma projeleridir. Bu tür projelerde, en az bir kamu ve/veya bir sanayi/özel sektör kurum/kuruluşunun projede yer alması gerekmektedir. İş birliği yapılan kamu ve/veya sanayi/özel sektör kurum/kuruluşlarının proje bütçesine katkıda bulunması ve/veya insan kaynağı desteği sağlaması ve/veya üniversitemizde bulunmayan araştırma altyapılarını proje kapsamında kullandırması gibi ayni veya nakdi katkı sağlaması gerekmektedir. Bu tür projelerde katma değeri yüksek ürün ve/veya sınai hak elde etme potansiyeli yüksek olan projeler desteklenecektir. ÜKSÖS kapsamında aşağıdaki proje başvuruları desteklenecektir:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "• ÜKSÖS-A: 3-6 Teknoloji Hazırlık Seviyesi’ne (THS) sahip sınai hak tescili veya olumlu araştırma raporu gelmiş proje başvuruları.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "• ÜKSÖS-B: 7-9 THS’ye sahip sınai hak tescili ve yüksek teknoloji alanlarını içeren proje başvuruları Bu tür projeler, ek süreler de dahil olmak üzere, en fazla 36 ay süre ile desteklenir. İş birliği yapılan kamu ve/veya sanayi/özel sektör kurum/kuruluşlarının projeye katkısı en az BAP’tan talep edilen proje bütçesi kadar olmak zorundadır. Ayni yapılacak katkıların bu limiti sağlama durumunun değerlendirilmesi proje başvurusunda sunulacak taahhüt belgeleri dikkate alınarak BAP komisyonu tarafından yapılır.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "Başvuru yapılacak projenin katma değeri yüksek ürün ve/veya sınai hak elde etme potansiyeli, yenilik araştırması ve Faaliyet Serbestliği Araştırması (Freedom To Operate) dikkate alınarak, İTÜ Sınai Mülkiyet Hakları Değerlendirme Kurulu tarafından belirlenecektir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "Projenin desteklenmesine karar verilmesi halinde Proje Ortaklık Anlaşması sunulmalıdır. Proje Ortaklık Anlaşması, projenin tarafı olan araştırmacı ile ilgili kurum/kuruluşun yetkilisi arasında yapılan ve ortaklar arasında projeye ilişkin görev, yetki, sorumluluk, fikri ve sınai mülkiyet hakları, patent, tescil, ticarileştirme ve benzeri hak paylaşımına yönelik konuların belirtildiği anlaşmadır. Proje kapsamında alınacak mal ve hizmetlerin paylaşımı da bu anlaşma ile belirlenecektir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Üniversite-Kamu-Sanayi-Özel Sektör İş Birliği Projesi (ÜKSÖS)” bölümü"
+    },
+    {
+     "no": "b14",
+     "gecici": false,
+     "baslik": "Lisans Öğrencisi Katılımlı Araştırma Projesi (LÖKAP-A)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversitemizin lisans düzeyinde eğitim verilen birimlerinin örgün öğretim programlarına kayıtlı olan öğrencilerinin araştırma faaliyetlerine özendirilmesi ve araştırma yapmaya teşvik edilmesi amacıyla oluşturulmuş araştırma projeleridir. Projelerde araştırmacı olarak görev alacak öğrencilerin proje başvuru aşamasında en az 2,00 not ortalamasına sahip olmaları zorunludur. Bu proje türünde en az dört lisans öğrencisi araştırmacı olarak yer almak zorundadır. Bu proje türüne başvuru, akademik danışman tarafından yapılır. Bu tür projeler, ek süreler de dahil olmak üzere, en fazla 12 ay süre ile desteklenir. Proje ekibinde TÜBİTAK-2209 projesi yürüten bir lisans öğrencisi olması gerekmektedir. Proje esnasında ya da sonuçlandıktan sonra en geç bir yıl içinde yayın başvurusu yapmak zorunludur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Lisans Öğrencisi Katılımlı Araştırma Projesi (LÖKAP-A)” bölümü"
+    },
+    {
+     "no": "b15",
+     "gecici": false,
+     "baslik": "Lisans Öğrencisi Katılımlı Araştırma Projesi (Proje Takımları) (LÖKAP-T)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversitemizin lisans düzeyinde eğitim verilen birimlerinin örgün öğretim programlarına kayıtlı olan öğrencilerinin araştırma faaliyetlerine özendirilmesi ve araştırma yapmaya teşvik edilmesi amacıyla, proje takımlarına yönelik oluşturulmuş araştırma projeleridir. Bu proje türüne başvuru, proje takım danışmanı tarafından yapılır. Bu proje türüne başvuru yapılabilmesi için başvuruda bulunacak takımın proje süresi içerisinde üniversitemizi TEKNOFEST veya uluslararası bir organizasyonda temsil etmesi zorunludur. Projelerde araştırmacı olarak görev alacak öğrencilerin proje başvuru aşamasında en az 2,00 not ortalamasına sahip olmaları zorunludur. Bu proje türünde en az dört lisans öğrencisi araştırmacı olarak yer almak zorundadır. Bu tür projeler, ek süreler de dahil olmak üzere, en fazla 12 ay süre ile desteklenir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Lisans Öğrencisi Katılımlı Araştırma Projesi (Proje Takımları) (LÖKAP-T)” bölümü"
+    },
+    {
+     "no": "b16",
+     "gecici": false,
+     "baslik": "Lisans ve Lisansüstü Öğrencisi Katılımlı Hızlı Araştırma Projesi (LÖKAP-H)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversitemizin lisans ve lisansüstü düzeyde eğitim verilen birimlerinde kayıtlı öğrencilerin araştırma ve yenilikçi teknolojiler üretme kültürünü kazanmalarını teşvik etmek; akademik danışman gözetiminde yürüttükleri bilimsel araştırma faaliyetlerini desteklemek, bu faaliyetler sonucunda elde edilen araştırma çıktılarının ulusal veya uluslararası bilimsel etkinliklerde (kongre, konferans, sempozyum vb.) sunulmasını sağlamak ve Üniversitemizin ilgili koordinasyon kurullarınca belirlenen etkinliklere araştırma amaçlı katılımı desteklemek amacıyla oluşturulmuş araştırma projeleridir. Projede görev alacak öğrencilerin başvuru sırasında lisans düzeyi için en az 2,50 not ortalamasına sahip olmaları gerekir, lisansüstü düzeyindeki öğreciler için not ortalaması şartı aranmaz. Proje yürütücüsü; üniversitemiz kadrosundaki öğretim üyeleri veya doktora/sanatta yeterlik eğitimini tamamlamış araştırmacılardan oluşmalıdır. Başvuru, öğrenci danışmanı tarafından yapılmalıdır. Başvuruda bir bilimsel etkinliğe katılım desteği talep edilmişse bilimsel hareketlilik değerlendirme formunun rektörlük tarafından görevlendirilmiş ilgili koordinasyon kurulları tarafından onaylanmış olma şartı aranmaktadır. Bu tür projeler, ek süreler dahil olmak üzere, en fazla 12 ay süre ile desteklenir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Lisans ve Lisansüstü Öğrencisi Katılımlı Hızlı Araştırma Projesi (LÖKAP-H)” bölümü"
+    },
+    {
+     "no": "b17",
+     "gecici": false,
+     "baslik": "Lisans ve Lisansüstü Öğrencisi Katılımlı Araştırma Projesi (EELISA Topluluklar) (LÖKAP-E)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversitemizin lisans ve lisansüstü düzeyde eğitim verilen birimlerinde kayıtlı öğrencilerin EELISA (European Engineering Learning Innovation and Science Alliance) topluluklarına katılımını teşvik etmek ve bu topluluklarla ilişkili araştırma faaliyetlerini artırmak amacıyla oluşturulmuş araştırma projeleridir. Projeler, EELISA topluluklarının hedefleri doğrultusunda araştırma, iş birliği ve proje geliştirme faaliyetlerini destekleyerek bilim insanı yetiştirme süreçlerine katkı sağlamayı amaçlar.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Proje ekibi üyelerinin bir EELISA topluluğuna üye olmaları ve proje yürütücüsünün bir öğretim üyesi veya doktora/sanatta yeterlik eğitimini tamamlamış bir araştırmacı olması gereklidir. Başvurular; öğrenci bölüm danışmanı, topluluk üyesi akademisyen, kulüp veya takım danışmanı ya da EELISA bölüm koordinatörü tarafından yapılabilir. Bu tür projeler, ek süreler dahil olmak üzere, en fazla 12 ay süre ile desteklenir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Lisans ve Lisansüstü Öğrencisi Katılımlı Araştırma Projesi (EELISA Topluluklar) (LÖKAP-E)” bölümü"
+    },
+    {
+     "no": "b18",
+     "gecici": false,
+     "baslik": "Lisansüstü Tez Projesi (LTP)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Lisansüstü tezlerini kapsayan ve tez danışmanı olan öğretim üyesinin öğrencileri ile yürüttüğü araştırma projeleridir. LTP projelerine öğrencinin normal öğrenim süresi içinde başvurulması gerekmektedir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Lisansüstü Tez Projesi’nde; proje yürütücüsünün kurumdan ayrılması durumunda ve/veya eş danışmanın İTÜ mensubu olmaması durumunda, kurumdan ayrılmadan önce yerine bir proje yürütücüsü önermesi ve önerinin BAP Komisyonu tarafından kabul edilmesi gerekmektedir. Bu yolla proje yürütücüsü olan öğretim üyelerinin; lisansüstü proje kotaları, bu projeler hariç hesaplanır. Üniversitemiz Lisansüstü Eğitim Öğretim Yönetmeliğine göre ilgili öğrencinin öğrenciliğinin sonlandırılması nedeniyle proje çalışmasının tamamlanamaması durumunda, proje yürütücüsünün gerekçeli talebi üzerine bu türdeki projeler BAP Komisyonu tarafından iptal edilebilir. Bu tür durumlarda proje yürütücüleri dilekçelerine ek olarak, tez çalışmasının yapıldığı ilgili Enstitüden alacağı öğrencinin başarısızlık durumunu belirten yazıyı da birime sunmak zorundadır. Projenin iptal edilmesi durumunda proje kapsamında satın alınmış makine teçhizat ve demirbaşlar diğer araştırmalarda kullanılmak üzere BAP Komisyonu kararına bağlı olarak proje yürütücüsüne veya çalışmanın yürütüldüğü bölüm/anabilimdalı başkanlığına teslim edilir. Bu kapsamda aşağıda yer alan beş alt türde proje desteklenmektedir;",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "I. Yüksek Lisans Tez Projesi: Yüksek Lisans tezlerini kapsayan ve tez danışmanının yürütücülüğünde öğrencileri ile yürüttükleri araştırma projeleridir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "II. Yüksek Lisans Tez Projesi (Burslu): Yüksek Lisans tezlerini kapsayan ve tez danışmanının yürütücülüğünde öğrencileri ile yürüttükleri araştırma projeleridir. Bu proje türünde, Projeler Kapsamında Burs Desteği başlığı altında yer alan şartlar kapsamında ilave burs desteği verilir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "III. Doktora Tez Projesi: Doktora tezlerini kapsayan ve tez danışmanının yürütücülüğünde öğrencileri ile yürüttükleri araştırma projeleridir.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "IV. Doktora Tez Projesi (Burslu): Doktora tezlerini kapsayan ve tez danışmanının yürütücülüğünde öğrencileri ile yürüttükleri araştırma projeleridir. Bu proje türünde, Projeler Kapsamında Burs Desteği başlığı altında yer alan şartlar kapsamında ilave burs desteği verilir.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "V. Doktora Tez Projesi (İlave Kongre Destekli): Doktora tezlerini kapsayan ve tez danışmanının yürütücülüğünde öğrencileri ile yürüttükleri araştırma projeleridir. Yalnızca İTÜ’de kadrolu olarak çalışan doktora öğrencileri bu proje türüne başvuru yapabilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Lisansüstü Tez Projesi (LTP)” bölümü"
+    },
+    {
+     "no": "b19",
+     "gecici": false,
+     "baslik": "Araştırma Üniversiteleri Destek Programı Projesi (ADEP)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Yükseköğretim Kurulu (YÖK) Başkanlığı tarafından yürütülmekte olan Araştırma Odaklı Misyon Farklılaşması ve İhtisaslaşma Programı kapsamında yapılan alan eşleştirmesi neticesinde belirlenen, Üniversitemizin yetkin olduğu alanlarda desteklenen araştırma projeleridir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Araştırma Üniversiteleri Destek Programı Projeleri’nde, ilgili öncelikli alanda bilimsel yenilikler getirilmesi ve proje konusunu kapsayan alana uluslararası seviyede bilimsel katkı sağlaması amaçlanmaktadır. Bu tür projeler, ek süreler de dahil olmak üzere, en fazla 36 ay süre ile desteklenir. YAP projeleri, bu uygulama esasları ile birlikte YÖK Araştırma Üniversiteleri Destek Programına İlişkin Usul ve Esasları’na göre yürütülür.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "ADEP projelerinde, ilgili öncelikli alanda bilimsel yenilikler getirilmesi ve proje konusunu kapsayan alana uluslararası seviyede bilimsel katkı sağlanması amaçlanmaktadır. Ayrıca, insan kaynağı yetiştirilmesi amacıyla yüksek lisans, doktora burs destekleri ve doktora sonrası araştırmacı istihdamına yer verilmesi, projelerin uluslararası projelere dönüşmesi konusuna önem verilmesi, proje çıktılarında nitelikli yayın potansiyeli olanlara öncelik verilmesi, projelerde bütçenin; makine, teçhizat ve demirbaş alımlarından ziyade uluslararası araştırmacıların katılımını destekleyecek şekilde kullanılmasına öncelik verilmesi önemlidir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "Disiplinlerarası çalışmaların etkinleştirilmesi amacıyla, üniversitemizde farklı disiplinlerden en az iki bölüm veya anabilim dalından doktora ünvanlı öğretim elemanlarının ADEP projesinde yer alması beklenmektedir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "ADEP projesinin oluşturacağı teknolojik etkinin yüksek seviyede olması amacıyla, önerilen projelerin sonucunda ulaşılacak Teknoloji Hazırlık Seviyesinin (THS) en az 4 olması beklenmektedir.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "ADEP projesinin oluşturacağı ekonomik, çevresel ve toplumsal etkinin yüksek seviyede olması amacıyla, önerilen projede detaylı bir paydaş etki analizinin yapılması önerilmektedir. Bunun yanı sıra,",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "• Sanayi, özel sektör, kamu ve/veya sivil toplum kurum ve kuruluşlarından en az bir paydaşın proje çalışmalarına etkin katılımı beklenmektedir. Proje paydaşı ilgili kapsamdaki katkısını proje ortağı olarak bir alt proje ile tanımlamalı ve katkı yapacağı konuları bu alt projede belirtmelidir.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "• Ulusal ve uluslararası üniversitelerde bulunan araştırmacılar, proje etkinliklerinin gerekçelendirilmesi koşulu ile araştırmacı olarak katılım sağlayabilirler. Ulusal akademik paydaşların kurumlarının \"Yükseköğretim Kurulunun (YÖK) 2023 yılı Araştırma Üniversiteleri sıralamasında A1 grubunda\" yer alması teşvik edilmektedir. İlgili araştırmacılar proje ortağı olarak bir alt proje tanımlamalı ve katkı yapacakları konuları bu alt projede belirtmelidir.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "• Tüm proje paydaşları ve varsa ortak araştırmacılar alt projeleri için belirledikleri proje bütçesini aynî katkı kapsamında başvuruya eklemelidir.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "• Proje önerilerinde lisans, yüksek lisans, doktora, doktora sonrası araştırmacılara yer verilmesi teşvik edilmektedir.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "• Proje ekibinin uluslararası araştırmacıların katılımını destekleyecek şekilde oluşturulması teşvik edilmektedir.",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "• Proje salt araştırma altyapısı kurulmasına yönelik olarak cihaz talebi içermemelidir. Araştırma altyapısını bütünleyecek cihaz alımları proje kapsamında yürütülecek çalışmalar dikkate alınarak desteklenebilir.",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "• BAP Koordinasyon Birimi tarafından araştırma ekosistemiyle erken tanışma fırsatı verilmesi amacıyla lisans öğrencilerinin de proje ekibinde yer alması yararlı görülmektedir. ADEP kabulünün ardından, proje yürütücüsü tarafından TÜBİTAK 2247-C STAR-Lisans programına başvuru yapılması tavsiye edilmektedir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Araştırma Üniversiteleri Destek Programı Projesi (ADEP)” bölümü"
+    },
+    {
+     "no": "b20",
+     "gecici": false,
+     "baslik": "Performansa Dayalı Araştırma Projesi (PEDAP)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Öğretim üyelerimizin akademik performansları dikkate alınarak hesaplanacak bir performans puanı üzerinden öğretim üyelerimize verilecek performans desteği projesidir. Bu proje türüyle, üniversitemizde görev yapan öğretim üyelerimizin bireysel performanslarının yükselmesi ve üniversite içi rekabetçiliğin en üst düzeyde sürdürülmesi amaçlanmaktadır. Bu tür projeler, ek süreler de dahil olmak üzere, en fazla 12 ay süre ile desteklenir. Öğretim üyeleri PEDAP projesine sadece performans ödülü aldığı yıl içerisinde başvurabilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Performansa Dayalı Araştırma Projesi (PEDAP)” bölümü"
+    },
+    {
+     "no": "b21",
+     "gecici": false,
+     "baslik": "Yayın Esaslı Araştırma Projesi (YESAP)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversitemiz mensubu araştırma ve öğretim görevlilerinin bölüm bazlı yayın sayısı (Scopus (CiteScore/SNIP) indeksinde yer alan araştırma makalesi ve derleme) üzerinden verilecek yayın performansı desteği projesidir. Bu proje türüyle, üniversitemizde görev yapan araştırma ve öğretim görevlilerimizin uluslararası yayın performanslarının yükselmesi ve üniversite içi rekabetçiliğin en üst düzeyde sürdürülmesi amaçlanmaktadır. Bu tür projeler, ek süreler de dahil olmak üzere, en fazla 12 ay süre ile desteklenir. YESAP projesine sadece araştırma veya öğretim görevlisinin İTÜ Yayın Ödülü aldığı yıl içerisinde başvurulabilir. YESAP projesine; İTÜ Yayın Ödülü alan Dr. ünvanlı araştırma ve öğretim görevlileri yürütücü olarak başvurabilir. İTÜ Yayın Ödülü alan Dr. ünvanı bulunmayan araştırma görevlileri İTÜ mensubu danışman öğretim üyesinin yürütücülüğümde, öğretim görevlileri de İTÜ mesubu bir öğretim üyesinin yürütücülüğünde başvurabilir. YESAP projesinde İTÜ Yayın Ödülü alan Dr. ünvanlı araştırma ve öğretim görevlisi yürütücü olarak, Dr. ünvanlı olmayan araştırma ve öğretim görevlisi araştırmacı olarak yer almak zorundadır. YESAP projesinde seyahat bütçesi sadece İTÜ Yayın Ödülü alan araştırma görevlisi tarafından kullanılabilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Yayın Esaslı Araştırma Projesi (YESAP)” bölümü"
+    },
+    {
+     "no": "b22",
+     "gecici": false,
+     "baslik": "Uluslararası Araştırma İş Birliği Projesi (UAİP)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversitemiz mensubu öğretim üyelerinin, BAP Komisyonu tarafından belirlenecek uluslararası derecelendirme kuruluşları tarafından ilan edilen dünyanın önde gelen üniversitelerine mensup araştırmacılarla iş birliği içerisinde yürütecekleri araştırma projeleridir. Bu proje türünde, belirlenecek uluslararası derecelendirme listesine göre genel dünya sıralamasında ilk 200’de (proje başvuru tarihinde en güncel liste dikkate alınır) veya projenin konusunu kapsayan araştırma alanında ilk 100’de (proje başvuru tarihinde en güncel liste dikkate alınır) yer alan üniversiteler ile yapılacak araştırma iş birliği projeleri desteklenir. İş birliği yapılan üniversitenin, desteklenecek proje bütçesinin en az %25’i kadar ilave bütçe ile projeye destek olması gerekir. Bu proje türü ile dünya çapında önde gelen üniversiteler ile üniversitemizin iş birliği olanaklarını arttırmak ve yüksek kalitede bilimsel çalışmalar yapılması amaçlanmaktadır. Bu tür projeler, ek süreler de dahil olmak üzere, en fazla 24 ay süre ile desteklenir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Uluslararası Araştırma İş Birliği Projesi (UAİP)” bölümü"
+    },
+    {
+     "no": "b23",
+     "gecici": false,
+     "baslik": "Hızlı Destek Projesi (HIZDEP)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "İstanbul Teknik Üniversitesi öğretim üyeleri ile doktora ya da sanatta yeterlik eğitimini tamamlamış araştırmacıların yürütecekleri acil, kısa süreli, küçük bütçeli araştırma ve geliştirme projeleridir. Bu proje kapsamında; teçhizat, sarf malzemesi, hizmet ve seyahat harcama kalemlerine destek sağlanacaktır. Bu tür projeler en fazla 12 ay süreyle desteklenir. HIZDEP projelerinde yürütücü dışında araştırmacı yer alamaz.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Üniversitemizden Akademik Performans Ödülü alan öğretim üyeleri arasından, ödülü aldığı yıl itibariyle 40 yaş altında olanlar HIZDEP40 proje türüne başvurabilirler.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Üniversitemizden Akademik Performans Ödülü alan öğretim üyeleri arasından, ödülü aldığı yıldan bir önceki sene içerisinde SCOPUS (CİTESCORE/SNIP) indeksi kapsamında %10’luk dilimde 5 ve üzeri sayıda yayın yapanlar (her bir yayında yazar sayısı 10 ve altında olmalıdır) HIZDEP10 proje türüne başvurabilirler.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "Üniversitemizden Akademik Performans Ödülü alan öğretim üyeleri arasından, ödülü aldığı yıldan bir önceki sene içerisinde SCOPUS (CİTESCORE/SNIP) indeksi kapsamında %1’lik dilimde yayın yapanlar (yayında yazar sayısı 10 ve altında olmalıdır) HIZDEP1 proje türüne başvurabilirler.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Hızlı Destek Projesi (HIZDEP)” bölümü"
+    },
+    {
+     "no": "b24",
+     "gecici": false,
+     "baslik": "Eş Finansmanlı Bilimsel Araştırma Projesi (EFAP)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversitemiz öğretim üyelerinin yürütücü olarak görev aldığı ve nakdi eş finansman desteğinin zorunlu tutulduğu kurum dışı araştırma projeleri için kaynak aktarımı sağlanabilmesine yönelik destek projesidir. Bu kapsamda desteklenecek projelerin bilimsel araştırma projesi niteliğinde olması zorunludur. Sosyal sorumluluk, altyapı, bilim insanı destekleri vb. projeler için aktarım yapılamaz. Mevzuat gereğince Etap’ın desteklenmesi BAP Komisyonu’nun olumlu görüşüne ve bu görüşün Rektör tarafından onaylanmasına bağlıdır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Eş Finansmanlı Bilimsel Araştırma Projesi (EFAP)” bölümü"
+    },
+    {
+     "no": "b25",
+     "gecici": false,
+     "baslik": "Tamamlayıcı Destek Projesi (TDP)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "TÜBİTAK 1001 veya 3501 programları kapsamında yeni desteklenmeye hak kazanan projelerin, başlangıç aşamasında araştırma kapasitesini güçlendirmek, proje hedeflerine etkin ve zamanında ulaşmasını sağlamak ve beklenen akademik çıktıları artırmak amacıyla Üniversite tarafından sağlanan tamamlayıcı nitelikte projelerdir. Bu proje türüne TÜBİTAK projesinin başladığı tarihten itibaren bir yıl içinde başvurulabilir. Proje süresi, ek süreler dahil olmak üzere en fazla 36 aydır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Tamamlayıcı Destek Projesi (TDP)” bölümü"
+    },
+    {
+     "no": "b26",
+     "gecici": false,
+     "baslik": "İkili İşbirliği Projesi (İKİP)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversitemiz mensubu öğretim üyelerinin, İTÜ’nün ikili işbirliği yaptığı uluslararası üniversitelerine ve araştırma enstitülerine mensup araştırmacılarla iş birliği içerisinde yürütecekleri araştırma projeleridir. İKİP projesi kapsamında işbirliği yapılabilecek uluslararası üniversiteler ve araştırma enstitüleri BAP Birimi tarafından ilan edilecektir. Bu proje türünde, proje yapılacak karşı üniversitenin/araştırma enstitüsünün, desteklenecek proje bütçesinin en az %25’i kadar ilave bütçe ile projeye destek olması gerekir. Bu proje türü ile İTÜ’nün ikili işbirliği yaptığı üniversiteler ve araştırma enstitüleri ile üniversitemizin iş birliği olanaklarını arttırmak ve yüksek kalitede bilimsel çalışmalar yapılması amaçlanmaktadır. Bu tür projeler, ek süreler dahil olmak üzere, en fazla 24 ay süre ile desteklenir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“İkili İşbirliği Projesi (İKİP)” bölümü"
+    },
+    {
+     "no": "b27",
+     "gecici": false,
+     "baslik": "İkili İş Birliği Projesi – Laboratuvar (İKİP-L)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversitemiz mensubu öğretim üyeleri, İTÜ’nün uluslararası ortak olarak kurduğu laboratuvarlar kapsamında; söz konusu laboratuvarlarda görev yapan, işbirliği yapılan uluslararası üniversiteler ve/veya araştırma kurumlarına mensup araştırmacılarla birlikte yürütecekleri projelerdir. Bu proje türünde, proje yapılacak karşı üniversitenin/araştırma enstitüsünün, desteklenecek proje bütçesinin en az %25’i kadar ilave bütçe ile projeye destek olması gerekir. Proje süresi, ek süreler dahil olmak üzere en fazla 24 aydır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“İkili İş Birliği Projesi – Laboratuvar (İKİP-L)” bölümü"
+    },
+    {
+     "no": "b28",
+     "gecici": false,
+     "baslik": "İkili İşbirliği Projesi - Protokol (İKİP-P)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversitemiz mensubu öğretim üyelerinin, İTÜ’nün ikili işbirliği protokolü imzaladığı üniversitelere mensup araştırmacılarla iş birliği içerisinde yürütecekleri araştırma projeleridir. Bu proje türü ile İTÜ’nün ikili işbirliği yaptığı üniversitelerle üniversitemizin iş birliği olanaklarını arttırmak ve yüksek kalitede bilimsel çalışmalar yapılması amaçlanmaktadır. İKİP-P projesi kapsamında işbirliği yapılabilecek üniversiteler BAP Birimi tarafından ilan edilecektir. Bu tür projelerin süreleri ve bütçeleri imzalanan protokol kapsamında belirlenir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“İkili İşbirliği Projesi - Protokol (İKİP-P)” bölümü"
+    },
+    {
+     "no": "b29",
+     "gecici": false,
+     "baslik": "Platform Projeleri (PLATFORM)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Platform Proje Destek Programı, ulusal araştırma politikaları ve hedeflerimiz doğrultusunda, Üniversitemizin güçlü altyapıya sahip araştırma birimlerini merkeze alacak şekilde, bilimsel ve teknolojik açıdan nitelikli çok disiplinli iş birliği projelerini desteklemeyi amaçlamaktadır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "• Platformun güçlü bir iş birliği modeli olmalıdır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "• Platform kapsamında ana yürütücüye bağlı olarak çalışacak farklı alt projeler tanımlanmalıdır. Tüm alt projelerinin birbirlerine girdi ve/veya çıktı ilişkisi tanımlanmış olmalıdır.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "• Platform kapsamında, nihai çıktısının toplumsal yaygın etki, fayda ve sürdürülebilir kalkınma etkisini iyileştirmeye yönelik en az bir adet toplumsal etki alt projesi yer almalıdır.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "• Uyg-Ar Müdürü veya Araştırma Laboratuvarı yöneticilerinin platform projelerine başvuru yapması teşvik edilmektedir.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "• Platform Projelerinin oluşturacağı ekonomik, çevresel ve toplumsal etkinin yüksek seviyede olması amacıyla, önerilen bir projede detaylı bir paydaş etki analizinin yapılması beklenmektedir.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "• Platform Projelerinin organizasyon yapısı aşağıdaki kriterlerden en az birini sağlamalıdır.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "o Disiplinlerarası çalışmaların etkinleştirilmesi amacıyla en az üç kurum içi farklı birimden öğretim üyesinin platform alt projelerinde yürütücü olarak yer alması beklenmektedir.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "o En az iki kurum içi farklı birimden öğretim üyesi ile sanayi, özel sektör, kamu ve/veya sivil toplum kurum ve kuruluşlarından en az bir dış paydaşın proje çalışmalarına etkin katılımı beklenmektedir. Proje paydaşı bir projede proje ortağı olarak tanımlanmalı ve ilgili kapsamdaki katkısını bu projede belirtmelidir.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "• Ulusal ve uluslararası üniversitelerde bulunan araştırmacılar, proje etkinliklerinin gerekçelendirilmesi koşulu ile araştırmacı olarak katılım sağlayabilirler. Ulusal akademik paydaşların kurumlarının Yükseköğretim Kurulunun (YÖK) Araştırma Üniversiteleri sıralamasında A1 grubunda yer alması teşvik edilmektedir. İlgili araştırmacılar bir projede proje ortağı olarak tanımlamalı ve katkı yapacakları konuları bu projede belirtmelidir.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "• Tüm proje paydaşları ve varsa ortak araştırmacı projeleri için belirledikleri proje bütçesini aynî veya nakdi katkı kapsamında başvuruya eklemelidir.",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "• Platformda kurum içi öğretim üyesi danışmanlığında lisans öğrencilerinden oluşan en az bir ekip teknolojik alt proje ile yer almalıdır. Sürdürülebilirlik açısından bu ekibin proje takımı veya öğrenci kulübü olması ve LÖKAP-A/T veya TÜBİTAK 2209 A/B Programları çerçevesinde desteklenmiş olması teşvik edilmektedir.",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "• Proje önerilerinde kariyerlerine yeni başlayan akademisyenlere ve doktora sonrası araştırmacılara yer verilmesi teşvik edilmektedir.",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "• Proje ekibinin uluslararası araştırmacıların katılımını destekleyecek şekilde oluşturulması teşvik edilmektedir.",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "• En az bir teknoloji alt projesinde, hedeflenen ürünün Teknoloji Hazırlık Seviyesi (THS) en az 4 olması beklenmektedir.",
+       "bentler": []
+      },
+      {
+       "no": 16,
+       "metin": "• Program yürütücüsü tarafından önerilen projeler salt araştırma altyapısı kurulmasına yönelik olarak cihaz talebi içermemelidir. Araştırma altyapısını bütünleyici cihaz alımları proje kapsamında yürütülecek çalışmalar dikkate alınarak desteklenebilir.",
+       "bentler": []
+      },
+      {
+       "no": 17,
+       "metin": "• İTÜ Platform projeleri, ek süreler de dahil olmak üzere, en fazla 36 ay süre ile desteklenir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Platform Projeleri (PLATFORM)” bölümü"
+    },
+    {
+     "no": "b30",
+     "gecici": false,
+     "baslik": "Güdümlü Proje (GÜDÜMLÜ)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Ülkemizin stratejik hedefleri, kurumsal önceliklerimiz veya belirli tematik alanlarda kapasite geliştirme ihtiyaçları doğrultusunda, konusu, kapsamı ve temel hedefleri Üniversitemiz tarafından belirlenen araştırma projeleridir. Proje süresi, ek süreler dahil olmak üzere en fazla 36 aydır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Güdümlü Proje (GÜDÜMLÜ)” bölümü"
+    },
+    {
+     "no": "b31",
+     "gecici": false,
+     "baslik": "Güdümlü Fikri Ve Sınai Haklar Projesi (GÜSİP)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversitemizin stratejik hedeflerine uygun fikri ve sınai haklar altyapısının sürekliliğinin sağlanması amacıyla konunun uzmanı bilim insanlarınca hazırlanan özel projedir. Bu tür projeler en fazla 36 ay süre ile desteklenir. Ara raporlar yıllık olarak verilir. Bu proje türünde bütçe destek üst limiti BAP Komisyonu tarafından belirlenir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Güdümlü Fikri Ve Sınai Haklar Projesi (GÜSİP)” bölümü"
+    },
+    {
+     "no": "b32",
+     "gecici": false,
+     "baslik": "Öncelikli Alanlardaki Araştırma Görevlileri İçin Disiplinler Arası Proje (AGAP)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Yükseköğretim Kurulu (YÖK) tarafından yürütülen Türkiye Stratejik Teknoloji İnsan Kaynağı Programı kapsamında Üniversitemizde doktora eğitimini sürdüren araştırma görevlilerinin, üniversitemizde en az iki farklı bölüm danışmanları ile birlikte hazırlayıp yürütecekleri disiplinlerarası araştırma projeleridir. Bu proje türü ile, öncelikli alanlarda görev yapan araştırma görevlilerinin, danışman öğretim üyeleri rehberliğinde farklı disiplinlerle birlikte yürütülen araştırmalara aktif olarak katılımını teşvik etmek ve üniversitemizin disiplinlerarası bilimsel üretim kapasitesini artırmak hedeflenmektedir. Proje yürütücüsü, danışman öğretim üyeleri arasından biri olmalıdır. Diğer danışman öğretim üyesi ile araştırma görevlisi, projede araştırmacı olarak yer almalıdır. Aynı öncelikli alanda olan araştırma görevlileri ve danışmanları da projede araştırmacı olabilir. Proje süresi, ek süreler dahil olmak üzere en fazla 36 aydır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Öncelikli Alanlardaki Araştırma Görevlileri İçin Disiplinler Arası Proje (AGAP)” bölümü"
+    },
+    {
+     "no": "b33",
+     "gecici": false,
+     "baslik": "Teknik Üniversiteler Birliği Destek Programı Projesi (TUB)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversitemiz mensubu öğretim üyelerinin, Teknik Üniversiteler Birliği (TUB) üyesi üniversitelerde görev yapan araştırmacılar ile iş birliği içerisinde yürütecekleri ortak araştırma projeleridir. TUB projeleri ile teknik üniversiteler arasında araştırma ve inovasyon odaklı iş birliklerinin güçlendirilmesi, ulusal kalkınma hedefleri doğrultusunda kritik alanlarda ortak çözümler üretilmesi amaçlanmaktadır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Bu tür projeler, ek süreler dahil olmak üzere, en fazla 36 ay süreyle desteklenebilecektir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Teknik Üniversiteler Birliği Destek Programı Projesi (TUB)” bölümü"
+    },
+    {
+     "no": "b34",
+     "gecici": false,
+     "baslik": "Küresel Araştırmacı Bütünleyici Projeleri (KÜRE)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversitemiz mensubu öğretim üyelerinin, TÜBİTAK 2232-A/B Uluslararası Lider ve Genç Araştırmacılar Programı kapsamında üniversitemiz ev sahipliğinde görev yapacak uluslararası araştırmacılar ile birlikte yürütecekleri, yüksek etki potansiyeline sahip araştırma projeleridir. Proje ekibinde üniversitemiz ev sahipliğinde yürütülecek TÜBİTAK 2232-A/B Uluslararası Lider/Genç Araştırmacılar proje yürütücüsü araştırmacı olarak yer almalıdır. Proje yürütücüsünün üniversitemiz ev sahipliğinde yürütülecek TÜBİTAK 2232-A/B Uluslararası Lider/Genç Araştırmacılar programı proje ekibinde yer almış olması gerekmektedir. Bu tür projeler, ek süreler dahil olmak üzere, en fazla 36 ay süreyle desteklenebilecektir. KÜRE kapsamında aşağıdaki proje başvuruları desteklenecektir:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "• KÜRE-T: Temel Araştırma Projeleri",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "• KÜRE-İ: İleri Araştırma Projeleri",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Küresel Araştırmacı Bütünleyici Projeleri (KÜRE)” bölümü"
+    },
+    {
+     "no": "b35",
+     "gecici": false,
+     "baslik": "UYG-AR Merkezlerine Özel Araştırma Projesi (UY-GAP)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversitemizin ulusal ve uluslararası araştırma ve teknoloji politikaları kapsamında; güçlü altyapı ve insan kaynağına sahip Uygulama ve Araştırma Merkezlerimizin (UYG-",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "AR) bilimsel ve teknolojik açıdan nitelikli, çok disiplinli iş birliği potansiyelini artırmak amacıyla oluşturulmuş projelerdir. Bu tür projeler 18 ay süre ile desteklenir. Bu Proje türüne Uy-Gar Merkez müdürleri başvuru yapabilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Başvuruda bulunacak merkez müdürünün, İTÜ Araştırma Dekanlığı (ARDEK) tarafından onaylanan UY-GAP başvuru uygunluk formunu başvuru esnasında sisteme yüklenmesi gerekmektedir. Tahsis edilen proje bütçesi, ilgili Uyg-Ar merkezlerinde araştırma personeli istihdamı (Bursiyer, Mühendis, Doktora Sonrası Araştırmacı vb.) ve sarf malzeme sağlamaya yönelik olarak kullanılabilecektir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“UYG-AR Merkezlerine Özel Araştırma Projesi (UY-GAP)” bölümü"
+    },
+    {
+     "no": "b36",
+     "gecici": false,
+     "baslik": "GENEL İLKELER ve ESASLAR Araştırma ve Yayın Etiği",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Proje ekibi İstanbul Teknik Üniversitesinin araştırma ve yayın etiği ile ilgili kurallarına uymakla yükümlüdür.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“GENEL İLKELER ve ESASLAR Araştırma ve Yayın Etiği” bölümü"
+    },
+    {
+     "no": "b37",
+     "gecici": false,
+     "baslik": "Projelerin Süresi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bilimsel araştırma projeleri ek sürelerde dâhil olmak üzere en çok otuz altı ay içerisinde tamamlanır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Proje yürütücülerinin gerekçeli talebi üzerine, BAP Komisyonu kararı ile projeler için 36 aylık süre aşılmamak koşuluyla ek süre verilebilir. Ek süre taleplerinin sözleşmede belirtilen bitiş tarihinden en geç 1 ay önce gerçekleştirilmesi beklenir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Lisansüstü Tez Projeleri için verilen süreler, yetkili birimler tarafından tezler için verilen yasal ek süreleri kapsayacak şekilde uzatılabilir. Ancak lisansüstü tez projeleri için sağlanacak mali destekler, ilgili lisansüstü eğitim ve öğretim mevzuatında belirlenen normal öğrenim süreleri ile sınırlıdır. Ancak süre uzatımı verilen tez projeleri için sağlanacak mali destekler, doktora tez projelerinde tez izleme komitesinin onayıyla, yüksek lisans tez projelerinde ise yürütücünün talebiyle ve BAP Komisyonu’nun uygun bulması halinde en fazla altı aya kadar devam ettirilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Projelerin Süresi” bölümü"
+    },
+    {
+     "no": "b38",
+     "gecici": false,
+     "baslik": "Destek Sayısı Limitleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Araştırmacıların proje yürütücüsü olarak görev alabilecekleri proje sayıları aşağıda belirtilmiştir:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "1. Araştırmacılar aynı anda en fazla iki projede yürütücü olmak üzere en fazla üç projede görev alabilirler.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Özel Çağrılı Projeler, PLATFORM, ADEP, TU 11 , ÜBİD, ALDEP, PEDAP, YESAP, LÖKAP-A, LÖKAP - T , LÖKAP - E, L Ö K A P - H , HIZDEP, GÜDÜMLÜ, TDP, AGAP, KÜRE ve Lisansüstü Tez Projeleri bu kapsamın dışındadır.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "2. Araştırmacılar eş zamanlı olarak aynı türde birden fazla proje yürütemezler. Özel çağrılı projeler, UAİP, İKİP, İKİP-L, LÖKAP-A, LÖKAP-T , LÖKAP-E, LÖKAP-H, YESAP, AGAP, GÜDÜMLÜ, TDP, KÜRE ve Lisansüstü Tez Projeleri bu kapsamın dışındadır.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "3. Proje takımlarına, farklı yarışmalara katılma şartı ile aynı anda birden fazla proje desteği sağlanabilir.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "4. Bir araştırmacı aynı yıl içerisinde sadece bir HIZDEP projesi başlatabilir.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "5. Araştırmacılar, en fazla altı adet Lisansüstü Tez Projesinde yürütücü olarak görev alabilirler.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "6. Araştırmacılar, süresi bitmesine rağmen sonuçlandırılmamış projelerinin bulunması durumunda, ilgili projelerini başarı ile sonuçlandırmadan yeni bir proje başvurusunda bulunamaz ve yeni bir projede araştırmacı olarak görev alamazlar.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "7. İstanbul Teknik Üniversitesi ödülleri kapsamında verilen Genç Akademisyen Başarı Ödülü almaya hak kazanan doktora/sanatta yeterlilik derecesine sahip akademisyenlere yukarıda belirtilen limitlerden bağımsız olarak bir adet ek GAP projesi başvuru hakkı verilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Destek Sayısı Limitleri” bölümü"
+    },
+    {
+     "no": "b39",
+     "gecici": false,
+     "baslik": "Başvuru Tarihleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Proje başvuruları BAP Komisyonu tarafından her yıl belirlenecek takvime bağlı kalınarak http://bapsis.itu.edu.tr internet adresinden kullanımda olan İstanbul Teknik Üniversitesi Proje Süreçleri Yönetim Sistemi (BAPSİS) kullanılarak gerçekleştirilir. BAP Komisyonu gerekli gördüğü hallerde tüm proje türleri için özel çağrı açabilir. Bu çağrıların başvuru tarihleri BAP Komisyonu tarafından ayrıca belirlenir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Başvuru Tarihleri” bölümü"
+    },
+    {
+     "no": "b40",
+     "gecici": false,
+     "baslik": "Projelerin Başlatılması, Ara Raporlar ve Sonuç Raporunun Sunulması",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Komisyon değerlendirmesi neticesinde desteklenmesine karar verilen projelerin başlatılması ve proje raporlarının sunulması aşağıdaki ilkelere göre yürütülür:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "1. Projelerin başlatılabilmesi için, öncelikle “Projesi Desteklenen Araştırmacıların Yapması Gerekenler” dokümanında verilen açıklamalara uygun olarak gerekli belgeler BAP Koordinasyon Birimine teslim edilmelidir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "2. Projelerin başlama tarihi sözleşmenin ilgili Rektör Yardımcısı tarafından onaylandığı tarih olarak kabul edilir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "3. Projeler kapsamında harcama işlemleri BAP Koordinasyon Birimi tarafından yürütülmektedir. Projeler kapsamında herhangi bir satın alma/harcama işleminin başlatılabilmesi için, öncelikle yürütücülerin sistem üzerinden oluşturacakları harcama taleplerini elektronik ortamda, sistemin ürettiği harcama talebi dilekçesinin çıktısını ise ıslak imzalı olarak en kısa sürede BAP Koordinasyon Birimine ulaştırmaları zorunludur. Birim tarafından ilgili talebe istinaden Harcama Onay belgesi düzenlenmeden herhangi bir harcama işleminin başlatılması veya varsa daha önceden yapılmış herhangi bir harcamanın ödenmesi mümkün değildir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "4. Proje yürütücüleri, proje kapsamında yapılan çalışmaları ve gelişmeleri içeren ara raporları, sözleşme tarihinden itibaren altı aylık dönemlerde, duyurulacak formata uygun olarak BAP Koordinasyon Birimine sunmakla yükümlüdür.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "Yüksek Lisans Tez Projelerinde, PEDAP ve YESAP projelerinde ara rapor hazırlanmasına gerek yoktur. Doktora Tez Projesi’nde her altı ayda bir ara rapor olarak, Lisansüstü Eğitim Enstitüsü’nden alınmış Tez İzleme Komitesi raporu Proje Süreçleri Yönetim Sistemi aracılığı ile BAP Koordinasyon Birimi’ne sunulur. Doktora Tez Projesi’nin ara rapor değerlendirmesi Tez İzleme Komitesi raporu dikkate alınarak yapılır.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "5. Proje yürütücüsü, protokolde belirtilen bitiş tarihini izleyen en geç 3 ay içerisinde, araştırma sonuçlarını içeren ve BAP Komisyonu tarafından belirlenen formata uygun olarak hazırlanmış Proje Sonuç Raporunu, Proje Süreçleri Yönetim Sistemi aracılığı ile BAP Koordinasyon Birimine sunar. Lisansüstü tez proje yürütücülerinin aşağıdaki iki dokümanı birime sunmaları zorunludur:",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "• Tezin başarılı bulunarak tamamlandığına dair Lisansüstü Eğitim Enstitüsü’nden alınmış belge.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "• İlgili birimlerce onaylanmış tezin elektronik ortamdaki nüshası (sonuç raporu yerine geçmektedir).",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "6. Proje raporlarının süresi içerisinde sunulmaması durumunda, rapor teslim edilinceye kadar proje yürütücülerinin yürütmekte olduğu tüm projelere ait işlemler durdurulur ve proje yürütücüleri yeni bir projede görev alamazlar.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "7. Uyarıya rağmen rapor sunmayan veya raporu yetersiz (başarısız) bulunan araştırmacılara uygulanacak yaptırımlarla ilgili hususlar Uygulama Yönergesi Hükümlerine göre BAP Komisyonu tarafından uygulanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Projelerin Başlatılması, Ara Raporlar ve Sonuç Raporunun Sunulması” bölümü"
+    },
+    {
+     "no": "b41",
+     "gecici": false,
+     "baslik": "Projeler Kapsamında Makale Basım Ücretinin Karşılanması",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Proje süresi ile sınırlı olmak şartıyla, projeden çıkmış araştırma makalesinin yayınlanma masrafının bir kısmı veya tamamı proje bütçesinden yapılabilir. Bu araştırma makalesi, projenin yaygın etkisinin artırılmasına yönelik oluşturulacak bir iş paketi kapsamında hedeflenen bir çıktı olacak şekilde yer almalıdır. Ödeme yapılacak araştırma makalesinin yayınlanacağı derginin Scopus (CiteScore/SNIP) indeksi kapsamında en az % 10’luk dilimde yer alması gerekmektedir. Araştırma makalesi basımı için ayrılabilecek bütçe, proje bütçesinin %10’u kadar olabilir. AGAP proje türünde araştırma makalesi basımı için ayrılabilecek bütçe, proje bütçesinin %20’si kadar olabilir. HIZDEP, PEDAP ve YESAP proje türlerinde bütçe oranı sınırlaması uygulanmaz.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Projeler Kapsamında Makale Basım Ücretinin Karşılanması” bölümü"
+    },
+    {
+     "no": "b42",
+     "gecici": false,
+     "baslik": "Projeler Kapsamında Kırtasiye Giderlerinin Karşılanması",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Projeler kapsamında baskı, yazıcı çıktısı, fotokopi, kâğıt ve benzeri diğer kırtasiye giderleri için sağlanabilecek destek tutarı 10.000 TL ile sınırlıdır. Ancak resmi nitelik taşıyan kurum ve kuruluşlar kapsamındaki arşiv, kütüphane vb. organizasyonlardan sağlanacak basılı materyal veya fotokopi gibi giderler için bu sınırlama dikkate alınmaz.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Projeler Kapsamında Kırtasiye Giderlerinin Karşılanması” bölümü"
+    },
+    {
+     "no": "b43",
+     "gecici": false,
+     "baslik": "Projeler Kapsamında Araştırma Amaçlı Seyahat Giderlerinin Karşılanması",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu kapsamda aşağıdaki ilkelere uygun olarak destek sağlanabilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Projeler Kapsamında Araştırma Amaçlı Seyahat Giderlerinin Karşılanması” bölümü"
+    },
+    {
+     "no": "b44",
+     "gecici": false,
+     "baslik": "Destekleme İlkeleri (Projeler Kapsamında Araştırma Amaçlı Seyahat Giderlerinin Karşılanması)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "1. Arazi çalışması gerektiren araştırmalar kapsamında akaryakıt giderleri her yüz kilometre için;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "• Binek araçlar için 7 litre,",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "• Arazi tipi araçlar için 9 litre yakıt ücreti ödenebilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Destekleme İlkeleri” bölümü"
+    },
+    {
+     "no": "b45",
+     "gecici": false,
+     "baslik": "Uygulama İlkeleri (Projeler Kapsamında Araştırma Amaçlı Seyahat Giderlerinin Karşılanması)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Desteğin kullanılması için aşağıdaki hususların yerine getirilmesi zorunludur:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Proje başvurusunda seyahat gerekçesi, yürütülecek araştırma faaliyetleri, ilgili yerde kalınmak istenen süre ve tahmini gider tutarı detaylı olarak izah edilmelidir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "1. Eğer yurtiçi/yurtdışı bir araştırma merkezinde ilgili merkezdeki araştırmacılar ile birlikte yürütülecek bir çalışma amaçlanıyor ise, proje başvurusu ekinde ilgili merkezden alınan ve çalışmanın içeriğini yansıtan davet/iş birliği yazısı sisteme yüklenmiş olmalıdır.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "2. Seyahate ilişkin, talep dilekçesi ve ekinde davet yazısı, araştırmacının bağlı olduğu birimin yönetim kurulu kararı ve Rektörlük izin onayları BAP Koordinasyon Birimine teslim edilmelidir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "Açıklama: Yönetim Kurulu kararında ilgili seyahatin amacı, tarih aralığı, gidilecek yer, ilgili proje kapsamında karşılanacak giderler, ulaşım şekli (otobüs, tren, uçak vb) gibi gerekli tüm hususlar açıkça belirtilmelidir. Rektörlük Onay tarihinden önceki tarihli herhangi bir harcamanın ödenmesi mevzuat hükümleri gereğince mümkün değildir.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "3. Seyahatin ardından, en geç 15 gün içerisinde seyahat ile ilgili belgeler, çalışma bir merkezde yürütülmüş ise ilgili merkezden alınan katılım ve faaliyet yazısı BAP Koordinasyon Birimi’ne teslim edilmelidir.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "4. Yurt dışı katılımlarda katılım belgesinin ve İngilizce dışındaki bir yabancı dilde yazılmış bir katılım belgesi söz konusu ise belgenin tercümesi ve yurda giriş-çıkış belgesinin BAP Koordinasyon Birimine teslim edilmelidir.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "5. Mali mevzuat gereğince, yurt dışı araştırma amaçlı seyahatler için yabancı dillerde hazırlanmış bilet, makbuz ve fatura gibi belgelerin Türkçe tercümesi yapılmalı ve imzalı olarak BAP Koordinasyon Birimi’ne teslim edilmelidir.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "6. Seyahatin ardından, sunulacak ilk ara raporda seyahat kapsamında yürütülen faaliyetler izah edilmelidir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Uygulama İlkeleri” bölümü"
+    },
+    {
+     "no": "b46",
+     "gecici": false,
+     "baslik": "Projeler Kapsamında Kongre Katılımına Yönelik Giderlerinin Karşılanması",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Yürütülen projeler kapsamında üretilmiş olup Web of Science Science veya Scopus (CiteScore/SNIP) veri tabanları tarafından indekslenen veya en az 3.sü düzenlenen ulusal/uluslararası hakemli konferans/sempozyumlarda sözlü olarak sunulması kabul edilmiş olan bildirilerini sunmak üzere, ulusal/uluslararası düzenlenen bir kongre/sempozyuma katılım ve yolluk, yevmiye giderleri aşağıdaki sınırlamalara ve koşullara uygun olması koşullarıyla desteklenebilir. Sunulan bildirinin yürütülen proje kapsamında üretilmediğinin tespiti halinde seyahat harcaması yasal faizi ile birlikte geri alınır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Projeler Kapsamında Kongre Katılımına Yönelik Giderlerinin Karşılanması” bölümü"
+    },
+    {
+     "no": "b47",
+     "gecici": false,
+     "baslik": "Destek İlkeleri (Projeler Kapsamında Kongre Katılımına Yönelik Giderlerinin Karşılanması)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "1. Proje kapsamında sözlü olarak sunulan bildirilere destek sağlanır. Ancak lisans öğrencileri, lisanüstü öğrencileri ve doktora derecesini son 7 yıl ( 7. yıl dahil) içinde almış araştırmacıların poster olarak sunulan bildirileri de desteklenir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "2. BAP projelerinde kongre katılımı için tek seferde en fazla verilecek bütçeler aşağıdaki gibidir:",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "• Avrupa ve Yakın Kıta: 80.000 TL",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "• ABD ve Uzak Kıta: 100.000 TL",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "3. Tamamlayıcı Destek Projesi (TDP), Genel Araştırma Projesi (GAP), Öncelikli Alanlardaki Araştırma Görevlileri İçin Disiplinler Arası Proje (AGAP), İkili İşbirliği Projesi (İKİP) ve İKİP-L için kongre katılım seyahat bütçesi toplam 150.000 TL’yi geçemez.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "4. Araştırma Başlangıç Destek Projesi (ABP) için kongre katılımı seyahat bütçesi toplamı 100.000 TL’yi geçemez.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "5. Uluslararası Araştırma İş Birliği Projesi (UAİP) ve Disiplinler Arası Araştırma Projesi (DAP) için kongre katılımı seyahat bütçesi toplamı 230.000 TL’yi geçemez.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "6. Üniversite-Kamu-Sanayi-Özel Sektör İş birliği Projesi (ÜKSÖS) için kongre katılımı seyahat bütçesi toplamı 280.000 TL’yi geçemez.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "7. Araştırma Üniversiteleri Destek Programı Projesi (ADEP) projelerinde proje süresi içinde kullanılacak kongre katılımlı seyahat bütçesi proje bütçesinin %10’unu geçemez.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "8. PLATFORM projelerinde proje süresi içinde kullanılacak kongre katılımlı seyahat bütçesi proje bütçesinin %5’ini geçemez.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "9. KÜRE projelerinde proje süresi içinde kullanılacak kongre katılımlı seyahat bütçesi proje bütçesinin %5’ini geçemez.",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "10. Kabul edilen bir bildiri için proje ekibinden yalnızca bir kişi için destek sağlanır.",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "11. Kongre/sempozyum katılım desteğinin verilebilmesi için proje ekibinden bir kişinin ilgili etkinliğe katılımı zorunludur. Katılım sağlayacak araştırmacının Üniversitemiz personeli veya öğrencisi olması zorunludur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Destek İlkeleri” bölümü"
+    },
+    {
+     "no": "b48",
+     "gecici": false,
+     "baslik": "Uygulama İlkeleri (Projeler Kapsamında Kongre Katılımına Yönelik Giderlerinin Karşılanması)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Desteğin kullanılması için aşağıdaki hususların yerine getirilmesi zorunludur:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "1. Proje başvurusunda ilgili seyahat bütçesinin öngörülmüş olması gerekmektedir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Açıklama: Yönetim Kurulu kararında ilgili seyahatin amacı, tarih aralığı, gidilecek yer, ilgili proje kapsamında karşılanacak giderler, ulaşım şekli (otobüs, tren, uçak vb) ve gerekli tüm hususlar açıkça belirtilmelidir. Rektörlük Onay tarihinden önceki tarihli katılım ücreti, uçak bileti vb. herhangi bir ödemenin yapılabilmesi mevzuat hükümleri gereğince mümkün değildir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "2. Katılım tarihinden en az 15 gün önce aşağıdaki belgeler BAP Koordinasyon Birimi’ne teslim edilmelidir:",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "• Seyahat Harcama Talep Dilekçesi (BAPSİS üzerinden üretilmiş),",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "• Birim Yönetim Kurulu Kararı ve Rektörlük Oluru",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "• Sunumun sözlü yapılacağına dair kabul yazısı",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "• İlgili etkinliğin Web of Science veya Scopus (CiteScore/SNIP) veri tabanlarında tarandığını ya da etkinliğin en az 3.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "sünün düzenlendiğini göstermeye yeterli bilgi içeren belgeler",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "3. Katılımın ardından, en geç 15 gün içerisinde seyahat ile ilgili belgeler, çalışma bir merkezde yürütülmüş ise ilgili merkezden alınan katılım ve faaliyet yazısı BAP Koordinasyon Birimine teslim edilmelidir.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "4. Yurt dışı katılımlarda katılım belgesine ilave olarak, katılım belgesi İngilizce dışındaki bir yabancı dilde hazırlanmış ise katılım belgesinin tercümesi ve Pasaport’ un ön yüzü ve giriş- çıkış kaşelerinin bulunduğu sayfanın fotokopisinin BAP Koordinasyon Birimine teslim edilmesi gereklidir.",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "5. Yurt dışı seyahatler için yabancı dillerde hazırlanmış bilet, makbuz ve fatura gibi belgelerin Türkçe tercümesinin ilgili araştırmacı tarafından yapılarak imzalı olarak BAP Koordinasyon Birimi’ne teslim edilmesi mali mevzuat gereğince zorunludur Projeler Kapsamında Burs Desteği BAP projelerinde aşağıda belirtilen şartlar kapsamında doktora öğrencilerine burs desteği verilebilir.",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "1. Projeler kapsamında desteklenecek bursiyerlerin Üniversitemizde tezli doktora, tezli yüksek lisans veya yeterlik programlarında kayıtlı öğrenci olması zorunludur.",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "2. Bir doktora öğrencisine en fazla 18.000 TL/ay destek verilecektir.",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "3. Bir yüksek lisans öğrencisine en fazla 12.000 TL/ay destek verilecektir.",
+       "bentler": []
+      },
+      {
+       "no": 16,
+       "metin": "4. Bursiyer Türkiye'de ikamet etmelidir.",
+       "bentler": []
+      },
+      {
+       "no": 17,
+       "metin": "5. Bursiyer 40 yaşından gün almamış olmalıdır.",
+       "bentler": []
+      },
+      {
+       "no": 18,
+       "metin": "6. Bursiyerin bir kurum veya iş yerinde çalışmıyor olması şartı aranır.",
+       "bentler": []
+      },
+      {
+       "no": 19,
+       "metin": "7. Aynı dönemde başka bir projede bursiyer olmamak şartı aranır.",
+       "bentler": []
+      },
+      {
+       "no": 20,
+       "metin": "8. Projeler kapsamında desteklenecek bursiyerler, aynı dönemde TÜBİTAK yurtiçi lisansüstü burs programı bursiyeri olmamalıdır.",
+       "bentler": []
+      },
+      {
+       "no": 21,
+       "metin": "9. Bir öğrenci aynı dönemde sadece bir projede bursiyer olabilir.",
+       "bentler": []
+      },
+      {
+       "no": 22,
+       "metin": "10. Bir projede en fazla iki bursiyer desteklenebilir. Ancak projeden ayrılan bursiyer yerine aynı şartlarda yeni bir bursiyer desteklenebilir.",
+       "bentler": []
+      },
+      {
+       "no": 23,
+       "metin": "11. Proje yürürlüğe girdikten sonra desteklenen bursiyer sayısı artırılamaz.",
+       "bentler": []
+      },
+      {
+       "no": 24,
+       "metin": "12. Projeler kapsamında bursiyer ödemesine yönelik ek bütçe verilmez.",
+       "bentler": []
+      },
+      {
+       "no": 25,
+       "metin": "13. Herhangi bir gerekçe ile onaylanan süreden önce bursiyerlik statüsü bitecek veya projeden ayrılacak Bursiyer’in, bursiyerlik statüsünün bitmesinden veya projeden ayrılmasından en geç 10 gün öncesinde proje yürütücüsü tarafından Bursiyer Çıkarma Formu ile BAP Koordinasyon Birimine bildirilmesi zorunludur. Bursiyerin aynı zamanda projeden ayrılacak olması durumunda proje yürütücüsü tarafından Birime yapılacak bildirimle eş zamanlı olarak BAPSİS sistemi üzerinden Proje Ekibinde Değişiklik talebinde bulunması da zorunludur. Yasal ihbar bildirim süresi geçtikten sonra projeden ayrılan bursiyerin ödenmiş yasal kesintileri ve 5838 Sayılı Kanunun 4. maddesi ile 5510 sayılı SGK Kanununun 102. maddesinde değişiklik yapılarak; sigortalının işten ayrılması durumunda SGK’ya işten ayrıldığı tarihten itibaren ilk 10 (on) gün içerisinde bildirimde bulunulmaması durumunda uygulanacak cezai müeyyide proje Yürütücüsüne rücu ettirilir.",
+       "bentler": []
+      },
+      {
+       "no": 26,
+       "metin": "14. Bursiyer görevlendirilen projenin herhangi bir sebeple dondurulması halinde, projenin yeniden başlatılacağı tarihe kadar burs ödemesi yapılmaz. BAP Komisyonu kararı ile iptal edilen projeler kapsamında ise bursiyerlik görevi doğrudan sonlandırılmış sayılır.",
+       "bentler": []
+      },
+      {
+       "no": 27,
+       "metin": "15. 5510 Sayılı Kanun gereğince sağlık raporu alan SGK’lı personelin istirahat süresinin, işverenlerce elektronik ortamda “Sosyal Güvenlik Kurumu”na bildirilmesi zorunluluğu bulunmaktadır. Ayrıca ilgili kanun kapsamında bu bildirimin süresinde gönderilmemesi durumunda idari para cezası uygulanması da öngörülmüştür. Üniversitemizin cezai bir durumla karşı karşıya kalmaması için herhangi bir sağlı kuruluşundan rapor alan proje bursiyerinin sağlık raporunu aldığı gün ilgili raporun bordrosuna işlenmesi ve BAP Koordinasyon Birimine bildirmesi gerekmektedir. Bu kapsamda gerekli bildirimin yapılmasına yönelik sorumluluk proje yürütücüsüne aittir.",
+       "bentler": []
+      },
+      {
+       "no": 28,
+       "metin": "16. Bir öğrenciye sadece aşağıdaki proje türleri kapsamında burs desteği verilebilir.",
+       "bentler": []
+      },
+      {
+       "no": 29,
+       "metin": "a) Doktora Tez Projesi: Bu tür projede doktora öğrencisine en fazla 155.000 TL burs desteği sağlanır.",
+       "bentler": []
+      },
+      {
+       "no": 30,
+       "metin": "b) Yüksek Lisans Tez Projesi: Bu tür projede yüksek lisans öğrencisine en fazla 100.000 TL burs desteği sağlanır.",
+       "bentler": []
+      },
+      {
+       "no": 31,
+       "metin": "c) Diğer proje türlerinde proje destek tutarını maksimum %40’ına kadar burs desteği sağlanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "5510 sayılı SGK Kanunu",
+       "no": "5510",
+       "ad": "SGK Kanunu",
+       "kaynakMadde": "b48"
+      }
+     ],
+     "etiket": "“Uygulama İlkeleri” bölümü"
+    },
+    {
+     "no": "b49",
+     "gecici": false,
+     "baslik": "Proje Çıktı ve Yayın Şartları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Proje sonuçlarının yayınlanmasında aşağıdaki ilkeler uygulanır:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "1. Desteklenen DAP projelerinin sonucunda, sonuç raporu ile birlikte, en az bir adet ürün/sanat eseri/tasarım elde edilmesi veya proje esnasında ya da sonuçlandıktan sonra en geç iki yıl içinde, Scopus (CiteScore/SNIP) indeksi kapsamında yer alan ve en az ikisi Q1 dergide olmak üzere üç adet araştırma makalesinin Q1 veya Q2 dergilerde yayınlanması gerekir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "2. Desteklenen GAP, AGAP, İKİP, İKİP-P ve İKİP-L projelerinin sonucunda, proje esnasında veya sonuçlandıktan sonra en geç 24 ay içinde, Scopus (CiteScore/SNIP) indeksi kapsamında yer alan Q1 dergilerde bir adet araştırma makalesi yayınlanması gerekir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "3. Desteklenen TDP projelerinin sonucunda, proje esnasında veya sonuçlandıktan sonra en geç 24 ay içinde, Scopus (CiteScore/SNIP) indeksi kapsamında yer alan en yüksek %10’luk dilimdeki dergilerde bir adet araştırma makalesi yayınlanması gerekir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "4. Desteklenen ABP projelerinin sonucunda, proje esnasında veya sonuçlandıktan sonra en geç 24 ay içinde, Scopus (CiteScore/SNIP) indeksi kapsamında yer alan Q1 dergilerde bir adet araştırma makalesi yayınlanması gerekir.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "5. Desteklenen ÜKSÖS-A projelerinin sonucunda; sonuç raporu ile birlikte, proje sonucunda elde edilen ürün ve/veya sınai hak en geç üç yıl içerisinde proje ortağı olan sanayi veya kamu kuruluşu tarafından uygulamaya başlanması gerekir.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "Proje esnasında veya sonuçlandıktan sonra en geç iki yıl içinde, Scopus (CiteScore/SNIP) indeksi kapsamında yer alan Q1 dergide olmak üzere iki adet araştırma makalesinin yayınlanması gerekir. Bu proje türünde yapılan yayınlarda iş birliği yapılan sanayi veya kamu kuruluşunun da makalede adresinin yer alması gerekir. Proje esnasında ya da sonucunda ek bir sınai hak koruması çıkar ise öncelikle sınai hak başvurusunda bulunulacak, sonrasında yayına başvurulabilecektir.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "Desteklenen ÜKSÖS-B projelerinin sonucunda; sonuç raporu ile birlikte, proje sonucunda elde edilen ürün ve/veya sınai hak en geç üç yıl içerisinde proje ortağı olan sanayi veya kamu kuruluşu tarafından uygulamaya başlanması gerekir.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "Proje sonucunda elde edilen ürün ve/veya sınai hak için en geç üç yıl içerisinde proje ortakları tarafından lisans, alt lisans ve devir işlemlerinin başlanması gerekir. Proje esnasında veya sonuçlandıktan sonra en geç iki yıl içinde, Scopus (CiteScore/SNIP) indeksi kapsamında yer alan Q1 dergide olmak üzere iki adet araştırma makalesinin yayınlanması gerekir. Bu proje türünde yapılan yayınlarda iş birliği yapılan sanayi veya kamu kuruluşunun da makalede adresinin yer alması gerekir. Proje esnasında ya da sonucunda ek bir sınai hak koruması çıkar ise öncelikle sınai hak başvurusunda bulunulacak, sonrasında yayına başvurulabilecektir.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "6. Desteklenen ADEP projesinin kapatılmasını takiben en geç 2 yıl içerisinde; Scopus (CiteScore/SNIP) indeksi kapsamında yer alan en az üçü Q1 dergide olmak üzere altı adet araştırma makalesinin Q1 ve Q2 dergilerde yayınlanması gerekir.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "Desteklenen ADEP projesinin kapatılmasını takiben en geç 2 yıl içerisinde; en az 1 (bir) adet patent, faydalı model, tescil başvurusu veya ilgili alanda en az 1 (bir) adet BAP birimi tarafından yürütülen dış kaynaklı proje başvurusu yapılması gereklidir.",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "Desteklenen ADEP projesinin yaygın etkisini artırmaya yönelik çalışmaların proje süresince ve sonrasında yapılması ve belgelenmesi gerekmektedir. Projeye yönelik aktif bir web sayfası hazırlaması, ulusal veya uluslararası haber yapılması, sosyal etki ve farkındalık çalışmaları yapılması beklenmektedir.",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "7. Desteklenen PLATFORM projeleri sonucunda; proje esnasında veya sonuçlandıktan sonra en geç iki yıl içinde, Scopus (CiteScore/SNIP) indeksi kapsamında yer alan en az üç adet alanında %10’lık dilimde dergide olmak üzere altı adet araştırma makalesinin Q1 ve Q2 dergilerde yayınlanması, en az 1 (bir) adet patent, faydalı model veya tescil başvurusu yapılması, ilgili alanda en az 1 (bir) adet BAP birimi tarafından yürütülen ulusal veya uluslararası dış kaynaklı proje başvurusu yapılması beklenmektedir.",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "Desteklenen platformun yaygın etkisini artırmaya yönelik çalışmaların proje süresince ve projenin tamamlanmasından sonraki iki yıllık süre boyunca yapılması ve belgelenmesi gerekmektedir. Projenin başlangıç tarihinden itibaren platforma yönelik aktif bir web sayfasının başlatılması, proje süresi içerisinde ulusal veya uluslararası haber yapılması, sosyal etki ve farkındalık çalışmaları yapılması gerekmektedir.",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "Platform süresince her yıl bir çalıştay düzenlenmesi beklenmektedir.",
+       "bentler": []
+      },
+      {
+       "no": 16,
+       "metin": "8. Desteklenen TUB projelerinin sonucunda; proje esnasında veya sonuçlandıktan sonra en geç bir yıl içinde, Scopus (CiteScore/SNIP) indeksi kapsamında yer alan Q1 dergilerde bir adet araştırma makalesi yayınlanması gerekir. Bu proje türünde yapılan yayınlarda iş birliği yapılan üniversitelerin de makalede adresinin yer alması gerekir.",
+       "bentler": []
+      },
+      {
+       "no": 17,
+       "metin": "9. Desteklenen UAİP projelerinin sonucunda; proje esnasında veya sonuçlandıktan sonra en geç bir yıl içinde, Scopus (CiteScore/SNIP) indeksi kapsamında yer alan ve en az ikisi Q1 dergide olmak üzere üç adet araştırma makalesinin Q1 veya Q2 dergilerde yayınlanması gerekir. Bu proje türünde yapılan yayınlarda iş birliği yapılan üniversitelerin de makalede adresinin yer alması gerekir.",
+       "bentler": []
+      },
+      {
+       "no": 18,
+       "metin": "10. HIZDEP projesinin kapatılmasını takiben en geç 6 ay içerisinde, projenin başvurulduğu veya kapatıldığı yılda sunulmuş veya yayınlanmış olmak üzere, proje yürütücüsünün çalışma alanlarından herhangi birisi kapsamında, Scopus (CiteScore/SNIP) indeksinde yer alan bir adet araştırma makalesinin, İstanbul Teknik Üniversitesi adresli olarak, Q1 dergilerde yayınlanması gerekmektedir.",
+       "bentler": []
+      },
+      {
+       "no": 19,
+       "metin": "11. Desteklenen EFAP projelerinin sonucunda; proje esnasında veya sonuçlandıktan sonra en geç iki yıl içinde, Scopus (CiteScore/SNIP) indeksi kapsamında yer alan ve en az ikisi Q1 dergide olmak üzere üç adet araştırma makalesinin Q1 veya Q2 dergilerde yayınlanması gerekir.",
+       "bentler": []
+      },
+      {
+       "no": 20,
+       "metin": "12. Desteklenen Doktora Tez (eğer burs desteği verilmiş ise) projelerinin sonucunda; proje esnasında veya sonuçlandıktan sonra en geç iki yıl içinde, Scopus (CiteScore/SNIP) indeksi kapsamında yer alan ve en az biri Q1 dergide olmak üzere iki adet araştırma makalesinin Q1 veya Q2 dergilerde yayınlanması gerekir.",
+       "bentler": []
+      },
+      {
+       "no": 21,
+       "metin": "13. Desteklenen Doktora Tez (eğer ilave kongre/sempozyum desteği verilmiş ise) projelerinin sonucunda; proje esnasında veya sonuçlandıktan sonra en geç iki yıl içinde, Scopus (CiteScore/SNIP) indeksi kapsamında yer alan ve en az biri Q1 dergide olmak üzere iki adet araştırma makalesinin Q1 veya Q2 dergilerde yayınlanması gerekir.",
+       "bentler": []
+      },
+      {
+       "no": 22,
+       "metin": "14. Desteklenen Yüksek Lisans Tez (eğer burs desteği verilmiş ise) projelerinin sonucunda; proje esnasında veya sonuçlandıktan sonra en geç iki yıl içinde, Scopus (CiteScore/SNIP) indeksi kapsamında yer alan, Q1 veya Q2 dergide olmak üzere bir adet araştırma makalesinin yayınlanması gerekir.",
+       "bentler": []
+      },
+      {
+       "no": 23,
+       "metin": "15. Desteklenen Lisans Öğrencisi Katılımlı Araştırma Projesi (LÖKAP-A) esnasında ya da sonuçlandıktan sonra en geç bir yıl içinde bilimsel yayın başvurusu yapmak zorunludur.",
+       "bentler": []
+      },
+      {
+       "no": 24,
+       "metin": "16. Desteklenen KÜRE-T projelerinin sonucunda; proje esnasında veya sonuçlandıktan sonra en geç iki yıl içinde, Scopus (CiteScore/SNIP) indeksi kapsamında yer alan en az biri alanında en üst %10’luk dilimde dergide olmak üzere üç adet araştırma makalesinin Q1 dergilerde yayınlanması beklenmektedir.",
+       "bentler": []
+      },
+      {
+       "no": 25,
+       "metin": "Desteklenen KÜRE-İ projelerinin sonucunda; proje esnasında veya sonuçlandıktan sonra en geç iki yıl içinde, Scopus (CiteScore/SNIP) indeksi kapsamında yer alan en az biri alanında en üst %10’luk dilimde dergide olmak üzere altı adet araştırma makalesinin Q1 dergilerde yayınlanması beklenmektedir.",
+       "bentler": []
+      },
+      {
+       "no": 26,
+       "metin": "17. Desteklenmesine karar verilen Uyg-Ar merkezinin, proje esnasında İTÜ bütçesi en az 10 Milyon TL olan 1 (bir) adet dış kaynaklı ulusal (Örneğin; T.C. Cumhurbaşkanlığı Strateji ve Bütçe Başkanlığı teknoloji araştırma sektörü yatırım projesi, İstanbul Kalkınma Ajansı, TÜBİTAK 1004, 1007, Döner Sermaye, v.b.) veya uluslararası (Horizon, Erasmus+, Digital Europe, v.b.) proje başvurusu yapması beklenmektedir. Proje sonuçlandıktan sonra en geç iki yıl içinde merkeze ait İTÜ bütçesi en az 10 Milyon TL olan 1 (bir) adet dış kaynaklı ulusal (Örneğin; SBB teknoloji araştırma sektörü yatırım projesi, ISTKA, TÜBİTAK 1004, 1007, Döner Sermaye, v.b.) veya uluslararası (Horizon, Erasmus+, Digital Europe, v.b.) dış kaynaklı projenin kabul edilmiş olması beklenmektedir.",
+       "bentler": []
+      },
+      {
+       "no": 27,
+       "metin": "18. Sanat, Tasarım vb. alanlardaki projeler için; yayın veya performansa dayalı ses, görüntü kaydı; bilimsel yayınla veya kamu veya özel hukuk tüzel kişileri bünyesinde belgelenmiş ve uygulanmış bina, çevre, eser, mekan, obje tasarımı; Türk Patent ve Marka Kurumu tarafından tescil edilmiş her türlü proje çıktısı veya sergi düzenlenmiş olması faaliyetleri de proje çıktısı olarak kabul edilir. Proje yürütücüleri tarafından ilgili faaliyetin kapsamı ve niteliğini değerlendirmeye yetecek düzeyde kanıtlayıcı belge(ler) ile yapılacak başvuru sonrasında, ilgili faaliyetin BAP Komisyonu tarafından geçerli sayılması durumunda, Sanat, Tasarım vb. alanlardaki projeler için ayrıca yayın koşulu aranmaz.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Proje Çıktı ve Yayın Şartları” bölümü"
+    },
+    {
+     "no": "b50",
+     "gecici": false,
+     "baslik": "Uygulama İlkeleri (Proje Çıktı ve Yayın Şartları)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Herhangi bir yayın, yayında birden fazla proje kapsamında üretildiği belirtilmiş olsa dahi yalnızca bir projenin yayın şartının sağlanması amacıyla kullanılabilir. Projeler kapsamında üretilen yayınların değerlendirilmesinde aynı derginin konu kategorilerine göre farklı çeyreklik grubunda yer alması durumunda yüksek olan çeyreklik grubu dikkate alınır. Dergilerin çeyreklik ve yüzdelik dilim hesaplamaları, yayının sunulduğu veya yayınlandığı tarih esas alınarak, anılan tarih itibarıyla geçerli bulunan sıralamalara göre yapılır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Uygulama İlkeleri” bölümü"
+    },
+    {
+     "no": "b51",
+     "gecici": false,
+     "baslik": "Proje Türlerine Göre Destek Limitleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Destek üst limitleri KDV dâhil olarak aşağıdaki gibidir:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "1. Araştırma Başlangıç Destek Projesi (ABP): 270.000 TL",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "2. Disiplinler Arası Araştırma Projesi (DAP): 1.100.000 TL",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "3. Genel Araştırma Projesi (GAP): 400.000 TL",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "4. İkili İşbirliği Projesi (İKİP): 400.000 TL",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "5. İkili İşbirliği – Laboratuvar (İKİP-L): 500.000 TL",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "6. Üniversite-Kamu-Sanayi-Özel Sektör İş birliği Projesi (ÜKSÖS)",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "• ÜKSÖS-A: 2.000.000 TL",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "• ÜKSÖS-B: 2.000.000 TL",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "7. Lisans Öğrencisi Katılımlı Araştırma Projesi (LÖKAP-A): 100.000 TL",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "8. Lisans ve Lisansüstü Öğrencisi Katılımlı Araştırma Projesi (EELISA Topluluklar) (LÖKAP-E): 100.000 TL",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "9. Lisans Öğrencisi Katılımlı Araştırma Projesi (LÖKAP-T): 200.000 TL",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "10. Lisans ve Lisansüstü Öğrencisi Katılımlı Hızlı Araştırma Projesi (LÖKAP-H): 100.000 TL",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "11. Lisansüstü Tez Projesi (LTP)",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "• Yüksek Lisans Tez Projesi: 100.000 TL+ 100.000 TL (Burs Desteği)",
+       "bentler": []
+      },
+      {
+       "no": 16,
+       "metin": "• Doktora Tez Projesi: 215.000 TL + 155.000 TL (Burs Desteği)",
+       "bentler": []
+      },
+      {
+       "no": 17,
+       "metin": "• Doktora Tez Projesi: 215.000 TL + 155.000 TL (Sadece kurum personeli olan lisansüstü öğrenciler için İlave Kongre- Sempozyum Desteği)",
+       "bentler": []
+      },
+      {
+       "no": 18,
+       "metin": "12. Araştırma Üniversiteleri Destek Programı Projesi (ADEP): 4.100.000 TL",
+       "bentler": []
+      },
+      {
+       "no": 19,
+       "metin": "13. Öncelikli Alanlardaki Araştırma Görevlileri İçin Disiplinler Arası Proje (AGAP): 400.000 TL",
+       "bentler": []
+      },
+      {
+       "no": 20,
+       "metin": "14. Teknik Üniversiteler Birliği Destek Programı Projesi (TUB): 500.000 TL",
+       "bentler": []
+      },
+      {
+       "no": 21,
+       "metin": "15. Platform Projeleri (PLATFORM): 10.000.000 TL",
+       "bentler": []
+      },
+      {
+       "no": 22,
+       "metin": "16. Performansa Dayalı Araştırma Projesi (PEDAP): 150.000 TL",
+       "bentler": []
+      },
+      {
+       "no": 23,
+       "metin": "17. Yayın Esasına Dayalı Araştırma Projesi (YESAP): 150.00 TL",
+       "bentler": []
+      },
+      {
+       "no": 24,
+       "metin": "18. Hızlı Destek Projesi (HIZDEP):",
+       "bentler": []
+      },
+      {
+       "no": 25,
+       "metin": "• HIZDEP: 120.000 TL",
+       "bentler": []
+      },
+      {
+       "no": 26,
+       "metin": "• HIZDEP40: 225.000 TL",
+       "bentler": []
+      },
+      {
+       "no": 27,
+       "metin": "• HIZDEP10: 450.000 TL",
+       "bentler": []
+      },
+      {
+       "no": 28,
+       "metin": "• HIZDEP1: 450.000 TL",
+       "bentler": []
+      },
+      {
+       "no": 29,
+       "metin": "19. Uluslararası Araştırma İş Birliği Projesi (UAİP): 1.100.000 TL",
+       "bentler": []
+      },
+      {
+       "no": 30,
+       "metin": "20. Küresel Araştırmacı Bütünleyici Projeleri (KÜRE):",
+       "bentler": []
+      },
+      {
+       "no": 31,
+       "metin": "• KÜRE-T: 2.000.000 TL",
+       "bentler": []
+      },
+      {
+       "no": 32,
+       "metin": "• KÜRE-İ: 4.000.000 TL",
+       "bentler": []
+      },
+      {
+       "no": 33,
+       "metin": "21. Eş Finansmanlı Bilimsel Araştırma Projeleri (EFAP): 3.000.000 TL (Diğer kurumlarca desteklenen proje bütçesinin %30’u ile sınırlıdır.)",
+       "bentler": []
+      },
+      {
+       "no": 34,
+       "metin": "22. Tamamlayıcı Destek Projesi (TDP): 400.000 TL",
+       "bentler": []
+      },
+      {
+       "no": 35,
+       "metin": "23. Güdümlü Proje: Başvuru yapılan her bir proje için komisyon tarafından ayrı değerlendirme yapılacaktır.",
+       "bentler": []
+      },
+      {
+       "no": 36,
+       "metin": "24. UYG-AR Merkezlerine Özel Araştırma Projesi (UY-GAP): 3.000.000 TL",
+       "bentler": []
+      },
+      {
+       "no": 37,
+       "metin": "25. Özel çağrılı projelerde destek üst limiti aranmaz.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Proje Türlerine Göre Destek Limitleri” bölümü"
+    },
+    {
+     "no": "b52",
+     "gecici": false,
+     "baslik": "Uygulama İlkeleri (Proje Türlerine Göre Destek Limitleri)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Kur farkından kaynaklı yurt dışı alımlarda, proje bütçesini beş bin Türk Lirasına kadar aşan durumlarda, bütçeyi ödenecek ek tutar kadar arttırma yetkisi BAP koordinatöründedir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Uygulama İlkeleri” bölümü"
+    },
+    {
+     "no": "b53",
+     "gecici": false,
+     "baslik": "Bütçe Uygulama Esasları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Projelerin değerlendirilmesi aşamasında BAP Komisyonu tarafından onaylanan bursiyer ödemelerine yönelik bütçe tutarı, makine-teçhizat, tüketim malzemesi, hizmet alımı, seyahat vb. diğer harcama kalemlerine aktarılamaz.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "BAP projeleri kapsamında alınan tüm makine-teçhizatlar, Rektörlük talebi durumunda İTÜ Merkezi Laboratuvar Sistemi’ne (İTÜMER) dahil edilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Bütçe Uygulama Esasları” bölümü"
+    },
+    {
+     "no": "b54",
+     "gecici": false,
+     "baslik": "Sağlanabilecek Ek Kaynak Limitleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Proje yürütücüsünün gerekçeli talebinin Komisyon tarafından uygun görülmesi durumunda proje türleri için sağlanabilecek ek kaynak miktarı destek üst limitini geçmemek üzere, desteklenen proje bütçesinin en fazla %50’i ile sınırlıdır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Sağlanabilecek Ek Kaynak Limitleri” bölümü"
+    },
+    {
+     "no": "b55",
+     "gecici": false,
+     "baslik": "Desteklenecek Proje Sayıları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bir başvuru döneminde veya yılda hangi türde kaç adet projeye destek sağlanacağı, BAP Komisyonu tarafından Birimin bütçe imkânları ve Üniversitenin öncelikleri de göz önünde bulundurularak belirlenecektir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "BAP Komisyonu, bilimsel değerlendirme sonucunda desteklenmesi uygun görülmesine rağmen bütçe imkânları nedeniyle ilgili dönemde başlatılma imkânı bulunmayan projelerin yürütücülerine projelerinin ilerleyen bir dönemde başlatılması hususunda öneride bulunabilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Desteklenecek Proje Sayıları” bölümü"
+    },
+    {
+     "no": "b56",
+     "gecici": false,
+     "baslik": "Değerlendirme ve İlkeler",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Değerlendirmeye alınan proje önerileri, proje türü dikkate alınarak sayı ve nitelikleri BAP Komisyon tarafından belirlenen proje değerlendirmesi yapacak uzman gönderilir. Uzmanlardan en az birinin diğer üniversitelerden olması tercih edilir. BAP Komisyonu, gelen değerlendirme raporlarını, proje ekibinin akademik performanslarını ve yürüttükleri BAP projeleri kapsamında üretilen bilimsel yayın ve patent gibi çıktıları da dikkate alarak projenin desteklenip desteklenmeyeceğine karar verir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "ABP, EÜDEP, TDP, PEDAP, YESAP, HIZDEP, LÖKAP-A, LÖKAP-T, LÖKAP-E, LÖKAP-H, LTP ve EFAP proje değerlendirmeleri uzmana gönderilmeden BAP Komisyonu tarafından doğrudan karara bağlanır. BAP Komisyonu, gerekli gördüğü hallerde proje ekibinden sözlü sunumda bulunmalarını isteyebilir ve/veya panel düzenleyebilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "BAP komisyonu tarafından uzmanlara gönderilen projelerin, uzmanlar tarafından değerlendirilme süresi en fazla 15 gündür. Bu süre içerinde değerlendirmesini tamamlamayan uzmanın değerlendirme görevi herhangi bir bildirime gerek duyulmaksızın iptal edilir ve bu uzmana uzman ücreti ödenmez.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "Bir projenin uzman değerlendirme süreci toplamda en fazla 45 günü geçemez.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "Tüm uzman değerlendirmeleri tamamlanmış olan projelerin nihai değerlendirme sonucu, uzman değerlendirmelerinin tamamlandığı tarihten itibaren en fazla 21 gün içinde karara bağlanır ve proje başvuru sahibine bildirilir. Uzman değerlendirmesi gerekmeyen projelerin nihai değerlendirme sonucu, projenin teknik onayının verilmesi tarihinden itibaren en fazla 45 gün içinde karara bağlanır ve proje başvuru sahibine bildirilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Değerlendirme ve İlkeler” bölümü"
+    },
+    {
+     "no": "b57",
+     "gecici": false,
+     "baslik": "Proje Değerlendirmesi Yapacak Uzmana Verilecek Ücret",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Proje değerlendirmesinde görevlendirilen uzmana, proje bazında brüt 1.200 TL ücret ödenir. ÜKSÖS, PLATFORM ve ADEP projelerinde proje bazında ödenecek brüt ücret 2 katına kadar çıkarılabilir. Bu madde kapsamında aynı uzmana bir takvim yılında ödenecek uzman ücreti sayısı altıyı geçemez.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Proje Değerlendirmesi Yapacak Uzmana Verilecek Ücret” bölümü"
+    },
+    {
+     "no": "b58",
+     "gecici": false,
+     "baslik": "Proje Protokolü ve Proje Sözleşmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Desteklenmesine karar verilen projeler için üst yönetici veya yazılı olarak yetki devri yapacağı BAP Komisyonu Başkanı ile proje ekibi tarafından proje protokolü imzalanır. ÜKSÖS türünde desteklenen projelerde protokol yerine proje sözleşmesi imzalanır. ÜKSÖS projelerinde sözleşme üniversite adına üst yönetici tarafından imzalanır. Proje yürütücüleri protokolde/sözleşmede belirtilen tüm hususlara uymakla yükümlüdür.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Projelerin başlama tarihi olarak protokolün/sözleşmenin imzalandığı tarih kabul edilir. Projesi kabul edilen yürütücülerin, proje türüne göre belirlenerek duyurulan belgeleri ve dokümanları BAP Koordinasyon Birimi’ne teslim etmeleri zorunludur. Evrakları teslim edilmeyen projeler için BAP Koordinasyon Birimi tarafından herhangi bir harcama gerçekleştirilmez. Projelerin onaylanmasından sonra geçerli bir mazereti olmaksızın 1 ay içerisinde proje protokolü/sözleşmesi imzalamayan ve en geç altı ay içerisinde çalışmaları başlatılmayan projeler iptal edilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Proje Protokolü ve Proje Sözleşmesi” bölümü"
+    },
+    {
+     "no": "b59",
+     "gecici": false,
+     "baslik": "Proje Ekibinde Değişiklik",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Proje yürütücüsünün talebiyle proje ekibinde değişiklik yapılabilir. Proje ekibinde değişiklik yapılabilmesi için projeden ayrılacak veya projeye yeni girecek araştırmacının yazılı beyanı proje yürütücüsü tarafından BAP Birimine iletilir. Proje ekibinde değişiklik yapılmasına dair nihai karar BAP Komisyonu tarafından alınır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [],
+     "etiket": "“Proje Ekibinde Değişiklik” bölümü"
+    }
+   ]
+  }
+ ],
+ "atiflar": [
+  {
+   "tip": "sayili",
+   "ham": "5510 sayılı SGK Kanunu",
+   "no": "5510",
+   "ad": "SGK Kanunu",
+   "kaynakMadde": "b48"
+  }
+ ]
+}

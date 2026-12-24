@@ -251,7 +251,7 @@ class Retriever:
         return (self.cfg.program_penalty * self._off_program(q, chunk)
                 + self.cfg.other_law_penalty * self._other_law(q, chunk)
                 + self.cfg.level_penalty * knowledge().other_level(q, str(chunk.metadata.get("mevzuatNo", "")))
-                + self.cfg.guide_penalty * (chunk.metadata.get("tur") == "rehber")
+                + self.cfg.guide_penalty * (chunk.metadata.get("tur") in ("rehber", "yok"))
                 + _GECICI_PENALTY * bool(chunk.metadata.get("gecici")))
 
     # ── Rerank ────────────────────────────────────────────────────────── #

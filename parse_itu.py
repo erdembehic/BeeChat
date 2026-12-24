@@ -14,7 +14,9 @@ import os
 import re
 import ssl
 import subprocess
+import tempfile
 import urllib.request
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from pathlib import Path
@@ -61,6 +63,9 @@ DOCS: dict[str, tuple[str, str, str]] = {
     "rehber-lisansustu-sss": ("rehber", LEE + "sss", "İTÜ Lisansüstü Eğitim Enstitüsü: Lisansüstü sık sorulan sorular"),
     "rehber-basvuru-sss": ("rehber", "https://www.sis.itu.edu.tr/onkayitlar/lisansustu/SSS.pdf", "İTÜ Öğrenci İşleri: Lisansüstü başvuruları sıkça sorulan sorular"),
 }
+# Yazı İşleri, SKS ve YÖK kaynaklı belgeler: itu/belgeler.json (ad, tur, url, baslik, senato, ocr, bolme, sutun)
+EXTRA: dict[str, dict] = {d["ad"]: d for d in json.loads((TXT / "belgeler.json").read_text(encoding="utf-8"))}
+DOCS |= {k: (d["tur"], d["url"], d["baslik"]) for k, d in EXTRA.items()}
 WHOLE = {"beklemeli-hazirlik-esaslar", "mezuniyet-staj-kosullar", "derece-esaslar", "not-donusum-tablosu"}  # kısa, maddesiz
 EXPIRED = {"af-7592-esaslar"}  # başvuru süresi 09.12.2026'da bitti: yalnızca af sorulursa öne çıkar
 # Web sayfasında duran ama Senato metniyle çelişen yanıtlar alınmaz: (belge, sorunun içinde geçen metin, gerekçe)
@@ -77,7 +82,7 @@ SSS_ADLARI = {"Basvuru": "Başvuru", "YatayGecis": "Yatay geçiş", "IngilizceHa
               "DoktoraTezTeslimi": "Doktora tez teslimi", "KayitDondurma": "Kayıt dondurma (izin)", "Askerlik": "Askerlik",
               "KayitSilme": "Kayıt silme"}
 
-_MADDE = re.compile(r"^\s*(?P<g>geçici\s+)?madde\s*[-–]?\s*(?P<no>\d+)\s*(?:[-–—.:)]+\s*[-–)]?|(?=\s*[(“A-ZÇĞİÖŞÜ]))\s*(?P<rest>.*)$", re.I)
+_MADDE = re.compile(r"^(?:\s|[•–-]\s)*(?P<g>geçici\s+)?madde\s*[-–:;,.]?\s*\[?(?P<no>\d+)\]?\s*(?:[-–—.:)]+\s*[-–—)]*|(?=\s*(?-i:[(“A-ZÇĞİÖŞÜ]|[a-zçğ]\)))|(?=\s*$))\s*(?P<rest>.*)$", re.I)
 _BOLUM = re.compile(r"^\(?\s*(?:[A-ZÇĞİÖŞÜ]+(?: [A-ZÇĞİÖŞÜ]+)? (?:BÖLÜM|KISIM)|BÖLÜM [IVX]+)\s*\)?$", re.I)
 _MARK = re.compile(r"^\s*(?:\(\d+\)|\d{1,2}\s*[.)-]\s*\D|[a-zçğıöşü]{1,2}\s*[.)]\s|[-•*]\s|\*|\(?[iıvx]+\))", re.I)
 _AMEND = re.compile(r"\((?:değişik|ek|mülga)\s*(?:ibare|cümle)?\s*:[^()]*(?:\([^()]*\)[^()]*)*\)\s*[-–]?\s*", re.I)
@@ -85,7 +90,11 @@ _AMEND = re.compile(r"\((?:değişik|ek|mülga)\s*(?:ibare|cümle)?\s*:[^()]*(?:
 
 # ── indirme ve düz metin ───────────────────────────────────────────────────
 
-def fetch(url: str) -> bytes:
+def fetch(name: str) -> bytes:
+    """Belgeyi indirir; ITU_HAM klasöründe elle indirilmiş kopyası varsa onu kullanır (siteye erişim yoksa)."""
+    if (ham := os.environ.get("ITU_HAM")) and (Path(ham) / name).exists():
+        return (Path(ham) / name).read_bytes()
+    url = DOCS[name][1]
     from urllib.parse import quote
     ctx = ssl.create_default_context(cafile=os.environ.get("ITU_CA_BUNDLE") or None)
     req = urllib.request.Request(quote(url, safe=":/%?=&"), headers={"User-Agent": "Mozilla/5.0"})
@@ -151,13 +160,24 @@ def html_lines(html: str, selector: str) -> list[str]:
     return lines
 
 
+def mark_numbered(lines: list[str]) -> list[str]:
+    """"4.3 İhtiyaç Bursu" gibi kendi satırındaki numaralı başlıkları işaretler; sarılmış cümleler başlık sayılmaz."""
+    out = []
+    for x, after in zip(lines, [*lines[1:], ""]):
+        m = _NUM.match(x)
+        head = m and _is_heading(m["a"]) and len(m["a"]) <= 75 and ":" not in m["a"] and not after[:1].islower() and (
+            "." in m["no"] or m["a"].isupper())
+        out.append("\x01" + x if head else x)
+    return out
+
+
 def unwrap(lines: list[str]) -> list[str]:
     """Sayfa genişliğine göre bölünmüş satırları birleştirir. İşaret: \\x01 başlık, \\x02 tablo satırı, \\x04 yeni blok."""
     out: list[str] = []
     for line in lines:
         mark, text = (line[0], line[1:]) if line[0] in "\x01\x02\x04" else ("", line)
         prev = out[-1] if out else ""
-        fresh = (mark in ("\x01", "\x02") or not prev or prev.startswith("## ") or _MADDE.match(text) or _MARK.match(text)
+        fresh = (mark in ("\x01", "\x02") or not prev or prev.startswith("## ") or _MADDE.match(text) or re.match(r"EK ?[-–]? ?\d+$", text) or _MARK.match(text)
                  or _BOLUM.match(text) or _BOLUM.match(prev) or prev.endswith((".", ":", ";", "?", "!"))
                  or (mark == "\x04" and (prev.endswith(",") or not text[:1].islower())))
         if fresh or prev.startswith("| "):
@@ -167,9 +187,61 @@ def unwrap(lines: list[str]) -> list[str]:
     return out
 
 
-def pdf_lines(data: bytes) -> list[str]:
-    raw = subprocess.run(["pdftotext", "-layout", "-", "-"], input=data, capture_output=True, check=True).stdout.decode()
-    return [t for x in raw.replace("\f", "\n").split("\n") if (t := _sp(x))]
+def pdf_lines(data: bytes, columns: bool = False) -> list[str]:
+    def text(*opts: str) -> str:
+        return subprocess.run(["pdftotext", "-layout", *opts, "-", "-"], input=data, capture_output=True, check=True).stdout.decode()
+
+    if not columns:
+        return clean_pages(text())
+    info = subprocess.run(["pdfinfo", "-l", "9", "-"], input=data, capture_output=True, check=True).stdout.decode("utf-8", "replace")
+    w, h = max((int(float(a)), int(float(b))) for a, b in re.findall(r"size:\s+([\d.]+) x ([\d.]+)", info))
+    left, right = (text("-x", str(x), "-y", "0", "-W", str(w // 2), "-H", str(h)).split("\f") for x in (0, w // 2))
+    return clean_pages("\f".join(x for pair in zip(left, right) for x in pair))
+
+
+_PAGE_NO = re.compile(r"^(?:sayfa\s*)?[-–]?\s*\d{1,3}\s*(?:/\s*\d{1,3})?\s*[-–]?$|^sayfa \d.*$", re.I)
+
+
+_BLANK = re.compile(r"\.{8,}|…{3,}|_{6,}|(?:\. ){6,}")  # doldurulacak form satırları ve içindekiler
+
+
+def clean_pages(raw: str) -> list[str]:
+    """Sayfa numaralarını ve her sayfada yinelenen üst/alt bilgi satırlarını atar."""
+    pages = [[t for x in p.split("\n") if (t := _sp(x)) and not _BLANK.search(t)] for p in raw.split("\f")]
+    pages = [p for p in pages if p]
+    edge = Counter(x for p in pages for x in {*p[:2], *p[-2:]})
+    often = {x for x, n in edge.items() if n > 2 and n >= len(pages) / 2 and not _MADDE.match(x)}
+    out = []
+    for p in pages:
+        n = len(p)
+        out += [x for i, x in enumerate(p) if not (i < 2 or i >= n - 2) or not (_PAGE_NO.match(x) or x in often)]
+    return out
+
+
+def ocr_lines(name: str, data: bytes) -> list[str]:
+    """Taranmış (metin katmanı olmayan) PDF: 300 dpi, eğrilik düzeltme, tesseract Türkçe."""
+    ham = Path(os.environ.get("ITU_HAM", "")) / f"{name}.ocr.txt"
+    if ham.exists():
+        raw = ham.read_text(encoding="utf-8")
+    else:
+        with tempfile.TemporaryDirectory() as tmp:
+            subprocess.run(["pdftoppm", "-r", "300", "-gray", "-png", "-", f"{tmp}/p"], input=data, check=True)
+            pages = []
+            for png in sorted(Path(tmp).glob("*.png")):
+                subprocess.run(["convert", png, "-background", "white", "-deskew", "40%", "+repage", png], check=True)
+                pages.append(subprocess.run(["tesseract", png, "-", "-l", "tur", "--psm", "4"], capture_output=True, check=True).stdout.decode())
+            raw = "\f".join(pages)
+    return [t for x in clean_pages(raw) if (t := ocr_fix(x))]
+
+
+def ocr_fix(line: str) -> str:
+    """Tesseract'ın bu belgelerdeki düzenli hataları: "%25" → "9625", "MADDE | -" → "MADDE 1 -", çerçeve çizgisi kalıntıları."""
+    line = re.sub(r"(?<![\d.,/])(?:9[06o]|[“”]0?)(?=(?:100|[1-9]\d|[05]0)(?:[.,]\d+)?(?![\d/]))(?! ?sayılı)", "%", line) if re.search(
+        r"burslu|oran|ücret|not|indirim|sınıf|üye|staj|artış|İngilizce|['’]", line) else line
+    line = re.sub(r"^(\W*(?:GEÇİCİ )?madde) *[|lIİ] *(?=[-–—(])", r"\1 1 ", line, flags=re.I)
+    line = re.sub(r"^\W*[oe] +(?=madde ?\d)", "", line, flags=re.I)
+    line = re.sub(r"^\(?0\) ", "(1) ", line).strip("|_~ ")
+    return line if len(re.findall(r"[^\W\d_]", line)) > 1 or re.search(r"\d", line) else ""
 
 
 def sss_lines(html: str) -> list[str]:
@@ -186,8 +258,19 @@ def sss_lines(html: str) -> list[str]:
 
 def to_text(name: str, data: bytes) -> str:
     tur, url, title = DOCS[name]
+    extra = EXTRA.get(name, {})
     if data[:4] == b"%PDF":
-        lines = unwrap(pdf_lines(data))
+        lines = ocr_lines(name, data) if extra.get("ocr") else pdf_lines(data, extra.get("sutun", False))
+        for old, new in extra.get("duzelt", []):  # görüntüyle karşılaştırılarak elle düzeltilen OCR hataları
+            fixed = [new if x == old[1:] else x for x in lines] if old[0] == "^" else [x.replace(old, new) for x in lines]
+            if fixed == lines:
+                raise ValueError(f"{name}: düzeltilecek metin yok: {old}")
+            lines = [x for x in fixed if x]
+        if end := extra.get("kes"):  # belgenin sonundaki boş formlar
+            lines = lines[:next(i for i, x in enumerate(lines) if end in x)]
+        lines = unwrap(mark_numbered(lines) if extra.get("bolme") == "numara" else lines)
+        if (cut := next((i for i, x in enumerate(lines) if tur == "yok" and re.match(r"_{5}|Yönetmeliğin Yayımlandığı", x)), 0)):
+            lines = lines[:cut]  # değişiklik tablosu ve dipnotlar
         lines[0] = re.sub(r"^Üniversite Senatosu: [\d./]+ .*? Yönerge (?=Amaç)", "", lines[0])
         if name == "rehber-basvuru-sss":
             body = " ".join(lines)
@@ -195,12 +278,17 @@ def to_text(name: str, data: bytes) -> str:
             lines = [re.sub(r"^(Soru|Cevap) : ", r"\1: ", x) for x in lines if x]
     elif name == "rehber-lisansustu-sss":
         lines = sss_lines(data.decode("utf-8", "replace"))
+    elif name in EXTRA:
+        lines = unwrap(html_lines(data.decode("utf-8", "replace"), "body"))
+        lines = lines[next(i for i, x in enumerate(lines) if title in x):]
     else:
         lines = unwrap(html_lines(data.decode("utf-8", "replace"), ".content-area" if tur == "esas" else ".sfContentBlock"))
     head = " ".join(lines[:8])
     tarih, sayi = re.search(r"\b(\d{1,2}\.\d{1,2}\.\d{4})\b", head), re.search(r"Sayı\s*:\s*(\d+)", head)
     meta = [f"BAŞLIK: {title}", f"TÜR: {tur}", f"KAYNAK: {url}", f"ERİŞİM: {date.today():%d.%m.%Y}"]
-    if tur == "esas" and tarih and sayi:
+    if extra.get("senato"):
+        meta.append(f"SENATO: {extra['senato']}")
+    elif name not in EXTRA and tur == "esas" and tarih and sayi:
         meta.append(f"SENATO: {tarih[1]} / {sayi[1]}")
     drop, kept = [s for d, s, _ in STALE if d == name], []
     skip = False
@@ -229,10 +317,11 @@ def _is_heading(line: str) -> bool:
 
 
 def parse(name: str, text: str) -> dict:
-    from parse_mevzuat import atif_cikart
     head, body = text.split("=" * 20 + "\n", 1)
     meta = dict(x.split(": ", 1) for x in head.strip().split("\n"))
     lines = [x for x in body.split("\n") if x.strip()]
+    if mode := EXTRA.get(name, {}).get("bolme"):
+        return finish(name, meta, sections(lines, mode))
     bolumler = [{"sira": 1, "baslik": "", "altBaslik": "", "maddeler": []}]
     cur: dict | None = None
     has_madde = sum(bool(_MADDE.match(x)) for x in lines) >= 3
@@ -252,6 +341,9 @@ def parse(name: str, text: str) -> dict:
 
     if has_madde:
         starts = [i for i, x in enumerate(lines) if _MADDE.match(x)]
+        if name in EXTRA:  # içindekiler sayfasından ya da antetten gelen, 1. maddeden önceki satırlar madde değildir
+            starts = starts[next((k for k, i in enumerate(starts) if _MADDE.match(lines[i])["no"] == "1"), 0):]
+        part, last = "", 0  # aynı belgede ikinci kez 1. maddeden başlayan kısım (ör. yönerge + uygulama esasları)
         for k, i in enumerate(starts):
             m = _MADDE.match(lines[i])
             end = starts[k + 1] if k + 1 < len(starts) else len(lines)
@@ -283,9 +375,27 @@ def parse(name: str, text: str) -> dict:
             if block and not baslik and bare and _is_heading(bare) and not block[0].startswith("| "):  # "MADDE 2- Kapsam" + ayrı satırda metin
                 baslik, rest = bare, "".join(_AMEND.findall(rest)).strip()
             gecici = bool(m["g"]) or name in EXPIRED
-            cur = new(int(m["no"]), baslik, gecici)
-            cur["fikralar"] = [{"no": n, "metin": x.removeprefix("| ").removeprefix("## "), "bentler": []}
-                               for n, x in enumerate([x for x in [rest, *block] if x], 1)]
+            no = int(m["no"])
+            if name in EXTRA and not gecici and no == 1 and last > 1:
+                part = next((x for x in reversed(lines[starts[k - 1]: i]) if re.search(r"ESASLARI|YÖNERGESİ|Hususlar$", x)), "İkinci kısım")
+                part = part.split("ÜNİVERSİTESİ ")[-1].title().replace("I", "ı").replace("i̇", "i") if part.isupper() else part
+            last = last if gecici else no
+            texts = [x for x in [rest, *block] if x]
+            ekler: list[list[str]] = []
+            if name in EXTRA and k + 1 == len(starts) or (k + 1 < len(starts) and part == "" and re.search("yürütür|yürütülür", " ".join(texts[:2]))):
+                cut = next((j for j, x in enumerate(texts) if j and re.match(r"(?-i:EK|Ek)(?:LER)?\b[ :–-]", x + " ")), None)
+                if cut:
+                    for x in texts[cut:]:
+                        if re.match(r"(?-i:EK|Ek)(?:LER)?\b[ :–-]", x + " ") or not ekler:
+                            ekler.append([])
+                        ekler[-1].append(x)
+                    texts = texts[:cut]
+            cur = new(f"2-{no}" if part and not gecici else no, baslik, gecici, f"{part}, Madde {no}" if part and not gecici else None)
+            cur["fikralar"] = [{"no": n, "metin": x.removeprefix("| ").removeprefix("## "), "bentler": []} for n, x in enumerate(texts, 1)]
+            for n, ek in enumerate(ekler, 1):
+                if len(" ".join(ek)) > 60 and not EXTRA.get(name, {}).get("eksiz"):
+                    e = new(f"ek{n}", ek[0][:90], False, f"Ek {n}")
+                    e["fikralar"] = [{"no": j, "metin": x.removeprefix("| ").removeprefix("## "), "bentler": []} for j, x in enumerate(ek, 1)]
     else:
         def title_line(x: str) -> bool:
             key = re.sub(r"\W", "", x).lower()
@@ -307,6 +417,64 @@ def parse(name: str, text: str) -> dict:
                     continue
             cur["fikralar"].append({"no": len(cur["fikralar"]) + 1, "metin": x.removeprefix("| "), "bentler": []})
         bolumler[-1]["maddeler"] = [m for m in bolumler[-1]["maddeler"] if m["fikralar"]]
+    return finish(name, meta, bolumler)
+
+
+_NUM = re.compile(r"^(?P<no>\d{1,2}(?:\.\d{1,2}){0,2})\.?\s+(?P<a>\S.*)$")
+
+
+def sections(lines: list[str], mode: str) -> list[dict]:
+    """Maddesiz belgeler. "numara": "4.3 İhtiyaç Bursu" gibi numaralı başlıklar; "bap": "Proje Adı (KISALTMA): …"."""
+    tops: dict[str, str] = {}
+    out: list[dict] = []
+    bolum = ust = ""
+
+    def new(no: str, baslik: str, etiket: str) -> None:
+        out.append({"no": no, "gecici": False, "baslik": baslik, "fikralar": [], "atiflar": [], "etiket": etiket})
+
+    def add(text: str) -> None:
+        if text := text.strip():
+            if not out:
+                new("b0", "", "Giriş")
+            out[-1]["fikralar"].append({"no": len(out[-1]["fikralar"]) + 1, "metin": text, "bentler": []})
+
+    for i, raw in enumerate(lines):
+        x = raw.removeprefix("## ").removeprefix("| ")
+        if mode == "baslik":
+            if m := re.match(r"^\(\d+\) (?P<a>[A-ZÇĞİÖŞÜ][^:.]{4,60}):$", x):
+                new(f"b{len(out) + 1}", m["a"], f"“{m['a']}” bölümü")
+                continue
+        elif mode == "numara":
+            m, md = _NUM.match(x) if raw.startswith("## ") else None, _MADDE.match(x)
+            if m:
+                tops[m["no"]] = m["a"]
+                ust = tops.get(m["no"].rsplit(".", 1)[0], "") if "." in m["no"] else ""
+                new(m["no"], m["a"] + (f" ({ust.rstrip('.')})" if ust and ust != m["a"] else ""), f"{m['no']}. bölüm")
+                continue
+            if md:
+                bas = lines[i - 1] if _is_heading(lines[i - 1]) and out and len(out[-1]["fikralar"]) > 1 else ""
+                if bas:
+                    out[-1]["fikralar"].pop()
+                new(f"m{md['no']}", bas, f"Madde {md['no']}")
+                x = md["rest"]
+        elif _BOLUM.match(x) or (m := re.match(r"^((?:[A-ZÇĞİÖŞÜ]+) BÖLÜM)\b\s*(.*)$", x)):
+            bolum = x
+            continue
+        elif "TANIM" not in bolum and (m := re.match(r"^(?:\d{1,2}\. )?(?P<a>[A-ZÇĞİÖŞÜ][^:.]{3,130}):\s*(?P<rest>.*)$", x)):
+            words = [w for w in re.findall(r"[^\W\d_]{3,}", m["a"]) if w not in {"için", "ile", "veya"}]
+            if out and out[-1]["baslik"].endswith("Destek Limitleri") and re.search(r"Proje|\(", m["a"]):
+                pass  # "Genel Araştırma Projesi (GAP): 400.000 TL" listesi tek bölümde kalır
+            elif words and sum(w[0].isupper() for w in words) >= 0.8 * len(words) and m["a"] != "Açıklama":
+                if not m["a"].endswith("İlkeleri"):
+                    ust = m["a"]
+                new(f"b{len(out) + 1}", m["a"] if m["a"] == ust else f"{m['a']} ({ust})", f"“{m['a']}” bölümü")
+                x = m["rest"]
+        add(x)
+    return [{"sira": 1, "baslik": "", "altBaslik": "", "maddeler": [m for m in out if m["fikralar"]]}]
+
+
+def finish(name: str, meta: dict, bolumler: list[dict]) -> dict:
+    from parse_mevzuat import atif_cikart
     bolumler = [b for b in bolumler if b["maddeler"]]
     for b in bolumler:
         for m in b["maddeler"]:
@@ -323,14 +491,15 @@ def tur_esas(meta: dict) -> bool:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--indir", action="store_true")
+    ap.add_argument("--belge", nargs="+", default=list(DOCS), choices=list(DOCS), metavar="AD", help="yalnızca bu belgeler")
     args = ap.parse_args()
     TXT.mkdir(exist_ok=True)
     OUT.mkdir(exist_ok=True)
     if args.indir:
         with ThreadPoolExecutor(4) as ex:
-            for name, data in zip(DOCS, ex.map(lambda n: fetch(DOCS[n][1]), DOCS)):
+            for name, data in zip(args.belge, ex.map(fetch, args.belge)):
                 (TXT / f"{name}.txt").write_text(to_text(name, data), encoding="utf-8")
-    for name in DOCS:
+    for name in args.belge:
         d = parse(name, (TXT / f"{name}.txt").read_text(encoding="utf-8"))
         (OUT / f"{name}.json").write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
         ms = [m for b in d["bolumler"] for m in b["maddeler"]]

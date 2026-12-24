@@ -1,0 +1,949 @@
+{
+ "meta": {
+  "mevzuatNo": "risk-stratejisi-yonerge",
+  "tur": "esas",
+  "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ RİSK STRATEJİSİ BELGESİ YÖNERGESİ",
+  "kaynak": "https://yaziisleri.itu.edu.tr/docs/librariesprovider22/default-document-library/istanbul-teknik-%C3%BCniversitesi-risk-stratejisi-belgesi-y%C3%B6nergesi---666.pdf?sfvrsn=5b8ac02d_0",
+  "senato": "19.12.2017 / 666",
+  "erisim": "24.12.2026"
+ },
+ "bolumler": [
+  {
+   "sira": 1,
+   "baslik": "",
+   "altBaslik": "",
+   "maddeler": [
+    {
+     "no": 1,
+     "gecici": false,
+     "baslik": "5 mt 19.12.2007 266 İSTANBUL TEKNİK ÜNİVERSİTESİ RİSK STRATEJİ BELGESİ YÖNERGESİ Amaç",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Risk yönetiminin amacı, Üniversitenin Kurumsal amaç ve hedefleri ile buna bağlı faaliyetlerin sürdürülmesini engelleyebilecek olan risklerin yönetilmesini sağlamaktır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 2,
+     "gecici": false,
+     "baslik": "Kapsam",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu yönerge; Döner Sermaye İşletmesi de dahil olmak üzere Üniversiteye bağlı tüm birimlerin risk yönetimine ilişkin organizasyon yapısının oluşturulması, risk yönetim süreçleri ve raporlama prosedürlerinin belirlenmesine ilişkin usul ve esasları kapsar.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 3,
+     "gecici": false,
+     "baslik": "Dayanak",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu yönerge, 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu, İç kontrol ve Ön Mali Kontrole İlişkin Usul ve Esaslar, Kamu İç Kontrol Standartları Genel Tebliği ve Kamu İç Kontrol Rehberine dayanılarak hazırlanmıştır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu",
+       "no": "5018",
+       "ad": "Kamu Mali Yönetimi ve Kontrol Kanunu",
+       "kaynakMadde": 3
+      }
+     ]
+    },
+    {
+     "no": 4,
+     "gecici": false,
+     "baslik": "Tanımlar",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu Yönergede geçen;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Üniversite: İstanbul Teknik Üniversitesini, Üst Yönetici: İstanbul Teknik Üniversitesi Rektörünü, Birim: İstanbul Teknik Üniversitenin Akademik ve İdari Birimlerini, Birim Yöneticisi: Fakültelerde Dekanı; Enstitü, Yüksekokul, Konservatuar, Araştırma Merkezlerinde Müdürü; Genel Sekreteri İç Denetim Birim Yöneticisini; Daire Başkanlarını;",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Hukuk Müşavirini, Döner Sermaye İşletme Müdürünü, Genel Sekreterliğe bağlı Birimlerin Müdürlüklerini: Koordinatörlüklerde Birim Koordinatörlerini, İç Kontrol İzleme ve Yönlendirme Kurulu (İKİYK): Bir Rektör yardımcısı veya birim yöneticisi başkanlığında birim yöneticileri veya görevlendirecekleri yardımcılarını, İdare Risk Koordinatörü(İRK): Rektör tarafından görevlendirilen Rektör Yardımcılarından birini veya Strateji Geliştirme Daire Başkanını, Birim Risk Koordinatörü (BRK): Birim yöneticisi tarafından belirlenen, birimin görevleri ile iç kontrol ve risk yönetimi uygulamaları konusunda birikim ve tecrübesi olan kişilerdir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "Alt Birim Risk Koordinatörü: Birimlerde, fonksiyonel görev dağılımına göre oluşturulmuş, alt birimlerden sorumlu kişiler veya bunların görevlendirdiği kişidir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "Risk: Amaç ve hedeflerin gerçekleşmesini olumsuz etkileyebileceği değerlendirilen olay veya durumlar.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "Fırsat: Amaç ve hedefler üzerinde olumlu etkide bulunabileceği değerlendirilen olay veya durumlar olarak tanımlanır.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "Doğal Risk Seviyesi: Üniversitenin hedeflerine ilişkin olarak tespit ettiği risklerin, herhangi bir cevap verilmeden önceki seviyesini ifade eder.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "Kalıntı Risk Seviyesi: Riskin olma olasılığını ve etkisini azaltmak için alınan önlemlerden sonra arta kalan riskleri ifade eder.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "Risk İştahı: Üniversitenin amaçları doğrultusunda kabul etmeye (tolere etmeye/maruz kalmaya/önlem almamaya) hazır olduğu en yüksek risk düzeyidir.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "Risk Strateji Belgesi: Risk yönetimine ilişkin kurumsal yaklaşımın ve üst düzey politikaların yazılı olarak ortaya konduğu belgedir.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "Risk Yönetimi: Risk stratejisinin belirlenmesi, risklerin tespit edilmesi, değerlendirilmesi, risklere cevap verilmesi, risklerin gözden geçirilmesi ve raporlanması aşamalarıdır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 5,
+     "gecici": false,
+     "baslik": "Risk Yönetimine İlişkin İlkeler",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversitenin risk yönetimine ilişkin ilkeleri şunlardır;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Üniversitenin amaç ve hedeflerinin gerçekleştirilmesini ve hizmet sunumunu engelleyebilecek veya hizmet kalitesini düşürebilecek, iç ve dış paydaşların Üniversiteye olan güvenini sarsabilecek, yolsuzluğa meydan verebilecek, faaliyetlerin mevzuata aykırı yürütülmesine ve kaynak kaybına sebep olabilecek her türlü olay risk kapsamında değerlendirilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Riskler, gerçekleşme ihtimali ve gerçekleşmesi halinde bağlı olduğu faaliyete veya hedefe etkileri göz önünde bulundurularak ölçülür.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "e) Riskler, stratejik amaç ve hedefler, birim amaç ve hedefleri ile iş akış süreçleri itibarıyla ayrı ayrı analiz edilir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d) Risk yönetim süreci Üniversitenin her kademedeki yönetici ve personeli ile birlikte tasarlanır ve uygulanır.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e) Üniversite Risk Yönetimi Süreci, stratejik amaç ve hedeflere ulaşmada yöneticilere makul derecede güvence sağlayacak şekilde tasarlanır.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "f) Stratejik plan hazırlama süreci ile risk analizi çalışmaları eş zamanlı olarak yürütülür.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "Hedeflere ilişkin tespit edilen riskler ve kontrol yöntemleri stratejik plana eklenir.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "g) Risk yönetimi, üst yönetimden, her bir birimdeki çalışanlara kadar Üniversitede görevli herkesin sorumluluğundadır.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "h) Karar verme aşamalarına destek sağlamak üzere, risk yönetimi süreci; başta stratejik planlama, programlama ve bütçeleme süreçleri olmak üzere, iş planlama ve operasyonların yönetimi gibi süreçlere entegre edilir.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "i) Stratejik düzeyde yönetilmesi gereken risklerin sahibi Rektördür.",
+       "bentler": []
+      },
+      {
+       "no": 12,
+       "metin": "Jj) Kalıntı riski, risk iştahı seviyesinin üzerinde olan tüm riskler Kurula gelecektir. Ancak Kurul önemli gördüğü, stratejik ve birim hedeflerini etkileyebilecek olan riskler ile doğrudan bu hedeflerle alakalı olmasa dahi dolaylı olarak bunları etkileyebilecek olanları tespit edip yönetilmesini sağlayacaktır.",
+       "bentler": []
+      },
+      {
+       "no": 13,
+       "metin": "k) Risk Yönetimi Süreci Üniversitenin iç kontrol ve kurumsal yönetim düzenlemelerinin ayrılmaz bir parçasıdır.",
+       "bentler": []
+      },
+      {
+       "no": 14,
+       "metin": "I) Hedefleri doğrudan etkileyebilecek riskleri (kilit riskler) yönetim, puanı düşük olmakla birlikte etkileri açısından öncelikleri arasına alabilir.",
+       "bentler": []
+      },
+      {
+       "no": 15,
+       "metin": "m)Bu belgede belirlenmiş olan risk iştahı sınırları içerisinde kalınması şartıyla birimler/alt birimler tarafından farklı iştah düzeylerinin belirlenmesi mümkündür.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 2,
+   "baslik": "İKİNCİ BÖLÜM",
+   "altBaslik": "Organizasyon Yapısı ile Görev Yetki ve Sorumluluklar Risk Yönetimi Organizasyon Yapısı",
+   "maddeler": [
+    {
+     "no": 6,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Risk Yönetimi Organizasyon Yapısı; birim ve birey bazlı sorumluluklar ile dikey ve yatay raporlama ve iletişim kanallarını da içeren ve fonksiyonel bir şekilde oluşturulan yapıyı ifade eder. Organizasyon yapısının oluşturulması ve işleyişine ilişkin temel ilkeler şunlardır:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Üniversitenin misyon ve vizyonuna paralel olarak yürütülen faaliyetlerde en yüksek düzeyde verim alabilmek için tüm birimlerin ve kişilerin görev ve sorumlulukları ile yetki sınırları açıkça belirlenir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Risk yönetiminde organizasyon yapısı; Rektör, İzleme ve Yönlendirme Kurulu, İdare Risk Koordinatörü, İç Denetim Birimi, Birimler, Alt birimler, Birim Risk Koordinatörleri, Strateji Geliştirme Daire Başkanlığı ve süreçte görev alan tüm görevlilerden oluşur.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Risk Yönetimi Organizasyon yapısı tüm personeli kapsamakta olup; Üniversitede çalışan tüm personel, aşağıda yer alan görev, yetki ve sorumluluk tanımları çerçevesinde risklerin tespit edilmesi, yönetilmesi, izlenmesi ve raporlanmasından sorumludur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 7,
+     "gecici": false,
+     "baslik": "Rektör'ün Görev, Yetki ve Sorumlulukları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Rektör'ün görev ve sorumlulukları şunlardır;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Her üç yılda bir Üniversitenin amaç ve hedefleri doğrultusunda risklerin yönetilmesi için stratejinin belirlenmesini sağlar ve bu stratejinin nasıl uygulayacağını gösteren Risk Strateji Belgesini (RSB) onaylayarak, söz konusu belgeyi tüm personele yazılı olarak duyurur.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Risk yönetimi için gerekli yapıları (İç Kontrol İzleme ve Yönlendirme Kurulu gibi) oluşturarak görev ve sorumluluklarını açıkça belirler.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Diğer idarelerle ortak yönetilmesi gereken riskler konusunda İdare Risk Koordinatörüne (İRK) gerekli desteği sağlar.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d) Paydaşlar ve kamuoyuna karşı risklerin yönetilmesinde gerekli hassasiyeti ve katılımcılığı sağlamak konusunda uygun mekanizmalar oluşturulmasını sağlar.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e) İKİYK ile İRK tarafından kendisine sunulan değerlendirme ve öneriler doğrultusunda geleceğe ilişkin stratejik eylemler belirler.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "f) Risk yönetimi konusunda İKİYK”den ve iç denetim biriminden güvence alır.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "g) Risk yönetimi süreçlerinin tutarlılığının sağlanmasını gözetir.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "h) İzleme raporlarını inceler ve risk yönetiminin etkinliğini sağlar.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "i) Özellikle stratejik risklerin yönetiminde örnek davranışlar sergiler.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "j) Risk yönetiminin tüm aşamalarında çalışanları teşvik eder.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 8,
+     "gecici": false,
+     "baslik": "İç Kontrol İzleme ve Yönlendirme Kurulunun Görev ve Sorumlulukları (İKİYK)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "İdare Risk Koordinatörünün Görev ve Sorumlulukları şunlardır;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) İdarenin RSB'sini hazırlayarak Rektörün onayına sunar.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) İdarenin risk yönetimi kültürünün oluşturulmasında politikalar belirler.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "e) Risklerin kurumda tutarlı bir şekilde yönetilmesini gözetir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d) Harcama birimlerine ait risklerden ortak yönetilmesi gerekenleri ve bunlara ilişkin politika ve prosedürleri belirleyerek koordine etmesi için İRK” ya bildirir.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e) Diğer idarelerin İdare Risk Koordinatörleri ile ortak risk alanlarına ilişkin konuları görüşür ve bu konuda yapılacak çalışmaların Üniversite içerisinde koordinasyonunu sağlar.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "f) Faaliyet dönemini izleyen yılın Ocak ayı sonuna kadar toplanarak, Üniversitenin risk yönetimi süreçlerinin etkili işleyip işlemediğini ve risk eylem planlarının uygulanma derecesini takip ederek risklerde gelinen durumu değerlendirir ve Rektöre raporlar.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "g) Sayıştay ve iç denetim raporlarından da yararlanarak iyi uygulama örneklerinin tespit edilmesini ve yaygınlaştırılmasını destekler.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 9,
+     "gecici": false,
+     "baslik": "İdare Risk Koordinatörünün (İRK) görev ve sorumlulukları",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "İdare Risk Koordinatörünün (İRK) görev ve sorumlulukları şunlardır;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Risk yönetimi çerçevesinde Birim Risk Koordinatörlerini (BRK) toplantıya çağırır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Her bir BRK tarafından raporlanan birim risklerinden yola çıkarak Konsolide Risk Raporunu (EK-9) hazırlar; bu raporu belirlenen dönemlerde İKİYK ve üst yöneticiye sunar. Bu raporla birlikte izlenmesi gereken önemli riskleri ve kendi değerlendirmelerini de raporlar.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "e) Diğer idarelerin İRK'leri ile ortak risk alanlarına ilişkin konuların görüşülmesi ve bunların Üniversite içerisinde koordinasyonundan sorumludur.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d) Birimlerin risk yönetimi konusundaki ihtiyaçlarını belirleyerek bunu her toplantı öncesinde İKİYK”ye raporlar.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e) İKİYK'nin görüşleri, tavsiyeleri ve kararlarına ilişkin BRK“lere geri bildirim sağlar ve Üniversitenin risk yönetim süreçlerinin tutarlı olması konusunda gerekli önlemleri alır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 10,
+     "gecici": false,
+     "baslik": "Birim Risk Koordinatörü (BRK)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Birim Risk Koordinatörünün Görev ve Sorumlulukları şunlardır;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Birimin hedeflerini etkileyebilecek risklerin tespit edilmesini koordine eder ve rehberlik sağlar. Tespit edilen riskleri alt birimlerin bilgi ve uzmanlıklarından yararlanarak faaliyetleri ile eşleştirir ve tüm önemli konuların ele alınmasını sağlar.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Yıllık olarak belirlenen risk kayıtlarını ve ilgili raporları 6 ayda bir gözden geçirir ve birim yöneticisinin de onayını alarak İRK” ye raporlar.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Alt Birim Risk Koordinatörlerinin (ARK) raporladıkları riskleri birim düzeyinde izler.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "Mevcut risklerdeki değişiklikleri ve varsa yeni riskleri değerlendirerek birim yöneticisinin uygun görüşünü alarak İRK” ye raporlar.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "d) Yıllık olarak, daha önce belirlenmiş veya yıl içerisinde ortaya çıkabilecek risklerin iyi yönetilip yönetilmediğine dair kanıtları İRK ye sunar.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 11,
+     "gecici": false,
+     "baslik": "Alt Birim Risk Koordinatörü (ARK)",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Alt Birim Risk Koordinatörünün Görev ve Sorumlulukları şunlardır;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Alt birim düzeyindeki risklerin tespit edilmesi, değerlendirilmesi, cevap verilmesi, gözden geçirilmesi ve raporlanması görevlerinin yerine getirilmesini koordine eder.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Üniversitenin risk stratejisine uygun olarak alt birimin faaliyetlerine ait yeni tespit edilen riskleri, risk puanı değişenleri ve bunları azaltmakta kullanılan kontrollerin etkinliğini BRK'”nin belirlediği periyotlarla BRK ye raporlar.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) İRK tarafından talep edilen bilgi ve belgeleri de vermekle yükümlüdür.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 12,
+     "gecici": false,
+     "baslik": "Strateji Geliştirme Daire Başkanlığı",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Strateji Geliştirme Daire Başkanlığının Görev ve Sorumlulukları şunlardır;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Üniversitede risk yönetimine ilişkin çalışmaları koordine eder ve iç kontrol sisteminin değerlendirilmesi kapsamında risk yönetiminin etkinliğini de değerlendirerek belirli dönemler halinde İKİYK ye raporlar.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Risk yönetimi süreçlerinin Üniversitenin tüm birimlerinde etkin işlemesini sağlamak üzere teknik destek ve rehberlik hizmeti verir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Risk yönetimine ilişkin eğitim ihtiyaçlarının belirlenmesi, eğitim faaliyetlerinin yürütülmesi ve koordine edilmesinden sorumludur.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d) Risk yönetimine ilişkin Üniversitedeki iyi uygulamaları belirler, bu uygulamaların yaygınlaştırılması için çalışmalar yapar.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e) İKİYK'nin ve Strateji Geliştirme Daire Başkanlığı (SGDB) yöneticisinin İRK olmaması durumunda İRK”nin sekretarya hizmetlerini yürütür.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 13,
+     "gecici": false,
+     "baslik": "İç Denetim Birim Başkanlığı",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "İç denetim birimi, risk yönetimi sürecinin etkili olup olmadığı, risklerin gereken şekilde yönetilip yönetilmediği hususunda incelemeler yaparak üst yöneticiye mevzuatları çerçevesinde gerekli raporlamaları yapar. Aynı zamanda risk yönetim sürecinin kurulması ve geliştirilmesinde, iç denetim birimlerinin kolaylaştırıcılık ve eğitim gibi danışmanlık hizmetlerinden yararlanılır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "RİSK YÖNETİMİNDE GÖREV VE SORUMLULUKLAR Şekil IÇ KONTROL İDARE RİSK İZLEME VE KOORDİNATÖRÜ YÖNLENDİME KURULU A Harcama Birimi C Harcama Birimi 8 Birimi Risk Koordinatörü A Birimi Risk Koordinatörü C Birimi Risk Koordinatörü B Alt Birimi Risk Koordinatörü C Alt Birimi Risk Koordinatörü Personel Personel",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 3,
+   "baslik": "ÜÇÜNCÜ BÖLÜM",
+   "altBaslik": "Risklerin Belirlenmesi ve Değerlendirilmesi Riskin Belirlenmesi",
+   "maddeler": [
+    {
+     "no": 14,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversitenin risklerin belirlenmesi konusundaki yöntemi aşağıdaki şekildedir;",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Riskler süreç hiyerarşisi içerisinde, stratejik düzey, birim, alt birim, faaliyetler ve iş akış süreçleri üzerinden tespit edilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Riskler aşağıdan yukarıya, birim iş akışları üzerinde oluşabilecek risklerden, birim hedefleri ve stratejik hedeflere doğru veya stratejik hedeflerden, birim hedeflerine ve birim iş akış süreçlerine doğru her iki şekilde tespit edilebilir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) İş akışları üzerinde riskler, alt birim risk koordinatörü ile birlikte iş adımları tek tek değerlendirilmek suretiyle tespit edilir. İş akışları üzerinde riskleri belirlerken EK-1 de yer alan sorulardan yararlanılabilir. Birim hedefleri üzerinde risklerin tespitinde ise, EK-2 de yer alan sorulardan yararlanılabilir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d) Risk tanımlanırken, herkes tarafından anlaşılabilir ve raporlamaya uygun ifadelere yer verilir. Riskin tanımından; riskin kaynağı ve ortaya çıkabilecek kayıp, açık ve net olarak anlaşılabilmelidir.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e) Risk analizi çalışmalarında; anketler, kontrol listeleri, mülakatlar, beyin fırtınası, odak grubu, denetim raporları, eski veriler, SWOT ve PESTLE analizleri gibi yöntem ve tekniklerden bir ya da bir kaçı kullanılır.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "f) Risk analizi çalışmaları; inovasyon, araştırma, toplumsal destek ve sosyal sorumluluk, eğitim öğretim kalitesinin arttırılması, etik kurallar, iş sürekliliği ve güvenliği, yerel, toplumsal ve küresel ilişkiler, yönetsel kararlar, kampüs güvenliği, mevzuata uyum, fiziksel ve finansal varlıkların korunması konuları çerçevesinde yürütülür.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "g) Riskler tespit edildikten sonra Üniversite içinden ve Üniversitenin dış çevresinden kaynaklanan riskler olmak üzere iç risk ve dış risk şeklinde gruplandırılmalıdır.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "h) Tespit edilen riskler, Ek-3' deki risk kayıt formuna kaydedilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 15,
+     "gecici": false,
+     "baslik": "Risk Hiyerarşisi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversite stratejik, birim ve faaliyet düzeylerinde riskleri yönetmelidir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "Üniversite Düzeyi (stratejik düzey): Tüm Üniversiteyi kapsayan, stratejik hedeflere ilişkin kararların verildiği ve Üniversitenin üst yönetiminin sorumluluğunda olan alandır. Risklerin etkisinin en yüksek olduğu; hükümet politikaları, genel ekonomi, teknolojik gelişmeler gibi dış risklerden en fazla etkilenen alandır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "Birim düzeyi (program/proje düzeyi): Üst yönetimin politikalarının uygulandığı ve Üniversite içinde kamu kaynaklarının kullanılmasından en üst düzeyde sorumlu olunan birimleri ifade eder. Bu düzeyde yer alan riskler, stratejik risklere göre daha kısa dönemde etkilidir. Birim düzeyinde yönetilmesi gereken risklerin sahibi birim yöneticisidir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "Alt birim/Taşra birimi düzeyi (faaliyet düzeyi): Bu düzeyde yürütülen faaliyetler, sadece birim hedeflerini gerçekleştirmeye yönelik faaliyet düzeyinde yapılan işlerdir. Dış risklerden ziyade iç risklerden etkilenir. Alt birim/taşra birimi düzeyinde yönetilmesi gereken risklerin sahibi alt birim/taşra birimi yöneticisidir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 16,
+     "gecici": false,
+     "baslik": "Risk Türünün Tespit Edilmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Riskler; stratejik risk, yasal risk, finansal risk, raporlama riski ile operasyonel risk olmak üzere beş alt kategoride sınıflandırılmıştır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Stratejik Risk: Üniversitenin kısa, orta veya uzun vadede belirlemiş olduğu vizyon, misyon, amaç ve hedefleri doğrudan ve dolaylı bir şekilde olumsuz etkileyebilecek risklerdir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Yasal Risk: Kanunların ve yasal düzenlemelerin değişmesinden kaynaklanan riskler ile yetersiz ya da yanlış bilgi ve dokümantasyon nedeniyle yaşanan yasal uyuşmazlıklar, yükümlülüklerin yerine getirilmesi konusundaki belirsizlik, düzenlemelerin yanlış yorumlanması veya personelin bu yükümlülükleri zamanında yerine getirmemesinden kaynaklanan risklerdir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Ekonomik/Mali Risk: Finansal kayıp olasılığı taşıyan tehditleri ve zayıflıkları ifade etmekte olup, mali konularda olumsuz bir etkiye neden olabilecek potansiyel olay, koşul ya da durumlardan oluşur.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d) Operasyonel/Faaliyet Riski: Birim amaç ve hedeflerini gerçekleştirmeye yönelik faaliyet riskleridir. Yetersiz sistemlerden, süreçlerden veya çalışanlardan kaynaklanabilecek kayıpların gerçekleşme riskidir. İş süreçleri, sistemler, faaliyetler ve işlemlerdeki hatalar, verimsizlikler, ihmaller, suistimaller, hileler, kapasite sorunları bu kapsamda ele alınır.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e) Yasal, Ekonomik/mali ile operasyonel risklerden stratejik hedefleri etkileme olasılığı olan riskler aynı zamanda stratejik risk olarak kaydedilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 17,
+     "gecici": false,
+     "baslik": "Risklerin Değerlendirilmesi",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Belirlenen riskler, riskin hedefe etkisine ve ortaya çıkma olasılığına göre analiz edilip, değerlendirilmelidir.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Riskin etkisi; riskin, Üniversitenin vizyon ve misyonu doğrultusunda belirlenen amaç, hedef ve faaliyetleri gerçekleştirme yeteneği üzerindeki önem derecesini ifade eder.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b)Risk olasılık puanı; riskin belirli bir zaman periyodu içinde gerçekleşme ihtimalini ifade eder.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "o)Risklerin odeğerlendirilmesi, riskler tespit edildikten sonra risklerin ölçülmesi, önceliklendirilmesi ve kaydedilmesi aşamalarını kapsamaktadır.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d) Etki ve olasılık puan durumları | ile 10 arasında puanlanarak ölçülür. 10 çok yüksek etki/olasılık puan derecesini, I çok düşük etki/olasılık puan derecesini ifade eder.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e) Risklere etki ve puanlarının verilmesi için EK-4” de yer alan Risk Değerlendirme tablosu kullanılır ve puanlar ek-5? de yer alan Risk Tespit ve Oylama Formuna kaydedilir.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "f) Risk seviyesi, Üniversitenin riske maruz kalma seviyesini ifade eder. Riskin gerçekleşme olasılığı ve etkisi için verilen puanların çarpımı ile risk seviyesi belirlenir. (yüksek, orta, düşük)",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "g) Ölçülen riskler, risk puanına göre Ek-6 da yer alan matrise konumlandırılarak önceliklendirilir.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "h) Riskler, nitel ve nicel veriler bir arada kullanılarak değerlendirilir.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "ı) Risk değerlendirmesi ile söz konusu risk seviyesi dikkate alınarak, Üniversitenin risk iştahı çerçevesinde riskin kabul edilip edilemeyeceğine karar verilir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 4,
+   "baslik": "DÖRDÜNCÜ BÖLÜM",
+   "altBaslik": "",
+   "maddeler": [
+    {
+     "no": 18,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Risk iştahı çerçevesinde; her bir cevabın riskin olasılığı ve etkisi üzerindeki tesirini değerlendirmek, maliyetini ve faydasını dikkate almak suretiyle kontroller ve risk eylem planları belirlenir. Üniversitenin risklere cevap verme konusundaki tutumu aşağıdaki gibidir:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Risklere; kabul etme, azaltma, paylaşma veya kaçınma yöntemlerinden biri ile cevap verilir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Risk iştahı doğrultusunda temel olarak kalıntı risklerin kabul edilebileceği seviyeler konu bazında Ek-7? de belirtilmiştir. Ek-6 da yer alan risk haritasında puanına göre konumlandırılıp önceliklendirilen risklerin, kalıntı riski, risk iştahında belirtilen seviyenin üzerinde ise, risklere cevap verme yöntemlerinden biri ya da bir kaçı ile yönetilecektir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Kalıntı riski, belirlenmiş olan risk iştahı seviyesi altında kalsa da stratejik veya birim amaç ve hedeflerini doğrudan etkileyebilecek kilit riskler, riske cevap verme yöntemleri ile yönetilmelidir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d) Belirlenen her seviyedeki risk için mevcut kontrollerin tespit edilmesi, kayıt edilmesi ve kalıntı risk seviyesinin tespit edilmesi zorunludur.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e) Mevcut kontroller dikkate alındıktan sonra, , bu belgede belirlenmiş olan risk iştahı içerisinde kalmak üzere birimler tarafından belirlenen risk iştahı seviyesini geçen kalıntı riskler için riske cevap verme yöntemlerinin tekrar değerlendirilmesi ve risk seviyesini azaltmak için uygun cevap verme yöntemine karar verilmesi temel prensiptir.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 19,
+     "gecici": false,
+     "baslik": "Risk Kontrol Yöntemleri",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Şiddetini azaltma kararı verilen riskler için uygulanan/uygulanacak kontrol yönteminin tespit edilmesinde aşağıdaki kriterler dikkate alınır:",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "a) Kontroller, Üniversitenin her türlü plan ve programı ile mali ve mali olmayan tüm iş ve işlemlerinin ayrılmaz bir parçasıdır. Bu nedenle Üniversitenin her bir fonksiyonunu ve yönetim düzeyini kapsayacak şekilde tasarlanır ve uygulanır.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "b) Kontroller, seçilen risk cevaplarının başarılmasına yardımcı olacak şekilde tesis edilir ve yürütülür.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "c) Kontrol yöntemi; kontrol faaliyeti ve risk eylem planı olarak belirlenir. Risklerin etki ve/veya olasılık puan seviyelerini azaltmaya yönelik olarak; hâlihazırda uygulanmakta olan faaliyetler kontrol faaliyetleri, belirli süre içinde gerekli hazırlıklar yapılarak gelecekte belirlenen bir tarihte uygulamaya alınmak üzere planlanan eylemlere risk eylem planı adı verilir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "d) Kontroller; kontrolün işlevi, otomasyon seviyesi ve önem derecesine göre değerlendirilerek üç ayrı sınıflandırmaya tabi tutulur. Her bir kontrol EK-8'de yer alan kriterler doğrultusunda sınıflandırılarak kayıt edilir.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "e) Belirlenen her bir kontrolün sıklığı ve kontrolün sorumlusu tespit edilir ve kontrolle ilişkilendirilerek kayıt edilir.",
+       "bentler": []
+      },
+      {
+       "no": 7,
+       "metin": "f) Mevcut kontrollerin riskin şiddetini azaltmak konusunda yeterli olmadığı ve kalıntı risk seviyesinin risk iştahının üzerinde olduğunun tespit edilmesi halinde risk eylemleri planlanarak, makul bir süre içinde uygulamaya alınması sağlanır.",
+       "bentler": []
+      },
+      {
+       "no": 8,
+       "metin": "g) Risk eylem planları; yapılması planlanan eylemin türüne göre bilgi teknolojileri, süreç, organizasyon, yönerge/talimat/rehber olarak dört farklı şekilde sınıflandırılır. Planlanan eylemin, bir otomasyon sistemini içermesi halinde, bilgi teknolojileri; yeni bir iş akışı oluşturulmasını ya da iş akışının revizesini gerektirmesi halinde, süreç; organizasyon yapısında bir değişikliği (yeni birim kurulması, görev tanımı değişikliği vb) gerektirmesi halinde, organizasyon; yönlendirici bir kontrol faaliyeti içermesi halinde; yönerge/talimat/rehber olarak sınıflandırılır.",
+       "bentler": []
+      },
+      {
+       "no": 9,
+       "metin": "h) Planlanan risk eylemleri; eylemin tanımı, kaynak ihtiyacı, çalışmanın başlangıç ve bitiş tarihleri, eylemin yerine getirilmesinden kimin sorumlu olduğu ve önem derecesi belirlenerek kayıt edilir.",
+       "bentler": []
+      },
+      {
+       "no": 10,
+       "metin": "i) Risk eylem planları, belirlenen tarihe kadar gerekli alt yapı çalışmaları tamamlanarak kontrol faaliyeti haline getirilir ve risk üzerine kontrol olarak kayıt edilir.",
+       "bentler": []
+      },
+      {
+       "no": 11,
+       "metin": "jJ) Kontrol yöntemlerine ve uygulanacak kontrolün seviyesine karar verilirken; kontrolün riskin etki ve/veya olasılığı üzerindeki etki derecesi, uygulanabilirliği, fayda ve maliyet dengesi, etkililik, ekonomik ve verimlilik kriterleri doğrultusunda değerlendirilerek en uygun ve işlevsel yöntemin seçilmesi sağlanır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  },
+  {
+   "sira": 5,
+   "baslik": "BEŞİNCİ BÖLÜM",
+   "altBaslik": "Bilgi, İletişim, İzleme ve Raporlama Süreci",
+   "maddeler": [
+    {
+     "no": 20,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(a) Üniversite İç Kontrol ve Risk Yönetimi Sürecinde yapılan her çalışma periyodik olarak izlenir ve raporlanır.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "(b) Üniversitenin süreçleri ile ilişkili olan, kurum içi ve dışı kaynaklardan elde edilen her türlü nicel ve nitel veriyi üreten veya depolayan yönetim bilgi sistemleri Risk Yönetimi Sürecinin bir parçasıdır. Dolayısıyla yönetim bilgi sistemlerindeki tüm verilerin sürekli olarak, güncel, ulaşılabilir ve raporlanabilir şekilde tutulması zorunludur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 21,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Üniversite risk izleme ve raporlama süreci; belirli hiyerarşik raporlama kuralları ve kanalları aracılığı ile süreçte görev alan her bir personelden başlayarak Rektör'e kadar uzanan bilgi ve iletişim ağını kapsar.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 22,
+     "gecici": false,
+     "baslik": "",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "a) Alt süreçlerde görev alan her bir personel faaliyetlerini yürütürken tespit ettiği/karşılaştığı riskleri ve kontrol zaafiyetlerini ve kontrol önerilerini Alt Birim Risk Koordinatörüne, raporlar.",
+       "bentler": []
+      },
+      {
+       "no": 2,
+       "metin": "b) Birim Risk Koordinatörü, Alt Birim Risk Koordinatörü tarafından kendisine raporlanan riskleri, birim yöneticisinin uygun görüşünü alarak İdare Risk Koordinatörüne iletir.",
+       "bentler": []
+      },
+      {
+       "no": 3,
+       "metin": "c) Bu raporlar aynı zamanda Strateji Geliştirme Daire Başkanlığına iletilir.",
+       "bentler": []
+      },
+      {
+       "no": 4,
+       "metin": "d) Birim Yöneticileri ve Birim Risk Koordinatörlerince risk ve kontroller ile risk eylem planlarının gerçekleşme durumları her seviyedeki risk için düzenli olarak izlenir.",
+       "bentler": []
+      },
+      {
+       "no": 5,
+       "metin": "e) Üniversite Risk Yönetimi Süreci, bu yönergede yer alan risk yönetimi aktörleri tarafından yıllık olarak yapılacak raporlamalarla izlenir ve değerlendirilir. Tüm raporlamalarda, ek-9” daki Konsolide risk raporu formu kullanılır.",
+       "bentler": []
+      },
+      {
+       "no": 6,
+       "metin": "f) Hazırlanan tüm raporlar ile risk yönetimine ilişkin tüm bilgi ve belgeler İTÜ kovan üzerinden paylaşılacaktır.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 23,
+     "gecici": false,
+     "baslik": "Hüküm Bulunmayan Haller",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "(1) Bu Yönergede hüküm bulunmayan hallerde, 5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu ve ilgili mevzuat hükümlerine uyulur.",
+       "bentler": []
+      }
+     ],
+     "atiflar": [
+      {
+       "tip": "sayili",
+       "ham": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu",
+       "no": "5018",
+       "ad": "Kamu Mali Yönetimi ve Kontrol Kanunu",
+       "kaynakMadde": 23
+      }
+     ]
+    },
+    {
+     "no": 24,
+     "gecici": false,
+     "baslik": "Yürürlük",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu yönerge Üniversite Senatosu tarafından kabulü tarihinden itibaren yürürlüğe girer.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    },
+    {
+     "no": 25,
+     "gecici": false,
+     "baslik": "Yürütme",
+     "fikralar": [
+      {
+       "no": 1,
+       "metin": "Bu Yönerge hükümleri, Rektör tarafından yürütülür.",
+       "bentler": []
+      }
+     ],
+     "atiflar": []
+    }
+   ]
+  }
+ ],
+ "atiflar": [
+  {
+   "tip": "sayili",
+   "ham": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu",
+   "no": "5018",
+   "ad": "Kamu Mali Yönetimi ve Kontrol Kanunu",
+   "kaynakMadde": 3
+  },
+  {
+   "tip": "sayili",
+   "ham": "5018 sayılı Kamu Mali Yönetimi ve Kontrol Kanunu",
+   "no": "5018",
+   "ad": "Kamu Mali Yönetimi ve Kontrol Kanunu",
+   "kaynakMadde": 23
+  }
+ ]
+}

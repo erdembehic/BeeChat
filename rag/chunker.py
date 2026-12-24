@@ -117,7 +117,7 @@ def load_chunks(parsed_dir: Path, tur: str) -> list[Chunk]:
         data = json.loads(pf.read_text(encoding="utf-8"))
         meta_base = data["meta"]
         senato = tur == "senato"
-        doc_tur = meta_base["tur"] if senato else tur  # "esas" (Senato kararı) | "rehber" (enstitü web sayfası)
+        doc_tur = meta_base["tur"] if senato else tur  # "esas" (Senato kararı) | "rehber" (web sayfası) | "yok" (YÖK yönetmeliği) | "yonetmelik" (eski RG)
         law = str(meta_base["mevzuatNo"])
         title = meta_base["baslik"]
         if tur == "yonetmelik" and not title.startswith("İSTANBUL TEKNİK ÜNİVERSİTESİ"):
