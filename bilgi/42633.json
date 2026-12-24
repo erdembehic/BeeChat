@@ -747,7 +747,183 @@
    "sorular": []
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "42633_madde_1#1",
+   "b": "42633_madde_4#5",
+   "tur": "tanim",
+   "kanit": "diplo yönel"
+  },
+  {
+   "a": "42633_madde_10#1",
+   "b": "42633_madde_10#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42633_madde_10#1",
+   "b": "42633_madde_6#2",
+   "tur": "tanim",
+   "kanit": "başın yükse"
+  },
+  {
+   "a": "42633_madde_10#3",
+   "b": "42633_madde_10#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42633_madde_10#5",
+   "b": "42633_madde_10#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42633_madde_10#6",
+   "b": "42633_madde_10#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42633_madde_12#1",
+   "b": "42633_madde_12#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "42633_madde_12#1",
+   "b": "42633_madde_12#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "42633_madde_12#2",
+   "b": "42633_madde_12#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42633_madde_12#3",
+   "b": "2547_madde_44#6",
+   "tur": "tanim",
+   "kanit": "hazır eğiti"
+  },
+  {
+   "a": "42633_madde_2#1",
+   "b": "42633_madde_2#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42633_madde_5#1",
+   "b": "42633_madde_10#3",
+   "tur": "sonraki",
+   "kanit": "hazır progr"
+  },
+  {
+   "a": "42633_madde_5#1",
+   "b": "42633_madde_10#6",
+   "tur": "sonraki",
+   "kanit": "hazır progr"
+  },
+  {
+   "a": "42633_madde_5#1",
+   "b": "42633_madde_2#1",
+   "tur": "tanim",
+   "kanit": "hazır progr"
+  },
+  {
+   "a": "42633_madde_5#1",
+   "b": "42633_madde_5#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42633_madde_5#2",
+   "b": "42633_madde_1#1",
+   "tur": "tanim",
+   "kanit": "ortak lisan"
+  },
+  {
+   "a": "42633_madde_5#2",
+   "b": "42633_madde_10#3",
+   "tur": "sonraki",
+   "kanit": "kabul edild"
+  },
+  {
+   "a": "42633_madde_5#2",
+   "b": "42633_madde_7#3",
+   "tur": "sonraki",
+   "kanit": "kabul edild"
+  },
+  {
+   "a": "42633_madde_6#1",
+   "b": "42633_madde_5#1",
+   "tur": "tanim",
+   "kanit": "bilgi yeter"
+  },
+  {
+   "a": "42633_madde_7#4",
+   "b": "42633_madde_7#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42633_madde_7#4",
+   "b": "42633_madde_7#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42633_madde_8#1",
+   "b": "42633_madde_8#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42633_madde_8#1",
+   "b": "42633_madde_8#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42633_madde_8#4",
+   "b": "42633_madde_8#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42633_madde_8#4",
+   "b": "42633_madde_8#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42633_madde_9#2",
+   "b": "42633_madde_9#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42633_madde_9#2",
+   "b": "42633_madde_9#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42633_madde_9#3",
+   "b": "42633_madde_9#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42633_madde_9#3",
+   "b": "42633_madde_9#8",
+   "tur": "istisna"
+  },
+  {
+   "a": "42633_madde_9#4",
+   "b": "42633_madde_9#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42633_madde_9#4",
+   "b": "42633_madde_9#7",
+   "tur": "istisna"
+  },
+  {
+   "a": "42633_madde_9#5",
+   "b": "42633_madde_9#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42633_madde_9#6",
+   "b": "42633_madde_9#7",
+   "tur": "sonraki"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "çift diplomaya yönelik uluslararası ortak lisans programı (UOLP) İngilizce hazırlık programı",

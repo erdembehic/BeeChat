@@ -810,7 +810,151 @@
    "sorular": []
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "39066_madde_10#1",
+   "b": "39066_madde_10#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "39066_madde_10#1",
+   "b": "39066_madde_10#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "39066_madde_10#1",
+   "b": "39066_madde_10#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "39066_madde_10#4",
+   "b": "39066_madde_10#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "39066_madde_10#4",
+   "b": "39066_madde_10#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "39066_madde_10#5",
+   "b": "2547_madde_54#112",
+   "tur": "paralel",
+   "kanit": "yönün çoğun"
+  },
+  {
+   "a": "39066_madde_10#5",
+   "b": "2547_madde_54#95",
+   "tur": "paralel",
+   "kanit": "yönün çoğun"
+  },
+  {
+   "a": "39066_madde_10#5",
+   "b": "39066_madde_10#6",
+   "tur": "istisna"
+  },
+  {
+   "a": "39066_madde_11#1",
+   "b": "2547_madde_14#1",
+   "tur": "paralel",
+   "kanit": "karar almak"
+  },
+  {
+   "a": "39066_madde_11#1",
+   "b": "2547_madde_17#1",
+   "tur": "paralel",
+   "kanit": "öğret bilim"
+  },
+  {
+   "a": "39066_madde_11#2",
+   "b": "2547_madde_14#4",
+   "tur": "paralel",
+   "kanit": "takvi incel"
+  },
+  {
+   "a": "39066_madde_4#1",
+   "b": "39066_madde_6#5",
+   "tur": "tanim",
+   "kanit": "türkç öğret"
+  },
+  {
+   "a": "39066_madde_4#5",
+   "b": "39066_madde_5#4",
+   "tur": "tanim",
+   "kanit": "tespi sınav"
+  },
+  {
+   "a": "39066_madde_4#5",
+   "b": "39066_madde_6#2",
+   "tur": "tanim",
+   "kanit": "öğren istey"
+  },
+  {
+   "a": "39066_madde_4#7",
+   "b": "39066_madde_5#4",
+   "tur": "tanim",
+   "kanit": "yeter belge"
+  },
+  {
+   "a": "39066_madde_6#3",
+   "b": "39066_madde_5#4",
+   "tur": "paralel",
+   "kanit": "serti verme"
+  },
+  {
+   "a": "39066_madde_6#4",
+   "b": "39066_madde_5#1",
+   "tur": "paralel",
+   "kanit": "tekni geliş"
+  },
+  {
+   "a": "39066_madde_8#1",
+   "b": "39066_madde_8#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "39066_madde_8#1",
+   "b": "39066_madde_8#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "39066_madde_8#1",
+   "b": "39066_madde_8#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "39066_madde_8#2",
+   "b": "2547_madde_8#17",
+   "tur": "paralel",
+   "kanit": "süres dolan"
+  },
+  {
+   "a": "39066_madde_8#3",
+   "b": "2547_madde_66#18",
+   "tur": "paralel",
+   "kanit": "görev alına"
+  },
+  {
+   "a": "39066_madde_8#3",
+   "b": "39066_madde_8#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "39066_madde_8#4",
+   "b": "39066_madde_8#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "39066_madde_8#5",
+   "b": "39066_madde_8#6",
+   "tur": "istisna"
+  },
+  {
+   "a": "39066_madde_8#5",
+   "b": "39066_madde_8#7",
+   "tur": "sonraki"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "İTÜ TÖMER",

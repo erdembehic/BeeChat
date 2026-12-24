@@ -962,7 +962,312 @@
    ]
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "42634_madde_10#1",
+   "b": "42634_madde_10#16",
+   "tur": "derece"
+  },
+  {
+   "a": "42634_madde_10#10",
+   "b": "42634_madde_10#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42634_madde_10#10",
+   "b": "42634_madde_10#12",
+   "tur": "istisna"
+  },
+  {
+   "a": "42634_madde_10#10",
+   "b": "42634_madde_10#3",
+   "tur": "derece",
+   "kanit": "progr progr"
+  },
+  {
+   "a": "42634_madde_10#10",
+   "b": "42634_madde_10#6",
+   "tur": "derece",
+   "kanit": "progr progr"
+  },
+  {
+   "a": "42634_madde_10#10",
+   "b": "42634_madde_10#8",
+   "tur": "derece",
+   "kanit": "progr progr"
+  },
+  {
+   "a": "42634_madde_10#11",
+   "b": "42634_madde_10#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42634_madde_10#12",
+   "b": "42634_madde_10#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42634_madde_10#12",
+   "b": "42634_madde_10#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42634_madde_10#13",
+   "b": "42634_madde_10#16",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42634_madde_10#13",
+   "b": "42634_madde_9#6",
+   "tur": "paralel",
+   "kanit": "sınav gireb"
+  },
+  {
+   "a": "42634_madde_10#14",
+   "b": "42634_madde_10#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42634_madde_10#16",
+   "b": "42634_madde_10#17",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42634_madde_10#16",
+   "b": "42634_madde_9#6",
+   "tur": "paralel",
+   "kanit": "aynı eğiti"
+  },
+  {
+   "a": "42634_madde_10#17",
+   "b": "42634_madde_10#18",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42634_madde_10#2",
+   "b": "42634_madde_10#12",
+   "tur": "tanim"
+  },
+  {
+   "a": "42634_madde_10#3",
+   "b": "42634_madde_10#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42634_madde_10#3",
+   "b": "42634_madde_10#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42634_madde_10#3",
+   "b": "42634_madde_10#6",
+   "tur": "derece"
+  },
+  {
+   "a": "42634_madde_10#3",
+   "b": "42634_madde_10#8",
+   "tur": "derece"
+  },
+  {
+   "a": "42634_madde_10#5",
+   "b": "42634_madde_10#7",
+   "tur": "derece"
+  },
+  {
+   "a": "42634_madde_10#5",
+   "b": "42634_madde_10#9",
+   "tur": "derece"
+  },
+  {
+   "a": "42634_madde_10#6",
+   "b": "42634_madde_10#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42634_madde_10#6",
+   "b": "42634_madde_10#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42634_madde_10#6",
+   "b": "42634_madde_10#8",
+   "tur": "paralel",
+   "kanit": "takdi güz"
+  },
+  {
+   "a": "42634_madde_10#8",
+   "b": "42634_madde_10#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42634_madde_10#8",
+   "b": "42634_madde_10#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42634_madde_11#1",
+   "b": "2547_madde_44#27",
+   "tur": "istisna",
+   "kanit": "ücret ödeme"
+  },
+  {
+   "a": "42634_madde_11#1",
+   "b": "2547_madde_44#8",
+   "tur": "sonraki",
+   "kanit": "kayıt yenil"
+  },
+  {
+   "a": "42634_madde_11#1",
+   "b": "2547_madde_46#15",
+   "tur": "sonraki",
+   "kanit": "ücret ödeme"
+  },
+  {
+   "a": "42634_madde_12#2",
+   "b": "42634_madde_12#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "42634_madde_12#3",
+   "b": "42634_madde_12#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42634_madde_2#1",
+   "b": "42634_madde_5#2",
+   "tur": "istisna",
+   "kanit": "lisan progr"
+  },
+  {
+   "a": "42634_madde_5#1",
+   "b": "42634_madde_5#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42634_madde_5#1",
+   "b": "42634_madde_6#5",
+   "tur": "istisna",
+   "kanit": "lisan öğren"
+  },
+  {
+   "a": "42634_madde_5#1",
+   "b": "42634_madde_7#1",
+   "tur": "istisna",
+   "kanit": "dil sınav"
+  },
+  {
+   "a": "42634_madde_5#1",
+   "b": "42634_madde_7#2",
+   "tur": "sonraki",
+   "kanit": "ingil dil"
+  },
+  {
+   "a": "42634_madde_6#1",
+   "b": "42634_madde_5#1",
+   "tur": "tanim",
+   "kanit": "bilgi yeter"
+  },
+  {
+   "a": "42634_madde_6#1",
+   "b": "42634_madde_6#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "42634_madde_6#1",
+   "b": "42634_madde_7#1",
+   "tur": "tanim",
+   "kanit": "yeter senat"
+  },
+  {
+   "a": "42634_madde_6#2",
+   "b": "42634_madde_5#1",
+   "tur": "tanim",
+   "kanit": "ingil dil"
+  },
+  {
+   "a": "42634_madde_6#2",
+   "b": "42634_madde_5#2",
+   "tur": "sonraki",
+   "kanit": "dil düzey"
+  },
+  {
+   "a": "42634_madde_6#2",
+   "b": "42634_madde_6#5",
+   "tur": "istisna"
+  },
+  {
+   "a": "42634_madde_6#2",
+   "b": "42634_madde_7#2",
+   "tur": "sonraki",
+   "kanit": "ingil dil"
+  },
+  {
+   "a": "42634_madde_6#3",
+   "b": "42634_madde_6#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42634_madde_6#4",
+   "b": "42634_madde_6#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "42634_madde_7#3",
+   "b": "42634_madde_7#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42634_madde_7#4",
+   "b": "42634_madde_7#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42634_madde_8#1",
+   "b": "42634_madde_8#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42634_madde_8#1",
+   "b": "42634_madde_8#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42634_madde_9#1",
+   "b": "2547_madde_44#6",
+   "tur": "paralel",
+   "kanit": "iki yıldı"
+  },
+  {
+   "a": "42634_madde_9#3",
+   "b": "42634_madde_9#10",
+   "tur": "istisna"
+  },
+  {
+   "a": "42634_madde_9#4",
+   "b": "42634_madde_9#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42634_madde_9#4",
+   "b": "42634_madde_9#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42634_madde_9#4",
+   "b": "42634_madde_9#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42634_madde_9#7",
+   "b": "42634_madde_9#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "42634_madde_9#8",
+   "b": "42634_madde_9#9",
+   "tur": "sonraki"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "ön lisans/lisans İngilizce hazırlık programı",

@@ -128,6 +128,25 @@ python tools/validate_llm.py --model <id>        # madde bazlı atomik denetim �
 
 ---
 
+## Bilgi katmanı: kurallar, öğrenci soruları ve bağlar (`bilgi/`)
+
+Mevzuat değişince elle kural yazılmaz; katman belgelerden yeniden üretilir (1104 madde, 5810 kural, 4923 öğrenci sorusu,
+531 maddeler arası bağ):
+
+```bash
+python tools/build_knowledge.py                 # yalnızca metni değişen maddeler yeniden işlenir
+python tools/build_knowledge.py --belge 22644   # tek belge
+python -m rag.run_index                         # yeni öğrenci sorularını indekse ekler
+```
+
+- **Kural:** koşul → sonuç → istisna → aynen alıntı. Alıntısı maddede geçmeyen ya da metinde olmayan sayı içeren kural atılır.
+- **Bağ:** "21 inci madde" gibi atıflar metinden kesin kuralla çıkarılır; istisna, sonraki aşama ve tanım bağlarını model
+  önerir, metinde kanıtı (atıf ya da nadir ortak kavram) olmayanı elenir. Yanıta giren her zaman maddenin kendi cümlesidir.
+- **Öğrenci soruları** maddeyi aday yapar, sıralamayı değiştirmez. **Kapsam** (`kapsam.json`) hangi belgenin hangi programa
+  ait olduğunu belgenin adı, kapsamı ve sorularından türetir.
+- Elle yazılmış tek liste `rag/jargon.py`: öğrenci sözü → resmî terim ("harç" → katkı payı). Kural içermez, yalnızca aramada
+  kullanılır.
+
 ## Veri kaynağı: İTÜ yönetmelikleri
 
 Kaynak: [mevzuat.gov.tr](https://www.mevzuat.gov.tr)

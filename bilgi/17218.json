@@ -434,7 +434,44 @@
    "sorular": []
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "17218_madde_5#1",
+   "b": "17218_madde_5#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "17218_madde_5#1",
+   "b": "17218_madde_5#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "17218_madde_5#2",
+   "b": "17218_madde_6#2",
+   "tur": "tanim",
+   "kanit": "senat onayl"
+  },
+  {
+   "a": "17218_madde_6#1",
+   "b": "17218_madde_6#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "17218_madde_6#2",
+   "b": "17218_madde_6#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "17218_madde_7#1",
+   "b": "17218_madde_7#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "17218_madde_8#2",
+   "b": "17218_madde_8#3",
+   "tur": "tanim"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "denizcilik fakültesi lisans",

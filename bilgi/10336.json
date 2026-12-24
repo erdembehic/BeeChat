@@ -541,7 +541,211 @@
    ]
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "10336_madde_5",
+   "b": "10336_madde_4",
+   "tur": "atif",
+   "alinti": "İTÜ Denizcilik Fakültesi'ne kayıt yaptıran ve 4 üncü madde kapsamı dı­şında kalan öğrenciler eğitim ve öğretim yılı başında, Üniversite Senatosu'nca ilan edilen ta­rihte İTÜ Dil ve İnkılap Tarihi Bölümü tarafından hazırlanan ve uygulanan İngilizce yeterlik sınavına alınırlar"
+  },
+  {
+   "a": "10336_madde_10#1",
+   "b": "10336_madde_8#3",
+   "tur": "sonraki",
+   "kanit": "fakül lisan"
+  },
+  {
+   "a": "10336_madde_10#1",
+   "b": "10336_madde_9#11",
+   "tur": "sonraki",
+   "kanit": "fakül lisan"
+  },
+  {
+   "a": "10336_madde_2#1",
+   "b": "10336_madde_5#2",
+   "tur": "sonraki",
+   "kanit": "takip edebi"
+  },
+  {
+   "a": "10336_madde_3#1",
+   "b": "10336_madde_4#2",
+   "tur": "istisna",
+   "kanit": "lisan öğren"
+  },
+  {
+   "a": "10336_madde_3#2",
+   "b": "10336_madde_9#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "10336_madde_4#1",
+   "b": "10336_madde_3#1",
+   "tur": "tanim",
+   "kanit": "itü senat"
+  },
+  {
+   "a": "10336_madde_4#1",
+   "b": "10336_madde_9#5",
+   "tur": "istisna"
+  },
+  {
+   "a": "10336_madde_4#2",
+   "b": "10336_madde_9#5",
+   "tur": "istisna"
+  },
+  {
+   "a": "10336_madde_5#1",
+   "b": "10336_madde_4#1",
+   "tur": "istisna",
+   "kanit": "atıf"
+  },
+  {
+   "a": "10336_madde_5#1",
+   "b": "10336_madde_5#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "10336_madde_5#2",
+   "b": "10336_madde_9#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "10336_madde_6#1",
+   "b": "10336_madde_9#14",
+   "tur": "sonraki",
+   "kanit": "öğren itü"
+  },
+  {
+   "a": "10336_madde_6#1",
+   "b": "10336_madde_9#9",
+   "tur": "sonraki",
+   "kanit": "öğren itü"
+  },
+  {
+   "a": "10336_madde_6#2",
+   "b": "10336_madde_9#14",
+   "tur": "sonraki",
+   "kanit": "öğren itü"
+  },
+  {
+   "a": "10336_madde_6#2",
+   "b": "10336_madde_9#9",
+   "tur": "sonraki",
+   "kanit": "öğren itü"
+  },
+  {
+   "a": "10336_madde_7#2",
+   "b": "10336_madde_7#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "10336_madde_7#2",
+   "b": "10336_madde_7#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "10336_madde_7#2",
+   "b": "10336_madde_9#10",
+   "tur": "sonraki",
+   "kanit": "yaz yarıy"
+  },
+  {
+   "a": "10336_madde_7#2",
+   "b": "10336_madde_9#8",
+   "tur": "sonraki",
+   "kanit": "yaz yarıy"
+  },
+  {
+   "a": "10336_madde_7#3",
+   "b": "10336_madde_7#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "10336_madde_7#3",
+   "b": "10336_madde_9#10",
+   "tur": "sonraki",
+   "kanit": "yaz yarıy"
+  },
+  {
+   "a": "10336_madde_7#3",
+   "b": "10336_madde_9#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "10336_madde_7#3",
+   "b": "10336_madde_9#8",
+   "tur": "sonraki",
+   "kanit": "yaz yarıy"
+  },
+  {
+   "a": "10336_madde_7#4",
+   "b": "10336_madde_9#10",
+   "tur": "sonraki",
+   "kanit": "yaz yarıy"
+  },
+  {
+   "a": "10336_madde_7#4",
+   "b": "10336_madde_9#8",
+   "tur": "sonraki",
+   "kanit": "yaz yarıy"
+  },
+  {
+   "a": "10336_madde_8#1",
+   "b": "10336_madde_8#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "10336_madde_8#3",
+   "b": "10336_madde_9#11",
+   "tur": "tanim",
+   "kanit": "yönet inci"
+  },
+  {
+   "a": "10336_madde_9#1",
+   "b": "10336_madde_9#3",
+   "tur": "derece"
+  },
+  {
+   "a": "10336_madde_9#11",
+   "b": "10336_madde_9#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "10336_madde_9#2",
+   "b": "10336_madde_9#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "10336_madde_9#4",
+   "b": "10336_madde_9#12",
+   "tur": "paralel"
+  },
+  {
+   "a": "10336_madde_9#5",
+   "b": "10336_madde_9#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "10336_madde_9#6",
+   "b": "10336_madde_9#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "10336_madde_9#8",
+   "b": "10336_madde_9#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "10336_madde_9#8",
+   "b": "10336_madde_9#13",
+   "tur": "tanim"
+  },
+  {
+   "a": "10336_madde_9#9",
+   "b": "10336_madde_9#14",
+   "tur": "paralel"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "İTÜ Denizcilik Fakültesi lisans öğrencileri",

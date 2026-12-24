@@ -18,9 +18,8 @@ from .lexical import stems
 
 DIR = Path(os.environ.get("BILGI_DIR", Path(__file__).resolve().parent.parent / "bilgi"))
 # Ekranda gösterilen ilişki adları; önem sırasıyla
-RELATION = {"istisna": "istisna ya da ek koşul", "-istisna": "istisna ya da ek koşul", "sonraki": "sürecin diğer aşaması",
-            "-sonraki": "sürecin diğer aşaması", "tanim": "tanım", "-tanim": "tanım",
-            "paralel": "diğer belgedeki karşılığı"}
+RELATION = {"istisna": "istisna ya da ek koşul", "-istisna": "istisna ya da ek koşul", "paralel": "benzer hüküm",
+            "sonraki": "sürecin diğer aşaması", "-sonraki": "sürecin diğer aşaması", "tanim": "tanım", "-tanim": "tanım"}
 
 
 @dataclass
@@ -44,16 +43,16 @@ class Knowledge:
         words = _words(question)
         return not any(_has(words, key) for key in keys)
 
-    def related(self, article: str, limit: int = 4) -> list[dict]:
+    def related(self, article: str, limit: int = 5) -> list[dict]:
         """Maddeyle birlikte okunması gereken diğer maddeler: ilişkisi ve kendi sözüyle ilgili hüküm."""
         found: dict[str, tuple[str, str]] = {}
         order = list(RELATION)
         near = [(order.index(kind), b, kind) for rid, _ in self.quotes.get(article, []) for b, kind in self.links.get(rid, [])
                 if _article(b) != article and kind in RELATION]
+        for b, sentence in self.refs.get(article, []):  # metindeki açık atıf kesindir, önce gelir
+            found.setdefault(b, ("bu maddede atıf yapılıyor", sentence))
         for _, b, kind in sorted(near):
             found.setdefault(_article(b), (RELATION[kind], self.rules[b]["alinti"]))
-        for b, sentence in self.refs.get(article, []):
-            found.setdefault(b, ("bu maddede atıf yapılıyor", sentence))
         return [{"belge": self.labels[b][0], "madde": self.labels[b][1], "iliski": how, "alinti": quote}
                 for b, (how, quote) in list(found.items())[:limit] if b in self.labels]
 
