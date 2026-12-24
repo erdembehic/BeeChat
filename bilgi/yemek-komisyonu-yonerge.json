@@ -1,6 +1,733 @@
 {
  "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ YEMEK HİZMETLERİ ÖĞRENCİ DENETİM KOMİSYONU YÖNERGESİ",
- "maddeler": {},
+ "maddeler": {
+  "yemek-komisyonu-yonerge_madde_1": {
+   "hash": "9d9aa4573681",
+   "etiket": "Madde 1",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Yemek Hizmetleri Öğrenci Denetim Komisyonu",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi'nde sunulan yemek hizmetlerinin kalitesinin artırılması, memnuniyetin sağlanması, hizmetlerin düzenli olarak izlenmesi ve iyileştirilmesine katkıda bulunmak amacıyla kurulur",
+     "istisna": "",
+     "alinti": "Bu yönergenin amacı; İstanbul Teknik Üniversitesinde sunulan yemek hizmetlerinin kalitesinin artırılması, memnuniyetin sağlanması, hizmetlerin düzenli olarak izlenmesi ve iyileştirilmesine katkıda bulunmak amacıyla kurulan Yemek Hizmetleri Öğrenci Denetim Komisyonu’nun kuruluş, görev, yetki ve sorumlulukları ile çalışma usul ve esaslarını düzenlemektir."
+    },
+    {
+     "kime": "Yemek Hizmetleri Öğrenci Denetim Komisyonu",
+     "kosul": "",
+     "sonuc": "Kuruluş, görev, yetki ve sorumlulukları ile çalışma usul ve esasları düzenlenir",
+     "istisna": "",
+     "alinti": "Bu yönergenin amacı; İstanbul Teknik Üniversitesinde sunulan yemek hizmetlerinin kalitesinin artırılması, memnuniyetin sağlanması, hizmetlerin düzenli olarak izlenmesi ve iyileştirilmesine katkıda bulunmak amacıyla kurulan Yemek Hizmetleri Öğrenci Denetim Komisyonu’nun kuruluş, görev, yetki ve sorumlulukları ile çalışma usul ve esaslarını düzenlemektir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yemek denetim komitesi ne işe yarar?",
+     "kural": 1
+    },
+    {
+     "soru": "Yemek hizmetleri nasıl izlenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Komiteye kimler dahil olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Komite ne yapmaya yetkili?",
+     "kural": 2
+    }
+   ]
+  },
+  "yemek-komisyonu-yonerge_madde_2": {
+   "hash": "fce1075043e0",
+   "etiket": "Madde 2",
+   "baslik": "Kapsam",
+   "kurallar": [
+    {
+     "kime": "Öğrenci Denetim Komisyonu",
+     "kosul": "İstanbul Teknik Üniversitesine bağlı tüm kampüslerde faaliyet gösteren yemekhanelerde sunulan hizmetlerin öğrenci gözünden değerlendirilmesi ve denetlenmesi",
+     "sonuc": "Bu yönerge, Öğrenci Denetim Komisyonu’nun çalışma esaslarını kapsar",
+     "istisna": "",
+     "alinti": "Bu yönerge, İstanbul Teknik Üniversitesine bağlı tüm kampüslerde faaliyet gösteren yemekhanelerde sunulan hizmetlerin öğrenci gözünden değerlendirilmesini ve denetlenmesini sağlamak amacıyla kurulan Öğrenci Denetim Komisyonu’nun çalışma esaslarını kapsar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yemekhaneyi kim denetliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Hangi kampüslerde yemekhane denetimi yapılıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yemekhane hizmetleri nasıl değerlendiriliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu kurallar kim için geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "Denetim komitesi ne işe yarıyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "yemek-komisyonu-yonerge_madde_3": {
+   "hash": "54330b741d71",
+   "etiket": "Madde 3",
+   "baslik": "Tanımlar",
+   "kurallar": [
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "Üniversite: İstanbul Teknik Üniversitesi",
+     "istisna": "",
+     "alinti": "a) Üniversite: İstanbul Teknik Üniversitesini,"
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "Rektörlük: İstanbul Teknik Üniversitesi Rektörlüğü",
+     "istisna": "",
+     "alinti": "b) Rektörlük: İstanbul Teknik Üniversitesi Rektörlüğünü,"
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "SKS Daire Başkanlığı: Sağlık, Kültür ve Spor Daire Başkanlığı",
+     "istisna": "",
+     "alinti": "c) SKS Daire Başkanlığı: Sağlık, Kültür ve Spor Daire Başkanlığını,"
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "Komisyon: Yemek Hizmetleri Öğrenci Denetim Komisyonu",
+     "istisna": "",
+     "alinti": "d) Komisyon: Yemek Hizmetleri Öğrenci Denetim Komisyonu’nu,"
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "Üye: Öğrenci Denetim Komisyonu üyesi öğrenci",
+     "istisna": "",
+     "alinti": "e) Üye: Öğrenci Denetim Komisyonu üyesi öğrenciyi ifade eder."
+    }
+   ],
+   "sorular": []
+  },
+  "yemek-komisyonu-yonerge_madde_4": {
+   "hash": "7d3ee0150494",
+   "etiket": "Madde 4",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Komisyon",
+     "kosul": "",
+     "sonuc": "Gıda Mühendisliği Bölümünden 4 öğrenci, Endüstri Mühendisliği veya İşletme Mühendisliği Bölümünden 1 öğrenci ve diğer bölümlerden 4 öğrenci olmak üzere toplam 9 öğrenci ile oluşur.",
+     "istisna": "",
+     "alinti": "(1) Komisyon, Gıda Mühendisliği Bölümünden 4, Endüstri Mühendisliği veya İşletme Mühendisliği Bölümünden 1 ve diğer bölümlerden seçilecek 4 öğrenci olmak üzere toplam 9 öğrenci ile; Komisyon Başkanlığı görevini yerine getirmek üzere Rektör tarafından görevlendirilen, konuyla ilgili uzmanlık alanına sahip bir öğretim üyesinden oluşur."
+    },
+    {
+     "kime": "Komisyon",
+     "kosul": "",
+     "sonuc": "Komisyon Başkanlığı görevini yerine getirmek üzere Rektör tarafından görevlendirilen, konuyla ilgili uzmanlık alanına sahip bir öğretim üyesinden oluşur.",
+     "istisna": "",
+     "alinti": "(1) Komisyon, Gıda Mühendisliği Bölümünden 4, Endüstri Mühendisliği veya İşletme Mühendisliği Bölümünden 1 ve diğer bölümlerden seçilecek 4 öğrenci olmak üzere toplam 9 öğrenci ile; Komisyon Başkanlığı görevini yerine getirmek üzere Rektör tarafından görevlendirilen, konuyla ilgili uzmanlık alanına sahip bir öğretim üyesinden oluşur."
+    },
+    {
+     "kime": "her öğrenci üye",
+     "kosul": "",
+     "sonuc": "Yerine geçmek üzere 9 adet yedek üye seçilir.",
+     "istisna": "",
+     "alinti": "Ayrıca her öğrenci üyenin yerine geçmek üzere 9 adet yedek üye de seçilir."
+    },
+    {
+     "kime": "Komisyon’da görev yapmak isteyen öğrenciler",
+     "kosul": "başvurularının alınması, belirlenmesi ve Komisyon’un teşekkül süreçleri",
+     "sonuc": "Rektörlük tarafından yerine getirilir.",
+     "istisna": "",
+     "alinti": "(2) Komisyon’da görev yapmak isteyen öğrencilerin başvurularının alınması, belirlenmesi ve Komisyon’un teşekkül süreçleri, Rektörlük tarafından yerine getirilir."
+    },
+    {
+     "kime": "Rektörlük",
+     "kosul": "tüm süreçler",
+     "sonuc": "Kurumsal iletişim araçlarıyla öğrencilere duyurulur.",
+     "istisna": "",
+     "alinti": "Rektörlük tüm süreçleri kurumsal iletişim araçlarıyla öğrencilere duyurur."
+    },
+    {
+     "kime": "Denetim faaliyetlerine başlamadan önce",
+     "kosul": "Komisyon Başkanı başkanlığında bir toplantı düzenlenir",
+     "sonuc": "Üyelerin görev ve sorumluluk alanları, eğitim gördükleri bölümle uyumlu olacak şekilde açık biçimde tanımlanır.",
+     "istisna": "",
+     "alinti": "(3) Denetim faaliyetlerine başlamadan önce, Komisyon Başkanı başkanlığında bir toplantı düzenlenerek, üyelerin görev ve sorumluluk alanları, eğitim gördükleri bölümle uyumlu olacak şekilde açık biçimde tanımlanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Komisyon’da kaç öğrenci olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Komisyon başkanı kim olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Yedek üye seçilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Öğrenci başvuruları kimle ilgilenir?",
+     "kural": 4
+    },
+    {
+     "soru": "Başvurular nasıl duyurulur?",
+     "kural": 5
+    },
+    {
+     "soru": "Denetimden önce ne yapılır?",
+     "kural": 6
+    }
+   ]
+  },
+  "yemek-komisyonu-yonerge_madde_5": {
+   "hash": "b67ce6b692f1",
+   "etiket": "Madde 5",
+   "baslik": "Görev Süresi",
+   "kurallar": [
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "",
+     "sonuc": "Görev süresi bir akademik yıldır (Güz, Bahar ve Yaz Dönemleri).",
+     "istisna": "",
+     "alinti": "Komisyon üyelerinin görev süresi bir akademik yıldır (Güz, Bahar ve Yaz Dönemleri)."
+    },
+    {
+     "kime": "Komisyon üyesi",
+     "kosul": "Mazeretsiz olarak arka arkaya iki gözlem ya da toplantıya katılmayan üye",
+     "sonuc": "Komisyon Başkanı’nın teklifi ve Rektör’ün onayıyla Komisyon üyeliğinden çıkarılır.",
+     "istisna": "",
+     "alinti": "Mazeretsiz olarak arka arkaya iki gözlem ya da toplantıya katılmayan üye, Komisyon Başkanı’nın teklifi ve Rektör’ün onayıyla Komisyon üyeliğinden çıkarılır."
+    },
+    {
+     "kime": "İlgili yedek üye",
+     "kosul": "Bir üye Komisyon üyeliğinden çıkarıldığında",
+     "sonuc": "Çıkarılan üyenin yerine görevlendirilir.",
+     "istisna": "",
+     "alinti": "Çıkarılan üyenin yerine ilgili yedek üye görevlendirilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Komisyon üyeliği ne kadar sürer?",
+     "kural": 1
+    },
+    {
+     "soru": "Toplantılara gelmezsem ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Üyelikten çıkarsa kim onun yerine gelir?",
+     "kural": 3
+    },
+    {
+     "soru": "Üyeliğimden nasıl çıkarılabilirim?",
+     "kural": 2
+    },
+    {
+     "soru": "Yedek üye ne zaman devreye girer?",
+     "kural": 3
+    }
+   ]
+  },
+  "yemek-komisyonu-yonerge_madde_6": {
+   "hash": "911f042177ab",
+   "etiket": "Madde 6",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "",
+     "sonuc": "Yemekhane hizmetlerinin genel kalitesini düzenli olarak denetler",
+     "istisna": "",
+     "alinti": "Yemekhane hizmetlerinin genel kalitesini düzenli olarak denetlemek"
+    },
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "",
+     "sonuc": "Öğrencilerden gelen görüş, öneri ve şikâyetleri toplar",
+     "istisna": "",
+     "alinti": "Öğrencilerden gelen görüş, öneri ve şikâyetleri toplamak"
+    },
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "",
+     "sonuc": "Menü içerikleri hakkında öğrenci beklentilerini ve önerilerini iletir",
+     "istisna": "",
+     "alinti": "Menü içerikleri hakkında öğrenci beklentilerini ve önerilerini iletmek"
+    },
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "",
+     "sonuc": "Yemekleri sunumu ve hijyen açısından denetler",
+     "istisna": "",
+     "alinti": "Yemekleri sunumu ve hijyen açısından denetlemek"
+    },
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "",
+     "sonuc": "Öğrenci yoğunluğu, yemek sırası, servis süresi gibi süreçleri denetler",
+     "istisna": "",
+     "alinti": "Öğrenci yoğunluğu, yemek sırası, servis süresi gibi süreçleri denetlemek"
+    },
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "",
+     "sonuc": "Menüdeki yemeklerin çeşitliliği ve besin dengesi açısından uygunluğunu denetler",
+     "istisna": "",
+     "alinti": "Menüdeki yemeklerin çeşitliliği ve besin dengesi açısından uygunluğunu denetlemek"
+    },
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "",
+     "sonuc": "Yemeklerin hazırlanışı ve sunumu sırasında hijyen kurallarına (personel temizliği, koruyucu kıyafet kullanımı, çapraz bulaşma önlemleri vb.) uyulup uyulmadığını denetler",
+     "istisna": "",
+     "alinti": "Yemeklerin hazırlanışı ve sunumu sırasında hijyen kurallarına (personel temizliği, koruyucu kıyafet kullanımı, çapraz bulaşma önlemleri vb.) uyulup uyulmadığını denetlemek"
+    },
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "",
+     "sonuc": "Yemekhane ortamının (masa vb.) temizlik ve düzenini kontrol eder",
+     "istisna": "",
+     "alinti": "Yemekhane ortamının (masa vb.) temizlik ve düzenini kontrol etmek"
+    },
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "",
+     "sonuc": "Gözlem ve değerlendirmeleri içeren aylık yazılı raporu her ayın son günü SKS Daire Başkanlığına teslim eder",
+     "istisna": "",
+     "alinti": "Gözlem ve değerlendirmeleri içeren aylık yazılı raporu her ayın son günü SKS Daire Başkanlığına teslim etmek"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Müfredat ne kadar?",
+     "kural": 1
+    },
+    {
+     "soru": "Şikayetimi nereye iletebilirim?",
+     "kural": 2
+    },
+    {
+     "soru": "Yemek listesine nasıl öneri verebilirim?",
+     "kural": 3
+    },
+    {
+     "soru": "Yemeklerin temizliği nasıl kontrol ediliyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Kafede kuyruk ne kadar uzun olabilir?",
+     "kural": 5
+    },
+    {
+     "soru": "Yemeklerde ne kadar çeşitlilik olmalı?",
+     "kural": 6
+    },
+    {
+     "soru": "Asçıların el temizliği nasıl denetlenir?",
+     "kural": 7
+    },
+    {
+     "soru": "Masalar ne zaman temizlenir?",
+     "kural": 8
+    },
+    {
+     "soru": "Raporu hangi tarihe kadar vermek lazım?",
+     "kural": 9
+    }
+   ]
+  },
+  "yemek-komisyonu-yonerge_madde_7": {
+   "hash": "e28d7cae4c5d",
+   "etiket": "Madde 7",
+   "baslik": "Çalışma Usulleri",
+   "kurallar": [
+    {
+     "kime": "Komisyon",
+     "kosul": "her ay",
+     "sonuc": "en az bir kez olağan toplantı yapar",
+     "istisna": "",
+     "alinti": "Komisyon, her ay en az bir kez olağan toplantı yapar,"
+    },
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "ayda en az bir kez",
+     "sonuc": "öğle ve/veya akşam yemeği saatlerinde yemekhanelerde gözlem yapar",
+     "istisna": "",
+     "alinti": "Komisyon üyeleri, ayda en az bir kez öğle ve/veya akşam yemeği saatlerinde yemekhanelerde gözlem yapar,"
+    },
+    {
+     "kime": "Komisyon",
+     "kosul": "karar alınacak durumda",
+     "sonuc": "kararlar oy çokluğu ile alınır",
+     "istisna": "",
+     "alinti": "Kararlar oy çokluğu ile alınır,"
+    },
+    {
+     "kime": "Komisyon üyeleri arasından biri gıda mühendisliği bölümünden olmak üzere üç üye",
+     "kosul": "raportör olarak belirlenmek istendiğinde",
+     "sonuc": "raportör olarak belirlenir",
+     "istisna": "biri gıda mühendisliği bölümünden olmak üzere",
+     "alinti": "Komisyon üyeleri arasından biri gıda mühendisliği bölümünden olmak üzere üç üye raportör olarak belirlenir."
+    },
+    {
+     "kime": "ilgili üyeler",
+     "kosul": "toplantı tutanakları ve raporlar hazırlanacak",
+     "sonuc": "toplantı tutanakları ve raporları hazırlar ve komisyon üyelerinin değerlendirmesine sunar",
+     "istisna": "",
+     "alinti": "Toplantı tutanakları ve raporlar ilgili üyeler tarafından hazırlanır komisyon üyelerinin değerlendirmesine sunulur,"
+    },
+    {
+     "kime": "Toplantı raporları",
+     "kosul": "hazırlanmış olduğunda",
+     "sonuc": "SKS Daire Başkanlığına sunulur",
+     "istisna": "",
+     "alinti": "Toplantı raporları SKS Daire Başkanlığına sunulur,"
+    },
+    {
+     "kime": "Komisyon",
+     "kosul": "gerekli durumlarda",
+     "sonuc": "olağanüstü toplantı yapılabilir",
+     "istisna": "",
+     "alinti": "Gerekli durumlarda olağanüstü toplantı yapılabilir,"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Komisyon her ay kaç kez toplantı yapıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Üyeler ayda kaç kez yemekhanede gözlem atıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Kararlar nasıl alınıyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Raporları kim SKS Daire Başkanlığı'na sunuyor?",
+     "kural": 6
+    },
+    {
+     "soru": "Ne zaman olağanüstü toplantı açılabilir?",
+     "kural": 7
+    }
+   ]
+  },
+  "yemek-komisyonu-yonerge_madde_8": {
+   "hash": "9e7ea60cffa4",
+   "etiket": "Madde 8",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "",
+     "sonuc": "görevlerini tarafsızlık, dürüstlük ve gizlilik ilkelerine uygun şekilde yürütür",
+     "istisna": "",
+     "alinti": "Komisyon üyeleri görevlerini tarafsızlık, dürüstlük ve gizlilik ilkelerine uygun şekilde yürütür"
+    },
+    {
+     "kime": "gözlem yapanlar",
+     "kosul": "Gözlemler esnasında",
+     "sonuc": "üniversite personeline, öğrencilere ve hizmet sağlayıcılara karşı saygılı davranılır",
+     "istisna": "",
+     "alinti": "Gözlemler esnasında üniversite personeline, öğrencilere ve hizmet sağlayıcılara karşı saygılı davranılır"
+    },
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "bireysel olarak",
+     "sonuc": "denetleme yapma yetkileri yoktur",
+     "istisna": "",
+     "alinti": "Komisyon üyelerinin bireysel olarak denetleme yapma yetkileri yoktur"
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "Kişisel kayıt yapılamaz, fotoğraf çekilemez, herhangi bir mecrada paylaşılamaz",
+     "istisna": "",
+     "alinti": "Kişisel kayıt yapılamaz, fotoğraf çekilemez, herhangi bir mecrada paylaşılamaz"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Mensa denetleyicileri neye dikkat etmeliler?",
+     "kural": 1
+    },
+    {
+     "soru": "Gözlem yaparken yemekhane çalışanlarına nasıl davranmalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "Tek başıma denetim yapabilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Yemekhaneden fotoğraf çekebilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Görüşlerimi sosyal medyada paylaşabilir miyim?",
+     "kural": 4
+    }
+   ]
+  },
+  "yemek-komisyonu-yonerge_madde_9": {
+   "hash": "deb95426df6c",
+   "etiket": "Madde 9",
+   "baslik": "Gözlem ve Müdahale Sınırı",
+   "kurallar": [
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "",
+     "sonuc": "görevlerini yalnızca gözlem ve raporlama düzeyinde yürütür",
+     "istisna": "",
+     "alinti": "Komisyon üyeleri, görevlerini yalnızca gözlem ve raporlama düzeyinde yürütür,"
+    },
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "denetim sırasında",
+     "sonuc": "doğrudan yemek hizmeti personeliyle iletişime geçemez, uyarıda bulunamaz veya müdahalede bulunamaz",
+     "istisna": "",
+     "alinti": "Denetim sırasında doğrudan yemek hizmeti personeliyle iletişime geçemez, uyarıda bulunamaz veya müdahalede bulunamaz,"
+    },
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "",
+     "sonuc": "tüm değerlendirme, tespit ve bildirimler yalnızca yazılı raporlar aracılığıyla SKS Daire Başkanlığına iletilir",
+     "istisna": "",
+     "alinti": "Tüm değerlendirme, tespit ve bildirimler yalnızca yazılı raporlar aracılığıyla SKS Daire Başkanlığına iletilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Mutfak çalışanıyla direkt konuşabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Yemekhaneye bir şey söyleyebilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Bulduklarımı nasıl bildireceğim?",
+     "kural": 3
+    },
+    {
+     "soru": "Ne yapma yetkim var?",
+     "kural": 1
+    },
+    {
+     "soru": "Rapor yazmak zorunda mıyım?",
+     "kural": 3
+    }
+   ]
+  },
+  "yemek-komisyonu-yonerge_madde_10": {
+   "hash": "77f52f71cdf6",
+   "etiket": "Madde 10",
+   "baslik": "Gizlilik ve Veri Kullanımı",
+   "kurallar": [
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "gözlem sürecinde edindikleri kişisel veya kurumsal bilgileri üçüncü kişilerle paylaşırlarsa",
+     "sonuc": "üyelikleri iptal edilir ve gerekli disiplin süreçleri başlatılır",
+     "istisna": "",
+     "alinti": "Komisyon üyeleri gözlem sürecinde edindikleri kişisel veya kurumsal bilgileri üçüncü kişilerle paylaşamaz. Aksi durumlarda üyelikleri iptal edilir ve gerekli disiplin süreçleri başlatılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Görüşlerimle ilgili bilgiyi başkasıyla paylaşabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Komisyon üyeleri öğrenci bilgilerini dışarı aktarabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Gizliliği bozan üyenin ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Üyelik iptal edilip disipline girilebilir mi?",
+     "kural": 1
+    }
+   ]
+  },
+  "yemek-komisyonu-yonerge_madde_11": {
+   "hash": "e14eabf28fc9",
+   "etiket": "Madde 11",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Komisyon",
+     "kosul": "her ay sonunda",
+     "sonuc": "bir değerlendirme raporu hazırlar",
+     "istisna": "",
+     "alinti": "Komisyon, her ay sonunda bir değerlendirme raporu hazırlar,"
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi SKS Daire Başkanlığı",
+     "kosul": "raporlar hazırlanmışsa",
+     "sonuc": "hazırlanan raporlar sunulur",
+     "istisna": "",
+     "alinti": "Hazırlanan raporlar, İstanbul Teknik Üniversitesi SKS Daire Başkanlığı’ na sunulur,"
+    },
+    {
+     "kime": "üniversite üst yönetimi",
+     "kosul": "SKS Daire Başkanlığı raporları iletmişse",
+     "sonuc": "SKS Daire Başkanlığı, iletilen raporları üniversite üst yönetimine sunar",
+     "istisna": "",
+     "alinti": "SKS Daire Başkanlığı, iletilen raporları üniversite üst yönetimine sunar,"
+    },
+    {
+     "kime": "Komisyon",
+     "kosul": "her dönemin sonunda",
+     "sonuc": "o döneme ait genel değerlendirmeleri, karşılaşılan sorunları ve önerileri içeren kapsamlı bir dönem sonu raporu hazırlar ve sunar",
+     "istisna": "",
+     "alinti": "Ayrıca Komisyon, her dönemin sonunda o döneme ait genel değerlendirmeleri, karşılaşılan sorunları ve önerileri içeren kapsamlı bir dönem sonu raporu hazırlar ve sunar,"
+    },
+    {
+     "kime": "üniversite üst yönetimi",
+     "kosul": "SKS Daire Başkanlığı dönem sonu raporunu değerlendirmişse",
+     "sonuc": "SKS Daire Başkanlığı tarafından değerlendirilerek üniversite üst yönetimine sunar",
+     "istisna": "",
+     "alinti": "Dönem sonu raporu SKS Daire Başkanlığı tarafından değerlendirilerek üniversite üst yönetimine sunar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Komisyon her ay sonunda ne hazırlıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Ay sonu raporu kime gidiyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Dönem sonu raporu kimin tarafından üst yönetime sunuluyor?",
+     "kural": 5
+    },
+    {
+     "soru": "Dönem sonu raporunda neler var?",
+     "kural": 4
+    },
+    {
+     "soru": "SKS Daire Başkanlığı raporları ne yapıyor?",
+     "kural": 3
+    }
+   ]
+  },
+  "yemek-komisyonu-yonerge_madde_12": {
+   "hash": "2fef064448fa",
+   "etiket": "Madde 12",
+   "baslik": "Yönergede Hüküm Bulunmayan Hâller",
+   "kurallar": [
+    {
+     "kime": "yönerge kapsamındaki ilgili taraflar",
+     "kosul": "Bu Yönergede hüküm bulunmayan hâllerde",
+     "sonuc": "ilişki diğer mevzuat hükümleri ve üniversite yönetim kurulu kararları uygulanır",
+     "istisna": "",
+     "alinti": "Bu Yönergede hüküm bulunmayan hâllerde, ilgili diğer mevzuat hükümleri ve üniversite yönetim kurulu kararları uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönergede yazmayan bir durum olursa ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönergede yoksa hangi kurallar geçerli olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönetim kurulu kararları ne zaman işe yarar?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönerge kapsamında olmayan bir işlem için ne yapmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönergede olmayan bir konuda hangi mevzuat bakılır?",
+     "kural": 1
+    }
+   ]
+  },
+  "yemek-komisyonu-yonerge_madde_13": {
+   "hash": "f5821b626386",
+   "etiket": "Madde 13",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörlüğü",
+     "kosul": "yönerge onaylandığı tarihte",
+     "sonuc": "yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu yönerge, İstanbul Teknik Üniversitesi Rektörlüğü tarafından onaylandığı tarihte yürürlüğe girer."
+    },
+    {
+     "kime": "Üniversite Senatosu",
+     "kosul": "22.05.2025 tarihli 882 sayılı toplantısında kabul edilerek",
+     "sonuc": "yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu yönerge, Üniversite Senatosu'nun 22.05.2025 tarihli 882 sayılı toplantısında kabul edilerek yürürlüğe girmiştir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yönerge ne zaman geçerli olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Senato bu yönergeyi onayladı mı?",
+     "kural": 2
+    },
+    {
+     "soru": "Rektörlük onay verince mi yönerge başlar?",
+     "kural": 1
+    },
+    {
+     "soru": "Senato toplantısı hangi günde oldu?",
+     "kural": 2
+    },
+    {
+     "soru": "Yönerge hangi toplantı numarasıyla kabul edildi?",
+     "kural": 2
+    }
+   ]
+  },
+  "yemek-komisyonu-yonerge_madde_14": {
+   "hash": "4a4b4e9b2cda",
+   "etiket": "Madde 14",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörü",
+     "kosul": "",
+     "sonuc": "Bu yönerge hükümlerini yürütür",
+     "istisna": "",
+     "alinti": "Bu yönerge hükümlerini İstanbul Teknik Üniversitesi Rektörü yürütür."
+    }
+   ],
+   "sorular": []
+  }
+ },
  "baglar": [],
  "profil": {
   "genel": false,

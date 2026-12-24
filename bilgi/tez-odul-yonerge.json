@@ -399,6 +399,105 @@
     }
    ]
   },
+  "tez-odul-yonerge_madde_8": {
+   "hash": "42560e9db14b",
+   "etiket": "Madde 8",
+   "baslik": "Değerlendirme Kriterleri",
+   "kurallar": [
+    {
+     "kime": "Alt Komisyonlar",
+     "kosul": "En iyi doktora tez ödülü başvuruları değerlendirilirken",
+     "sonuc": "İTÜ Atama Yükseltme Kriterleri dikkate alınacak ve esas alınacak ölçütler referans alınarak puanlanıp sıralı liste haline getirilecektir",
+     "istisna": "",
+     "alinti": "En iyi doktora tez ödülü başvuruları, Alt Komisyonlar tarafından aşağıdaki temel ölçütler referans alınarak puanlanır ve sıralı liste haline getirilir. Başvuruları değerlendirmede İTÜ Atama Yükseltme Kriterleri dikkate alınacak olup, esas alınacak ölçütler aşağıda tanımlanmaktadır."
+    },
+    {
+     "kime": "En iyi doktora tez ödülü başvuruları",
+     "kosul": "Çalışılan konunun özgün değeri (kuramsal/kavramsal/metodolojik özgünlük) değerlendirilirken",
+     "sonuc": "Bu ölçüt referans alınarak puanlanacaktır",
+     "istisna": "",
+     "alinti": "a) Çalışılan konunun özgün değeri (kuramsal/kavramsal/metodolojik özgünlük)"
+    },
+    {
+     "kime": "En iyi doktora tez ödülü başvuruları",
+     "kosul": "Başvuru yapılan ilgili alana etkisi değerlendirilirken",
+     "sonuc": "Bu ölçüt referans alınarak puanlanacaktır",
+     "istisna": "",
+     "alinti": "b) Başvuru yapılan ilgili alana etkisi"
+    },
+    {
+     "kime": "En iyi doktora tez ödülü başvuruları",
+     "kosul": "Sağlayacağı yaygın etki (Disiplinlerarası olması, uygulanabilirlik, ölçeklendirilebilirlik, SKA’lara uyum (Ek 2)) değerlendirilirken",
+     "sonuc": "Bu ölçüt referans alınarak puanlanacaktır",
+     "istisna": "",
+     "alinti": "c) Sağlayacağı yaygın etki (Disiplinlerarası olması, uygulanabilirlik, ölçeklendirilebilirlik, SKA’lara uyum (Ek 2))."
+    },
+    {
+     "kime": "En iyi doktora tez ödülü başvuruları",
+     "kosul": "Tezden elde edilen yayınlar değerlendirilirken",
+     "sonuc": "Bu ölçüt referans alınarak puanlanacaktır",
+     "istisna": "",
+     "alinti": "d) Tezden elde edilen yayınlar"
+    },
+    {
+     "kime": "En iyi doktora tez ödülü başvuruları",
+     "kosul": "Tezin veya tezden çıkan yayınların aldığı ödüller değerlendirilirken",
+     "sonuc": "Bu ölçüt referans alınarak puanlanacaktır",
+     "istisna": "",
+     "alinti": "e) Tezin veya tezden çıkan yayınların aldığı ödüller"
+    },
+    {
+     "kime": "En iyi doktora tez ödülü başvuruları",
+     "kosul": "Tez çalışması ile ilgili patentler/faydalı modeller değerlendirilirken",
+     "sonuc": "Bu ölçüt referans alınarak puanlanacaktır",
+     "istisna": "",
+     "alinti": "f) Tez çalışmasını ile ilgili patentler/faydalı modeller"
+    },
+    {
+     "kime": "En iyi doktora tez ödülü başvuruları",
+     "kosul": "Tezin dâhil olduğu projeler değerlendirilirken",
+     "sonuc": "Bu ölçüt referans alınarak puanlanacaktır",
+     "istisna": "",
+     "alinti": "g) Tezin dâhil olduğu projeler"
+    },
+    {
+     "kime": "En iyi doktora tez ödülü başvuruları",
+     "kosul": "Tezin basım ve sunuş kalitesi değerlendirilirken",
+     "sonuc": "Bu ölçüt referans alınarak puanlanacaktır",
+     "istisna": "",
+     "alinti": "h) Tezin basım ve sunuş kalitesi"
+    },
+    {
+     "kime": "Alt Komisyonlar",
+     "kosul": "En iyi doktora tez ödülü başvuruları değerlendirileceği zaman",
+     "sonuc": "Aşağıdaki temel ölçütler referans alınarak puanlanır ve sıralı liste haline getirilir",
+     "istisna": "",
+     "alinti": "En iyi doktora tez ödülü başvuruları, Alt Komisyonlar tarafından aşağıdaki temel ölçütler referans alınarak puanlanır ve sıralı liste haline getirilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Doktora tezim ödül alabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Tezimde yenilikçi bir şey varsa puan alabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Alanımda etkimi varsa ödül şansım artar mı?",
+     "kural": 3
+    },
+    {
+     "soru": "Tezimden çıkan makaleler ödül için önemli mi?",
+     "kural": 5
+    },
+    {
+     "soru": "Patentim varsa ödül kazanabilir miyim?",
+     "kural": 7
+    }
+   ]
+  },
   "tez-odul-yonerge_madde_8_dup2": {
    "hash": "8d63437f8c32",
    "etiket": "Madde 8",
@@ -589,6 +688,287 @@
     {
      "soru": "Ödül kazananlar nerede ödül alıyor?",
      "kural": 1
+    }
+   ]
+  },
+  "tez-odul-yonerge_madde_ek1": {
+   "hash": "fe3e38ba35df",
+   "etiket": "Ek 1",
+   "baslik": "EK 1:",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "ödül başvuru dosyası hazırlanırken",
+     "sonuc": "Başvuru Formu eksiksiz doldurulmalıdır.",
+     "istisna": "",
+     "alinti": "1. Başvuru Formu (Eksiksiz doldurulmalıdır.)"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "ödül başvuru dosyası hazırlanırken",
+     "sonuc": "Başvuru gerekçeleri Danışman, varsa eş danışman ve öğrenci tarafından yazılmalı ve imzalanmalıdır.",
+     "istisna": "",
+     "alinti": "2. Başvuru gerekçeleri (Danışman, varsa eş danışman ve öğrenci tarafından yazılmalı ve imzalanmalıdır.)"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "ödül başvuru dosyası hazırlanırken",
+     "sonuc": "Tez savunma sınav tutanağı eklenmelidir.",
+     "istisna": "",
+     "alinti": "3. Tez savunma sınav tutanağı"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "ödül başvuru dosyası hazırlanırken",
+     "sonuc": "Tezin kabul edildiğine dair Enstitü Yönetim Kurulu kararı eklenmelidir.",
+     "istisna": "",
+     "alinti": "4. Tezin kabul edildiğine dair Enstitü Yönetim Kurulu kararı"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "ödül başvuru dosyası hazırlanırken",
+     "sonuc": "Tezin bir kopyası eklenmelidir.",
+     "istisna": "",
+     "alinti": "5. Tezin bir kopyası"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "ödül başvuru dosyası hazırlanırken",
+     "sonuc": "Tezden türetilen yayınların listesi eklenmelidir.",
+     "istisna": "",
+     "alinti": "6. Tezden türetilen yayınların listesi,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yayın listesi hazırlanırken",
+     "sonuc": "Listedeki yayın gruplaması şu sırayla olmalıdır: Scopus, SCI, SSCI, SCIE, AHCI yayınlar, diğer uluslararası dergilerdeki yayınlar, ulusal hakemli dergilerdeki yayınlar, uluslararası konferans bildirileri, ulusal konferans bildirileri, patent, faydalı model vb.",
+     "istisna": "",
+     "alinti": "a) Listedeki yayın gruplaması aşağıdaki şekilde olmalıdır: Scopus, SCI, SSCI, SCIE, AHCI yayınlar, diğer uluslararası dergilerdeki yayınlar, ulusal hakemli dergilerdeki yayınlar, uluslararası konferans bildirileri, ulusal konferans bildirileri, patent, faydalı model vb.)"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yayın listesi hazırlanırken",
+     "sonuc": "Listede her bir yayının yazarları, yayının adı, yayımlandığı konferans/dergi ismi, yayımlandığı yıl, varsa DOI numarası, başvurunun gerçekleştirildiği yıla ait derginin etki faktörü belirtilmelidir.",
+     "istisna": "",
+     "alinti": "b) Listede her bir yayının yazarları, yayının adı, yayımlandığı konferans/dergi ismi, yayımlandığı yıl, varsa DOI numarası, başvurunun gerçekleştirildiği yıla ait derginin etki faktörü belirtilmelidir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "ödül başvuru dosyası hazırlanırken",
+     "sonuc": "Tezden türetilmiş yayınların birer kopyası eklenmelidir.",
+     "istisna": "",
+     "alinti": "7. Tezden türetilmiş yayınların birer kopyası."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Başvuru formunu eksiksiz doldurmak zorunda mıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Başvuru nedenlerimi kimler yazmalı ve imzalamalı?",
+     "kural": 2
+    },
+    {
+     "soru": "Savunma sınav tutanağıyla mı başvuruyorum?",
+     "kural": 3
+    },
+    {
+     "soru": "Enstitü Yönetim Kurulu kararıyla mı başvuruyorum?",
+     "kural": 4
+    },
+    {
+     "soru": "Tezimin bir kopyasını eklemem gerekir mi?",
+     "kural": 5
+    },
+    {
+     "soru": "Yayınlarımın listesini nasıl sıralamalıyım?",
+     "kural": 7
+    },
+    {
+     "soru": "Yayın listemde hangi bilgileri belirtmeliyim?",
+     "kural": 8
+    },
+    {
+     "soru": "Yayınların kopyalarını da eklemem gerekir mi?",
+     "kural": 9
+    }
+   ]
+  },
+  "tez-odul-yonerge_madde_ek2": {
+   "hash": "4a918c83df14",
+   "etiket": "Ek 2",
+   "baslik": "EK-2. Birleşmiş Milletler Sürdürülebilir Kalkınma Amaçları Birleşmiş Milletler (BM) Sürdür",
+   "kurallar": [
+    {
+     "kime": "SKA sınıflandırması",
+     "kosul": "\"5 Temel Boyut\" (İnsan, Gezegen, Refah, Barış, Ortaklık) göz önüne alınarak",
+     "sonuc": "SKA'lar sınıflandırılmıştır.",
+     "istisna": "",
+     "alinti": "\"5 Temel Boyut\" (İnsan, Gezegen, Refah, Barış, Ortaklık) göz önüne alınarak yapılan sınıflama:"
+    },
+    {
+     "kime": "SKA 1",
+     "kosul": "",
+     "sonuc": "Resmi Türkçe başlığı \"Yoksulluğa Son\" ve tema \"İnsan\"dır.",
+     "istisna": "",
+     "alinti": "SKA 1 Yoksulluğa Son"
+    },
+    {
+     "kime": "SKA 2",
+     "kosul": "",
+     "sonuc": "Resmi Türkçe başlığı \"Açlığa Son\" ve tema \"İnsan\"dır.",
+     "istisna": "",
+     "alinti": "SKA 2 Açlığa Son"
+    },
+    {
+     "kime": "SKA 3",
+     "kosul": "",
+     "sonuc": "Resmi Türkçe başlığı \"Sağlık ve Kaliteli Yaşam\" ve tema \"İnsan\"dır.",
+     "istisna": "",
+     "alinti": "SKA 3 Sağlık ve Kaliteli Yaşam"
+    },
+    {
+     "kime": "SKA 4",
+     "kosul": "",
+     "sonuc": "Resmi Türkçe başlığı \"Nitelikli Eğitim\" ve tema \"İnsan\"dır.",
+     "istisna": "",
+     "alinti": "SKA 4 Nitelikli Eğitim"
+    },
+    {
+     "kime": "SKA 5",
+     "kosul": "",
+     "sonuc": "Resmi Türkçe başlığı \"Toplumsal Cinsiyet Eşitliği\" ve tema \"İnsan\"dır.",
+     "istisna": "",
+     "alinti": "SKA 5 Toplumsal Cinsiyet Eşitliği"
+    },
+    {
+     "kime": "SKA 6",
+     "kosul": "",
+     "sonuc": "Resmi Türkçe başlığı \"Temiz Su ve Sanitasyon\" ve tema \"Gezegen\"dir.",
+     "istisna": "",
+     "alinti": "SKA 6 Temiz Su ve Sanitasyon"
+    },
+    {
+     "kime": "SKA 12",
+     "kosul": "",
+     "sonuc": "Resmi Türkçe başlığı \"Sorumlu Üretim ve Tüketim\" ve tema \"Gezegen\"dir.",
+     "istisna": "",
+     "alinti": "SKA 12 Sorumlu Üretim ve Tüketim"
+    },
+    {
+     "kime": "SKA 13",
+     "kosul": "",
+     "sonuc": "Resmi Türkçe başlığı \"İklim Eylemi\" ve tema \"Gezegen\"dir.",
+     "istisna": "",
+     "alinti": "SKA 13 İklim Eylemi"
+    },
+    {
+     "kime": "SKA 14",
+     "kosul": "",
+     "sonuc": "Resmi Türkçe başlığı \"Sudaki Yaşam\" ve tema \"Gezegen\"dir.",
+     "istisna": "",
+     "alinti": "SKA 14 Sudaki Yaşam"
+    },
+    {
+     "kime": "SKA 15",
+     "kosul": "",
+     "sonuc": "Resmi Türkçe başlığı \"Karsal Yaşam\" ve tema \"Gezegen\"dir.",
+     "istisna": "",
+     "alinti": "SKA 15 Karasal Yaşam"
+    },
+    {
+     "kime": "SKA 7",
+     "kosul": "",
+     "sonuc": "Resmi Türkçe başlığı \"Erişilebilir ve Temiz Enerji\" ve tema \"Refah\"dır.",
+     "istisna": "",
+     "alinti": "SKA 7 Erişilebilir ve Temiz Enerji"
+    },
+    {
+     "kime": "SKA 8",
+     "kosul": "",
+     "sonuc": "Resmi Türkçe başlığı \"İnsana Yakışır İş ve Ekonomik Büyüme\" ve tema \"Refah\"dır.",
+     "istisna": "",
+     "alinti": "SKA 8 İnsana Yakışır İş ve Ekonomik Büyüme"
+    },
+    {
+     "kime": "SKA 9",
+     "kosul": "",
+     "sonuc": "Resmi Türkçe başlığı \"Sanayi, Yenilikçilik ve Altyapı\" ve tema \"Refah\"dır.",
+     "istisna": "",
+     "alinti": "SKA 9 Sanayi, Yenilikçilik ve Altyapı"
+    },
+    {
+     "kime": "SKA 10",
+     "kosul": "",
+     "sonuc": "Resmi Türkçe başlığı \"Eşitsizliklerin Azaltılması\" ve tema \"Refah\"dır.",
+     "istisna": "",
+     "alinti": "SKA 10 Eşitsizliklerin Azaltılması"
+    },
+    {
+     "kime": "SKA 11",
+     "kosul": "",
+     "sonuc": "Resmi Türkçe başlığı \"Sürdürülebilir Şehirler ve Topluluklar\" ve tema \"Refah\"dır.",
+     "istisna": "",
+     "alinti": "SKA 11 Sürdürülebilir Şehirler ve Topluluklar"
+    },
+    {
+     "kime": "SKA 16",
+     "kosul": "",
+     "sonuc": "Resmi Türkçe başlığı \"Barış, Adalet ve Güçlü Kurumlar\" ve tema \"Barış\"dır.",
+     "istisna": "",
+     "alinti": "SKA 16 Barış, Adalet ve Güçlü Kurumlar"
+    },
+    {
+     "kime": "SKA 17",
+     "kosul": "",
+     "sonuc": "Resmi Türkçe başlığı \"Amaçlar İçin Ortaklıklar\" ve tema \"Ortaklık\"dır.",
+     "istisna": "",
+     "alinti": "SKA 17 Amaçlar İçin Ortaklıklar"
+    },
+    {
+     "kime": "SKA'lar",
+     "kosul": "2030 Sürdürülebilir Kalkınma Gündemi'nin bir parçası olarak 2015 yılında kabul edilen",
+     "sonuc": "17 küresel hedeften oluşan bir kümedir.",
+     "istisna": "",
+     "alinti": "Birleşmiş Milletler Sürdürülebilir Kalkınma Amaçları (SKA'lar), 2030 Sürdürülebilir Kalkınma Gündemi'nin bir parçası olarak 2015 yılında kabul edilen 17 küresel hedeften oluşan bir kümedir."
+    },
+    {
+     "kime": "SKA'lar",
+     "kosul": "",
+     "sonuc": "Bunlar şunlardır: 1. Yoksulluğun Ortadan Kaldırılması, 2. Açlığın Sonlandırılması, 3. İyi Sağlık ve Refah, 4. Kaliteli Eğitim, 5. Cinsiyet Eşitliği, 6. Temiz Su ve Sanitasyon, 7. Uygun Fiyatlı ve Temiz Enerji, 8. İnsana Yakışır İş ve Ekonomik Büyüme, 9. Sanayi, İnovasyon ve Altyapı, 10. Eşitsizliklerin Azaltılması, 11. Sürdürülebilir Şehirler ve Topluluklar, 12. Sorumlu Tüketim ve Üretim, 13. İklim Eylemi, 14. Su Altındaki Yaşam, 15. Karadaki Yaşam, 16. Barış, Adalet ve Güçlü Kurumlar, 17. Hedefler İçin Ortaklıklar.",
+     "istisna": "",
+     "alinti": "Bunlar şunlardır: 1. Yoksulluğun Ortadan Kaldırılması 2. Açlığın Sonlandırılması 3. İyi Sağlık ve Refah 4. Kaliteli Eğitim 5. Cinsiyet Eşitliği 6. Temiz Su ve Sanitasyon 7. Uygun Fiyatlı ve Temiz Enerji 8. İnsana Yakışır İş ve Ekonomik Büyüme 9. Sanayi, İnovasyon ve Altyapı 10. Eşitsizliklerin Azaltılması 11. Sürdürülebilir Şehirler ve Topluluklar 12. Sorumlu Tüketim ve Üretim 13. İklim Eylemi 14. Su Altındaki Yaşam 15. Karadaki Yaşam 16. Barış, Adalet ve Güçlü Kurumlar 17. Hedefler İçin Ortaklıklar"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Sürdürülebilir kalkınma amaçları kaç tane?",
+     "kural": 20
+    },
+    {
+     "soru": "Sürdürülebilir kalkınma amaçları hangi yıl kabul edildi?",
+     "kural": 19
+    },
+    {
+     "soru": "Sürdürülebilir kalkınma amaçları hangi gündemin bir parçası?",
+     "kural": 19
+    },
+    {
+     "soru": "Sürdürülebilir kalkınma amaçları Türkiye'de hangi isimle belirtiliyor?",
+     "kural": null
+    },
+    {
+     "soru": "Sürdürülebilir kalkınma amaçları hangi beş boyuta göre sınıflandırılıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Sürdürülebilir kalkınma amaçlarının kaynakları neler?",
+     "kural": 20
+    },
+    {
+     "soru": "Sürdürülebilir kalkınma amaçları hangi kurumlar tarafından Türkiye'de belirtiliyor?",
+     "kural": null
     }
    ]
   }

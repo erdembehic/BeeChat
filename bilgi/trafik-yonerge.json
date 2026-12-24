@@ -51,6 +51,1414 @@
     }
    ],
    "sorular": []
+  },
+  "trafik-yonerge_madde_3": {
+   "hash": "fc61a962947c",
+   "etiket": "Madde 3",
+   "baslik": "Tanımlar",
+   "kurallar": [
+    {
+     "kime": "Bu yönerge",
+     "kosul": "uygulanmasında",
+     "sonuc": "Üniversite, İstanbul Teknik Üniversitesi anlamına gelir.",
+     "istisna": "",
+     "alinti": "Bu yönergenin uygulanmasında; Üniversite: İstanbul Teknik Üniversitesini"
+    },
+    {
+     "kime": "Bu yönerge",
+     "kosul": "uygulanmasında",
+     "sonuc": "Yerleşke, İstanbul Teknik Üniversitesinin yönetimi altında bulunan ve araçla girilebilen alanları anlamına gelir.",
+     "istisna": "",
+     "alinti": "Yerleşke: İstanbul Teknik Üniversitesinin yönetimi altında bulunan ve araçla girilebilen alanları"
+    },
+    {
+     "kime": "Bu yönerge",
+     "kosul": "uygulanmasında",
+     "sonuc": "Araç Tanıma Sistemi, motorlu araçların İstanbul Teknik Üniversitesi personeli veya öğrencilerine ya da Teknokent çalışanlarına ait olduğunun anlaşılmasını sağlayan elektronik plaka okuma sistemini ifade eder.",
+     "istisna": "",
+     "alinti": "Araç Tanıma Sistemi: Motorlu araçların İstanbul Teknik Üniversitesi personeli veya öğrencilerine ya da Teknokent çalışanlarına ait olduğunun anlaşılmasını sağlayan elektronik plaka okuma sistemini"
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesinin yönetimi altındaki yerlere özel araçla girecek 7.maddede belirlenmiş kişiler",
+     "kosul": "yerleşkeye özel araçları ile girişi ve otopark kullanımı, güvenlik ve giriş kontrolü sağlamak amacıyla",
+     "sonuc": "Kart İşlem Merkezince verilen, aracın araç tanıma sistemince tanınmasını sağlayan ve aracın ön camına yapıştırılması gereken Araç Tanıtım Etiketi alınır.",
+     "istisna": "",
+     "alinti": "Araç Tanıtım Etiketi: İstanbul Teknik Üniversitesinin yönetimi altındaki yerlere özel araçla girecek 7.maddede belirlenmiş kişilerin, yerleşkeye özel araçları ile girişi ve otopark kullanımı, güvenlik ve giriş kontrolü sağlamak amacı ile Kart İşlem Merkezince verilen, aracın, araç tanıma sistemince tanınmasını sağlayan ve aracın ön camına yapıştırılması gereken etiketi"
+    },
+    {
+     "kime": "üniversite mensupları ile misafirlere ait araçlar",
+     "kosul": "Araç Tanıtım Etiketi olmayan",
+     "sonuc": "Misafir Araç Giriş Kartı adı verilen geçici giriş kartı verilir.",
+     "istisna": "",
+     "alinti": "Misafir Araç Giriş Kartı: Araç Tanıtım Etiketi olmayan üniversite mensupları ile misafirlere ait araçlara verilen geçici giriş kartını"
+    },
+    {
+     "kime": "Yerleşke alanı içerisine giren her türlü motorlu taşıtlar",
+     "kosul": "",
+     "sonuc": "Araç olarak tanımlanır.",
+     "istisna": "",
+     "alinti": "Araç: Yerleşke alanı içerisine giren her türlü motorlu taşıtları"
+    },
+    {
+     "kime": "Bir ayakla üzerine binilip öbür ayakla yeri teperek yol alınan ve bir yönetme kolu ile arka arkaya iki tekerleği bulunan araç",
+     "kosul": "",
+     "sonuc": "Trotinet (Scooter) olarak tanımlanır.",
+     "istisna": "",
+     "alinti": "Trotinet (Scooter): Bir ayakla üzerine binilip öbür ayakla yeri teperek yol alınan ve bir yönetme kolu ile arka arkaya iki tekerleği bulunan aracı"
+    },
+    {
+     "kime": "Üniversite personeline veya Üniversite kiracılarına hizmet veren servis araçları",
+     "kosul": "",
+     "sonuc": "Toplu Taşıma Araçları olarak tanımlanır.",
+     "istisna": "",
+     "alinti": "Toplu Taşıma Araçları: Üniversite personeline veya Üniversite kiracılarına hizmet veren servis araçlarını"
+    },
+    {
+     "kime": "Bu yönerge",
+     "kosul": "uygulanmasında",
+     "sonuc": "Koruma ve Güvenlik Müdürlüğü, İstanbul Teknik Üniversitesi Koruma ve Güvenlik Müdürlüğü anlamına gelir.",
+     "istisna": "",
+     "alinti": "Koruma ve Güvenlik Müdürlüğü: İstanbul Teknik Üniversitesi Koruma ve Güvenlik Müdürlüğünü"
+    },
+    {
+     "kime": "Koruma ve Güvenlik Müdürlüğü bünyesinde oluşturulan trafik ekibinden sorumlu amir",
+     "kosul": "",
+     "sonuc": "Protokol ve Trafik Ekip Şefi olarak tanımlanır.",
+     "istisna": "",
+     "alinti": "Protokol ve Trafik Ekip Şefi: Koruma ve Güvenlik Müdürlüğü bünyesinde oluşturulan trafik ekibinden sorumlu amiri"
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi yerleşkelerinde görev yapan Koruma ve Güvenlik Müdürlüğü emrinde trafik denetimlerini yapmak üzere görevlendirilen kadrolu özel güvenlik görevlisi",
+     "kosul": "",
+     "sonuc": "Trafik Görevlisi olarak tanımlanır.",
+     "istisna": "",
+     "alinti": "Trafik Görevlisi: İstanbul Teknik Üniversitesi yerleşkelerinde görev yapan Koruma ve Güvenlik Müdürlüğü emrinde trafik denetimlerini yapmak üzere görevlendirilen kadrolu özel güvenlik görevlisini"
+    },
+    {
+     "kime": "Bu yönerge",
+     "kosul": "",
+     "sonuc": "Yönerge, İstanbul Teknik Üniversitesi Trafik Yönergesini ifade eder.",
+     "istisna": "",
+     "alinti": "Yönerge: İstanbul Teknik Üniversitesi Trafik Yönergesini ifade eder."
+    },
+    {
+     "kime": "Koruma ve Güvenlik Müdürlüğü",
+     "kosul": "İstanbul Teknik Üniversitesi yerleşkelerinde görev yapmak",
+     "sonuc": "Trafik denetimlerini yapmak üzere görevlendirilen kadrolu özel güvenlik görevlisi olarak tanımlanır",
+     "istisna": "",
+     "alinti": "İstanbul Teknik Üniversitesi yerleşkelerinde görev yapan Koruma ve Güvenlik Müdürlüğü emrinde trafik denetimlerini yapmak üzere görevlendirilen kadrolu özel güvenlik görevlisini"
+    },
+    {
+     "kime": "Yönerge",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Trafik Yönergesini ifade eder",
+     "istisna": "",
+     "alinti": "Yönerge: İstanbul Teknik Üniversitesi Trafik Yönergesini ifade eder."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Üniversite kelimesi hangi yeri ifade ediyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yerleşke ne demek?",
+     "kural": 2
+    },
+    {
+     "soru": "Araç Tanıma Sistemi nasıl çalışıyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Araç Tanıtım Etiketi kimler alabilir?",
+     "kural": 4
+    },
+    {
+     "soru": "Misafir Araç Giriş Kartı ne işe yarar?",
+     "kural": 5
+    },
+    {
+     "soru": "Araç olarak ne sayılır?",
+     "kural": 6
+    },
+    {
+     "soru": "Trotinet ne demek?",
+     "kural": 7
+    },
+    {
+     "soru": "Toplu Taşıma Araçları hangi araçlar?",
+     "kural": 8
+    },
+    {
+     "soru": "Koruma ve Güvenlik Müdürlüğü kim?",
+     "kural": 9
+    },
+    {
+     "soru": "Protokol ve Trafik Ekip Şefi kimdir?",
+     "kural": 10
+    }
+   ]
+  },
+  "trafik-yonerge_madde_4": {
+   "hash": "c443afa8b14f",
+   "etiket": "Madde 4",
+   "baslik": "Trafik Kurulu Oluşumu ve Görevleri",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "İstanbul Teknik Üniversitesi sınırları içinde trafik akışının gerek yayalar gerekse sürücüler için güvenli bir biçimde sağlanması ve trafik düzenlemelerini yapmak amacıyla",
+     "sonuc": "bir Trafik Kurulu oluşturulur",
+     "istisna": "",
+     "alinti": "İstanbul Teknik Üniversitesi sınırları içinde trafik akışının gerek yayalar gerekse sürücüler için güvenli bir biçimde sağlanması ve trafik düzenlemelerini yapmak amacıyla bir Trafik Kurulu oluşturulur."
+    },
+    {
+     "kime": "Trafik Kurulu",
+     "kosul": "",
+     "sonuc": "Genel Sekreter başkanlığında, Genel Sekreter Yardımcısı, Koruma ve Güvenlik Müdürü, Protokol ve Trafik Ekip Şefi ve Trafik Görevlisi olmak üzere toplam beş (5) üyeden oluşur",
+     "istisna": "",
+     "alinti": "Trafik Kurulu; Genel Sekreter başkanlığında, Genel Sekreter Yardımcısı, Koruma ve Güvenlik Müdürü, Protokol ve Trafik Ekip Şefi ve Trafik Görevlisi olmak üzere toplam beş (5) üyeden oluşur."
+    },
+    {
+     "kime": "Trafik Kurulu",
+     "kosul": "toplantı",
+     "sonuc": "en az üç üyenin katılımıyla, en az iki ayda bir toplanır",
+     "istisna": "",
+     "alinti": "Kurul en az üç üyenin katılımıyla, en az iki ayda bir toplanır."
+    },
+    {
+     "kime": "Başkan",
+     "kosul": "gerekli gördüğü hallerde",
+     "sonuc": "Kurul Üyelerini toplantıya çağırabilir",
+     "istisna": "",
+     "alinti": "Başkan gerekli gördüğü hallerde Kurul Üyelerini toplantıya çağırabilir."
+    },
+    {
+     "kime": "Trafik Kurulu",
+     "kosul": "",
+     "sonuc": "trafik kurallarının uygulanmasını sağlamak",
+     "istisna": "",
+     "alinti": "Kurulun görevleri trafik kurallarının uygulanmasını sağlamak, trafik güvenliği ile ilgili görüş ve öneriler doğrultusunda karar almak, trafikle ilgili yapısal düzenlemeler önermek ve gerçekleştirilmesini izlemek, Üniversitenin öğrenci ve personeli arasında trafik bilincini geliştirici çalışmalar yapmaktır."
+    },
+    {
+     "kime": "Trafik Kurulu",
+     "kosul": "trafik güvenliği ile ilgili görüş ve öneriler doğrultusunda",
+     "sonuc": "karar almak",
+     "istisna": "",
+     "alinti": "Kurulun görevleri trafik kurallarının uygulanmasını sağlamak, trafik güvenliği ile ilgili görüş ve öneriler doğrultusunda karar almak, trafikle ilgili yapısal düzenlemeler önermek ve gerçekleştirilmesini izlemek, Üniversitenin öğrenci ve personeli arasında trafik bilincini geliştirici çalışmalar yapmaktır."
+    },
+    {
+     "kime": "Trafik Kurulu",
+     "kosul": "",
+     "sonuc": "trafikle ilgili yapısal düzenlemeler önermek ve gerçekleştirilmesini izlemek",
+     "istisna": "",
+     "alinti": "Kurulun görevleri trafik kurallarının uygulanmasını sağlamak, trafik güvenliği ile ilgili görüş ve öneriler doğrultusunda karar almak, trafikle ilgili yapısal düzenlemeler önermek ve gerçekleştirilmesini izlemek, Üniversitenin öğrenci ve personeli arasında trafik bilincini geliştirici çalışmalar yapmaktır."
+    },
+    {
+     "kime": "Trafik Kurulu",
+     "kosul": "",
+     "sonuc": "Üniversitenin öğrenci ve personeli arasında trafik bilincini geliştirici çalışmalar yapmak",
+     "istisna": "",
+     "alinti": "Kurulun görevleri trafik kurallarının uygulanmasını sağlamak, trafik güvenliği ile ilgili görüş ve öneriler doğrultusunda karar almak, trafikle ilgili yapısal düzenlemeler önermek ve gerçekleştirilmesini izlemek, Üniversitenin öğrenci ve personeli arasında trafik bilincini geliştirici çalışmalar yapmaktır."
+    },
+    {
+     "kime": "Trafik Kurulu",
+     "kosul": "",
+     "sonuc": "Trafik görevlilerine verilecek hizmet içi eğitim programlarının önerilmesi, hazırlanması ve yürütülmesinde Koruma ve Güvenlik Müdürüne yardımcı olur",
+     "istisna": "",
+     "alinti": "Trafik görevlilerine verilecek hizmet içi eğitim programlarının önerilmesi, hazırlanması ve yürütülmesinde Koruma ve Güvenlik Müdürüne yardımcı olur."
+    },
+    {
+     "kime": "Trafik Kurulu",
+     "kosul": "Üniversite Yerleşkeleri için belirlenen trafik kurallarına ve Karayolları Trafik Kanunu'na aykırı hareket eden araç sürücüleri",
+     "sonuc": "ceza puan sistemi veya başka yaptırımlar önerir ve uygular",
+     "istisna": "",
+     "alinti": "Üniversite Yerleşkeleri için belirlenen trafik kurallarına ve Karayolları Trafik Kanunu'na aykırı hareket eden araç sürücüleri için ceza puan sistemi veya başka yaptırımlar önerir ve uygular."
+    },
+    {
+     "kime": "sürücü",
+     "kosul": "trafik kuralına aykırı fiil, Disiplin Yönetmeliği hükümlerine aykırı ise",
+     "sonuc": "Disiplin Kuruluna sevk edilebilir",
+     "istisna": "",
+     "alinti": "Ceza puanlarının yanı sıra, trafik kuralına aykırı fiil, Disiplin Yönetmeliği hükümlerine aykırı ise sürücü Disiplin Kuruluna sevk edilebilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Trafik kurallına uymayan bir araç sürücüsü ne olur?",
+     "kural": 11
+    },
+    {
+     "soru": "Trafik Kurulu ne sıklıkta toplanır?",
+     "kural": 3
+    },
+    {
+     "soru": "Trafik Kurulu kimlerden oluşur?",
+     "kural": 2
+    },
+    {
+     "soru": "Trafik Kurulu ne işe yarar?",
+     "kural": 5
+    },
+    {
+     "soru": "Trafik Kurulu başkanı kimdir?",
+     "kural": 2
+    },
+    {
+     "soru": "Trafik Kurulu toplantısı kim çağırabilir?",
+     "kural": 4
+    },
+    {
+     "soru": "Trafik görevlilerine eğitim kimle ilgili?",
+     "kural": 9
+    }
+   ]
+  },
+  "trafik-yonerge_madde_5": {
+   "hash": "6d8036699961",
+   "etiket": "Madde 5",
+   "baslik": "Protokol ve Trafik Ekip Şefi Görev Yetkileri",
+   "kurallar": [
+    {
+     "kime": "Protokol ve Trafik Ekip Şefi",
+     "kosul": "",
+     "sonuc": "Koruma ve Güvenlik Müdürlüğü Koruma Planında belirtilen görev tanımı bölümünde kendisine verilen işleri yürütür",
+     "istisna": "",
+     "alinti": "Protokol ve Trafik Ekip Şefi, Koruma ve Güvenlik Müdürlüğü Koruma Planında belirtilen görev tanımı bölümünde kendisine verilen işleri yürütür."
+    },
+    {
+     "kime": "Protokol ve Trafik Ekip Şefi",
+     "kosul": "Yerleşke içerisinde Trafik kurallarının uygulanmasına ilişkin tüm nokta ve bölgelerde",
+     "sonuc": "düzenlemeleri yapar, denetimlerle ilgili rapor hazırlar",
+     "istisna": "",
+     "alinti": "Yerleşke içerisinde Trafik kurallarının uygulanmasına ilişkin tüm nokta ve bölgelerde düzenlemeleri yapar, denetimlerle ilgili rapor hazırlar."
+    },
+    {
+     "kime": "Protokol ve Trafik Ekip Şefi",
+     "kosul": "2918 sayılı Karayolları Trafik Kanununa göre çıkarılan Yönetmelikte belirtilen esas ve şartlara uygun olarak",
+     "sonuc": "trafiği düzenler, trafik suçları ile ilgili İl Emniyet Müdürlüğü Trafik Şube Müdürlüğü ile işbirliğini yapar",
+     "istisna": "",
+     "alinti": "2918 sayılı Karayolları Trafik Kanununa göre çıkarılan Yönetmelikte belirtilen esas ve şartlara uygun olarak trafiği düzenler, trafik suçları ile ilgili İl Emniyet Müdürlüğü Trafik Şube Müdürlüğü ile işbirliğini yapar."
+    },
+    {
+     "kime": "Protokol ve Trafik Ekip Şefi",
+     "kosul": "Bağlı olduğu hiyerarşi içinde amirleri tarafından verilen",
+     "sonuc": "diğer işleri ve işlemleri yapar",
+     "istisna": "",
+     "alinti": "Bağlı olduğu hiyerarşi içinde amirleri tarafından verilen diğer işleri ve işlemleri yapar."
+    }
+   ],
+   "sorular": []
+  },
+  "trafik-yonerge_madde_6": {
+   "hash": "284e4bd1f4eb",
+   "etiket": "Madde 6",
+   "baslik": "Trafik Görevlileri Görev, Yetki ve Sorumlulukları",
+   "kurallar": [
+    {
+     "kime": "Trafik Görevlileri",
+     "kosul": "Personel, öğrenci ve ziyaretçi olarak düzenlenen otoparklara tahsis edilen statüye uygun park yapılmasını sağlamak",
+     "sonuc": "Denetler, gerekli uyarıları yapar ve tedbirleri alır",
+     "istisna": "",
+     "alinti": "Personel, öğrenci ve ziyaretçi olarak düzenlenen otoparklara tahsis edilen statüye uygun park yapılmasını sağlar, denetler, gerekli uyarıları yapar ve tedbirleri alır."
+    },
+    {
+     "kime": "Trafik Görevlileri",
+     "kosul": "Yerleşkeye girme izni olan araçların trafik işaret ve işaretçilerine ve trafik kurallarına uygun olarak davranmaları",
+     "sonuc": "Denetler, uyarır, gerekirse araçları bağlar, ceza yazar veya aracı çektirmek gibi tedbirler alır",
+     "istisna": "",
+     "alinti": "Yerleşkeye girme izni olan araçların trafik işaret ve işaretçilerine ve trafik kurallarına uygun olarak davranmalarını denetler, uyarır, gerekirse araçları bağlar, ceza yazar veya aracı çektirmek gibi tedbirler alır."
+    },
+    {
+     "kime": "Trafik Görevlileri",
+     "kosul": "Mevzuata aykırı nitelikte taşıt kullananlar ile gerekli belgeleri olmayan, uyuşturucu ve keyif verici madde veya ilaç ve alkol almış olduğu halde taşıt kullananları ve 2918 sayılı Karayolları Trafik Kanununda Trafikten men edilmesi hükme bağlanan durumları tespit etmek",
+     "sonuc": "Tutanakla tespit edip, İl Emniyet Müdürlüğü Trafik Şube Müdürlüğüne bildirerek işlem yapılmasını sağlar",
+     "istisna": "",
+     "alinti": "Mevzuata aykırı nitelikte taşıt kullananlar ile gerekli belgeleri olmayan, uyuşturucu ve keyif verici madde veya ilaç ve alkol almış olduğu halde taşıt kullananları ve 2918 sayılı Karayolları Trafik Kanununda Trafikten men edilmesi hükme bağlanan durumları tutanakla tespit edip, İl Emniyet Müdürlüğü Trafik Şube Müdürlüğüne bildirerek işlem yapılmasını sağlar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Otoparka yanlış yere park edince ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Trafik kurallarına uymayan araçları ne yapabilirler?",
+     "kural": 2
+    },
+    {
+     "soru": "Alkol içip araç kullananları nasıl yakalarlar?",
+     "kural": 3
+    },
+    {
+     "soru": "Belgesiz araçları ne yaparlar?",
+     "kural": 3
+    },
+    {
+     "soru": "Trafik görevlisi aracı çekti mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Park denetimi kimle ilgilidir?",
+     "kural": 1
+    },
+    {
+     "soru": "Uyuşturucu ile araç kullananlar hakkında ne yapılır?",
+     "kural": 3
+    }
+   ]
+  },
+  "trafik-yonerge_madde_7": {
+   "hash": "bf36738620b6",
+   "etiket": "Madde 7",
+   "baslik": "Uyulması Gereken Kurallar",
+   "kurallar": [
+    {
+     "kime": "servis araçlarının sürücüleri",
+     "kosul": "üniversiteye öğrenci veya personelin toplu taşınmasını sağlayacak olan servis araçları",
+     "sonuc": "plakalarını Elektronik Kart İşlem Merkezine Talep Formu ile kaydettirecekler; giriş ve çıkışlar otomatik plaka tanıma sistemi kapsamında yapılacaktır",
+     "istisna": "",
+     "alinti": "Üniversiteye, öğrenci veya personelin toplu taşınmasını sağlayacak olan servis araçlarının sürücüleri, plakalarını Elektronik Kart İşlem Merkezine Talep Formu ile kaydettirecek olup, giriş ve çıkışlar otomatik plaka tanıma sistemi kapsamında yapılacaktır."
+    },
+    {
+     "kime": "taşeron firma yetkilisi",
+     "kosul": "servis araçları adına araçların tanıtımı",
+     "sonuc": "Kart İşlem Merkezine başvuruda bulunabilecektir",
+     "istisna": "",
+     "alinti": "Servis araçları adına taşeron firma yetkilisi araçların tanıtımı için Kart İşlem Merkezine başvuruda bulunabilecektir."
+    },
+    {
+     "kime": "Öğrenci, İTÜ mezunları, İdari-akademik personel veya emekli öğretim üyeleri, Kamu konutlarında kalan personel aile bireyleri, İTÜ vakıfları çalışanları, İTÜ yerleşkesi içinde faaliyet yürüten kurum çalışanları, Teknokentlerde çalışan personel ve İTÜ Trafik Kurulunca belirlenmiş diğer kişiler",
+     "kosul": "üniversitenin yönetimi altındaki yerlere özel araçla girecek ve otopark kullanmak isteyecek",
+     "sonuc": "Kart İşlem Merkezine başvurarak aracını sisteme tanıtması halinde yerleşkeye özel araçları ile girişi ve otopark kullanımı mümkündür; araç tanıtımı zorunludur",
+     "istisna": "",
+     "alinti": "Üniversitenin yönetimi altındaki yerlere özel araçla girecek Öğrenci, İTÜ mezunları, İdari-akademik personel veya emekli öğretim üyeleri, Kamu konutlarında kalan personel aile bireyleri, İTÜ vakıfları çalışanları, İTÜ yerleşkesi içinde faaliyet yürüten kurum çalışanları, Teknokentlerde çalışan personel ve İTÜ Trafik Kurulunca belirlenmiş diğer kişilerin yerleşkeye özel araçları ile girişi ve otopark kullanımı, güvenlik ve giriş kontrolü sağlamak amacı ile Kart İşlem Merkezine başvurarak aracını sisteme tanıtması halinde mümkündür. Araç tanıtımı zorunludur."
+    },
+    {
+     "kime": "araç tanıtımı istekte bulunan herkes",
+     "kosul": "her bir araç için",
+     "sonuc": "araç tanıtımı ayrı ayrı yapılır",
+     "istisna": "",
+     "alinti": "Araç tanıtımı istekte bulunulan her araç için ayrı ayrı yapılır."
+    },
+    {
+     "kime": "sisteme tanıtılan araçların sürücüsü",
+     "kosul": "sürücü ile birlikte gelenler varsa",
+     "sonuc": "birlikte gelenlerin kimlik göstermesi zorunludur",
+     "istisna": "",
+     "alinti": "Sisteme tanıtılan araçlarda sürücü ile birlikte gelenlerin kimlik göstermesi zorunludur."
+    },
+    {
+     "kime": "birden fazla araç kullananlar",
+     "kosul": "her bir araç için",
+     "sonuc": "ayrı tanıtım yaptırmak zorundadır",
+     "istisna": "",
+     "alinti": "Birden fazla araç kullananlar her bir araç için ayrı tanıtım yaptırmak zorundadır."
+    },
+    {
+     "kime": "üniversite personelini ziyarete gelen kişiler",
+     "kosul": "üniversite giriş kapılarında",
+     "sonuc": "Misafir Araç Giriş Kaydı yaptırmaları gerekmektedir",
+     "istisna": "",
+     "alinti": "Üniversite personelini ziyarete gelen kişilerin Üniversite giriş kapılarında Misafir Araç Giriş Kaydı yaptırmaları gerekmektedir."
+    },
+    {
+     "kime": "akademik ve idari personel, öğrenci, İTÜ yerleşkesi içinde faaliyet yürüten kurum çalışanları, vakıf okulu çalışanları, İTÜ birimlerinde özel işyeri bulunanlar, İTÜ'ye hizmet veren vakıf ve dernek çalışanları dışındakiler",
+     "kosul": "yerleşke içerisinde",
+     "sonuc": "otoparklardan yararlanamazlar",
+     "istisna": "",
+     "alinti": "Yerleşke içerisinde; akademik ve idari personel, öğrenci, İTÜ yerleşkesi içinde faaliyet yürüten kurum çalışanları, (Teknokent, Türk Telekom, vb.) vakıf okulu çalışanları, İTÜ birimlerinde özel işyeri bulunanlar, İTÜ'ye hizmet veren vakıf ve dernek çalışanları dışındakiler otoparklardan yararlanamazlar."
+    },
+    {
+     "kime": "İTÜ mezunları, İTÜ emeklisi, öğrenci velisi, ziyaretçi gibi İTÜ ile ilişikli araç sahipleri",
+     "kosul": "sürekli olmamak kaydı ile",
+     "sonuc": "günübirlik araç park edebilirler",
+     "istisna": "otoparka park ederek yerleşkeden ayrılmaları yasaktır",
+     "alinti": "Süreklilik olmamak kaydı ile İTÜ mezunları, İTÜ emeklisi, öğrenci velisi, ziyaretçi gibi İTÜ ile ilişikli araç sahipleri günübirlik araç park edebilirler. Ancak otoparka park ederek yerleşkeden ayrılmaları yasaktır."
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "konunun denetimi Güvenlik Müdürlüğünce sağlanır",
+     "istisna": "",
+     "alinti": "Konunun denetimi Güvenlik Müdürlüğünce sağlanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Servis şoförü araç plakasını nerede kaydötürür?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğrenci araçtanıtımı yapmadan kampuse girebilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "İki arabam varsa her ikisini de tanıtmam gerekir mi?",
+     "kural": 6
+    },
+    {
+     "soru": "Ziyaretçi kapıda ne kaydı yaptırır?",
+     "kural": 7
+    },
+    {
+     "soru": "Arkadaşımla birlikte gelince kimlik göstermem gerekir mi?",
+     "kural": 5
+    },
+    {
+     "soru": "Mezun olarak gün boyu park edebilir miyim?",
+     "kural": 9
+    },
+    {
+     "soru": "Park edip kampstan ayrılabilir miyim?",
+     "kural": 9
+    }
+   ]
+  },
+  "trafik-yonerge_madde_8": {
+   "hash": "062247d75c11",
+   "etiket": "Madde 8",
+   "baslik": "Seyir ve Park Kuralları",
+   "kurallar": [
+    {
+     "kime": "yayalar",
+     "kosul": "yerleşke içerisinde",
+     "sonuc": "bisikletlilere ve motorlu araçlara geçiş önceliği vardır",
+     "istisna": "",
+     "alinti": "Yerleşke içerisinde yayaların bisikletlilere ve motorlu araçlara, bisikletlilerin motorlu araçlara geçiş önceliği vardır."
+    },
+    {
+     "kime": "tüm araçlar",
+     "kosul": "yerleşkenin her noktasında",
+     "sonuc": "geçiş önceliği kuralına uymak zorundadır",
+     "istisna": "",
+     "alinti": "Tüm araçlar yerleşkenin her noktasında bu kurala uymak zorundadır."
+    },
+    {
+     "kime": "araç kullanıcıları",
+     "kosul": "yerleşke içerisinde",
+     "sonuc": "trafik levhalarıyla gösterilen hız limitlerine uygun olarak araç kullanılmalıdır",
+     "istisna": "",
+     "alinti": "Yerleşke içerisinde, trafik levhalarıyla gösterilen hız limitlerine uygun olarak araç kullanılmalıdır."
+    },
+    {
+     "kime": "araç kullanıcıları",
+     "kosul": "yerleşke içerisinde",
+     "sonuc": "tehlikeli şekilde araç kullanmak yasaktır",
+     "istisna": "",
+     "alinti": "Yerleşke içerisinde, tehlikeli şekilde araç kullanmak yasaktır."
+    },
+    {
+     "kime": "araç kullanıcıları",
+     "kosul": "yerleşke içerisinde",
+     "sonuc": "gereksiz yere klakson çalmak, çevreyi rahatsız edici biçimde yüksek sesle müzik dinlemek ve araçtan çöp atmak yasaktır",
+     "istisna": "",
+     "alinti": "Gereksiz yere klakson çalmak, çevreyi rahatsız edici biçimde yüksek sesle müzik dinlemek ve araçtan çöp atmak yasaktır."
+    },
+    {
+     "kime": "araç sürücüleri",
+     "kosul": "yaya geçitlerinin gerisinde durmak zorunda olan araçlar",
+     "sonuc": "geçmek isteyen yayalara öncelikle yol vermesi zorunludur",
+     "istisna": "",
+     "alinti": "Araçların yaya geçitlerinin gerisinde tam olarak durması ve geçmek isteyen yayalara öncelikle yol vermesi zorunludur."
+    },
+    {
+     "kime": "sürücüler",
+     "kosul": "Trafik ve Güvenlik görevlilerinin uyarıları",
+     "sonuc": "uyarıları dikkate almak zorundadır",
+     "istisna": "",
+     "alinti": "Sürücüler Trafik ve Güvenlik görevlilerinin uyarılarını dikkate almak zorundadır."
+    },
+    {
+     "kime": "egzoz sistemi arızalı olan, aşırı duman ve gürültü çıkaran araçlar",
+     "kosul": "yerleşkeye alınmak istenildiğinde",
+     "sonuc": "yerleşkeye alınmaz",
+     "istisna": "",
+     "alinti": "Egzoz sistemi arızalı olan, aşırı duman ve gürültü çıkaran araçlar yerleşkeye alınmaz."
+    },
+    {
+     "kime": "plakasız araçlar",
+     "kosul": "yerleşkeye alınmak istenildiğinde",
+     "sonuc": "yerleşkeye alınmaz",
+     "istisna": "",
+     "alinti": "Plakasız araçlar yerleşkeye alınmaz."
+    },
+    {
+     "kime": "alkollü olarak araç kullanan sürücülerin araçları",
+     "kosul": "yerleşkeye alınmak istenildiğinde",
+     "sonuc": "yerleşkeye alınmaz",
+     "istisna": "",
+     "alinti": "Alkollü olarak araç kullanan sürücülerin araçları yerleşkeye alınmaz."
+    },
+    {
+     "kime": "ziyaretçiler veya ticari araç sürücüleri",
+     "kosul": "kuralları ihlal etmekte ısrar etmeleri halinde",
+     "sonuc": "bir daha yerleşkeye araç ile girmelerine izin verilmez",
+     "istisna": "",
+     "alinti": "Ziyaretçiler veya ticari araç sürücülerinin kuralları ihlal etmekte ısrar etmeleri halinde bir daha yerleşkeye araç ile girmelerine izin verilmez."
+    },
+    {
+     "kime": "araç kullanıcıları",
+     "kosul": "yerleşke içerisinde",
+     "sonuc": "araç yıkamak yasaktır",
+     "istisna": "",
+     "alinti": "Yerleşke içerisinde araç yıkamak yasaktır."
+    },
+    {
+     "kime": "akademik-idari personel otoparkına giren araçlar",
+     "kosul": "uygun Araç Tanıtım Etiketi taşıyan araçlar",
+     "sonuc": "girebilir ve park edebilir",
+     "istisna": "",
+     "alinti": "akademik-idari personel otoparkına sadece uygun Araç Tanıtım Etiketi taşıyan araçlar girebilir ve park edebilir."
+    },
+    {
+     "kime": "motosikletler",
+     "kosul": "araç otoparklarına park etmek istenildiğinde",
+     "sonuc": "araç otoparklarına park edilmesi zorunludur",
+     "istisna": "",
+     "alinti": "Motosikletlerin araç otoparklarına park edilmesi zorunludur."
+    },
+    {
+     "kime": "bisikletler",
+     "kosul": "park etmek istenildiğinde",
+     "sonuc": "kendilerine ayrılan özel yerlere park etmelidir",
+     "istisna": "",
+     "alinti": "Bisikletler ise kendilerine ayrılan özel yerlere park etmelidir."
+    },
+    {
+     "kime": "araçlar",
+     "kosul": "park için ayrılan alanlar dışında, kaldırımlara veya yol kenarlarına park edilmek istenildiğinde",
+     "sonuc": "park edilemez",
+     "istisna": "",
+     "alinti": "Park için ayrılan alanlar dışında, kaldırımlara veya yol kenarlarına park edilemez."
+    },
+    {
+     "kime": "yasak yerlere bırakılan araçlar",
+     "kosul": "trafik görevlileri tarafından tespit edildiğinde",
+     "sonuc": "çektirilir veya kilitlenir",
+     "istisna": "",
+     "alinti": "Yasak yerlere bırakılan araçlar trafik görevlileri tarafından çektirilir veya kilitlenir."
+    },
+    {
+     "kime": "çektirilen veya kilitlenen araçların sahipleri",
+     "kosul": "araç iade edilmek istenildiğinde",
+     "sonuc": "gerekli cezai işlem yapıldıktan sonra sahibine iade edilir",
+     "istisna": "",
+     "alinti": "Bu araçlar ancak gerekli cezai işlem yapıldıktan sonra sahibine iade edilir."
+    },
+    {
+     "kime": "hiçbir araç",
+     "kosul": "taşıma veya yükleme/indirme amacıyla kısa süreli dahi olsa",
+     "sonuc": "kaldırım ve yaya yoluna çıkamaz",
+     "istisna": "",
+     "alinti": "Taşıma veya yükleme/indirme amacıyla kısa süreli dahi olsa hiçbir araç kaldırım ve yaya yoluna çıkamaz."
+    },
+    {
+     "kime": "araç sahipleri",
+     "kosul": "otoparkta düzeni sağlamak üzere çizilen çizgilere uygun park etmek istenildiğinde",
+     "sonuc": "uygun park etmek zorundadır",
+     "istisna": "",
+     "alinti": "Araç sahipleri otoparkta düzeni sağlamak üzere çizilen çizgilere uygun park etmek zorundadır."
+    },
+    {
+     "kime": "sürücüler",
+     "kosul": "bu yönergede belirtilmeyen hususlarda",
+     "sonuc": "Trafik kanunu ve ilgili mevzuat hükümlerine uygun davranmak zorundadırlar",
+     "istisna": "",
+     "alinti": "Sürücüler bu yönergede belirtilmeyen hususlarda Trafik kanunu ve ilgili mevzuat hükümlerine uygun davranmak zorundadırlar."
+    },
+    {
+     "kime": "personel servisi yapan araçlar",
+     "kosul": "servis hizmetinin tamamlanması sonrasında",
+     "sonuc": "yerleşkeyi terk etmek zorundadır",
+     "istisna": "",
+     "alinti": "Personel servisi yapan araçlar, servis hizmetinin tamamlanması sonrasında yerleşkeyi terk etmek zorundadır."
+    },
+    {
+     "kime": "servis araçları",
+     "kosul": "yerleşke içerisinde",
+     "sonuc": "park etmesi yasaktır",
+     "istisna": "",
+     "alinti": "Servislerin yerleşke içerisinde park etmesi yasaktır."
+    },
+    {
+     "kime": "servis araçları",
+     "kosul": "servis çıkış saatinin yarım saat öncesinden itibaren",
+     "sonuc": "yerleşkeye alınacaktır",
+     "istisna": "",
+     "alinti": "Servis araçları, servis çıkış saatinin yarım saat öncesinden itibaren yerleşkeye alınacaktır."
+    },
+    {
+     "kime": "sürücüler",
+     "kosul": "yerleşke içerisinde",
+     "sonuc": "sürücü eğitimi yapmak yasaktır",
+     "istisna": "",
+     "alinti": "Yerleşke içerisinde sürücü eğitimi yapmak yasaktır."
+    },
+    {
+     "kime": "bisiklet, trotinet ve benzeri araçlar",
+     "kosul": "yaya kaldırımında kullanmak istenildiğinde",
+     "sonuc": "kullanılması yasaktır",
+     "istisna": "",
+     "alinti": "Bisiklet, trotinet (scooter) ve benzeri araçların yaya kaldırımında kullanılması yasaktır."
+    },
+    {
+     "kime": "bisiklet, trotinet ve benzeri araçlar",
+     "kosul": "bisiklet yolu olan yerlerde",
+     "sonuc": "bisiklet yolunu seyretmelidir",
+     "istisna": "",
+     "alinti": "Bu araçlar, bisiklet yolu olan yerlerde bisiklet yolunu, bisiklet yolu olmayan yerlerde yolun sağından, yol şeridini paylaşmak suretiyle seyretmelidir."
+    },
+    {
+     "kime": "bisiklet, trotinet ve benzeri araçlar",
+     "kosul": "bisiklet yolu olmayan yerlerde",
+     "sonuc": "yolun sağından, yol şeridini paylaşmak suretiyle seyretmelidir",
+     "istisna": "",
+     "alinti": "Bu araçlar, bisiklet yolu olan yerlerde bisiklet yolunu, bisiklet yolu olmayan yerlerde yolun sağından, yol şeridini paylaşmak suretiyle seyretmelidir."
+    },
+    {
+     "kime": "bisiklet, trotinet ve benzeri araç sürücüleri",
+     "kosul": "tüm trafik kuralları uymak istenildiğinde",
+     "sonuc": "tüm trafik kurallarına uymak zorundadır",
+     "istisna": "",
+     "alinti": "Bisiklet, trotinet ve benzeri araç sürücüleri tüm trafik kurallarına uymak zorundadır."
+    },
+    {
+     "kime": "bisiklet, trotinet ve benzeri araç kullanıcıları",
+     "kosul": "kullanımı esnasında",
+     "sonuc": "kulaklık takılmamalıdır",
+     "istisna": "",
+     "alinti": "Bu araçların kullanımı esnasında kulaklık takılmamalı, koruyucu kask, gece sürüşlerinde ve olumsuz görüş şartlarında ışıklandırma ve reflektör kullanılmalıdır."
+    },
+    {
+     "kime": "bisiklet, trotinet ve benzeri araç kullanıcıları",
+     "kosul": "kullanımı esnasında",
+     "sonuc": "koruyucu kask, gece sürüşlerinde ve olumsuz görüş şartlarında ışıklandırma ve reflektör kullanılmalıdır",
+     "istisna": "",
+     "alinti": "Bu araçların kullanımı esnasında kulaklık takılmamalı, koruyucu kask, gece sürüşlerinde ve olumsuz görüş şartlarında ışıklandırma ve reflektör kullanılmalıdır."
+    },
+    {
+     "kime": "bisiklet, trotinet ve benzeri araçlar",
+     "kosul": "bina içlerinde kullanmak istenildiğinde",
+     "sonuc": "kullanılması yasaktır",
+     "istisna": "",
+     "alinti": "Bisiklet, trotinet ve benzeri araçların, bina içlerinde kullanılması yasaktır."
+    },
+    {
+     "kime": "bisiklet, trotinet ve benzeri araç kullanıcıları",
+     "kosul": "kullanımı esnasında",
+     "sonuc": "eller yönetme kolunu bırakmamalıdır",
+     "istisna": "",
+     "alinti": "Bisiklet, trotinet ve benzeri araçların kullanımı esnasında eller yönetme kolunu bırakmamalı, elde paket çanta gibi malzemeler taşınmamalıdır."
+    },
+    {
+     "kime": "bisiklet, trotinet ve benzeri araç kullanıcıları",
+     "kosul": "kullanımı esnasında",
+     "sonuc": "elde paket çanta gibi malzemeler taşınmamalıdır",
+     "istisna": "",
+     "alinti": "Bisiklet, trotinet ve benzeri araçların kullanımı esnasında eller yönetme kolunu bırakmamalı, elde paket çanta gibi malzemeler taşınmamalıdır."
+    },
+    {
+     "kime": "tandem bisikletler hariç bisiklet, trotinet ve benzeri araçlar",
+     "kosul": "kullanım esnasında",
+     "sonuc": "tek kişiliktir",
+     "istisna": "tandem bisikletler",
+     "alinti": "Tandem bisikletler hariç olmak üzere, bisiklet, trotinet ve benzeri araçlar tek kişiliktir."
+    },
+    {
+     "kime": "iki kişi",
+     "kosul": "bisiklet, trotinet ve benzeri araçlara binmek istenildiğinde",
+     "sonuc": "binmesi yasaktır",
+     "istisna": "",
+     "alinti": "İki kişinin binmesi yasaktır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yaya geçidinde duran araç ne yapmalı?",
+     "kural": 6
+    },
+    {
+     "soru": "Otoparka nasıl park edilmeli?",
+     "kural": 20
+    },
+    {
+     "soru": "Bisiklet nerede park edilebilir?",
+     "kural": 15
+    },
+    {
+     "soru": "Kalkanıma araç bırakabilir miyim?",
+     "kural": 16
+    },
+    {
+     "soru": "Motosiklet nerede park edebilir?",
+     "kural": 14
+    },
+    {
+     "soru": "Yol kenarına araç bırakabilir miyim?",
+     "kural": 16
+    },
+    {
+     "soru": "Klaksonu gereksiz çalar mıyım?",
+     "kural": 5
+    },
+    {
+     "soru": "Araçta çöp atabilir miyim?",
+     "kural": 5
+    }
+   ]
+  },
+  "trafik-yonerge_madde_9": {
+   "hash": "7f0873a1be3f",
+   "etiket": "Madde 9",
+   "baslik": "Kural İhlali Halinde Uygulanacak Yaptırımlar",
+   "kurallar": [
+    {
+     "kime": "Yerleşke sınırları içerisinde kurallara ve/veya Karayolları Trafik mevzuatına aykırı hareket eden araç sürücüleri",
+     "kosul": "Yerleşke sınırları içerisinde bu yönergede belirlenen kurallara ve/veya Karayolları Trafik mevzuatına aykırı hareket etmek",
+     "sonuc": "Üniversite tarafından belirlenmiş Ceza puan sistemi uygulanır",
+     "istisna": "",
+     "alinti": "Yerleşke sınırları içerisinde bu yönergede belirlenen kurallara ve/veya Karayolları Trafik mevzuatına aykırı hareket eden araç sürücüleri için Üniversite tarafından belirlenmiş Ceza puan sistemi uygulanır."
+    },
+    {
+     "kime": "Öğrenci veya personel",
+     "kosul": "Trafik kuralına aykırı fiil, Disiplin Yönetmeliği hükümlerine aykırı ise",
+     "sonuc": "Trafik Kurulu tarafından ceza puanına bakılmaksızın disiplin soruşturması için disiplin amirine sevk edilir",
+     "istisna": "",
+     "alinti": "Ceza puanlarının yanı sıra, trafik kuralına aykırı fiil, Disiplin Yönetmeliği hükümlerine aykırı ise, Trafik Kurulu tarafından ceza puanına bakılmaksızın öğrenci veya personel, disiplin soruşturması için disiplin amirine sevk edilebilir."
+    },
+    {
+     "kime": "Yerleşke içi trafik kurallarını ihlal eden araç sürücüleri",
+     "kosul": "Yerleşke içi trafik kurallarını ihlal etmek",
+     "sonuc": "Plaka tanıma sistemi ve güvenlik kameraları aracılığıyla tespit edilir ve “Çağrı Belgesi EK-1” ile Trafik Şefliğine davet edilir; İhlalin niteliğine göre ceza puanı sürücünün kayıtlarına işlenir",
+     "istisna": "",
+     "alinti": "Yerleşke içi trafik kurallarını ihlal eden araç sürücüleri, plaka tanıma sistemi ve güvenlik kameraları aracılığıyla tespit edilir ve “Çağrı Belgesi EK-1” ile Trafik Şefliğine davet edilir. İhlalin niteliğine göre ceza puanı sürücünün kayıtlarına işlenir."
+    },
+    {
+     "kime": "Sürücü",
+     "kosul": "Bildirime itirazı halinde",
+     "sonuc": "Koruma ve Güvenlik Müdürlüğüne başvurur; sonuç alamazsa Trafik Kurulu Başkanlığı'na yazılı olarak itiraz edebilir",
+     "istisna": "",
+     "alinti": "Sürücü, bildirime itirazı halinde Koruma ve Güvenlik Müdürlüğüne başvurur; sonuç alamazsa Trafik Kurulu Başkanlığı'na yazılı olarak itiraz edebilir."
+    },
+    {
+     "kime": "Her taşıt",
+     "kosul": "",
+     "sonuc": "100 puanlık ceza limiti bulunmaktadır",
+     "istisna": "",
+     "alinti": "Her taşıt için 100 puanlık ceza limiti bulunmaktadır."
+    },
+    {
+     "kime": "Kural ihlali yapan sürücü",
+     "kosul": "Kural ihlalinde",
+     "sonuc": "EK-3'de verilen \"Ceza Tablosuna\" göre ceza puanı yazılır",
+     "istisna": "",
+     "alinti": "Kural ihlalinde EK-3'de verilen \"Ceza Tablosuna\" göre ceza puanı yazılır."
+    },
+    {
+     "kime": "Disiplin soruşturması açılması gerektiren kural ihlali",
+     "kosul": "Disiplin soruşturması açılması gerektiren kural ihlali halinde",
+     "sonuc": "Koruma ve Güvenlik Müdürlüğü tarafından bir tutanak tanzim edilerek Rektörlüğe bildirilir ve disiplin kurulu tarafından gerekli işlem yapılır",
+     "istisna": "",
+     "alinti": "Disiplin soruşturması açılması gerektiren kural ihlali halinde ayrıca, Koruma ve Güvenlik Müdürlüğü tarafından bir tutanak tanzim edilerek Rektörlüğe bildirilir ve disiplin kurulu tarafından gerekli işlem yapılır."
+    },
+    {
+     "kime": "100 ceza puanı limitini dolduran sürücüler",
+     "kosul": "100 ceza puanı limitini doldurmak",
+     "sonuc": "Araç Tanıtım Etiketi iptal edilir ve iptal tarihinden itibaren 2 ay süre ile yeni taşıt kartı verilmez ve yerleşkeye alınmaz",
+     "istisna": "",
+     "alinti": "100 ceza puanı limitini dolduran sürücülerin Araç Tanıtım Etiketi iptal edilir ve iptal tarihinden itibaren 2 ay süre ile yeni taşıt kartı verilmez ve yerleşkeye alınmaz."
+    },
+    {
+     "kime": "İkinci defa ceza puan limitini dolduran sürücüler",
+     "kosul": "İkinci defa ceza puan limitini doldurmak",
+     "sonuc": "Araçları iptal tarihinden itibaren 4 ay süre ile yerleşkeye alınmaz, yeni taşıt tanıtım etiketi verilmez",
+     "istisna": "",
+     "alinti": "İkinci defa ceza puan limitini dolduran sürücülerin araçları iptal tarihinden itibaren 4 ay süre ile yerleşkeye alınmaz, yeni taşıt tanıtım etiketi verilmez."
+    },
+    {
+     "kime": "Üçüncü kez veya daha fazla ceza puan limitini dolduran sürücüler",
+     "kosul": "Üçüncü kez veya daha fazla ceza puan limitini doldurmak",
+     "sonuc": "Araçları iptal tarihinden itibaren 1 yıl süre ile yerleşkeye alınmazlar ve yeni taşıt tanıtım etiketi verilmez",
+     "istisna": "",
+     "alinti": "Üçüncü kez veya daha fazla ceza puan limitini dolduran sürücülerin araçları iptal tarihinden itibaren 1 yıl süre ile yerleşkeye alınmazlar ve yeni taşıt tanıtım etiketi verilmez."
+    },
+    {
+     "kime": "Sürücüler",
+     "kosul": "",
+     "sonuc": "Puan kayıtları Koruma ve Güvenlik Müdürlüğü tarafından tutulur",
+     "istisna": "",
+     "alinti": "Sürücülerin puan kayıtları Koruma ve Güvenlik Müdürlüğü tarafından tutulur."
+    },
+    {
+     "kime": "Yerleşkeye giriş yapan toplu taşıma araçlarının 100 ceza puanı limitini dolduran sürücüleri",
+     "kosul": "100 ceza puanı limitini doldurmak",
+     "sonuc": "2 ay süre ile yerleşkeye alınmaz",
+     "istisna": "",
+     "alinti": "Yerleşkeye giriş yapan toplu taşıma araçlarının 100 ceza puanı limitini dolduran sürücüleri 2 ay süre ile yerleşkeye alınmaz."
+    },
+    {
+     "kime": "İkinci defa ceza puan limitini dolduran toplu taşıma araç sürücüleri",
+     "kosul": "İkinci defa ceza puan limitini doldurmak",
+     "sonuc": "4 ay süre ile yerleşkeye alınmaz",
+     "istisna": "",
+     "alinti": "İkinci defa ceza puan limitini dolduran sürücüler 4 ay süre ile yerleşkeye alınmaz."
+    },
+    {
+     "kime": "Üçüncü kez veya daha fazla ceza puan limitini dolduran toplu taşıma araç sürücüleri",
+     "kosul": "Üçüncü kez veya daha fazla ceza puan limitini doldurmak",
+     "sonuc": "1 yıl süre ile yerleşkeye alınmaz",
+     "istisna": "",
+     "alinti": "Üçüncü kez veya daha fazla ceza puan limitini dolduran sürücüler 1 yıl süre ile yerleşkeye alınmaz."
+    },
+    {
+     "kime": "Toplu taşıma araçları",
+     "kosul": "Trafik Kurulunun gerek göreceği hallerde",
+     "sonuc": "Süreli veya süresiz yerleşkeye alınmaz",
+     "istisna": "",
+     "alinti": "Trafik Kurulunun gerek göreceği hallerde toplu taşıma araçları süreli veya süresiz yerleşkeye alınmaz."
+    },
+    {
+     "kime": "İlgili ceza puanı",
+     "kosul": "Uygulanan cezanın üzerinden 1 yıl geçtikten sonra",
+     "sonuc": "Sıfırlanır",
+     "istisna": "",
+     "alinti": "Uygulanan cezanın üzerinden 1 yıl geçtikten sonra ilgili ceza puanı sıfırlanır."
+    },
+    {
+     "kime": "Araçların ve sürücülerin puan kayıtları",
+     "kosul": "",
+     "sonuc": "Koruma ve Güvenlik Müdürlüğü tarafından tutulur",
+     "istisna": "",
+     "alinti": "Araçların ve sürücülerin puan kayıtları Koruma ve Güvenlik Müdürlüğü tarafından tutulur."
+    },
+    {
+     "kime": "Sürücü belgesi olmadan araç kullananlar",
+     "kosul": "Sürücü belgesi olmadan araç kullanmak saptanmak",
+     "sonuc": "Aracı yerleşke dışına çıkarılır, ayrıca tutanak tutularak İl Trafik Denetleme Şube Müdürlüğüne suç duyurusu yapılır",
+     "istisna": "",
+     "alinti": "Sürücü belgesi olmadan araç kullandığı saptananların aracı yerleşke dışına çıkarılır, ayrıca tutanak tutularak İl Trafik Denetleme Şube Müdürlüğüne suç duyurusunda bulunulur."
+    },
+    {
+     "kime": "Yerleşke otoparklarında 24 saatten fazla park eden ziyaretçi araçları ile Koruma ve Güvenlik Müdürlüğünce çektirilmesi gerekli görülen araçlar",
+     "kosul": "24 saatten fazla park etmek veya Koruma ve Güvenlik Müdürlüğünce çektirilmesi gerekli görülmek",
+     "sonuc": "Süreye bakılmaksızın çektirilir",
+     "istisna": "",
+     "alinti": "Yerleşke otoparklarında 24 saatten fazla park eden ziyaretçi araçları ile Koruma ve Güvenlik Müdürlüğünce çektirilmesi gerekli görülen araçlar süreye bakılmaksızın çektirilir."
+    },
+    {
+     "kime": "Trafik ekibi",
+     "kosul": "Kural ihlali yapan araçların tespiti ve yaptırım uygulamaları için",
+     "sonuc": "Kart İşlem Merkezinin araçlarla ilgili tuttuğu kayıtlar, Güvenlik Müdürlüğü Haber Merkezi bilgisayarına aktarılacak, Trafik ekibi tarafından sorgulanması istenen araçlar buradan araştırılarak gerekli bilgiler anında Trafik Ekip Sorumlusuna bildirilecektir",
+     "istisna": "",
+     "alinti": "Kural ihlali yapan araçların tespiti ve yaptırım uygulamaları için, Kart İşlem Merkezinin araçlarla ilgili tuttuğu kayıtlar, Güvenlik Müdürlüğü Haber Merkezi bilgisayarına aktarılacak, Trafik ekibi tarafından sorgulanması istenen araçlar buradan araştırılarak gerekli bilgiler anında Trafik Ekip Sorumlusuna bildirilecektir."
+    },
+    {
+     "kime": "Kampüs içerisinde hız limitlerine uymayan araçlar",
+     "kosul": "Hız limitlerine uymamak",
+     "sonuc": "Hız Ölçüm Cihazları ile tespit edilecektir",
+     "istisna": "",
+     "alinti": "Kampüs içerisinde hız limitlerine uymayan araçlar Hız Ölçüm Cihazları ile tespit edilecektir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ceza puanım 100'e ulaştığında araç etiketim ne olur?",
+     "kural": 8
+    },
+    {
+     "soru": "Aynı hatayı iki kez yaparsam ne kadar süreye girilmez?",
+     "kural": 9
+    },
+    {
+     "soru": "Üç kez puan limitini doldurursam ne olur?",
+     "kural": 10
+    },
+    {
+     "soru": "Sürücü belgesim yoksa araçımı girebilir miyim?",
+     "kural": 18
+    },
+    {
+     "soru": "Otoparka bir gün üzeri park edersem ne olur?",
+     "kural": 19
+    },
+    {
+     "soru": "Hız sınırını aşarsam nasıl yakalanırım?",
+     "kural": 21
+    },
+    {
+     "soru": "Ceza puanım sıfırlanıyor mu?",
+     "kural": 16
+    }
+   ]
+  },
+  "trafik-yonerge_madde_10": {
+   "hash": "369e7987b9ea",
+   "etiket": "Madde 10",
+   "baslik": "Disiplin Soruşturması Gerektirecek Durumlar",
+   "kurallar": [
+    {
+     "kime": "araç kullanan herkes",
+     "kosul": "alkollü araç kullanmak",
+     "sonuc": "disiplin soruşturması gerektirir",
+     "istisna": "",
+     "alinti": "a. Alkollü araç kullanmak,"
+    },
+    {
+     "kime": "araç kullanan herkes",
+     "kosul": "tehlike oluşturacak şekilde araç kullanmak",
+     "sonuc": "disiplin soruşturması gerektirir",
+     "istisna": "",
+     "alinti": "b. Tehlike oluşturacak şekilde araç kullanmak,"
+    },
+    {
+     "kime": "araç kullanan herkes",
+     "kosul": "aşırı hız yapmak",
+     "sonuc": "disiplin soruşturması gerektirir",
+     "istisna": "",
+     "alinti": "aşırı hız yapmak,"
+    },
+    {
+     "kime": "araç kullanan herkes",
+     "kosul": "diğer bir araç ile yarışmak",
+     "sonuc": "disiplin soruşturması gerektirir",
+     "istisna": "",
+     "alinti": "diğer bir araç ile yarışmak,"
+    },
+    {
+     "kime": "herkes",
+     "kosul": "Trafik veya Güvenlik Görevlilerinin uyarılarına uymamak",
+     "sonuc": "disiplin soruşturması gerektirir",
+     "istisna": "",
+     "alinti": "c. Trafik veya Güvenlik Görevlilerinin uyarılarına uymamak,"
+    },
+    {
+     "kime": "herkes",
+     "kosul": "kendisine uyarıda bulunmak isteyen akademik/idari personele veya öğrencilere hakaret etmek",
+     "sonuc": "disiplin soruşturması gerektirir",
+     "istisna": "",
+     "alinti": "kendisine uyarıda bulunmak isteyen akademik/idari personele veya öğrencilere hakaret etmek"
+    },
+    {
+     "kime": "herkes",
+     "kosul": "kendisine uyarıda bulunmak isteyen akademik/idari personele veya öğrencilere fiziksel şiddet uygulamak",
+     "sonuc": "disiplin soruşturması gerektirir",
+     "istisna": "",
+     "alinti": "veya fiziksel şiddet uygulamak"
+    },
+    {
+     "kime": "herkes",
+     "kosul": "kendisine uyarıda bulunmak isteyen akademik/idari personele veya öğrencilere fiziksel şiddet uygulamaya teşebbüs etmek",
+     "sonuc": "disiplin soruşturması gerektirir",
+     "istisna": "",
+     "alinti": "veya uygulamaya teşebbüs etmek."
+    },
+    {
+     "kime": "araç kullanan herkes",
+     "kosul": "yaya veya sürücüleri araç ile taciz etmek",
+     "sonuc": "disiplin soruşturması gerektirir",
+     "istisna": "",
+     "alinti": "d. Yaya veya sürücüleri araç ile taciz etmek,"
+    },
+    {
+     "kime": "araç kullanan herkes",
+     "kosul": "araç tanıtım etiketi sahtekarlığı yapmak",
+     "sonuc": "disiplin soruşturması gerektirir",
+     "istisna": "",
+     "alinti": "e. Araç tanıtım etiketi sahtekarlığı yapmak"
+    },
+    {
+     "kime": "araç kullanan herkes",
+     "kosul": "tanıtım etiketini başkasına kullanmak",
+     "sonuc": "disiplin soruşturması gerektirir",
+     "istisna": "",
+     "alinti": "veya tanıtım etiketini başkasına kullandırmak veya kullanmak,"
+    },
+    {
+     "kime": "araç kullanan herkes",
+     "kosul": "başka aracın bilgilerini kullanarak yetkisiz otopark kullanımı sağlamak",
+     "sonuc": "disiplin soruşturması gerektirir",
+     "istisna": "",
+     "alinti": "başka aracın bilgilerini kullanarak yetkisiz otopark kullanımı sağlamak,"
+    },
+    {
+     "kime": "araç kullanan herkes",
+     "kosul": "yasaklı olduğu halde kaçak olarak aracı ile kampüse girmek",
+     "sonuc": "disiplin soruşturması gerektirir",
+     "istisna": "",
+     "alinti": "f. Yasaklı olduğu halde kaçak olarak aracı ile kampüse girmek,"
+    },
+    {
+     "kime": "araç kullanan herkes",
+     "kosul": "yasaklanan her türlü silah, patlayıcı madde, uyuşturucu ve alkollü içkileri araçta bulundurmak",
+     "sonuc": "disiplin soruşturması gerektirir",
+     "istisna": "",
+     "alinti": "g. Yasaklanan her türlü silah, patlayıcı madde, uyuşturucu ve alkollü içkileri araçta bulundurmak,"
+    },
+    {
+     "kime": "herkes",
+     "kosul": "Trafik Kurulunun gerek gördüğü diğer haller",
+     "sonuc": "disiplin soruşturması gerektirir",
+     "istisna": "",
+     "alinti": "h. Trafik Kurulunun gerek göreceği diğer haller."
+    },
+    {
+     "kime": "yukarıda belirtilen hususları ihlal eden herkes",
+     "kosul": "yukarıda belirtilen hususların ihlali",
+     "sonuc": "Yükseköğretim Kurulu Disiplin Yönetmeliklerinin ilgili hükümleri uygulanır",
+     "istisna": "",
+     "alinti": "Yukarıda belirtilen hususların ihlali halinde Yükseköğretim Kurulu Disiplin Yönetmeliklerinin ilgili hükümleri uygulanır."
+    },
+    {
+     "kime": "araç kullanan herkes",
+     "kosul": "tehlike oluşturacak şekilde araç kullanmak",
+     "sonuc": "disiplin soruşturması gerektirir",
+     "istisna": "",
+     "alinti": "Tehlike oluşturacak şekilde araç kullanmak"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Araba kullanırken içki içersem ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Trafik görevlisinin uyarısına kulak vermemek cezalandırılır mı?",
+     "kural": 5
+    },
+    {
+     "soru": "Kampüste yasaklı bir şeyi arabada taşımak soruşturma konusu olur mu?",
+     "kural": 14
+    },
+    {
+     "soru": "Arabamı kampüse gizlice götürürsem ne olur?",
+     "kural": 13
+    },
+    {
+     "soru": "Araba etiketini sahte yapmakla ilgili ne olur?",
+     "kural": 10
+    },
+    {
+     "soru": "Öğretim elemanına küfür etmek disiplin soruşturması mı?",
+     "kural": 6
+    },
+    {
+     "soru": "Araba ile yalana basmak cezalandırılır mı?",
+     "kural": 9
+    }
+   ]
+  },
+  "trafik-yonerge_madde_11": {
+   "hash": "b896529e0611",
+   "etiket": "Madde 11",
+   "baslik": "Diğer Hususlar",
+   "kurallar": [
+    {
+     "kime": "herkes",
+     "kosul": "yerleşke içerisinde trafik kazası, trafik kurallarının ihlali veya trafik şikayeti olduğunda",
+     "sonuc": "(0212) 285 68 14 ve (0212) 285 77 77 dahili telefonları ile Koruma ve Güvenlik Müdürlüğüne ulaşılabilir",
+     "istisna": "",
+     "alinti": "Yerleşke içerisinde trafik kazası, trafik kurallarının ihlali veya trafik şikayetleri için (0212) 285 68 14 ve (0212) 285 77 77 dahili telefonları ile Koruma ve Güvenlik Müdürlüğüne ulaşılabilir."
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "otoparkta hırsızlık olayı meydana geldiğinde veya araçlara hasar geldiğinde",
+     "sonuc": "sorumlu değildir",
+     "istisna": "",
+     "alinti": "Otoparkta meydana gelebilecek hırsızlık olaylarından ve araçlara gelebilecek hasarlardan Üniversite sorumlu değildir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Otoplaktan arabam çalınsa üniversite sorumlu mu?",
+     "kural": 2
+    },
+    {
+     "soru": "Otoplaktaki arabama hasar olursa üniversite öder mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Kampüste trafik kuralına uymayan birini nereye bildirebilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Kampüste kaza olursa kimleri aramalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Trafik şikayetimi hangi numaradan iletebilirim?",
+     "kural": 1
+    }
+   ]
+  },
+  "trafik-yonerge_madde_12": {
+   "hash": "2405e08ce9e6",
+   "etiket": "Madde 12",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Senatosu",
+     "kosul": "27.11.2026 tarih ve 927 sayılı toplantıda kabul edilmesi",
+     "sonuc": "Yönerge yürürlüğe girmiştir",
+     "istisna": "",
+     "alinti": "Bu yönerge İstanbul Teknik Üniversitesi Senatosunun 27.11.2026 tarih ve 927 sayılı toplantısında kabul edilerek yürürlüğe girmiştir."
+    }
+   ],
+   "sorular": []
+  },
+  "trafik-yonerge_madde_13": {
+   "hash": "8834e2bf3630",
+   "etiket": "Madde 13",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörlüğü",
+     "kosul": "",
+     "sonuc": "Bu yönerge yürütülür.",
+     "istisna": "",
+     "alinti": "Bu yönerge İstanbul Teknik Üniversitesi Rektörlüğü tarafından yürütülür."
+    }
+   ],
+   "sorular": []
+  },
+  "trafik-yonerge_madde_ek1": {
+   "hash": "e9a48c62bfe3",
+   "etiket": "Ek 1",
+   "baslik": "EK-1 İSTANBUL TEKNİK ÜNİVERSİTESİ GÜVENLİK MÜDÜRLÜĞÜ TRAFİK ŞEFLİĞİ ÇAĞRI BELGESİ Belge No",
+   "kurallar": [
+    {
+     "kime": "sürücü",
+     "kosul": "çağrı belgesi tarihinden itibaren on gün (10 gün) içerisinde",
+     "sonuc": "saat 08:30-17:00 saatleri arası Güvenlik Müdürlüğü Trafik Şefliğine gelmek gerekmektedir",
+     "istisna": "",
+     "alinti": "Çağrı belgesi tarihinden itibaren on gün (10 gün) içerisinde saat 08:30-17:00 saatleri arası Güvenlik Müdürlüğü Trafik Şefliğine gelmeniz gerekmektedir."
+    },
+    {
+     "kime": "sürücü",
+     "kosul": "belirlenen tarihler arasında gelmediği takdirde",
+     "sonuc": "taşıt tanıtım etiketi bloke edilecektir",
+     "istisna": "",
+     "alinti": "*Belirlenen tarihler arasında gelmediğiniz takdirde, taşıt tanıtım etiketi bloke edilecektir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "çağrı belgesi aldığımıza kaç gün içinde güvenlik müdürlüğüne gitmeliyim?",
+     "kural": 1
+    },
+    {
+     "soru": "güvenlik müdürlüğü hangi saatler arasında beni bekliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "belirtilen sürede gitmezsem araç etiketim ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "trafik irtibat ofisinin telefon numarası kaç?",
+     "kural": 2
+    },
+    {
+     "soru": "çağrı belgesi tarihinden itibaren 10 gün içinde gitmek zorunda mıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "güvenlik müdürlüğüne gitmediğimde etiketim bloke olur mu?",
+     "kural": 2
+    },
+    {
+     "soru": "çağrı belgesinde belirtilen tarihler arasında gitmezsem ne olur?",
+     "kural": 2
+    }
+   ]
+  },
+  "trafik-yonerge_madde_ek2": {
+   "hash": "8db49d65ad1d",
+   "etiket": "Ek 2",
+   "baslik": "EK-2 TRAFİK KURAL İHLALLERİ VE CEZA PUANLARI Aşağıda belirtilen trafik kural ihlalleri kar",
+   "kurallar": [
+    {
+     "kime": "araç sürücüsü",
+     "kosul": "hız sınırının %20'ye kadar aşılması",
+     "sonuc": "belirtilen ceza puanı uygulanır",
+     "istisna": "",
+     "alinti": "1 Hız sınırının %20'ye kadar aşılması (örneğin hız sınırının 40 km/s olduğu 30 yerlerde en fazla 48 km/s'ye kadar) 2"
+    },
+    {
+     "kime": "araç sürücüsü",
+     "kosul": "hız sınırının %20'den fazla aşılması",
+     "sonuc": "35 ceza puanı uygulanır",
+     "istisna": "",
+     "alinti": "2 Hız sınırının %20'den fazla aşılması 35"
+    },
+    {
+     "kime": "araç sürücüsü",
+     "kosul": "yaya geçitlerinde yayalara geçiş önceliği verilmemesi",
+     "sonuc": "50 ceza puanı uygulanır",
+     "istisna": "",
+     "alinti": "4 Yaya geçitlerinde yayalara geçiş önceliği verilmemesi 50"
+    },
+    {
+     "kime": "araç sürücüsü",
+     "kosul": "gereksiz veya çevreyi rahatsız edecek şekilde klakson çalınması",
+     "sonuc": "20 ceza puanı uygulanır",
+     "istisna": "",
+     "alinti": "5 Gereksiz veya çevreyi rahatsız edecek şekilde klakson çalınması 20"
+    },
+    {
+     "kime": "araç sahibi/sürücüsü",
+     "kosul": "belirlenen araç yıkama alanları dışında araç yıkanması",
+     "sonuc": "40 ceza puanı uygulanır",
+     "istisna": "",
+     "alinti": "6 Belirlenen araç yıkama alanları dışında araç yıkanması 40"
+    },
+    {
+     "kime": "araç sürücüsü",
+     "kosul": "seyir halinde araçtan çöp atılması veya çevrenin kirletilmesi",
+     "sonuc": "20 ceza puanı uygulanır",
+     "istisna": "",
+     "alinti": "7 Seyir halinde araçtan çöp atılması veya çevrenin kirletilmesi 20"
+    },
+    {
+     "kime": "araç sahibi/sürücüsü",
+     "kosul": "araç etiketinde belirtilen park alanı dışında bir park yerine park edilmesi",
+     "sonuc": "25 ceza puanı uygulanır",
+     "istisna": "",
+     "alinti": "13 Araç etiketinde belirtilen park alanı dışında bir park yerine park edilmesi 25"
+    },
+    {
+     "kime": "araç sahibi/sürücüsü",
+     "kosul": "bir araca tahsis edilmiş araç etiketinin başka bir araçta kullanılması",
+     "sonuc": "100 ceza puanı uygulanır",
+     "istisna": "",
+     "alinti": "16 Bir araca tahsis edilmiş araç etiketinin başka bir araçta kullanılması 100"
+    },
+    {
+     "kime": "kampüse giriş yapan kişi",
+     "kosul": "başka bir aracı ikame araç olarak bildirmesine rağmen kendi aracı ile Üniversite kimliğini kullanarak kampüse giriş yaptığı tespit edilmesi",
+     "sonuc": "araç abonmanlığı iptal edilir ve ilgili aracın kampüse giriş hakkı 2 ay süreyle askıya alınır",
+     "istisna": "",
+     "alinti": "Başka bir aracı ikame araç olarak bildirmesine rağmen kendi aracı ile Üniversite kimliğini kullanarak kampüse giriş yaptığı tespit edilen kişinin araç abonmanlığı iptal edilir. Ayrıca ilgili aracın kampüse giriş hakkı 2 (iki) ay süreyle askıya alınır."
+    },
+    {
+     "kime": "ilgililer",
+     "kosul": "fiilin niteliğine göre gerekli görülmesi",
+     "sonuc": "Üniversite Disiplin Yönergesi hükümleri ayrıca uygulanır",
+     "istisna": "",
+     "alinti": "Fiilin niteliğine göre ilgililer hakkında ayrıca Üniversite Disiplin Yönergesi hükümleri uygulanır."
+    },
+    {
+     "kime": "araç sürücüsü",
+     "kosul": "hız sınırının %20'ye kadar aşılması",
+     "sonuc": "belirtilen ceza puanı uygulanır",
+     "istisna": "",
+     "alinti": "1 Hız sınırının %20'ye kadar aşılması (örneğin hız sınırının 40 km/s olduğu 30 yerlerde en fazla 48 km/s'ye kadar)"
+    },
+    {
+     "kime": "araç sürücüsü",
+     "kosul": "yaya geçitleri üzerine veya yaya geçişini engelleyecek şekilde park edilmesi",
+     "sonuc": "50 ceza puanı uygulanır",
+     "istisna": "",
+     "alinti": "3 Yaya geçitleri üzerine veya yaya geçişini engelleyecek şekilde park 50 edilmesi"
+    },
+    {
+     "kime": "araç sürücüsü",
+     "kosul": "araç içerisinde veya araçtan dışarıya çevreyi rahatsız edecek düzeyde yüksek sesle müzik dinlenmesi ya da yayın yapılması",
+     "sonuc": "20 ceza puanı uygulanır",
+     "istisna": "",
+     "alinti": "8 Araç içerisinde veya araçtan dışarıya çevreyi rahatsız edecek düzeyde 20 yüksek sesle müzik dinlenmesi ya da yayın yapılması"
+    },
+    {
+     "kime": "araç sürücüsü",
+     "kosul": "diğer sürücülerle tartışılması, sözlü tacizde bulunulması veya trafik güvenliğini olumsuz etkileyecek davranışlarda bulunulması",
+     "sonuc": "50 ceza puanı uygulanır",
+     "istisna": "",
+     "alinti": "9 Diğer sürücülerle tartışılması, sözlü tacizde bulunulması veya trafik 50 güvenliğini olumsuz etkileyecek davranışlarda bulunulması"
+    },
+    {
+     "kime": "araç sürücüsü",
+     "kosul": "trafik düzenini sağlamakla görevli personelin uyarı ve talimatlarına uyulmaması, görevli personel ile tartışılması veya sözlü müdahalede bulunulması",
+     "sonuc": "100 ceza puanı uygulanır",
+     "istisna": "",
+     "alinti": "10 Trafik düzenini sağlamakla görevli personelin uyarı ve talimatlarına 100 uyulmaması, görevli personel ile tartışılması veya sözlü müdahalede bulunulması"
+    },
+    {
+     "kime": "araç sürücüsü",
+     "kosul": "trafik güvenliğini tehlikeye düşürecek nitikte arıç kullanılması veya davranışlarda bulunulması",
+     "sonuc": "100 ceza puanı uygulanır",
+     "istisna": "",
+     "alinti": "11 Trafik güvenliğini tehlikeye düşürecek nitelikte ar aç kullanılması veya 100 davranışlarda bulunulması"
+    },
+    {
+     "kime": "araç sürücüsü",
+     "kosul": "otoparklarda çizgilerle belirlenen park düzenine aykırı şekilde park edilmesi",
+     "sonuc": "25 ceza puanı uygulanır",
+     "istisna": "",
+     "alinti": "12 Otoparklarda çizgilerle belirlenen park düzenine aykırı şekilde park 25 edilmesi"
+    },
+    {
+     "kime": "araç sürücüsü",
+     "kosul": "Karayolları Trafik Kanunu ve ilgili mevzuatta belirtilen diğer trafik kurallarına uyulmaması",
+     "sonuc": "25 ceza puanı uygulanır",
+     "istisna": "",
+     "alinti": "14 Karayolları Trafik Kanunu ve ilgili mevzuatta belirtilen diğer trafik 25 kurallarına uyulmaması"
+    },
+    {
+     "kime": "toplu taşıma aracı sürücüsü",
+     "kosul": "kendileri için belirlenmiş güzergâhlar dışında kampüs içi yolları kullanması",
+     "sonuc": "30 ceza puanı uygulanır",
+     "istisna": "",
+     "alinti": "15 Toplu taşıma araçlarının kendileri için belirlenmiş güzergâhlar dışında 30 kampüs içi yolları kullanması"
+    },
+    {
+     "kime": "motosiklet sürücüsü veya yolcusu",
+     "kosul": "koruyucu kask kullanmaksızın seyir etmesi",
+     "sonuc": "25 ceza puanı uygulanır",
+     "istisna": "",
+     "alinti": "17 Motosiklet sürücüsü veya yolcusunun koruyucu kask kullanmaksızın seyir 25 etmesi"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Hız sınırını biraz geçtiğimde kaç puan alırım?",
+     "kural": 1
+    },
+    {
+     "soru": "Hız sınırını çok geçtiğimde kaç puan alırım?",
+     "kural": 2
+    },
+    {
+     "soru": "Yaya geçidine park edersem kaç puan alırım?",
+     "kural": null
+    },
+    {
+     "soru": "Yayaya geçiş hakkını tanımaması kaç puan?",
+     "kural": 3
+    },
+    {
+     "soru": "Klaksonu gereksiz çalsam kaç puan alırım?",
+     "kural": 4
+    },
+    {
+     "soru": "Yer dışında arabamı yıkarsam kaç puan alırım?",
+     "kural": 5
+    },
+    {
+     "soru": "Arabadan çöp atarsam kaç puan alırım?",
+     "kural": 6
+    },
+    {
+     "soru": "Araba içinde yüksek sesli müzik dinlersem kaç puan alırım?",
+     "kural": null
+    },
+    {
+     "soru": "Başka sürücüyle tartışırsam kaç puan alırım?",
+     "kural": null
+    },
+    {
+     "soru": "Görevli kişinin söylediğini yapmazsam kaç puan alırım?",
+     "kural": null
+    }
+   ]
   }
  },
  "baglar": [],

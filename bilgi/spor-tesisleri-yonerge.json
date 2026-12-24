@@ -409,6 +409,174 @@
     }
    ]
   },
+  "spor-tesisleri-yonerge_madde_9": {
+   "hash": "9b496c8c17db",
+   "etiket": "Madde 9",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "her kullanıcı",
+     "kosul": "görevli ikaz verir",
+     "sonuc": "ikaza uymak zorundadır",
+     "istisna": "",
+     "alinti": "9.1. Her kullanıcı görevli ikazlarına uymak zorundadır."
+    },
+    {
+     "kime": "herkes",
+     "kosul": "tesise giriş yapmak istediğinde",
+     "sonuc": "görevliye müracaat edilmeden ve kimlik beyan edilmeden giriş yapılamaz",
+     "istisna": "",
+     "alinti": "9.2. Tesislere girişte görevliye müracaat edilmeden ve kimlik beyan edilmeden giriş yapılamaz."
+    },
+    {
+     "kime": "herkes",
+     "kosul": "tesislerde",
+     "sonuc": "sigara içilemez",
+     "istisna": "",
+     "alinti": "9.3. Tesislerde kesinlikle sigara içilemez."
+    },
+    {
+     "kime": "herkes",
+     "kosul": "tesislerde",
+     "sonuc": "su haricinde yiyecek ve içecek tüketilmemelidir",
+     "istisna": "su",
+     "alinti": "9.4. Tesislerde su haricinde yiyecek ve içecek tüketilmemelidir."
+    },
+    {
+     "kime": "her kullanıcı",
+     "kosul": "tesislerden faydalanmak istediğinde",
+     "sonuc": "sadece tesise özel spor kıyafeti ve ayakkabısı ile faydalanılabilir",
+     "istisna": "",
+     "alinti": "9.5. Tesislerden sadece tesise özel spor kıyafeti ve ayakkabısı ile faydalanılabilir."
+    },
+    {
+     "kime": "her kullanıcı",
+     "kosul": "rezervasyon gereken tesisler için",
+     "sonuc": "önceden rezervasyon yaptırılması zorunludur",
+     "istisna": "",
+     "alinti": "9.6. Rezervasyon gereken tesisler için önceden rezervasyon yaptırılması zorunludur."
+    },
+    {
+     "kime": "kişi",
+     "kosul": "tesislerde eşya kaybolursa",
+     "sonuc": "kendisi sorumludur",
+     "istisna": "",
+     "alinti": "9.7. Tesislerde kaybolan eşyalardan kişilerin kendileri sorumludur."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Spor Tesisi kullanım ücreti ve üyelik aidatı belirlenir",
+     "istisna": "",
+     "alinti": "9.8. Spor Tesisi kullanım ücreti ve üyelik aidatı Yönetim Kurulu tarafından belirlenir."
+    },
+    {
+     "kime": "kullanıcı",
+     "kosul": "ücret ödenecek",
+     "sonuc": "kullanım öncesi ödenmesi zorunludur",
+     "istisna": "",
+     "alinti": "Ücretlerin kullanım öncesi ödenmesi zorunludur."
+    },
+    {
+     "kime": "Daire Başkanlığı",
+     "kosul": "üye tesis kurallarına uymuyor ve huzursuzluk çıkarıyorsa",
+     "sonuc": "üyelik iptali konusunda yetkilidir",
+     "istisna": "",
+     "alinti": "9.9. Tesis kurallarına uymayan ve huzursuzluk çıkaran üyelerin üyeliklerinin iptali konusunda Daire Başkanlığı yetkilidir."
+    },
+    {
+     "kime": "kullanıcı",
+     "kosul": "kurallara uymaması durumunda, birinci defa",
+     "sonuc": "yazılı ihtar verilir",
+     "istisna": "",
+     "alinti": "9.10. Kurallara uyulmaması durumunda; kullanıcıya birinci defa yazılı ihtar verilir, ikincisinde bir ay süre ile kullanım geçici olarak yasaklanır, üçüncüsünde ise kullanıcının üyeliği sonlandırılır"
+    },
+    {
+     "kime": "kullanıcı",
+     "kosul": "kurallara uymaması durumunda, ikinci defa",
+     "sonuc": "bir ay süre ile kullanım geçici olarak yasaklanır",
+     "istisna": "",
+     "alinti": "9.10. Kurallara uyulmaması durumunda; kullanıcıya birinci defa yazılı ihtar verilir, ikincisinde bir ay süre ile kullanım geçici olarak yasaklanır, üçüncüsünde ise kullanıcının üyeliği sonlandırılır"
+    },
+    {
+     "kime": "kullanıcı",
+     "kosul": "kurallara uymaması durumunda, üçüncü defa",
+     "sonuc": "üyesiği sonlandırılır",
+     "istisna": "",
+     "alinti": "9.10. Kurallara uyulmaması durumunda; kullanıcıya birinci defa yazılı ihtar verilir, ikincisinde bir ay süre ile kullanım geçici olarak yasaklanır, üçüncüsünde ise kullanıcının üyeliği sonlandırılır"
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "Spor Tesislerinde sağlık sorunu, her türlü kaza veya rahatsızlık meydana gelirse",
+     "sonuc": "sorumlu değildir",
+     "istisna": "",
+     "alinti": "9.11. Spor Tesislerinde meydana gelecek sağlık sorunları, her türlü kaza vb. rahatsızlıklardan Üniversite sorumlu değildir."
+    },
+    {
+     "kime": "kullanıcı",
+     "kosul": "Spor Tesisleri içerisinde veya dışındaki malzemelerde hasar meydana gelirse",
+     "sonuc": "sorumludur ve bu maddi zararı karşılamakla yükümlüdür",
+     "istisna": "",
+     "alinti": "9.12. Spor Tesisleri içerisinde veya dışındaki malzemelerde meydana gelecek hasarlardan kullanıcı sorumludur ve bu maddi zararı karşılamakla yükümlüdür."
+    },
+    {
+     "kime": "her kullanıcı",
+     "kosul": "kullandığı tesisin ayrı ayrı belirtilen kuralları varsa",
+     "sonuc": "bu kurallara uymayı kabul etmiş sayılır",
+     "istisna": "",
+     "alinti": "9.13. Aşağıda tesislerin ayrı ayrı belirtilen kurallarına uymak kullanıcıların güvenliği içindir, her kullanıcı kullandığı tesisin kurallarına uymayı kabul etmiş sayılır."
+    },
+    {
+     "kime": "",
+     "kosul": "tesislerin kullanımında",
+     "sonuc": "öncelik eğitim öğretim, öğrenci sosyal etkinlikleri, personel kullanımlarına verilecektir",
+     "istisna": "",
+     "alinti": "9.14. Tesislerin kullanımında; öncelik eğitim öğretim, öğrenci sosyal etkinlikleri, personel kullanımlarına öncelik verilecektir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Görevli bana bir şey söylüyorsa yapmalıyım mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Giriş yapmadan önce kimlikimi söylemek zorunlu mu?",
+     "kural": 2
+    },
+    {
+     "soru": "Tesis içinde sigara içebilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Su dışında bir şey yiyebilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Normal ayakkabıyla spor yapabilir miyim?",
+     "kural": 5
+    },
+    {
+     "soru": "Rezervasyon gereken bir yere gitmek istiyorsam önceden randevu almalı mıyım?",
+     "kural": 6
+    },
+    {
+     "soru": "Cüzdanımı kaybedersem kim sorumlu?",
+     "kural": 7
+    },
+    {
+     "soru": "Üyelik ücreti kim tarafından belirlenir?",
+     "kural": 8
+    },
+    {
+     "soru": "Ücreti önce mi ödemem gerekiyor?",
+     "kural": 9
+    },
+    {
+     "soru": "Kurallara uymamakla ilgili ilk ceza ne olur?",
+     "kural": 11
+    }
+   ]
+  },
   "spor-tesisleri-yonerge_madde_10": {
    "hash": "f1f4f9bbe8a7",
    "etiket": "Madde 10",
@@ -1145,6 +1313,195 @@
     {
      "soru": "Çantamı salonun içine alabilir miyim?",
      "kural": 15
+    }
+   ]
+  },
+  "spor-tesisleri-yonerge_madde_14": {
+   "hash": "892464d11c86",
+   "etiket": "Madde 14",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Maç yapmak isteyen takımlar",
+     "kosul": "Maç yapmak istiyorlarsa",
+     "sonuc": "2 (iki) iş günü öncesinden dilekçe ve dekont ile Şube Müdürlüğüne müracaatta bulunurlar. Pazartesi maçları için müracaat Cuma gününden yapılır.",
+     "istisna": "",
+     "alinti": "Maç yapmak isteyen takımlar 2 (iki) iş günü öncesinden dilekçe ve dekont ile Şube Müdürlüğüne müracaatta bulunurlar. Pazartesi maçları için müracaat Cuma gününden yapılır."
+    },
+    {
+     "kime": "Her rezervasyon sahibi",
+     "kosul": "Rezervasyon iptal edilecekse",
+     "sonuc": "(bir) iş günü öncesinden sorumlu kişiye bildirilmelidir.",
+     "istisna": "",
+     "alinti": "Her rezervasyon bir saatlik kullanımlar için olup, iptaller | (bir) iş günü öncesinden sorumlu kişiye bildirilmelidir."
+    },
+    {
+     "kime": "Halı Saha",
+     "kosul": "Kullanım için",
+     "sonuc": "Üniversite öğrencileri, akademik, idari personel ve diğer kullanıcıların kullanımına açıktır.",
+     "istisna": "",
+     "alinti": "Halı Saha Üniversite öğrencileri, akademik, idari personel ve diğer kullanıcıların kullanımına açıktır."
+    },
+    {
+     "kime": "Tüm kullanıcılar",
+     "kosul": "Spora başlamadan önce",
+     "sonuc": "Bir doktora danışmaları ve onay almaları tavsiye edilir.",
+     "istisna": "",
+     "alinti": "Tüm kullanıcıların spora başlamadan önce bir doktora danışmaları ve onay almaları tavsiye edilir."
+    },
+    {
+     "kime": "Herhangi bir çalışmada sorun yaratabilecek bir sağlık problemi olanlar",
+     "kosul": "Tesisten yararlanmadan önce",
+     "sonuc": "Görevli kişilere durumlarını bildirmeleri gerekmektedir.",
+     "istisna": "",
+     "alinti": "Herhangi bir çalışmada sorun yaratabilecek bir sağlık problemi olanların tesisten yararlanmadan önce görevli kişilere durumlarını bildirmeleri gerekmektedir."
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "Sporif bir faaliyetten dolayı yaşanacak sağlık problemleri olduğunda",
+     "sonuc": "Sorumlu tutulamaz.",
+     "istisna": "",
+     "alinti": "Üniversite, sportif bir faaliyetten dolayı yaşanacak sağlık problemlerinden sorumlu tutulamaz."
+    },
+    {
+     "kime": "Kullanıcılar",
+     "kosul": "Malzeme (top, yelek) talep edildikçe",
+     "sonuc": "Kimlik kartı karşılığı verilmektedir.",
+     "istisna": "",
+     "alinti": "Malzemeler (top, yelek) kimlik kartı karşılığı verilmektedir."
+    },
+    {
+     "kime": "Takımlar",
+     "kosul": "Maça başlamadan önce",
+     "sonuc": "En az 15 dakika önceden hazır olur ve kendilerine tahsis edilen soyunma odasında hazırlanırlar.",
+     "istisna": "",
+     "alinti": "Takımlar en az 15 dakika önceden hazır olur ve kendilerine tahsis edilen soyunma odasında hazırlanırlar."
+    },
+    {
+     "kime": "Kullanıcılar",
+     "kosul": "Soyunma odası dışında giyinmek veya eşya bırakmak durumunda",
+     "sonuc": "Uygun değildir.",
+     "istisna": "",
+     "alinti": "Soyunma odası dışında giyinmek veya eşya bırakmak uygun değildir."
+    },
+    {
+     "kime": "Kullanıcılar",
+     "kosul": "Soyunma odasında veya saha da çalınma ve kaybolma durumunda",
+     "sonuc": "Sorumluluk kabul edilmez.",
+     "istisna": "",
+     "alinti": "soyunma odasında veya saha da çalınma ve kaybolma durumlarında sorumluluk kabul edilmez."
+    },
+    {
+     "kime": "Takımlar",
+     "kosul": "Maça başlamadan önce",
+     "sonuc": "Dekontu görevliye teslim eder ve soyunma odası anahtarları kendilerinde kalır.",
+     "istisna": "",
+     "alinti": "Takımlar maça başlamadan önce dekontu görevliye teslim eder ve soyunma odası anahtarları kendilerinde kalır."
+    },
+    {
+     "kime": "Kullanıcılar",
+     "kosul": "Maç esnasında",
+     "sonuc": "Yüksek sesle ve küfürlü konuşmak uygun değildir. Aktivite boyunca uygun davranışlarda bulunulmalı ve görevli personelin uyarıları dikkate alınmalıdır.",
+     "istisna": "",
+     "alinti": "Maç esnasında yüksek sesle ve küfürlü konuşmak uygun değildir. Aktivite boyunca uygun davranışlarda bulunulmalı ve görevli personelin uyarıları dikkate alınmalıdır."
+    },
+    {
+     "kime": "Kullanıcılar",
+     "kosul": "Halı sahada",
+     "sonuc": "Çivili krampon giyilmemeli, spora uygun olmayan kıyafetle tesisler kullanılmamalıdır. Kramponla sahaya girilmesi tavsiye edilmez, halı saha ayakkabıları ile maç yapılması tavsiye edilir.",
+     "istisna": "",
+     "alinti": "Halı sahada çivili krampon giyilmemeli, spora uygun olmayan kıyafetle tesisler kullanılmamalıdır. Kramponla sahaya girilmesi tavsiye edilmez, halı saha ayakkabıları ile maç yapılması tavsiye edilir."
+    },
+    {
+     "kime": "Maçta iki takım",
+     "kosul": "Renklerinin aynı olması durumunda",
+     "sonuc": "Yelek (ayrımlık) kimlik karşılığında verilir, verilen yelekler maç sonrası sayıyla geri alınır.",
+     "istisna": "",
+     "alinti": "Maçta iki takımın renklerinin aynı olması durumunda yelek (ayrımlık) kimlik karşılığında verilir, verilen yelekler maç sonrası sayıyla geri alınır."
+    },
+    {
+     "kime": "Kullanıcılar",
+     "kosul": "Saha içinde",
+     "sonuc": "Her türlü özel eşyanın bulundurulmaması gerekmektedir.",
+     "istisna": "",
+     "alinti": "Kullanıcılara ait her türlü özel eşyanın saha içinde bulundurulmaması gerekmektedir."
+    },
+    {
+     "kime": "Son kullanan takımlar",
+     "kosul": "Odalarda ve tesisteki oluşacak arızalar olduğunda",
+     "sonuc": "Sorumluluğundadır.",
+     "istisna": "",
+     "alinti": "Odalarda ve tesisteki oluşacak arızalar son kullanan takımların sorumluluğundadır."
+    },
+    {
+     "kime": "Maç yapmak isteyen takımlar",
+     "kosul": "Maç yapmak istemek",
+     "sonuc": "2 (iki) iş günü öncesinden dilekçe ve dekont ile Şube Müdürlüğüne müracaatta bulunurlar",
+     "istisna": "Pazartesi maçları için müracaat Cuma gününden yapılır",
+     "alinti": "Maç yapmak isteyen takımlar 2 (iki) iş günü öncesinden dilekçe ve dekont ile Şube Müdürlüğüne müracaatta bulunurlar."
+    },
+    {
+     "kime": "Maç esnasındaki kullanıcılar",
+     "kosul": "Maç esnasında",
+     "sonuc": "Yüksek sesle ve küfürlü konuşmak uygun değildir",
+     "istisna": "",
+     "alinti": "Maç esnasında yüksek sesle ve küfürlü konuşmak uygun değildir."
+    },
+    {
+     "kime": "Halı sahada krampon giyen kullanıcılar",
+     "kosul": "Halı sahada",
+     "sonuc": "Çivili krampon giyilmemeli",
+     "istisna": "",
+     "alinti": "Halı sahada çivili krampon giyilmemeli"
+    },
+    {
+     "kime": "Tesisleri kullanan kullanıcılar",
+     "kosul": "Spora uygun olmayan kıyafetle tesisleri kullanmak istemek",
+     "sonuc": "Spora uygun olmayan kıyafetle tesisler kullanılmamalıdır",
+     "istisna": "",
+     "alinti": "spora uygun olmayan kıyafetle tesisler kullanılmamalıdır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Maçtan kaç gün önce başvurmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Rezervasyonumu iptal eder ne zaman söylemeliyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Kimler halı sahayı kullanabilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Spor yapmadan önce doktora gitmek zorunda mıyım?",
+     "kural": 4
+    },
+    {
+     "soru": "Sağlığımla ilgili bir sorun varsa kime söylemeliyim?",
+     "kural": 5
+    },
+    {
+     "soru": "Top veya yelek almak için neye ihtiyacım var?",
+     "kural": 7
+    },
+    {
+     "soru": "Maçtan kaç dakika önce sahada olmalıyım?",
+     "kural": 8
+    },
+    {
+     "soru": "Maçtan önce dekonu kime veririm?",
+     "kural": 11
+    },
+    {
+     "soru": "Maçta küfür edebilir miyim?",
+     "kural": 12
+    },
+    {
+     "soru": "Halı sahada çivili krampon giyebilir miyim?",
+     "kural": 13
     }
    ]
   },

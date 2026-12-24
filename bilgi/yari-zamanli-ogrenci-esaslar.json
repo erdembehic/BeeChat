@@ -1,6 +1,731 @@
 {
  "baslik": "YÜKSEKÖĞRETİM KURUMLARI KISMİ ZAMANLI ÖĞRENCİ ÇALIŞTIRMA USUL VE ESASLARI",
- "maddeler": {},
+ "maddeler": {
+  "yari-zamanli-ogrenci-esaslar_madde_1": {
+   "hash": "58290b91edf0",
+   "etiket": "Madde 1",
+   "baslik": "BİRİNCİ BÖLÜM Amaç, kapsam, dayanak ve tanımlar Amaç ve kapsam",
+   "kurallar": [
+    {
+     "kime": "yükseköğretim kurumları",
+     "kosul": "2547 sayılı Yükseköğretim Kanununun 46. maddesine göre kısmi zamanlı olarak geçici işlerde çalıştırılabilecek öğrenciler",
+     "sonuc": "öğrenci sayılarının belirlenmesi, öğrencilerin seçimi, işe başlatılması, haftalık çalışma süreleri ile diğer hususları belirlenir",
+     "istisna": "",
+     "alinti": "Bu Usul ve Esaslar, yükseköğretim kurumlarında 2547 sayılı Yükseköğretim Kanununun 46.maddesine göre kısmi zamanlı olarak geçici işlerde çalıştırılabilecek öğrencilerin sayılarının belirlenmesi, öğrencilerin seçimi, işe başlatılması, haftalık çalışma süreleri ile diğer hususları belirlemek amacıyla düzenlemiştir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Kısmi zamanlı çalışacak öğrenci sayısını kim belirliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğrenciler nasıl seçiliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Haftada kaç saat çalışılabiliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Geçici işe başlama işlemi nasıl yapılıyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "yari-zamanli-ogrenci-esaslar_madde_2": {
+   "hash": "aa120ab0384f",
+   "etiket": "Madde 2",
+   "baslik": "Dayanak",
+   "kurallar": [
+    {
+     "kime": "Yükseköğretim kurumları",
+     "kosul": "2547 sayılı Kanunun 46 ncı maddesinin 5917 sayılı Kanunun 20 nci maddesiyle değişik son fıkrası hükmüne dayanılarak",
+     "sonuc": "Bu Usul ve Esaslar hazırlanmıştır",
+     "istisna": "",
+     "alinti": "Bu Usul ve Esaslar, 2547 sayılı Kanunun 46 ncı maddesinin 5917 sayılı Kanunun 20 nci maddesiyle değişik son fıkrası hükmüne dayanılarak hazırlanmıştır."
+    }
+   ],
+   "sorular": []
+  },
+  "yari-zamanli-ogrenci-esaslar_madde_3": {
+   "hash": "1e66672c8eb0",
+   "etiket": "Madde 3",
+   "baslik": "Tanımlar",
+   "kurallar": [
+    {
+     "kime": "Yükseköğretim kurumları",
+     "kosul": "Bu Usul ve Esaslarda geçen terimler uygulanırken",
+     "sonuc": "Daire Başkanlığı, Yükseköğretim kurumlarının Sağlık, Kültür ve Spor Daire Başkanlığı anlamına gelir",
+     "istisna": "",
+     "alinti": "a) Daire Başkanlığı: Yükseköğretim kurumlarının Sağlık, Kültür ve Spor Daire Başkanlığını"
+    },
+    {
+     "kime": "Kısmi zamanlı öğrencilerin çalıştığı birimler",
+     "kosul": "Bu Usul ve Esaslarda geçen terimler uygulanırken",
+     "sonuc": "Birim, kısmi zamanlı öğrencilerin çalıştığı birimleri ifade eder",
+     "istisna": "",
+     "alinti": "b) Birim: Kısmi zamanlı öğrencilerin çalıştığı birimleri,"
+    },
+    {
+     "kime": "Kısmi zamanlı öğrencilerin çalıştığı birimlerin yöneticileri",
+     "kosul": "Bu Usul ve Esaslarda geçen terimler uygulanırken",
+     "sonuc": "Birim Yöneticisi, kısmi zamanlı öğrencilerin çalıştığı birimlerin yöneticilerini ifade eder",
+     "istisna": "",
+     "alinti": "c) Birim Yöneticisi: Kısmi zamanlı öğrencilerin çalıştığı birimlerin yöneticilerini."
+    },
+    {
+     "kime": "Yükseköğretim kurumlarında kısmi zamanlı olarak geçici işlerde çalıştırılan ve işçi sayılmayan öğrenci",
+     "kosul": "Bu Usul ve Esaslarda geçen terimler uygulanırken",
+     "sonuc": "Kısmi Zamanlı Öğrenci olarak tanımlanır",
+     "istisna": "",
+     "alinti": "ç) Kısmi Zamanlı Öğrenci: Yükseköğretim kurumlarında kısmi zamanlı olarak geçici işlerde çalıştırılan ve işçi sayılmayan öğrenciyi,"
+    },
+    {
+     "kime": "Üniversiteler ve Yüksek Teknoloji Enstitüleri",
+     "kosul": "Bu Usul ve Esaslarda geçen terimler uygulanırken",
+     "sonuc": "Yükseköğretim Kurumu olarak ifade edilir",
+     "istisna": "",
+     "alinti": "d) Yükseköğretim Kurumu: Üniversiteler ve Yüksek Teknoloji Enstitülerini ifade eder."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Spor daire başkanı kimdir?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğrenci hangi birimde çalışabilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Birim yöneticisi kim olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Kısmi zamanlı öğrenci kimdir?",
+     "kural": 4
+    },
+    {
+     "soru": "Hangi okullar yükseköğretim kurumu sayılır?",
+     "kural": 5
+    }
+   ]
+  },
+  "yari-zamanli-ogrenci-esaslar_madde_4": {
+   "hash": "70a6b83e6346",
+   "etiket": "Madde 4",
+   "baslik": "Kısmi zamanlı olarak çalıştırılacak öğrencilerin sayılarının belirlenmesi",
+   "kurallar": [
+    {
+     "kime": "Birimler",
+     "kosul": "kısmi zamanlı olarak geçici işlerde çalıştırmak istedikleri öğrenci ihtiyaçları olduğunda",
+     "sonuc": "Eylül ayı sonuna kadar çalıştırma gerekçeleri ile birlikte SKS Daire Başkanlığına bildirirler",
+     "istisna": "",
+     "alinti": "(1) Birimler, kısmi zamanlı olarak geçici işlerde çalıştırmak istedikleri öğrenci ihtiyaçlarını çalıştırma gerekçeleri ile birlikte Eylül ayı sonuna kadar SKS Daire Başkanlığına bildirirler."
+    },
+    {
+     "kime": "Daire Başkanlığı",
+     "kosul": "birimlerin kısmi zamanlı çalıştıracakları öğrenci sayıları belirlenirken",
+     "sonuc": "birimlerin yerine getirmek zorunda oldukları görevler, birimlerin özelliği, insan kaynakları ihtiyacı ile kısmi zamanlı öğrenci çalıştırma maliyeti ve bütçe imkânları dikkate alınarak birimler itibariyle belirlenerek Rektörün onayına sunulur",
+     "istisna": "",
+     "alinti": "(2) Birimlerin kısmi zamanlı çalıştıracakları öğrenci sayıları; birimlerin yerine getirmek zorunda oldukları görevler, birimlerin özelliği, insan kaynakları ihtiyacı ile kısmi zamanlı öğrenci çalıştırma maliyeti ve bütçe imkânları dikkate alınarak Daire Başkanlığınca birimler itibariyle belirlenerek Rektörün onayına sunulur."
+    },
+    {
+     "kime": "Birimler",
+     "kosul": "kısmi zamanlı olarak geçici işlerde çalıştırmak istedikleri öğrenci ihtiyaçları olduğunda",
+     "sonuc": "çalıştırma gerekçeleri ile birlikte Eylül ayı sonuna kadar SKS Daire Başkanlığına bildirirler",
+     "istisna": "",
+     "alinti": "Birimler, kısmi zamanlı olarak geçici işlerde çalıştırmak istedikleri öğrenci ihtiyaçlarını çalıştırma gerekçeleri ile birlikte Eylül ayı sonuna kadar SKS Daire Başkanlığına bildirirler."
+    },
+    {
+     "kime": "Daire Başkanlığı",
+     "kosul": "birimlerin yerine getirmek zorunda oldukları görevler, birimlerin özelliği, insan kaynakları ihtiyacı ile kısmi zamanlı öğrenci çalıştırma maliyeti ve bütçe imkânları dikkate alınarak",
+     "sonuc": "birimler itibariyle kısmi zamanlı çalıştıracakları öğrenci sayıları belirlenerek Rektörün onayına sunulur",
+     "istisna": "",
+     "alinti": "Birimlerin kısmi zamanlı çalıştıracakları öğrenci sayıları; birimlerin yerine getirmek zorunda oldukları görevler, birimlerin özelliği, insan kaynakları ihtiyacı ile kısmi zamanlı öğrenci çalıştırma maliyeti ve bütçe imkânları dikkate alınarak Daire Başkanlığınca birimler itibariyle belirlenerek Rektörün onayına sunulur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ne zaman kadar öğrenci ihtiyacını bildirmem gerekiyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Kaç öğrenci çalıştırabilirim?",
+     "kural": 2
+    },
+    {
+     "soru": "Öğrenci sayısını kim belirliyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Öğrenci sayısı nasıl hesaplanıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Öğrenci sayısı onaylanıyor mu?",
+     "kural": 2
+    }
+   ]
+  },
+  "yari-zamanli-ogrenci-esaslar_madde_5": {
+   "hash": "3caa1e1c05e9",
+   "etiket": "Madde 5",
+   "baslik": "Duyuru",
+   "kurallar": [
+    {
+     "kime": "Yükseköğretim kurumları",
+     "kosul": "Kısmi zamanlı öğrenci ihtiyacı, alınacak öğrencinin ve işin niteliğine göre",
+     "sonuc": "Ekim ayı başında veya 4. madde 2. fıkra hükmüne uyularak ihtiyaç duyulan dönemlerde Daire Başkanlığınca kurumun Web sitesi ile birimlerin ilan panolarında yayınlanır",
+     "istisna": "",
+     "alinti": "Yükseköğretim kurumlarının kısmi zamanlı öğrenci ihtiyacı, alınacak öğrencinin ve işin niteliğine göre, Ekim ayı başında veya bu Usul ve Esasların 4 üncü maddesinin ikinci fıkrası hükmüne uyularak ihtiyaç duyulan dönemlerde Daire Başkanlığınca her yükseköğretim kurumunun Web sitesi ile birimlerin ilan panolarında yayınlanır."
+    },
+    {
+     "kime": "Duyuru",
+     "kosul": "",
+     "sonuc": "Hangi birimlerde ve ne tür işlerde kaç kısmi zamanlı öğrenci çalıştırılacağı, çalıştırılacak işin niteliği, çalıştırılacak öğrencilerde aranan şartlar, haftalık çalışma süreleri ve bir saatlik çalışma karşılığı ödenecek ücret, başvuru için gerekli belgeler, başvuru yeri ve tarihi açıkça belirtilir",
+     "istisna": "",
+     "alinti": "Duyuruda, hangi birimlerde ve ne tür işlerde kaç kısmi zamanlı öğrenci çalıştırılacağı, çalıştırılacak işin niteliği, çalıştırılacak öğrencilerde aranan şartlar, haftalık çalışma süreleri ve bir saatlik çalışma karşılığı ödenecek ücret, başvuru için gerekli belgeler, başvuru yeri ve tarihi açıkça belirtilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "İş ilanı nerede yayınlanacak?",
+     "kural": 1
+    },
+    {
+     "soru": "İlan ne zaman çıkacak?",
+     "kural": 1
+    },
+    {
+     "soru": "Duyuruda ne yazmalı?",
+     "kural": 2
+    },
+    {
+     "soru": "Saatlik ücret duyuruda mı olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Başvuru tarihi duyuruda mı belirtilir?",
+     "kural": 2
+    }
+   ]
+  },
+  "yari-zamanli-ogrenci-esaslar_madde_6": {
+   "hash": "980557577a1a",
+   "etiket": "Madde 6",
+   "baslik": "Kısmi zamanlı olarak çalıştırılacak öğrencilerde aranacak şartlar",
+   "kurallar": [
+    {
+     "kime": "Yüksek Öğrenim Kredi ve Yurtlar Kurumu tarafından burs verilen veya burs alma şartlarına haiz öğrenciler",
+     "kosul": "Yükseköğretim kurumunda kısmi zamanlı öğrenci olarak geçici işlerde çalıştırılmak istiyor",
+     "sonuc": "Öncelik verilir",
+     "istisna": "",
+     "alinti": "Yüksek Öğrenim Kredi ve Yurtlar Kurumu tarafından kendilerine burs verilmekte olan veya burs alma şartlarına haiz öğrencilere öncelik verilmek suretiyle aşağıda belirtilen şartları taşıyan öğrenciler, yükseköğretim kurumlarında kısmi zamanlı öğrenci olarak geçici işlerde çalıştırılabilir:"
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Çalıştırılacağı yükseköğretim kurumunun kayıtlı öğrencisi olmak",
+     "sonuc": "Kısmi zamanlı öğrenci olarak geçici işlerde çalıştırılabilir",
+     "istisna": "Tezsiz yüksek lisans öğrencisi ve özel öğrenci hariç",
+     "alinti": "a) Tezsiz yüksek lisans öğrencisi ve özel öğrenci hariç olmak üzere, çalıştırılacağı yükseköğretim kurumunun kayıtlı öğrencisi olmak,"
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Disiplin cezası almamış olmak",
+     "sonuc": "Kısmi zamanlı öğrenci olarak geçici işlerde çalıştırılabilir",
+     "istisna": "",
+     "alinti": "b) Disiplin cezası almamış olmak,"
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Yetim maaşı ve nafaka dışında, asgari ücret düzeyinde gelire sahip olmamak",
+     "sonuc": "Kısmi zamanlı öğrenci olarak geçici işlerde çalıştırılabilir",
+     "istisna": "",
+     "alinti": "c) Yetim maaşı ve nafaka dışında, asgari ücret düzeyinde gelire sahip olmamak,"
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Kısmi zamanlı çalıştırılan öğrenci ile yükseköğretim kurumu arasında yapılan sözleşmeye aykırılık nedeniyle sözleşmesi feshedilmemiş olmak",
+     "sonuc": "Kısmi zamanlı öğrenci olarak geçici işlerde çalıştırılabilir",
+     "istisna": "",
+     "alinti": "ç) Kısmi zamanlı çalıştırılan öğrenci ile yükseköğretim kurumu arasında yapılan sözleşmeye aykırılık nedeniyle sözleşmesi feshedilmemiş olmak,"
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Çalıştırılacak iş için yeterli bilgi, beceri ve yeteneğe sahip olmak",
+     "sonuc": "Kısmi zamanlı öğrenci olarak geçici işlerde çalıştırılabilir",
+     "istisna": "",
+     "alinti": "d) Çalıştırılacak iş için yeterli bilgi, beceri ve yeteneğe sahip olmak,"
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Kayıt donduran öğrenci ve yabancı uyruklu öğrenci olmamak",
+     "sonuc": "Kısmi zamanlı öğrenci olarak geçici işlerde çalıştırılabilir",
+     "istisna": "",
+     "alinti": "e) Kayıt donduran öğrenci ve yabancı uyruklu öğrenci olmamak,"
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Normal eğitim-öğretim süresi içerisinde öğrenim görüyor olmak",
+     "sonuc": "Kısmi zamanlı öğrenci olarak geçici işlerde çalıştırılabilir",
+     "istisna": "",
+     "alinti": "f) Normal eğitim-öğretim süresi içerisinde öğrenim görüyor olmak."
+    },
+    {
+     "kime": "Deprem, sel gibi doğal afetlerden zarar gördüğünü, şehit ve gazi çocuğu olduğunu belgeleyen öğrenciler ile engelli öğrenciler",
+     "kosul": "Normal eğitim-öğretim süresi içinde okuyor olmak, yabancı uyruklu öğrenci olmamak ve disiplin cezası almamış olmak",
+     "sonuc": "Yukarıdaki şartlar aranmaz",
+     "istisna": "",
+     "alinti": "(2) Deprem, sel gibi doğal afetlerden zarar gördüğünü, şehit ve gazi çocuğu olduğunu belgeleyen öğrenciler ile engelli öğrencilerden normal eğitim-öğretim süresi içinde okuyor olmak, yabancı uyruklu öğrenci olmamak ve disiplin cezası almamış olmak dışında yukarıdaki şartlar aranmaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Burs alıyorum, işe alınır mıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Kayıt dondurulmuş olsam çalışabilir miyim?",
+     "kural": 7
+    },
+    {
+     "soru": "Disiplin cezam varsa işe alınır mıyım?",
+     "kural": 3
+    },
+    {
+     "soru": "Yabancıyım, çalışabilir miyim?",
+     "kural": 7
+    },
+    {
+     "soru": "Engelliysem şartlar değişir mi?",
+     "kural": 9
+    },
+    {
+     "soru": "Asgari ücret kadar gelirim, işe alınır mıyım?",
+     "kural": 4
+    },
+    {
+     "soru": "Yüksek lisans tezsizim, çalışabilir miyim?",
+     "kural": 2
+    }
+   ]
+  },
+  "yari-zamanli-ogrenci-esaslar_madde_7": {
+   "hash": "bb0a147eaed7",
+   "etiket": "Madde 7",
+   "baslik": "Öğrencilerin seçimi ve onaya sunulması",
+   "kurallar": [
+    {
+     "kime": "kısmi zamanlı öğrenciler",
+     "kosul": "bu Usul ve Esasların 6 ncı maddesindeki şartları taşıyıp taşımadıkları, maddi durumları, çalıştırılacakları işe beceri ve yetenekleri açısından uygunlukları, haftalık ders programının çalışacakları işe uygunluğu gibi hususlar yönünden değerlendirilmek",
+     "sonuc": "çalıştırılacağı birimde oluşturulan komisyon tarafından değerlendirilerek belirlenir ve Daire Başkanlığına bildirilir",
+     "istisna": "",
+     "alinti": "Yükseköğretim kurumlarında çalıştırılacak kısmi zamanlı öğrenciler; bu Usul ve Esasların 6 ncı maddesindeki şartları taşıyıp taşımadıkları, maddi durumları, çalıştırılacakları işe beceri ve yetenekleri açısından uygunlukları, haftalık ders programının çalışacakları işe uygunluğu gibi hususlar yönünden çalıştırılacağı birimde oluşturulan komisyon tarafından değerlendirilerek belirlenir ve Daire Başkanlığına bildirilir."
+    },
+    {
+     "kime": "Daire Başkanlığı",
+     "kosul": "kısmi zamanlı olarak çalıştırılacakların listesi",
+     "sonuc": "Rektörün onayına sunulur",
+     "istisna": "",
+     "alinti": "Anılan Başkanlıkça kısmi zamanlı olarak çalıştırılacakların listesi Rektörün onayına sunulur."
+    },
+    {
+     "kime": "Rektör",
+     "kosul": "liste onaylanmak",
+     "sonuc": "her yükseköğretim kurumunun Web sitesi ile birimlerin ilan panolarında duyurulur",
+     "istisna": "",
+     "alinti": "Rektör tarafından onaylanan liste, her yükseköğretim kurumunun Web sitesi ile birimlerin ilan panolarında duyurulur."
+    },
+    {
+     "kime": "kısmi zamanlı öğrenciler",
+     "kosul": "Yükseköğretim kurumlarında çalıştırılacak olmaları",
+     "sonuc": "6 ncı maddesindeki şartları taşıyıp taşımadıkları, maddi durumları, çalıştırılacakları işe beceri ve yetenekleri açısından uygunlukları, haftalık ders programının çalışacakları işe uygunluğu gibi hususlar yönünden çalıştırılacağı birimde oluşturulan komisyon tarafından değerlendirilerek belirlenir ve Daire Başkanlığına bildirilir",
+     "istisna": "",
+     "alinti": "Yükseköğretim kurumlarında çalıştırılacak kısmi zamanlı öğrenciler; bu Usul ve Esasların 6 ncı maddesindeki şartları taşıyıp taşımadıkları, maddi durumları, çalıştırılacakları işe beceri ve yetenekleri açısından uygunlukları, haftalık ders programının çalışacakları işe uygunluğu gibi hususlar yönünden çalıştırılacağı birimde oluşturulan komisyon tarafından değerlendirilerek belirlenir ve Daire Başkanlığına bildirilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ben part-time çalışabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Nasıl seçiliyorum?",
+     "kural": 1
+    },
+    {
+     "soru": "Kim onaylıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Nerede duyuruluyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Ders programım uygun mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Listeyi kim gönderiyor?",
+     "kural": 2
+    }
+   ]
+  },
+  "yari-zamanli-ogrenci-esaslar_madde_8": {
+   "hash": "90e78566d932",
+   "etiket": "Madde 8",
+   "baslik": "Sözleşme yapılması",
+   "kurallar": [
+    {
+     "kime": "Kısmi zamanlı çalıştırılmasına karar verilen öğrenci ve Rektörlük",
+     "kosul": "Öğrencinin kısmi zamanlı çalıştırılmasına karar verilmesi",
+     "sonuc": "Rektörlük ile 'Kısmi Zamanlı Öğrenci Çalıştırma Sözleşmesi' imzalanır",
+     "istisna": "",
+     "alinti": "Kısmi zamanlı çalıştırılmasına karar verilen öğrenci ile Rektörlük arasında “Kısmi Zamanlı Öğrenci Çalıştırma Sözleşmesi” imzalanır."
+    },
+    {
+     "kime": "Öğrenci ve yükseköğretim kurumu",
+     "kosul": "Öğrencinin talep etmesi ve yükseköğretim kurumunun uygun görmesi",
+     "sonuc": "Öğrenci ile yapılan sözleşme yenilenebilir",
+     "istisna": "",
+     "alinti": "Öğrenci ile yapılan sözleşme, öğrencinin talep etmesi ve yükseköğretim kurumunun uygun görmesi halinde yenilenebilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Benimle iş sözleşmesi nasıl imzalanır?",
+     "kural": 1
+    },
+    {
+     "soru": "Sözleşmemi yenilebilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Sözleşme yenileme için ne şartı aranır?",
+     "kural": 2
+    },
+    {
+     "soru": "Kimle sözleşme imzalanır?",
+     "kural": 1
+    }
+   ]
+  },
+  "yari-zamanli-ogrenci-esaslar_madde_9": {
+   "hash": "c354b211ad72",
+   "etiket": "Madde 9",
+   "baslik": "Günlük, haftalık iş süresi, idari ve mali hükümler",
+   "kurallar": [
+    {
+     "kime": "kısmi zamanlı olarak çalıştırılan öğrenciler",
+     "kosul": "",
+     "sonuc": "çalışma süresi haftada en çok 15 saattir",
+     "istisna": "",
+     "alinti": "Kısmi zamanlı olarak çalıştırılan öğrencilerin çalışma süresi haftada en çok 15 saattir."
+    },
+    {
+     "kime": "birim yöneticileri",
+     "kosul": "",
+     "sonuc": "çalışma süresinin haftanın günlerine dağılımı, işin başlama ve bitim saatleri belirlenir",
+     "istisna": "",
+     "alinti": "Çalışma süresinin haftanın günlerine dağılımı, işin başlama ve bitim saatleri birim yöneticilerince belirlenir."
+    },
+    {
+     "kime": "kısmi zamanlı öğrenci",
+     "kosul": "hafta sonu, gece ve resmi tatil günlerinde açık olan birimlerde işin gerektirdiği durumlarda ve birim yöneticisinin isteği üzerine",
+     "sonuc": "bu günlerde çalışmak zorundadır",
+     "istisna": "kanunlarda milli bayram ve genel tatil olarak kabul edilen günlerde çalışılmaması esas olmakla birlikte",
+     "alinti": "Kanunlarda milli bayram ve genel tatil olarak kabul edilen günlerde çalışılmaması esas olmakla birlikte, hafta sonu, gece ve resmi tatil günlerinde açık olan birimlerde işin gerektirdiği durumlarda kısmi zamanlı öğrenci, birim yöneticisinin isteği üzerine bu günlerde çalışmak zorundadır."
+    },
+    {
+     "kime": "kısmi zamanlı olarak çalıştırılan öğrenciler",
+     "kosul": "",
+     "sonuc": "bu çalışmalarından dolayı işçi olarak kabul edilemez",
+     "istisna": "",
+     "alinti": "Kısmi zamanlı olarak çalıştırılan öğrenciler, bu çalışmalarından dolayı işçi olarak kabul edilemez."
+    },
+    {
+     "kime": "kısmi zamanlı öğrenciler",
+     "kosul": "sosyal güvenlik yönünden",
+     "sonuc": "5510 sayılı Sosyal sigortalar ve Genel Sağlık sigortası Kanununun 4 üncü maddesinin birinci fıkrasının (a) bendi kapsamında sigortalı sayılır ve hakkında sadece iş kazası ve meslek hastalığı sigortası hükümleri uygulanır",
+     "istisna": "",
+     "alinti": "Kısmi zamanlı öğrenciler, sosyal güvenlik yönünden 5510 sayılı Sosyal sigortalar ve Genel Sağlık sigortası Kanununun 4 üncü maddesinin birinci fıkrasının (a) bendi kapsamında sigortalı sayılır ve hakkında sadece iş kazası ve meslek hastalığı sigortası hükümleri uygulanır."
+    },
+    {
+     "kime": "Daire Başkanlığı",
+     "kosul": "",
+     "sonuc": "kısmi zamanlı öğrencilerin sigortalılık ve sigortalılığının sona ermesine ilişkin bildirimleri yapılır",
+     "istisna": "",
+     "alinti": "Kısmi zamanlı öğrencilerin sigortalılık ve sigortalılığının sona ermesine ilişkin bildirimleri Daire Başkanlığı tarafından yapılır."
+    },
+    {
+     "kime": "kısmi zamanlı olarak çalıştırılan öğrenciler",
+     "kosul": "bir saatlik çalışma karşılığı",
+     "sonuc": "ödenecek ücret, 4857 sayılı İş Kanunu gereğince 16 yaşından büyük işçiler için belirlenmiş olan günlük brüt asgari ücretin dörtte birini geçmemek üzere, üniversite yönetim kurulu tarafından belirlenir",
+     "istisna": "",
+     "alinti": "Kısmi zamanlı olarak çalıştırılan öğrencilere bir saatlik çalışma karşılığı ödenecek ücret, 4857 sayılı İş Kanunu gereğince 16 yaşından büyük işçiler için belirlenmiş olan günlük brüt asgari ücretin dörtte birini geçmemek üzere, üniversite yönetim kurulu tarafından belirlenir."
+    },
+    {
+     "kime": "kısmi zamanlı öğrencilere",
+     "kosul": "",
+     "sonuc": "ödemeler, aylık olarak Daire başkanlığı bütçesinden yapılır",
+     "istisna": "",
+     "alinti": "Kısmi zamanlı öğrencilere ödemeler, aylık olarak Daire başkanlığı bütçesinden yapılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "haftada en fazla kaç saat çalışabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "hangi saatlerde çalışmam gerektiğini kim belirler?",
+     "kural": 2
+    },
+    {
+     "soru": "tatil günlerinde çalışmak zorunda mıyım?",
+     "kural": 3
+    },
+    {
+     "soru": "ben bir işçi mi sayılırım?",
+     "kural": 4
+    },
+    {
+     "soru": "sigortalı mıyım?",
+     "kural": 5
+    },
+    {
+     "soru": "saatlik ücretimi kim belirler?",
+     "kural": 7
+    },
+    {
+     "soru": "maaşımı nereden alırım?",
+     "kural": 8
+    }
+   ]
+  },
+  "yari-zamanli-ogrenci-esaslar_madde_10": {
+   "hash": "af8749665672",
+   "etiket": "Madde 10",
+   "baslik": "İş tanımı ve iş değişikliği",
+   "kurallar": [
+    {
+     "kime": "kısmi zamanlı öğrenci",
+     "kosul": "çalıştığı birim tarafından önceden tanımlanarak belirlenen iş ve işlemler",
+     "sonuc": "hazırlanan çalışma planı öğrenciye bildirilir",
+     "istisna": "",
+     "alinti": "Kısmi zamanlı öğrencinin yapacağı iş ve işlemler, çalıştığı birim tarafından önceden tanımlanarak belirlenir ve hazırlanan çalışma planı öğrenciye bildirilir."
+    },
+    {
+     "kime": "birim yöneticileri",
+     "kosul": "gerek gördüğü takdirde",
+     "sonuc": "kısmi zamanlı öğrencilerin birimdeki iş değişikliğini yapabilir",
+     "istisna": "",
+     "alinti": "Birim yöneticileri gerek gördüğünde kısmi zamanlı öğrencilerin birimdeki iş değişikliğini yapabilir."
+    },
+    {
+     "kime": "kısmi zamanlı öğrenciler",
+     "kosul": "",
+     "sonuc": "birimlerde temizlik, taşıma vb. gibi ağır işlerde çalıştırılamazlar",
+     "istisna": "",
+     "alinti": "Ancak kısmi zamanlı öğrenciler birimlerde temizlik, taşıma vb. gibi ağır işlerde çalıştırılamazlar."
+    },
+    {
+     "kime": "birim yöneticileri",
+     "kosul": "gerek gördüğü takdirde",
+     "sonuc": "kısmi zamanlı öğrencilerin birimdeki iş değişikliğini yapabilirler",
+     "istisna": "",
+     "alinti": "Birim yöneticileri gerek gördüğünde kısmi zamanlı öğrencilerin birimdeki iş değişikliğini yapabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Benim yapmam gereken işler kim tarafından belirlenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Çalışma planı bana mı gösterilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Birim şefim işimi değiştirebilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Ağır işler yapmamı istiyorlar, bu doğru mu?",
+     "kural": 3
+    },
+    {
+     "soru": "Taşıma işi yapabilir miyim?",
+     "kural": 3
+    }
+   ]
+  },
+  "yari-zamanli-ogrenci-esaslar_madde_11": {
+   "hash": "d55b01db4524",
+   "etiket": "Madde 11",
+   "baslik": "İşe devam zorunluluğu",
+   "kurallar": [
+    {
+     "kime": "kısmi zamanlı öğrenciler",
+     "kosul": "belirlenen iş saatlerinde",
+     "sonuc": "işinin başında olmakla yükümlüdürler",
+     "istisna": "",
+     "alinti": "Kısmi zamanlı öğrenciler, belirlenen iş saatlerinde işinin başında olmakla yükümlüdür"
+    },
+    {
+     "kime": "kısmi zamanlı öğrenciler",
+     "kosul": "iş saatleri bitmeden",
+     "sonuc": "izinsiz olarak işyerinden ayrılamazlar",
+     "istisna": "",
+     "alinti": "ve iş saatleri bitmeden izinsiz olarak işyerinden ayrılamazlar"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "İşe ne zaman başlamam lazım?",
+     "kural": 1
+    },
+    {
+     "soru": "İş bitmeden izin almadan ayrılabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "İş saatleri içinde nerede olmam gerekiyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "yari-zamanli-ogrenci-esaslar_madde_12": {
+   "hash": "d669513189f6",
+   "etiket": "Madde 12",
+   "baslik": "Kısmi zamanlı öğrencilerin davranış, görev ve sorumlulukları",
+   "kurallar": [
+    {
+     "kime": "kısmi zamanlı öğrenciler",
+     "kosul": "çalıştığı birimin itibarını ve saygınlığını veya görev haysiyetini zedeleyici fiil ve davranışlarda bulunmak istediğinde",
+     "sonuc": "bu fiil ve davranışlarda bulunamazlar",
+     "istisna": "",
+     "alinti": "Kısmi zamanlı öğrenciler, çalıştığı birimin itibarını ve saygınlığını veya görev haysiyetini zedeleyici fiil ve davranışlarda bulunamaz."
+    },
+    {
+     "kime": "kısmi zamanlı öğrenciler",
+     "kosul": "amirleriyle ve çalışma arkadaşlarıyla olan ilişkilerde",
+     "sonuc": "saygılı olmak, işlerini tarafsızlıkla, tam ve zamanında yapmakla yükümlüdürler",
+     "istisna": "",
+     "alinti": "Kısmi zamanlı öğrenciler, amirleriyle ve çalışma arkadaşlarıyla olan ilişkilerde saygılı olmak, işlerini tarafsızlıkla, tam ve zamanında yapmakla yükümlüdür."
+    },
+    {
+     "kime": "kısmi zamanlı öğrenciler",
+     "kosul": "kendilerine verilen görevleri yerine getirirken",
+     "sonuc": "ilişki mevzuat esasları ve amirleri tarafından verilen talimatlar doğrultusunda görevleri yerine getirmekle yükümlü ve sorumludurlar",
+     "istisna": "",
+     "alinti": "Kısmi zamanlı öğrenciler, kendilerine verilen görevleri ilgili mevzuat esasları ve amirleri tarafından verilen talimatlar doğrultusunda yerine getirmekle yükümlü ve sorumludur."
+    },
+    {
+     "kime": "kısmi zamanlı öğrenciler",
+     "kosul": "işyerinde belirlenmiş bulunan çalışma şartlarına, iş disiplinine, iş sağlığı ve güvenliği kurallarına, yönetmelik, genelge, talimat gibi düzenlemelere uymak zorunda oldukları durumda",
+     "sonuc": "bu düzenlemelere uymak zorundadırlar",
+     "istisna": "",
+     "alinti": "Kısmi zamanlı öğrenciler, işyerinde belirlenmiş bulunan çalışma şartlarına, iş disiplinine, iş sağlığı ve güvenliği kurallarına, yönetmelik, genelge, talimat gibi düzenlemelere uymak zorundadır."
+    },
+    {
+     "kime": "kısmi zamanlı öğrenciler",
+     "kosul": "işlerini yerine getirirken ve kendilerine teslim edilen Devlet malını korurken",
+     "sonuc": "işlerini dikkat ve itina ile yerine getirmek, Devlet malını korumak ve her an hizmete hazır halde bulundurmak zorundadırlar",
+     "istisna": "",
+     "alinti": "Kısmi zamanlı öğrenciler işlerini dikkat ve itina ile yerine getirmek ve kendilerine teslim edilen Devlet malını korumak ve her an hizmete hazır halde bulundurmak zorundadır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Çalıştığı yerin şöhretini kötüleyen bir şey yapabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Patronumla ve arkadaşlarımla nasıl davranmalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "İşimi nasıl yapmalıyım?",
+     "kural": 3
+    },
+    {
+     "soru": "İş yerindeki kurallara uymak zorunlu muyu?",
+     "kural": 4
+    },
+    {
+     "soru": "Verilen malzemeyi korumak zorunlu muyu?",
+     "kural": 5
+    }
+   ]
+  },
+  "yari-zamanli-ogrenci-esaslar_madde_13": {
+   "hash": "a93dea9de781",
+   "etiket": "Madde 13",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "Bu Usul ve Esaslar",
+     "kosul": "",
+     "sonuc": "01.09.2009 tarihinden geçerli olmak üzere imzalandığı tarihte yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu Usul ve Esaslar, 01.09.2009 tarihinden geçerli olmak üzere imzalandığı tarihte yürürlüğe girer."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu kurallar ne zaman başlıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu kurallar hangi tarihten itibaren geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu kurallar ne zaman imzalanıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu kurallar hangi tarihten itibaren yürürlükte?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu kurallar ne zaman etkin oluyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "yari-zamanli-ogrenci-esaslar_madde_14": {
+   "hash": "2180584f252c",
+   "etiket": "Madde 14",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "Yükseköğretim Kurulu Başkanı",
+     "kosul": "",
+     "sonuc": "Bu Usul ve Esasları yürütür",
+     "istisna": "",
+     "alinti": "Bu Usul ve Esasları, Yükseköğretim Kurulu Başkanı yürütür."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu kuralları kim uyguluyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Kimin yetkisi var bu işi yürütmek?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu usul ve esasları kim yürütür?",
+     "kural": 1
+    }
+   ]
+  }
+ },
  "baglar": [],
  "profil": {
   "genel": false,

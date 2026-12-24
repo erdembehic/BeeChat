@@ -316,10 +316,33 @@ def _is_heading(line: str) -> bool:
     return len(line) <= 90 and not line.startswith(("| ", "Tablo ")) and not _MARK.match(line) and not line.endswith((".", ";", ":", ",", "!", "?", '"', "”"))
 
 
+_DUZEY = ("Yüksek lisans", "Doktora", "II. öğretim tezsiz programlar")
+
+
+def guide_levels(lines: list[str]) -> list[str]:
+    """Rehber sayfasında tek satırlık düzey başlığı altındaki cümlelere yazılır: "Doktora" + "Belgeyi …" → "Doktora: Belgeyi …"
+    (yoksa yalnızca doktora için olan kural yüksek lisansın sanılıyor). Sayfa sonundaki menü atılır."""
+    out: list[str] = []
+    level, menu = "", False
+    for x in lines:
+        menu = not x.startswith("## ") and (menu or x == "Hızlı bağlantılar")
+        if menu or x == "TOEFL iBT":  # TOEFL başlığının içeriği STALE ile çıktı
+            continue
+        if x in _DUZEY:
+            level = x
+            continue
+        if len(x) < 40 and not x.endswith((".", ":")):
+            level = ""
+        out.append(f"{level}: {x}" if level and not x.startswith("## ") else x)
+    return out
+
+
 def parse(name: str, text: str) -> dict:
     head, body = text.split("=" * 20 + "\n", 1)
     meta = dict(x.split(": ", 1) for x in head.strip().split("\n"))
     lines = [x for x in body.split("\n") if x.strip()]
+    if name == "rehber-lisansustu-basvuru":
+        lines = guide_levels(lines)
     if mode := EXTRA.get(name, {}).get("bolme"):
         return finish(name, meta, sections(lines, mode))
     bolumler = [{"sira": 1, "baslik": "", "altBaslik": "", "maddeler": []}]

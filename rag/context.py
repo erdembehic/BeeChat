@@ -103,6 +103,9 @@ sayılarını yazma.
 Kural hem esasta hem rehberde varsa esası kaynak göster; rehberi başvuru adımları ve belgeler için kullan.
 - tur="YÖK çerçeve yönetmeliği" olan kaynak bütün üniversiteler için alt sınırı koyar: aynı konuda İTÜ yönetmeliği veya \
 Senato esası varsa yanıtı ondan ver.
+- İki kaynak aynı durum için farklı sayı veya sonuç yazıyorsa birini seçme, aralarında kaynakta yazmayan bir ayrım da \
+uydurma: ikisini de kaynağıyla yaz ve ilgili birime sorulmasını öner.
+- Bir kaynakta "Yüksek lisans:" veya "Doktora:" ile başlayan satır yalnızca o düzey içindir.
 - Olumlu ve olumsuz fiilleri karıştırma (ödemek / ödememek, girmek / girmemek).
 - Aynı fiil veya durum bir maddenin birden çok bendinde farklı sonuca bağlanmışsa hepsini yaz; süreç aşamalıysa bütün \
 aşamaları koşullarıyla yaz.

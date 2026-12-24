@@ -1,6 +1,3087 @@
 {
  "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ ÖĞRENCİ YURTLARI YÖNERGESİ",
- "maddeler": {},
+ "maddeler": {
+  "yurt-yonerge_madde_1": {
+   "hash": "e5f09b16759f",
+   "etiket": "Madde 1",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "barınma ihtiyacı olan İstanbul Teknik Üniversitesi öğrencileri",
+     "kosul": "",
+     "sonuc": "öğrenci yurtlarında nitelikli ve sağlıklı yaşam koşullarında güven içerisinde barınmaları sağlanmalı ve onların toplumsal, kültürel ve kişisel gelişimlerine katkıda bulunabilmek için gerekli usul ve esaslar belirlenmelidir",
+     "istisna": "",
+     "alinti": "Bu yönergenin amacı; barınma ihtiyacı olan İstanbul Teknik Üniversitesi öğrencilerinin, öğrenci yurtlarında, nitelikli ve sağlıklı yaşam koşullarında güven içerisinde barınmalarını sağlamakla birlikte onların toplumsal, kültürel ve kişisel gelişimlerine katkıda bulunabilmek için gerekli olan usul ve esasları belirlemektir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurtta kalmak için kimler başvurabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurtta kalmak için hangi şartlar aranıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurtta kalmak ne kadar uzun sürebilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurtta kalmak için ne yapmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurtta kalmak için hangi belgeler gerekir?",
+     "kural": 1
+    }
+   ]
+  },
+  "yurt-yonerge_madde_2": {
+   "hash": "f5d1d4996320",
+   "etiket": "Madde 2",
+   "baslik": "Kapsam",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi kampüslerinde bulunan öğrenci yurtları",
+     "kosul": "İstanbul Teknik Üniversitesi Sağlık Kültür ve Spor Daire Başkanlığı tarafından işletilmek veya İstanbul Teknik Üniversitesi tarafından kiraya verilmek suretiyle Vakıf işletmeleri tarafından işletilmek",
+     "sonuc": "Yönetimi, işletilmesi ve denetimi ile ilgili hususlar bu yönergeye tabidir",
+     "istisna": "",
+     "alinti": "Bu yönerge İstanbul Teknik Üniversitesinin kampüslerinde bulunan, İstanbul Teknik Üniversitesi Sağlık Kültür ve Spor Daire Başkanlığı tarafından veya İstanbul Teknik Üniversitesi tarafından kiraya verilmek suretiyle Vakıf işletmeleri tarafından işletilmekte olan öğrenci yurtlarının yönetimi, işletilmesi ve denetimi ile ilgili hususları kapsar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Kampüsündeki yurtlar bu kuralların kapsamına girer mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurtları kim işletiyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Kiraya verilen yurtlar da bu yönergeye girer mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurt yönetimi bu kurallarla mı yapılıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurt denetimi bu yönergeye mi bağlı?",
+     "kural": 1
+    }
+   ]
+  },
+  "yurt-yonerge_madde_3": {
+   "hash": "85f39635cb82",
+   "etiket": "Madde 3",
+   "baslik": "Dayanak",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Öğrenci Yurtları Yönergesi",
+     "kosul": "",
+     "sonuc": "30.10.2024 tarihli - 32707 sayılı “Yükseköğrenim Özel Barınma Hizmetleri Yönetmeliği” ve 2547 sayılı Yükseköğretim Kanununun 14 üncü ile 47 inci maddelerine dayanarak hazırlanmıştır",
+     "istisna": "",
+     "alinti": "30.10.2024 tarihli - 32707 sayılı “Yükseköğrenim Özel Barınma Hizmetleri Yönetmeliği” ve 2547 sayılı Yükseköğretim Kanununun 14 üncü ile 47 inci maddelerine dayanılarak hazırlanmıştır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yurt yönergesi hangi kanunlara dayanıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurt yönergesi hangi yönetmelikle hazırlanmış?",
+     "kural": 1
+    },
+    {
+     "soru": "Yükseköğretim Kanununun hangi maddeleri bu yönerge için referans gösteriyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "yurt-yonerge_madde_4": {
+   "hash": "be4e462951cc",
+   "etiket": "Madde 4",
+   "baslik": "Tanımlar",
+   "kurallar": [
+    {
+     "kime": "Bu yönerge",
+     "kosul": "",
+     "sonuc": "Üniversite: İstanbul Teknik Üniversitesi",
+     "istisna": "",
+     "alinti": "a) Üniversite: İstanbul Teknik Üniversitesini,"
+    },
+    {
+     "kime": "Bu yönerge",
+     "kosul": "",
+     "sonuc": "Rektör: İstanbul Teknik Üniversitesi Rektörü",
+     "istisna": "",
+     "alinti": "b) Rektör: İstanbul Teknik Üniversitesi Rektörünü,"
+    },
+    {
+     "kime": "Bu yönerge",
+     "kosul": "",
+     "sonuc": "Daire Başkanı: İstanbul Teknik Üniversitesi Sağlık Kültür ve Spor Daire Başkanı",
+     "istisna": "",
+     "alinti": "c) Daire Başkanı: İstanbul Teknik Üniversitesi Sağlık Kültür ve Spor Daire Başkanını,"
+    },
+    {
+     "kime": "Bu yönerge",
+     "kosul": "",
+     "sonuc": "Yurtlar: İstanbul Teknik Üniversitesi'ne bağlı bütün öğrenci yurtları",
+     "istisna": "",
+     "alinti": "d) Yurtlar: İstanbul Teknik Üniversitesine bağlı bütün öğrenci yurtlarını,"
+    },
+    {
+     "kime": "Bu yönerge",
+     "kosul": "",
+     "sonuc": "Yurtlar Yönetim Kurulu (YYK): İstanbul Teknik Üniversitesi'ne bağlı bütün öğrenci yurtlarının yönetiminden sorumlu yurtlar yönetim kurulu",
+     "istisna": "",
+     "alinti": "e) Yurtlar Yönetim Kurulu (YYK): İstanbul Teknik Üniversitesine bağlı bütün öğrenci yurtlarının yönetiminden sorumlu yurtlar yönetim kurulunu,"
+    },
+    {
+     "kime": "Bu yönerge",
+     "kosul": "",
+     "sonuc": "Yurtlar Koordinatörü: İstanbul Teknik Üniversitesi Yurtlar Koordinatörü",
+     "istisna": "",
+     "alinti": "f) Yurtlar Koordinatörü: İstanbul Teknik Üniversitesi Yurtlar Koordinatörünü"
+    },
+    {
+     "kime": "Bu yönerge",
+     "kosul": "",
+     "sonuc": "Yurt Yöneticisi: İlgili yurdu yönetmek üzere Rektörlük tarafından görevlendirilen Müdür-Müdür Yardımcısı",
+     "istisna": "",
+     "alinti": "g) Yurt Yöneticisi: İlgili yurdu yönetmek üzere Rektörlük tarafından görevlendirilen Müdür-Müdür Yardımcısını"
+    },
+    {
+     "kime": "Bu yönerge",
+     "kosul": "",
+     "sonuc": "Yurt Personeli: Yurtlarda çalışan personelin tamamı",
+     "istisna": "",
+     "alinti": "h) Yurt Personeli: Yurtlarda çalışan personelin tamamını"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Üniversite kısaltması ne anlama geliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Rektör kim?",
+     "kural": 2
+    },
+    {
+     "soru": "Daire başkanı ne iş yapıyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Yurtlar ne demek?",
+     "kural": 4
+    },
+    {
+     "soru": "YYK neyin sorumlusu?",
+     "kural": 5
+    },
+    {
+     "soru": "Yurtlar koordinatörü kim?",
+     "kural": 6
+    },
+    {
+     "soru": "Yurt yöneticisi nasıl seçiliyor?",
+     "kural": 7
+    },
+    {
+     "soru": "Yurt personeli kimler?",
+     "kural": 8
+    }
+   ]
+  },
+  "yurt-yonerge_madde_5": {
+   "hash": "a962f3d10a10",
+   "etiket": "Madde 5",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörü",
+     "kosul": "",
+     "sonuc": "Yurtların yönetim organlarından biridir",
+     "istisna": "",
+     "alinti": "a) İstanbul Teknik Üniversitesi Rektörü"
+    },
+    {
+     "kime": "Yurtlar Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Yurtların yönetim organlarından biridir",
+     "istisna": "",
+     "alinti": "b) Yurtlar Yönetim Kurulu"
+    },
+    {
+     "kime": "Yurtlar Koordinatörü",
+     "kosul": "",
+     "sonuc": "Yurtların yönetim organlarından biridir",
+     "istisna": "",
+     "alinti": "c) Yurtlar Koordinatörü"
+    },
+    {
+     "kime": "Daire Başkanı",
+     "kosul": "",
+     "sonuc": "Yurtların yönetim organlarından biridir",
+     "istisna": "",
+     "alinti": "d) Daire Başkanı"
+    },
+    {
+     "kime": "Yurtlar Şube Müdürü",
+     "kosul": "",
+     "sonuc": "Yurtların yönetim organlarından biridir",
+     "istisna": "",
+     "alinti": "e) Yurtlar Şube Müdürü"
+    },
+    {
+     "kime": "Yurt Müdürleri Yurtlar Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Yurtların yönetim organlarından biridir",
+     "istisna": "",
+     "alinti": "f) Yurt Müdürleri Yurtlar Yönetim Kurulu"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurtları kimler yönetiyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurtlar Yönetim Kurulu ne iş yapıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Yurtlar Koordinatörü kim?",
+     "kural": 3
+    },
+    {
+     "soru": "Daire Başkanı yurt işlerinde ne yapıyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Yurtlar Şube Müdürü ne işe yarar?",
+     "kural": 5
+    },
+    {
+     "soru": "Yurt Müdürleri Yurtlar Yönetim Kurulu ne işe yarar?",
+     "kural": 6
+    }
+   ]
+  },
+  "yurt-yonerge_madde_6": {
+   "hash": "49902f1c5a8e",
+   "etiket": "Madde 6",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Yurtlar Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "İlgili Rektör Yardımcısının başkanlığında, Yurtlar Koordinatörü, Daire Başkanı, Üniversite Yönetim Kurulunun Üniversitede görevli akademik personel arasından seçeceği iki kişi ve Yurt Müdürleri arasından Rektör tarafından seçilecek kız ve erkek yurtlarından bir kadın, bir erkek Yurt Müdürü olmak üzere toplam yedi kişiden oluşur.",
+     "istisna": "",
+     "alinti": "(1) Yurtlar Yönetim Kurulu; ilgili Rektör Yardımcısının başkanlığında, Yurtlar Koordinatörü, Daire Başkanı, Üniversite Yönetim Kurulunun Üniversitede görevli akademik personel arasından seçeceği iki kişi ve Yurt Müdürleri arasından Rektör tarafından seçilecek kız ve erkek yurtlarından bir kadın, bir erkek Yurt Müdürü olmak üzere toplam yedi kişiden oluşur."
+    },
+    {
+     "kime": "Yurtlar Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Yılda en az üç kez toplanır.",
+     "istisna": "",
+     "alinti": "Kurul yılda en az üç kez toplanır."
+    },
+    {
+     "kime": "Yurtlar Yönetim Kurulu",
+     "kosul": "Rektör veya Yönetim Kurulu Başkanının gerek görmesi veya üyelerden gelen çağrının Yönetim Kurulu Başkanı tarafından kabul edilmesi",
+     "sonuc": "Toplanır.",
+     "istisna": "",
+     "alinti": "Ayrıca, Rektör veya Yönetim Kurulu Başkanının gerek görmesi veya üyelerden gelen çağrının Yönetim Kurulu Başkanı tarafından kabul edilmesi halinde de toplanır."
+    },
+    {
+     "kime": "En kıdemli öğretim üyesi",
+     "kosul": "Başkan toplantıya katılmadığı takdirde",
+     "sonuc": "Başkanlık görevini yürütür.",
+     "istisna": "",
+     "alinti": "Başkan toplantıya katılmadığı takdirde bu görevi Yurtlar Yönetim Kurulunda bulunan en kıdemli öğretim üyesi yürütür."
+    },
+    {
+     "kime": "Yurtlar Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Yurtların genel yönetim ve denetimine ilişkin prensip kararlarını alır ve yurtlarda uygulanacak genel kural ve ilkeleri belirler.",
+     "istisna": "",
+     "alinti": "a) Yurtların genel yönetim ve denetimine ilişkin prensip kararlarını almak, yurtlarda uygulanacak genel kural ve ilkeleri belirlemek,"
+    },
+    {
+     "kime": "Yurtlar Yönetim Kurulu",
+     "kosul": "Rektör, Koordinatör ve Daire Başkanı tarafından iletilen yurtlarla ilgili konular",
+     "sonuc": "Sonuca bağlar.",
+     "istisna": "",
+     "alinti": "b) Rektör, Koordinatör ve Daire Başkanı tarafından iletilen yurtlarla ilgili konuları sonuca bağlamak,"
+    },
+    {
+     "kime": "Yurtlar Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Yurt fiyatlarını belirler, yeni yurt yapım imkânlarının araştırılmasını sağlar ve Koordinatörlükçe çözülemeyen sorunların çözülmesini sağlar.",
+     "istisna": "",
+     "alinti": "c) Yurt fiyatlarının belirlenmesi, yeni yurt yapım imkânlarının araştırılması ve Koordinatörlükçe çözülemeyen sorunların çözülmesini sağlamak,"
+    },
+    {
+     "kime": "Yurtlar Yönetim Kurulu",
+     "kosul": "Güncellenmesine karar verilmesi halinde",
+     "sonuc": "Bir sonraki öğretim yılında uygulanacak barınma hizmeti ücretini her yıl belirleyerek duyurur.",
+     "istisna": "",
+     "alinti": "d) Güncellenmesine karar verilmesi halinde bir sonraki öğretim yılında uygulanacak barınma hizmeti ücretini her yıl belirleyerek duyurmak,"
+    },
+    {
+     "kime": "Öğrenciler",
+     "kosul": "Yurtlarda huzuru sağlamak amacıyla gerektiğinde",
+     "sonuc": "Bu yönetmeliğin 4. Bölümünde belirtilen disiplin cezalarından “Yurttan Geçici Çıkarma” ve “Yurttan Kesin Çıkarma” cezası verilir.",
+     "istisna": "",
+     "alinti": "e) Yurtlarda huzuru sağlamak amacıyla, gerektiğinde öğrencilere bu yönetmeliğin 4. Bölümünde belirtilen disiplin cezalarından “Yurttan Geçici Çıkarma” ve “Yurttan Kesin Çıkarma” cezası vermek,"
+    },
+    {
+     "kime": "Yurtlar Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Bu yönergede öngörülen diğer görevleri yerine getirir.",
+     "istisna": "",
+     "alinti": "f) Bu yönergede öngörülen diğer görevleri yerine getirmek."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurt yönetim kurulu kimlerden oluşuyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurtlar yönetim kurulu yılda kaç kez toplanıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Yurt başkanı toplantıya gelmezse kim başkanlık yapıyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Yurt ücreti kim tarafından belirleniyor?",
+     "kural": 7
+    },
+    {
+     "soru": "Yurt kuralları kim tarafından belirleniyor?",
+     "kural": 5
+    },
+    {
+     "soru": "Öğrenci yurttan çıkartılabilir mi?",
+     "kural": 9
+    },
+    {
+     "soru": "Yurt fiyatları kim tarafından belirleniyor?",
+     "kural": 7
+    }
+   ]
+  },
+  "yurt-yonerge_madde_7": {
+   "hash": "73e57be702c1",
+   "etiket": "Madde 7",
+   "baslik": "Yurtlar Koordinatörü",
+   "kurallar": [
+    {
+     "kime": "Yurtlar Koordinatörü",
+     "kosul": "",
+     "sonuc": "Rektör tarafından atanır",
+     "istisna": "",
+     "alinti": "Yurtların yönetiminden, Rektör ve Yurtlar Yönetim Kuruluna karşı sorumlu olarak Rektör tarafından atanır."
+    },
+    {
+     "kime": "Yurtlar Koordinatörü",
+     "kosul": "",
+     "sonuc": "Rektör ve Yurtlar Yönetim Kuruluna karşı sorumludur",
+     "istisna": "",
+     "alinti": "Yurtların yönetiminden, Rektör ve Yurtlar Yönetim Kuruluna karşı sorumlu olarak Rektör tarafından atanır."
+    },
+    {
+     "kime": "Yurtlar Koordinatörü",
+     "kosul": "",
+     "sonuc": "Bu yönergenin ve Yurtlar Yönetim Kurulunca alınacak kararların uygulanmasını sağlamak",
+     "istisna": "",
+     "alinti": "Bu yönergenin ve Yurtlar Yönetim Kurulunca alınacak kararların uygulanmasını sağlamak"
+    },
+    {
+     "kime": "Yurtlar Koordinatörü",
+     "kosul": "",
+     "sonuc": "Yurtlar Yönetim Kurulunca alınan kararlardan tüm yurt yöneticilerinin haberdar edilmesini ve uygulama birliğini sağlamak",
+     "istisna": "",
+     "alinti": "Yurtlar Yönetim Kurulunca alınan kararlardan tüm yurt yöneticilerinin haberdar edilmelerini ve uygulama birliğini sağlamak"
+    },
+    {
+     "kime": "Yurtlar Koordinatörü",
+     "kosul": "",
+     "sonuc": "Yurt başvuru süreç takibinin, değerlendirmelerin ve duyuru işlemlerinin sorunsuz olarak gerçekleştirilmesini sağlamak",
+     "istisna": "",
+     "alinti": "Yurt başvuru süreç takibinin, değerlendirmelerin ve duyuru işlemlerinin sorunsuz olarak gerçekleştirilmesini sağlamak"
+    },
+    {
+     "kime": "Yurtlar Koordinatörü",
+     "kosul": "",
+     "sonuc": "Tüm yurtlarda kuralların düzenli olarak uygulanmasını sağlamak",
+     "istisna": "",
+     "alinti": "Tüm yurtlarda kuralların düzenli olarak uygulanmasını sağlamak"
+    },
+    {
+     "kime": "Yurtlar Koordinatörü",
+     "kosul": "",
+     "sonuc": "Bu yönergede öngörülen diğer görevleri yerine getirmek",
+     "istisna": "",
+     "alinti": "Bu yönergede öngörülen diğer görevleri yerine getirmek"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurtları kim yönetiyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurt koordinatörü kim tarafından atanıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurt kuralları kim tarafından uygulanıyor?",
+     "kural": 6
+    },
+    {
+     "soru": "Yurt başvuruları kim tarafından takip ediliyor?",
+     "kural": 5
+    },
+    {
+     "soru": "Yurt yöneticileri kararlardan kim tarafından haberdar ediliyor?",
+     "kural": 4
+    }
+   ]
+  },
+  "yurt-yonerge_madde_8": {
+   "hash": "01d1b4300751",
+   "etiket": "Madde 8",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Yurtlar Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Yurtların işletilmesinden Yurtlar Yönetim Kuruluna karşı sorumludur",
+     "istisna": "",
+     "alinti": "(1) Yurtların işletilmesinden Yurtlar Yönetim Kuruluna karşı sorumludur."
+    },
+    {
+     "kime": "Yurtlar Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Üniversiteye bağlı bütün yurtların aynı usul ve esaslar çerçevesinde koordineli olarak çalışmasını sağlamak",
+     "istisna": "",
+     "alinti": "a) Üniversiteye bağlı bütün yurtların aynı usul ve esaslar çerçevesinde koordineli olarak çalışmasını sağlamak,"
+    },
+    {
+     "kime": "Yurtlar Yönetim Kurulu",
+     "kosul": "Yurt Müdürleri tarafından kendisine iletilen yurtlar ile ilgili sorunlar",
+     "sonuc": "Yurtlar Koordinatörü ile birlikte çözmek",
+     "istisna": "",
+     "alinti": "b) Yurt Müdürleri tarafından kendisine iletilen yurtlar ile ilgili sorunları Yurtlar Koordinatörü ile birlikte çözmek,"
+    },
+    {
+     "kime": "Yurtlar Yönetim Kurulu",
+     "kosul": "Gerekli olduğunda",
+     "sonuc": "Yurtlar Şube Müdürünün yetkilerini kullanmak",
+     "istisna": "",
+     "alinti": "c) Yurtlar Şube Müdürünün yetkilerini gerektiğinde kullanmak,"
+    },
+    {
+     "kime": "Yurtlar Yönetim Kurulu",
+     "kosul": "Yönetim Kurulunca alınan kararlar",
+     "sonuc": "Yurt Müdürleri ve ilgili diğer birimlere iletmek",
+     "istisna": "",
+     "alinti": "d) Yönetim Kurulunca alınan kararları Yurt Müdürleri ve ilgili diğer birimlere iletmek,"
+    },
+    {
+     "kime": "Yurtlar Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Yurt Müdürleri ile toplantı yapıp, ihtiyaçları tespit etmek ve bilgi alış-verişinde bulunmak",
+     "istisna": "",
+     "alinti": "e) Yurt Müdürleri ile toplantı yapıp, ihtiyaçları tespit etmek ve bilgi alış-verişinde bulunmak,"
+    },
+    {
+     "kime": "Yurtlar Yönetim Kurulu",
+     "kosul": "Bu yönergede öngörülen ve yönetim organlarında yer alan üst yöneticiler tarafından verilecek barınma konusundaki diğer görevler",
+     "sonuc": "Yerine getirmek",
+     "istisna": "",
+     "alinti": "f) Bu yönergede öngörülen ve yönetim organlarında yer alan üst yöneticiler tarafından verilecek barınma konusundaki diğer görevleri yerine getirmek."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurtları kim yönetiyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Tüm yurtlar aynı kurallara göre mi çalışıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Yurt müdürü bir sorun çıkarsa kimle birlikte çözülür?",
+     "kural": 3
+    },
+    {
+     "soru": "Yurt şube müdürünün yetkilerini kim kullanabilir?",
+     "kural": 4
+    },
+    {
+     "soru": "Yönetim kurulu kararları kime iletiliyor?",
+     "kural": 5
+    },
+    {
+     "soru": "Yurt müdürleriyle toplantı yapıp ne yapıyorsunuz?",
+     "kural": 6
+    },
+    {
+     "soru": "Üst yöneticiler size barınma ile ilgili başka görev verirlerse ne oluyor?",
+     "kural": 7
+    }
+   ]
+  },
+  "yurt-yonerge_madde_9": {
+   "hash": "85da3954418c",
+   "etiket": "Madde 9",
+   "baslik": "Yurtlar Şube Müdürü",
+   "kurallar": [
+    {
+     "kime": "Yurtlar Şube Müdürü",
+     "kosul": "Yurtlar Koordinatörünün önerisi ile",
+     "sonuc": "Rektör tarafından görevlendirilir",
+     "istisna": "",
+     "alinti": "Yurtlar Koordinatörünün önerisi ile Rektör tarafından görevlendirilir."
+    },
+    {
+     "kime": "Yurtlar Şube Müdürü",
+     "kosul": "Yurtlarda görevli Yurt Müdürleri ile diğer tüm çalışanların verimliliğini artırıcı çalışmalar yapmak",
+     "sonuc": "Görev ve yetkisi kapsamında çalışmalar yapar",
+     "istisna": "",
+     "alinti": "Yurtlarda görevli Yurt Müdürleri ile diğer tüm çalışanların verimliliğini artırıcı çalışmalar yapmak"
+    },
+    {
+     "kime": "Yurtlar Şube Müdürü",
+     "kosul": "Yurtlarda kullanılmakta olan sistemlerde kayıt işlemlerini, giriş-çıkış hareketlerini kontrol etmek",
+     "sonuc": "Doğru ve düzenli bir işleyiş olması hususunda denetimi sağlar",
+     "istisna": "",
+     "alinti": "Yurtlarda kullanılmakta olan sistemlerde kayıt işlemlerini, giriş-çıkış hareketlerini kontrol ederek doğru ve düzenli bir işleyiş olması hususunda denetimi sağlamak"
+    },
+    {
+     "kime": "Yurtlar Şube Müdürü",
+     "kosul": "Yurtlarda sağlık ve güvenlik tedbirlerinin alınması",
+     "sonuc": "Sağlamak",
+     "istisna": "",
+     "alinti": "Yurtlarda sağlık ve güvenlik tedbirlerinin alınmasını sağlamak"
+    },
+    {
+     "kime": "Yurtlar Şube Müdürü",
+     "kosul": "Yurtların ihtiyaçlarının giderilmesi",
+     "sonuc": "Sağlamak",
+     "istisna": "",
+     "alinti": "Yurtların ihtiyaçlarının giderilmesini sağlamak"
+    },
+    {
+     "kime": "Yurtlar Şube Müdürü",
+     "kosul": "İhtiyaç durumlarını gözeterek yurt personelinin geçici veya kalıcı yer değişimleri",
+     "sonuc": "Sağlayarak verimliliği artırmak",
+     "istisna": "",
+     "alinti": "İhtiyaç durumlarını gözeterek yurt personelinin geçici veya kalıcı yer değişimlerini sağlayarak verimliliği artırmak"
+    },
+    {
+     "kime": "Yurtlar Şube Müdürü",
+     "kosul": "Yurtlarla ilgili yapılan tüm işlerde",
+     "sonuc": "Yurt Müdürleri ile iş birliği yapmak",
+     "istisna": "",
+     "alinti": "Yurtlarla ilgili yapılan tüm işlerde Yurt Müdürleri ile iş birliği yapmak"
+    },
+    {
+     "kime": "Yurtlar Şube Müdürü",
+     "kosul": "Bu yönergede öngörülen ve yönetim organlarında yer alan üst yöneticileri tarafından verilecek kendi alanındaki diğer görevler",
+     "sonuc": "Yerine getirmek",
+     "istisna": "",
+     "alinti": "Bu yönergede öngörülen ve yönetim organlarında yer alan üst yöneticileri tarafından verilecek kendi alanındaki diğer görevleri yerine getirmek"
+    }
+   ],
+   "sorular": []
+  },
+  "yurt-yonerge_madde_10": {
+   "hash": "49813d0c0fcb",
+   "etiket": "Madde 10",
+   "baslik": "Yurt Müdürü",
+   "kurallar": [
+    {
+     "kime": "Yurt Müdürü",
+     "kosul": "Yurtlar Koordinatörünün önerisi ile",
+     "sonuc": "Rektör tarafından görevlendirilir",
+     "istisna": "",
+     "alinti": "Yurtlar Koordinatörünün önerisi ile Rektör tarafından görevlendirilir."
+    },
+    {
+     "kime": "Yurt Müdürü",
+     "kosul": "Öğrenci Yurtlarının eğitim dönemi öncesi",
+     "sonuc": "temiz ve düzenli bir şekilde hizmete hazır olmasını sağlamak",
+     "istisna": "",
+     "alinti": "Öğrenci Yurtlarının eğitim dönemi öncesi temiz ve düzenli bir şekilde hizmete hazır olmasını sağlamak"
+    },
+    {
+     "kime": "Yurt Müdürü",
+     "kosul": "Yurtlar Yönetim Kurulu veya Koordinatörlük tarafından alınan kararlar",
+     "sonuc": "öğrencilere duyurulmasını ve yurtlarda uygulanmasını sağlamak, önerilerini Yurtlar Şube Müdürüne sunmak",
+     "istisna": "",
+     "alinti": "Yurtlar Yönetim Kurulu veya Koordinatörlük tarafından alınan kararların öğrencilere duyurulmasını ve yurtlarda uygulanmasını sağlamak, önerilerini Yurtlar Şube Müdürüne sunmak"
+    },
+    {
+     "kime": "Yurt Müdürü",
+     "kosul": "Yurtta kaydı bulunmayan öğrencilerin yurt binasına alınması",
+     "sonuc": "gerekli önlemleri almak",
+     "istisna": "",
+     "alinti": "Yurtta kaydı bulunmayan öğrencilerin yurt binasına alınmaması için gerekli önlemleri almak"
+    },
+    {
+     "kime": "Yurt Müdürü",
+     "kosul": "Öğrencilerin yurtta kullanmakta olduğu tüm alanlar",
+     "sonuc": "sık sık kontrol etmek",
+     "istisna": "",
+     "alinti": "Öğrencilerin yurtta kullanmakta olduğu tüm alanları sık sık kontrol etmek"
+    },
+    {
+     "kime": "yurtta huzuru sağlamak amacıyla kurallara aykırı davranan öğrenciler",
+     "kosul": "Gerekmesi halinde",
+     "sonuc": "bu 4. Bölümünde belirtilen disiplin cezalarından “Uyarma” cezası vermek",
+     "istisna": "",
+     "alinti": "Gerekmesi halinde yurtta huzuru sağlamak amacıyla kurallara aykırı davranan öğrencilere bu 4. Bölümünde belirtilen disiplin cezalarından “Uyarma” cezası vermek"
+    },
+    {
+     "kime": "Yurt Müdürü",
+     "kosul": "Kullanılan konaklama sisteminde kayıtların ve öğrenci hareketlerinin düzenli takibi",
+     "sonuc": "sağlamak",
+     "istisna": "",
+     "alinti": "Kullanılan konaklama sisteminde kayıtların ve öğrenci hareketlerinin düzenli takibini sağlamak"
+    },
+    {
+     "kime": "Yurt Müdürü",
+     "kosul": "Bu yönergede öngörülen ve yönetim organlarında yer alan üst yöneticileri tarafından verilecek kendi alanındaki diğer görevler",
+     "sonuc": "yerine getirmek",
+     "istisna": "",
+     "alinti": "Bu yönergede öngörülen ve yönetim organlarında yer alan üst yöneticileri tarafından verilecek kendi alanındaki diğer görevleri yerine getirmek"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurt müdürü kim tarafından atanır?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurt müdürü dersler başlamadan önce yurtları nasıl hazırlar?",
+     "kural": 2
+    },
+    {
+     "soru": "Yurt müdürü yurt kurallarını öğrencilere nasıl duyurur?",
+     "kural": 3
+    },
+    {
+     "soru": "Yurtta kayıtlı olmayan bir öğrenci yurt binasına girebilir mi?",
+     "kural": 4
+    },
+    {
+     "soru": "Yurt müdürü yurt alanlarını ne sıklıkta kontrol eder?",
+     "kural": 5
+    },
+    {
+     "soru": "Yurtta davranışları kötü olan bir öğrenciye yurt müdürü ne tür ceza verir?",
+     "kural": 6
+    },
+    {
+     "soru": "Yurt müdürü öğrenci kayıtlarını ve hareketlerini nasıl takip eder?",
+     "kural": 7
+    },
+    {
+     "soru": "Yurt müdürü yönergeden başka hangi görevleri yapar?",
+     "kural": 8
+    }
+   ]
+  },
+  "yurt-yonerge_madde_11": {
+   "hash": "c1c097b5a913",
+   "etiket": "Madde 11",
+   "baslik": "Yurtların İşleyişine İlişkin Hükümler Yurtların İşleyişi",
+   "kurallar": [
+    {
+     "kime": "Yurtlar Yönetim Kurulu",
+     "kosul": "Yurtların açılış ve kapanış tarihleri belirlenirken",
+     "sonuc": "Akademik Takvime göre tarihleri belirler",
+     "istisna": "",
+     "alinti": "Yurtların açılış ve kapanış tarihleri, Yurtlar Yönetim Kurulu tarafından Akademik Takvime göre belirlenir."
+    },
+    {
+     "kime": "Yurtlar Yönetim Kurulu",
+     "kosul": "Yaz döneminde yurtta kayıtlı öğrencilerle yurttan yararlanmak isteyen öğrenciler veya harici kişilerin yurtlardan yararlanma koşulları belirlenirken",
+     "sonuc": "Koşulları belirler",
+     "istisna": "",
+     "alinti": "Yaz döneminde yurtta kayıtlı öğrencilerle yurttan yararlanmak isteyen öğrenciler veya harici kişilerin hangi koşullarda yurtlardan yararlanabileceği Yurtlar Yönetim Kurulu tarafından belirlenir."
+    },
+    {
+     "kime": "Erasmus programına katılan öğrenciler",
+     "kosul": "Erasmus kapsamında bulundukları süre kadar barınma talebinde bulunurlar",
+     "sonuc": "Bulundukları süre kadar barınma süresi verilir",
+     "istisna": "",
+     "alinti": "Erasmus programına katılan öğrencilere, Erasmus kapsamında bulundukları süre kadar; Çift Anadal (ÇAP) ve MasterBee yapan öğrencilere ise en fazla 2 dönem ek barınma süresi verilmektedir."
+    },
+    {
+     "kime": "Çift Anadal (ÇAP) ve MasterBee yapan öğrenciler",
+     "kosul": "Ek barınma süresi talebinde bulunurlar",
+     "sonuc": "En fazla 2 dönem ek barınma süresi verilir",
+     "istisna": "",
+     "alinti": "Erasmus programına katılan öğrencilere, Erasmus kapsamında bulundukları süre kadar; Çift Anadal (ÇAP) ve MasterBee yapan öğrencilere ise en fazla 2 dönem ek barınma süresi verilmektedir."
+    },
+    {
+     "kime": "İlgili öğrenciler",
+     "kosul": "Erasmus, Çift Anadal (ÇAP) veya MasterBee kapsamında ek barınma süresi başvurusu yapılırken",
+     "sonuc": "Başvurular Rektörlüğe yapılır",
+     "istisna": "",
+     "alinti": "İlgili başvuruların Rektörlüğe yapılması gerekmektedir."
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Yurt kaydının dondurulması isteniyorsa",
+     "sonuc": "İlgili talep dilekçesini ekleri ile Rektörlüğe iletir",
+     "istisna": "",
+     "alinti": "Yurt kaydının dondurulması için öğrencinin ilgili talep dilekçesini ekleri ile Rektörlüğe iletmesi gerekmektedir."
+    },
+    {
+     "kime": "Öğrenciler",
+     "kosul": "Her yıl Güz dönemi başlangıcında",
+     "sonuc": "Yurtlar arası geçiş başvuru ekranları Portal hesapları üzerinden online olarak açılır",
+     "istisna": "",
+     "alinti": "Yurtlar arası geçiş başvuru ekranları her yıl Güz dönemi başlangıcında öğrenciler tarafından online olarak Portal hesapları üzerinden açılır"
+    },
+    {
+     "kime": "Koordinatörlük",
+     "kosul": "Dönem sonlarında yurtlarda boşluk olması durumunda",
+     "sonuc": "Geçiş işlemleri yedek sırasına göre atanır",
+     "istisna": "",
+     "alinti": "ve dönem sonlarında yurtlarda boşluk olması durumunda geçiş işlemleri yedek sırasına göre Koordinatörlük tarafından atanır."
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Kayıtlı olduğu bölümün eğitim-öğretim faaliyetlerinin yürütüldüğü kampüs ile barınma hakkı kazanmış olduğu standart yurdun yer aldığı kampüs farklıysa",
+     "sonuc": "Diğer kampüste kalan ve aynı koşulları taşıyan bir öğrenci ile karşılıklı olarak yurt yerlerini değiştirmek üzere talepte bulunabilir",
+     "istisna": "",
+     "alinti": "Öğrencinin kayıtlı olduğu bölümün eğitim-öğretim faaliyetlerinin yürütüldüğü kampüs ile barınma hakkı kazanmış olduğu standart yurdun yer aldığı kampüsün farklı olması durumunda; öğrenci, diğer kampüste kalan ve aynı koşulları taşıyan bir öğrenci ile karşılıklı olarak yurt yerlerini değiştirmek üzere talepte bulunabilir."
+    },
+    {
+     "kime": "Her iki öğrenci",
+     "kosul": "Yurt yer değiştirme işlemi gerçekleştirilecekse",
+     "sonuc": "Yazılı başvuru yapar, ilgili yurt müdürlüklerinin uygun görüşü ve Yurtlar Koordinatörünün onayı alınır",
+     "istisna": "Her iki öğrencinin de yurt disiplin cezası almamış olması ve yurt aidat borcunun bulunmaması şartı aranır",
+     "alinti": "Yurt yer değiştirme süreci, her iki öğrencinin yazılı başvurusu, ilgili yurt müdürlüklerinin uygun görüşü ve Yurtlar Koordinatörünün onayı ile gerçekleştirilir. Yer değiştirme işlemi; başvuru tarihi itibarıyla her iki öğrencinin de yurt disiplin cezası almamış olması, yurt aidat borcunun bulunmaması şartlarına bağlıdır."
+    },
+    {
+     "kime": "Ara Dönem öğrencileri",
+     "kosul": "Her yıl Güz dönemi başlangıcı yapılan duyuruda belirtilecek tarih aralığında",
+     "sonuc": "Yurt başvuru güncelleme işlemlerini Portal hesapları üzerinden yapar",
+     "istisna": "",
+     "alinti": "Ara Dönem öğrencilerinin yurt başvuru güncelleme işlemleri her yıl Güz dönemi başlangıcı yapılan duyuruda belirtilecek tarih aralığında öğrenciler tarafından Portal hesapları üzerinden yapılır."
+    },
+    {
+     "kime": "Yedek listede bekleyen öğrenciler",
+     "kosul": "Bahar dönemi sonuna kadar yurda kabulü gerçekleştirilmezse",
+     "sonuc": "Liste geçerliliğini kaybeder ve yeni eğitim-öğretim yılı başlangıcında yeniden yurt başvurusu yapmak zorundadır",
+     "istisna": "",
+     "alinti": "Öğrenci yurtlarımızda, yedek listede bekleyen öğrencilerin Bahar dönemi sonuna kadar yurda kabulü gerçekleştirilemediğinde liste geçerliliğini kaybeder ve yerleşemeyen öğrencilerin yurtlara yeni eğitim-öğretim yılı başlangıcında yeniden yurt başvurusu yapması gerekmektedir."
+    },
+    {
+     "kime": "Her yıl üniversiteyi yeni kazanan lisans/ön lisans öğrencilerine",
+     "kosul": "Üniversite yurtlarına öğrenci yerleştirmesi yapılırken",
+     "sonuc": "Kontenjanın %75'i ayrılarak öncelik tanınır",
+     "istisna": "",
+     "alinti": "Üniversite yurtlarına öğrenci yerleştirmelerinde, her yıl üniversiteyi yeni kazanan lisans/ön lisans öğrencilerine kontenjanın %75’i ayrılarak öncelik tanınmaktadır."
+    },
+    {
+     "kime": "Öğrenimine devam eden ve yurt yedek listesinde bulunan lisans/ön lisans öğrencilerine",
+     "kosul": "Kalan kontenjan dağıtılırken",
+     "sonuc": "Kalan %25'lik kontenjan verilmektedir",
+     "istisna": "",
+     "alinti": "Kalan %25’lik kontenjan ise üniversitemizde öğrenimine devam eden ve yurt yedek listesinde bulunan lisans/ön lisans öğrencilerine verilmektedir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurt açılış ve kapanış tarihleri kim tarafından belirlenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz döneminde kimler yurtta kalabilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Erasmus'a giden öğrenci ne kadar süre yurtta kalabilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Çift anadal yapan öğrenci kaç dönem ek yurtta kalabilir?",
+     "kural": 4
+    },
+    {
+     "soru": "Ek barınma süresi için başvuru nereye yapılır?",
+     "kural": 5
+    },
+    {
+     "soru": "Yurt kaydını nasıl dondurabilirim?",
+     "kural": 6
+    },
+    {
+     "soru": "Yurtlar arası geçiş başvurusu nasıl yapılır?",
+     "kural": 7
+    },
+    {
+     "soru": "Yurt yer değiştirmek için ne yapmalıyım?",
+     "kural": 10
+    },
+    {
+     "soru": "Yurt yer değiştirmek için hangi şartlar aranır?",
+     "kural": 10
+    },
+    {
+     "soru": "Yedek listede olan öğrenci ne zaman yurt başvurusu yapmalı?",
+     "kural": 12
+    }
+   ]
+  },
+  "yurt-yonerge_madde_12": {
+   "hash": "50c1919fa5e7",
+   "etiket": "Madde 12",
+   "baslik": "Yurtlara Başvuru",
+   "kurallar": [
+    {
+     "kime": "ITÜ öğrencisi",
+     "kosul": "yurtlara başvurmak istiyor",
+     "sonuc": "Yurtlar Yönetim Kurulu tarafından belirlenip kurumsal web sayfasında duyurulan tarih aralığında online sistem üzerinden belirtilen belgeleri yükleyerek başvuru oluşturur",
+     "istisna": "",
+     "alinti": "İTÜ öğrencisi olmak kaydıyla yurtlara başvuru detayları şunlardır: Yurtlarda kalmak isteyen öğrencilerin, Yurtlar Yönetim Kurulu tarafından belirlenerek kurumsal web sayfasında duyurulan tarih aralığında, online sistem üzerinden aşağıdaki belgeleri yükleyerek yurt başvurularını oluşturmaları gerekir."
+    },
+    {
+     "kime": "yurt başvurusu yapan öğrenci",
+     "kosul": "eksik belge veya gerçek dışı belge tespit edilirse",
+     "sonuc": "başvurusu iptal edilir ve tekrar başvuru hakkı verilmez",
+     "istisna": "",
+     "alinti": "Eksik belge veya gerçek dışı belge tespiti halinde ilgili öğrencinin başvurusu iptal edilerek tekrar başvuru hakkı verilmez."
+    },
+    {
+     "kime": "yurt başvurusu yapan öğrenci",
+     "kosul": "kimlik belgesi (yabancı uyruklu öğrenciler için pasaport) eksik veya gerçek dışıysa",
+     "sonuc": "başvurusu iptal edilir ve tekrar başvuru hakkı verilmez",
+     "istisna": "",
+     "alinti": "a) Kimlik (yabancı uyruklu öğrenciler için pasaport)"
+    },
+    {
+     "kime": "yurt başvurusu yapan öğrenci",
+     "kosul": "sabıka kaydı (e-Devlet üzerinden alınmış barkodlu belge) eksik veya gerçek dışıysa",
+     "sonuc": "başvurusu iptal edilir ve tekrar başvuru hakkı verilmez",
+     "istisna": "",
+     "alinti": "b) Sabıka kaydı (e-Devlet üzerinden alınmış barkodlu belge)"
+    },
+    {
+     "kime": "yurt başvurusu yapan öğrenci",
+     "kosul": "tarihçeli yerleşim yeri raporu (e-Devlet üzerinden alınmış barkodlu ve aile üyelerinin de gösterir belge) eksik veya gerçek dışıysa",
+     "sonuc": "başvurusu iptal edilir ve tekrar başvuru hakkı verilmez",
+     "istisna": "",
+     "alinti": "c) Tarihçeli yerleşim yeri raporu (e-Devlet üzerinden alınmış barkodlu ve aile üyelerinin de gösterir belge)"
+    },
+    {
+     "kime": "yurt başvurusu yapan öğrenci",
+     "kosul": "sağlık raporu (toplu yaşam alanlarında kalmaya engel teşkil edecek bulaşıcı hastalığı bulunmadığını gösterir) eksik veya gerçek dışıysa",
+     "sonuc": "başvurusu iptal edilir ve tekrar başvuru hakkı verilmez",
+     "istisna": "",
+     "alinti": "d) Sağlık raporu (toplu yaşam alanlarında kalmaya engel teşkil edecek bulaşıcı hastalığı bulunmadığını gösterir)"
+    },
+    {
+     "kime": "yurt başvurusu yapan öğrenci",
+     "kosul": "kronik ve süregen hastalıklara ilişkin rapor varsa ve eksik veya gerçek dışıysa",
+     "sonuc": "başvurusu iptal edilir ve tekrar başvuru hakkı verilmez",
+     "istisna": "rapor yoksa zorunluluk yoktur",
+     "alinti": "e) Kronik ve süreğen hastalıklara ilişkin rapor (varsa, hastalığı ve kullanılan ilaçları belirtir şekilde)"
+    },
+    {
+     "kime": "yurt başvurusu yapan öğrenci",
+     "kosul": "baba çalışma durumu belgesi (çalışıyorsa çalıştığı kurumdan alınmış imzalı ve kaşeli belge; kendi işi ise vergi levhası; işsiz ise son işyerinden ayrılışı gösteren SGK hizmet dökümü; hiç sigorta kaydı yok ise SGK tescil kaydı olmadığına dair belge) eksik veya gerçek dışıysa",
+     "sonuc": "başvurusu iptal edilir ve tekrar başvuru hakkı verilmez",
+     "istisna": "",
+     "alinti": "f) Baba çalışma durum belgesi (çalışıyorsa çalıştığı kurumdan alınmış imzalı ve kaşeli belge; kendi işi ise vergi levhası; işsiz ise son işyerinden ayrılışı gösteren SGK hizmet dökümü; hiç sigorta kaydı yok ise SGK tescil kaydı olmadığına dair belge)"
+    },
+    {
+     "kime": "yurt başvurusu yapan öğrenci",
+     "kosul": "anne çalışma durumu belgesi (çalışıyorsa çalıştığı kurumdan alınmış imzalı ve kaşeli belge; kendi işi ise vergi levhası; işsiz ise son işyerinden ayrılışı gösteren SGK hizmet dökümü; ev hanımı ve sigorta kaydı yok ise SGK tescil kaydı olmadığına dair belge) eksik veya gerçek dışıysa",
+     "sonuc": "başvurusu iptal edilir ve tekrar başvuru hakkı verilmez",
+     "istisna": "",
+     "alinti": "g) Anne çalışma durum belgesi (çalışıyorsa çalıştığı kurumdan alınmış imzalı ve kaşeli belge; kendi işi ise vergi levhası; işsiz ise son işyerinden ayrılışı gösteren SGK hizmet dökümü; ev hanımı ve sigorta kaydı yok ise SGK tescil kaydı olmadığına dair belge)"
+    },
+    {
+     "kime": "yurt başvurusu yapan öğrenci",
+     "kosul": "özel durum belgeleri varsa ve eksik veya gerçek dışıysa",
+     "sonuc": "başvurusu iptal edilir ve tekrar başvuru hakkı verilmez",
+     "istisna": "belge yoksa zorunluluk yoktur",
+     "alinti": "h) Özel durum belgeleri (varsa; şehit yakını, gazi yakını, engellilik durumu vb. belgeler)"
+    },
+    {
+     "kime": "yurt başvurusu yapan öğrenci",
+     "kosul": "yurt bilgi formu eksik veya gerçek dışıysa",
+     "sonuc": "başvurusu iptal edilir ve tekrar başvuru hakkı verilmez",
+     "istisna": "",
+     "alinti": "i) Yurt bilgi formu"
+    },
+    {
+     "kime": "yurt başvurusu yapan öğrenci",
+     "kosul": "taahhütname eksik veya gerçek dışıysa",
+     "sonuc": "başvurusu iptal edilir ve tekrar başvuru hakkı verilmez",
+     "istisna": "",
+     "alinti": "j) Taahhütname"
+    },
+    {
+     "kime": "30 yaşını tamamlayan lisans öğrencisi",
+     "kosul": "%40 engelli olduğunu belgelemezse",
+     "sonuc": "barınma birimine kabul edilmez",
+     "istisna": "%40 engelli olduğunu belgeleyen öğrenciler",
+     "alinti": "%40 engelli olduğunu belgeleyen öğrenciler hariç 30 (otuz) yaşını tamamlayan lisans öğrencileri ve 35 (otuz beş) yaşını tamamlayan lisans üstü öğrenciler barınma birimlerine kabul edilmezler."
+    },
+    {
+     "kime": "35 yaşını tamamlayan lisans üstü öğrencisi",
+     "kosul": "%40 engelli olduğunu belgelemezse",
+     "sonuc": "barınma birimine kabul edilmez",
+     "istisna": "%40 engelli olduğunu belgeleyen öğrenciler",
+     "alinti": "%40 engelli olduğunu belgeleyen öğrenciler hariç 30 (otuz) yaşını tamamlayan lisans öğrencileri ve 35 (otuz beş) yaşını tamamlayan lisans üstü öğrenciler barınma birimlerine kabul edilmezler."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurta başvurmak için hangi belgeleri yüklemem lazım?",
+     "kural": 1
+    },
+    {
+     "soru": "Eksik belge yüklerse başvurum iptal olur mu?",
+     "kural": 2
+    },
+    {
+     "soru": "30 yaşındayım ve lisans okuyorum, yurtta kalabilir miyim?",
+     "kural": 13
+    },
+    {
+     "soru": "Engelliysem yaş sınırı geçtiğim halde yurtta kalabilir miyim?",
+     "kural": 13
+    },
+    {
+     "soru": "Yabancıysam pasaportumu mu yüklemem gerekiyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Babam işsizse hangi belgeyi vereyim?",
+     "kural": 8
+    },
+    {
+     "soru": "Anne ev hanımıysa ne belgesi lazım?",
+     "kural": 9
+    },
+    {
+     "soru": "Kronik hastalığım varsa rapor vermem gerekir mi?",
+     "kural": 7
+    }
+   ]
+  },
+  "yurt-yonerge_madde_13": {
+   "hash": "e58bbd1167f5",
+   "etiket": "Madde 13",
+   "baslik": "Başvuru Değerlendirme ve Yurtlara Kabul",
+   "kurallar": [
+    {
+     "kime": "üniversiteyi yeni kazanan lisans/ön lisans öğrencileri",
+     "kosul": "üniversite yurtlarına öğrenci yerleştirmelerinde",
+     "sonuc": "kontenjanın %75'i ayrılarak öncelik tanınmaktadır",
+     "istisna": "",
+     "alinti": "Üniversite yurtlarına öğrenci yerleştirmelerinde, her yıl üniversiteyi yeni kazanan lisans/ön lisans öğrencilerine kontenjanın %75’i ayrılarak öncelik tanınmaktadır."
+    },
+    {
+     "kime": "üniversitemizde öğrenimine devam eden ve yurt yedek listesinde bulunan lisans/ön lisans öğrencileri",
+     "kosul": "kalan %25'lik kontenjan",
+     "sonuc": "verilmektedir",
+     "istisna": "",
+     "alinti": "Kalan %25’lik kontenjan ise üniversitemizde öğrenimine devam eden ve yurt yedek listesinde bulunan lisans/ön lisans öğrencilerine verilmektedir."
+    },
+    {
+     "kime": "devlet himayesine alınarak yetiştirme yurtlarında barındırılmış öğrenciler, şehit ve gazi çocukları ile %40 oranında fiziki engelleri sağlık kurullarınca raporla belgelenmiş öğrenciler",
+     "kosul": "yurtlarda barınmak için",
+     "sonuc": "öncelikli olarak yurtlarda barındırılır",
+     "istisna": "",
+     "alinti": "Devlet himayesine alınarak yetiştirme yurtlarında barındırılmış öğrenciler, şehit ve gazi çocukları ile %40 oranında fiziki engelleri sağlık kurullarınca raporla belgelenmiş öğrenciler öncelikli olarak yurtlarda barındırılır."
+    },
+    {
+     "kime": "uluslararası öğrenciler",
+     "kosul": "yurt kontenjan sayısı",
+     "sonuc": "yurt kontenjan sayısının %5'i kadar kontenjan hakkı tanınır",
+     "istisna": "",
+     "alinti": "Uluslararası öğrencilere ise yurt kontenjan sayısının %5'i kadar kontenjan hakkı tanınır."
+    },
+    {
+     "kime": "Yükseköğretim Kurumları Sınavı (YKS) merkezi yerleştirme sonucu üniversiteye kayıt hakkı kazanan öğrenciler",
+     "kosul": "yurt başvuruları",
+     "sonuc": "öncelikle değerlendirilir",
+     "istisna": "",
+     "alinti": "Yurt başvuruları öncelikle Yükseköğretim Kurumları Sınavı (YKS) merkezi yerleştirme sonucu üniversiteye kayıt hakkı kazanan öğrenciler arasında değerlendirilir."
+    },
+    {
+     "kime": "yatay geçiş, dikey geçiş, ek yerleştirme ve benzeri yollarla üniversiteye kayıt yaptıran öğrenciler",
+     "kosul": "YKS ile yerleşen öğrencilerin başvuru ve yerleştirme süreci tamamlandıktan sonra",
+     "sonuc": "yurt başvuruları alınır",
+     "istisna": "",
+     "alinti": "Yatay geçiş, dikey geçiş, ek yerleştirme ve benzeri yollarla üniversiteye kayıt yaptıran öğrencilerin yurt başvuruları, YKS ile yerleşen öğrencilerin başvuru ve yerleştirme süreci tamamlandıktan sonra alınır."
+    },
+    {
+     "kime": "yatay geçiş, dikey geçiş, ek yerleştirme ve benzeri yollarla üniversiteye kayıt yaptıran öğrenciler",
+     "kosul": "yurt puanı hesaplanırken",
+     "sonuc": "yerleştikleri bölümün ilgili yıl YKS taban puanı ve kendi YKS puanı karşılaştırılarak daha yüksek olan esas alınır",
+     "istisna": "",
+     "alinti": "Bu öğrencilerin yurt puanı hesaplanırken, yerleştikleri bölümün ilgili yıl YKS taban puanı ve kendi YKS puanı karşılaştırılarak daha yüksek olan esas alınır."
+    },
+    {
+     "kime": "YKS puanı olmayan öğrenciler",
+     "kosul": "yurt puanı hesaplanırken",
+     "sonuc": "yerleştikleri bölümün ilgili yıl YKS taban puanı esas alınır",
+     "istisna": "",
+     "alinti": "YKS puanı olmayan öğrenciler için yerleştikleri bölümün ilgili yıl YKS taban puanı esas alınır."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "hesaplanan puanlar doğrultusunda",
+     "sonuc": "YKS ile gelen öğrenciler arasındaki puan sırasına göre değerleme listelerine yerleştirilir",
+     "istisna": "",
+     "alinti": "Hesaplanan puanlar doğrultusunda öğrenciler, YKS ile gelen öğrenciler arasındaki puan sırasına göre değerlendirme listelerine yerleştirilir."
+    },
+    {
+     "kime": "eksiksiz başvurular",
+     "kosul": "Madde 12’de belirtilen şekilde ve boş kontenjan durumlarına göre",
+     "sonuc": "asil ve yedek sıralama listeleri oluşturulur",
+     "istisna": "",
+     "alinti": "Madde 12’de belirtilen şekilde eksiksiz başvurulardan boş kontenjan durumlarına göre asil ve yedek sıralama listeleri oluşturulur."
+    },
+    {
+     "kime": "boş kontenjan sayısı ile başvuran sayıları",
+     "kosul": "asil listeler belirlenirken",
+     "sonuc": "dikkate alınarak ve her bölüme kontenjan verilecek şekilde oranlanarak değerlendirme yapılır ve bölüme giriş sıralamalarına YYK tarafından belirlenen kriterler eklenerek puanlama yapılır",
+     "istisna": "",
+     "alinti": "Asil listeler belirlenirken boş kontenjan sayısı ile başvuran sayıları dikkate alınarak ve her bölüme kontenjan verilecek şekilde oranlanarak değerlendirme yapılır ve bölüme giriş sıralamalarına YYK tarafından belirlenen kriterler eklenerek puanlama yapılır."
+    },
+    {
+     "kime": "asil liste dışında kalanlar",
+     "kosul": "",
+     "sonuc": "yedek listelerde yer alır",
+     "istisna": "",
+     "alinti": "Asil liste dışında kalanlar yedek listelerde yer alır."
+    },
+    {
+     "kime": "yedek listeden öğrenciler",
+     "kosul": "yurtlarda boşluk olması halinde",
+     "sonuc": "il dışı yeni kazanan liste öncelikli olmak üzere yurtlara alım yapılır",
+     "istisna": "",
+     "alinti": "yurtlarda boşluk olması halinde il dışı yeni kazanan liste öncelikli olmak üzere yedek listeden yurtlara alım yapılır."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "yurt başvuruları gibi değerlendirme sonuçları (yedek sıraları)",
+     "sonuc": "online olarak öğrencilerin kendi ekranlarından takip edilebilir",
+     "istisna": "",
+     "alinti": "Yurt başvuruları gibi değerlendirme sonuçları (yedek sıraları) da online olarak öğrencilerin kendi ekranlarından takip edilebilir."
+    },
+    {
+     "kime": "yurt hakkı kazanan ancak belirtilen sürede ödemesini yapmayan ve/veya belirtilen sürede ödemesini yapmasına rağmen yurtların açıldığı tarihten itibaren en geç 10. günün sonuna kadar geçerli mazeret bildirmeden yurda yerleşmeyen öğrenci",
+     "kosul": "",
+     "sonuc": "yurt kaydı Yurtlar Yönetim Kurulu kararı ile iptal edilir ve ek süre verilmez",
+     "istisna": "",
+     "alinti": "Yurt hakkı kazanan ancak belirtilen sürede ödemesini yapmayan ve/veya belirtilen sürede ödemesini yapmasına rağmen yurtların açıldığı tarihten itibaren en geç 10. günün sonuna kadar geçerli mazeret bildirmeden yurda yerleşmeyen öğrencinin yurt kaydı Yurtlar Yönetim Kurulu kararı ile iptal edilir ve ek süre verilmez."
+    },
+    {
+     "kime": "yurt hakkı kazanan ancak belirtilen sürede ödemesini yaparak yerleşmeyen ve ataması iptal edilen öğrenciler",
+     "kosul": "",
+     "sonuc": "online olarak tekrar yurt başvurusu yaparak Ara Dönem listesine dahil olabilirler",
+     "istisna": "",
+     "alinti": "Yurt hakkı kazanan ancak belirtilen sürede ödemesini yaparak yerleşmeyen ve ataması iptal edilen öğrenciler online olarak tekrar yurt başvurusu yaparak Ara Dönem listesine dahil olabilirler."
+    },
+    {
+     "kime": "İstanbul’da ikamet eden öğrencilerden, İstanbul’un komşu illerine sınırı bulunan ilçelerinde yaşayanların — Avrupa Yakası’nda Silivri ve Çatalca; Anadolu Yakası’nda ise Tuzla, Şile ve Pendik’te oturanların",
+     "kosul": "yurt başvuruları",
+     "sonuc": "il dışından gelen öğrencilerin yerleştirmeleri ile birlikte kontenjanlar doğrultusunda yapılacaktır",
+     "istisna": "",
+     "alinti": "İstanbul’da ikamet eden öğrencilerden, İstanbul’un komşu illerine sınırı bulunan ilçelerinde yaşayanların — Avrupa Yakası’nda Silivri ve Çatalca; Anadolu Yakası’nda ise Tuzla, Şile ve Pendik’te oturanların — yurt başvuruları, il dışından gelen öğrencilerin yerleştirmeleri ile birlikte kontenjanlar doğrultusunda yapılacaktır."
+    },
+    {
+     "kime": "İstanbul’da ikamet eden öğrenciler",
+     "kosul": "İstanbul’un komşu illerine sınırı bulunan ilçelerinde yaşayanlar (Avrupa Yakası’nda Silivri ve Çatalca)",
+     "sonuc": "Yurt başvuruları, il dışından gelen öğrencilerin yerleştirmeleri ile birlikte kontenjanlar doğrultusunda yapılır",
+     "istisna": "",
+     "alinti": "İstanbul’da ikamet eden öğrencilerden, İstanbul’un komşu illerine sınırı bulunan ilçelerinde yaşayanların — Avrupa Yakası’nda Silivri ve Çatalca; Anadolu Yakası’nda ise Tuzla, Şile ve Pendik’te oturanların — yurt başvuruları, il dışından gelen öğrencilerin yerleştirmeleri ile birlikte kontenjanlar doğrultusunda yapılacaktır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezası ile kesinleşmiş mahkûmiyeti ya da affa uğramış olsa bile",
+     "sonuc": "yurtlara kabul edilemez",
+     "istisna": "",
+     "alinti": "(a) Kasten işlenen bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezası ile kesinleşmiş mahkûmiyeti ya da affa uğramış olsa bile; Devletin güvenliğine karşı suçlar, anayasal düzene ve bu düzenin işleyişine karşı suçlar, zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, güveni kötüye kullanma, hileli iflas, ihaleye fesat karıştırma, edimin ifasına fesat karıştırma, suçtan kaynaklanan malvarlığı değerlerini aklama, kaçakçılık veya cinsel dokunulmazlığa karşı suçlar, fuhuş, uyuşturucu ve uyarıcı madde imal ve ticareti, kullanımı, kullanımını kolaylaştırma, kullanmak için satın alma, kabul etme veya bulundurma, haksız mal edinme, şike ve teşvik primi suçlarından kesinleşmiş mahkûmiyeti bulunmaması gerekmektedir."
+    },
+    {
+     "kime": "yurt dışında bulunan yurtlarda barınan öğrenci",
+     "kosul": "öğrenim gördükleri ülke kanunlarına göre taksirli suçlar hariç herhangi bir suçtan dolayı bir yıl veya daha fazla süreyle hapis cezası ile kesinleşmiş mahkûmiyeti bulunması",
+     "sonuc": "yurtlara kabul edilemez",
+     "istisna": "taksirli suçlar",
+     "alinti": "(b) Yurt dışında bulunan yurtlarda barınan öğrencilerin öğrenim gördükleri ülke kanunlarına göre taksirli suçlar hariç herhangi bir suçtan dolayı hakkında bir yıl veya daha fazla süreyle hapis cezası ile kesinleşmiş mahkûmiyeti bulunmaması, gerekmektedir."
+    },
+    {
+     "kime": "barınma şartlarından herhangi birini taşımadığı sonradan anlaşılan öğrenci",
+     "kosul": "barınma şartlarından herhangi birini taşımadığı sonradan anlaşılması",
+     "sonuc": "kurum ile ilişkisi kesilir",
+     "istisna": "",
+     "alinti": "(3) Barınma şartlarından herhangi birini taşımadığı sonradan anlaşılan öğrencinin kurum ile ilişiği kesilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yeni gelenlere kaç yüzde yer ayrılıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Eski öğrenciler de yurt alabilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Engelli öğrenciler öncelikli mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Yabancı öğrencilere yer var mı?",
+     "kural": 4
+    },
+    {
+     "soru": "YKS ile gelenler mi önce bakılıyor?",
+     "kural": 5
+    },
+    {
+     "soru": "Geçiş yapan öğrenciler ne zaman başvurabilir?",
+     "kural": 6
+    },
+    {
+     "soru": "Geçiş yapanların puanı nasıl hesaplanır?",
+     "kural": 7
+    },
+    {
+     "soru": "YKS puanı yoksa neye göre bakılıyor?",
+     "kural": 8
+    },
+    {
+     "soru": "Puan sırasıyla mı listeye giriliyor?",
+     "kural": 9
+    },
+    {
+     "soru": "Yedek listesi nasıl çıkar?",
+     "kural": 10
+    },
+    {
+     "soru": "Ceza almış biri yurtta kalabilir mi?",
+     "kural": 19
+    },
+    {
+     "soru": "Yurt dışında suç işlemiş öğrenci yurtta kalabilir mi?",
+     "kural": 20
+    },
+    {
+     "soru": "Yurt kurallarına uymayan öğrenci çıkarılabilir mi?",
+     "kural": 21
+    }
+   ]
+  },
+  "yurt-yonerge_madde_14": {
+   "hash": "3c3cba2a9bfb",
+   "etiket": "Madde 14",
+   "baslik": "Yurtlara Giriş ve Çıkışlar",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "hafta içi 24:00'den sonra yurta giriş yapmak",
+     "sonuc": "Yurt Müdürü tarafından ilk defasında \"Uyarı\" cezası verilir",
+     "istisna": "",
+     "alinti": "Yurtlara giriş saati hafta içi 24:00, hafta sonu 01:00’dir. Bu saatlerden sonra yurtlara giriş yapan öğrencilere Yurt Müdürü tarafından ilk defasında “Uyarı” cezası verilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "hafta sonu 01:00'den sonra yurta giriş yapmak",
+     "sonuc": "Yurt Müdürü tarafından ilk defasında \"Uyarı\" cezası verilir",
+     "istisna": "",
+     "alinti": "Yurtlara giriş saati hafta içi 24:00, hafta sonu 01:00’dir. Bu saatlerden sonra yurtlara giriş yapan öğrencilere Yurt Müdürü tarafından ilk defasında “Uyarı” cezası verilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurt giriş saatini ihlal eden davranışını tekrarlaması",
+     "sonuc": "Yurt Müdürü tarafından Koordinatörlüğe yazılı olarak bildirilir ve öğrenci hakkında gerekli disiplin işlemleri başlatılır",
+     "istisna": "",
+     "alinti": "Aynı öğrencinin davranışını tekrarlaması halinde bu durum Yurt Müdürü tarafından Koordinatörlüğe yazılı olarak bildirilir ve öğrenci hakkında gerekli disiplin işlemleri başlatılır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bir ay içerisinde yurda 3 defa geç gelmek",
+     "sonuc": "\"Uyarı\" cezası verilir",
+     "istisna": "",
+     "alinti": "Bir ay içerisinde yurda 3 defa geç gelen öğrenciye “Uyarı” cezası, tekrarlanması halinde Yurtlar Yönetim Kurulu tarafından verilecek cezai karar uygulanır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bir ay içerisinde yurda 3 defa geç gelme davranışının tekrarlanması",
+     "sonuc": "Yurtlar Yönetim Kurulu tarafından verilecek cezai karar uygulanır",
+     "istisna": "",
+     "alinti": "Bir ay içerisinde yurda 3 defa geç gelen öğrenciye “Uyarı” cezası, tekrarlanması halinde Yurtlar Yönetim Kurulu tarafından verilecek cezai karar uygulanır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Yurt Müdüründen yazılı izin belgesi düzenleyerek ara tatil ve hafta sonlarını yurdun dışında geçirmek",
+     "sonuc": "döndüklerinde izinde belirtilen yerde kaldıklarına dair imzalı izin dönüş belgesi getirmek zorundadırlar",
+     "istisna": "",
+     "alinti": "Öğrenciler Yurt Müdürlerinden yazılı izin belgesi düzenleyerek ara tatil ve hafta sonlarını yurdun dışında geçirebilirler ancak döndüklerinde izinde belirtilen yerde kaldıklarına dair imzalı izin dönüş belgesi getirmek zorundadırlar."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "ara tatil veya hafta sonu dışarıda geçirdikten sonra izinde belirtilen yerde kaldıklarına dair imzalı izin dönüş belgesi getirmemek",
+     "sonuc": "yurda kabul edilmezler",
+     "istisna": "",
+     "alinti": "Aksi halde yurda kabul edilmezler."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bir yarıyıl içerisinde hafta sonları ve resmi tatiller hariç geçerli bir mazereti olmaksızın en fazla 20 gün izin almak",
+     "sonuc": "bu sürede yurt ücretinden herhangi bir indirim yapılmaz",
+     "istisna": "",
+     "alinti": "Öğrenciler bir yarıyıl içerisinde hafta sonları ve resmi tatiller hariç geçerli bir mazereti olmaksızın en fazla 20 gün izin alabilirler. Bu sürede yurt ücretinden herhangi bir indirim yapılmaz."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bir dönemde 20 günlük evci izni süresini aşmak",
+     "sonuc": "Yurtlar Yönetim Kurulu tarafından yapılacak değerlendirme ile \"Yurttan Çıkarma\" süreci başlatılır",
+     "istisna": "",
+     "alinti": "Bir dönemde 20 günlük evci izni süresini aşan öğrenciler için Yurtlar Yönetim Kurulu tarafından yapılacak değerlendirme ile “Yurttan Çıkarma” süreci başlatılır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "kesinleşmiş ders programına göre yüz yüze dersinin bulunmadığı günlerde yurtta kalmayacak olması ve bu durumu dönem başında belgeleyerek Yurt Müdürlüğüne bildirmesi",
+     "sonuc": "söz konusu günler evci izni süresinden düşülmez",
+     "istisna": "",
+     "alinti": "Kesinleşmiş ders programına göre yüz yüze dersinin bulunmadığı günlerde yurtta kalmayacak olan öğrenci, bu durumu dönem başında belgeleyerek Yurt Müdürlüğüne bildirmesi halinde, söz konusu günler evci izni süresinden düşülmez."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "İTÜ tarafından düzenlenecek kurs, seminer, spor, şenlik etkinlikleri ve diğer sinema, konser, sosyal etkinlikler vs. hallerde ilgili belgenin Yurt Müdürüne teslim edilmesi",
+     "sonuc": "izin verilebilir",
+     "istisna": "",
+     "alinti": "İTÜ tarafından düzenlenecek kurs, seminer, spor, şenlik etkinlikleri ve diğer sinema, konser, sosyal etkinlikler vs. hallerde Üniversitenin ilgili birimlerince ilgili belgenin Yurt Müdürüne teslim edilmesi şartıyla izin verilebilir."
+    },
+    {
+     "kime": "yurt öğrencisi",
+     "kosul": "sistem üzerinden kampüste olduğu tespit edilmesi ve yurda giriş saatinden sonra yurda gelmesi",
+     "sonuc": "geç veya yok sayılmayacaktır",
+     "istisna": "",
+     "alinti": "Sistem üzerinden kampüste olduğu tespit edilen yurt öğrencisi, yurda giriş saatinden sonra yurda gelse bile geç veya yok sayılmayacaktır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "kampüs dışından kampüse giriş saati yurda giriş saatinden sonra olması",
+     "sonuc": "geç kalmış sayılacaktır",
+     "istisna": "",
+     "alinti": "Öğrencinin kampüs dışından kampüse giriş saati yurda giriş saatinden sonra ise geç kalmış sayılacaktır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "hafta içi yurta giriş yapmak",
+     "sonuc": "giriş saati 24:00'dır",
+     "istisna": "",
+     "alinti": "Yurtlara giriş saati hafta içi 24:00"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "hafta sonu yurta giriş yapmak",
+     "sonuc": "giriş saati 01:00'dır",
+     "istisna": "",
+     "alinti": "hafta sonu 01:00’dir"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bir yarıyıl içerisinde hafta sonları ve resmi tatiller hariç geçerli bir mazereti olmaksızın izin almak",
+     "sonuc": "en fazla 20 gün izin alabilirler",
+     "istisna": "",
+     "alinti": "Öğrenciler bir yarıyıl içerisinde hafta sonları ve resmi tatiller hariç geçerli bir mazereti olmaksızın en fazla 20 gün izin alabilirler"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Gece kaçta kadar yurta girebilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Hafta sonu gece kaçta kadar yurta girebilirim?",
+     "kural": 2
+    },
+    {
+     "soru": "Gece yurta geç girdiysem ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Aynı hatayı tekrar etsem ne olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Ayda kaç kez geç gelirsem uyarı yer?",
+     "kural": 4
+    },
+    {
+     "soru": "Uyarıyı tekrar edersem ne olur?",
+     "kural": 5
+    },
+    {
+     "soru": "Hafta sonu dışarı çıkıp gelebilir miyim?",
+     "kural": 6
+    },
+    {
+     "soru": "Dönüş belgesini getirmezsem ne olur?",
+     "kural": 7
+    },
+    {
+     "soru": "Yarıyıl içinde kaç gün izin alabilirim?",
+     "kural": 8
+    },
+    {
+     "soru": "20 günden fazla izin alırım ne olur?",
+     "kural": 9
+    }
+   ]
+  },
+  "yurt-yonerge_madde_15": {
+   "hash": "8a421485ea80",
+   "etiket": "Madde 15",
+   "baslik": "Yurtlarda Kalış Süresi",
+   "kurallar": [
+    {
+     "kime": "yurtta barınan öğrenci",
+     "kosul": "",
+     "sonuc": "yurtlarda barınma süresi bir öğretim yılıdır",
+     "istisna": "",
+     "alinti": "Yurtlarda barınma süresi bir öğretim yılıdır."
+    },
+    {
+     "kime": "yeni eğitim-öğretim yılında yurtta barınmaya devam etmek isteyen öğrenci",
+     "kosul": "kayıt yenileme ücretinin Üniversite Yurtlar Yönetim Kurulu kararı ile belirlenen süre içerisinde ödenmesi ve online sistem üzerinden ilgili başvurusunu gerçekleştirerek dekontun online sisteme yüklenmesi",
+     "sonuc": "yurtta barınmaya devam edebilir",
+     "istisna": "Belirlenen tarih aralığı değiştirilemez ve ek süre verilemez.",
+     "alinti": "Yeni eğitim-öğretim yılında öğrenci yurdumuzda barınmaya devam etmek istemesi halinde; kayıt yenileme ücretinin Üniversite Yurtlar Yönetim Kurulu kararı ile belirlenen süre içerisinde ödenmesi ve online sistem üzerinden ilgili başvurusunu gerçekleştirerek dekontun online sisteme yüklenmesi zorunludur. Belirlenen tarih aralığı değiştirilemez ve ek süre verilemez."
+    },
+    {
+     "kime": "online sistemde kayıt yenileme başvurusu yapmamış ve ödeme dekontunu yüklememiş öğrenci",
+     "kosul": "",
+     "sonuc": "yurt ile ilişkisi kesilir",
+     "istisna": "",
+     "alinti": "c) Online sistemde kayıt yenileme başvurusu yapmamış ve ödeme dekontunu yüklememiş öğrencinin yurt ile ilişiği kesilir."
+    },
+    {
+     "kime": "üniversiteye kesin kayıt yaptığı yıldan itibaren kayıtlı olduğu 4 yıllık programdaki öğrenci",
+     "kosul": "programa başladıkları dönemden itibaren normal süresi içinde",
+     "sonuc": "toplam 8 yarıyıl yurtta kalabilir",
+     "istisna": "",
+     "alinti": "Üniversiteye kesin kayıt yaptığı yıldan itibaren kayıtlı olduğu 4 yıllık programlarda, programa başladıkları dönemden itibaren normal süresi içinde toplam 8 yarıyıldır."
+    },
+    {
+     "kime": "üniversiteye kesin kayıt yaptığı yıldan itibaren kayıtlı olduğu iki yıllık programdaki öğrenci",
+     "kosul": "programa kayıt yaptırdıkları dönemden itibaren normal süresi içinde",
+     "sonuc": "toplam 4 yarıyıl yurtta kalabilir",
+     "istisna": "",
+     "alinti": "İki yıllık programlarda ise programa kayıt yaptırdıkları dönemden itibaren normal süresi içinde toplam 4 yarıyıldır."
+    },
+    {
+     "kime": "İngilizce hazırlık döneminde yurtta kalan öğrenci",
+     "kosul": "",
+     "sonuc": "yurtta kalma süresi iki yarıyıldır ve bu süre lisans/önlisans dönemlerinin dışında tutulur",
+     "istisna": "",
+     "alinti": "İngilizce hazırlık döneminde yurtta kalma süresi iki yarıyıl olup, bu süre lisans/önlisans dönemlerinin dışında tutulur."
+    },
+    {
+     "kime": "yurtlara kabul-kayıt işlemleri eğitim öğretim yılı içerisinde herhangi bir tarihte yapılan öğrenci",
+     "kosul": "",
+     "sonuc": "yıl sonunda öğrenci bir yıllık yurtta kalma hakkını kullanmış sayılır",
+     "istisna": "",
+     "alinti": "Yurtlara kabul-kayıt işlemleri eğitim öğretim yılı içerisinde hangi tarihte yapılmış olursa olsun yıl sonunda öğrenci bir yıllık yurtta kalma hakkını kullanmış sayılır."
+    },
+    {
+     "kime": "bölümünü değiştiren öğrenci",
+     "kosul": "",
+     "sonuc": "değişiklikten önceki yurtta kalış süreleri öğrenim süresi boyunca yurtta kalma sürelerine sayılır",
+     "istisna": "",
+     "alinti": "Bölümünü değiştiren öğrencinin değişiklikten önceki yurtta kalış süreleri öğrenim süresi boyunca yurtta kalma sürelerine sayılır."
+    },
+    {
+     "kime": "yatay geçiş veya dikey geçiş yoluyla lisans/ön lisans programlarına kaydolan öğrenci",
+     "kosul": "intibak ettirildiği yıllar normal öğretim süresinden (4 yıl) düşülerek",
+     "sonuc": "kalan süresi kadar yurtlarda barındırılır",
+     "istisna": "",
+     "alinti": "Yatay geçiş, dikey geçiş yoluyla lisans/ön lisans programlarına kaydolan öğrencilerin intibak ettirildiği yıllar normal öğretim süresinden (4 yıl) düşülerek kalan süresi kadar yurtlarda barındırılır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yeni eğitim-öğretim yılında yurtta barınmaya devam etmek istemesi",
+     "sonuc": "Üniversite Yurtlar Yönetim Kurulu kararı ile belirlenen süre içerisinde kayıt yenileme ücretinin ödenmesi ve online sistem üzerinden ilgili başvurunun gerçekleştirilmesi ile dekontun online sisteme yüklenmesi",
+     "istisna": "",
+     "alinti": "Yeni eğitim-öğretim yılında öğrenci yurdumuzda barınmaya devam etmek istemesi halinde; kayıt yenileme ücretinin Üniversite Yurtlar Yönetim Kurulu kararı ile belirlenen süre içerisinde ödenmesi ve online sistem üzerinden ilgili başvurusunu gerçekleştirerek dekontun online sisteme yüklenmesi zorunludur."
+    },
+    {
+     "kime": "yurt",
+     "kosul": "belirlenen tarih aralığı",
+     "sonuc": "değiştirilemez ve ek süre verilemez",
+     "istisna": "",
+     "alinti": "Belirlenen tarih aralığı değiştirilemez ve ek süre verilemez."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurta kaç ay kalabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurta tekrar kalmak için ne yapmalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "Ödemiş olsam da başvuru yapmazsam ne olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Dört yıllık bölümde en fazla kaç yarıyıl yurtta kalabilirim?",
+     "kural": 4
+    },
+    {
+     "soru": "İki yıllık bölümde en fazla kaç yarıyıl yurtta kalabilirim?",
+     "kural": 5
+    },
+    {
+     "soru": "Hazırlık sınıfı yurt süresi sayılır mı?",
+     "kural": 6
+    },
+    {
+     "soru": "Yıla başında girmezsem yurt hakkımın tamamını kullanmış olur muyum?",
+     "kural": 7
+    },
+    {
+     "soru": "Bölüm değiştirirsem eski yurt sürem silinir mi?",
+     "kural": 8
+    },
+    {
+     "soru": "Geçiş yapıp başka bölüme geçtiğimde yurt sürem nasıl hesaplanır?",
+     "kural": 9
+    }
+   ]
+  },
+  "yurt-yonerge_madde_16": {
+   "hash": "a545c3eae6a3",
+   "etiket": "Madde 16",
+   "baslik": "Yurtlardan Çıkış İşlemleri",
+   "kurallar": [
+    {
+     "kime": "mezun olacak olan öğrenciler",
+     "kosul": "her yıl Bahar Dönemi başlangıcında tespit edilmek",
+     "sonuc": "yurttan ilişkinin kesilmesi yazıları tebliğ edilerek Yurt Müdürlükleri tarafından imza karşılığı teslim edilmesi",
+     "istisna": "",
+     "alinti": "Mezun olacak olan öğrenciler her yıl Bahar Dönemi başlangıcında tespit edilir, yurttan ilişik kesme yazıları tebliğ edilerek Yurt Müdürlükleri tarafından imza karşılığı teslimi sağlanır."
+    },
+    {
+     "kime": "üniversite ile mezuniyet ve her ne sebeple olursa olsun ilişkisi kesilen ve öğrencilik vasfını yitiren öğrenciler",
+     "kosul": "üniversite ile mezuniyet ve her ne sebeple olursa olsun ilişkisi kesilmiş ve öğrencilik vasfını yitmiş olmak",
+     "sonuc": "7 iş günü içinde yurttan ayrılmak",
+     "istisna": "",
+     "alinti": "Üniversite ile mezuniyet ve her ne sebeple olursa olsun ilişkisi kesilen ve öğrencilik vasfını yitiren öğrenciler 7 iş günü içinde yurttan ayrılmak zorundadırlar."
+    },
+    {
+     "kime": "İngilizce Yeterlilik Sınavını öğrencilik başlangıç tarihinden itibaren ilk 2 dönem sonunda geçemeyen hazırlık sınıfı öğrencileri",
+     "kosul": "İngilizce Yeterlilik Sınavını öğrencilik başlangıç tarihinden itibaren ilk 2 dönem sonunda geçememek",
+     "sonuc": "yurttan ilişkisinin kesilmesi",
+     "istisna": "",
+     "alinti": "Hazırlık sınıfı öğrencilerinden İngilizce Yeterlilik Sınavını öğrencilik başlangıç tarihinden itibaren ilk 2 dönem sonunda geçemedikleri tespit edilen öğrencilerin yurttan ilişiği kesilir."
+    },
+    {
+     "kime": "yükseköğretim kurumundan çıkarma cezasını gerektiren disiplin suçları cezası alan öğrenciler",
+     "kosul": "yükseköğretim kurumundan çıkarma cezasını gerektiren disiplin suçları cezası almak",
+     "sonuc": "yurtlarla ilişkisinin kesilmesi",
+     "istisna": "",
+     "alinti": "Yükseköğretim kurumundan çıkarma cezasını gerektiren disiplin suçları cezası alan öğrencilerin yurtlarla ilişiği kesilir."
+    },
+    {
+     "kime": "yükseköğretim kurumundan çıkarma cezasını gerektiren disiplin suçları cezası alan ve cezasının sona erip tekrar öğrenciliğine devam eden öğrenciler",
+     "kosul": "yükseköğretim kurumundan çıkarma cezasını gerektiren disiplin suçları cezası almış, cezasının sona ermiş ve tekrar öğrenciliğine devam etmek",
+     "sonuc": "yurtlara kabulünün Üniversite Yurtlar Yönetim Kurulu’nun takdirine bağlı olması",
+     "istisna": "",
+     "alinti": "Bu öğrencilerin cezalarının sona ermesi ve tekrar öğrenciliklerinin devamı halinde yurtlara kabulleri Üniversite Yurtlar Yönetim Kurulu’nun takdirine bağlıdır."
+    },
+    {
+     "kime": "yurt kaydını donduran öğrenci",
+     "kosul": "yurt kaydını dondurmak",
+     "sonuc": "izinleri süresince yurt haklarının saklı tutulması",
+     "istisna": "",
+     "alinti": "Yurt kaydını donduran öğrencinin izinleri süresince yurt hakları saklı tutulur."
+    },
+    {
+     "kime": "genel not ortalaması 2'nin altına düşen öğrenci",
+     "kosul": "genel not ortalamasının 2'nin altına düşmesi",
+     "sonuc": "yazılı olarak uyarılması",
+     "istisna": "",
+     "alinti": "Genel not ortalaması 2'nin altına düşen öğrenci önce yazılı olarak uyarılır."
+    },
+    {
+     "kime": "bir sonraki dönem aynı durumun tekrarı halinde olan öğrenci",
+     "kosul": "bir sonraki dönem genel not ortalamasının 2'nin altına düşmesinin tekrar etmesi",
+     "sonuc": "yurttan ilişkisinin kesilmesi",
+     "istisna": "",
+     "alinti": "Bir sonraki dönem aynı durumun tekrarı halinde öğrencinin yurttan ilişiği kesilir."
+    },
+    {
+     "kime": "2026-2027 akademik yılı başlangıcında ve sonrasında yurtlara yerleşecek öğrenciler",
+     "kosul": "2026-2027 akademik yılı başlangıcında ve sonrasında yurtlara yerleşmek",
+     "sonuc": "bu maddenin kapsamına girmek",
+     "istisna": "",
+     "alinti": "Bu madde 2026- 2027 akademik yılı başlangıcında ve sonrasında yurtlara yerleşecek öğrencileri kapsamaktadır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "mezun olursam yurt işlemleri nasıl yapılıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "okuldan ayrılsam kaç günde yurttan çıkmalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "hazırlık sınıfında İngilizce sınavını geçemesek yurt hakkımız kalır mı?",
+     "kural": 3
+    },
+    {
+     "soru": "disiplin cezası alıp okuldan çıkarıldıysak yurttan çıkıyor muyuz?",
+     "kural": 4
+    },
+    {
+     "soru": "ceza bittikten sonra tekrar yurtta kalabilir miyiz?",
+     "kural": 5
+    },
+    {
+     "soru": "yurt kaydını dondurursam haklarım saklı mı kalır?",
+     "kural": 6
+    },
+    {
+     "soru": "not ortalamam 2'nin altına düşerse ne olur?",
+     "kural": 7
+    },
+    {
+     "soru": "bir sonraki dönem de not ortalamam 2'nin altına düşerse yurttan çıkarılırım mı?",
+     "kural": 8
+    },
+    {
+     "soru": "bu not kuralı hangi sene başlayan öğrenciler için geçerli?",
+     "kural": 9
+    }
+   ]
+  },
+  "yurt-yonerge_madde_17": {
+   "hash": "a50aba40ec88",
+   "etiket": "Madde 17",
+   "baslik": "Yurtların Kapatılması",
+   "kurallar": [
+    {
+     "kime": "yurt öğrencileri",
+     "kosul": "yurtta kalan öğrencilerin huzur ve güvenliğini sarsıcı ya da yok edici olaylar çıkması",
+     "sonuc": "yurt olağanüstü olarak süreli ya da süresiz olarak kapatılır",
+     "istisna": "",
+     "alinti": "a) Yurtta kalan öğrencilerin huzur ve güvenliğini sarsıcı ya da yok edici olayların çıkması,"
+    },
+    {
+     "kime": "yurt yönetimi",
+     "kosul": "yurdun bir bölümünün dahi olsa; yasa, tüzük ve yönetmeliklere aykırı amaçlarla ya da yurt yönetiminin izni olamayan faaliyetler için kullanılması",
+     "sonuc": "yurt olağanüstü olarak süreli ya da süresiz olarak kapatılır",
+     "istisna": "",
+     "alinti": "b) Yurdun bir bölümünün dahi olsa; yasa, tüzük ve yönetmeliklere aykırı amaçlarla ya da yurt yönetiminin izni olamayan faaliyetler için kullanılması,"
+    },
+    {
+     "kime": "yurt öğrencisi olmayan kişiler",
+     "kosul": "yurtta, yurt öğrencisi olmayan kişilerin uyarıya rağmen yurtta kalmayı sürdürmeleri",
+     "sonuc": "yurt olağanüstü olarak süreli ya da süresiz olarak kapatılır",
+     "istisna": "",
+     "alinti": "c) Yurtta, yurt öğrencisi olmayan kişilerin uyarıya rağmen yurtta kalmayı sürdürmeleri,"
+    },
+    {
+     "kime": "yurt yönetimi ve öğrenciler",
+     "kosul": "yurdun genel düzeninin bozulması, yönetimin çalışma veya öğrencilerin güven içinde barınma imkânlarının kalkması",
+     "sonuc": "yurt olağanüstü olarak süreli ya da süresiz olarak kapatılır",
+     "istisna": "",
+     "alinti": "d) Yurdun genel düzeninin bozulması, yönetimin çalışma veya öğrencilerin güven içinde barınma imkânlarının kalkması,"
+    },
+    {
+     "kime": "bir kısım öğrenciler",
+     "kosul": "yetkili mercilerin emirlerini dinlemeyerek, bir kısım öğrenciler tarafından da olsa yurdun işgal edilmesi ya da toplu direnişe geçilmesi",
+     "sonuc": "yurt olağanüstü olarak süreli ya da süresiz olarak kapatılır",
+     "istisna": "",
+     "alinti": "e) Yetkili mercilerin emirlerini dinlemeyerek, bir kısım öğrenciler tarafından da olsa yurdun işgal edilmesi ya da toplu direnişe geçilmesi hallerinde, yurt olağanüstü olarak süreli ya da süresiz olarak kapatılır."
+    },
+    {
+     "kime": "Üniversite Yönetim Kurulu",
+     "kosul": "YYK önerisi üzerine olağanüstü kapatma kararı verilmek ve süresi tespit edilmek istenildiğinde",
+     "sonuc": "Üniversite Yönetim Kurulu yetkilidir",
+     "istisna": "",
+     "alinti": "Olağanüstü kapatma kararı vermeye ve süresini tespit etmeye YYK önerisi üzerine Üniversite Yönetim Kurulu yetkilidir."
+    },
+    {
+     "kime": "Rektör",
+     "kosul": "gecikmesinde sakınca görülen hallerde",
+     "sonuc": "Rektör kapatma kararı verebilir",
+     "istisna": "",
+     "alinti": "Gecikmesinde sakınca görülen hallerde, Rektör kapatma kararı verebilir."
+    },
+    {
+     "kime": "Rektör",
+     "kosul": "Rektör tarafından kapatma kararı verildiğinde",
+     "sonuc": "kapatma kararını bir hafta içinde Üniversite Yönetim Kurulunun onayına sunmak zorundadır",
+     "istisna": "",
+     "alinti": "Ancak, bu halde Rektör kapatma kararını bir hafta içinde Üniversite Yönetim Kurulunun onayına sunmak zorundadır."
+    },
+    {
+     "kime": "Üniversite Yönetim Kurulu",
+     "kosul": "Rektör tarafından sunulan kapatma kararı onaylanmak istenildiğinde",
+     "sonuc": "Üniversite Yönetim Kurulu kararı kesindir",
+     "istisna": "",
+     "alinti": "Üniversite Yönetim Kurulu kararı kesindir."
+    },
+    {
+     "kime": "tüm öğrenciler",
+     "kosul": "yurdun bu şekilde kapatılması halinde",
+     "sonuc": "yurdu derhal boşaltmak zorundadır",
+     "istisna": "",
+     "alinti": "f) Yurdun bu şekilde kapatılması halinde tüm öğrenciler yurdu derhal boşaltmak zorundadır."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "öğrencilerin yurdu kendiliğinden boşaltmaması halinde",
+     "sonuc": "yurtlar güvenlik ve/veya kolluk kuvvetlerince boşaltılır",
+     "istisna": "",
+     "alinti": "Öğrencilerin yurdu kendiliğinden boşaltmaması halinde, yurtlar güvenlik ve/veya kolluk kuvvetlerince boşaltılır."
+    },
+    {
+     "kime": "yurtlar",
+     "kosul": "herhangi bir nedenle yurtlarda insan sağlığı açısından elverişli koşulların kalmaması",
+     "sonuc": "yurtlar olağanüstü olarak süreli veya süresiz kapatılır",
+     "istisna": "",
+     "alinti": "g) Herhangi bir nedenle yurtlarda insan sağlığı açısından elverişli koşulların kalmaması hallerinde yurtlar olağanüstü olarak süreli veya süresiz kapatılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurt neden kapatılabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurtta izinsiz faaliyet yapılırsa ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Yurtta olmayan kimse kalmaya devam ederse ne olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Yurt düzeni bozulursa ne olur?",
+     "kural": 4
+    },
+    {
+     "soru": "Öğrenciler yurdu işgal ederse ne olur?",
+     "kural": 5
+    },
+    {
+     "soru": "Kim yurdu kapatma kararı verir?",
+     "kural": 6
+    },
+    {
+     "soru": "Rektör yurdu kapatabilir mi?",
+     "kural": 7
+    },
+    {
+     "soru": "Rektörün kararı onaylanıyor mu?",
+     "kural": 8
+    },
+    {
+     "soru": "Yurdu kim boşaltır?",
+     "kural": 11
+    },
+    {
+     "soru": "Sağlık için uygun değilse yurt kapatılır mı?",
+     "kural": 12
+    }
+   ]
+  },
+  "yurt-yonerge_madde_18": {
+   "hash": "501ff93bda3e",
+   "etiket": "Madde 18",
+   "baslik": "Disiplin İşlemlerine İlişkin Esaslar Disiplin Cezaları",
+   "kurallar": [
+    {
+     "kime": "yurtlarda kalan öğrenciler",
+     "kosul": "",
+     "sonuc": "uygulanacak disiplin cezaları uyarma, kınama, yurttan geçici çıkarma ve yurttan kesin çıkarma şeklindedir",
+     "istisna": "",
+     "alinti": "Yurtlarda kalan öğrencilere uygulanacak disiplin cezaları şunlardır: a) Uyarma, b) Kınama, c) Yurttan Geçici Çıkarma, d) Yurttan Kesin Çıkarma"
+    },
+    {
+     "kime": "yurtlarda kalan öğrenciler",
+     "kosul": "",
+     "sonuc": "yurttan geçici çıkarma disiplin cezası uygulanır",
+     "istisna": "",
+     "alinti": "c) Yurttan Geçici Çıkarma"
+    },
+    {
+     "kime": "yurtlarda kalan öğrenciler",
+     "kosul": "",
+     "sonuc": "yurttan kesin çıkarma disiplin cezası uygulanır",
+     "istisna": "",
+     "alinti": "d) Yurttan Kesin Çıkarma"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurtta uyarma cezası alabilir miyim?",
+     "kural": null
+    },
+    {
+     "soru": "Yurtta kınama cezası alabilir miyim?",
+     "kural": null
+    },
+    {
+     "soru": "Yurtta geçici çıkarma cezası alabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Yurtta kesin çıkarma cezası alabilir miyim?",
+     "kural": 3
+    }
+   ]
+  },
+  "yurt-yonerge_madde_19": {
+   "hash": "2be55b5514d9",
+   "etiket": "Madde 19",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "yurt müdürü tarafından sözlü olarak bildirilir",
+     "istisna": "",
+     "alinti": "Sözlü uyarma; öğrenciye yurttaki davranışlarında daha dikkatli olması gerektiğinin Yurt Müdürü tarafından sözlü olarak bildirilmesidir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "yazılı olarak bildirilir",
+     "istisna": "",
+     "alinti": "Yazılı uyarma; öğrenciye yurttaki davranışlarında daha dikkatli olması gerektiğinin yazılı olarak bildirilmesidir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "uyarma cezası uygulanır",
+     "istisna": "",
+     "alinti": "a) Ziyaretçilerini, bu amaçla ayrılmış yer ve zamanlar dışında kabul etmek,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "uyarma cezası uygulanır",
+     "istisna": "",
+     "alinti": "b) Oda, mutfak, etüt ve çalışma odaları ile koridorlar, merdivenler, asansör gibi genel yerlerde gürültü yapmak veya yüksek sesle konuşmak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "uyarma cezası uygulanır",
+     "istisna": "",
+     "alinti": "c) Yurtta eşya ve malzemelerin yerlerini değiştirmek,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "uyarma cezası uygulanır",
+     "istisna": "",
+     "alinti": "d) Yurt içinde gelişigüzel davranışları alışkanlık haline getirmek, yatakhane dışında pijama, gecelik ve yurt içinde uygun olmayan giysilerle dolaşmak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "uyarma cezası uygulanır",
+     "istisna": "",
+     "alinti": "e) Yurt içinde bina ve eşyaların temizliğine özen göstermemek,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "uyarma cezası uygulanır",
+     "istisna": "",
+     "alinti": "f) Yurt odasında kokan ve bozulmaya müsait yiyecekler bulundurmak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "uyarma cezası uygulanır",
+     "istisna": "",
+     "alinti": "g) Su, elektrik ve havagazı gibi maddelerin kullanımında savurganlık yapmak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "uyarma cezası uygulanır",
+     "istisna": "kılıfsız kullanma neticesinde yatakların temizlenemeyecek kadar kirlenmesi halinde, yatak bedeli öğrencinin teminat bedelinden kesilir",
+     "alinti": "h) Yatağını düzeltmemek, yatağını, yorganını ve yastığını çarşafsız kullanmak (kılıfsız kullanma neticesinde yatakların temizlenemeyecek kadar kirlenmesi halinde, yatak bedeli öğrencinin teminat bedelinden kesilir),"
+    },
+    {
+     "kime": "odada barınan tüm öğrenciler",
+     "kosul": "",
+     "sonuc": "bu fıkra uygulanır",
+     "istisna": "",
+     "alinti": "i) Odalarda ortak kullanılan yurt eşyalarının temizliğine özen göstermemek (uyulmaması halinde odada barınan tüm öğrenciler için bu fıkra uygulanır),"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "uyarma cezası uygulanır",
+     "istisna": "",
+     "alinti": "j) Şahsi eşyalarını, yurt yönetimince belirlenen düzene uygun olarak yerleştirmemek,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "uyarma cezası uygulanır",
+     "istisna": "",
+     "alinti": "k) Yukarıda sayılan fiil ve hallere benzer davranışlarda bulunmak"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "bir üst ceza uygulanır",
+     "istisna": "",
+     "alinti": "Yukarıda belirtilen fiil ve hallerin tekrarında bir üst ceza uygulanır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "sözlü ve yazılı olmak üzere iki çeşit uygulanır",
+     "istisna": "",
+     "alinti": "Sözlü ve yazılı olmak üzere iki çeşit uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurtta sesli konuşmak veya gürültü yapmak ne zaman ceza getirir?",
+     "kural": 4
+    },
+    {
+     "soru": "Oda eşyalarının yerini değiştirmem gerekir mi?",
+     "kural": 5
+    },
+    {
+     "soru": "Yataklarımı düzensiz bırakırsam ne olur?",
+     "kural": 10
+    },
+    {
+     "soru": "Yemekleri odada saklamak yasak mı?",
+     "kural": 8
+    },
+    {
+     "soru": "Aynı hatayı tekrar etsem daha ağır ceza mı alırım?",
+     "kural": 14
+    },
+    {
+     "soru": "Oda arkadaşım eşyayı temizlemezse ben de ceza alırım mı?",
+     "kural": 11
+    },
+    {
+     "soru": "Ziyaretçimi izinli saat dışında getirirsem ne olur?",
+     "kural": 3
+    }
+   ]
+  },
+  "yurt-yonerge_madde_20": {
+   "hash": "06ba24c6b0fe",
+   "etiket": "Madde 20",
+   "baslik": "Kınama",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "yurttaki davranışlarında kusurlu bulunduğu",
+     "sonuc": "yazı ile bildirilir (kınama)",
+     "istisna": "",
+     "alinti": "Öğrenciye yurttaki davranışlarında kusurlu bulunduğunun yazı ile bildirilmesidir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "ortak kullanımlı oda, banyo, mutfak, etüt odası ile diğer çalışma ve dinlenme alan ve salonlarını kullanırken yönetimce belirlenen saat aralıklarına uymamak",
+     "sonuc": "kınama cezası uygulanır",
+     "istisna": "",
+     "alinti": "Ortak kullanımlı oda, banyo, mutfak, etüt odası ile diğer çalışma ve dinlenme alan ve salonlarını kullanırken yönetimce belirlenen saat aralıklarına uymamak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurt yönetimince gerekli görülen zamanlarda dolap, sandık, valiz, koli. vb. özel eşyalarını yurt yönetiminin denetimine açık bulundurmamak",
+     "sonuc": "kınama cezası uygulanır",
+     "istisna": "",
+     "alinti": "Yurt yönetimince gerekli görülen zamanlarda dolap, sandık, valiz, koli. vb. özel eşyalarını yurt yönetiminin denetimine açık bulundurmamak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurtta yurt yönetiminin göstereceği yerlerden başka yerlerde yemek yemek",
+     "sonuc": "kınama cezası uygulanır",
+     "istisna": "",
+     "alinti": "Yurtta yurt yönetiminin göstereceği yerlerden başka yerlerde yemek yemek,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bu amaçla ayrılan yerler dışında elektrikli araç ve gereçler kullanarak elektrik tüketimine veya arızasına sebep olmak",
+     "sonuc": "kınama cezası uygulanır",
+     "istisna": "",
+     "alinti": "Bu amaçla ayrılan yerler dışında elektrikli araç ve gereçler kullanarak elektrik tüketimine veya arızasına sebep olmak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurtta gösterilecek yerler dışında yemek, çay ve kahve gibi yiyecek ve içecek hazırlamak, elektrikli, ispirtolu, gazlı. vb. araç-gereçler bulundurmak veya kullanmak",
+     "sonuc": "kınama cezası uygulanır",
+     "istisna": "",
+     "alinti": "Yurtta gösterilecek yerler dışında yemek, çay ve kahve gibi yiyecek ve içecek hazırlamak, elektrikli, ispirtolu, gazlı. vb. araç-gereçler bulundurmak veya kullanmak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurt oda ve ortak kullanım alanlarında sigara ve tütün mamulleri kullanmak",
+     "sonuc": "kınama cezası uygulanır; 4207 Sayılı Tütün Ürünlerinin Zararlarının Önlenmesi ve Kontrolü Hakkında Kanun gereği ayrıca para cezası uygulanır",
+     "istisna": "",
+     "alinti": "Yurt oda ve ortak kullanım alanlarında sigara ve tütün mamulleri kullanmak (yurt oda ve ortak kullanım alanlarında sigara ve tütün mamulleri kullananlar için, 4207 Sayılı Tütün Ürünlerinin Zararlarının Önlenmesi ve Kontrolü Hakkında Kanun gereği ayrıca para cezası uygulanır),"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurt içinde herhangi bir şey satmak, reklamını yapmak veya bağış toplamak",
+     "sonuc": "kınama cezası uygulanır",
+     "istisna": "",
+     "alinti": "Yurt içinde herhangi bir şey satmak, reklamını yapmak veya bağış toplamak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurt yönetiminin telefonları ile izinsiz konuşmak",
+     "sonuc": "kınama cezası uygulanır",
+     "istisna": "",
+     "alinti": "Yurt yönetiminin telefonları ile izinsiz konuşmak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurt araç ve gereçleri ile hizmetlerini özel işlerinde kullanmak",
+     "sonuc": "kınama cezası uygulanır",
+     "istisna": "",
+     "alinti": "Yurt araç ve gereçleri ile hizmetlerini özel işlerinde kullanmak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurdun herhangi bir yerine müstehcen resimler çizmek ya da asmak",
+     "sonuc": "kınama cezası uygulanır",
+     "istisna": "",
+     "alinti": "Yurdun herhangi bir yerine müstehcen resimler çizmek ya da asmak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "disiplin yönünden izleme ve soruşturma ile ilgili işleri güçleştirmek",
+     "sonuc": "kınama cezası uygulanır",
+     "istisna": "",
+     "alinti": "Disiplin yönünden izleme ve soruşturma ile ilgili işleri güçleştirmek,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurtta bulunması gerekli zamanlarda, izinsiz olarak yurttan ayrılmak",
+     "sonuc": "kınama cezası uygulanır",
+     "istisna": "",
+     "alinti": "Yurtta bulunması gerekli zamanlarda, izinsiz olarak yurttan ayrılmak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "izin dönüş belgesi getirmemek",
+     "sonuc": "kınama cezası uygulanır",
+     "istisna": "",
+     "alinti": "İzin dönüş belgesi getirmemek,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "başkasına ait eşyayı izinsiz kullanmak",
+     "sonuc": "kınama cezası uygulanır",
+     "istisna": "",
+     "alinti": "Başkasına ait eşyayı izinsiz kullanmak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bir ay içinde 3 defa mazeretsiz olarak yurda geç giriş yapmak",
+     "sonuc": "kınama cezası uygulanır",
+     "istisna": "",
+     "alinti": "Bir ay içinde 3 defa mazeretsiz olarak yurda geç giriş yapma,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yukarıda sayılan fiil ve hallere benzer davranışlarda bulunmak",
+     "sonuc": "kınama cezası uygulanır",
+     "istisna": "",
+     "alinti": "Yukarıda sayılan fiil ve hallere benzer davranışlarda bulunmak."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yukarıda belirtilen fiil ve hallerin tekrarı",
+     "sonuc": "bir üst ceza uygulanır",
+     "istisna": "",
+     "alinti": "Yukarıda belirtilen fiil ve hallerin tekrarında bir üst ceza uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurt kurallarına uymazsam ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurtta sigara içersem ceza alırım mı?",
+     "kural": 7
+    },
+    {
+     "soru": "Yurtta yemek yaparsam ne olur?",
+     "kural": 6
+    },
+    {
+     "soru": "Yurt telefonu ile izinsiz konuşursam ceza alırım mı?",
+     "kural": 9
+    },
+    {
+     "soru": "Aynı hatayı iki kez yaparsam ne olur?",
+     "kural": 18
+    },
+    {
+     "soru": "Yurtta başkasının eşyasını kullanırsam ne olur?",
+     "kural": 15
+    },
+    {
+     "soru": "Yurda geç girersem ceza alırım mı?",
+     "kural": 16
+    }
+   ]
+  },
+  "yurt-yonerge_madde_21": {
+   "hash": "45b19d025f12",
+   "etiket": "Madde 21",
+   "baslik": "Yurttan Geçici Çıkarma",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "kusurlu bulunduğu davranışı nedeniyle",
+     "sonuc": "bir haftadan bir aya kadar yurtlarda barınamayacağı kendisine yazılı olarak bildirilir",
+     "istisna": "",
+     "alinti": "Öğrencinin kusurlu bulunduğu davranışı nedeniyle yurtlarda bir haftadan bir aya kadar barınamayacağının kendisine yazılı olarak bildirilmesidir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurt içinde çirkin sözler söylemek, arkadaşlarına ya da başkalarına fiili saldırıda bulunmak, hakaret etmek, tehdit etmek veya küçük düşürmek",
+     "sonuc": "yurttan geçici çıkarma cezası verilir",
+     "istisna": "",
+     "alinti": "Yurt içinde çirkin sözler söylemek, arkadaşlarına ya da başkalarına fiili saldırıda bulunmak, hakaret etmek, tehdit etmek veya küçük düşürmek,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yasaklanmış yayınları yurda sokmak",
+     "sonuc": "yurttan geçici çıkarma cezası verilir",
+     "istisna": "",
+     "alinti": "Yasaklanmış yayınları yurda sokmak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurt içinde kumar aletleri ile her çeşit oyun oynamak, oynatmak ya da kumar aletleri bulundurmak",
+     "sonuc": "yurttan geçici çıkarma cezası verilir",
+     "istisna": "",
+     "alinti": "Yurt içinde kumar aletleri ile her çeşit oyun oynamak, oynatmak ya da kumar aletleri bulundurmak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurt eşya ya da malzemesini yurttan dışarı çıkarmak",
+     "sonuc": "yurttan geçici çıkarma cezası verilir",
+     "istisna": "",
+     "alinti": "Yurt eşya ya da malzemesini yurttan dışarı çıkarmak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurt yönetiminin veya soruşturmacılarının çağrılarına uymamak, çağrı yazılarını almaktan kaçınmak veya geçersiz kılmak",
+     "sonuc": "yurttan geçici çıkarma cezası verilir",
+     "istisna": "",
+     "alinti": "Yurt yönetiminin veya soruşturmacılarının çağrılarına uymamak, çağrı yazılarını almaktan kaçınmak veya geçersiz kılmak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurtlarda çalışanların onurunu kırıcı davranışlarda bulunmak",
+     "sonuc": "yurttan geçici çıkarma cezası verilir",
+     "istisna": "",
+     "alinti": "Yurtlarda çalışanların onurunu kırıcı davranışlarda bulunmak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurt yönetiminin astığı veya yönetimin izniyle asılmış duyuruları koparmak, yırtmak, değiştirmek, üzerine yazı yazmak, resim yapmak ya da bozmak",
+     "sonuc": "yurttan geçici çıkarma cezası verilir",
+     "istisna": "",
+     "alinti": "Yurt yönetiminin astığı veya yönetimin izniyle asılmış duyuruları koparmak, yırtmak, değiştirmek, üzerine yazı yazmak, resim yapmak ya da bozmak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurt görevlilerinin çalışmalarını güçleştirmek",
+     "sonuc": "yurttan geçici çıkarma cezası verilir",
+     "istisna": "",
+     "alinti": "Yurt görevlilerinin çalışmalarını güçleştirmek,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurdun giriş ve çıkış saatlerine uymamak",
+     "sonuc": "yurttan geçici çıkarma cezası verilir",
+     "istisna": "",
+     "alinti": "Yurdun giriş ve çıkış saatlerine uymamak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurt yönetimince verilen ve duyurulan emirlere uymamak",
+     "sonuc": "yurttan geçici çıkarma cezası verilir",
+     "istisna": "yurdun sağlık, düzen, huzur ve disiplininin sağlanması için",
+     "alinti": "Yurdun sağlık, düzen, huzur ve disiplininin sağlanması için yurt yönetimince verilen ve duyurulan emirlere uymamak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurt öğrencisi olmayan bir şahsın yurda girişini sağlamak, sağlamaya teşebbüs etmek ya da yurt imkânlarından yararlandırmak veya yararlandırmaya teşebbüste bulunmak",
+     "sonuc": "yurttan geçici çıkarma cezası verilir",
+     "istisna": "",
+     "alinti": "Yurt öğrencisi olmayan bir şahsın yurda girişini sağlamak, sağlamaya teşebbüs etmek ya da yurt imkânlarından yararlandırmak veya yararlandırmaya teşebbüste bulunmak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bir ay içinde 3 defa mazeretsiz olarak yurda geç giriş yapmış ve aynı davranışın ilgili yıl içerisinde ilerleyen aylarda da tekrar edilmesi",
+     "sonuc": "yurttan geçici çıkarma cezası verilir",
+     "istisna": "",
+     "alinti": "Bir ay içinde 3 defa mazeretsiz olarak yurda geç giriş yapan öğrencilerin aynı davranışın ilgili yıl içerisinde ilerleyen aylarda da tekrar edilmesi hali,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yukarıda sayılan fiil ve hallere benzer davranışlarda bulunmak",
+     "sonuc": "yurttan geçici çıkarma cezası verilir",
+     "istisna": "",
+     "alinti": "Yukarıda sayılan fiil ve hallere benzer davranışlarda bulunmak."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yukarıda belirtilen fiil ve hallerin tekrarı",
+     "sonuc": "bir üst ceza uygulanır",
+     "istisna": "",
+     "alinti": "Yukarıda belirtilen fiil ve hallerin tekrarında bir üst ceza uygulanır."
+    },
+    {
+     "kime": "Yurtlar Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "bu cezayı verir",
+     "istisna": "",
+     "alinti": "Bu cezayı vermeye Yurtlar Yönetim Kurulu yetkilidir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurttan geçici çıkarma ne demek?",
+     "kural": 1
+    },
+    {
+     "soru": "Ne kadar süre yurta girilemez?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurt kurallarına uymamak ne anlama gelir?",
+     "kural": 11
+    },
+    {
+     "soru": "Yurt görevlisine kaba davranmak ceza getirir mi?",
+     "kural": 7
+    },
+    {
+     "soru": "Yurt eşyasını dışarı çıkarsam ne olur?",
+     "kural": 5
+    },
+    {
+     "soru": "Yasaklı bir şeyi yurta götürmek cezalı mı?",
+     "kural": 3
+    },
+    {
+     "soru": "Yurt yöneticisinin çağrısına gelmezsem ne olur?",
+     "kural": 6
+    },
+    {
+     "soru": "Aynı hatayı tekrar etmek cezayı artırır mı?",
+     "kural": 15
+    }
+   ]
+  },
+  "yurt-yonerge_madde_22": {
+   "hash": "cffae3099116",
+   "etiket": "Madde 22",
+   "baslik": "Yurttan Kesin Çıkarma",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "kusurlu bulunduğu davranışı nedeniyle yurttan sürekli olarak çıkarılmışsa",
+     "sonuc": "kendisine yazı ile bildirilir; bir daha Üniversite yurtlarına alınmazlar",
+     "istisna": "",
+     "alinti": "Öğrencinin kusurlu bulunduğu davranışı nedeniyle yurttan sürekli olarak çıkarıldığının kendisine yazı ile bildirilmesidir. Bu cezayı alanlar bir daha Üniversite yurtlarına alınmazlar."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurtta hırsızlık yapmak",
+     "sonuc": "yurttan kesin çıkarma cezası",
+     "istisna": "",
+     "alinti": "a) Yurtta hırsızlık yapmak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurt ve üniversite öğrencilerini tehdit etmek, toplu ya da bireysel, yazılı ya da sözlü demeçte bulunmak, başkalarını buna özendirmek, kışkırtmak ve fiili saldırıda bulunmak",
+     "sonuc": "yurttan kesin çıkarma cezası",
+     "istisna": "",
+     "alinti": "b) Yurt ve üniversite öğrencilerini tehdit etmek, toplu ya da bireysel, yazılı ya da sözlü demeçte bulunmak, başkalarını buna özendirmek, kışkırtmak ve fiili saldırıda bulunmak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "üzerinde ya da kendi kullanımına bırakılmış yerlerde yasalarla belirlenmiş suç aletlerini bulundurmak",
+     "sonuc": "yurttan kesin çıkarma cezası",
+     "istisna": "",
+     "alinti": "c) Üzerinde ya da kendi kullanımına bırakılmış yerlerde yasalarla belirlenmiş suç aletlerini bulundurmak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "devlet yöneticilerinin herhangi birisine karşı veya üniversite yönetiminin bir kararını protesto amacıyla gösteri düzenlemek, kışkırtmak, bu gösteriye katılmak, yurt içinde toplantı ya da tören düzenlemek, söylev vermek",
+     "sonuc": "yurttan kesin çıkarma cezası",
+     "istisna": "",
+     "alinti": "d) Devlet yöneticilerinin herhangi birisine karşı veya üniversite yönetiminin bir kararını protesto amacıyla gösteri düzenlemek, kışkırtmak, bu gösteriye katılmak, yurt içinde toplantı ya da tören düzenlemek, söylev vermek,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurdun bina ve tesislerinin bir bölümünü veya tümünü işgal etmek, bu bina ve tesislerinden bir kısmını veya tümünü dernek, kulüp veya benzeri çalışmalar için kullanmak",
+     "sonuc": "yurttan kesin çıkarma cezası",
+     "istisna": "",
+     "alinti": "e) Yurdun bina ve tesislerinin bir bölümünü veya tümünü işgal etmek, bu bina ve tesislerinden bir kısmını veya tümünü dernek, kulüp veya benzeri çalışmalar için kullanmak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "hangi nedenle olursa olsun yurt görevlilerinin görevlerini yapmasına engel olmak",
+     "sonuc": "yurttan kesin çıkarma cezası",
+     "istisna": "",
+     "alinti": "f) Hangi nedenle olursa olsun yurt görevlilerinin görevlerini yapmasına engel olmak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurt binası içinde ya da dışında devletin güvenlik kuvvetlerine hangi nedenle olursa olsun karşı gelmek, hakaret etmek, müessir fiilde bulunmak ya da silah kullanmak",
+     "sonuc": "yurttan kesin çıkarma cezası",
+     "istisna": "",
+     "alinti": "g) Yurt binası içinde ya da dışında devletin güvenlik kuvvetlerine hangi nedenle olursa olsun karşı gelmek, hakaret etmek, müessir fiilde bulunmak ya da silah kullanmak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "milli birlik ve bütünlük duygularını zedeleyici ya da bozucu amaçla yurtlarda yabancı bayrak asmak, sembol kullanmak, marşlar söylemek, ideolojik resimler taşımak ve benzeri uğraşlarda bulunmak",
+     "sonuc": "yurttan kesin çıkarma cezası",
+     "istisna": "",
+     "alinti": "h) Milli birlik ve bütünlük duygularını zedeleyici ya da bozucu amaçla yurtlarda yabancı bayrak asmak, sembol kullanmak, marşlar söylemek, ideolojik resimler taşımak ve benzeri uğraşlarda bulunmak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "her ne şekilde olursa olsun yasa dışı örgütlere yarar sağlayıcı faaliyette bulunmak, faaliyetlerine katılmak ya da faaliyette bulunanlara yardımcı olmak",
+     "sonuc": "yurttan kesin çıkarma cezası",
+     "istisna": "",
+     "alinti": "i) Her ne şekilde olursa olsun yasa dışı örgütlere yarar sağlayıcı faaliyette bulunmak, faaliyetlerine katılmak ya da faaliyette bulunanlara yardımcı olmak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurt binası ya da eklentileri içinde herhangi bir yere ya da dış duvarlarına yazı yazmak, resim yapmak ya da herhangi bir biçimde zarar vermek",
+     "sonuc": "yurttan kesin çıkarma cezası; zarar ayrıca ödetilir",
+     "istisna": "",
+     "alinti": "j) Yurt binası ya da eklentileri içinde herhangi bir yere ya da dış duvarlarına yazı yazmak, resim yapmak ya da herhangi bir biçimde zarar vermek (zarar ayrıca ödetilir),"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurt içinde alkollü içkiler ya da keyif verici maddeler kullanmak, yurtta bu maddeleri bulundurmak, sarhoşluk nedeniyle yurt içinde huzur bozucu davranışlarda bulunmak",
+     "sonuc": "yurttan kesin çıkarma cezası",
+     "istisna": "",
+     "alinti": "k) Yurt içinde alkollü içkiler ya da keyif verici maddeler kullanmak, yurtta bu maddeleri bulundurmak, sarhoşluk nedeniyle yurt içinde huzur bozucu davranışlarda bulunmak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurt içerisinde genel ahlaka aykırı, yüz kızartıcı ve utanç verici davranışta bulunmak",
+     "sonuc": "yurttan kesin çıkarma cezası",
+     "istisna": "",
+     "alinti": "l) Yurt içerisinde genel ahlaka aykırı, yüz kızartıcı ve utanç verici davranışta bulunmak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yukarıdaki fiillere eksik ya da tam teşebbüste bulunmak veya her ne şekilde olursa olsun katılmak",
+     "sonuc": "yurttan kesin çıkarma cezası",
+     "istisna": "",
+     "alinti": "m) Yukarıdaki fiillere eksik ya da tam teşebbüste bulunmak veya her ne şekilde olursa olsun katılmak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yukarıdaki fiilleri kendi kaldığı yurt dışında başka bir yurtta işlemek ya da işlemeye teşebbüs etmek",
+     "sonuc": "yurttan kesin çıkarma cezası",
+     "istisna": "",
+     "alinti": "n) Yukarıdaki fiilleri kendi kaldığı yurt dışında başka bir yurtta işlemek ya da işlemeye teşebbüs etmek,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "geçici olarak yurtlara girmesi yasaklanmış olup da yasağa uymamak",
+     "sonuc": "yurttan kesin çıkarma cezası",
+     "istisna": "",
+     "alinti": "o) Geçici olarak yurtlara girmesi yasaklanmış olup da yasağa uymamak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurt yönetimine, yurda girmesini etkileyici gerçek dışı veya eksik bilgi vermek, yurda girmek için gerekli şartlardan birini kaybetmek",
+     "sonuc": "yurttan kesin çıkarma cezası",
+     "istisna": "",
+     "alinti": "p) Yurt yönetimine, yurda girmesini etkileyici gerçek dışı veya eksik bilgi vermek, yurda girmek için gerekli şartlardan birini kaybetmek,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "verilen kararlara rağmen yurdu boşaltmamak",
+     "sonuc": "yurttan kesin çıkarma cezası",
+     "istisna": "",
+     "alinti": "q) Verilen kararlara rağmen yurdu boşaltmamak,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "geçerli mazeretli mazeretsiz (sağlık raporu hariç) 20 günden fazla yurda gelmemek (bir yarıyıl içerisinde)",
+     "sonuc": "yurt ile ilişkisi Yurtlar Yönetim Kurulu Kararı ile kesilir",
+     "istisna": "",
+     "alinti": "geçerli mazeretli mazeretsiz (sağlık raporu hariç) 20 günden fazla yurda gelmemek,"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yukarıda sayılan fiil ve hallere benzer davranışlarda bulunmak",
+     "sonuc": "yurttan kesin çıkarma cezası",
+     "istisna": "",
+     "alinti": "s) Yukarıda sayılan fiil ve hallere benzer davranışlarda bulunmak."
+    },
+    {
+     "kime": "Yurtlar Yönetim Kurulu",
+     "kosul": "yurttan kesin çıkarma cezası verilecekse",
+     "sonuc": "yetkilidir",
+     "istisna": "",
+     "alinti": "Bu cezayı vermeye Yurtlar Yönetim Kurulu yetkilidir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "kusurlu bulunduğu davranışı nedeniyle yurttan sürekli olarak çıkarılmak",
+     "sonuc": "yurttan sürekli olarak çıkarıldığının kendisine yazı ile bildirilmesi",
+     "istisna": "",
+     "alinti": "Öğrencinin kusurlu bulunduğu davranışı nedeniyle yurttan sürekli olarak çıkarıldığının kendisine yazı ile bildirilmesidir."
+    },
+    {
+     "kime": "yurttan kesin çıkarma cezasını alan öğrenciler",
+     "kosul": "",
+     "sonuc": "bir daha Üniversite yurtlarına alınmamaları",
+     "istisna": "",
+     "alinti": "Bu cezayı alanlar bir daha Üniversite yurtlarına alınmazlar."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "10 gün üst üste yurda gelmemek",
+     "sonuc": "yurt ile ilişkisinin Yurtlar Yönetim Kurulu Kararı ile kesilmesi",
+     "istisna": "",
+     "alinti": "10 gün üst üste gelmeyen öğrencinin yurt ile ilişiği Yurtlar Yönetim Kurulu Kararı ile kesilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bir yarıyıl içerisinde hafta sonları, resmi tatiller ve dönem başında kesinleşmiş ders programıyla belgelenerek Yurt Müdürlüğüne bildirilen yüz yüze dersin bulunmadığı günler hariç olmak üzere, geçerli mazeretli mazeretsiz (sağlık raporu hariç) 20 günden fazla yurda gelmemek",
+     "sonuc": "yurt ile ilişkisinin kesilmesi",
+     "istisna": "hafta sonları, resmi tatiller ve dönem başında kesinleşmiş ders programıyla belgelenerek Yurt Müdürlüğüne bildirilen yüz yüze dersin bulunmadığı günler",
+     "alinti": "Bir yarıyıl içerisinde hafta sonları, resmi tatiller ve dönem başında kesinleşmiş ders programıyla belgelenerek Yurt Müdürlüğüne bildirilen yüz yüze dersin bulunmadığı günler hariç olmak üzere, geçerli mazeretli mazeretsiz (sağlık raporu hariç) 20 günden fazla yurda gelmemek"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurtta hırsızlık yaparsam ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Yurt görevlisine engel olursam kesin çıkarılamıyorum mu?",
+     "kural": 7
+    },
+    {
+     "soru": "Yurtta alkol içersem çıkarılabilir miyim?",
+     "kural": 12
+    },
+    {
+     "soru": "10 gün üst üste yurta gelmezsem ne olur?",
+     "kural": null
+    },
+    {
+     "soru": "Yurt duvarına yazı yazarsam cezam ne olur?",
+     "kural": 11
+    },
+    {
+     "soru": "Yurtta toplantı düzenleyebilir miyim?",
+     "kural": 5
+    },
+    {
+     "soru": "Kesin çıkarıldıktan sonra tekrar yurtta kalabilir miyim?",
+     "kural": 1
+    }
+   ]
+  },
+  "yurt-yonerge_madde_23": {
+   "hash": "e10df5849119",
+   "etiket": "Madde 23",
+   "baslik": "Disiplin Cezası Verirken Dikkat Edilecek Hususlar",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "disiplin cezası verilecek",
+     "sonuc": "savunma alınmalıdır",
+     "istisna": "",
+     "alinti": "Öğrencinin savunması alınmadan disiplin cezası verilemez."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "disiplin suçu işlediği iddiası ile işlem yapılacak",
+     "sonuc": "hakkındaki iddiaların nelerden ibaret olduğu belirtilerek, ilgili yurt müdürünce yazılı savunması alınır ve gerekli diğer işlemler yapılır",
+     "istisna": "",
+     "alinti": "b) Disiplin suçu işlediği iddiası ile işlem yapılacak öğrenciye hakkındaki iddiaların nelerden ibaret olduğu belirtilerek, ilgili yurt müdürünce yazılı savunmaları alındıktan sonra gerekli diğer işlemler yapılır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "öğrenci yurtta ise",
+     "sonuc": "savunma yapması için en az 3 gün süre verilir",
+     "istisna": "",
+     "alinti": "Öğrenciye savunma yapması için, öğrenci yurtta ise en az 3 gün ara tatil vb mazeretler dolayısıyla yurt dışında ise en az 7 gün süre verilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "ara tatil vb mazeretler dolayısıyla yurt dışında ise",
+     "sonuc": "savunma yapması için en az 7 gün süre verilir",
+     "istisna": "",
+     "alinti": "Öğrenciye savunma yapması için, öğrenci yurtta ise en az 3 gün ara tatil vb mazeretler dolayısıyla yurt dışında ise en az 7 gün süre verilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "süre içerisinde savunma verilmediği takdirde",
+     "sonuc": "öğrenci savunma hakkından vazgeçmiş sayılır",
+     "istisna": "",
+     "alinti": "Bu süre içerisinde savunma verilmediği takdirde, öğrenci savunma hakkından vazgeçmiş sayılır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "disiplin cezaları tespit edilirken",
+     "sonuc": "disiplin suçunu oluşturan fiil ve hareketin ağırlığı, öğrencinin maksadı, daha önce ceza alıp almadığı, işlediği suç nedeniyle pişmanlık duyup duymadığı dikkate alınır",
+     "istisna": "",
+     "alinti": "Disiplin cezaları tespit edilirken disiplin suçunu oluşturan fiil ve hareketin ağırlığı, öğrencinin maksadı, daha önce ceza alıp almadığı, işlediği suç nedeniyle pişmanlık duyup duymadığı dikkate alınır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bu yönergede öngörülen disiplin cezalarını gerektiren suçu işleyen ve iyi halleri değerlendirilen",
+     "sonuc": "bir derece hafif olan ceza verilebilir",
+     "istisna": "suçun vasıf ve unsurlarına göre, daha evvel ceza almamış olmak da bir üst ceza verilmesine veya yurttan çıkarılmasına mani değildir",
+     "alinti": "Bu yönergede öngörülen disiplin cezalarını gerektiren suçu işleyen öğrencilere, iyi halleri değerlendirilerek bir derece hafif olan ceza verilebilir. Ancak suçun vasıf ve unsurlarına göre, daha evvel ceza almamış olmak da bir üst ceza verilmesine veya yurttan çıkarılmasına mani değildir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "savunmasını teslim ettiği tarihten itibaren",
+     "sonuc": "en geç 7 iş günü içinde karar verilir",
+     "istisna": "",
+     "alinti": "Öğrencinin savunmasını teslim ettiği tarihten itibaren en geç 7 iş günü içinde karar verilir."
+    },
+    {
+     "kime": "yurt müdürü",
+     "kosul": "bu süre içinde çalışmalar tamamlanmadığı takdirde",
+     "sonuc": "ara karar alınarak 7 iş gününü geçmemek üzere süre uzatılabilir; bu süre yurt müdürü tarafından Yurtlar Yönetim Kurulunun onuru alınmak suretiyle kullanılabilir",
+     "istisna": "",
+     "alinti": "Bu süre içinde çalışmalar tamamlanmadığı takdirde ara karar alınarak 7 iş gününü geçmemek üzere süre uzatılabilir. Bu süre yurt müdürü tarafından Yurtlar Yönetim Kurulunun oluru alınmak suretiyle kullanılabilir."
+    },
+    {
+     "kime": "yurt müdürü",
+     "kosul": "karara bağlanacak olayın yurt müdürünün şahsıyla da ilgili olup, yurt müdürünce karar verilmesi gereken bir ceza gerektirmesi halinde",
+     "sonuc": "durum Yurtlar Yönetim Kuruluna intikal ettirilerek Yurtlar Yönetim Kurulunca karar verilir",
+     "istisna": "",
+     "alinti": "Karara bağlanacak olayın yurt müdürünün şahsıyla da ilgili olup, yurt müdürünce karar verilmesi gereken bir ceza gerektirmesi halinde durum Yurtlar Yönetim Kuruluna intikal ettirilerek Yurtlar Yönetim Kurulunca karar verilir."
+    },
+    {
+     "kime": "azmettiren",
+     "kosul": "bu Yönergede belirtilen suçların işlenmesinde",
+     "sonuc": "suçu işleyenlere verilen ceza verilir",
+     "istisna": "",
+     "alinti": "Bu Yönergede belirtilen suçların işlenmesinde azmettirenlere de suçu işleyenlere verilen ceza verilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "disiplin cezası verilmesine sebep olan fiilin öğrencinin yurtta barındığı sürede tekrarı",
+     "sonuc": "bir derece ağır ceza verilir",
+     "istisna": "",
+     "alinti": "Disiplin cezası verilmesine sebep olan fiilin öğrencinin yurtta barındığı sürede tekrarında bir derece ağır ceza verilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "aynı derecede ceza gerektiren farklı fiiller nedeniyle verilen disiplin cezalarının üçüncü tekrarı",
+     "sonuc": "bir derece ağır ceza verilir",
+     "istisna": "",
+     "alinti": "Aynı derecede ceza gerektiren farklı fiiller nedeniyle verilen disiplin cezalarının üçüncü tekrarında bir derece ağır ceza verilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "hakkında alınan karar",
+     "sonuc": "öğrenciye yazılı olarak tebliğ edilir; karar sonucunda soruşturma konusu eylem, eylemin sabit olup olmadığı, yönergenin hangi maddesi kapsamında ceza verildiği, itiraz süresi ve itiraz mercii de belirtilir",
+     "istisna": "",
+     "alinti": "Öğrenci hakkında alınan karar, öğrenciye yazılı olarak tebliğ edilir. Karar sonucunda soruşturma konusu eylem, eylemin sabit olup, olmadığı, yönergenin hangi maddesi kapsamında ceza verildiği, itiraz süresi ve itiraz mercii de belirtilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bu yönergede öngörülen disiplin cezalarını gerektiren suçu işler",
+     "sonuc": "iyi halleri değerlendirilerek bir derece hafif olan ceza verilir",
+     "istisna": "suçun vasıf ve unsurlarına göre, daha evvel ceza almamış olmak bir üst ceza verilmesine veya yurttan çıkarılmasına mani değildir",
+     "alinti": "e) Bu yönergede öngörülen disiplin cezalarını gerektiren suçu işleyen öğrencilere, iyi halleri değerlendirilerek bir derece hafif olan ceza verilebilir. Ancak suçun vasıf ve unsurlarına göre, daha evvel ceza almamış olmak da bir üst ceza verilmesine veya yurttan çıkarılmasına mani değildir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "öğrenci hakkında karar alınır",
+     "sonuc": "karar öğrenciye yazılı olarak tebliğ edilir",
+     "istisna": "",
+     "alinti": "k) Öğrenci hakkında alınan karar, öğrenciye yazılı olarak tebliğ edilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Savunma hakkımın kullanılması için yurtta kalıyorsam kaç gün süre verilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Yurt dışında isem savunma yapmak için ne kadar süreim olur?",
+     "kural": 4
+    },
+    {
+     "soru": "Savunma vermemekten vazgeçmiş sayılmam için ne yapmalıyım?",
+     "kural": 5
+    },
+    {
+     "soru": "Cezamı belirlerken hangi durumlar dikkate alınır?",
+     "kural": 6
+    },
+    {
+     "soru": "İyi hallerim dikkate alınarak cezamı hafifletebilir misiniz?",
+     "kural": 7
+    },
+    {
+     "soru": "Savunma verdiğimden sonra karar ne zaman çıkar?",
+     "kural": 8
+    },
+    {
+     "soru": "Cezamı yazılı olarak bana mı iletilir?",
+     "kural": 14
+    }
+   ]
+  },
+  "yurt-yonerge_madde_24": {
+   "hash": "aeb6d2a79555",
+   "etiket": "Madde 24",
+   "baslik": "Disiplin Cezalarının Uygulanması ve İtiraz",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "uğraması veya kınama cezası verildiği tarihten itibaren",
+     "sonuc": "ceza uygulanır ve öğrencinin sistemdeki sayfasına işlenir",
+     "istisna": "",
+     "alinti": "Uyarma ve kınama cezaları verildiği tarihten itibaren uygulanır ve öğrencinin sistemdeki sayfasına işlenir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "diğer cezalar uygulanmadan önce",
+     "sonuc": "en fazla on beş gün süre verilebilir",
+     "istisna": "",
+     "alinti": "Diğer cezalar uygulanmadan önce öğrenciye en fazla on beş gün süre verilebilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurdu daha önce terk ederse",
+     "sonuc": "ceza terk tarihinden itibaren uygulanmış sayılır",
+     "istisna": "",
+     "alinti": "Öğrenci, yurdu daha önce terk ederse ceza terk tarihinden itibaren uygulanmış sayılır."
+    },
+    {
+     "kime": "Rektörlüğe, öğrencinin kayıtlı bulunduğu Fakülteye, Yüksekokula, Enstitüye, burs alıyorsa burs ofisine ve ailesine",
+     "kosul": "disiplin cezası verildiğinde",
+     "sonuc": "bildirilir",
+     "istisna": "",
+     "alinti": "Disiplin cezaları Rektörlüğe, öğrencinin kayıtlı bulunduğu Fakülteye, Yüksekokula, Enstitüye, burs alıyorsa burs ofisine ve ailesine de bildirilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "disiplin cezalarına itiraz etmek istediğinde",
+     "sonuc": "öğrenciye tebliğ tarihinden itibaren yedi gün içerisinde itiraz yapılır",
+     "istisna": "",
+     "alinti": "Disiplin cezalarına itirazlar, öğrenciye tebliğ tarihinden itibaren yedi gün içerisinde yapılır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "uğraması veya kınama cezasına itiraz etmek istediğinde",
+     "sonuc": "öğrenciye tebliğ tarihinden itibaren 7 gün içerisinde Yurtlar Yönetim Kurulunda görüşülerek karara bağlanır",
+     "istisna": "",
+     "alinti": "Uyarma ve Kınama cezalarına itirazlar, öğrenciye tebliğ tarihinden itibaren 7 gün içerisinde Yurtlar Yönetim Kurulunda görüşülerek karara bağlanır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurttan uzaklaştırma veya çıkarma cezası kararın tebliğinden itibaren 7 gün içinde",
+     "sonuc": "Rektörlüğe dilekçe ile itirazda bulunur",
+     "istisna": "",
+     "alinti": "Yurttan uzaklaştırma ve çıkarma cezaları için, öğrenci kararın tebliğinden itibaren 7 gün içinde Rektörlüğe dilekçe ile itirazda bulunabilir."
+    },
+    {
+     "kime": "itiraz",
+     "kosul": "yurttan uzaklaştırma veya çıkarma cezası için",
+     "sonuc": "Üniversite Yönetim Kurulunda incelenerek karara bağlanır",
+     "istisna": "",
+     "alinti": "İtiraz Üniversite Yönetim Kurulunda incelenerek karara bağlanır."
+    },
+    {
+     "kime": "Üniversite Yönetim Kurulu",
+     "kosul": "yurttan uzaklaştırma veya çıkarma cezası itirazı incelenirken",
+     "sonuc": "cezanın kabulüne, kaldırılmasına veya cezanın hafifletilmesine karar verebilir",
+     "istisna": "",
+     "alinti": "Üniversite Yönetim Kurulu, itiraz hakkında cezanın kabulüne, kaldırılmasına veya cezanın hafifletilmesine karar verebilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "itirazın kabulü halinde",
+     "sonuc": "öğrenci hakkında verilen disiplin cezası kararı ortadan kalkar",
+     "istisna": "",
+     "alinti": "İtirazın kabulü halinde öğrenci hakkında verilen disiplin cezası kararı ortadan kalkar."
+    },
+    {
+     "kime": "Üniversite Yönetim Kurulu",
+     "kosul": "yurttan uzaklaştırma veya çıkarma cezası itirazı sonrası",
+     "sonuc": "kararı kesindir",
+     "istisna": "",
+     "alinti": "Üniversite Yönetim Kurulunun kararı kesindir."
+    },
+    {
+     "kime": "herkes",
+     "kosul": "bu yönergede yer alan disiplin cezalarına karşı",
+     "sonuc": "idari yargı yoluna başvurulabilir",
+     "istisna": "",
+     "alinti": "Bu yönergede yer alan disiplin cezalarına karşı idari yargı yoluna başvurulabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Uyarma veya kınama cezası ne zaman başlar?",
+     "kural": 1
+    },
+    {
+     "soru": "Diğer cezalar için kaç gün süre verilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Yurdu terk ettiysem ceza ne zaman başlar?",
+     "kural": 3
+    },
+    {
+     "soru": "Cezamı kimler öğrenir?",
+     "kural": 4
+    },
+    {
+     "soru": "Cezaya itiraz etmek için kaç günüm var?",
+     "kural": 5
+    },
+    {
+     "soru": "Uyarma veya kınama cezasına itiraz nasıl yapılır?",
+     "kural": 6
+    },
+    {
+     "soru": "Yurttan uzaklaştırılmam veya çıkarılmam için itiraz nasıl yapılır?",
+     "kural": 7
+    },
+    {
+     "soru": "Yurttan uzaklaştırma veya çıkarma itirazında kim karar verir?",
+     "kural": 8
+    },
+    {
+     "soru": "Üniversite Yönetim Kurulu itirazda ne yapabilir?",
+     "kural": 9
+    },
+    {
+     "soru": "Itiraz kabul edilirse cezam ne olur?",
+     "kural": 10
+    }
+   ]
+  },
+  "yurt-yonerge_madde_25": {
+   "hash": "b7267a3f70d8",
+   "etiket": "Madde 25",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "yurt ücreti ödeyecek öğrenci",
+     "kosul": "",
+     "sonuc": "yurt ücreti aylık ve peşin olarak ödenir",
+     "istisna": "",
+     "alinti": "Yurt ücretleri aylık ve peşin olarak ödenir."
+    },
+    {
+     "kime": "YYK",
+     "kosul": "",
+     "sonuc": "yurt ücretleri ve teminat miktarı tespit edilir",
+     "istisna": "",
+     "alinti": "Yurt ücretleri ve teminat miktarı YYK tarafından tespit edilir."
+    },
+    {
+     "kime": "teminat ücreti",
+     "kosul": "",
+     "sonuc": "yurt ücretinin en az iki, en fazla beş katı olabilir",
+     "istisna": "",
+     "alinti": "Teminat ücreti, yurt ücretinin en az iki, en fazla beş katı olabilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurt ücreti ödenecek",
+     "sonuc": "her ayın ilk beş gününe kadar ödenir",
+     "istisna": "",
+     "alinti": "Yurt ücretlerinin her ayın ilk beş gününe kadar ödenmesi gerekmektedir."
+    },
+    {
+     "kime": "ücreti ödemeyen öğrenci",
+     "kosul": "yurt ücreti ödenmemişse",
+     "sonuc": "bu durum ihtaren bildirilerek on gün süre verilir",
+     "istisna": "",
+     "alinti": "Ödemesini yapmayan öğrenciye bu durum ihtaren bildirilerek on gün süre verilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "on günlük süre içinde",
+     "sonuc": "yurt ücreti ödenmek zorundadır",
+     "istisna": "",
+     "alinti": "On gün içerisinde öğrenci ödemesini yapmak zorundadır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "on günlük sürenin sonunda hala yurt ücreti ödenmemişse",
+     "sonuc": "Yurt Müdürü tarafından “Uyarı” cezası yazılır",
+     "istisna": "",
+     "alinti": "On günlük sürenin sonunda hala ödemesini yapmamış olan öğrenciye Yurt Müdürü tarafından “Uyarı” cezası yazılır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bir öğretim dönemi boyunca iki kez bu yüzden ceza almışsa",
+     "sonuc": "yurt ile ilişkisi kesilir",
+     "istisna": "",
+     "alinti": "Bir öğretim dönemi boyunca iki kez bu yüzden ceza alan öğrencinin yurt ile ilişiği kesilir."
+    },
+    {
+     "kime": "yurtla ilişkisi kesilen öğrenci",
+     "kosul": "yurtlara tekrar alınmak isteniyorsa",
+     "sonuc": "Yurtlar Yönetim Kurulu'nun vereceği karara bağlıdır",
+     "istisna": "",
+     "alinti": "Bu öğrencilerin yurtlara tekrar alınmaları Yurtlar Yönetim Kurulu'nun vereceği karara bağlıdır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurt aidatını ayın ilk haftasının sonuna kadar mazeret beyan ederek ödeyemeyeceğini bildirmişse",
+     "sonuc": "müteakip ayın ilk haftasına kadar süre tanınabilir",
+     "istisna": "",
+     "alinti": "Yurt aidatını ayın ilk haftasının sonuna kadar mazeret beyan ederek ödeyemeyeceğini bildiren öğrenciye müteakip ayın ilk haftasına kadar süre tanınabilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bu süre sonunda",
+     "sonuc": "her iki ayın aidatını birlikte ödemek zorundadır",
+     "istisna": "",
+     "alinti": "Bu süre sonunda öğrenci her iki ayın aidatını birlikte ödemek zorundadır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurt aidatını ödememişse",
+     "sonuc": "yurt ile ilişkisi kesilir",
+     "istisna": "",
+     "alinti": "Ödemeyenlerin yurt ile ilişkisi kesilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurt ücreti nedeniyle iki defa yurt ile ilişkisi kesilmişse",
+     "sonuc": "bir daha Üniversite yurtlarına alınmazlar",
+     "istisna": "",
+     "alinti": "Yurt ücreti nedeniyle iki defa yurt ile ilişkisi kesilen öğrenciler bir daha Üniversite yurtlarına alınmazlar."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurtlara kayıt yaptırılırken ayın ilk 10 gününe kadar kaydını yaptırmışsa",
+     "sonuc": "bir aylık ücret alınır",
+     "istisna": "",
+     "alinti": "Yurtlara kayıt yaptırılırken, ayın ilk 10 gününe kadar kaydını yaptıran öğrenciden bir aylık ücret alınır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurtlara kayıt yaptırılırken ayın 10’undan sonra kaydını yaptırmışsa",
+     "sonuc": "kaldığı gün kadar ücret alınır",
+     "istisna": "",
+     "alinti": "Ayın 10’undan sonra kaydını yaptıranlardan ise bu ücret kaldığı gün kadar alınır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurtlardan ayrılırken veya kaydı silinirken ayın ilk 15 gününe kadar ayrılmışsa veya kaydı silinmişse",
+     "sonuc": "kaldığı gün kadar ücret alınır",
+     "istisna": "",
+     "alinti": "Yurtlardan ayrılırken, ayın ilk 15 gününe kadar ayrılanlardan veya kaydı silinenlerden bu ücret kaldığı gün kadar alınır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurtlardan ayrılırken veya kaydı silinirken ayın 15’inden sonra ayrılmışsa veya kaydı silinmişse",
+     "sonuc": "bir aylık ücret alınır",
+     "istisna": "",
+     "alinti": "Ayın 15’inden sonra ayrılan veya kaydı silinenlerden ise bir aylık ücret alınır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurtta yapacağı zarar karşılığı teminat ücreti tutulmuşsa",
+     "sonuc": "yurt yönetiminin tanıdığı süre sonuna kadar verdikleri zararı telafi etmek gerekir",
+     "istisna": "",
+     "alinti": "Yurt eşyasına zarar verdikleri için depozit ücretleri tutulanların, yurt yönetiminin tanıdığı süre sonuna kadar verdikleri zararı telafi etmeleri gerekir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "verdikleri zarar teminat ücretlerini aştığında",
+     "sonuc": "aradaki fark kendilerine ödettirilir",
+     "istisna": "",
+     "alinti": "Öğrencilerin verdikleri zarar teminat ücretlerini aştığında aradaki fark kendilerine ödettirilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurt yönetiminin tanıdığı güne kadar bu farkı ödememişse",
+     "sonuc": "yurtla ilişkileri kesilip haklarında ayrıca yasal kovuşturma yapılır",
+     "istisna": "",
+     "alinti": "Yurt yönetimin tanıdığı güne kadar bu farkı ödemeyenlerin, yurtla ilişkileri kesilip haklarında ayrıca yasal kovuşturma yapılır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurtla kesin olarak ilişki kesilmedikçe",
+     "sonuc": "alınan teminat ücreti geri verilemez",
+     "istisna": "",
+     "alinti": "f) Öğrencilerden alınan teminat ücreti ilgili öğrencinin yurtla kesin olarak ilişiği kesilmedikçe geri verilemez."
+    },
+    {
+     "kime": "öğrenci veya misafir",
+     "kosul": "yaz dönemi bir haftadan daha kısa süre yurtlarda konaklıyorsa",
+     "sonuc": "1 haftalık ücret talep edilir",
+     "istisna": "",
+     "alinti": "Yaz dönemi bir haftadan daha kısa süre yurtlarda konaklayan öğrenci veya misafirlerden 1 haftalık ücret talep edilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yurtta zarar yapması",
+     "sonuc": "teminat ücreti tutulur",
+     "istisna": "",
+     "alinti": "Teminat ücretleri öğrencinin yurtta yapacağı zarara karşılık olarak tutulur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurt ücremini hangi tarihe kadar ödemem gerekiyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Yurt ücremini ödememe durumunda ne olur?",
+     "kural": 5
+    },
+    {
+     "soru": "Uyarı cezası alınırsa yurttan çıkarılamıyor muyum?",
+     "kural": 8
+    },
+    {
+     "soru": "Yurt ücreti borcu nedeniyle kaç kez ceza alınırsa yurttan çıkarılırım?",
+     "kural": 8
+    },
+    {
+     "soru": "Yurt ücremini ödemeyip yurttan çıkarılmışsam tekrar girebilir miyim?",
+     "kural": 9
+    },
+    {
+     "soru": "Yurt ücremini ödememek için mazeret bildirirsem ne kadar süre kazanırım?",
+     "kural": 10
+    },
+    {
+     "soru": "Yurt ücremini ödemeyip yurttan çıkarılmışsam tekrar alınabilir miyim?",
+     "kural": 13
+    },
+    {
+     "soru": "Ayın 10’undan sonra yurta kaydolursam ne kadar ücret öderim?",
+     "kural": 15
+    },
+    {
+     "soru": "Ayın 15’inden sonra yurttan ayrılırsam ne kadar ücret öderim?",
+     "kural": 17
+    },
+    {
+     "soru": "Yaz döneminde bir haftadan az kalırsam ne kadar ücret öderim?",
+     "kural": 22
+    }
+   ]
+  },
+  "yurt-yonerge_madde_26": {
+   "hash": "8cddc166cbe6",
+   "etiket": "Madde 26",
+   "baslik": "Öğrencilerin Kıymetli Eşya ve Parası",
+   "kurallar": [
+    {
+     "kime": "yurt yönetimi",
+     "kosul": "öğrencinin para, kıymetli evrak veya diğer eşyalarını yurt müdürüne tutanakla teslim etmemesi",
+     "sonuc": "yurt yönetimi eşyanın kaybolmasından sorumlu tutulamaz",
+     "istisna": "",
+     "alinti": "Yurt Müdürlerine tutanakla teslim edilmeyen para veya kıymetli evrak ve sair eşyaların kaybolmasından yurt yönetimi sorumlu tutulamaz."
+    },
+    {
+     "kime": "yurt yönetimi",
+     "kosul": "yurt müdürlerine tutanakla teslim edilmemiş para, kıymetli evrak veya diğer eşyaların kaybolması",
+     "sonuc": "yurt yönetimi sorumlu tutulamaz",
+     "istisna": "",
+     "alinti": "Yurt Müdürlerine tutanakla teslim edilmeyen para veya kıymetli evrak ve sair eşyaların kaybolmasından yurt yönetimi sorumlu tutulamaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurt müdürüne teslim etmediğim para kaybolursa kim sorumludur?",
+     "kural": 1
+    },
+    {
+     "soru": "Kıymetli eşyayı tutanakla vermedim, kaybolursa yurt yönetimi öder mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurt yönetimi hangi eşyaların kaybolmasından sorumlu tutulmaz?",
+     "kural": 1
+    }
+   ]
+  },
+  "yurt-yonerge_madde_27": {
+   "hash": "da319a9a2733",
+   "etiket": "Madde 27",
+   "baslik": "Hüküm Bulunmayan Haller",
+   "kurallar": [
+    {
+     "kime": "yönerge kapsamındaki herkes",
+     "kosul": "yönergede hüküm bulunmayan haller",
+     "sonuc": "2547 sayılı Yükseköğretim Kanununun 54. maddesi ve ilgili diğer mevzuat hükümleri uygulanır",
+     "istisna": "",
+     "alinti": "Bu yönergede hüküm bulunmayan hallerde, 2547 sayılı Yükseköğretim Kanunun 54. maddesi ve ilgili diğer mevzuat hükümleri uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurt kurallarıyla ilgili bir konuda bu yönergede yazan bir şey yoksa ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurt yönergesinde yoksa hangi kanun geçerli olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurt yönergesinde olmayan bir durumda hangi kurallar uygulanır?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurt kurallarıyla ilgili bir konuda bu yönergede yazan bir şey yoksa ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurt yönergesinde yoksa hangi kanun geçerli olur?",
+     "kural": 1
+    }
+   ]
+  },
+  "yurt-yonerge_madde_28": {
+   "hash": "24df3b2a8b8d",
+   "etiket": "Madde 28",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Senatosu",
+     "kosul": "20.08.2026 tarihinde 907 sayılı toplantıda kabul edilmesi",
+     "sonuc": "Bu yönerge yürürlüğe girmiştir",
+     "istisna": "",
+     "alinti": "Bu yönerge İstanbul Teknik Üniversitesi Senatosu tarafından 20.08.2026 tarih, 907 sayılı toplantısında kabul edilerek yürürlüğe girmiştir."
+    }
+   ],
+   "sorular": []
+  },
+  "yurt-yonerge_madde_29": {
+   "hash": "5e617de524d3",
+   "etiket": "Madde 29",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörü",
+     "kosul": "",
+     "sonuc": "Yönerge hükümlerini yürütür",
+     "istisna": "",
+     "alinti": "Yönerge hükümlerini İstanbul Teknik Üniversitesi Rektörü yürütür."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu kuralları kim uyguluyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurt kurallarını kim yürütür?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönetimi kim üstleniyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "yurt-yonerge_madde_30": {
+   "hash": "36e612a4be49",
+   "etiket": "Madde 30",
+   "baslik": "Geçici Madde",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Öğrenci Yurtları Yönergesi",
+     "kosul": "2023-2024 eğitim öğretim yılından itibaren",
+     "sonuc": "11. ve 16. Maddelerin (c) fıkrası hükmü uygulanmaya başlayacaktır",
+     "istisna": "",
+     "alinti": "Bu yönergenin 11. ve 16. Maddelerin (c) fıkrası hükmü 2023-2024 eğitim öğretim yılından itibaren uygulanmaya başlayacaktır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurt kuralları hangi yıldan itibaren geçerli olacak?",
+     "kural": 1
+    },
+    {
+     "soru": "11. madde ne zaman başlayacak?",
+     "kural": 1
+    },
+    {
+     "soru": "16. maddenin c fıkrası ne zaman uygulanır?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurt yönergesi hangi eğitim yılından itibaren değişecek?",
+     "kural": 1
+    },
+    {
+     "soru": "2023-2024 yılında hangi kurallar geçerli olur?",
+     "kural": 1
+    }
+   ]
+  }
+ },
  "baglar": [],
  "profil": {
   "genel": false,

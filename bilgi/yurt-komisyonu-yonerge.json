@@ -1,6 +1,690 @@
 {
  "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ YURT SÜREÇLERİNİ GELİŞTİRME KOMİSYONU YÖNERGESİ",
- "maddeler": {},
+ "maddeler": {
+  "yurt-komisyonu-yonerge_madde_1": {
+   "hash": "638b6121332e",
+   "etiket": "Madde 1",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Yurt Süreçlerini Geliştirme Komisyonu",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi'nde sunulan barınma hizmetlerinin kalitesinin artırılması, memnuniyetin sağlanması, hizmetlerin düzenli olarak izlenmesi ve iyileştirilmesine katkıda bulunmak amacıyla kurulur",
+     "istisna": "",
+     "alinti": "İstanbul Teknik Üniversitesinde sunulan barınma hizmetlerinin kalitesinin artırılması, memnuniyetin sağlanması, hizmetlerin düzenli olarak izlenmesi ve iyileştirilmesine katkıda bulunmak amacıyla kurulan Yurt Süreçlerini Geliştirme Komisyonu’nun kuruluş, görev, yetki ve sorumlulukları ile çalışma usul ve esaslarını düzenlemektir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurt komisyonu ne işe yarar?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurt hizmetleri nasıl iyileştirilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Komisyonun yetkileri neler?",
+     "kural": null
+    },
+    {
+     "soru": "Yurt işleri nasıl yürütülür?",
+     "kural": null
+    }
+   ]
+  },
+  "yurt-komisyonu-yonerge_madde_2": {
+   "hash": "36dd21a994a2",
+   "etiket": "Madde 2",
+   "baslik": "Kapsam",
+   "kurallar": [
+    {
+     "kime": "Yurt Süreçlerini Geliştirme Komisyonu",
+     "kosul": "İstanbul Teknik Üniversitesine bağlı tüm kampüslerde faaliyet gösteren öğrenci yurtlarında (SKS Daire Başkanlığı, İTÜ Geliştirme Vakfı, DEFAV Vakfı, vb.) sunulan barınma hizmetlerinin öğrenci gözünden değerlendirilmesi ve denetlenmesi",
+     "sonuc": "Çalışma esasları bu yönergeye tabidir",
+     "istisna": "",
+     "alinti": "Bu yönerge, İstanbul Teknik Üniversitesine bağlı tüm kampüslerde faaliyet gösteren öğrenci yurtlarında (SKS Daire Başkanlığı, İTÜ Geliştirme Vakfı, DEFAV Vakfı, vb.) sunulan barınma hizmetlerinin öğrenci gözünden değerlendirilmesini ve denetlenmesini sağlamak amacıyla kurulan Yurt Süreçlerini Geliştirme Komisyonu’nun çalışma esaslarını kapsar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurtlar hakkındaki bu kurallar kimler için geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "Hangi yurtlar bu yönergeye dahil?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu yönerge ne işe yarar?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurt hizmetleri kim tarafından denetlenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurt komisyonu hangi kampüslerde çalışır?",
+     "kural": 1
+    }
+   ]
+  },
+  "yurt-komisyonu-yonerge_madde_3": {
+   "hash": "db16368b4588",
+   "etiket": "Madde 3",
+   "baslik": "Tanımlar",
+   "kurallar": [
+    {
+     "kime": "yönerge",
+     "kosul": "bu yönergede geçen",
+     "sonuc": "Üniversite, İstanbul Teknik Üniversitesi anlamına gelir",
+     "istisna": "",
+     "alinti": "a) Üniversite: İstanbul Teknik Üniversitesini,"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "bu yönergede geçen",
+     "sonuc": "Rektörlük, İstanbul Teknik Üniversitesi Rektörlüğü anlamına gelir",
+     "istisna": "",
+     "alinti": "b) Rektörlük: İstanbul Teknik Üniversitesi Rektörlüğünü,"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "bu yönergede geçen",
+     "sonuc": "SKS Daire Başkanlığı, Sağlık, Kültür ve Spor Daire Başkanlığı anlamına gelir",
+     "istisna": "",
+     "alinti": "c) SKS Daire Başkanlığı: Sağlık, Kültür ve Spor Daire Başkanlığını,"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "bu yönergede geçen",
+     "sonuc": "Vakıf Yurtları Koordinatörü, İTÜ Geliştirme Vakfı, DEFAV Vakfı, vb. Yurt Koordinatörü anlamına gelir",
+     "istisna": "",
+     "alinti": "d) Vakıf Yurtları Koordinatörü: İTÜ Geliştirme Vakfı, DEFAV Vakfı, vb. Yurt Koordinatörünü"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "bu yönergede geçen",
+     "sonuc": "Komisyon, Yurt Süreçlerini Geliştirme Komisyonu anlamına gelir",
+     "istisna": "",
+     "alinti": "e) Komisyon: Yurt Süreçlerini Geliştirme Komisyonu’nu,"
+    },
+    {
+     "kime": "yönerge",
+     "kosul": "bu yönergede geçen",
+     "sonuc": "Üye, Öğrenci Denetim Komisyonu üyesi öğrenci anlamına gelir",
+     "istisna": "",
+     "alinti": "f) Üye: Öğrenci Denetim Komisyonu üyesi öğrenciyi ifade eder."
+    }
+   ],
+   "sorular": []
+  },
+  "yurt-komisyonu-yonerge_madde_4": {
+   "hash": "88ec9669fc71",
+   "etiket": "Madde 4",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "İTÜ Öğrenci Yurtlarında barınmakta olmak",
+     "sonuc": "Komisyon üyesi olarak seçilmek",
+     "istisna": "",
+     "alinti": "Komisyon, İTÜ Öğrenci Yurtlarında barınmakta olan öğrencilerden seçilecek olup, toplam 9 öğrenci ile"
+    },
+    {
+     "kime": "öğretim üyesi",
+     "kosul": "Komisyon Başkanlığı görevini yerine getirmek üzere Rektör tarafından görevlendirilmek",
+     "sonuc": "Komisyon Başkanlığı görevini yerine getirmek",
+     "istisna": "",
+     "alinti": "Komisyon Başkanlığı görevini yerine getirmek üzere Rektör tarafından görevlendirilen bir öğretim üyesinden oluşur"
+    },
+    {
+     "kime": "öğrenci üye",
+     "kosul": "yedek üye olarak seçilmek",
+     "sonuc": "öğrenci üyenin yerine geçmek",
+     "istisna": "",
+     "alinti": "Ayrıca her öğrenci üyenin yerine geçmek üzere 9 adet yedek üye de seçilir"
+    },
+    {
+     "kime": "Komisyon’da görev yapmak isteyen öğrenciler",
+     "kosul": "başvuru yapmak",
+     "sonuc": "başvurularının alınması, belirlenmesi ve Komisyon’un teşekkül süreçlerinin Rektörlük tarafından yerine getirilmesi",
+     "istisna": "",
+     "alinti": "Komisyon’da görev yapmak isteyen öğrencilerin başvurularının alınması, belirlenmesi ve Komisyon’un teşekkül süreçleri, Rektörlük tarafından yerine getirilir"
+    },
+    {
+     "kime": "Rektörlük",
+     "kosul": "Komisyon teşekkül süreçleri",
+     "sonuc": "tüm süreçleri kurumsal iletişim araçlarıyla öğrencilere duyurmak",
+     "istisna": "",
+     "alinti": "Rektörlük tüm süreçleri kurumsal iletişim araçlarıyla öğrencilere duyurur"
+    },
+    {
+     "kime": "Komisyon",
+     "kosul": "Denetim faaliyetlerine başlamadan önce",
+     "sonuc": "Komisyon Başkanı başkanlığında bir toplantı düzenlenerek, üyelerin görev ve sorumluluk alanları açık biçimde tanımlanmak",
+     "istisna": "",
+     "alinti": "Denetim faaliyetlerine başlamadan önce, Komisyon Başkanı başkanlığında bir toplantı düzenlenerek, üyelerin görev ve sorumluluk alanları açık biçimde tanımlanır"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurtta kalıyorum, komisyon üyesi olabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Komisyon başkanı kim olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Yedek üye ne işe yarar?",
+     "kural": 3
+    },
+    {
+     "soru": "Komisyon'a nasıl başvurabilirim?",
+     "kural": 4
+    },
+    {
+     "soru": "Komisyon duyuruları nereden öğrenebilirim?",
+     "kural": 5
+    },
+    {
+     "soru": "Denetim çalışmalarına başlamadan önce ne olur?",
+     "kural": 6
+    }
+   ]
+  },
+  "yurt-komisyonu-yonerge_madde_5": {
+   "hash": "b9f58b41422c",
+   "etiket": "Madde 5",
+   "baslik": "Görev Süresi",
+   "kurallar": [
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "",
+     "sonuc": "Görev süresi bir akademik yıldır (Güz ve Bahar Dönemleri).",
+     "istisna": "",
+     "alinti": "Komisyon üyelerinin görev süresi bir akademik yıldır (Güz ve Bahar Dönemleri)."
+    },
+    {
+     "kime": "Komisyon üyesi",
+     "kosul": "Mazeretsiz olarak arka arkaya iki gözlem ya da toplantıya katılmazsa",
+     "sonuc": "Komisyon Başkanı’nın teklifi ve Rektör’ün onayıyla Komisyon üyeliğinden çıkarılır.",
+     "istisna": "",
+     "alinti": "Mazeretsiz olarak arka arkaya iki gözlem ya da toplantıya katılmayan üye, Komisyon Başkanı’nın teklifi ve Rektör’ün onayıyla Komisyon üyeliğinden çıkarılır."
+    },
+    {
+     "kime": "İlgili yedek üye",
+     "kosul": "Bir üye çıkarılırsa",
+     "sonuc": "Çıkarılan üyenin yerine görevlendirilir.",
+     "istisna": "",
+     "alinti": "Çıkarılan üyenin yerine ilgili yedek üye görevlendirilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Komisyon üyeliği ne kadar sürer?",
+     "kural": 1
+    },
+    {
+     "soru": "İki toplantıya gelmezsem ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Üye çıkarsa yerine kim geçer?",
+     "kural": 3
+    }
+   ]
+  },
+  "yurt-komisyonu-yonerge_madde_6": {
+   "hash": "232a1db1d4a2",
+   "etiket": "Madde 6",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "",
+     "sonuc": "Barınma hizmetlerinin genel kalitesini düzenli olarak denetler",
+     "istisna": "",
+     "alinti": "a) Barınma hizmetlerinin genel kalitesini düzenli olarak denetlemek,"
+    },
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "",
+     "sonuc": "Öğrencilerden gelen görüş, öneri ve şikâyetleri toplar",
+     "istisna": "",
+     "alinti": "b) Öğrencilerden gelen görüş, öneri ve şikâyetleri toplamak,"
+    },
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "",
+     "sonuc": "Öğrenci barınma hizmeti ile ilgili beklentilerini ve önerilerini iletir",
+     "istisna": "",
+     "alinti": "c) Öğrenci barınma hizmeti ile ilgili beklentilerini ve önerilerini iletmek,"
+    },
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "",
+     "sonuc": "Yurt binalarındaki ortak alanları temizlik ve düzen açısından denetler",
+     "istisna": "",
+     "alinti": "d) Yurt binalarındaki ortak alanları temizlik ve düzen açısından denetlemek,"
+    },
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "",
+     "sonuc": "Yurt binalarındaki ortak alanları güvenlik açısından denetler",
+     "istisna": "",
+     "alinti": "e) Yurt binalarındaki ortak alanları güvenlik açısından denetlemek,"
+    },
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "",
+     "sonuc": "Yurt idare personellerinin öğrenciler ile iletişimini denetler",
+     "istisna": "",
+     "alinti": "f) Yurt idare personellerinin öğrenciler ile iletişimini denetlemek,"
+    },
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "",
+     "sonuc": "Gözlem ve değerlendirmeleri içeren aylık yazılı raporu her ayın son gününe kadar Rektörlüğe teslim eder",
+     "istisna": "",
+     "alinti": "g) Gözlem ve değerlendirmeleri içeren aylık yazılı raporu her ayın son gününe kadar Rektörlüğe teslim etmek."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurt kalitesi nasıl denetlenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğrenci şikayetleri kimin tarafından toplanır?",
+     "kural": 2
+    },
+    {
+     "soru": "Yurtla ilgili öneriler kime iletilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Yurt ortak alanlarının temizliği kim tarafından kontrol edilir?",
+     "kural": 4
+    },
+    {
+     "soru": "Yurt ortak alanlarının güvenliği kim tarafından kontrol edilir?",
+     "kural": 5
+    },
+    {
+     "soru": "Yurt personeliyle öğrenci iletişimi kim tarafından denetlenir?",
+     "kural": 6
+    },
+    {
+     "soru": "Aylık rapor ne zaman verilir?",
+     "kural": 7
+    }
+   ]
+  },
+  "yurt-komisyonu-yonerge_madde_7": {
+   "hash": "6ea63cbfa080",
+   "etiket": "Madde 7",
+   "baslik": "Çalışma Usulleri",
+   "kurallar": [
+    {
+     "kime": "Komisyon",
+     "kosul": "",
+     "sonuc": "her ay en az bir kez olağan toplantı yapar",
+     "istisna": "",
+     "alinti": "Komisyon, her ay en az bir kez olağan toplantı yapar"
+    },
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "",
+     "sonuc": "ayda en az bir kez öğrenci yurtlarında gözlem yapar",
+     "istisna": "",
+     "alinti": "Komisyon üyeleri, ayda en az bir kez öğrenci yurtlarında gözlem yapar"
+    },
+    {
+     "kime": "Komisyon",
+     "kosul": "",
+     "sonuc": "kararlar oy çokluğu ile alınır",
+     "istisna": "",
+     "alinti": "Kararlar oy çokluğu ile alınır"
+    },
+    {
+     "kime": "Komisyon üyeleri arasından",
+     "kosul": "",
+     "sonuc": "üç üye raportör olarak belirlenir",
+     "istisna": "",
+     "alinti": "Komisyon üyeleri arasından üç üye raportör olarak belirlenir"
+    },
+    {
+     "kime": "ilgili üyeler",
+     "kosul": "",
+     "sonuc": "Toplantı tutanakları ve raporları hazırlanır ve komisyon üyelerinin değerlendirmesine sunulur",
+     "istisna": "",
+     "alinti": "Toplantı tutanakları ve raporlar ilgili üyeler tarafından hazırlanır komisyon üyelerinin değerlendirmesine sunulur"
+    },
+    {
+     "kime": "Komisyon",
+     "kosul": "Gerekli durumlarda",
+     "sonuc": "olağanüstü toplantı yapılabilir",
+     "istisna": "",
+     "alinti": "Gerekli durumlarda olağanüstü toplantı yapılabilir"
+    },
+    {
+     "kime": "Komisyon",
+     "kosul": "",
+     "sonuc": "Toplantı raporları Rektörlüğe sunulur",
+     "istisna": "",
+     "alinti": "Toplantı raporları Rektörlüğe sunulur"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Komisyon her ay kaç kez toplantı yapıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Üyeler ayda kaç kez yurta gidiyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Kararlar nasıl alınıyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Raporörler kimler oluyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Tutanakları kim hazırlıyor?",
+     "kural": 5
+    },
+    {
+     "soru": "Raporlar nereye gidiyor?",
+     "kural": 7
+    },
+    {
+     "soru": "Ne zaman olağanüstü toplantı yapılıyor?",
+     "kural": 6
+    }
+   ]
+  },
+  "yurt-komisyonu-yonerge_madde_8": {
+   "hash": "9a98d89f634c",
+   "etiket": "Madde 8",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "",
+     "sonuc": "Görevlerini tarafsızlık, dürüstlük ve gizlilik ilkelerine uygun şekilde yürütürler",
+     "istisna": "",
+     "alinti": "Komisyon üyeleri görevlerini tarafsızlık, dürüstlük ve gizlilik ilkelerine uygun şekilde yürütür"
+    },
+    {
+     "kime": "Gözlem yapanlar",
+     "kosul": "Gözlemler esnasında",
+     "sonuc": "Üniversite personeline, öğrencilere ve hizmet sağlayıcılara karşı saygılı davranılır",
+     "istisna": "",
+     "alinti": "Gözlemler esnasında üniversite personeline, öğrencilere ve hizmet sağlayıcılara karşı saygılı davranılır"
+    },
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "Bireysel olarak",
+     "sonuc": "Denetleme yapma yetkileri yoktur",
+     "istisna": "",
+     "alinti": "Komisyon üyelerinin bireysel olarak denetleme yapma yetkileri yoktur"
+    },
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "",
+     "sonuc": "Kişisel kayıt yapılamaz, fotoğraf çekilemez, herhangi bir mecrada paylaşılmaz",
+     "istisna": "",
+     "alinti": "Kişisel kayıt yapılamaz, fotoğraf çekilemez, herhangi bir mecrada paylaşılamaz"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Komisyon üyeleri görevlerini nasıl yapmalı?",
+     "kural": 1
+    },
+    {
+     "soru": "Gözlem yaparken kimlere saygılı davranmalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "Tek başıma denetleme yapabilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Gözlem sırasında fotoğraf çekebilir miyim?",
+     "kural": 4
+    }
+   ]
+  },
+  "yurt-komisyonu-yonerge_madde_9": {
+   "hash": "0c9721d8abc8",
+   "etiket": "Madde 9",
+   "baslik": "Gözlem ve Müdahale Sınırı",
+   "kurallar": [
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "görevlerini yürütürken",
+     "sonuc": "yalnızca gözlem ve raporlama düzeyinde yürütür",
+     "istisna": "",
+     "alinti": "Komisyon üyeleri, görevlerini yalnızca gözlem ve raporlama düzeyinde yürütür"
+    },
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "denetim sırasında",
+     "sonuc": "doğrudan yurt personeli ile iletişime geçemez, uyarıda bulunamaz veya müdahalede bulunamaz",
+     "istisna": "",
+     "alinti": "Denetim sırasında doğrudan yurt personeli ile iletişime geçemez, uyarıda bulunamaz veya müdahalede bulunamaz"
+    },
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "tüm değerlendirme, tespit ve bildirimler yapılırken",
+     "sonuc": "yalnızca yazılı raporlar aracılığıyla Rektörlüğe iletilir",
+     "istisna": "",
+     "alinti": "Tüm değerlendirme, tespit ve bildirimler yalnızca yazılı raporlar aracılığıyla Rektörlüğe iletilir"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Komisyon üyeleri yurt personeliyle doğrudan konuşabilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Komisyon üyeleri yurt personelini uyarabilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Komisyon üyeleri yurt işlerine müdahale edebilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Komisyon üyeleri ne yapabilir ve ne yapamaz?",
+     "kural": 1
+    },
+    {
+     "soru": "Komisyon raporları nasıl Rektörlüğe gönderilir?",
+     "kural": 3
+    }
+   ]
+  },
+  "yurt-komisyonu-yonerge_madde_10": {
+   "hash": "e10f14fbf92a",
+   "etiket": "Madde 10",
+   "baslik": "Gizlilik ve Veri Kullanımı",
+   "kurallar": [
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "gözlem sürecinde edindikleri kişisel veya kurumsal bilgileri üçüncü kişilerle paylaşırsa",
+     "sonuc": "üyelikleri iptal edilir ve gerekli disiplin süreçleri başlatılır",
+     "istisna": "",
+     "alinti": "Komisyon üyeleri gözlem sürecinde edindikleri kişisel veya kurumsal bilgileri üçüncü kişilerle paylaşamaz. Aksi durumlarda üyelikleri iptal edilir ve gerekli disiplin süreçleri başlatılır."
+    },
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "gözlem sürecinde edindikleri kişisel veya kurumsal bilgileri",
+     "sonuc": "üçüncü kişilerle paylaşamaz",
+     "istisna": "",
+     "alinti": "Komisyon üyeleri gözlem sürecinde edindikleri kişisel veya kurumsal bilgileri üçüncü kişilerle paylaşamaz."
+    },
+    {
+     "kime": "Komisyon üyeleri",
+     "kosul": "gizlilik kuralına uymazlarsa",
+     "sonuc": "üyelikleri iptal edilir ve gerekli disiplin süreçleri başlatılır",
+     "istisna": "",
+     "alinti": "Aksi durumlarda üyelikleri iptal edilir ve gerekli disiplin süreçleri başlatılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Gizli bilgiyi başkasıyla paylaşırsam ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Üyelik iptal edilirse ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Disiplin işlemine neden olan şey nedir?",
+     "kural": 1
+    },
+    {
+     "soru": "Bilgiyi kimle paylaşmamalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Üyeler neyi gizli tutmalı?",
+     "kural": 1
+    }
+   ]
+  },
+  "yurt-komisyonu-yonerge_madde_11": {
+   "hash": "cf54be7e325d",
+   "etiket": "Madde 11",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Komisyon",
+     "kosul": "her ay sonunda",
+     "sonuc": "bir değerlendirme raporu hazırlar",
+     "istisna": "",
+     "alinti": "Komisyon, her ay sonunda bir değerlendirme raporu hazırlar"
+    },
+    {
+     "kime": "Komisyon",
+     "kosul": "",
+     "sonuc": "hazırlanan raporları İstanbul Teknik Üniversitesi Rektörlüğe sunar",
+     "istisna": "",
+     "alinti": "Hazırlanan raporlar, İstanbul Teknik Üniversitesi Rektörlüğe sunulur"
+    },
+    {
+     "kime": "Komisyon",
+     "kosul": "her dönemin sonunda",
+     "sonuc": "o döneme ait genel değerlendirmeleri, karşılaşılan sorunları ve önerileri içeren kapsamlı bir dönem sonu raporu hazırlar ve Rektörlüğe sunar",
+     "istisna": "",
+     "alinti": "Ayrıca Komisyon, her dönemin sonunda o döneme ait genel değerlendirmeleri, karşılaşılan sorunları ve önerileri içeren kapsamlı bir dönem sonu raporu hazırlar ve Rektörlüğe sunar"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Komisyon her ay ne yapıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Ay sonu raporu kime gidiyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Dönem sonu raporunda neler var?",
+     "kural": 3
+    },
+    {
+     "soru": "Dönem sonu raporu kime sunuluyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Komisyon ne sıklıkta rapor hazırlıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Dönem sonu raporu ne zaman hazırlanıyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Rektörlüğe ne tür raporlar gidiyor?",
+     "kural": 2
+    }
+   ]
+  },
+  "yurt-komisyonu-yonerge_madde_12": {
+   "hash": "33b601ba714a",
+   "etiket": "Madde 12",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İlgili diğer mevzuat ve üniversite yönetim kurulu",
+     "kosul": "Bu Yönergede hüküm bulunmayan haller",
+     "sonuc": "Diğer mevzuat hükümleri ve üniversite yönetim kurulu kararları uygulanır",
+     "istisna": "",
+     "alinti": "(1) Bu Yönergede hüküm bulunmayan hâllerde, ilgili diğer mevzuat hükümleri ve üniversite yönetim kurulu kararları uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönergede yoksa hangi kurallar geçerli olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönetim kurulu kararları ne zaman uygulanır?",
+     "kural": 1
+    },
+    {
+     "soru": "Diğer mevzuat hangi durumda kullanılır?",
+     "kural": 1
+    }
+   ]
+  },
+  "yurt-komisyonu-yonerge_madde_13": {
+   "hash": "f222849e4df1",
+   "etiket": "Madde 13",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörlüğü",
+     "kosul": "yönerge onaylandığı tarihte",
+     "sonuc": "yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu yönerge, İstanbul Teknik Üniversitesi Rektörlüğü tarafından onaylandığı tarihte yürürlüğe girer."
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "Üniversite Senatosu'nun 15.05.2026 tarihli 912 sayılı toplantısında kabul edildiğinde",
+     "sonuc": "yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu yönerge, Üniversite Senatosu'nun 15.05.2026 tarihli 912 sayılı toplantısında kabul edilerek yürürlüğe girmiştir."
+    }
+   ],
+   "sorular": []
+  },
+  "yurt-komisyonu-yonerge_madde_14": {
+   "hash": "16ea1e24f5ea",
+   "etiket": "Madde 14",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörü",
+     "kosul": "",
+     "sonuc": "Bu yönerge hükümlerini yürütür",
+     "istisna": "",
+     "alinti": "Bu yönerge hükümlerini İstanbul Teknik Üniversitesi Rektörü yürütür."
+    }
+   ],
+   "sorular": []
+  }
+ },
  "baglar": [],
  "profil": {
   "genel": false,

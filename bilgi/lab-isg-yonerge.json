@@ -332,6 +332,56 @@
     }
    ]
   },
+  "lab-isg-yonerge_madde_7": {
+   "hash": "2dd604d22bb0",
+   "etiket": "Madde 7",
+   "baslik": "Laboratuvar Personelinin Görev ve Sorumlukları",
+   "kurallar": [
+    {
+     "kime": "Laboratuvar personeli",
+     "kosul": "Laboratuvar Sorumlusunun ve yardımcısının emir ve talimatları verildiğinde",
+     "sonuc": "Bu emir ve talimatları yerine getirmek",
+     "istisna": "",
+     "alinti": "Laboratuvar Sorumlusunun ve yardımcısının emir ve talimatlarını yerine getirmek,"
+    },
+    {
+     "kime": "Laboratuvar personeli",
+     "kosul": "Kendi görev ve sorumluluk alanı içinde",
+     "sonuc": "Risk oluşturabilecek işlerden kaçınmak",
+     "istisna": "",
+     "alinti": "Kendi görev ve sorumluluk alanı içinde kalmak, risk oluşturabilecek işlerden kaçınmak,"
+    },
+    {
+     "kime": "Laboratuvar personeli",
+     "kosul": "İTÜ Laboratuvar ve Uygulamalı Eğitim Çalışmaları Yönergesi imzalanacak",
+     "sonuc": "Yönergeyi \"okudum, anladım, kabul ediyorum\" ifadesi ile ad, soyad ve tarih bilgilerini içerecek şekilde imzalamalı ve Laboratuvar Sorumlusuna teslim etmelidir",
+     "istisna": "",
+     "alinti": "\"İTÜ Laboratuvar ve Uygulamalı Eğitim Çalışmaları Yönergesini\", \"okudum, anladım, kabul ediyorum\" ad, soyad ve tarih bilgilerini içerecek şekilde imzalamalı ve Laboratuvar Sorumlusuna teslim etmelidir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Laboratuvar sorumlusunun bana verdiği talimatları yapmak zorunda mıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Kendi iş alanım dışında riskli bir iş yapabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Laboratuvar kurallarını onaylayan bir belge imzalamam gerekiyor mu?",
+     "kural": 3
+    },
+    {
+     "soru": "İmzaladığım belgedeki tarih ve ad soyad bilgileri gerekli mi?",
+     "kural": 3
+    },
+    {
+     "soru": "İmzalı belgeyi kimse teslim etmem gerekir mi?",
+     "kural": 3
+    }
+   ]
+  },
   "lab-isg-yonerge_madde_8": {
    "hash": "a2ac593f2bd4",
    "etiket": "Madde 8",
@@ -467,6 +517,124 @@
     },
     {
      "soru": "İzin belgem kimden onaylı olmalı?",
+     "kural": 9
+    }
+   ]
+  },
+  "lab-isg-yonerge_madde_9": {
+   "hash": "4e2594433a20",
+   "etiket": "Madde 9",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "ITÜ Çalışanı",
+     "kosul": "Teknik ve bakım hizmeti verecek",
+     "sonuc": "Mesleki yeterliliğe sahip olmak",
+     "istisna": "",
+     "alinti": "Teknik ve bakım hizmeti verebilecek mesleki yeterliliğe sahip olmak"
+    },
+    {
+     "kime": "ITÜ Çalışanı",
+     "kosul": "İTÜ İSGB biriminden veya resmi kurumlardan İş Sağlığı ve Güvenliği ile ilgili eğitim sertifikası almış",
+     "sonuc": "Sertifikayı laboratuvar sorumlusuna ibraz etmek",
+     "istisna": "",
+     "alinti": "İTÜ İSGB biriminden veya resmi kurumlardan almış oldukları İş Sağlığı ve Güvenliği ile ilgili eğitim sertifikasını laboratuvar sorumlusuna ibraz etmek"
+    },
+    {
+     "kime": "ITÜ Çalışanı",
+     "kosul": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu başta olmak üzere ilgili diğer yasal mevzuat ile teknik ve bakım hizmeti verilecek laboratuvarın kuralları ve iş ekipmanlarının kullanım talimatları kapsamında hareket etmek",
+     "sonuc": "Uygun hareket etmek",
+     "istisna": "",
+     "alinti": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu başta olmak üzere ilgili diğer yasal mevzuat ile teknik ve bakım hizmeti verilecek laboratuvarın kurallarına, iş ekipmanlarının kullanım talimatlarına uygun hareket etmek"
+    },
+    {
+     "kime": "ITÜ Çalışanı",
+     "kosul": "Kendi görev ve sorumluluk alanında tehlike/risk unsuru görmek",
+     "sonuc": "Laboratuvar yetkililerini haberdar etmek",
+     "istisna": "",
+     "alinti": "Kendi görev ve sorumluluk alanı içinde kalmalıdırlar ve tehlike/risk unsuru gördüklerinde laboratuvar yetkililerini haberdar etmektir"
+    },
+    {
+     "kime": "ITÜ Çalışanı",
+     "kosul": "İTÜ Laboratuvar ve Uygulamalı Eğitim Çalışmaları Yönergesini imzalamak",
+     "sonuc": "Ad, soyad ve tarih bilgilerini içerecek şekilde \"okudum, anladım, kabul ediyorum\" ibaresiyle imzalamak ve Laboratuvar sorumlusuna teslim etmek",
+     "istisna": "",
+     "alinti": "\"İTÜ Laboratuvar ve Uygulamalı Eğitim Çalışmaları Yönergesini\", \"okudum, anladım, kabul ediyorum\" ad, soyad ve tarih bilgilerini içerecek şekilde imzalamalı ve Laboratuvar sorumlusuna teslim etmelidir"
+    },
+    {
+     "kime": "ITÜ Dışından Hizmet Alınan Kişi",
+     "kosul": "Yapılacak işle ilgili yetkinlik belgelenecek",
+     "sonuc": "Hizmet alınan kişinin ve/veya şirketin yetkin olduğunu belgelemek",
+     "istisna": "",
+     "alinti": "Hizmet alınan kişinin ve/veya şirketin yapılacak işle ilgili yetkin olduğunu belgelemek"
+    },
+    {
+     "kime": "ITÜ Dışından Hizmet Alınan Kişi",
+     "kosul": "SGK'da kayıtlı olduğu kanıtlanacak",
+     "sonuc": "Sosyal Güvenlik Kurumundan belge almak",
+     "istisna": "",
+     "alinti": "SGK\"da kaydı olduğuna dair Sosyal Güvenlik Kurumundan belge almak"
+    },
+    {
+     "kime": "ITÜ Dışından Hizmet Alınan Kişi",
+     "kosul": "Laboratuvar sorumlularının hazırladığı iş sağlığı ve güvenliği ile ilgili talimatlara uyulacak",
+     "sonuc": "Beyan formunu imzalamak",
+     "istisna": "",
+     "alinti": "Laboratuvar sorumlularının hazırladığı iş sağlığı ve güvenliği ile ilgili talimatlara uyacağına dair beyan formunu imzalamak"
+    },
+    {
+     "kime": "ITÜ Dışından Hizmet Alınan Kişi",
+     "kosul": "İş sağlığı ve güvenliği ile ilgili şartları yerine getirdiği gösterilecek",
+     "sonuc": "Belgeleri yanında bulundurmak ve laboratuvar sorumlularına ibraz etmek",
+     "istisna": "",
+     "alinti": "İş sağlığı ve güvenliği ile ilgili şartları (KKD, detay eğitim, İSG eğitim vb.) yerine getirdiğini gösteren belgeleri yanında bulundurmak ve laboratuvar sorumlularına ibraz etmek"
+    },
+    {
+     "kime": "ITÜ Dışından Hizmet Alınan Kişi",
+     "kosul": "Kendi görev ve sorumluluk alanında tehlike/risk unsuru görmek",
+     "sonuc": "Laboratuvar yetkililerini haberdar etmek",
+     "istisna": "",
+     "alinti": "Kendi görev ve sorumluluk alanı içinde kalmalıdırlar ve tehlike/risk unsuru gördüklerinde laboratuvar yetkililerini haberdar etmelidirler"
+    },
+    {
+     "kime": "ITÜ Dışından Hizmet Alınan Kişi",
+     "kosul": "İTÜ Laboratuvar ve Uygulamalı Eğitim Çalışmaları Yönergesini imzalamak",
+     "sonuc": "Ad, soyad ve tarih bilgilerini içerecek şekilde \"okudum, anladım, kabul ediyorum\" ibaresiyle imzalamak ve Laboratuvar sorumlusuna teslim etmek",
+     "istisna": "",
+     "alinti": "\"İTÜ Laboratuvar ve Uygulamalı Eğitim Çalışmaları Yönergesini\", \"okudum, anladım, kabul ediyorum\" ad, soyad ve tarih bilgilerini içerecek şekilde imzalamalı ve Laboratuvar sorumlusuna teslim etmelidir"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Teknik iş yapmadan önce ne bilmem gerekiyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Eğitim sertifikamı kime göstermem lazım?",
+     "kural": 2
+    },
+    {
+     "soru": "Tehlikeli bir şey görürsem kimleri ararım?",
+     "kural": 4
+    },
+    {
+     "soru": "Yönergeyi onayladığımı nasıl gösteririm?",
+     "kural": 5
+    },
+    {
+     "soru": "Dışarıdan gelen bir işçi neyi belgelemek zorunda?",
+     "kural": 6
+    },
+    {
+     "soru": "SGK kaydı nasıl kanıtlanır?",
+     "kural": 7
+    },
+    {
+     "soru": "Talimatlara uyduğumu nasıl beyan ederim?",
+     "kural": 8
+    },
+    {
+     "soru": "Eğitim belgelerimi yanımda tutmalı mıyım?",
      "kural": 9
     }
    ]
@@ -2488,6 +2656,1221 @@
     {
      "soru": "nanomateryal kullanırken önlük giymek zorunlu mu?",
      "kural": 5
+    }
+   ]
+  },
+  "lab-isg-yonerge_madde_ek10": {
+   "hash": "26cb13eb4e68",
+   "etiket": "Ek 10",
+   "baslik": "EK-9 İSTANBUL TEKNİK ÜNİVERSİTESİ LABORATUVAR VE UYGULAMALI EĞİTİM ÇALIŞMALARI NÜKLEER VE ",
+   "kurallar": [
+    {
+     "kime": "herkes",
+     "kosul": "net bir fayda sağlamayan radyasyon uygulaması",
+     "sonuc": "izin verilmez",
+     "istisna": "",
+     "alinti": "net bir fayda sağlamayan hiçbir radyasyon uygulamasına izin verilmez."
+    },
+    {
+     "kime": "radyasyon ışınlaması gerektiren uygulamalar",
+     "kosul": "olası tüm ışınlamalar için",
+     "sonuc": "mümkün olan en düşüz dozun alınması sağlanır",
+     "istisna": "",
+     "alinti": "b) Radyasyon Uygulamasının Optimizasyonu: Radyasyon ışınlanması gerektiren uygulamalarda olası tüm ışınlanmalar için mümkün olan en düşük dozun alınması sağlanır."
+    },
+    {
+     "kime": "halk ve radyasyonla çalışanlar",
+     "kosul": "ilgili yönetmeliklerde verilen doz sınırları",
+     "sonuc": "aşılamaz",
+     "istisna": "",
+     "alinti": "Halk ve radyasyonla çalışanlar için ilgili yönetmeliklerde verilen doz sınırları aşılamaz."
+    },
+    {
+     "kime": "radyasyon görevlileri",
+     "kosul": "ardışık beş yılın ortalaması",
+     "sonuc": "etkin doz 20 mSv'i geçemez",
+     "istisna": "",
+     "alinti": "Radyasyon görevlileri için etkin doz ardışık beş yılın ortalaması 20 mSvw'i, herhangi bir yılda ise 50 mSvw'i geçemez."
+    },
+    {
+     "kime": "radyasyon görevlileri",
+     "kosul": "herhangi bir yılda",
+     "sonuc": "etkin doz 50 mSv'i geçemez",
+     "istisna": "",
+     "alinti": "Radyasyon görevlileri için etkin doz ardışık beş yılın ortalaması 20 mSvw'i, herhangi bir yılda ise 50 mSvw'i geçemez."
+    },
+    {
+     "kime": "radyasyon görevlileri",
+     "kosul": "el ve ayak veya cilt",
+     "sonuc": "yıllık eşdeğer doz sınırı 500 mSv",
+     "istisna": "",
+     "alinti": "El ve ayak veya cilt için yıllık eşdeğer doz sınırı 500 mSv, göz merceği için 150 mSv'dir."
+    },
+    {
+     "kime": "radyasyon görevlileri",
+     "kosul": "göz merceği",
+     "sonuc": "yıllık eşdeğer doz sınırı 150 mSv",
+     "istisna": "",
+     "alinti": "El ve ayak veya cilt için yıllık eşdeğer doz sınırı 500 mSv, göz merceği için 150 mSv'dir."
+    },
+    {
+     "kime": "toplum üyesi kişiler",
+     "kosul": "yılda",
+     "sonuc": "etkin doz 1 mSv'i geçemez",
+     "istisna": "",
+     "alinti": "Toplum üyesi kişiler için etkin doz yılda I mSwi geçemez."
+    },
+    {
+     "kime": "toplum üyesi kişiler",
+     "kosul": "özel durumlarda",
+     "sonuc": "ardışık beş yılın ortalaması 1 mSv olmak üzere yılda 5 mSv'e kadar izin verilir",
+     "istisna": "",
+     "alinti": "Özel durumlarda; ardışık beş yılın ortalaması I mSv olmak üzere yılda 5 mSvw'e kadar izin verilir."
+    },
+    {
+     "kime": "toplum üyesi kişiler",
+     "kosul": "cilt",
+     "sonuc": "yıllık eşdeğer doz sınırı 50 mSv",
+     "istisna": "",
+     "alinti": "Cilt için yıllık eşdeğer doz sınırı 50 mSv, göz merceği için 15 mSvw'dir."
+    },
+    {
+     "kime": "toplum üyesi kişiler",
+     "kosul": "göz merceği",
+     "sonuc": "yıllık eşdeğer doz sınırı 15 mSv",
+     "istisna": "",
+     "alinti": "Cilt için yıllık eşdeğer doz sınırı 50 mSv, göz merceği için 15 mSvw'dir."
+    },
+    {
+     "kime": "18 yaşından küçükler",
+     "kosul": "eğitim ve araştırma amaçlı dahi de olsa radyoaktif madde ve kaynaklarla ve radyasyon alanlarında",
+     "sonuc": "asla çalıştırılmamalıdır",
+     "istisna": "",
+     "alinti": "18 yaşından küçükler, eğitim ve araştırma amaçlı dahi de olsa radyoaktif madde ve kaynaklarla ve radyasyon alanlarında asla çalıştırılmamalıdır."
+    },
+    {
+     "kime": "radyasyon kaynaklarının kullanılmasını gerektiren stajyerler ve öğrenciler",
+     "kosul": "herhangi bir yılda",
+     "sonuc": "etkin doz 6 mSv'i geçmemesi",
+     "istisna": "",
+     "alinti": "Eğitimleri radyasyon kaynaklarının kullanılmasını gerektiren stajyerler ve öğrenciler için etkin dozun, herhangi bir yılda 6 mSvw'i geçmemesi"
+    },
+    {
+     "kime": "radyasyon kaynaklarının kullanılmasını gerektiren stajyerler ve öğrenciler",
+     "kosul": "el, ayak veya deri",
+     "sonuc": "yıllık eşdeğer doz sınırı 150 mSv",
+     "istisna": "",
+     "alinti": "Ancak el, ayak veya deri için yıllık eşdeğer doz sınırı 150 mSv, göz merceği için 50 mSvw'dir."
+    },
+    {
+     "kime": "radyasyon kaynaklarının kullanılmasını gerektiren stajyerler ve öğrenciler",
+     "kosul": "göz merceği",
+     "sonuc": "yıllık eşdeğer doz sınırı 50 mSv",
+     "istisna": "",
+     "alinti": "Ancak el, ayak veya deri için yıllık eşdeğer doz sınırı 150 mSv, göz merceği için 50 mSvw'dir."
+    },
+    {
+     "kime": "radyasyon uygulamaları",
+     "kosul": "",
+     "sonuc": "bilinçli ve kontrollü olarak kullanıldığı yasal düzenlemelere tabi tutulur",
+     "istisna": "",
+     "alinti": "EK-9 İSTANBUL TEKNİK ÜNİVERSİTESİ LABORATUVAR VE UYGULAMALI EĞİTİM ÇALIŞMALARI NÜKLEER VE RADYOAKTİF KAYNAKLAR İLE ÇALIŞMALARDA İŞ SAĞLIĞI VE GÜVENLİĞİ (İYONLAŞTIRICI RADYASYONLA GÜVENLİ ÇALIŞMA KILAVUZU) Yasal Dayanak ve Gerekçe Radyasyon uygulamaları, iyonlaştırıcı radyasyonun bilinçli ve kontrollü olarak kullanıldığı yasal düzenlemelere tabii faaliyetlerdir."
+    },
+    {
+     "kime": "düzenlemeler",
+     "kosul": "",
+     "sonuc": "mesleki, tıbbi ve toplum ışınlanmalarına karşı radyasyondan korunmanın ve radyoaktif kaynakların güvenliğinin sağlanmasına ilişkin kural ve standartları kapsar",
+     "istisna": "",
+     "alinti": "Bu düzenlemeler; mesleki, tıbbi ve toplum ışınlanmalarına karşı radyasyondan korunmanın ve radyoaktif kaynakların güvenliğinin sağlanmasına ilişkin kural ve standartları kapsar."
+    },
+    {
+     "kime": "radyasyonun güvenli kullanımı",
+     "kosul": "",
+     "sonuc": "bilimsel, teknik ve idari gereklilikleri belirler",
+     "istisna": "",
+     "alinti": "Ayrıca, radyasyonun güvenli kullanımına yönelik bilimsel, teknik ve idari gereklilikleri belirler."
+    },
+    {
+     "kime": "i̇yonlaştırıcı radyasyon ve radyoaktif kaynaklarla çalışma",
+     "kosul": "",
+     "sonuc": "2690 sayılı Türkiye Atom Enerjisi Kurumu (TAEK) Kanunu gereğince iyonlaştırıcı radyasyonun ve radyoaktif maddelerin güvenli kullanımına ilişkin düzenleme, yetkilendirme ve denetleme faaliyetleri kapsamında ele alınır",
+     "istisna": "",
+     "alinti": "İyonlaştırıcı radyasyon ve radyoaktif kaynaklarla çalışma, 2690 sayılı Türkiye Atom Enerjisi Kurumu (TAEK) Kanunu gereğince iyonlaştırıcı radyasyonun ve radyoaktif maddelerin güvenli kullanımına ilişkin düzenleme, yetkilendirme ve denetleme faaliyetleri kapsamındadır."
+    },
+    {
+     "kime": "üniversitedeki eğitim ve araştırma amacıyla yapılan iyonlaştırıcı radyasyon uygulamaları, radyoaktif madde ve kaynak kullanımı",
+     "kosul": "",
+     "sonuc": "yasal çerçeveye göre belirlenir",
+     "istisna": "",
+     "alinti": "Üniversitemizdeki eğitim ve araştırma amacıyla yapılan iyonlaştırıcı radyasyon uygulamaları, radyoaktif madde ve kaynak kullanımı da bu yasal çerçeveye göre belirlenmiştir."
+    },
+    {
+     "kime": "i̇yonlaştırıcı radyasyon kaynakları ile çalışma",
+     "kosul": "",
+     "sonuc": "iş sağlığı ve güvenliği açısından yasal bir çerçevede olması ve yapılacak tüm faaliyetlerin bu kanun kapsamında ele alınması gerekir",
+     "istisna": "",
+     "alinti": "6331 sayılı İş Sağlığı ve Güvenliği Kanunu gereğince, iyonlaştırıcı radyasyon kaynakları ile çalışmanın, iş sağlığı ve güvenliği açısından da yasal bir çerçevede olması ve yapılacak tüm faaliyetlerin bu kanun kapsamında ele alınması gerekmektedir."
+    },
+    {
+     "kime": "sorumlu öğretim üyesi ve/veya lisans sahibi",
+     "kosul": "",
+     "sonuc": "gerekli önlemlerin alınması, radyoaktif atık yönetiminin sağlanması ve aşağıda tanımlanan prensiplere uygun bir çalışma sistemi oluşturulması",
+     "istisna": "",
+     "alinti": "Temel Prensipler Üniversite sınırları içinde eğitim veya araştırma amacıyla yapılan iyonlaştırıcı radyasyon uygulamalarında gerekli önlemlerin alınması, radyoaktif atık yönetiminin sağlanması ve aşağıda tanımlanan prensiplere uygun bir çalışma sistemi oluşturulması sorumlu öğretim üyesi ve/veya lisans sahibinin sorumluluğundadır."
+    },
+    {
+     "kime": "radyasyondan korunmaya ilişkin uygulama ve önlemler",
+     "kosul": "",
+     "sonuc": "aşağıda belirtilen üç temel ilkeye göre düzenlenmelidir",
+     "istisna": "",
+     "alinti": "(1) Radyasyondan korunmaya ilişkin uygulama ve önlemler aşağıda belirtilen üç temel ilkeye göre düzenlenmelidir."
+    },
+    {
+     "kime": "radyasyon görevlileri ve toplum üyesi kişiler",
+     "kosul": "",
+     "sonuc": "uluslararası standartlara uygun olarak TAEK tarafından belirlenmiş yasal doz sınırlarını aşmaz",
+     "istisna": "",
+     "alinti": "Radyasyon görevlileri ve toplum üyesi kişiler için yıllık doz sınırları, uluslararası standartlara uygun olarak TAEK tarafından belirlenmiş yasal doz sınırlarını geçmemesi (Yıllık toplam doz aynı yıl içindeki dış ışınlama ile iç ışınlamadan alınan dozların toplamıdır."
+    },
+    {
+     "kime": "kişi",
+     "kosul": "eğitim ve araştırma amaçlı kaynakların kullanımı ve uygulamaları",
+     "sonuc": "sınırların üzerinde radyasyon dozuna maruz kalmasına izin verilmez",
+     "istisna": "",
+     "alinti": "(4) Kişilerin eğitim ve araştırma amaçlı kaynakların kullanımı ve uygulamalarından dolayı, bu sınırların üzerinde radyasyon dozuna maruz kalmalarına izin verilmemelidir,"
+    },
+    {
+     "kime": "hamileliği raporlanmış çalışan ve öğrenci",
+     "kosul": "ilişki yönetmeliklerde belirtilen koşullarda ve alanlarda",
+     "sonuc": "çalıştırılabilir",
+     "istisna": "",
+     "alinti": "(5) Hamileliği raporlanmış olan çalışanların ve öğrencilerin ilgili yönetmeliklerde (Radyasyon Güvenliği Tüzüğü, Radyasyon Güvenliği Yönetmeliği) belirtilen koşullarda ve alanlarda çalıştırılması,"
+    },
+    {
+     "kime": "emzirme döneminde bulunan çalışan",
+     "kosul": "radyoaktif madde veya serbest radikallerin solunum veya sindirim sistemine geçebileceği alanlarda",
+     "sonuc": "çalıştırılmamalıdır",
+     "istisna": "",
+     "alinti": "(6) Emzirme döneminde bulunan çalışanların radyoaktif madde veya serbest radikallerin solunum veya sindirim sistemine geçebileceği alanlarda çalıştırılmaması,"
+    },
+    {
+     "kime": "faaliyet yapan kurum",
+     "kosul": "Radyasyon Güvenliği Tüzüğü ve Radyasyon Güvenliği Yönetmeliği'nde tanımlanmış faaliyetler",
+     "sonuc": "TAEK'ten lisans alınmalı ve lisans yükümlülüklerine uyulmalıdır",
+     "istisna": "",
+     "alinti": "(7) Radyasyon Güvenliği Tüzüğü ve Radyasyon Güvenliği Yönetmeliği'nde tanımlanmış faaliyetler için TAEK”den lisans alınması ve lisans yükümlüklerine uyulması,"
+    },
+    {
+     "kime": "i̇yonlaştırıcı radyasyon uygulaması, radyoaktif madde ve kaynak kullanan",
+     "kosul": "TAEK tarafından belirlenmiş gereklilikler",
+     "sonuc": "uyulmalıdır",
+     "istisna": "",
+     "alinti": "(8) İyonlaştırıcı radyasyon uygulamaları, radyoaktif madde ve kaynak kullanımı hakkında TAEK tarafından belirlenmiş gerekliliklere ouyulmalıdır, (güncellenme yapılması gerekmeketedir)"
+    },
+    {
+     "kime": "ITÜ bünyesinde eğitim, araştırma, geliştirme ve hizmet amaçlı iyonlaştırıcı radyasyon kaynaklarını/cihazlarını bulunduran, kullanan, taşıyan, depolayan, imal eden, ithal ve ihraç eden",
+     "kosul": "",
+     "sonuc": "TAEK'e bildirilmeli ve kayıtları tutulmalıdır",
+     "istisna": "",
+     "alinti": "(9) İTÜ bünyesinde gerçekleştirilen eğitim, araştırma, geliştirme ve hizmet amaçlı; iyonlaştırıcı radyasyon kaynaklarını/cihazlarını bulundurma, kullanma, taşıma, depolama, imal etme, ithal ve ihraç etme faaliyetleri TAEK”e bildirilmeli ve kayıtları tutulmalıdır,"
+    },
+    {
+     "kime": "eğitim ve araştırma faaliyetleri yapan",
+     "kosul": "çevre, insan ve toplum için iyonlaştırıcı radyasyonun zararlı etkileri",
+     "sonuc": "gerekli tüm önlemler alınmalıdır",
+     "istisna": "",
+     "alinti": "(10) Eğitim ve araştırma faaliyetlerinde çevre, insan ve toplum için iyonlaştırıcı radyasyonun zararlı etkilerine karşı gerekli tüm önlemler alınmalıdır,"
+    },
+    {
+     "kime": "radyoaktif madde ve kaynaklar ile eğitim ve araştırma faaliyetleri yapan",
+     "kosul": "i̇yonlaştırıcı radyasyonun güvenli kullanımı, işletilmesi, depolanması ve ilgili faaliyetlerin düzenleyici kontrolden çıkarılmasına kadar tüm aşamalar",
+     "sonuc": "çalışma kuralları hazırlanmalıdır",
+     "istisna": "",
+     "alinti": "(11) Radyoaktif madde ve kaynaklar ile yapılan eğitim ve araştırma faaliyetlerinde iyonlaştırıcı radyasyonun güvenli kullanımı, işletilmesi, depolanması ve ilgili faaliyetlerin düzenleyici kontrolden çıkarılmasına kadar tüm aşamalar için çalışma kurallarının hazırlanmalıdır,"
+    },
+    {
+     "kime": "radyasyon ölçme ve izlenmesi yapan",
+     "kosul": "",
+     "sonuc": "uygun cihaz ve ekipman sağlanmalı, düzenli test ve kalibrasyonları yapılmalı ve kayıtları tutulmalıdır",
+     "istisna": "",
+     "alinti": "(12) Radyasyon ölçme ve izlenmesine uygun cihaz ve ekipmanlar sağlanmalı ve bunların düzenli olarak test ve kalibrasyonları yapılmalı ve kayıtları tutulmalıdır,"
+    },
+    {
+     "kime": "radyoaktif madde ve radyasyon kaynakları sahibi",
+     "kosul": "",
+     "sonuc": "envanter çıkarılmalı, kayıt altına alınmalı, düzenli aralıklarla sayılmalı ve kontrol edilmelidir",
+     "istisna": "",
+     "alinti": "(13) Radyoaktif madde ve radyasyon kaynaklarının envanterleri çıkarılmalı, kayıt altına alınmalı, düzenli aralıklarla sayılmalı ve kontrol edilmelidir,"
+    },
+    {
+     "kime": "eğitim ve araştırma faaliyetleri yapan",
+     "kosul": "TAEK tarafından belirlenmiş yıllık üst limitler aşılmayacak şekilde",
+     "sonuc": "sağlanabilecek en düşük doz sınırları belirlenerek çalışma yapılmalıdır",
+     "istisna": "",
+     "alinti": "(14) Eğitim ve araştırma faaliyetleri sırasında TAEK tarafından belirlenmiş yıllık üst limitler aşılmayacak şekilde sağlanabilecek en düşük doz sınırları belirlenerek çalışma yapılmalıdır,"
+    },
+    {
+     "kime": "eğitim ve araştırma faaliyetleri yapan",
+     "kosul": "çalışma limitlerinin aşılması veya olası bir acil durum",
+     "sonuc": "acil durum planları hazırlanmalıdır",
+     "istisna": "",
+     "alinti": "(15) Bu çalışma limitlerinin aşılması veya olası bir acil durumda uygulanmak üzere acil durum planları hazırlanmalıdır,"
+    },
+    {
+     "kime": "lisans koşullarına, yasal mevzuata ve iş sağlığı ve güvenliği kriterlerine uymayan süreç veya kişiler",
+     "kosul": "",
+     "sonuc": "ilişki fakülte/enstitü işveren vekiline/birim amirine bildirilmelidir",
+     "istisna": "",
+     "alinti": "(16) Lisans koşullarına, yasal mevzuata ve iş sağlığı ve güvenliği kriterlerine uymayan süreç veya kişilerin ilgili fakülte/enstitü işveren vekiline/birim amirine bildirilmelidir,"
+    },
+    {
+     "kime": "çalışma alanında bulunan",
+     "kosul": "çalışma sınırlarının üzerinde radyasyona maruz kalınması durumunda",
+     "sonuc": "korunma amacıyla kullanılacak malzeme ve ekipmanlar çalışma alanında bulundurulmalıdır",
+     "istisna": "",
+     "alinti": "(17) Çalışma sınırlarının üzerinde radyasyona maruz kalınması durumunda korunma amacıyla kullanılacak malzeme ve ekipmanlar çalışma alanında bulundurulmalıdır,"
+    },
+    {
+     "kime": "radyasyon cihazları ve radyoaktif madde bulundurulan/kullanılan faaliyetler yapan",
+     "kosul": "yangın, deprem, sel, su basması, patlama, radyoaktif maddenin çalışma alanı dışında kontaminasyona/bulaşmaya sebep olacak şekilde dökülmesi, çalışanların vücuduna bulaşması, radyoaktif maddenin kaybolması veya çalınması, öğrenci/stajer/personel eğitiminin yetersizliği ve kullanılan cihaza/uygulamaya özel diğer radyasyon acil durumları",
+     "sonuc": "raporlanmalı ve TAEK'e bildirilmelidir",
+     "istisna": "",
+     "alinti": "(18) Radyasyon cihazları ve radyoaktif madde bulundurulan/kullanılan faaliyetler sırasında gerçekleşebilecek; yangın, deprem, sel, su basması patlama, kullanılan radyoaktif maddenin çalışma alanı dışında kontaminasyona/ bulaşmaya sebep olacak şekilde dökülmesi, çalışanların vucüduna bulaşması, radyoaktif maddenin kaybolması veya çalınması, öğrenci/stajer/personel eğitiminin yetersizliğinden ve kullanılan cihaza/uygulamaya özel diğer radyasyon acil durumlarının raporlanması ve TAEK'”e bildirilmesi,"
+    },
+    {
+     "kime": "i̇yonlaştırıcı radyasyonla çalışılan laboratuvar",
+     "kosul": "",
+     "sonuc": "gerekli alt yapı oluşturulmalı, personel ve/veya öğrencilerin yetki, görev ve sorumlulukları belirlenmeli, gerekli eğitimler verilmeli, periyodik aralıklarla güvenlik değerlendirmesi yapılarak gerekli önlemler alınmalıdır",
+     "istisna": "",
+     "alinti": "(19) İyonlaştırıcı radyasyonla çalışılan laboratuvarda gerek personel gerekse ekipman açısından gerekli alt yapı oluşturulmalı, kalite yönetimi sistemi çerçevesinde personel ve/veya öğrencilerin yetki, görev ve sorumlulukları belirlenmeli, gerekli eğitimler verilmeli, periyodik aralıklarla güvenlik değerlendirmesi yapılarak gerekli önlemler alınmalıdır,"
+    },
+    {
+     "kime": "öğrenci, akademik ve idari personel ve stajerler",
+     "kosul": "eğitim ve araştırma faaliyetlerinde bulunacak",
+     "sonuc": "aşağıdaki iş başı eğitimleri periyodik olarak verilmeli ve bu eğitimler kayıt altına alınmalıdır",
+     "istisna": "",
+     "alinti": "(20) Eğitim ve araştırma faaliyetlerinde bulunacak öğrenci, akademik ve idari personel ve stajerlere aşağıdaki iş başı eğitimleri periyodik olarak verilmeli ve bu eğitimler kayıt altına alınmalıdır."
+    },
+    {
+     "kime": "öğrenci, stajer, akademik ve idari personel",
+     "kosul": "radyoaktif madde ve radyoaktif kaynaklarla gerçekleştirilen eğitim ve araştırma faaliyetlerinde bulunan",
+     "sonuc": "bu faaliyetlerden doğan radyoaktif tehlikelerden kendilerini ve başkalarını koruma sorumluluğu vardır",
+     "istisna": "",
+     "alinti": "Radyoaktif madde ve radyoaktif kaynaklarla gerçekleştirilen eğitim ve araştırma faaliyetlerinde bulunan kişiler, bu faaliyetlerden doğan radyoaktif tehlikelerden kendilerini ve başkalarını koruma sorumluluğu vardır."
+    },
+    {
+     "kime": "öğrenci, stajer, akademik ve idari personel",
+     "kosul": "radyoaktif madde ve kaynakların bulunduğu, kullanıldığı, depolandığı laboratuvarlarda ve alanlarda çalışırken",
+     "sonuc": "aşağıdaki temel çalışma kurallarına uymalı ve bu kurallar herkesin görebileceği şekilde laboratuvarlarda bulundurulmalıdır",
+     "istisna": "",
+     "alinti": "Eğitim ve araştırma faaliyetlerinde bulunan öğrenci, stajer, akademik ve idari personel; radyoaktif madde ve kaynakların bulunduğu, kullanıldığı, depolandığı laboratuvarlarda ve alanlarda çalışırken aşağıdaki temel çalışma kurallarına uymalı ve bu kurallar herkesin görebileceği şekilde laboratuvarlarda bulundurulmalıdır."
+    },
+    {
+     "kime": "hiçbiri",
+     "kosul": "radyoaktif madde ve kaynakların bulunduğu, kullanıldığı, depolandığı laboratuvarlarda ve alanlarda çalışırken",
+     "sonuc": "gıda bulundurmak ve yemek yemek, sakız çiğnemek, su da dahil olmak üzere içecek içmek, sigara içmek, kişisel eşya bulundurmak, kozmetik uygulamaları ve her tür kontak lens kullanımı yasaktır",
+     "istisna": "",
+     "alinti": "(1) Gıda bulundurmak ve yemek yemek, sakız çiğnemek, su da dahil olmak üzere içecek içmek, sigara içmek, kişisel eşya bulundurmak, kozmetik uygulamaları ve her tür kontak lens kullanımı yasaktır."
+    },
+    {
+     "kime": "görevli olmayan kişiler",
+     "kosul": "laboratuara giriş çıkışları",
+     "sonuc": "önlenmelidir",
+     "istisna": "",
+     "alinti": "(2) Görevli olmayan kişilerin laboratuara giriş çıkışları önlenmelidir."
+    },
+    {
+     "kime": "lisans sahibi/laboratuvar sorumlusu",
+     "kosul": "radyasyon alanları ve çalışma koşulları; radyasyon alanlarında yapılacak radyasyon ölçümlerinin değerlendirilmesi sonucuna göre",
+     "sonuc": "radyasyon kaynaklarının özelliklerine, riskin büyüklüğüne ve çalışma koşullarına uygun olarak sınıflandırılmalı ve buralarda çalışacak personel belirlenmelidir",
+     "istisna": "",
+     "alinti": "(3) Radyasyon alanları ve çalışma koşulları; radyasyon alanlarında yapılacak radyasyon ölçümlerinin değerlendirilmesi sonucuna göre lisans sahibi/laboratuvar sorumlusu tarafından, radyasyon kaynaklarının özelliklerine, riskin büyüklüğüne ve çalışma koşullarına uygun olarak sınıflandırılmalı ve buralarda çalışacak personel belirlenmelidir."
+    },
+    {
+     "kime": "alanlar",
+     "kosul": "maruz kalınacak yıllık dozun I mSv değerini geçme olasılığı bulunan",
+     "sonuc": "radyasyon alanı olarak tanımlanır ve radyasyon düzeylerine göre denetimli alanlar ve gözetimli alanlar olarak tanımlanır",
+     "istisna": "",
+     "alinti": "(4) Maruz kalınacak yıllık dozun I mSv değerini geçme olasılığı bulunan alanlar radyasyon alanı olarak tanımlanır ve radyasyon düzeylerine göre denetimli alanlar ve gözetimli alanlar olarak tanımlanır."
+    },
+    {
+     "kime": "alanlar",
+     "kosul": "radyasyon görevlileri için yıllık doz sınırlarının 1/20'sinin aşılma olasılığının olduğu, 3/10*unun aşılması beklenmeyen, kişisel doz ölçümünü gerektirmeyen fakat çevresel radyasyonun izlenmesini gerektiren",
+     "sonuc": "gözetimli alan olarak tanımlanır",
+     "istisna": "",
+     "alinti": "(5) Gözetimli Alanlar: Radyasyon görevlileri için yıllık doz sınırlarının 1/20'sinin aşılma olasılığının olduğu, 3/10*unun aşılması beklenmeyen, kişisel doz ölçümünü gerektirmeyen fakat çevresel radyasyonun izlenmesini gerektiren alanlardır."
+    },
+    {
+     "kime": "alanlar",
+     "kosul": "radyasyon görevlilerinin giriş ve çıkışlarının özel denetime, çalışmalarının radyasyondan korunma bakımından özel kurallara bağlı olduğu ve görevi gereği radyasyon ile çalışan kişilerin ardışık beş yılın ortalama yıllık doz sınırlarının 3/10*undan fazla radyasyon dozuna maruz kalabileceği",
+     "sonuc": "denetimli alan olarak tanımlanır",
+     "istisna": "",
+     "alinti": "(6) Denetimli Alanlar: Radyasyon görevlilerinin giriş ve çıkışlarının özel denetime, çalışmalarının radyasyondan korunma bakımından özel kurallara bağlı olduğu ve görevi gereği radyasyon ile çalışan kişilerin ardışık beş yılın ortalama yıllık doz sınırlarının 3/10*undan fazla radyasyon dozuna maruz kalabilecekleri alanlardır."
+    },
+    {
+     "kime": "çalışma koşulu",
+     "kosul": "gerçekleştirilecek faaliyet ve görev koşulları gereği yıllık 6 mSv'den daha fazla etkin doza veya göz merceği, cilt, el ve ayaklar için yıllık eşdeğer doz sınırlarının 3/10*undan daha fazla doza maruz kalma olasığı bulunan",
+     "sonuc": "çalışma koşulu (A) olarak sınıflandırılır",
+     "istisna": "",
+     "alinti": "(7) Gerçekleştirilecek faaliyet ve görev koşulları gereği yıllık 6 mSv'den daha fazla etkin doza veya göz merceği, cilt, el ve ayaklar için yıllık eşdeğer doz sınırlarının 3/10*undan daha fazla doza maruz kalma olasığı bulunan çalışma koşulu (A), çalışma koşulu A'da verilen değerleri aşmayacak şekilde radyasyon dozuna maruz kalma olasılığı bulunan çalışma koşulu (B) olarak sınıflandırılır."
+    },
+    {
+     "kime": "çalışma koşulu",
+     "kosul": "çalışma koşulu A'da verilen değerleri aşmayacak şekilde radyasyon dozuna maruz kalma olasılığı bulunan",
+     "sonuc": "çalışma koşulu (B) olarak sınıflandırılır",
+     "istisna": "",
+     "alinti": "(7) Gerçekleştirilecek faaliyet ve görev koşulları gereği yıllık 6 mSv'den daha fazla etkin doza veya göz merceği, cilt, el ve ayaklar için yıllık eşdeğer doz sınırlarının 3/10*undan daha fazla doza maruz kalma olasığı bulunan çalışma koşulu (A), çalışma koşulu A'da verilen değerleri aşmayacak şekilde radyasyon dozuna maruz kalma olasılığı bulunan çalışma koşulu (B) olarak sınıflandırılır."
+    },
+    {
+     "kime": "çalışma koşulu A durumunda görev yapan kişiler",
+     "kosul": "",
+     "sonuc": "kişisel dozimetre kullanması ve dozimetre değerlendirme sonuçlarının merkezi doz kayıt sistemine işlenmesi zorunludur",
+     "istisna": "",
+     "alinti": "(8) Çalışma Koşulu A durumunda görev yapan kişilerin, kişisel dozimetre kullanması ve dozimetre değerlendirme sonuçlarının merkezi doz kayıt sistemine işlenmesi zorunludur."
+    },
+    {
+     "kime": "hiçbiri",
+     "kosul": "radyasyon alanı ve çalışma koşullarına göre zorunlu olan ve/veya olmayan",
+     "sonuc": "kişisel dozimetre, dozimetre ve radyasyon ölçüm cihazlarının bulundurulmalı, kullanımı kontrol edilmedir",
+     "istisna": "",
+     "alinti": "(9) Radyasyon alanı ve çalışma koşullarına göre zorunlu olan ve/veya olmayan kişisel dozimetre, dozimetre ve radyasyon ölçüm cihazlarının bulundurulmalı, kullanımı kontrol edilmedir."
+    },
+    {
+     "kime": "öğrenci, akademik ve idari personel ve stajerler",
+     "kosul": "eğitim ve araştırma faaliyetlerinde bulunacak",
+     "sonuc": "temelradyasyon fiziği eğitimi periyodik olarak verilmeli ve kayıt altına alınmalıdır",
+     "istisna": "",
+     "alinti": "e Temelradyasyon fiziği"
+    },
+    {
+     "kime": "öğrenci, akademik ve idari personel ve stajerler",
+     "kosul": "eğitim ve araştırma faaliyetlerinde bulunacak",
+     "sonuc": "iyonize radyasyonun özellikleri eğitimi periyodik olarak verilmeli ve kayıt altına alınmalıdır",
+     "istisna": "",
+     "alinti": "e İyonize radyasyonun özellikleri"
+    },
+    {
+     "kime": "öğrenci, akademik ve idari personel ve stajerler",
+     "kosul": "eğitim ve araştırma faaliyetlerinde bulunacak",
+     "sonuc": "iç ve dış radyasyon tehlikesi eğitimi periyodik olarak verilmeli ve kayıt altına alınmalıdır",
+     "istisna": "",
+     "alinti": "e İç ve dış radyasyon tehlikesi"
+    },
+    {
+     "kime": "öğrenci, akademik ve idari personel ve stajerler",
+     "kosul": "eğitim ve araştırma faaliyetlerinde bulunacak",
+     "sonuc": "radyasyon tespiti ve ölçümü eğitimi periyodik olarak verilmeli ve kayıt altına alınmalıdır",
+     "istisna": "",
+     "alinti": "e Radyasyon tespiti ve ölçümü"
+    },
+    {
+     "kime": "öğrenci, akademik ve idari personel ve stajerler",
+     "kosul": "eğitim ve araştırma faaliyetlerinde bulunacak",
+     "sonuc": "radyasyonla güvenli çalışma teknikleri eğitimi periyodik olarak verilmeli ve kayıt altına alınmalıdır",
+     "istisna": "",
+     "alinti": "e Radyasyonla güvenli çalışma teknikleri"
+    },
+    {
+     "kime": "öğrenci, akademik ve idari personel ve stajerler",
+     "kosul": "eğitim ve araştırma faaliyetlerinde bulunacak",
+     "sonuc": "dekontaminasyon ve acil durum prosedürleri eğitimi periyodik olarak verilmeli ve kayıt altına alınmalıdır",
+     "istisna": "",
+     "alinti": "e Dekontaminasyon ve acil durum prosedürleri"
+    },
+    {
+     "kime": "öğrenci, akademik ve idari personel ve stajerler",
+     "kosul": "eğitim ve araştırma faaliyetlerinde bulunacak",
+     "sonuc": "radyoaktifatık idaresi eğitimi periyodik olarak verilmeli ve kayıt altına alınmalıdır",
+     "istisna": "",
+     "alinti": "e Radyoaktifatık idaresi"
+    },
+    {
+     "kime": "öğrenci, akademik ve idari personel ve stajerler",
+     "kosul": "eğitim ve araştırma faaliyetlerinde bulunacak",
+     "sonuc": "genel laboratuvar güvenliği eğitimi periyodik olarak verilmeli ve kayıt altına alınmalıdır",
+     "istisna": "",
+     "alinti": "e Genel laboraruvar güvenliği"
+    },
+    {
+     "kime": "öğrenci, akademik ve idari personel ve stajerler",
+     "kosul": "eğitim ve araştırma faaliyetlerinde bulunacak",
+     "sonuc": "iyonlaştırıcı radyasyonun biyolojik özellikleri eğitimi periyodik olarak verilmeli ve kayıt altına alınmalıdır",
+     "istisna": "",
+     "alinti": "e İyonlaştırıcı radyasyonun biyolojik özellikleri"
+    },
+    {
+     "kime": "öğrenci, akademik ve idari personel ve stajerler",
+     "kosul": "eğitim ve araştırma faaliyetlerinde bulunacak",
+     "sonuc": "radyasyon ve radyoaktif madde kullanımı ile ilgili yasal mevzuat eğitimi periyodik olarak verilmeli ve kayıt altına alınmalıdır",
+     "istisna": "",
+     "alinti": "e Radyasyon ve radyoaktif madde kullanımı ile ilgili yasal mevzuat"
+    },
+    {
+     "kime": "öğrenci, akademik ve idari personel ve stajerler",
+     "kosul": "eğitim ve araştırma faaliyetlerinde bulunacak",
+     "sonuc": "radyasyon hesaplamaları eğitimi periyodik olarak verilmeli ve kayıt altına alınmalıdır",
+     "istisna": "",
+     "alinti": "e Radyasyon hesaplamaları"
+    },
+    {
+     "kime": "öğrenci, akademik ve idari personel ve stajerler",
+     "kosul": "eğitim ve araştırma faaliyetlerinde bulunacak",
+     "sonuc": "temel iş sağlığı ve güvenliği eğitimi periyodik olarak verilmeli ve kayıt altına alınmalıdır",
+     "istisna": "",
+     "alinti": "e Temel İş sağlığı ve güvenliği eğitimi"
+    },
+    {
+     "kime": "öğrenci, akademik ve idari personel ve stajerler",
+     "kosul": "eğitim ve araştırma faaliyetlerinde bulunacak",
+     "sonuc": "temel çalışma ilke ve kuralları eğitimi periyodik olarak verilmeli ve kayıt altına alınmalıdır",
+     "istisna": "",
+     "alinti": "Temel Çalışma İlke ve Kuralları"
+    },
+    {
+     "kime": "radyoaktif madde ve radyoaktif kaynaklarla gerçekleştirilen eğitim ve araştırma faaliyetlerinde bulunan kişiler",
+     "kosul": "bu faaliyetlerden doğan radyoaktif tehlikelerden kendilerini ve başkalarını koruma",
+     "sonuc": "sorumluluğu vardır",
+     "istisna": "",
+     "alinti": "Radyoaktif madde ve radyoaktif kaynaklarla gerçekleştirilen eğitim ve araştırma faaliyetlerinde bulunan kişiler, bu faaliyetlerden doğan radyoaktif tehlikelerden kendilerini ve başkalarını koruma sorumluluğu vardır."
+    },
+    {
+     "kime": "radyoaktif kaynaklarla çalışan öğrenci, akademik personel, idari personel ve stajyerler",
+     "kosul": "",
+     "sonuc": "temel çalışma kuralları ile birlikte belirtilen kurallara uymalıdır",
+     "istisna": "",
+     "alinti": "Eğitim ve araştırma faaliyetlerinde bulunan öğrenci, akademik personel, idari personel ve stajyerler kapalı radyoaktif kaynaklarla çalışırken temel çalışma kuralları ile birlikte aşağıdaki kurallara da uymalıdır;"
+    },
+    {
+     "kime": "radyoaktif kaynaklarla çalışan öğrenci, akademik personel, idari personel ve stajyerler",
+     "kosul": "",
+     "sonuc": "radyoaktif kaynakların ilgili laboratuvar / birimden çıkarılması yasaktır",
+     "istisna": "",
+     "alinti": "(1) Radyoaktif kaynakların ilgili laboratuvar / birimden çıkarılması yasaktır."
+    },
+    {
+     "kime": "radyoaktif kaynaklarla çalışan öğrenci, akademik personel, idari personel ve stajyerler",
+     "kosul": "",
+     "sonuc": "radyoaktif kaynaklar emniyet için kilitli dolap ve/veya odada bulundurulmalıdır",
+     "istisna": "",
+     "alinti": "(2) Radyoaktif kaynaklar emniyet için kilitli dolap ve/veya odada bulundurulmalıdır."
+    },
+    {
+     "kime": "radyoaktif kaynaklarla çalışan öğrenci, akademik personel, idari personel ve stajyerler",
+     "kosul": "",
+     "sonuc": "kapalı radyoaktif kaynaklar sayılmalıdır",
+     "istisna": "",
+     "alinti": "(3) Günlük çalışma sonrası kapalı radyoaktif kaynaklar sayılmalıdır."
+    },
+    {
+     "kime": "radyoaktif kaynaklarla çalışan öğrenci, akademik personel, idari personel ve stajyerler",
+     "kosul": "",
+     "sonuc": "ilişki radyasyondan korunma sorumlusuna, fakülte/enstitü yönetimine, işveren vekiline derhal bildirilmelidir",
+     "istisna": "sorumluluk hiyerarşisi gözetilerek/izlenerek",
+     "alinti": "(4) Çalışma sonrasında, eksik, kaybolmuş ve hasarlı kaynaklar ilgili radyasyondan korunma sorumlusuna, fakülte/enstitü yönetimine, işveren vekiline (sorumluluk hiyerarşisi gözetilerek/izlenerek) derhal bildirilmedir."
+    },
+    {
+     "kime": "radyoaktif kaynaklarla çalışan öğrenci, akademik personel, idari personel ve stajyerler",
+     "kosul": "",
+     "sonuc": "kaynak çevresi ve ekipmanlar izole edilmelidir",
+     "istisna": "",
+     "alinti": "(5) Hasarlı kaynaklardan dolayı oluşabilecek radyoaktif kontaminasyon durumunda ya da insan hareketi ile kontaminasyon yayılmasını önlemek için; kaynak çevresi ve ekipmanlar izole edilmelidir."
+    },
+    {
+     "kime": "radyoaktif kaynaklarla çalışan öğrenci, akademik personel, idari personel ve stajyerler",
+     "kosul": "",
+     "sonuc": "radyasyon türüne ve aktivitesine göre uygun önlemler alınarak çalışılmalıdır",
+     "istisna": "",
+     "alinti": "(6) Kapalı radyoaktif kaynaklarla, radyasyon türüne ve aktivitesine göre uygun önlemler alınarak çalışılmaldır."
+    },
+    {
+     "kime": "radyoaktif kaynaklarla çalışan öğrenci, akademik personel, idari personel ve stajyerler",
+     "kosul": "",
+     "sonuc": "direkt el temasından kaçınmalı ve mutlaka penset kullanılmalıdır",
+     "istisna": "",
+     "alinti": "(7) Direkt el temasından kaçınmalı ve mutlaka penset kullanılmalıdır."
+    },
+    {
+     "kime": "radyoaktif kaynaklarla çalışan öğrenci, akademik personel, idari personel ve stajyerler",
+     "kosul": "",
+     "sonuc": "koruma amaçlı uygun kurşun veya plastik zırhlama yapılmalıdır",
+     "istisna": "",
+     "alinti": "(8) Radyoaktif kaynaklarla bir saatten daha uzun bir süre çalışılacaksa kaynağın, laboratuvar çalışanlarına 50 cm'den daha yakın olduğu durumlarda, koruma amaçlı uygun kurşun veya plastik zırhlama yapılmalıdır."
+    },
+    {
+     "kime": "radyoaktif kaynaklarla çalışan öğrenci, akademik personel, idari personel ve stajyerler",
+     "kosul": "",
+     "sonuc": "mümkün olan en kısa süre içinde çalışılmalıdır",
+     "istisna": "",
+     "alinti": "(9) Radyoaktif kaynaklarla mümkün olan en kısa süre içinde çalışılmalıdır."
+    },
+    {
+     "kime": "radyoaktif kaynaklarla çalışan öğrenci, akademik personel, idari personel ve stajyerler",
+     "kosul": "",
+     "sonuc": "kullanılan kapalı kaynakların aktivitesi mümkün olan en düşük seviyede olmalıdır",
+     "istisna": "",
+     "alinti": "(10) Kullanılan kapalı kaynakların aktivitesi mümkün olan en düşük seviyede olmalıdır."
+    },
+    {
+     "kime": "radyoaktif kaynaklarla çalışan öğrenci, akademik personel, idari personel ve stajyerler",
+     "kosul": "",
+     "sonuc": "bu kaynaklarla güvenli çalışma koşulları ayrıca belirlenmeli, yazılı ve sözlü olarak da çalışanlara ve öğrencilere bildirilmelidir",
+     "istisna": "",
+     "alinti": "(11) Yüksek aktivitedeki kaynakların kullanılması durumunda, bu kaynaklarla güvenli çalışma koşulları ayrıca belirlenmeli, yazılı ve sözlü olarak da çalışanlara ve öğrencilere bildirilmelidir."
+    },
+    {
+     "kime": "laboratuvar çalışanı",
+     "kosul": "radyoaktif madde saklanıyor",
+     "sonuc": "uygun kap ve paketlerde saklanmalıdır",
+     "istisna": "",
+     "alinti": "(10) Radyoaktif maddeler uygun kap ve paketlerde saklanmalıdır."
+    },
+    {
+     "kime": "radyoaktif madde",
+     "kosul": "",
+     "sonuc": "türü, aktivitesi, spesifik aktivitesi ve tarih bilgilerini içeren etiketlerle belirtilmelidir",
+     "istisna": "",
+     "alinti": "Radyoaktif madde; türü, aktivitesi, spesifik aktivitesi ve tarih bilgilerini içeren etiketlerle belirtilmelidir."
+    },
+    {
+     "kime": "laboratuvar",
+     "kosul": "kontaminasyon durumu",
+     "sonuc": "kullanılmak üzere uygun dekontaminasyon çözeltileri bulundurulmalıdır",
+     "istisna": "",
+     "alinti": "(11) Kontaminasyon durumunda kullanılmak üzere uygun dekontaminasyon çözeltileri bulundurulmalıdır."
+    },
+    {
+     "kime": "laboratuvar çalışanı",
+     "kosul": "radyoaktif madde ile çalışmaya başlamadan önce",
+     "sonuc": "masa üzerine emici kâğıtlar yerleştirilmeli ve bunların üzerinde çalışılmalıdır",
+     "istisna": "",
+     "alinti": "(12) Radyoaktif madde ile çalışmaya başlamadan önce masa üzerine emici kâğıtlar yerleştirilmeli ve bunların üzerinde çalışılmalıdır."
+    },
+    {
+     "kime": "laboratuvar çalışanı",
+     "kosul": "işlemler gerekirse",
+     "sonuc": "kenarlı küvetler içinde ve emici kâğıtlar üzerinde yapılmalıdır",
+     "istisna": "",
+     "alinti": "İşlemler gerekirse kenarlı küvetler içinde ve emici kâğıtlar üzerinde yapılmalıdır."
+    },
+    {
+     "kime": "laboratuvar çalışanı",
+     "kosul": "laboratuvarda çalışırken",
+     "sonuc": "laboratuar önlüğü, lastik eldiven, kurşun önlük/plaka/blok gibi koruyucular kullanılmalıdır",
+     "istisna": "",
+     "alinti": "(13) Laboratuvarda çalışırken, laboratuar önlüğü, lastik eldiven, kurşun önlük/plaka/blok gibi koruyucular kullanılmalıdır."
+    },
+    {
+     "kime": "laboratuvar çalışanı",
+     "kosul": "iş bitiminde kullanılan eldivenler çıkartılacak",
+     "sonuc": "dikkatli şekilde içten dışa doğru eldiven içi dışarı gelecek şekilde ten ile teması engellenerek çıkartılmalı ve olası bir kontaminasyon şüphesi durumunda uygun radyoaktif atık kutusuna atılmalıdır",
+     "istisna": "",
+     "alinti": "İş bitiminde kullanılan eldivenler dikkatli şekilde içten dışa doğru eldiven içi dışarı gelecek şekilde ten ile teması engellenerek çıkartılmalı ve olası bir kontaminasyon şüphesi durumunda uygun radyoaktif atık kutusuna atılmalıdır."
+    },
+    {
+     "kime": "laboratuvar çalışanı",
+     "kosul": "laboratuvarda temizlik yapılırken",
+     "sonuc": "kâğıt havlu kullanılmalı",
+     "istisna": "",
+     "alinti": "(14) Laboratuvarda temizlik için kâğıt havlu kullanılmalı, olası kontaminasyon durumunda ise uygun radyoaktif atık kutusuna atılmalıdır."
+    },
+    {
+     "kime": "laboratuvar çalışanı",
+     "kosul": "olası kontaminasyon durumu",
+     "sonuc": "kâğıt havlu uygun radyoaktif atık kutusuna atılmalıdır",
+     "istisna": "",
+     "alinti": "(14) Laboratuvarda temizlik için kâğıt havlu kullanılmalı, olası kontaminasyon durumunda ise uygun radyoaktif atık kutusuna atılmalıdır."
+    },
+    {
+     "kime": "laboratuvar çalışanı",
+     "kosul": "laboratuvar çalışmaları sonrasında",
+     "sonuc": "eller mutlaka yıkanmalıdır",
+     "istisna": "",
+     "alinti": "(15) Laboratuvar çalışmaları sonrasında eller mutlaka yıkanmalıdır."
+    },
+    {
+     "kime": "laboratuvar çalışanı",
+     "kosul": "koruyucu giysiler çıkarıldıktan sonra",
+     "sonuc": "el ve ayak radyasyon kontrolu yapılarak laboratuvar dışına çıkılmalıdır",
+     "istisna": "",
+     "alinti": "(16) Koruyucu giysiler çıkarıldıktan sonra, el ve ayak radyasyon kontrolu yapılarak laboratuvar dışına çıkılmalıdır."
+    },
+    {
+     "kime": "laboratuvar çalışanı",
+     "kosul": "ellerde açık yara olması",
+     "sonuc": "radyoaktif madde ile çalışılmamalıdır",
+     "istisna": "",
+     "alinti": "(17) Ellerde açık yara olması durumunda radyoaktif madde ile çalışılmamalıdır."
+    },
+    {
+     "kime": "laboratuvar çalışanı",
+     "kosul": "sıvı radyoaktif maddelerle çalışırken",
+     "sonuc": "pipetleme işlemini ağız ile yapmak yasaktır",
+     "istisna": "",
+     "alinti": "(18) Sıvı radyoaktif maddelerle çalışırken, pipetleme işlemini ağız ile yapmak yasaktır."
+    },
+    {
+     "kime": "laboratuvar",
+     "kosul": "elektrik düğmeleri, kapı kolları gibi sık temas edilen alanlar",
+     "sonuc": "kontamine olmamasına özen gösterilmelidir",
+     "istisna": "",
+     "alinti": "(19) Elektrik düğmeleri, kapı kolları, gibi sık temas edilen alanların kontamine olmamasına özen gösterilmelidir."
+    },
+    {
+     "kime": "laboratuvar çalışanı",
+     "kosul": "vücutta kesik ve çiziklere sebep olabilecek keskin uçlu ve kırık/çatlak malzemeler kullanılacak",
+     "sonuc": "kullanılmamalıdır",
+     "istisna": "",
+     "alinti": "(20) Vücutta kesik ve çiziklere sebep olabilecek keskin uçlu ve kırık/çatlak malzemeler kullanılmamalıdır."
+    },
+    {
+     "kime": "çalışılan şişe",
+     "kosul": "",
+     "sonuc": "karışıklığa meydan vermeyecek şekilde etiketli olmalı ve kolay açılabilir kapaklı olmalıdır",
+     "istisna": "",
+     "alinti": "(21) Çalışılan şişeler, karışıklığa meydan vermeyecek şekilde etiketli olmalı ve kolay açılabilir kapaklı olmalıdır."
+    },
+    {
+     "kime": "laboratuvar",
+     "kosul": "olası kontaminasyon, dökülme, bulaşmanın tespiti için",
+     "sonuc": "uygun radyasyon monitörü ile kontrol edilmelidir",
+     "istisna": "",
+     "alinti": "(22) Olası kontaminasyon, dökülme, bulaşmanın tespiti için laboratuvar, uygun radyasyon monitörü ile kontrol edilmedir."
+    },
+    {
+     "kime": "laboratuvar",
+     "kosul": "katı veya sıvı radyoaktif maddelerle çalışılan laboratuvarlarda ve kontaminasyon riski bulunan alanlarda",
+     "sonuc": "ortalama olarak iki ayda bir kontaminasyon tespiti için silme testi (wipe test) yapılmalıdır",
+     "istisna": "",
+     "alinti": "Katı veya sıvı radyoaktif maddelerle çalışılan laboratuvarlarda ve kontaminasyon riski bulunan alanlarda ortalama olarak iki ayda bir kontaminasyon tespiti için silme testi (wipe test) yapılmalıdır."
+    },
+    {
+     "kime": "laboratuvar",
+     "kosul": "düzenli olarak silme testi uygulanacak alanlar",
+     "sonuc": "belirlenmelidir",
+     "istisna": "",
+     "alinti": "(1) Düzenli olarak silme testi uygulanacak alanlar belirlenmelidir."
+    },
+    {
+     "kime": "laboratuvar",
+     "kosul": "tezgah üstlerinde",
+     "sonuc": "10*10 cm'lik bir kare alan belirlenmelidir",
+     "istisna": "",
+     "alinti": "(2) Tezgah üstlerinde 10*10 cm'lik bir kare alan belirlenmelidir."
+    },
+    {
+     "kime": "laboratuvar",
+     "kosul": "silme testi yapılırken",
+     "sonuc": "alkollü bez, ıslak cam elyaf filtre diski veya benzeri malzeme kullanılmalıdır",
+     "istisna": "",
+     "alinti": "(3) Alkollü bez, ıslak cam elyaf filtre diski veya benzeri malzeme kullanılmalıdır."
+    },
+    {
+     "kime": "laboratuvar",
+     "kosul": "tezgah ve lavabo alanlarında örnek alınır ve temizleme yapılır",
+     "sonuc": "silme yönü değiştirilmeden tek yönü izlenmelidir",
+     "istisna": "",
+     "alinti": "(4) Tezgah ve lavabo alanları için silme yönü değiştirilmeden tek yönü izleyerek örnek alınır ve temizleme yapılır."
+    },
+    {
+     "kime": "laboratuvar",
+     "kosul": "düzensiz yüzeyler silindiği durumda",
+     "sonuc": "yüzeyin temizlendiğinden emin olunmalıdır",
+     "istisna": "",
+     "alinti": "Düzensiz yüzeylerin silindiği durumda ise yüzeyin temizlendiğinden emin olunmalıdır."
+    },
+    {
+     "kime": "laboratuvar",
+     "kosul": "kullanılmış silme mendili, torba, deney tüpü ve/veya şişe vb. malzeme oluşur",
+     "sonuc": "uygun bir kaba konularak, radyoaktif atık kutusunda tasnif edilmek üzere bekletilir",
+     "istisna": "",
+     "alinti": "(5) Kullanılmış silme mendili, torba, deney tüpü ve/veya şişe vb. uygun bir kaba konularak, radyoaktif atık kutusunda tasnif edilmek üzere bekletilir."
+    },
+    {
+     "kime": "laboratuvar",
+     "kosul": "sadece tek tür radyasyon verici izotopların kullanıldığı laboratuvarlarda silme testi yapılır",
+     "sonuc": "o radyasyon türüne uygun sayım yöntemi ile gerçekleştirilmelidir",
+     "istisna": "",
+     "alinti": "(6) Sadece tek tür radyasyon verici izotopların kullanıldığı laboratuvarlardaki silme testi o radyasyon türüne uygun sayım yöntemi ile gerçekleştirilmelidir."
+    },
+    {
+     "kime": "laboratuvar",
+     "kosul": "sadece beta verici (aktif) kaynaklar ile çalışılan laboratuvarlarda silme testi yapılır",
+     "sonuc": "sintilasyon dedektörü ile beta sayımı yapılmalıdır",
+     "istisna": "",
+     "alinti": "Örnek: Sadece beta verici (aktif) kaynaklar ile çalışılan laboratuvarlarda, sintilasyon dedektörü ile beta sayımı yapılmalıdır."
+    },
+    {
+     "kime": "laboratuvar",
+     "kosul": "beta-gama verici (aktif) kaynakların kullanıldığı laboratuvarlarda silme testi yapılır",
+     "sonuc": "önce gama, ardından beta sayımı yapılmalıdır",
+     "istisna": "",
+     "alinti": "(7) Beta-gama verici (aktif) kaynakların kullanıldığı laboratuvarlarda önce gama, ardından beta sayımı yapılmalıdır."
+    },
+    {
+     "kime": "laboratuvar",
+     "kosul": "temiz alanların sayımı yapılır",
+     "sonuc": "ortam sayımı (background radyasyon) da belirlenmelidir",
+     "istisna": "",
+     "alinti": "(8) Temiz alanların sayımı yapılarak ortam sayımı (background radyasyon) da belirlenmelidir."
+    },
+    {
+     "kime": "laboratuvar",
+     "kosul": "sayım sonuçları kaydedilir",
+     "sonuc": "DPM (dakikadaki bozunma sayısı) veya DPS (saniyedeki bozunma sayısı, Bekerel -Bg) olarak kayıtlanmalıdır",
+     "istisna": "",
+     "alinti": "(9) Sayım sonuçları DPM (dakikadaki bozunma sayısı) veya DPS (saniyedeki bozunma sayısı, Bekerel -Bg) olarak kayıtlanmalıdır."
+    },
+    {
+     "kime": "laboratuvar",
+     "kosul": "ortam sayımının (fon radyasyonu) iki katının üstündeki her alan",
+     "sonuc": "“Xontamine” olarak işaretlenmeli ve uygun dekontaminasyon işlemleri gerçekleştirilmelidir",
+     "istisna": "",
+     "alinti": "(10) Ortam sayımının (fon radyasyonu) iki katının üstündeki her alan, “Xontamine” olarak işaretlenmeli ve uygun dekontaminasyon işlemleri gerçekleştirilmelidir."
+    },
+    {
+     "kime": "laboratuvar",
+     "kosul": "dekontaminasyon işlemlerinde kullanılmak üzere",
+     "sonuc": "aşağıdaki malzemeleri içeren “Dekontaminasyon Dolabı İçeriği” yazısı hazır bulundurulmalıdır",
+     "istisna": "",
+     "alinti": "(1) Dekontaminasyon işlemlerinde kullanılmak üzere aşağıdaki malzemleri içeren “Dekontaminasyon Dolabı İçeriği” yazısı laboratuvarlarda hazır bulundurulmalıdır."
+    },
+    {
+     "kime": "laboratuvar sorumlusu",
+     "kosul": "dekontaminasyon dolabı",
+     "sonuc": "düzen ve kontrolü denetiminindedir",
+     "istisna": "",
+     "alinti": "Bu dolabın düzen ve kontrolü laboratuvar sorumlusunun denetimindedir."
+    },
+    {
+     "kime": "laboratuvar",
+     "kosul": "sıvı radyoaktif kaynağın dökülmesi ve diğer kontaminasyon durumlarında",
+     "sonuc": "kontamine eden sıvı ve/veya malzeme üzerine hemen emici bez veya kâğıt konularak yayılması önlenmeli, çevresi işaretlenmeli ve üzerinden geçişler de engellenmelidir",
+     "istisna": "",
+     "alinti": "(2) Sıvı radyoaktif kaynağın dökülmesi ve diğer kontaminasyon durumlarında, kontamine eden sıvı ve/veya malzeme üzerine hemen emici bez veya kâğıt konularak yayılması önlenmeli, çevresi işaretlenmeli ve üzerinden geçişler de engellenmelidir."
+    },
+    {
+     "kime": "temizlik yapan kişi",
+     "kosul": "temizlik esnasında",
+     "sonuc": "mutlaka eldiven giyilmeli ve bulaşmış malzemelerin ve ıslak kâğıtların içine konulabileceği, plastik bir torba bulundurulmalıdır",
+     "istisna": "",
+     "alinti": "(3) Temizlik esnasında mutlaka eldiven giyilmeli ve bulaşmış malzemelerin ve ıslak kâğıtların içine konulabileceği, plastik bir torba bulundurulmalıdır."
+    },
+    {
+     "kime": "temizlik yapan kişi",
+     "kosul": "dökülen maddenin üzerine konulmuş olan bez veya kağıt alınmalıdır",
+     "sonuc": "bir havlu ile bulaşma alanı dıştan içe doğru olmak üzere kurulmalıdır",
+     "istisna": "",
+     "alinti": "(4) Dökülen maddenin üzerine konulmuş olan bez veya kağıt alınmalı ve bir havlu ile bulaşma alanı dıştan içe doğru olmak üzere kurulanmalıdır."
+    },
+    {
+     "kime": "temizlik yapan kişi",
+     "kosul": "alan iyice kurulandıktan sonra",
+     "sonuc": "dekontaminasyon çözeltileri kullanılarak ıslatılmış kâğıt havlu ile silinmelidir",
+     "istisna": "",
+     "alinti": "(5) Alan iyice kurulandıktan sonra dekontaminasyon çözeltileri kullanılarak ıslatılmış kâğıt havlu ile silinmelidir."
+    },
+    {
+     "kime": "temizlik yapan kişi",
+     "kosul": "havlunun radyoaktivitesi uygun ölçüm cihazı kullanılarak kontrol edilir",
+     "sonuc": "ortam sayımının iki katını geçen ölçümler, bulaşma olduğunun göstergesidir",
+     "istisna": "",
+     "alinti": "(6) Havlunun radyoaktivitesi uygun ölçüm cihazı kullanılarak kontrol edilmelidir. Ortam sayımının iki katını geçen ölçümler, bulaşma olduğunun göstergesidir."
+    },
+    {
+     "kime": "temizlik yapan kişi",
+     "kosul": "bulaşma tespit edilir",
+     "sonuc": "kâğıt havlularla temizlemeye devam edilmelidir",
+     "istisna": "",
+     "alinti": "Bulaşma tespit ediliyorsa, kâğıt havlularla temizlemeye devam edilmelidir."
+    },
+    {
+     "kime": "temizlik yapan kişi",
+     "kosul": "temizlik yapılırken",
+     "sonuc": "yumuşak dokulu bir temizleyici sıvı kullanılabilir ancak aşındırıcı temizleyicilerden sakınmalıdır",
+     "istisna": "",
+     "alinti": "Yumuşak dokulu bir temizleyici sıvı kullanılabilir ancak aşındırıcı temizleyicilerden sakınmalıdır."
+    },
+    {
+     "kime": "laboratuvar",
+     "kosul": "temizlik sonunda",
+     "sonuc": "silme testi tekrarlanmalıdır",
+     "istisna": "",
+     "alinti": "Temizlik sonunda silme testi tekrarlanmalıdır."
+    },
+    {
+     "kime": "laboratuvar",
+     "kosul": "temizleme ve silme testi yapılır",
+     "sonuc": "silme işlemi yapılan havludaki radyasyon düzeyi, ortam sayımının iki katından daha küçük bir değere ulaşıncaya kadar devam ettirilmelidir",
+     "istisna": "",
+     "alinti": "(7) Temizleme ve silme testi, silme işlemi yapılan havludaki radyasyon düzeyi, ortam sayımının iki katından daha küçük bir değere ulaşıncaya kadar devam ettirilmelidir."
+    },
+    {
+     "kime": "laboratuvar",
+     "kosul": "oluşan atıklar",
+     "sonuc": "radyoaktif atık yönetmeliğine uygun olarak bertaraf edilmelidir",
+     "istisna": "",
+     "alinti": "(8) Oluşan atıklar radyoaktif atık yönetmeliğine uygun olarak bertaraf edilmelidir."
+    },
+    {
+     "kime": "laboratuvar",
+     "kosul": "Dekontaminasyon işlemlerinde kullanılmak üzere",
+     "sonuc": "aşağıdaki malzemeleri içeren “Dekontaminasyon Dolabı İçeriği” yazısı hazır bulundurulmalıdır; uygun nitelikte dekontaminasyon çözeltisi ve/veya ıslak mendil, alkali deterjan, dekontaminasyon köpüğü, sabun, deterjan",
+     "istisna": "",
+     "alinti": "e» Dekontaminasyon Çözeltileri: uygun nitelikte dekontaminasyon çözeltisi ve/veya ıslak mendil, alkali deterjan , dekontaminasyon köpüğü, sabun, deterjan."
+    },
+    {
+     "kime": "laboratuvar",
+     "kosul": "Dekontaminasyon işlemlerinde kullanılmak üzere",
+     "sonuc": "aşağıdaki malzemeleri içeren “Dekontaminasyon Dolabı İçeriği” yazısı hazır bulundurulmalıdır; Radyasyon uyarı işareti, Uyarı bandı, Eldiven, Maske, Kâğıthavlu, Labotatuvar fırçası, Keçeli kalem, tebeşir, tükenmez kalem, Naylonörtü, Makas, Bot, Plastik torba, Yapışkan bant",
+     "istisna": "",
+     "alinti": "e Radyasyon uyarı işareti, e Uyarı bandı, e Eldiven, e Maske, e Kâğıthavlu, e Labotatuvar fırçası, e Keçeli kalem, tebeşir, tükenmez kalem e Naylonörtü, e Makas, e Bot, e Plastik torba, e Yapışkan bant."
+    },
+    {
+     "kime": "laboratuvar",
+     "kosul": "eğitim veya araştırma amaçlı deneysel çalışmalarda radyoaktif madde üretiminden veya kullanımından oluşan katı ve sıvı atıkların bertarafında",
+     "sonuc": "ulusal mevzuattaki (Radyoaktif Atık Yönetimi Yönetmeliğindeki) kurallar dahilinde çalışılması zorunludur",
+     "istisna": "",
+     "alinti": "Laboratuvarda, eğitim veya araştırma amaçlı yapılan deneysel çalışmalarda, radyoaktif madde üretiminden, kullanımından oluşacak katı ve sıvı atıkların bertarafında ulusal mevzuattaki (Radyoaktif Atık Yönetimi Yönetmeliğindeki) kurallar dahilinde çalışılması zorunludur."
+    },
+    {
+     "kime": "laboratuvar sorumlusu",
+     "kosul": "laboratuvar çalışmaları süresince",
+     "sonuc": "radyoaktif madde/atığın güvenliği ve emniyetinden sorumludur",
+     "istisna": "",
+     "alinti": "Laboratuvar çalışmaları süresince radyoaktif madde/atığın güvenliği ve emniyetinden laboratuvar sorumlusu sorumludur."
+    },
+    {
+     "kime": "eğitim ve araştırma amaçlı radyoaktif maddeyle çalışanlar",
+     "kosul": "radyoaktif maddenin üretilmesi, kullanılması, taşınması, depolanması ve bertaraf aşamaları",
+     "sonuc": "kayıt altına alınmalı ve bu kayıtlar saklanmalıdır",
+     "istisna": "",
+     "alinti": "Eğitim ve araştırma amaçlı; radyoaktif maddenin üretilmesi, kullanılması, taşınması, depolanması ve bertaraf aşamaları kayıt altına alınmalı ve bu kayıtlar saklanmalıdır."
+    },
+    {
+     "kime": "radyoaktif maddeyi kullanacak personel",
+     "kosul": "oluşacak radyoaktif atık miktarını mümkün olan en az seviyede tutmak için",
+     "sonuc": "radyoaktif madde ile gerçekleştirilecek işlemleri önceden planlaması, en az seviyedeki aktiviteyi (veya aktivite konsantrasyonunu) tespit etmesi, yapacağı deneysel çalışmaların programını yapması gerekmektedir",
+     "istisna": "",
+     "alinti": "Oluşacak radyoaktif atık miktarını mümkün olan en az seviyede tutmak için radyoaktif maddeyi kullanacak personelin radyoaktif madde ile gerçekleştirilecek işlemleri önceden planlaması, en az seviyedeki aktiviteyi (veya aktivite konsantrasyonunu) tespit etmesi, yapacağı deneysel çalışmaların programını yapması gerekmektedir."
+    },
+    {
+     "kime": "katı ve sıvı radyoaktif atıkların deşarjı veya elden çıkaranlar",
+     "kosul": "Radyoaktif Madde Kullanımından Oluşan Atıklara İlişkin Yönetmelik Ek-I kapsamında",
+     "sonuc": "kanalizasyon sistemine deşarjı veya elden çıkarılması yapılmalıdır",
+     "istisna": "",
+     "alinti": "Katı ve sıvı radyoaktif atıkların kanalizasyon sistemine deşarjı veya elden çıkarılması Radyoaktif Madde Kullanımından Oluşan Atıklara İlişkin Yönetmelik Ek-I'e göre yapılmalıdır."
+    },
+    {
+     "kime": "atık bertarafı amacı ile çalışanlar",
+     "kosul": "radyoaktif madde/atık diğer madde ve atıklarla karıştırmak veya lavabolara dökmek",
+     "sonuc": "asla yapılmamalıdır",
+     "istisna": "",
+     "alinti": "Atık bertarafı amacı ile hiçbir şekilde radyoaktif madde/atık diğer madde ve atıklarla asla karıştırmamalı, lavabolara asla dökülmemelidir."
+    },
+    {
+     "kime": "ilgili laboratuvar sorumlusu",
+     "kosul": "100 günden kısa yarı ömre sahip radyoaktif atıklar",
+     "sonuc": "aktivite, fiziksel form ve miktarına bağlı olarak uygun koşullarda, radyasyondan korunma prensipleri uygulanarak depolanmalıdır",
+     "istisna": "",
+     "alinti": "100 günden kısa yarı ömre sahip radyoaktif atıklar ilgili laboratuvar sorumlusu tarafından aktivite, fiziksel form ve miktarına bağlı olarak uygun koşullarda, radyasyondan korunma prensipleri uygulanarak depolanmalıdır."
+    },
+    {
+     "kime": "İTÜ Rektörlüğü ve TAEK-Çekmece Yerleşkesi'nde bulunan Radyoaktif Atık Yönetimi Dairesi Başkanlığı, Radyoaktif Atık Yönetimi Şubesi Müdürlüğü",
+     "kosul": "100 günden uzun yarı ömre sahip ve serbestleştirme sınırı üstünde kalan katı radyoaktif atıklar",
+     "sonuc": "İTÜ Rektörlüğüne bilgi verilmeli ve ilgili yasal prosedür izlenerek teslim edilmelidir",
+     "istisna": "",
+     "alinti": "100 günden uzun yarı ömre sahip ve serbestleştirme sınırı üstünde kalan katı radyoaktif atıklar için İTÜ Rektörlüğüne bilgi verilmeli ve TAEK- Çekmece Yerleşkesi?nde bulunan Radyoaktif Atık Yönetimi Dairesi Başkanlığı, Radyoaktif Atık Yönetimi Şubesi Müdürlüğü'ne ilgili yasal prosedür izlenerek teslim edilmelidir."
+    },
+    {
+     "kime": "sorumlu öğretim üyesi/laboratuvar sorumlusu",
+     "kosul": "radyoaktif atıklar",
+     "sonuc": "radyoizotop, aktivite, fiziksel form, üretilme/ölçülme tarihi gibi bilgileri kayıtlanmalı ve laboratuvar süreçleri uygun olarak dokümante edilmelidir",
+     "istisna": "",
+     "alinti": "Radyoaktif atıkların radyoizotop, aktivite, fiziksel form, üretilme/ölçülme tarihi gibi bilgileri sorumlu öğretim üyesi/laboratuvar sorumlusu tarafından kayıtlanmalı ve laboratuvar süreçleri uygun olarak dokümante edilmelidir."
+    },
+    {
+     "kime": "laboratuvar sorumluları",
+     "kosul": "deneyler sonucu ortaya çıkan kâğıt, eldiven vb. gibi katı atıklar, gerekirse",
+     "sonuc": "ilişkin fiziksel form ve aktivite gibi bilgilere göre saklanmalıdır",
+     "istisna": "",
+     "alinti": "Deneyler sonucu ortaya çıkan kâğıt, eldiven vb. gibi katı atıklar, gerekirse, laboratuvar sorumluları tarafından ilgili fiziksel form ve aktivite gibi bilgilere göre saklanmalıdır."
+    },
+    {
+     "kime": "katı radyoaktif atıkla ilgili sorumlular",
+     "kosul": "ortaya çıkan katı radyoaktif atıkların homojen özellik göstermediği durumlarda",
+     "sonuc": "katı atığın bütününü veya bütününü temsil edecek örnek üzerinde toplam aktivitesi ve örnek içindeki radyonüklitlerin konsantrasyonları tespit edilerek kayıt altına alınmalıdır",
+     "istisna": "",
+     "alinti": "Ortaya çıkan katı radyoaktif atıkların homojen özellik göstermediği durumlarda katı atığın bütününü veya bütününü temsil edecek örnek üzerinde toplam aktivitesi ve örnek içindeki radyonüklitlerin konsantrasyonları tespit edilerek kayıt altına alınmalıdır."
+    },
+    {
+     "kime": "katı ve sıvı atıkla ilgili sorumlular",
+     "kosul": "katı ve sıvı atık depolanır veya gönderilir",
+     "sonuc": "cinsleri, miktarları, depoya konduğu veya gönderildikleri, deşarj/elden çıkarma tarihleri, paket veya atık üzerindeki doz hızı ölçümleri tamamlanarak depolanmalı ve kayıt altına alınmalıdır; Radyoaktif Atık Yönetimi Şubesi Müdürlüğü'ne teslim/deşarj edilen atıkların teslim/deşarj kayıtları saklanmalıdır",
+     "istisna": "",
+     "alinti": "Katı ve sıvı atık hakkında tüm bilgiler, cinsleri, miktarları, depoya konduğu veya gönderildikleri, deşarj/elden çıkarma tarihleri, paket veya atık üzerindeki doz hızı ölçümleri tamamlanarak depolanmalı ve kayıt altına alınmalıdır. Radyoaktif Atık Yönetimi Şubesi Müdürlüğü”neteslim edilen/deşarj edilen atıkların teslim/deşarj kayıtları saklanmalıdır."
+    },
+    {
+     "kime": "sıvı atık deşarj yapanlar",
+     "kosul": "içerdiği radyonüklitlerin aktivite konsantrasyonu serbestleştirilme sınırına gelen sıvı atıklar",
+     "sonuc": "depodan kanalizasyon sistemine deşarjı bu maddenin 5. bendine uygun olarak yapılmalıdır",
+     "istisna": "",
+     "alinti": "İçerdiği radyonüklitlerin aktivite konsantrasyonu serbestleştirilme sınırına gelen sıvı atıklar depodan kanalizasyon sistemine deşarjı bu maddenin 5. bendine uygun olarak yapılmalıdır."
+    },
+    {
+     "kime": "laboratuvar sorumlusu",
+     "kosul": "dekontaminasyon işlemi yapıldığında",
+     "sonuc": "dekontaminasyon işlemine dair kayıt tutulmalıdır",
+     "istisna": "",
+     "alinti": "(9) Dekontaminasyon işlemlerine dair kayıtlar tutulmalıdır."
+    },
+    {
+     "kime": "laboratuvar sorumlusu",
+     "kosul": "katı ve sıvı atık depolanacak veya gönderileceğinde",
+     "sonuc": "atık hakkında tüm bilgiler, cinsleri, miktarları, depoya konduğu veya gönderildikleri, deşarj/elden çıkarma tarihleri, paket veya atık üzerindeki doz hızı ölçümleri tamamlanarak depolanmalı ve kayıt altına alınmalıdır",
+     "istisna": "",
+     "alinti": "(12) Katı ve sıvı atık hakkında tüm bilgiler, cinsleri, miktarları, depoya konduğu veya gönderildikleri, deşarj/elden çıkarma tarihleri, paket veya atık üzerindeki doz hızı ölçümleri tamamlanarak depolanmalı ve kayıt altına alınmalıdır."
+    },
+    {
+     "kime": "Radyoaktif Atık Yönetimi Şubesi Müdürlüğü",
+     "kosul": "radyoaktif atık teslim edilmek veya deşarj edilmek istenildiğinde",
+     "sonuc": "teslim/deşarj kayıtları saklanmalıdır",
+     "istisna": "",
+     "alinti": "Radyoaktif Atık Yönetimi Şubesi Müdürlüğü”neteslim edilen/deşarj edilen atıkların teslim/deşarj kayıtları saklanmalıdır."
+    },
+    {
+     "kime": "İlgili faaliyet yapanlar",
+     "kosul": "Nükleer madde ithali, ihracatı, bulundurulması, kullanılması, işlenmesi, üretilmesi veya depolanması",
+     "sonuc": "Nükleer Maddelerin Sayım ve Kontrolü Yönetmeliği ile TAEK denetiminde gerçekleştirilir",
+     "istisna": "",
+     "alinti": "(2) Bu maddelerin ithali, ihracatı, bulundurulması, kullanılması, işlenmesi, üretilmesi, depolanması Nükleer Maddelerin Sayım ve Kontrolü Yönetmeliği ile TAEK denetimde gerçekleştirilmektedir."
+    },
+    {
+     "kime": "Nükleer madde ile çalışanlar",
+     "kosul": "Nükleer madde tanımına giren maddelerle çalışılacak",
+     "sonuc": "Radyasyon güvenliği yönetmeliği kurallarına göre gerçekleştirilir",
+     "istisna": "",
+     "alinti": "(3) Bu kapsamda nükleer madde tanımına giren maddelerle çalışılması için radyasyon güvenliği yönetmeliği kurallarına göre gerçekleştirilir."
+    },
+    {
+     "kime": "Nükleer madde ile faaliyet gerçekleştirecekler",
+     "kosul": "Nükleer madde ile her bir faaliyet öncesi",
+     "sonuc": "Yapılması planlanan işlemler hakkında daha ayrıntılı bilgi için İTÜ Rektörlüğü'ne başvurulmalıdır",
+     "istisna": "",
+     "alinti": "(4) Nükleer madde ile gerçekleştirilecek her bir faaliyet öncesi yapılması planlanan işlemler hakkında daha ayrıntılı bilgi için İTÜ Rektörlüğü'ne başvurulmalıdır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "18 yaşından küçük bir öğrenci radyasyon alanında çalışabilir mi?",
+     "kural": 12
+    },
+    {
+     "soru": "Öğrenciler bir yılda en fazla kaç mSv radyasyon alabilir?",
+     "kural": 13
+    },
+    {
+     "soru": "Öğrencinin göz merceği için yıllık doz sınırı nedir?",
+     "kural": 15
+    },
+    {
+     "soru": "Radyasyonla çalışan birinin el ve ayak doz sınırı kaç mSv?",
+     "kural": 6
+    },
+    {
+     "soru": "Toplum bireyinin yıllık etkin doz sınırı kaç mSv?",
+     "kural": 8
+    },
+    {
+     "soru": "Radyasyon görevlisinin beş yıllık ortalama doz sınırı kaç mSv?",
+     "kural": 4
+    },
+    {
+     "soru": "Özel durumda bir halk bireyi yılda en fazla kaç mSv alabilir?",
+     "kural": 9
+    },
+    {
+     "soru": "Sınırın üzerindeki radyasyondan korunmak için ne yapmalıyım?",
+     "kural": 25
+    },
+    {
+     "soru": "Hamileyim ve laboratuvarda çalışabilir miyim?",
+     "kural": 26
+    },
+    {
+     "soru": "Emziriyorum, radyoaktif maddeyle çalışabilir miyim?",
+     "kural": 27
+    },
+    {
+     "soru": "Radyasyon cihazı kullanmak için lisans lazım mı?",
+     "kural": 28
+    },
+    {
+     "soru": "TAEK'in belirlediği kurallara uymamalı mıyım?",
+     "kural": 29
+    },
+    {
+     "soru": "Radyasyon kaynağını ITÜ'ye almak için bildirim yapmalı mıyım?",
+     "kural": 30
+    },
+    {
+     "soru": "Radyasyonun zararlarından nasıl korunulur?",
+     "kural": 31
+    },
+    {
+     "soru": "Radyoaktif maddeyle çalışırken hangi kuralları takip etmeliyim?",
+     "kural": 32
+    },
+    {
+     "soru": "Radyasyon ölçme cihazı ne sıklıkta kontrol edilmeli?",
+     "kural": 33
+    },
+    {
+     "soru": "Radyoaktif madde envanteri tutmak zorunlu mu?",
+     "kural": 34
+    },
+    {
+     "soru": "Laboratuvarda yemek yiyebilir miyim?",
+     "kural": 44
+    },
+    {
+     "soru": "Laboratuvarda sigara içebilir miyim?",
+     "kural": 44
+    },
+    {
+     "soru": "Laboratuvarda sakız çiğneyebilir miyim?",
+     "kural": 44
+    },
+    {
+     "soru": "Laboratuvarda su içebilir miyim?",
+     "kural": 44
+    },
+    {
+     "soru": "Laboratuvarda kozmetik kullanabilir miyim?",
+     "kural": 44
+    },
+    {
+     "soru": "Laboratuvarda kontak lens takabilir miyim?",
+     "kural": 44
+    },
+    {
+     "soru": "Görevli olmayan kişi laboratuvara girebilir mi?",
+     "kural": 45
+    },
+    {
+     "soru": "Kim laboratuvara girebilir?",
+     "kural": 45
+    },
+    {
+     "soru": "Kaynakları laboratuvar dışına çıkarıp götürebilir miyim?",
+     "kural": 69
+    },
+    {
+     "soru": "Kaynakları nerede tutmalıyım?",
+     "kural": 70
+    },
+    {
+     "soru": "Günün sonunda kaynakları saymak zorunlu mu?",
+     "kural": 71
+    },
+    {
+     "soru": "Bir kaynak kaybolursa veya hasarlanırsa kime haber vereceğim?",
+     "kural": 72
+    },
+    {
+     "soru": "Kaynağı elle alabilir miyim?",
+     "kural": 75
+    },
+    {
+     "soru": "Saatlerce kaynakla çalışırsam ne yapmalıyım?",
+     "kural": 76
+    },
+    {
+     "soru": "En az ne kadar aktif kaynak kullanmalıyım?",
+     "kural": 78
+    },
+    {
+     "soru": "Radyoaktif maddeyle çalıştığımız laboratuvarlarda ne sıklıkta silme testi yapmalıyız?",
+     "kural": 97
+    },
+    {
+     "soru": "Silme testi için hangi yerlerin seçileceği nasıl belirlenir?",
+     "kural": 98
+    },
+    {
+     "soru": "Masa üstlerinde silme testi için ne büyüklükte bir alan işaretlenmeli?",
+     "kural": 99
+    },
+    {
+     "soru": "Silme testi yaparken hangi malzemeyi kullanmalıyız?",
+     "kural": 100
+    },
+    {
+     "soru": "Masa ve lavabo alanlarını silerken hangi yönde hareket etmeliyim?",
+     "kural": 101
+    },
+    {
+     "soru": "Düzensiz yüzeyleri silmek için ne yapmalıyız?",
+     "kural": 102
+    },
+    {
+     "soru": "Kullanılmış silme mendili ve benzeri atıkları nereye koymalıyız?",
+     "kural": 103
+    },
+    {
+     "soru": "Tek tür radyasyon verici izotop kullanan laboratuvarlarda silme testi nasıl yapılır?",
+     "kural": 104
+    },
+    {
+     "soru": "Sadece beta verici kaynak kullanan laboratuvarlarda hangi cihazla sayım yapılır?",
+     "kural": 105
+    },
+    {
+     "soru": "Beta ve gama verici kaynak kullanan laboratuvarlarda hangi sırayla sayım yapılır?",
+     "kural": 106
+    },
+    {
+     "soru": "Atıkları kaydetmek zorunlu muyu?",
+     "kural": 126
+    },
+    {
+     "soru": "Atıkları boşaltabilir miyim?",
+     "kural": 128
+    },
+    {
+     "soru": "Atıkları karıştırabilir miyim?",
+     "kural": 129
+    },
+    {
+     "soru": "Kısa ömürlü atıkları nasıl saklarız?",
+     "kural": 130
+    },
+    {
+     "soru": "Uzun ömürlü atıkları kime veririz?",
+     "kural": 131
+    },
+    {
+     "soru": "Atık bilgilerini kim kaydeder?",
+     "kural": 132
+    },
+    {
+     "soru": "Atıkları nerede tutarız?",
+     "kural": 133
+    },
+    {
+     "soru": "Nükleer maddeyle çalışmadan önce rektörlüğe mi başvurmalıyım?",
+     "kural": 142
+    },
+    {
+     "soru": "Radyasyon güvenliği kurallarına uygun mu çalışmam lazım?",
+     "kural": 141
+    },
+    {
+     "soru": "Nükleer maddeyi depolamak için denetim gerekiyor mu?",
+     "kural": 140
+    },
+    {
+     "soru": "Nükleer maddeyle ilgili her işlemde mi rektörlüğe danışmalıyım?",
+     "kural": 142
     }
    ]
   },

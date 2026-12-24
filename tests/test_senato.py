@@ -95,3 +95,9 @@ def test_undergraduate_documents_step_back_for_graduate_questions():
     assert k.other_level("yüksek lisansta cb aldım", "22644")
     assert not k.other_level("lisanstan doktoraya geçiş", "22644")
     assert not k.other_level("cb aldım", "22644")
+
+
+def test_guide_level_headings_stay_with_their_rule():
+    text = article("rehber-lisansustu-basvuru_madde_b6")
+    assert "Doktora: Sınav sonuç belgesi olmayan adaylar" in text and "Yüksek lisans: Kayıt hakkı kazanıp" in text
+    assert "Hızlı bağlantılar" not in text
