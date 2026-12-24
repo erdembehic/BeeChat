@@ -1,0 +1,786 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ DENİZCİLİK EĞİTİMİ UYGULAMA VE ARAŞTIRMA MERKEZİ YÖNETMELİĞİ",
+ "maddeler": {
+  "38771_madde_1": {
+   "hash": "333184056125",
+   "etiket": "Madde 1",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Denizcilik Eğitimi Uygulama ve Araştırma Merkezi",
+     "kosul": "",
+     "sonuc": "Amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin usul ve esasları düzenlemek",
+     "istisna": "",
+     "alinti": "Bu Yönetmeliğin amacı; İstanbul Teknik Üniversitesi Denizcilik Eğitimi Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin usul ve esasları düzenlemektir."
+    }
+   ],
+   "sorular": []
+  },
+  "38771_madde_2": {
+   "hash": "751e6e359924",
+   "etiket": "Madde 2",
+   "baslik": "Kapsam",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Denizcilik Eğitimi Uygulama ve Araştırma Merkezi",
+     "kosul": "",
+     "sonuc": "Bu Yönetmelik, merkezin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin hükümleri kapsar.",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik; İstanbul Teknik Üniversitesi Denizcilik Eğitimi Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin hükümleri kapsar."
+    }
+   ],
+   "sorular": []
+  },
+  "38771_madde_3": {
+   "hash": "7fe67e90fdbd",
+   "etiket": "Madde 3",
+   "baslik": "Dayanak",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Denizcilik Eğitimi Uygulama ve Araştırma Merkezi",
+     "kosul": "",
+     "sonuc": "4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanılarak hazırlanır",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanılarak hazırlanmıştır."
+    }
+   ],
+   "sorular": []
+  },
+  "38771_madde_4": {
+   "hash": "d5a225afaaa5",
+   "etiket": "Madde 4",
+   "baslik": "Tanımlar",
+   "kurallar": [
+    {
+     "kime": "Yönetmelik okuyan herkes",
+     "kosul": "Bu Yönetmelikte 'Danışma Kurulu' ifadesi geçtiğinde",
+     "sonuc": "Merkezin Danışma Kurulu anılmıştır",
+     "istisna": "",
+     "alinti": "a) Danışma Kurulu: Merkezin Danışma Kurulunu,"
+    },
+    {
+     "kime": "Yönetmelik okuyan herkes",
+     "kosul": "Bu Yönetmelikte 'Dekan' ifadesi geçtiğinde",
+     "sonuc": "İstanbul Teknik Üniversitesi Denizcilik Fakültesi Dekanı anılmıştır",
+     "istisna": "",
+     "alinti": "b) Dekan: İstanbul Teknik Üniversitesi Denizcilik Fakültesi Dekanını,"
+    },
+    {
+     "kime": "Yönetmelik okuyan herkes",
+     "kosul": "Bu Yönetmelikte 'Fakülte' ifadesi geçtiğinde",
+     "sonuc": "İstanbul Teknik Üniversitesi Denizcilik Fakültesi anılmıştır",
+     "istisna": "",
+     "alinti": "c) Fakülte: İstanbul Teknik Üniversitesi Denizcilik Fakültesini,"
+    },
+    {
+     "kime": "Yönetmelik okuyan herkes",
+     "kosul": "Bu Yönetmelikte 'GAEBS' ifadesi geçtiğinde",
+     "sonuc": "Ulaştırma ve Altyapı Bakanlığı tarafından yönetilen Gemi Adamları Eğitim Bilgilendirme Sistemi anılmıştır",
+     "istisna": "",
+     "alinti": "ç) GAEBS: Ulaştırma ve Altyapı Bakanlığı tarafından yönetilen Gemi Adamları Eğitim Bilgilendirme Sistemini,"
+    },
+    {
+     "kime": "Yönetmelik okuyan herkes",
+     "kosul": "Bu Yönetmelikte 'Merkez' ifadesi geçtiğinde",
+     "sonuc": "İstanbul Teknik Üniversitesi Denizcilik Eğitimi Uygulama ve Araştırma Merkezi anılmıştır",
+     "istisna": "",
+     "alinti": "d) Merkez: İstanbul Teknik Üniversitesi Denizcilik Eğitimi Uygulama ve Araştırma Merkezini,"
+    },
+    {
+     "kime": "Yönetmelik okuyan herkes",
+     "kosul": "Bu Yönetmelikte 'Müdür' ifadesi geçtiğinde",
+     "sonuc": "Merkezin Müdürü anılmıştır",
+     "istisna": "",
+     "alinti": "e) Müdür: Merkezin Müdürünü,"
+    },
+    {
+     "kime": "Yönetmelik okuyan herkes",
+     "kosul": "Bu Yönetmelikte 'Rektör' ifadesi geçtiğinde",
+     "sonuc": "İstanbul Teknik Üniversitesi Rektörü anılmıştır",
+     "istisna": "",
+     "alinti": "f) Rektör: İstanbul Teknik Üniversitesi Rektörünü,"
+    },
+    {
+     "kime": "Yönetmelik okuyan herkes",
+     "kosul": "Bu Yönetmelikte 'Üniversite (İTÜ)' ifadesi geçtiğinde",
+     "sonuc": "İstanbul Teknik Üniversitesi anılmıştır",
+     "istisna": "",
+     "alinti": "g) Üniversite (İTÜ): İstanbul Teknik Üniversitesini,"
+    },
+    {
+     "kime": "Yönetmelik okuyan herkes",
+     "kosul": "Bu Yönetmelikte 'Yönetim Kurulu' ifadesi geçtiğinde",
+     "sonuc": "Merkezin Yönetim Kurulu anılmıştır",
+     "istisna": "",
+     "alinti": "ğ) Yönetim Kurulu: Merkezin Yönetim Kurulunu,"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Danışma Kurulu ne demek?",
+     "kural": 1
+    },
+    {
+     "soru": "Dekan kimdir?",
+     "kural": 2
+    },
+    {
+     "soru": "Fakülte hangi fakültedir?",
+     "kural": 3
+    },
+    {
+     "soru": "GAEBS kısaltması neyi ifade eder?",
+     "kural": 4
+    },
+    {
+     "soru": "Merkez hangi merkezi gösterir?",
+     "kural": 5
+    },
+    {
+     "soru": "Müdür kimdir?",
+     "kural": 6
+    },
+    {
+     "soru": "Rektör kimdir?",
+     "kural": 7
+    },
+    {
+     "soru": "Üniversite (İTÜ) neyi kapsar?",
+     "kural": 8
+    },
+    {
+     "soru": "Yönetim Kurulu neyi ifade eder?",
+     "kural": 9
+    }
+   ]
+  },
+  "38771_madde_5": {
+   "hash": "7000b8b7e39c",
+   "etiket": "Madde 5",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Denizcilik eğitimi ile ilgili konularda ulusal ve uluslararası standartlara uygun olarak eğitim, belgelendirme ve danışmanlık hizmeti verir; seminer, kurslar, konferans, kongre ve çalıştay düzenler; alan araştırmaları, sınav organizasyonları ve benzeri çalışmalarda bulunur.",
+     "istisna": "",
+     "alinti": "a) Denizcilik eğitimi ile ilgili konularda ulusal ve uluslararası standartlara uygun olarak eğitim, belgelendirme ve danışmanlık hizmeti vermek; seminer, kurslar, konferans, kongre ve çalıştay düzenlemek; alan araştırmaları, sınav organizasyonları ve benzeri çalışmalarda bulunmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Uluslararası düzeyde gemi adamı yeterlilikleri ile ilgili denizcilik eğitim standartlarına ilişkin çalışmalar yapar ve GAEBS’te tanımlanan eğitimleri uygular.",
+     "istisna": "",
+     "alinti": "b) Uluslararası düzeyde gemi adamı yeterlilikleri ile ilgili denizcilik eğitim standartlarına ilişkin çalışmalar yapmak ve GAEBS’te tanımlanan eğitimleri uygulamak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Denizciliğe ilişkin olarak her türlü akademik eserin yayımını yapar; gerektiğinde kitaplık ve arşiv oluşturur.",
+     "istisna": "",
+     "alinti": "c) Denizciliğe ilişkin olarak her türlü akademik eserin yayımını yapmak, gerektiğinde kitaplık ve arşiv oluşturmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Denizcilik eğitimine ilişkin olarak teknolojik ve modern gelişimin sağlanması amacıyla kamu ve özel sektör kurum ve kuruluşları ile uluslararası kuruluşlarla işbirliği yapar; denizcilik alanına ilişkin olarak bilimsel ve teknolojik gelişmelere katkı sağlayabilecek çalışmalar yapar.",
+     "istisna": "",
+     "alinti": "ç) Denizcilik eğitimine ilişkin olarak teknolojik ve modern gelişimin sağlanması amacıyla kamu ve özel sektör kurum ve kuruluşları ile uluslararası kuruluşlarla işbirliği yapmak; denizcilik alanına ilişkin olarak bilimsel ve teknolojik gelişmelere katkı sağlayabilecek çalışmalar yapmak."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Merkez hangi dersleri verebilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Sertifika alabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Eğitim standartları kimden geliyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Kitaplık açabilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Şirketle işbirliği yapabilir mi?",
+     "kural": 4
+    }
+   ]
+  },
+  "38771_madde_6": {
+   "hash": "0099655d67b3",
+   "etiket": "Madde 6",
+   "baslik": "Merkezin faaliyet alanları",
+   "kurallar": [
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "GAEBS’te tanımlanmış eğitimleri yapmak ve sertifikaları düzenlemek",
+     "istisna": "",
+     "alinti": "a) GAEBS’te tanımlanmış eğitimleri yapmak ve sertifikaları düzenlemek."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Gemi adamlarının eğitimine ilişkin akademik bilgi ve beceri düzeylerinin güncellenmesine katkıda bulunmak",
+     "istisna": "",
+     "alinti": "b) Gemi adamlarının eğitimine ilişkin akademik bilgi ve beceri düzeylerinin güncellenmesine katkıda bulunmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Denizcilik alanına ilişkin olarak yetkilendirilen konularda projeler düzenlemek, raporlar hazırlamak ve çalışmaların geliştirilmesini sağlamak",
+     "istisna": "",
+     "alinti": "c) Denizcilik alanına ilişkin olarak yetkilendirilen konularda projeler düzenlemek, raporlar hazırlamak ve çalışmaların geliştirilmesini sağlamak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Ülkemizin denizci toplumu olarak yetiştirilmesi ve denizciliğe ilişkin bilincini yükseltmek amacıyla toplantılar düzenlemek, sosyal sorumluluk projeleri geliştirmek",
+     "istisna": "",
+     "alinti": "ç) Ülkemizin denizci toplumu olarak yetiştirilmesi ve denizciliğe ilişkin bilincini yükseltmek amacıyla toplantılar düzenlemek, sosyal sorumluluk projeleri geliştirmek."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "Yönetim Kurulu kararlaştırırsa",
+     "sonuc": "Diğer faaliyetlerde bulunmak",
+     "istisna": "",
+     "alinti": "d) Yönetim Kurulunun kararlaştıracağı diğer faaliyetlerde bulunmak."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Merkez hangi eğitimleri verebilir ve sertifika çıkarabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Gemi adamlarının bilgilerini nasıl güncelleyebilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Denizcilikle ilgili hangi projeleri yapabilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Denizcilik bilincini nasıl artırabilir?",
+     "kural": 4
+    },
+    {
+     "soru": "Yönetim Kurulu başka ne tür işler yapabilir?",
+     "kural": 5
+    }
+   ]
+  },
+  "38771_madde_7": {
+   "hash": "5c7fe796ead3",
+   "etiket": "Madde 7",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Yönetim organları Müdür, Yönetim Kurulu ve Danışma Kurulu şeklindedir.",
+     "istisna": "",
+     "alinti": "Merkezin yönetim organları şunlardır: a) Müdür. b) Yönetim Kurulu. c) Danışma Kurulu."
+    }
+   ],
+   "sorular": []
+  },
+  "38771_madde_8": {
+   "hash": "10eba4381c41",
+   "etiket": "Madde 8",
+   "baslik": "Müdür",
+   "kurallar": [
+    {
+     "kime": "Müdür",
+     "kosul": "Fakülte Dekanı tarafından önerilen Fakültenin üç öğretim üyesi arasında",
+     "sonuc": "Rektör tarafından üç yıl için görevlendirilir",
+     "istisna": "",
+     "alinti": "Müdür, Fakülte Dekanı tarafından önerilen Fakültenin üç öğretim üyesi arasından Rektör tarafından üç yıl için görevlendirilir."
+    },
+    {
+     "kime": "Görev süresi sona eren Müdür",
+     "kosul": "",
+     "sonuc": "tekrar görevlendirilebilir",
+     "istisna": "",
+     "alinti": "Görev süresi sona eren Müdür tekrar görevlendirilebilir."
+    },
+    {
+     "kime": "Görev süresi dolmadan görevinden ayrılan Müdür",
+     "kosul": "",
+     "sonuc": "yerine Rektör tarafından aynı usulle yeniden görevlendirme yapılır",
+     "istisna": "",
+     "alinti": "Görev süresi dolmadan görevinden ayrılan Müdürün yerine Rektör tarafından aynı usulle yeniden görevlendirme yapılır."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "Merkezin çalışmalarının düzenli olarak yürütülmesi ve geliştirilmesi konusunda",
+     "sonuc": "Rektöre karşı sorumludur",
+     "istisna": "",
+     "alinti": "Müdür, Merkezin çalışmalarının düzenli olarak yürütülmesi ve geliştirilmesinden Rektöre karşı sorumludur."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "çalışmalarında kendisine yardımcı olmak üzere Fakültenin öğretim elemanları arasından en fazla iki kişiyi müdür yardımcısı olarak görevlendirilmek üzere",
+     "sonuc": "Rektörün onayına sunar",
+     "istisna": "",
+     "alinti": "Müdür, çalışmalarında kendisine yardımcı olmak üzere Fakültenin öğretim elemanları arasından en fazla iki kişiyi müdür yardımcısı olarak görevlendirilmek üzere Rektörün onayına sunar."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "görevi başında bulunmadığı zamanlarda",
+     "sonuc": "yardımcılarından birini vekil olarak bırakır",
+     "istisna": "",
+     "alinti": "Müdür görevi başında bulunmadığı zamanlarda yardımcılarından birini vekil olarak bırakır."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "Göreve vekâlet altı aydan fazla sürerse",
+     "sonuc": "yeni bir Müdür görevlendirilir",
+     "istisna": "",
+     "alinti": "Göreve vekâlet altı aydan fazla sürerse yeni bir Müdür görevlendirilir."
+    },
+    {
+     "kime": "Müdürün yardımcıları",
+     "kosul": "Müdürün görev süresi sona erdiğinde",
+     "sonuc": "görevi kendiliğinden sona erer",
+     "istisna": "",
+     "alinti": "Müdürün görev süresi sona erdiğinde yardımcılarının da görevi kendiliğinden sona erer."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Müdür kim tarafından seçiliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Müdür kaç yıl görev alıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Müdür süresi bitince tekrar müdür olabilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Müdür süresi bitmeden ayrılırsa kim yeni müdür olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Müdür kimden sorumlu?",
+     "kural": 4
+    },
+    {
+     "soru": "Müdür yardımcısı kaç kişi olabilir?",
+     "kural": 5
+    },
+    {
+     "soru": "Müdür yardımcısı kim onaylıyor?",
+     "kural": 5
+    },
+    {
+     "soru": "Müdür yoksa kim yerini alıyor?",
+     "kural": 6
+    },
+    {
+     "soru": "Vekalet çok uzun sürerse ne olur?",
+     "kural": 7
+    },
+    {
+     "soru": "Müdür bitince yardımcılar ne olur?",
+     "kural": 8
+    }
+   ]
+  },
+  "38771_madde_9": {
+   "hash": "fa49972f9d42",
+   "etiket": "Madde 9",
+   "baslik": "Müdürün görevleri",
+   "kurallar": [
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Merkezi temsil etmek ve Merkezin çalışmalarının düzenli olarak yürütülmesini sağlamak",
+     "istisna": "",
+     "alinti": "Müdürün görevleri şunlardır: a) Merkezi temsil etmek, Merkezin çalışmalarının düzenli olarak yürütülmesini sağlamak."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Yönetim Kurulunu ve Danışma Kurulunu toplantıya çağırmak, bu toplantıların gündemini belirlemek ve toplantılara başkanlık etmek",
+     "istisna": "",
+     "alinti": "b) Yönetim Kurulunu ve Danışma Kurulunu toplantıya çağırmak, bu toplantıların gündemini belirlemek ve toplantılara başkanlık etmek."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Merkezin kısa, orta ve uzun dönemli politikaları ve bunlara dayalı eğitim, araştırma ve danışmanlık ile ilgili programları hazırlamak ve Yönetim Kurulunun onayına sunmak",
+     "istisna": "",
+     "alinti": "c) Merkezin kısa, orta ve uzun dönemli politikaları ve bunlara dayalı eğitim, araştırma ve danışmanlık ile ilgili programları hazırlamak ve Yönetim Kurulunun onayına sunmak."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Merkezin personel ihtiyacını belirleyip Yönetim Kuruluna sunmak",
+     "istisna": "",
+     "alinti": "ç) Merkezin personel ihtiyacını belirleyip Yönetim Kuruluna sunmak."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Merkezin faaliyet alanıyla ilgili ulusal ve uluslararası kurum ve kuruluşlarla iş birliği yapmak",
+     "istisna": "",
+     "alinti": "d) Merkezin faaliyet alanıyla ilgili ulusal ve uluslararası kurum ve kuruluşlarla iş birliği yapmak."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "Yönetim Kurulunun görüşü alınmış",
+     "sonuc": "Merkezin yıllık faaliyet raporunu Rektöre sunmak",
+     "istisna": "",
+     "alinti": "e) Merkezin yıllık faaliyet raporunu, Yönetim Kurulunun görüşünü aldıktan sonra Rektöre sunmak."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Müdürün ne işleri var?",
+     "kural": 1
+    },
+    {
+     "soru": "Toplantıları kim çağırıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Programları kim hazırlıyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Personel ihtiyacını kim belirliyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Raporu kim sunuyor?",
+     "kural": 6
+    }
+   ]
+  },
+  "38771_madde_10": {
+   "hash": "c1c79df085d8",
+   "etiket": "Madde 10",
+   "baslik": "Yönetim Kurulu",
+   "kurallar": [
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Müdür, müdür yardımcıları ile Müdür tarafından önerilen Fakültenin öğretim elemanları arasından Rektör tarafından üç yıl için görevlendirilen dört öğretim elemanı olmak üzere toplam en fazla yedi üyeden oluşur.",
+     "istisna": "",
+     "alinti": "Yönetim Kurulu; Müdür, müdür yardımcıları ile Müdür tarafından önerilen Fakültenin öğretim elemanları arasından Rektör tarafından üç yıl için görevlendirilen dört öğretim elemanı olmak üzere toplam en fazla yedi üyeden oluşur."
+    },
+    {
+     "kime": "Yeni üye",
+     "kosul": "Herhangi bir nedenle üyeliğin boşalması halinde",
+     "sonuc": "Kalan süreyi tamamlamak üzere yeni üye görevlendirilir.",
+     "istisna": "",
+     "alinti": "Herhangi bir nedenle üyeliğin boşalması halinde kalan süreyi tamamlamak üzere yeni üye görevlendirilir."
+    },
+    {
+     "kime": "Görev süresi sona eren üyeler",
+     "kosul": "",
+     "sonuc": "Tekrar görevlendirilebilir.",
+     "istisna": "",
+     "alinti": "Görev süresi sona eren üyeler tekrar görevlendirilebilir."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Müdürün çağrısı üzerine",
+     "sonuc": "Asgari üç ayda bir ve/veya gerekli hallerde olağanüstü olarak salt çoğunlukla toplanır ve kararlar oy çokluğu ile alınır.",
+     "istisna": "",
+     "alinti": "Yönetim Kurulu, Müdürün çağrısı üzerine asgari üç ayda bir ve/veya gerekli hallerde olağanüstü olarak salt çoğunlukla toplanır ve kararlar oy çokluğu ile alınır."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "Oyların eşitliği durumunda",
+     "sonuc": "Kullandığı oy yönünde çoğunluk sağlanmış sayılır.",
+     "istisna": "",
+     "alinti": "Oyların eşitliği durumunda Müdürün kullandığı oy yönünde çoğunluk sağlanmış sayılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yönetim kurulu kimlerden oluşur?",
+     "kural": 1
+    },
+    {
+     "soru": "Üye sayısı kaç kişi olabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Üye boşalırsa ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Süresi biten üye tekrar görevlendirilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Kurul ne sıklıkta toplanır?",
+     "kural": 4
+    },
+    {
+     "soru": "Oylar eşitse kimin oyu geçerli olur?",
+     "kural": 5
+    }
+   ]
+  },
+  "38771_madde_11": {
+   "hash": "ee0e4b57bc11",
+   "etiket": "Madde 11",
+   "baslik": "Yönetim Kurulunun görevleri",
+   "kurallar": [
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Merkezin çalışma ve yönetimi ile ilgili konularda",
+     "sonuc": "karar almak",
+     "istisna": "",
+     "alinti": "a) Merkezin çalışma ve yönetimi ile ilgili konularda karar almak."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Ulusal ve uluslararası kurum ve kuruluşlarla yapılacak olan işbirliği esaslarını belirlerken",
+     "sonuc": "esasları belirlemek",
+     "istisna": "",
+     "alinti": "b) Ulusal ve uluslararası kurum ve kuruluşlarla yapılacak olan işbirliği esaslarını belirlemek."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Müdürün her çalışma dönemi sonunda düzenleyeceği faaliyet raporunun hazırlanmasına ilişkin esaslar belirlenirken",
+     "sonuc": "esasları belirlemek",
+     "istisna": "",
+     "alinti": "ç) Merkezin personel ihtiyacı konusunda Müdürün teklifini karara bağlamak ve Rektörün onayına sunmak."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "sunulan rapor ve bir sonraki döneme ilişkin çalışma programı değerlendirilirken",
+     "sonuc": "değerlendirmek",
+     "istisna": "",
+     "alinti": "c) Müdürün her çalışma dönemi sonunda düzenleyeceği faaliyet raporunun hazırlanmasına ilişkin esasları belirlemek, sunulan raporu ve bir sonraki döneme ilişkin çalışma programını değerlendirmek."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Merkezin personel ihtiyacı konusunda Müdürün teklifi olduğunda",
+     "sonuc": "teklifi karara bağlamak ve Rektörün onayına sunmak",
+     "istisna": "",
+     "alinti": "ç) Merkezin personel ihtiyacı konusunda Müdürün teklifini karara bağlamak ve Rektörün onayına sunmak."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yönetim Kurulu ne konularda karar alabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "İşbirliği esaslarını kim belirler?",
+     "kural": 2
+    },
+    {
+     "soru": "Faaliyet raporu esaslarını kim belirler?",
+     "kural": 3
+    },
+    {
+     "soru": "Çalışma programı kim tarafından değerlendirilir?",
+     "kural": 4
+    },
+    {
+     "soru": "Personel ihtiyacı teklifi nasıl onaylanır?",
+     "kural": 5
+    }
+   ]
+  },
+  "38771_madde_12": {
+   "hash": "da8ffa7b243f",
+   "etiket": "Madde 12",
+   "baslik": "Danışma Kurulu ve görevi",
+   "kurallar": [
+    {
+     "kime": "Müdür ve müdür yardımcıları",
+     "kosul": "",
+     "sonuc": "Danışma Kurulunun doğal üyeleridirler.",
+     "istisna": "",
+     "alinti": "Müdür ve müdür yardımcıları, Danışma Kurulunun doğal üyeleridir."
+    },
+    {
+     "kime": "Rektör",
+     "kosul": "Merkezin faaliyet alanıyla ilgili konularda deneyimi ve denizcilik eğitimiyle alakalı çalışmaları bulunan kişiler arasından",
+     "sonuc": "Üniversite içindeki ve/veya Üniversite dışındaki kişiler arasından üç yıl için görevlendirilen en az sekiz, en çok on beş üyeden oluşan Danışma Kurulu oluşturulur.",
+     "istisna": "",
+     "alinti": "Danışma Kurulu; doğal üyeleri ile Merkezin faaliyet alanıyla ilgili konularda deneyimi ve denizcilik eğitimiyle alakalı çalışmaları bulunan Üniversite içindeki ve/veya Üniversite dışındaki kişiler arasından Rektör tarafından üç yıl için görevlendirilen en az sekiz, en çok on beş üyeden oluşur."
+    },
+    {
+     "kime": "Yönetim Kurulu ve Rektör",
+     "kosul": "Özel ve kamu kurum ve kuruluşlarından istekli olmaları ve kurum/kuruluşlarının muvafakati bulunması",
+     "sonuc": "Danışma Kurulu üyelerinin en az üçü, Yönetim Kurulunun önerisi üzerine Rektör onayıyla seçilen temsilcilerden oluşur.",
+     "istisna": "",
+     "alinti": "Danışma Kurulu üyelerinin en az üçü; özel ve kamu kurum ve kuruluşlarından, istekli olmaları ve kurum/kuruluşlarının muvafakati bulunması kaydıyla Yönetim Kurulunun önerisi üzerine Rektör onayıyla seçilen temsilcilerden oluşur."
+    },
+    {
+     "kime": "Danışma Kurulu",
+     "kosul": "Yılda en az bir kez Müdürün çağrısı üzerine",
+     "sonuc": "Çoğunluk şartı aranmaksızın toplanır.",
+     "istisna": "",
+     "alinti": "Danışma Kurulu, yılda en az bir kez Müdürün çağrısı üzerine çoğunluk şartı aranmaksızın toplanır."
+    },
+    {
+     "kime": "Danışma Kurulu",
+     "kosul": "Merkezin faaliyet alanı ile ilgili konularda",
+     "sonuc": "Görüş bildirir ve tavsiyelerde bulunur.",
+     "istisna": "",
+     "alinti": "Danışma Kurulunun görevi; Merkezin faaliyet alanı ile ilgili konularda görüş bildirmek ve tavsiyelerde bulunmaktır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Danışma Kurulu kimlerden oluşur?",
+     "kural": 2
+    },
+    {
+     "soru": "Müdür ve müdür yardımcısı Danışma Kurulu üyesi olur mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Danışma Kurulu ne kadar sürede bir toplanır?",
+     "kural": 4
+    },
+    {
+     "soru": "Danışma Kurulu ne işe yarar?",
+     "kural": 5
+    },
+    {
+     "soru": "Danışma Kurulu üyesi olabilmek için ne kadar süre görev alınır?",
+     "kural": 2
+    }
+   ]
+  },
+  "38771_madde_13": {
+   "hash": "4fd103e30108",
+   "etiket": "Madde 13",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Merkezin akademik, teknik ve idari personeli",
+     "kosul": "Merkezin personel ihtiyacı olduğunda",
+     "sonuc": "2547 sayılı Kanunun 13 üncü maddesi uyarınca Rektör tarafından görevlendirilir",
+     "istisna": "",
+     "alinti": "Merkezin akademik, teknik ve idari personel ihtiyacı, 2547 sayılı Kanunun 13 üncü maddesi uyarınca Rektör tarafından görevlendirilecek personel tarafından karşılanır."
+    }
+   ],
+   "sorular": []
+  },
+  "38771_madde_14": {
+   "hash": "63e94149481d",
+   "etiket": "Madde 14",
+   "baslik": "Ekipman ve demirbaşlar",
+   "kurallar": [
+    {
+     "kime": "Merkez",
+     "kosul": "Merkezin faaliyetlerini sürdürebilmesi için alınan her türlü alet, ekipman ve demirbaşlar",
+     "sonuc": "Merkezin kullanımına tahsis edilir",
+     "istisna": "",
+     "alinti": "Merkezin faaliyetlerini sürdürebilmesi için alınan her türlü alet, ekipman ve demirbaşlar Merkezin kullanımına tahsis edilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Eğitim için alınan aletler kimde kalır?",
+     "kural": 1
+    },
+    {
+     "soru": "Ekipmanlar Merkez'e mı ait olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Demirbaşlar Merkez tarafından mı kullanılır?",
+     "kural": 1
+    }
+   ]
+  },
+  "38771_madde_15": {
+   "hash": "684ff3d8361a",
+   "etiket": "Madde 15",
+   "baslik": "Hüküm bulunmayan haller",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Denizcilik Eğitimi Uygulama ve Araştırma Merkezi",
+     "kosul": "Bu Yönetmelikte hüküm bulunmayan haller",
+     "sonuc": "İlgili diğer mevzuat hükümleri uygulanır",
+     "istisna": "",
+     "alinti": "Bu Yönetmelikte hüküm bulunmayan hallerde ilgili diğer mevzuat hükümleri uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönetmelikte yoksa ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yoksa hangi kurallar geçerli olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Eksik yerde neye bakılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Diğer mevzuat ne zaman uygulanır?",
+     "kural": 1
+    },
+    {
+     "soru": "Yoksa ne yapılır?",
+     "kural": 1
+    }
+   ]
+  },
+  "38771_madde_16": {
+   "hash": "eb62a6f63b34",
+   "etiket": "Madde 16",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "yayımı tarihinde",
+     "sonuc": "yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer."
+    }
+   ],
+   "sorular": []
+  },
+  "38771_madde_17": {
+   "hash": "961137624cbc",
+   "etiket": "Madde 17",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörü",
+     "kosul": "",
+     "sonuc": "Bu Yönetmelik hükümlerini yürütür.",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik hükümlerini İstanbul Teknik Üniversitesi Rektörü yürütür."
+    }
+   ],
+   "sorular": []
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "grup": "İTÜ Denizcilik Eğitimi Uygulama ve Araştırma Merkezi",
+  "anahtar": [
+   "Denizcilik Eğitimi Uygulama ve Araştırma Merkezi Yönetmeliği",
+   "Denizcilik Eğitimi Uygulama ve Araştırma Merkezi Yönetmelik",
+   "Denizcilik Eğitimi Uygulama ve Araştırma Merkezi Yönetmelik",
+   "Denizcilik Eğitimi Uygulama ve Araştırma Merkezi Yönetmelik",
+   "Denizcilik Eğitimi Uygulama ve Araştırma Merkezi Yönetmelik"
+  ]
+ }
+}

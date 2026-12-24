@@ -1,0 +1,780 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ İTÜ-TUSAŞ HAVA ARAÇLARI MÜKEMMELİYET UYGULAMA VE ARAŞTIRMA MERKEZİ YÖNETMELİĞİ",
+ "maddeler": {
+  "39797_madde_1": {
+   "hash": "fc5acf7a9afa",
+   "etiket": "Madde 1",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İTÜ-TUSAŞ Hava Araçları Mükemmeliyet Uygulama ve Araştırma Merkezi",
+     "kosul": "",
+     "sonuc": "Amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin usul ve esasları düzenlemek",
+     "istisna": "",
+     "alinti": "Bu Yönetmeliğin amacı; İstanbul Teknik Üniversitesi İTÜ-TUSAŞ Hava Araçları Mükemmeliyet Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin usul ve esasları düzenlemektir."
+    }
+   ],
+   "sorular": []
+  },
+  "39797_madde_2": {
+   "hash": "78e6273e97a4",
+   "etiket": "Madde 2",
+   "baslik": "Kapsam",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi İTÜ-TUSAŞ Hava Araçları Mükemmeliyet Uygulama ve Araştırma Merkezi",
+     "kosul": "",
+     "sonuc": "Bu Yönetmelik, merkezin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin hükümleri kapsar",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik; İstanbul Teknik Üniversitesi İTÜ-TUSAŞ Hava Araçları Mükemmeliyet Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin hükümleri kapsar."
+    }
+   ],
+   "sorular": []
+  },
+  "39797_madde_3": {
+   "hash": "9fc73ca715c3",
+   "etiket": "Madde 3",
+   "baslik": "Dayanak",
+   "kurallar": [
+    {
+     "kime": "İTÜ-TUSAŞ Hava Araçları Mükemmeliyet Uygulama ve Araştırma Merkezi Yönetmeliği",
+     "kosul": "",
+     "sonuc": "4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanılarak hazırlanmıştır",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik; 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanılarak hazırlanmıştır."
+    }
+   ],
+   "sorular": []
+  },
+  "39797_madde_4": {
+   "hash": "ae4e849ef46f",
+   "etiket": "Madde 4",
+   "baslik": "Tanımlar",
+   "kurallar": [
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "Danışma Kurulu ifadesi Merkezin Danışma Kurulunu ifade eder.",
+     "istisna": "",
+     "alinti": "a) Danışma Kurulu: Merkezin Danışma Kurulunu,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "Merkez ifadesi İstanbul Teknik Üniversitesi İTÜ-TUSAŞ Hava Araçları Mükemmeliyet Uygulama ve Araştırma Merkezini ifade eder.",
+     "istisna": "",
+     "alinti": "b) Merkez: İstanbul Teknik Üniversitesi İTÜ-TUSAŞ Hava Araçları Mükemmeliyet Uygulama ve Araştırma Merkezini,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "Müdür ifadesi Merkezin Müdürünü ifade eder.",
+     "istisna": "",
+     "alinti": "c) Müdür: Merkezin Müdürünü,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "Rektör ifadesi İstanbul Teknik Üniversitesi Rektörünü ifade eder.",
+     "istisna": "",
+     "alinti": "ç) Rektör: İstanbul Teknik Üniversitesi Rektörünü,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "Üniversite ifadesi İstanbul Teknik Üniversitesini ifade eder.",
+     "istisna": "",
+     "alinti": "d) Üniversite: İstanbul Teknik Üniversitesini,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "Yönetim Kurulu ifadesi Merkezin Yönetim Kurulunu ifade eder.",
+     "istisna": "",
+     "alinti": "e) Yönetim Kurulu: Merkezin Yönetim Kurulunu,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "",
+     "sonuc": "TUSAŞ ifadesi Türk Havacılık ve Uzay Sanayii Anonim Şirketini ifade eder.",
+     "istisna": "",
+     "alinti": "f) TUSAŞ: Türk Havacılık ve Uzay Sanayii Anonim Şirketini,"
+    }
+   ],
+   "sorular": []
+  },
+  "39797_madde_5": {
+   "hash": "30d9c2b2028a",
+   "etiket": "Madde 5",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Hava ve uzay araçlarına ait farklı disiplinlerde yenilikçi Ar-Ge ve bilgi kapasitesi oluşturur, ileri seviyede yöntem ve teknolojiler geliştirir.",
+     "istisna": "",
+     "alinti": "a) Hava ve uzay araçlarına ait farklı disiplinlerde, yenilikçi Ar-Ge ve bilgi kapasitesi oluşturmak, ileri seviyede yöntem ve teknolojiler geliştirmek."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Hava araçlarının farklı disiplinlerindeki Ar-Ge çalışmalarını ülke yararına yüksek teknoloji çıktılarına dönüştürerek ülkenin bilim ve teknoloji alanında rekabetçi gücünü artırır.",
+     "istisna": "",
+     "alinti": "b) Hava araçlarının farklı disiplinlerindeki Ar-Ge çalışmalarını ülke yararına yüksek teknoloji çıktılarına dönüştürerek ülkenin bilim ve teknoloji alanında rekabetçi gücünü artırmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Güçlü bir Üniversite-sanayi iş birliği ekosistemi oluşturarak yüksek teknolojili ürünler geliştirir, yüksek teknolojide dışa bağımlılığı azaltır.",
+     "istisna": "",
+     "alinti": "c) Güçlü bir Üniversite-sanayi iş birliği ekosistemi oluşturarak yüksek teknolojili ürünler geliştirmek, yüksek teknolojide dışa bağımlılığı azaltmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Milli havacılık sektöründe yüksek seviyede ihtiyaç duyulan donanım ve yetkinlik sahibi insan ve iş gücünü, araştırmacıları, mühendisleri eğiterek Üniversiteye ve TUSAŞ’a entegre eder, bu amaca yönelik eğitim, bilgi ve kaynak paylaşımı faaliyetlerini yürütür.",
+     "istisna": "",
+     "alinti": "ç) Milli havacılık sektöründe yüksek seviyede ihtiyaç duyulan donanım ve yetkinlik sahibi insan ve iş gücünü, araştırmacıları, mühendisleri eğiterek Üniversiteye ve TUSAŞ’a entegre etmek, bu amaca yönelik eğitim, bilgi ve kaynak paylaşımı faaliyetlerini yürütmek."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Hava araçları alanında yurt içi ve yurt dışı iş birliklerini oluşturur, ortak projeler yürüterek ülkeye fayda sağlayacak sürdürülebilir gelişimi mümkün kılacak ilgili araştırma, geliştirme, eğitim, organizasyon ve koordinasyon çalışmalarını yürütür.",
+     "istisna": "",
+     "alinti": "d) Hava araçları alanında yurt içi ve yurt dışı iş birliklerini oluşturmak, ortak projeler yürüterek ülkeye fayda sağlayacak sürdürülebilir gelişimi mümkün kılacak ilgili araştırma, geliştirme, eğitim, organizasyon ve koordinasyon çalışmalarını yürütmek."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Merkez ne yapmak istiyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Ar-Ge çalışmaları nasıl ülkeye fayda sağlıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Üniversite ve sanayi nasıl iş birliği yapıyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Havacılık sektörü için kimler yetiştiriliyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Merkez hangi projelerde ortaklık kuruyor?",
+     "kural": 5
+    }
+   ]
+  },
+  "39797_madde_6": {
+   "hash": "6755a26547d0",
+   "etiket": "Madde 6",
+   "baslik": "Merkezin faaliyet alanları",
+   "kurallar": [
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Uçak, helikopter gibi hava araçlarının aerodinamik, performans, yapı ve malzeme, kontrol ve aviyonik, itki, sistem ve sistem entegrasyonu gibi çeşitli alanlarında Ar-Ge çalışmaları yapmak, ürüne yönelik hedeflenen farklı teknolojik hazırlık seviyelerindeki çalışmaları gerçekleştirmek, bazı ürünler için sertifikasyon süreci de dahil olmak üzere bütün aşamaların gerçekleştirildiği çözümler sunmak",
+     "istisna": "",
+     "alinti": "a) Uçak, helikopter gibi hava araçlarının aerodinamik, performans, yapı ve malzeme, kontrol ve aviyonik, itki, sistem ve sistem entegrasyonu gibi çeşitli alanlarında Ar-Ge çalışmaları yapmak, ürüne yönelik hedeflenen farklı teknolojik hazırlık seviyelerindeki çalışmaları gerçekleştirmek, bazı ürünler için sertifikasyon süreci de dahil olmak üzere bütün aşamaların gerçekleştirildiği çözümler sunmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "İTÜ-TUSAŞ iş birliğiyle",
+     "sonuc": "Hava araçları ile ilgili araştırma, geliştirme ve uygulama projeleri geliştirmek, bunları ulusal veya uluslararası destekleyici kurum ve kuruluşlara sunmak ve gerçekleştirmek",
+     "istisna": "",
+     "alinti": "b) İTÜ-TUSAŞ iş birliğiyle hava araçları ile ilgili araştırma, geliştirme ve uygulama projeleri geliştirmek, bunları ulusal veya uluslararası destekleyici kurum ve kuruluşlara sunmak ve gerçekleştirmek."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "TUSAŞ’ın ihtiyaç duyduğu yöntemler",
+     "sonuc": "Hava araçlarının çeşitli disiplinlerinde yöntemleri geliştirmek, gerekli test kampanyalarını organize ederek gerçekleştirmek ve belgelendirmek",
+     "istisna": "",
+     "alinti": "c) Hava araçlarının çeşitli disiplinlerinde TUSAŞ’ın ihtiyaç duyduğu yöntemleri geliştirmek, bu amaçla gerekli test kampanyalarını organize ederek gerçekleştirmek ve belgelendirmek."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "TUSAŞ’ın ihtiyaç duyduğu yazılımlar",
+     "sonuc": "Yazılımları geliştirmek, kullanıcı arayüzlerini oluşturmak, gizlilikle ilgili gerekli tedbirleri alarak ticarileşmesi için gerekli çalışmaları yapmak, böylece yazılım konusundaki dışa bağımlılığı ortadan kaldırmak veya azaltmak",
+     "istisna": "",
+     "alinti": "ç) Hava araçlarının çeşitli disiplinlerinde TUSAŞ’ın ihtiyaç duyduğu yazılımları geliştirmek, kullanıcı ara yüzlerini oluşturmak, gizlilikle ilgili gerekli tedbirleri alarak ticarileşmesi için gerekli çalışmaları yapmak, böylece yazılım konusundaki dışa bağımlılığı ortadan kaldırmak veya azaltmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "Merkezde yürütülecek hava-uzay araçları ile ilgili araştırma ve test çalışmaları",
+     "sonuc": "TUSAŞ’ın ve Üniversitenin altyapısının birlikte kullanılması için arayüz görevi üstlemek",
+     "istisna": "",
+     "alinti": "d) Merkezde yürütülecek hava-uzay araçları ile ilgili araştırma ve test çalışmalarında TUSAŞ’ın ve Üniversitenin altyapısının birlikte kullanılması için ara yüz görevi üstlenmek."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "Hava ve uzay araçları konusunda yürütülen lisansüstü ve lisans tez çalışmaları",
+     "sonuc": "Gerekli altyapı, donanım ve test imkanlarını Merkezin ve TUSAŞ’ın imkanları dahilinde sunmak",
+     "istisna": "",
+     "alinti": "e) Hava ve uzay araçları konusunda yürütülen lisansüstü ve lisans tez çalışmaları için gerekli altyapı, donanım ve test imkanlarını Merkezin ve TUSAŞ’ın imkanları dahilinde sunmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "Yurt dışından hava ve uzay araçları ile ilgili konularda uzman, yetkin araştırmacı ve akademisyenlerin uzun veya kısa süreli istihdamı",
+     "sonuc": "İlgili gerekli girişimlerde bulunmak ve bu girişimlerin finansmanı için Üniversite, TUSAŞ ve kamu kaynaklarının kullanılması ile ilgili çalışmalar yapmak",
+     "istisna": "",
+     "alinti": "f) Yurt dışından hava ve uzay araçları ile ilgili konularda uzman, yetkin araştırmacı ve akademisyenlerin uzun veya kısa süreli istihdamı ile ilgili gerekli girişimlerde bulunmak ve bu girişimlerin finansmanı için Üniversite, TUSAŞ ve kamu kaynaklarının kullanılması ile ilgili çalışmalar yapmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "Hava ve uzay araçları alanında yurt içi ve yurt dışı uzman araştırmacı ve akademisyenlerin Merkezde kısa süreli kurs ve seminer vermesi",
+     "sonuc": "Bunun için gerekli girişim ve organizasyonu yapmak",
+     "istisna": "",
+     "alinti": "g) Hava ve uzay araçları alanında yurt içi ve yurt dışı uzman araştırmacı ve akademisyenlerin Merkezde kısa süreli kurs ve seminer vermesini sağlamak, bunun için gerekli girişim ve organizasyonu yapmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "Merkezin faaliyet alanlarında",
+     "sonuc": "Uluslararası ve ulusal konferans, kongre ve çalıştaylar düzenleyerek bilgi ve tecrübe paylaşımını sağlamak",
+     "istisna": "",
+     "alinti": "ğ) Merkezin faaliyet alanlarında uluslararası ve ulusal konferans, kongre ve çalıştaylar düzenleyerek bilgi ve tecrübe paylaşımını sağlamak."
+    },
+    {
+     "kime": "Üniversite öğrencileri",
+     "kosul": "Merkezde",
+     "sonuc": "Kısa veya uzun süreli staj imkanı oluşturmak",
+     "istisna": "",
+     "alinti": "h) Merkezde Üniversite öğrencileri için kısa veya uzun süreli staj imkanı oluşturmak."
+    },
+    {
+     "kime": "Üniversite ve TUSAŞ araştırmacı ve mühendisleri",
+     "kosul": "Merkezde yürütülecek araştırma, geliştirme ve uygulama çalışmalarında eğitim ve çeşitli etkinliklerde",
+     "sonuc": "Birlikte çalışacakları bir ortam sağlamak",
+     "istisna": "",
+     "alinti": "ı) Merkezde yürütülecek araştırma, geliştirme ve uygulama çalışmalarında eğitim ve çeşitli etkinliklerde Üniversite ve TUSAŞ araştırmacı ve mühendislerinin birlikte çalışacakları bir ortam sağlamak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "Merkezde yapılan çalışmalar hakkında",
+     "sonuc": "Gizlilik kurallarını ihlal etmeden, makale, bildiri, rapor, el kitabı, kitap ve benzeri yayınlar çıkarmak, patente konu olabilecek araştırma çıktıları için gerekli çalışma ve başvuruları yapmak",
+     "istisna": "Gizlilik kurallarını ihlal etmeden",
+     "alinti": "i) Merkezde yapılan çalışmalar hakkında gizlilik kurallarını ihlal etmeden, makale, bildiri, rapor, el kitabı, kitap ve benzeri yayınlar çıkarmak, patente konu olabilecek araştırma çıktıları için gerekli çalışma ve başvuruları yapmak."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Staj yapabilir miyim?",
+     "kural": 10
+    },
+    {
+     "soru": "Ne kadar süre staj yapabilirim?",
+     "kural": 10
+    },
+    {
+     "soru": "Merkezde staj imkanı var mı?",
+     "kural": 10
+    },
+    {
+     "soru": "Staj süresi ne kadar?",
+     "kural": 10
+    },
+    {
+     "soru": "Hangi öğrenciler staj yapabilir?",
+     "kural": 10
+    },
+    {
+     "soru": "Staj nasıl başvurulur?",
+     "kural": 10
+    },
+    {
+     "soru": "Staj ücretli mi?",
+     "kural": 10
+    }
+   ]
+  },
+  "39797_madde_7": {
+   "hash": "5c7fe796ead3",
+   "etiket": "Madde 7",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Yönetim organları Müdür, Yönetim Kurulu ve Danışma Kurulu'dur.",
+     "istisna": "",
+     "alinti": "Merkezin yönetim organları şunlardır: a) Müdür. b) Yönetim Kurulu. c) Danışma Kurulu."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Merkezi kimler yönetiyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkezin yönetim organları neler?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkezde kimler yetkili?",
+     "kural": 1
+    }
+   ]
+  },
+  "39797_madde_9": {
+   "hash": "a67365cd1b09",
+   "etiket": "Madde 9",
+   "baslik": "Müdürün görevleri",
+   "kurallar": [
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Merkezi temsil etmek",
+     "istisna": "",
+     "alinti": "Müdürün görevleri şunlardır: a) Merkezi temsil etmek."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Merkezin çalışmalarının düzenli yürütülmesini ve geliştirilmesini sağlamak",
+     "istisna": "",
+     "alinti": "b) Merkezin çalışmalarının düzenli yürütülmesini ve geliştirilmesini sağlamak."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Yönetim Kurulunu ve Danışma Kurulunu olağan ve olağanüstü toplantıya çağırmak, bu toplantıların gündemlerini hazırlamak ve toplantılara başkanlık etmek",
+     "istisna": "",
+     "alinti": "c) Yönetim Kurulunu ve Danışma Kurulunu olağan ve olağanüstü toplantıya çağırmak, bu toplantıların gündemlerini hazırlamak ve toplantılara başkanlık etmek."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Yönetim Kurulu kararlarının uygulanmasını sağlamak",
+     "istisna": "",
+     "alinti": "ç) Yönetim Kurulu kararlarının uygulanmasını sağlamak."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Merkezin yıllık faaliyet raporunu ve bir sonraki yıla ait yıllık çalışma programını hazırlamak ve Yönetim Kurulunun onayı ile Rektöre sunmak",
+     "istisna": "",
+     "alinti": "d) Merkezin yıllık faaliyet raporunu ve bir sonraki yıla ait yıllık çalışma programını hazırlamak ve Yönetim Kurulunun onayı ile Rektöre sunmak."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Merkezin temsilini kim yapıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkezin çalışmalarının düzenli yürütülmesi ve geliştirilmesi kim tarafından sağlanıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Toplantılara kim başkanlık ediyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Yönetim Kurulu kararlarının uygulanmasını kim sağlıyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Yıllık faaliyet raporu ve çalışma programını kim hazırlıyor ve kimlere sunuyor?",
+     "kural": 5
+    }
+   ]
+  },
+  "39797_madde_10": {
+   "hash": "5f5138a6295b",
+   "etiket": "Madde 10",
+   "baslik": "Yönetim Kurulu",
+   "kurallar": [
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Müdür ve müdür yardımcıları ile Merkezin amaçları ve faaliyet alanları ile ilgili konularda Üniversitede araştırmalar yapan tam zamanlı çalışan öğretim üyeleri veya görevlileri arasından Rektör tarafından görevlendirilen üç üye olmak üzere toplam altı üyeden oluşur.",
+     "istisna": "",
+     "alinti": "Yönetim Kurulu; Müdür ve müdür yardımcıları ile Merkezin amaçları ve faaliyet alanları ile ilgili konularda Üniversitede araştırmalar yapan tam zamanlı çalışan öğretim üyeleri veya görevlileri arasından Rektör tarafından görevlendirilen üç üye olmak üzere toplam altı üyeden oluşur."
+    },
+    {
+     "kime": "Yönetim Kurulu üyeleri",
+     "kosul": "",
+     "sonuc": "Görev süresi üç yıldır.",
+     "istisna": "",
+     "alinti": "Yönetim Kurulu üyelerinin görev süresi üç yıldır."
+    },
+    {
+     "kime": "Görev süresi biten Yönetim Kurulu üyeleri",
+     "kosul": "",
+     "sonuc": "Yeniden görevlendirilebilirler.",
+     "istisna": "",
+     "alinti": "Görev süresi biten üyeler yeniden görevlendirilebilir."
+    },
+    {
+     "kime": "Süresi bitmeden görevinden ayrılan Yönetim Kurulu üyesinin yerine",
+     "kosul": "Yönetim Kurulu üyesi süresi bitmeden görevinden ayrıldığında",
+     "sonuc": "Kalan süreyi tamamlamak üzere aynı usulle yeni üye görevlendirilir.",
+     "istisna": "",
+     "alinti": "Süresi bitmeden görevinden ayrılan üyenin yerine kalan süreyi tamamlamak üzere aynı usulle yeni üye görevlendirilir."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Müdürün çağrısı üzerine",
+     "sonuc": "En az üç ayda bir kere üye tam sayısının salt çoğunluğu ile toplanır ve kararlar toplantıya katılanların oy çokluğuyla alınır.",
+     "istisna": "",
+     "alinti": "Yönetim Kurulu, Müdürün çağrısı üzerine en az üç ayda bir kere üye tam sayısının salt çoğunluğu ile toplanır ve kararlar toplantıya katılanların oy çokluğuyla alınır."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "Oylamalarda eşitlik olması durumunda",
+     "sonuc": "Müdürün oyu iki oy olarak sayılır.",
+     "istisna": "",
+     "alinti": "Oylamalarda eşitlik olması durumunda Müdürün oyu iki oy olarak sayılır."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "Gerekli durumlarda",
+     "sonuc": "Yönetim Kurulunu olağanüstü toplantıya çağırabilir.",
+     "istisna": "",
+     "alinti": "Müdür, gerekli durumlarda Yönetim Kurulunu olağanüstü toplantıya çağırabilir."
+    },
+    {
+     "kime": "Yönetim Kurulu toplantı tutanakları",
+     "kosul": "",
+     "sonuc": "Danışma Kurulu üyelerinin incelemesine açık tutulur.",
+     "istisna": "",
+     "alinti": "Yönetim Kurulu toplantı tutanakları, Danışma Kurulu üyelerinin incelemesine açık tutulur"
+    },
+    {
+     "kime": "Rektör",
+     "kosul": "",
+     "sonuc": "Yönetim Kurulu toplantı tutanaklarının birer nüshası Rektöre iletilir.",
+     "istisna": "",
+     "alinti": "ayrıca bu tutanakların birer nüshası Rektöre iletilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yönetim Kurulu kimlerden oluşuyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Üye olarak kaç yıl görev alıyoruz?",
+     "kural": 2
+    },
+    {
+     "soru": "Süre bitince tekrar üye olabilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Üye midemi ortadan kalkarsa kim gelir yerine?",
+     "kural": 4
+    },
+    {
+     "soru": "Toplantı ne sıklıkta yapılıyor?",
+     "kural": 5
+    },
+    {
+     "soru": "Oy eşitliği olursa kim oyunu iki sayar?",
+     "kural": 6
+    },
+    {
+     "soru": "Acil toplantı kim çağırabilir?",
+     "kural": 7
+    },
+    {
+     "soru": "Toplantı kararlarını kim görebilir?",
+     "kural": 8
+    },
+    {
+     "soru": "Tutanakların kopyası kime gidiyor?",
+     "kural": 9
+    }
+   ]
+  },
+  "39797_madde_11": {
+   "hash": "6b5781d5286e",
+   "etiket": "Madde 11",
+   "baslik": "Yönetim Kurulunun görevleri",
+   "kurallar": [
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Merkezin amaçları doğrultusunda çalışması ve yönetimi ile ilgili konularda",
+     "sonuc": "karar almak",
+     "istisna": "",
+     "alinti": "a) Merkezin amaçları doğrultusunda çalışması ve yönetimi ile ilgili konularda karar almak."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Danışma Kurulu üyelerinin tavsiyeleri",
+     "sonuc": "görüşüp karara bağlamak",
+     "istisna": "",
+     "alinti": "b) Danışma Kurulu üyelerinin tavsiyelerini görüşüp karara bağlamak."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Merkezin yıllık faaliyet raporu ve yıllık çalışma programı",
+     "sonuc": "görüşerek son şeklini vermek, TUSAŞ Genel Müdürlüğünün de görüşünü aldıktan sonra Rektöre sunmak",
+     "istisna": "",
+     "alinti": "c) Merkezin yıllık faaliyet raporunu ve yıllık çalışma programını görüşerek son şeklini vermek, TUSAŞ Genel Müdürlüğünün de görüşünü aldıktan sonra Rektöre sunmak."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Proje, araştırma, yayım ve diğer çalışma alanlarına ilişkin konularda",
+     "sonuc": "karar almak",
+     "istisna": "",
+     "alinti": "ç) Proje, araştırma, yayım ve diğer çalışma alanlarına ilişkin konularda karar almak."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Merkez faaliyetleri ile ilgili",
+     "sonuc": "çalışma grupları ve komisyonları oluşturmak",
+     "istisna": "",
+     "alinti": "d) Merkez faaliyetleri ile ilgili çalışma grupları ve komisyonları oluşturmak."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Merkezin uzun vadeli bilimsel ve idarî plan ve programı",
+     "sonuc": "hazırlamak ve değerlendirmek üzere TUSAŞ Genel Müdürlüğünün görüşüyle birlikte Rektöre sunmak",
+     "istisna": "",
+     "alinti": "e) Merkezin uzun vadeli bilimsel ve idarî plan ve programını hazırlamak ve değerlendirmek üzere TUSAŞ Genel Müdürlüğünün görüşüyle birlikte Rektöre sunmak."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Bilimsel ve idari plan önerileri geliştirmek",
+     "istisna": "",
+     "alinti": "f) Bilimsel ve idari plan önerileri geliştirmek."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yönetim Kurulu ne konularda karar alabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Danışma Kurulu tavsiyelerine ne yapar?",
+     "kural": 2
+    },
+    {
+     "soru": "Yıllık rapor ve programı kim sunar?",
+     "kural": 3
+    },
+    {
+     "soru": "Çalışma grupları kim oluşturur?",
+     "kural": 5
+    },
+    {
+     "soru": "Uzun vadeli planı kim hazırlar?",
+     "kural": 6
+    }
+   ]
+  },
+  "39797_madde_12": {
+   "hash": "83e1aafd1db8",
+   "etiket": "Madde 12",
+   "baslik": "Danışma Kurulu",
+   "kurallar": [
+    {
+     "kime": "Danışma Kurulu",
+     "kosul": "Müdür ile Merkezin faaliyet alanları doğrultusunda çalışan, bu konularda Merkeze katkıda bulunabilecek Üniversite öğretim üyeleri veya görevlileri ile istekleri halinde konuyla ilgili diğer üniversite öğretim üyeleri, kamu kurumları veya özel sektör kuruluşları temsilcileri ve bağımsız araştırmacılar arasından Yönetim Kurulunca önerilen ve Rektör tarafından görevlendirilen",
+     "sonuc": "en fazla on üyeden oluşur",
+     "istisna": "",
+     "alinti": "Danışma Kurulu; Müdür ile Merkezin faaliyet alanları doğrultusunda çalışan, bu konularda Merkeze katkıda bulunabilecek Üniversite öğretim üyeleri veya görevlileri ile istekleri halinde konuyla ilgili diğer üniversite öğretim üyeleri, kamu kurumları veya özel sektör kuruluşları temsilcileri ve bağımsız araştırmacılar arasından Yönetim Kurulunca önerilen ve Rektör tarafından görevlendirilen en fazla on üyeden oluşur."
+    },
+    {
+     "kime": "Danışma Kurulu üyeleri",
+     "kosul": "",
+     "sonuc": "görev süresi üç yıldır",
+     "istisna": "",
+     "alinti": "Danışma Kurulu üyelerinin görev süresi üç yıldır."
+    },
+    {
+     "kime": "Süresi biten Danışma Kurulu üyeleri",
+     "kosul": "",
+     "sonuc": "yeniden görevlendirilebilir",
+     "istisna": "",
+     "alinti": "Süresi biten üyeler yeniden görevlendirilebilir."
+    },
+    {
+     "kime": "Süresi bitmeden ayrılan Danışma Kurulu üyelerinin yerine",
+     "kosul": "kalan süreyi tamamlamak üzere",
+     "sonuc": "aynı usulle yeni üyeler görevlendirilir",
+     "istisna": "",
+     "alinti": "Süresi bitmeden ayrılan üyelerin yerine, kalan süreyi tamamlamak üzere aynı usulle yeni üyeler görevlendirilir."
+    },
+    {
+     "kime": "Danışma Kurulu",
+     "kosul": "yılda bir kez olağan olarak",
+     "sonuc": "toplanır",
+     "istisna": "",
+     "alinti": "Danışma Kurulu yılda bir kez olağan olarak toplanır."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "gerekli gördüğü takdirde",
+     "sonuc": "Danışma Kurulunu olağanüstü toplantıya çağırabilir",
+     "istisna": "",
+     "alinti": "Müdür gerekli gördüğü takdirde Danışma Kurulunu olağanüstü toplantıya çağırabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Danışma Kurulu'nda en fazla kaç kişi olabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Danışma Kurulu üyeleri kaç yıl görev alıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Görevi biten Danışma Kurulu üyeleri tekrar görevlendirilebilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Danışma Kurulu'nda yer boşalırsa yeni üye nasıl seçilir?",
+     "kural": 4
+    },
+    {
+     "soru": "Danışma Kurulu ne sıklıkta toplanıyor?",
+     "kural": 5
+    },
+    {
+     "soru": "Danışma Kurulu'na acil toplantı çağıran kim?",
+     "kural": 6
+    }
+   ]
+  },
+  "39797_madde_13": {
+   "hash": "8660f31e0528",
+   "etiket": "Madde 13",
+   "baslik": "Danışma Kurulunun görevleri",
+   "kurallar": [
+    {
+     "kime": "Danışma Kurulu",
+     "kosul": "Uzun vadeli bilimsel araştırma projeleri ve idari faaliyet planları değerlendirileceği zaman",
+     "sonuc": "Yönetim Kuruluna önerilerde bulunmak",
+     "istisna": "",
+     "alinti": "Uzun vadeli bilimsel araştırma projelerini ve idari faaliyet planlarını değerlendirerek Yönetim Kuruluna önerilerde bulunmak."
+    },
+    {
+     "kime": "Danışma Kurulu",
+     "kosul": "Merkez çalışmaları ile ilgili",
+     "sonuc": "Bilimsel ve idari açıdan önerilerde bulunmak",
+     "istisna": "",
+     "alinti": "Merkez çalışmalarına bilimsel ve idari açıdan önerilerde bulunmak."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Uzun vadeli araştırma projeleri hakkında ne öneri verebiliriz?",
+     "kural": 1
+    },
+    {
+     "soru": "İdari planları değerlendirdikten sonra kimle görüşmeliyiz?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkez çalışmaları hakkında nasıl öneri sunabiliriz?",
+     "kural": 2
+    },
+    {
+     "soru": "Merkez çalışmalarında hangi konularda öneri verebiliriz?",
+     "kural": 2
+    },
+    {
+     "soru": "Danışma Kurulu ne işe yarar?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönetim Kurulu'na nasıl öneri gidebilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkez çalışmalarına nasıl öneri ekleyebiliriz?",
+     "kural": 2
+    }
+   ]
+  },
+  "39797_madde_14": {
+   "hash": "6f4ab5dfa938",
+   "etiket": "Madde 14",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Merkez",
+     "kosul": "akademik, teknik ve idari personel ihtiyacı olduğunda",
+     "sonuc": "2547 sayılı Kanunun 13 üncü maddesi uyarınca, Rektör tarafından görevlendirilen personel ile karşılanır",
+     "istisna": "",
+     "alinti": "Merkezin akademik, teknik ve idari personel ihtiyacı, 2547 sayılı Kanunun 13 üncü maddesi uyarınca, Rektör tarafından görevlendirilen personel ile karşılanır."
+    }
+   ],
+   "sorular": []
+  },
+  "39797_madde_15": {
+   "hash": "25c0082bb9ca",
+   "etiket": "Madde 15",
+   "baslik": "Hüküm bulunmayan haller",
+   "kurallar": [
+    {
+     "kime": "İTÜ-TUSAŞ Hava Araçları Mükemmeliyet Uygulama ve Araştırma Merkezi",
+     "kosul": "Bu Yönetmelikte hüküm bulunmayan haller",
+     "sonuc": "İlgili diğer mevzuat hükümleri uygulanır",
+     "istisna": "",
+     "alinti": "Bu Yönetmelikte hüküm bulunmayan hallerde; ilgili diğer mevzuat hükümleri uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönetmelikte yoksa, hangi kurallar geçerli olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu yönetmelikte bir konu yoksa ne yapılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönetmelikte olmayan durumlar için hangi mevzuat bakılır?",
+     "kural": 1
+    }
+   ]
+  },
+  "39797_madde_16": {
+   "hash": "eb62a6f63b34",
+   "etiket": "Madde 16",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "yayımı tarihinde",
+     "sonuc": "yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer."
+    }
+   ],
+   "sorular": []
+  },
+  "39797_madde_17": {
+   "hash": "961137624cbc",
+   "etiket": "Madde 17",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörü",
+     "kosul": "",
+     "sonuc": "Bu Yönetmelik hükümlerini yürütür",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik hükümlerini İstanbul Teknik Üniversitesi Rektörü yürütür."
+    }
+   ],
+   "sorular": []
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "grup": "İTÜ-TUSAŞ Hava Araçları Mükemmeliyet Uygulama ve Araştırma Merkezi",
+  "anahtar": [
+   "İTÜ-TUSAŞ Hava Araçları Mükemmeliyet Uygulama ve Araştırma Merkezi Yönetmeliği",
+   "İTÜ-TUSAŞ Hava Araçları Mükemmeliyet UAM Yönetmeliği",
+   "Merkez Yönetim Kurulu",
+   "Merkez Danışma Kurulu",
+   "Merkez Müdürü"
+  ]
+ }
+}

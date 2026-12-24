@@ -1,0 +1,691 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ TÜRKÇE ÖĞRETİMİ UYGULAMA VE ARAŞTIRMA MERKEZİ YÖNETMELİĞİ",
+ "maddeler": {
+  "39066_madde_1": {
+   "hash": "ff4f4164f42b",
+   "etiket": "Madde 1",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Türkçe Öğretimi Uygulama ve Araştırma Merkezi",
+     "kosul": "",
+     "sonuc": "Amaçlarına, faaliyet alanlarına, yönetim organlarına, bu organların görevlerine ve çalışma şekline ilişkin usul ve esasları düzenlemek",
+     "istisna": "",
+     "alinti": "Bu Yönetmeliğin amacı; İstanbul Teknik Üniversitesi Türkçe Öğretimi Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına, bu organların görevlerine ve çalışma şekline ilişkin usul ve esasları düzenlemektir."
+    }
+   ],
+   "sorular": []
+  },
+  "39066_madde_2": {
+   "hash": "1d2ca4e2b77a",
+   "etiket": "Madde 2",
+   "baslik": "Kapsam",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Türkçe Öğretimi Uygulama ve Araştırma Merkezi",
+     "kosul": "",
+     "sonuc": "Bu Yönetmelik, merkezin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin hükümleri kapsar",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik, İstanbul Teknik Üniversitesi Türkçe Öğretimi Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin hükümleri kapsar."
+    }
+   ],
+   "sorular": []
+  },
+  "39066_madde_3": {
+   "hash": "7fe67e90fdbd",
+   "etiket": "Madde 3",
+   "baslik": "Dayanak",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Türkçe Öğretimi Uygulama ve Araştırma Merkezi",
+     "kosul": "",
+     "sonuc": "4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanılarak hazırlanır",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanılarak hazırlanmıştır."
+    }
+   ],
+   "sorular": []
+  },
+  "39066_madde_4": {
+   "hash": "93dabdca7760",
+   "etiket": "Madde 4",
+   "baslik": "Tanımlar",
+   "kurallar": [
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Türkçe Öğretimi Uygulama ve Araştırma Merkezi anlamına gelir",
+     "istisna": "",
+     "alinti": "a) Merkez (İTÜ TÖMER): İstanbul Teknik Üniversitesi Türkçe Öğretimi Uygulama ve Araştırma Merkezini,"
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Merkezin Müdürü anlamına gelir",
+     "istisna": "",
+     "alinti": "b) Müdür: Merkezin Müdürünü,"
+    },
+    {
+     "kime": "Rektör",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Rektörü anlamına gelir",
+     "istisna": "",
+     "alinti": "c) Rektör: İstanbul Teknik Üniversitesi Rektörünü,"
+    },
+    {
+     "kime": "Senato",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Senatosu anlamına gelir",
+     "istisna": "",
+     "alinti": "ç) Senato: İstanbul Teknik Üniversitesi Senatosunu,"
+    },
+    {
+     "kime": "Seviye Tespit Sınavı",
+     "kosul": "Türkçe öğrenmek isteyenlerin Türkçe düzeyleri ölçülmek isteniyorsa",
+     "sonuc": "Türkçe öğrenmek isteyenlerin Türkçe düzeylerini ölçmeye dayalı olarak yapılan sınav anlamına gelir",
+     "istisna": "",
+     "alinti": "d) Seviye Tespit Sınavı: Türkçe öğrenmek isteyenlerin Türkçe düzeylerini ölçmeye dayalı olarak yapılan sınavı,"
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi anlamına gelir",
+     "istisna": "",
+     "alinti": "e) Üniversite: İstanbul Teknik Üniversitesini,"
+    },
+    {
+     "kime": "Yeterlik Belgesi/Sertifikası",
+     "kosul": "Farklı düzeylerde Türkçe öğretimi sonrasında sınava bağlı olarak veriliyorsa",
+     "sonuc": "Farklı düzeylerde Türkçe öğretimi sonrasında yapılan sınava bağlı olarak verilen sertifika anlamına gelir",
+     "istisna": "",
+     "alinti": "f) Yeterlik Belgesi/Sertifikası: Farklı düzeylerde Türkçe öğretimi sonrasında yapılan sınava bağlı olarak verilen sertifikayı,"
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Merkezin Yönetim Kurulu anlamına gelir",
+     "istisna": "",
+     "alinti": "g) Yönetim Kurulu: Merkezin Yönetim Kurulunu,"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Merkez ne demek?",
+     "kural": 1
+    },
+    {
+     "soru": "Müdür kimdir?",
+     "kural": 2
+    },
+    {
+     "soru": "Rektör kimdir?",
+     "kural": 3
+    },
+    {
+     "soru": "Senato nedir?",
+     "kural": 4
+    },
+    {
+     "soru": "Seviye tespit sınavı ne işe yarar?",
+     "kural": 5
+    },
+    {
+     "soru": "Üniversite hangi okulu ifade ediyor?",
+     "kural": 6
+    },
+    {
+     "soru": "Yeterlik belgesi nasıl alınır?",
+     "kural": 7
+    },
+    {
+     "soru": "Yönetim Kurulu ne iş yapıyor?",
+     "kural": 8
+    }
+   ]
+  },
+  "39066_madde_5": {
+   "hash": "1354079d2fab",
+   "etiket": "Madde 5",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Türkçenin yabancı dil olarak öğretimine ilişkin yöntem ve tekniklerin geliştirilmesini ve uygulanmasını sağlamak.",
+     "istisna": "",
+     "alinti": "a) Türkçenin yabancı dil olarak öğretimine ilişkin yöntem ve tekniklerin geliştirilmesini ve uygulanmasını sağlamak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Dil öğretimi ve öğrenimi alanlarında disiplinler arası çalışmaların yapılmasını sağlamak.",
+     "istisna": "",
+     "alinti": "b) Dil öğretimi ve öğrenimi alanlarında disiplinler arası çalışmaların yapılmasını sağlamak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "yurt içinden ya da yurt dışından başvuran kişilere yönelik olarak",
+     "sonuc": "Üniversite öğrenci ve öğretim elemanlarının yanı sıra Türkçe sertifika programları açmak.",
+     "istisna": "",
+     "alinti": "c) Üniversite öğrenci ve öğretim elemanlarının yanı sıra, yurt içinden ya da yurt dışından başvuran kişilere yönelik Türkçe sertifika programları açmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "Avrupa dil pasaportuna uygun olarak",
+     "sonuc": "Türkçe dil sınavları, seviye tespit sınavları ve yeterlilik sınavları yapmak, Türkçe yeterlik belgesi/sertifikası vermek.",
+     "istisna": "",
+     "alinti": "ç) Avrupa dil pasaportuna uygun olarak Türkçe dil sınavları, seviye tespit sınavları ve yeterlilik sınavları yapmak, Türkçe yeterlik belgesi/sertifikası vermek."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Türkçe dilinin yanı sıra Türk dünyası kültür ve medeniyeti ile ilgili eğitimler düzenlemek.",
+     "istisna": "",
+     "alinti": "d) Türkçe dilinin yanı sıra Türk dünyası kültür ve medeniyeti ile ilgili eğitimler düzenlemek."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Merkez hangi dillerle ilgili eğitim düzenleyebilir?",
+     "kural": 5
+    },
+    {
+     "soru": "Türkçe sertifika programı açabilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Yabancı dil olarak Türkçe öğretimi için yeni yöntem geliştirebilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Türkçe seviye sınavı yapabilir mi?",
+     "kural": 4
+    },
+    {
+     "soru": "Disiplinler arası çalışma yapabilir mi?",
+     "kural": 2
+    }
+   ]
+  },
+  "39066_madde_7": {
+   "hash": "0e183762d460",
+   "etiket": "Madde 7",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Yönetim organları Müdür ve Yönetim Kurulu'dur.",
+     "istisna": "",
+     "alinti": "Merkezin yönetim organları şunlardır: a) Müdür. b) Yönetim Kurulu."
+    }
+   ],
+   "sorular": []
+  },
+  "39066_madde_8": {
+   "hash": "03f585aec680",
+   "etiket": "Madde 8",
+   "baslik": "Müdür",
+   "kurallar": [
+    {
+     "kime": "Müdür",
+     "kosul": "Merkezin faaliyet alanları kapsamında çalışmaları bulunan Üniversitenin tam zamanlı öğretim elemanları arasından",
+     "sonuc": "Rektör tarafından üç yıl süre ile görevlendirilir",
+     "istisna": "",
+     "alinti": "Müdür, Rektör tarafından Merkezin faaliyet alanları kapsamında çalışmaları bulunan Üniversitenin tam zamanlı öğretim elemanları arasından üç yıl süre ile görevlendirilir."
+    },
+    {
+     "kime": "Süresi dolan Müdür",
+     "kosul": "",
+     "sonuc": "tekrar görevlendirilebilir",
+     "istisna": "",
+     "alinti": "Süresi dolan Müdür tekrar görevlendirilebilir."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "gerekli olduğunda",
+     "sonuc": "Rektör tarafından görevden alınabilir",
+     "istisna": "",
+     "alinti": "Müdür gerektiğinde Rektör tarafından görevden alınabilir."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "Müdürün önerisi ve Rektörün onayıyla",
+     "sonuc": "Üniversite öğretim elemanları arasından iki kişi üç yıl için müdür yardımcısı olarak görevlendirilir",
+     "istisna": "",
+     "alinti": "Müdüre çalışmalarında yardımcı olmak üzere, Müdürün önerisi ve Rektörün onayıyla Üniversite öğretim elemanları arasından iki kişi üç yıl için müdür yardımcısı olarak görevlendirilir."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "görevde bulunmadığı zamanlarda",
+     "sonuc": "belirlediği müdür yardımcısı vekâlet eder",
+     "istisna": "",
+     "alinti": "Müdüre görevde bulunmadığı zamanlarda belirlediği müdür yardımcısı vekâlet eder."
+    },
+    {
+     "kime": "Müdürlüğe vekâlet",
+     "kosul": "",
+     "sonuc": "kesintisiz olarak altı aydan fazla sürmez",
+     "istisna": "",
+     "alinti": "Müdürlüğe vekâlet kesintisiz olarak altı aydan fazla sürmez."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "Vekâletin altı aydan fazla sürmesi durumunda",
+     "sonuc": "görevi sona erer",
+     "istisna": "",
+     "alinti": "Vekâletin altı aydan fazla sürmesi durumunda Müdürün görevi sona erer."
+    },
+    {
+     "kime": "yeni Müdür",
+     "kosul": "Müdürün görevden alınması veya görev süresini doldurmadan görevden ayrılması durumunda",
+     "sonuc": "aynı usulle görevlendirilir",
+     "istisna": "",
+     "alinti": "Müdürün görevden alınması veya görev süresini doldurmadan görevden ayrılması durumunda aynı usulle yeni Müdür görevlendirilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Müdür kim tarafından seçiliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Müdür kaç yıl görev yapıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Müdür süresi bitince tekrar müdür olabilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Müdürü kim görevden alabilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Müdür yardımcısı kimler tarafından belirleniyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Müdür yardımcısı kaç yıl görev yapıyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Müdür yokken kim vekalet ediyor?",
+     "kural": 5
+    },
+    {
+     "soru": "Vekalet en fazla kaç ay sürebilir?",
+     "kural": 6
+    },
+    {
+     "soru": "Vekalet çok uzun sürerse müdürün ne olur?",
+     "kural": 7
+    },
+    {
+     "soru": "Müdür giderse yeni müdür nasıl bulunur?",
+     "kural": 8
+    }
+   ]
+  },
+  "39066_madde_9": {
+   "hash": "bcf9a632a9fb",
+   "etiket": "Madde 9",
+   "baslik": "Müdürün görevleri",
+   "kurallar": [
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Merkezi temsil etmek ve Yönetim Kuruluna başkanlık etmek",
+     "istisna": "",
+     "alinti": "Müdürün görevleri şunlardır: a) Merkezi temsil etmek, Yönetim Kuruluna başkanlık etmek."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Merkezin amaçları doğrultusunda yapılacak çalışmaların düzenli bir biçimde yürütülmesini sağlamak",
+     "istisna": "",
+     "alinti": "b) Merkezin amaçları doğrultusunda yapılacak çalışmaların düzenli bir biçimde yürütülmesini sağlamak."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Yönetim Kurulunu toplantıya davet etmek",
+     "istisna": "",
+     "alinti": "c) Yönetim Kurulunu toplantıya davet etmek, Yönetim Kurulunun geçici gündemini belirlemek ve alınan kararları bu Yönetmelik çerçevesinde uygulamak ve uygulanmasını denetlemek."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Yönetim Kurulunun geçici gündemini belirlemek",
+     "istisna": "",
+     "alinti": "c) Yönetim Kurulunu toplantıya davet etmek, Yönetim Kurulunun geçici gündemini belirlemek ve alınan kararları bu Yönetmelik çerçevesinde uygulamak ve uygulanmasını denetlemek."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Alınan kararları bu Yönetmelik çerçevesinde uygulamak ve uygulanmasını denetlemek",
+     "istisna": "",
+     "alinti": "c) Yönetim Kurulunu toplantıya davet etmek, Yönetim Kurulunun geçici gündemini belirlemek ve alınan kararları bu Yönetmelik çerçevesinde uygulamak ve uygulanmasını denetlemek."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Merkez çalışanlarının görevlerini planlamak, koordine etmek ve denetlemek",
+     "istisna": "",
+     "alinti": "ç) Merkez çalışanlarının görevlerini planlamak, koordine etmek ve denetlemek. Merkezin yıllık faaliyet raporunu ve bir sonraki yıla ait çalışma programını hazırlamak ve Yönetim Kurulunda onaylanmış şekli ile Rektörün onayına sunmak."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Merkezin yıllık faaliyet raporunu ve bir sonraki yıla ait çalışma programını hazırlamak ve Yönetim Kurulunda onaylanmış şekli ile Rektörün onayına sunmak",
+     "istisna": "",
+     "alinti": "ç) Merkez çalışanlarının görevlerini planlamak, koordine etmek ve denetlemek. Merkezin yıllık faaliyet raporunu ve bir sonraki yıla ait çalışma programını hazırlamak ve Yönetim Kurulunda onaylanmış şekli ile Rektörün onayına sunmak."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Merkezin ödenek ve personel ihtiyaçlarını gerekçesi ile birlikte Yönetim Kurulunun kararını müteakip Rektörün onayına sunmak",
+     "istisna": "",
+     "alinti": "d) Merkezin ödenek ve personel ihtiyaçlarını gerekçesi ile birlikte Yönetim Kurulunun kararını müteakip Rektörün onayına sunmak."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Müdürün ne işleri var?",
+     "kural": 1
+    },
+    {
+     "soru": "Müdür toplantıyı nasıl çağırır?",
+     "kural": 3
+    },
+    {
+     "soru": "Müdür çalışanların işlerini nasıl düzenler?",
+     "kural": 6
+    },
+    {
+     "soru": "Müdür raporu kimden onaylatır?",
+     "kural": 7
+    },
+    {
+     "soru": "Müdür bütçeyi nasıl hazırlar?",
+     "kural": 8
+    }
+   ]
+  },
+  "39066_madde_10": {
+   "hash": "ce9f53975fd1",
+   "etiket": "Madde 10",
+   "baslik": "Yönetim Kurulu",
+   "kurallar": [
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Müdür, müdür yardımcıları ve Senato tarafından belirlenen esaslara göre Rektör tarafından üç yıl için Üniversite öğretim elemanları arasından görevlendirilecek dört üye ile birlikte toplam yedi üyeden oluşur.",
+     "istisna": "",
+     "alinti": "Yönetim Kurulu; Müdür, müdür yardımcıları ve Senato tarafından belirlenen esaslara göre Rektör tarafından üç yıl için Üniversite öğretim elemanları arasından görevlendirilecek dört üye ile birlikte toplam yedi üyeden oluşur."
+    },
+    {
+     "kime": "Yönetim Kurulu üyesi",
+     "kosul": "Görev süresi dolmadan ayrılmak veya kesintisiz altı aydan fazla Üniversite dışında görevlendirilmek",
+     "sonuc": "Kalan süreyi tamamlamak üzere aynı usulle yeni üye görevlendirilir.",
+     "istisna": "",
+     "alinti": "Görev süresi dolmadan ayrılan veya kesintisiz altı aydan fazla Üniversite dışında görevlendirilen bir üyenin yerine kalan süreyi tamamlamak üzere aynı usulle yeni üye görevlendirilir."
+    },
+    {
+     "kime": "Görevi sona eren Yönetim Kurulu üyeleri",
+     "kosul": "",
+     "sonuc": "Tekrar görevlendirilebilirler.",
+     "istisna": "",
+     "alinti": "Görevi sona eren üyeler tekrar görevlendirilebilir."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Müdürün çağrısı üzerine",
+     "sonuc": "En az üç ayda bir salt çoğunlukla toplanır.",
+     "istisna": "",
+     "alinti": "Yönetim Kurulu, Müdürün çağrısı üzerine en az üç ayda bir salt çoğunlukla toplanır;"
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Toplantıya katılanların oylarının eşit olması",
+     "sonuc": "Müdürün oyu yönünde çoğunluk sağlanmış kabul edilir.",
+     "istisna": "",
+     "alinti": "Oyların eşitliği halinde Müdürün oyu yönünde çoğunluk sağlanmış kabul edilir."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Kararlar toplantıya katılanların oy çokluğu ile alınır.",
+     "istisna": "",
+     "alinti": "kararlar toplantıya katılanların oy çokluğu ile alınır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yönetim Kurulu kaç kişiden oluşur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönetim Kurulu üyeleri ne kadar süreyle görev alıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Üye görevinden ayrılırsa yerine yeni biri mı atanır?",
+     "kural": 2
+    },
+    {
+     "soru": "Eski üye tekrar görevlendirilebilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Yönetim Kurulu ne sıklıkta toplanıyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Oylar eşitse kim oyuyla karar veriliyor?",
+     "kural": 5
+    }
+   ]
+  },
+  "39066_madde_11": {
+   "hash": "335dc0918913",
+   "etiket": "Madde 11",
+   "baslik": "Yönetim Kurulunun görevleri",
+   "kurallar": [
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Merkezin eğitim-öğretim, bilimsel araştırma ve yayın faaliyetleri ile ilgili karar alınacak ve esaslar belirlenecek",
+     "sonuc": "Karar almak ve bu faaliyetlere ilişkin esasları belirlemek",
+     "istisna": "",
+     "alinti": "Merkezin eğitim-öğretim, bilimsel araştırma ve yayın faaliyetleri ile ilgili kararlar almak, bu faaliyetlere ilişkin esasları belirlemek."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Merkezin yıllık eğitim-öğretim program ve takvimi incelemek üzere",
+     "sonuc": "Karara bağlamak",
+     "istisna": "",
+     "alinti": "Merkezin yıllık eğitim-öğretim program ve takvimini inceleyerek karara bağlamak."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Merkezde görev yapan öğretim elemanlarının yetiştirilmesi için planlar hazırlanacak ve eğitim programları ile ilgili esaslar düzenlenecek",
+     "sonuc": "Planlar hazırlamak ve eğitim programları ile ilgili esasları düzenlemek",
+     "istisna": "",
+     "alinti": "Merkezde görev yapan öğretim elemanlarının yetiştirilmesi için planlar hazırlamak ve eğitim programları ile ilgili esasları düzenlemek."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Merkezde birimler oluşturulması ile ilgili esaslar belirlenecek",
+     "sonuc": "Bu esasları belirlemek",
+     "istisna": "",
+     "alinti": "Merkezde birimler oluşturulması ile ilgili esasları belirlemek"
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Eğitim, araştırma ve yayın çalışmaları için geçici çalışma grupları, eğitim koordinatörlükleri oluşturulacak",
+     "sonuc": "Geçici çalışma grupları, eğitim koordinatörlükleri oluşturmak",
+     "istisna": "",
+     "alinti": "eğitim, araştırma ve yayın çalışmaları için geçici çalışma grupları, eğitim koordinatörlükleri oluşturmak."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ders ve sınav programını kim onaylıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Öğretim elemanlarının eğitimi için kim plan hazırlıyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Yeni birim açmak için kim karar veriyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Araştırma ve yayın çalışmaları için kim geçici grup kurabiliyor?",
+     "kural": 5
+    },
+    {
+     "soru": "Ders ve araştırma için kim esas koyuyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "39066_madde_12": {
+   "hash": "d2db6ac7f026",
+   "etiket": "Madde 12",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Merkez",
+     "kosul": "Müdürün önerisi ve Yönetim Kurulu kararıyla",
+     "sonuc": "Merkezin çalışma alanlarında Merkez birimleri kurulabilir",
+     "istisna": "",
+     "alinti": "Müdürün önerisi ve Yönetim Kurulu kararıyla Merkezin çalışma alanlarında Merkez birimleri kurulabilir."
+    },
+    {
+     "kime": "Merkez birimleri",
+     "kosul": "",
+     "sonuc": "Kuruluş ve çalışmaları Yönetim Kurulunca belirlenen esaslar uyarınca yürütülür",
+     "istisna": "",
+     "alinti": "Merkez birimlerinin kuruluş ve çalışmaları Yönetim Kurulunca belirlenen esaslar uyarınca yürütülür."
+    },
+    {
+     "kime": "Her türlü personel",
+     "kosul": "Merkez birimlerinde görevlendirilecek",
+     "sonuc": "Müdürün önerisi üzerine Rektör onayı ile görevlendirilmeleri yapılır",
+     "istisna": "",
+     "alinti": "Merkez birimlerinde görevlendirilecek her türlü personelin görevlendirilmeleri Müdürün önerisi üzerine Rektör onayı ile yapılır."
+    }
+   ],
+   "sorular": []
+  },
+  "39066_madde_13": {
+   "hash": "14378f17e39b",
+   "etiket": "Madde 13",
+   "baslik": "Personel ihtiyacı",
+   "kurallar": [
+    {
+     "kime": "Merkez",
+     "kosul": "akademik, teknik ve idari personel ihtiyacı olduğunda",
+     "sonuc": "2547 sayılı Kanunun 13 üncü maddesine göre Rektör tarafından görevlendirilecek personelle karşılanır",
+     "istisna": "",
+     "alinti": "Merkezin akademik, teknik ve idari personel ihtiyacı, 2547 sayılı Kanunun 13 üncü maddesine göre Rektör tarafından görevlendirilecek personelle karşılanır."
+    }
+   ],
+   "sorular": []
+  },
+  "39066_madde_14": {
+   "hash": "e55e6a05d757",
+   "etiket": "Madde 14",
+   "baslik": "Harcama yetkilisi",
+   "kurallar": [
+    {
+     "kime": "Merkezin harcama yetkilisi",
+     "kosul": "",
+     "sonuc": "Müdürdür.",
+     "istisna": "",
+     "alinti": "Merkezin harcama yetkilisi Müdürdür."
+    }
+   ],
+   "sorular": []
+  },
+  "39066_madde_15": {
+   "hash": "bea5959a1168",
+   "etiket": "Madde 15",
+   "baslik": "Hüküm bulunmayan haller",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Türkçe Öğretimi Uygulama ve Araştırma Merkezi",
+     "kosul": "Bu Yönetmelikte hüküm bulunmayan haller",
+     "sonuc": "İlgili mevzuat hükümleri uygulanır",
+     "istisna": "",
+     "alinti": "Bu Yönetmelikte hüküm bulunmayan hallerde ilgili mevzuat hükümleri uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönetmelikte yoksa ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Eksik bir konu için hangi kurallar geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "Yoksa olan durumlarda ne yapılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu yönetmelikte olmayan haller için ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Eksik bir konu için hangi kurallar geçerli?",
+     "kural": 1
+    }
+   ]
+  },
+  "39066_madde_16": {
+   "hash": "eb62a6f63b34",
+   "etiket": "Madde 16",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "yayımı tarihinde",
+     "sonuc": "yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer."
+    }
+   ],
+   "sorular": []
+  },
+  "39066_madde_17": {
+   "hash": "961137624cbc",
+   "etiket": "Madde 17",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörü",
+     "kosul": "",
+     "sonuc": "Bu Yönetmelik hükümlerini yürütür",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik hükümlerini İstanbul Teknik Üniversitesi Rektörü yürütür."
+    }
+   ],
+   "sorular": []
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "grup": "İTÜ TÖMER",
+  "anahtar": [
+   "İTÜ TÖMER Yönetmelik",
+   "Türkçe Öğretimi Uygulama ve Araştırma Merkezi Yönetmelik",
+   "Merkez (İTÜ TÖMER)",
+   "Yeterlik Belgesi/Sertifikası",
+   "Seviye Tespit Sınavı"
+  ]
+ }
+}

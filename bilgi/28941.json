@@ -53,6 +53,95 @@
    ],
    "sorular": []
   },
+  "28941_madde_4": {
+   "hash": "63ba70805c20",
+   "etiket": "Madde 4",
+   "baslik": "Tanımlar",
+   "kurallar": [
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "Merkez (EMCOL) ifadesi geçtiğinde",
+     "sonuc": "İstanbul Teknik Üniversitesi Doğu Akdeniz Oşinografi ve Limnoloji Uygulama ve Araştırma Merkezi anılır",
+     "istisna": "",
+     "alinti": "a) Merkez (EMCOL): İstanbul Teknik Üniversitesi Doğu Akdeniz Oşinografi ve Limnoloji Uygulama ve Araştırma Merkezini,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "Merkez Danışma Kurulu ifadesi geçtiğinde",
+     "sonuc": "Merkezin Danışma Kurulu anılır",
+     "istisna": "",
+     "alinti": "b) Merkez Danışma Kurulu: Merkezin Danışma Kurulunu,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "Merkez Müdürü ifadesi geçtiğinde",
+     "sonuc": "Merkezin Müdürü anılır",
+     "istisna": "",
+     "alinti": "c) Merkez Müdürü: Merkezin Müdürünü,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "Merkez Müdür Yardımcısı ifadesi geçtiğinde",
+     "sonuc": "Merkezin Müdür Yardımcısı anılır",
+     "istisna": "",
+     "alinti": "ç) Merkez Müdür Yardımcısı: Merkezin Müdür Yardımcısını,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "Merkez Yönetim Kurulu ifadesi geçtiğinde",
+     "sonuc": "Merkezin Yönetim Kurulu anılır",
+     "istisna": "",
+     "alinti": "d) Merkez Yönetim Kurulu: Merkezin Yönetim Kurulunu,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "Rektör ifadesi geçtiğinde",
+     "sonuc": "İstanbul Teknik Üniversitesi Rektörü anılır",
+     "istisna": "",
+     "alinti": "e) Rektör: İstanbul Teknik Üniversitesi Rektörünü,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "Senato ifadesi geçtiğinde",
+     "sonuc": "İstanbul Teknik Üniversitesi Senatosu anılır",
+     "istisna": "",
+     "alinti": "f) Senato: İstanbul Teknik Üniversitesi Senatosunu,"
+    },
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "Üniversite ifadesi geçtiğinde",
+     "sonuc": "İstanbul Teknik Üniversitesi anılır",
+     "istisna": "",
+     "alinti": "g) Üniversite: İstanbul Teknik Üniversitesini,"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Merkez kısaltması EMCOL neyi ifade ediyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Danışma Kurulu kısaca ne demek?",
+     "kural": 2
+    },
+    {
+     "soru": "Müdür Yardımcısı kimdir?",
+     "kural": 4
+    },
+    {
+     "soru": "Yönetim Kurulu ne işe yarar?",
+     "kural": 5
+    },
+    {
+     "soru": "Senato ne demek?",
+     "kural": 7
+    },
+    {
+     "soru": "Üniversite kelimesi hangi okulu kastediyor?",
+     "kural": 8
+    }
+   ]
+  },
   "28941_madde_5": {
    "hash": "61256dacdd91",
    "etiket": "Madde 5",
@@ -106,6 +195,303 @@
     }
    ]
   },
+  "28941_madde_6": {
+   "hash": "bd0386a573da",
+   "etiket": "Madde 6",
+   "baslik": "Merkezin faaliyet alanları",
+   "kurallar": [
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Deniz ve göl tabanlarını ve çökel yapılarını sismik yöntemlerle görüntüler, aktif fayları haritalar, yakın geçmişteki katastrofik doğal olayların araştırılmasına yönelik çalışmalarda bulunur.",
+     "istisna": "",
+     "alinti": "a) Deniz ve göl tabanlarını ve çökel yapılarını sismik yöntemlerle görüntülemek, aktif fayları haritalamak, yakın geçmişteki katastrofik doğal olayların araştırılmasına yönelik çalışmalarda bulunmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Deniz ve göl çökellerini örnekleyerek bunlar üzerindeki deprem kayıtlarını araştırır.",
+     "istisna": "",
+     "alinti": "b) Deniz ve göl çökellerini örnekleyerek bunlar üzerindeki deprem kayıtlarını araştırmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Denizaltı heyelanları ve tsunami araştırmaları yapar.",
+     "istisna": "",
+     "alinti": "c) Denizaltı heyelanları ve tsunami araştırmaları yapmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Doğal afetlerle ilgili denizaltı gözlem ve ölçümleri yapar, olası etkilerini araştırır ve risklerini azaltmak için tedbirler önerir.",
+     "istisna": "",
+     "alinti": "ç) Doğal afetlerle ilgili denizaltı gözlem ve ölçümleri yapmak, olası etkilerini araştırmak ve risklerini azaltmak için tedbirler önermek."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Karotlar üzerinde yüksek çözünürlüklü ve çok disiplinli analizler yapmak suretiyle geçmişte oluşmuş iklimsel ve buna bağlı çevresel değişimleri incelemek.",
+     "istisna": "",
+     "alinti": "d) Karotlar üzerinde yüksek çözünürlüklü ve çok disiplinli analizler yapmak suretiyle geçmişte oluşmuş iklimsel ve buna bağlı çevresel değişimleri incelemek."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Orta ve uzun süreli deniz seviyesi ve kıyı çizgisi değişimleri konusunda araştırmalar yapar.",
+     "istisna": "",
+     "alinti": "e) Orta ve uzun süreli deniz seviyesi ve kıyı çizgisi değişimleri konusunda araştırmalar yapmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Deniz ve göl ekosistemlerinin yapısını araştırır, insan kökenli ve doğal değişkenliği gözlem ağları ve modeller aracılığıyla anlamak.",
+     "istisna": "",
+     "alinti": "f) Deniz ve göl ekosistemlerinin yapısını araştırmak, insan kökenli ve doğal değişkenliği gözlem ağları ve modeller aracılığıyla anlamak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Deniz ve göl tabanı batimetrisine yönelik araştırmalar yapar.",
+     "istisna": "",
+     "alinti": "g) Deniz ve göl tabanı batimetrisine yönelik araştırmalar yapmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Türkiye’de bulunan deniz ve göllerin kökenini, jeolojik evrimini ve ekonomik potansiyelini araştırır.",
+     "istisna": "",
+     "alinti": "ğ) Türkiye’de bulunan deniz ve göllerin kökenini, jeolojik evrimini ve ekonomik potansiyelini araştırmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Deniz ve göl alanları ile bunların kıyı kesimlerinde yapılacak mühendislik yapılarına yönelik jeolojik ve jeoteknik araştırmalar yapar.",
+     "istisna": "",
+     "alinti": "h) Deniz ve göl alanları ile bunların kıyı kesimlerinde yapılacak mühendislik yapılarına yönelik jeolojik ve jeoteknik araştırmalar yapmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Yukarıda sıralanan konularda bilimsel yayın ve raporlar üretir ve bunları toplumun kullanımına açar.",
+     "istisna": "",
+     "alinti": "ı) Yukarıda sıralanan konularda bilimsel yayın ve raporlar üretmek ve bunları toplumun kullanımına açmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Denizaltı ortamlarının çok sensörlü sistemlerle çok disiplinli olarak gözlemlenmesi için kalıcı ve sürdürülebilir altyapı ve araştırma-geliştirme projelerinin oluşturulmasını ve yürütülmesini sağlar.",
+     "istisna": "",
+     "alinti": "i) Denizaltı ortamlarının çok sensörlü sistemlerle çok disiplinli olarak gözlemlenmesi için kalıcı ve sürdürülebilinir altyapı ve araştırma-geliştirme projelerinin oluşturulmasını ve yürütülmesini sağlamak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Dünyadaki eşdeğer merkezler ile yarışır bir konumda olmak ve bu yönde uluslararası ve çok disiplinli projeler oluşturur ve gerçekleştirir.",
+     "istisna": "",
+     "alinti": "j) Dünyadaki eşdeğer merkezler ile yarışır bir konumda olmak ve bu yönde uluslararası ve çok disiplinli projeler oluşturmak ve gerçekleştirmek."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Deniz ve göl tabanlarını nasıl görüntüleyebiliriz?",
+     "kural": 1
+    },
+    {
+     "soru": "Aktif fayları haritalama işlemi kimle ilgilidir?",
+     "kural": 1
+    },
+    {
+     "soru": "Katastrofik doğal olaylar hakkında çalışma yapabilir miyiz?",
+     "kural": 1
+    },
+    {
+     "soru": "Deniz ve göl çökel örnekleriyle deprem kayıtlarını nasıl araştırabiliriz?",
+     "kural": 2
+    },
+    {
+     "soru": "Denizaltı heyelanları ve tsunami araştırmaları kim tarafından yapılır?",
+     "kural": 3
+    },
+    {
+     "soru": "Doğal afetlerle ilgili denizaltı ölçümleri yapabilir miyiz?",
+     "kural": 4
+    },
+    {
+     "soru": "Riskleri azaltmak için tedbir önerilebilir mi?",
+     "kural": 4
+    },
+    {
+     "soru": "Karotlar üzerinde nasıl analiz yapılır?",
+     "kural": 5
+    },
+    {
+     "soru": "Geçmişteki iklimsel değişimleri inceleyebilir miyiz?",
+     "kural": 5
+    },
+    {
+     "soru": "Deniz seviyesindeki değişimleri araştırabilir miyiz?",
+     "kural": 6
+    }
+   ]
+  },
+  "28941_madde_7": {
+   "hash": "c493fb31281f",
+   "etiket": "Madde 7",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Merkez Müdürü, Merkez Yönetim Kurulu ve Merkez Danışma Kurulu yönetim organıdır.",
+     "istisna": "",
+     "alinti": "Merkezin yönetim organları şunlardır: a) Merkez Müdürü. b) Merkez Yönetim Kurulu. c) Merkez Danışma Kurulu."
+    },
+    {
+     "kime": "Çalışma Grupları",
+     "kosul": "",
+     "sonuc": "Merkezin yönetim organlarından biridir",
+     "istisna": "",
+     "alinti": "Çalışma Grupları, Uygulama Birimleri Merkezin yönetim organları"
+    },
+    {
+     "kime": "Uygulama Birimleri",
+     "kosul": "",
+     "sonuc": "Merkezin yönetim organlarından biridir",
+     "istisna": "",
+     "alinti": "Çalışma Grupları, Uygulama Birimleri Merkezin yönetim organları"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Merkezin yöneticileri kimler?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkez Yönetim Kurulu ne işe yarar?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkez Danışma Kurulu kimlerindir?",
+     "kural": 1
+    }
+   ]
+  },
+  "28941_madde_8": {
+   "hash": "c6139f6ea701",
+   "etiket": "Madde 8",
+   "baslik": "Müdür",
+   "kurallar": [
+    {
+     "kime": "Merkez Müdürü",
+     "kosul": "Üniversite öğretim üyeleri arasından",
+     "sonuc": "Rektör tarafından üç yıl için görevlendirilir",
+     "istisna": "",
+     "alinti": "Merkez Müdürü, Üniversite öğretim üyeleri arasından Rektör tarafından üç yıl için görevlendirilir."
+    },
+    {
+     "kime": "Süresi dolan Merkez Müdürü",
+     "kosul": "",
+     "sonuc": "Aynı usulle yeniden görevlendirilebilir",
+     "istisna": "",
+     "alinti": "Süresi dolan Merkez Müdürü aynı usulle yeniden görevlendirilebilir."
+    },
+    {
+     "kime": "Süresi tamamlanmadan ayrılan, görevden alınan veya Üniversite dışında üç aydan fazla görevlendirilen Merkez Müdürü",
+     "kosul": "",
+     "sonuc": "Kalan süreyi tamamlamak üzere aynı usulle yeni Müdür görevlendirilir",
+     "istisna": "",
+     "alinti": "Süresi tamamlanmadan ayrılan, görevden alınan veya Üniversite dışında üç aydan fazla görevlendirilen Merkez Müdürü yerine kalan süreyi tamamlamak üzere aynı usulle yeni Müdür görevlendirilir."
+    },
+    {
+     "kime": "Üniversitenin öğretim elemanları arasından bir kişi",
+     "kosul": "Müdürün önerisi üzerine",
+     "sonuc": "Rektör tarafından üç yıl için Müdür Yardımcısı olarak görevlendirilir",
+     "istisna": "",
+     "alinti": "Merkez Müdürüne çalışmalarında yardımcı olmak üzere, Üniversitenin öğretim elemanları arasından bir kişi Müdür Yardımcısı olarak Müdürün önerisi üzerine Rektör tarafından üç yıl için görevlendirilir."
+    },
+    {
+     "kime": "Merkez Müdürü",
+     "kosul": "Görevden kısa süreli ayrılmalarında",
+     "sonuc": "Yardımcısını vekil olarak bırakır",
+     "istisna": "",
+     "alinti": "Merkez Müdürü görevden kısa süreli ayrılmalarında yardımcısını vekil olarak bırakır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Müdür kim tarafından seçiliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Müdürlük ne kadar süreyle veriliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Süresi biten müdür tekrar müdür olabilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Müdür görevinden önce ayrılırsa kim yerine geçer?",
+     "kural": 3
+    },
+    {
+     "soru": "Müdür yardımcısı kim tarafından atanır?",
+     "kural": 4
+    },
+    {
+     "soru": "Müdür yardımcısı ne kadar süreyle görev yapar?",
+     "kural": 4
+    },
+    {
+     "soru": "Müdür kısa süreliğine gitmezse kim müdürlük yapar?",
+     "kural": 5
+    }
+   ]
+  },
+  "28941_madde_9": {
+   "hash": "5b632d3a890d",
+   "etiket": "Madde 9",
+   "baslik": "Müdürün görevleri",
+   "kurallar": [
+    {
+     "kime": "Merkez Müdürü",
+     "kosul": "",
+     "sonuc": "Merkezi temsil etmek",
+     "istisna": "",
+     "alinti": "Merkez Müdürünün görevleri şunlardır: a) Merkezi temsil etmek."
+    },
+    {
+     "kime": "Merkez Müdürü",
+     "kosul": "",
+     "sonuc": "Merkez ve bağlı birimler ile personelin düzenli çalışmasını sağlamak",
+     "istisna": "",
+     "alinti": "b) Merkez ve bağlı birimler ile personelin düzenli çalışmasını sağlamak."
+    },
+    {
+     "kime": "Merkez Müdürü",
+     "kosul": "",
+     "sonuc": "Merkez Yönetim Kurulu kararlarını uygulamak",
+     "istisna": "",
+     "alinti": "c) Merkez Yönetim Kurulu kararlarını uygulamak."
+    },
+    {
+     "kime": "Merkez Müdürü",
+     "kosul": "",
+     "sonuc": "Merkezin gelişmesi ile ilgili öncelikleri belirlemek",
+     "istisna": "",
+     "alinti": "ç) Merkezin gelişmesi ile ilgili öncelikleri belirlemek."
+    },
+    {
+     "kime": "Merkez Müdürü",
+     "kosul": "Her yeni yılın ilk çeyreğinde",
+     "sonuc": "Bir önceki yıla ait Merkezin çalışmalarını kapsayan faaliyet raporunu ve bir sonraki yıla ait çalışma programı taslağını hazırlayıp Merkez Yönetim Kuruluna sunmak",
+     "istisna": "",
+     "alinti": "d) Her yeni yılın ilk çeyreğinde bir önceki yıla ait Merkezin çalışmalarını kapsayan faaliyet raporunu ve bir sonraki yıla ait çalışma programı taslağını hazırlayıp Merkez Yönetim Kuruluna sunmak."
+    }
+   ],
+   "sorular": []
+  },
   "28941_madde_10": {
    "hash": "84fba6a13088",
    "etiket": "Madde 10",
@@ -153,6 +539,59 @@
     {
      "soru": "Yönetim kurulu üyelik süresi ne kadar?",
      "kural": 1
+    }
+   ]
+  },
+  "28941_madde_11": {
+   "hash": "147f97bc58d3",
+   "etiket": "Madde 11",
+   "baslik": "Yönetim Kurulunun görevleri",
+   "kurallar": [
+    {
+     "kime": "Merkez Yönetim Kurulu",
+     "kosul": "Merkez Müdürünün başkanlığında ayda en az bir defa toplanmak",
+     "sonuc": "Merkezin etkinlikleri ve yönetimiyle ilgili konuları görüşüp karara bağlamak",
+     "istisna": "",
+     "alinti": "Merkez Yönetim Kurulunun görevleri şunlardır: a) Merkez Müdürünün başkanlığında ayda en az bir defa toplanarak Merkezin etkinlikleri ve yönetimiyle ilgili konuları görüşüp karara bağlamak."
+    },
+    {
+     "kime": "Merkez Yönetim Kurulu",
+     "kosul": "Merkez Müdürünce hazırlanan öneriler, Merkezin teknik ve idari personelinin tespiti ve tayini ile ilgili konularda",
+     "sonuc": "İncelemek ve Rektöre teklif etmek",
+     "istisna": "",
+     "alinti": "b) Merkezin teknik ve idari personelinin tespiti ve tayini ile ilgili konularda Merkez Müdürünce hazırlanan önerileri incelemek ve Rektöre teklif etmek."
+    },
+    {
+     "kime": "Merkez Yönetim Kurulu",
+     "kosul": "Merkez Müdürü tarafından hazırlanan ve Merkez Yönetim Kurulunun uygun gördüğü faaliyet raporu ve çalışma programı",
+     "sonuc": "Senato'ya sunmak",
+     "istisna": "",
+     "alinti": "c) Merkez Müdürü tarafından hazırlanan ve Merkez Yönetim Kurulunun uygun gördüğü faaliyet raporunu ve çalışma programını Senatoya sunmak."
+    },
+    {
+     "kime": "Merkez Yönetim Kurulu",
+     "kosul": "İlgili diğer mevzuat hükümleriyle verilen görevler",
+     "sonuc": "Yapmak",
+     "istisna": "",
+     "alinti": "ç) İlgili diğer mevzuat hükümleriyle verilen görevleri yapmak."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yönetim kurulu ayda kaç kez toplanıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Personel seçimi konusunda kim öneri yapıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Raporları kime sunuyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Diğer görevler kimden geliyor?",
+     "kural": 4
     }
    ]
   },
@@ -255,6 +694,56 @@
     }
    ]
   },
+  "28941_madde_14": {
+   "hash": "4dd5a12d82e4",
+   "etiket": "Madde 14",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Merkezin harcama yetkilisi",
+     "kosul": "",
+     "sonuc": "Rektördür",
+     "istisna": "",
+     "alinti": "Merkezin harcama yetkilisi Rektördür."
+    },
+    {
+     "kime": "Rektör",
+     "kosul": "bu yetkisini Müdüre devredebilir",
+     "sonuc": "harcama yetkisini Müdüre devreder",
+     "istisna": "",
+     "alinti": "Rektör bu yetkisini Müdüre devredebilir."
+    }
+   ],
+   "sorular": []
+  },
+  "28941_madde_15": {
+   "hash": "30df077d9567",
+   "etiket": "Madde 15",
+   "baslik": "Demirbaşlar",
+   "kurallar": [
+    {
+     "kime": "Merkeze bağış yapanlar",
+     "kosul": "Merkeze ayni veya nakdi bağış yapıldığında",
+     "sonuc": "Bağış demirbaş kaydına alınır",
+     "istisna": "",
+     "alinti": "Merkeze yapılan ayni ve nakdi bağışlar demirbaş kaydına alınır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Hediye eşya veya para verirseniz merkeze, bunu demirbaş olarak kaydediyor musunuz?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkeze para bağışı yaparsam, bu demirbaş listesine girer mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkeze eşya bağışı yapıldığında ne olur?",
+     "kural": 1
+    }
+   ]
+  },
   "28941_madde_16": {
    "hash": "7c564b8f0965",
    "etiket": "Madde 16",
@@ -283,6 +772,21 @@
     }
    ]
   },
+  "28941_madde_17": {
+   "hash": "eb62a6f63b34",
+   "etiket": "Madde 17",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "yayımı tarihinde",
+     "sonuc": "yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer."
+    }
+   ],
+   "sorular": []
+  },
   "28941_madde_18": {
    "hash": "961137624cbc",
    "etiket": "Madde 18",
@@ -299,5 +803,17 @@
    "sorular": []
   }
  },
- "baglar": []
+ "baglar": [],
+ "profil": {
+  "grup": "İTÜ Doğu Akdeniz Oşinografi ve Limnoloji Uygulama ve Araştırma Merkezi",
+  "anahtar": [
+   "EMCOL",
+   "Doğu Akdeniz Oşinografi ve Limnoloji Uygulama ve Araştırma Merkezi",
+   "Merkez Yönetim Kurulu",
+   "Merkez Danışma Kurulu",
+   "Merkez Müdürü",
+   "Merkez Müdür Yardımcısı",
+   "ITÜ EMCOL Yönetmeliği"
+  ]
+ }
 }

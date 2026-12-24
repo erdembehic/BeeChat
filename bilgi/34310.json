@@ -1,0 +1,993 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ DENİZCİLİK TEÇHİZATI TEST UYGULAMA VE ARAŞTIRMA MERKEZİ (DETAM) YÖNETMELİĞİ",
+ "maddeler": {
+  "34310_madde_1": {
+   "hash": "6155e0f98865",
+   "etiket": "Madde 1",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Denizcilik Teçhizatı Test Uygulama ve Araştırma Merkezi (DETAM)",
+     "kosul": "",
+     "sonuc": "Amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin usul ve esasları düzenlemek",
+     "istisna": "",
+     "alinti": "Bu Yönetmeliğin amacı; İstanbul Teknik Üniversitesi Denizcilik Teçhizatı Test Uygulama ve Araştırma Merkezi (DETAM)’nin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin usul ve esasları düzenlemektir."
+    }
+   ],
+   "sorular": []
+  },
+  "34310_madde_2": {
+   "hash": "19164e222253",
+   "etiket": "Madde 2",
+   "baslik": "Kapsam",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Denizcilik Teçhizatı Test Uygulama ve Araştırma Merkezi (DETAM)",
+     "kosul": "",
+     "sonuc": "Bu Yönetmelik, DETAM'ın amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin hükümleri kapsar",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik; İstanbul Teknik Üniversitesi Denizcilik Teçhizatı Test Uygulama ve Araştırma Merkezi (DETAM)’nin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin hükümleri kapsar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönetmelik neyi kapsıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "DETAM'ın hangi konuları bu yönetmelikle düzenleniyor?",
+     "kural": 1
+    },
+    {
+     "soru": "DETAM'ın yönetim organları bu yönetmelikle mi belirleniyor?",
+     "kural": 1
+    },
+    {
+     "soru": "DETAM'ın çalışma şekli bu yönetmelikte mi yer alıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "DETAM'ın faaliyet alanları bu yönetmelikle mi kapsanıyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "34310_madde_3": {
+   "hash": "7fe67e90fdbd",
+   "etiket": "Madde 3",
+   "baslik": "Dayanak",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Denizcilik Teçhizatı Test Uygulama ve Araştırma Merkezi (DETAM)",
+     "kosul": "",
+     "sonuc": "Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanarak hazırlanmıştır.",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik, 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanılarak hazırlanmıştır."
+    }
+   ],
+   "sorular": []
+  },
+  "34310_madde_4": {
+   "hash": "137bf3c6536d",
+   "etiket": "Madde 4",
+   "baslik": "Tanımlar",
+   "kurallar": [
+    {
+     "kime": "Akademik Danışma Kurulu",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Denizcilik Teçhizatı Test Uygulama ve Araştırma Merkezi (DETAM)’nin Akademik Danışma Kurulunu ifade eder.",
+     "istisna": "",
+     "alinti": "a) Akademik Danışma Kurulu: İstanbul Teknik Üniversitesi Denizcilik Teçhizatı Test Uygulama ve Araştırma Merkezi (DETAM)’nin Akademik Danışma Kurulunu,"
+    },
+    {
+     "kime": "Merkez (DETAM)",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Denizcilik Teçhizatı Test Uygulama ve Araştırma Merkezini ifade eder.",
+     "istisna": "",
+     "alinti": "b) Merkez (DETAM): İstanbul Teknik Üniversitesi Denizcilik Teçhizatı Test Uygulama ve Araştırma Merkezini,"
+    },
+    {
+     "kime": "Merkez birimi",
+     "kosul": "",
+     "sonuc": "Merkez içinde kurulan alt birimi ifade eder.",
+     "istisna": "",
+     "alinti": "c) Merkez birimi: Merkez içinde kurulan alt birimi,"
+    },
+    {
+     "kime": "Merkez çalışma/proje grubu",
+     "kosul": "",
+     "sonuc": "Merkez içinde kurulan çalışma/proje grubunu ifade eder.",
+     "istisna": "",
+     "alinti": "ç) Merkez çalışma/proje grubu: Merkez içinde kurulan çalışma/proje grubunu,"
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Merkezin Müdürünü ifade eder.",
+     "istisna": "",
+     "alinti": "d) Müdür: Merkezin Müdürünü,"
+    },
+    {
+     "kime": "Rektör",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Rektörünü ifade eder.",
+     "istisna": "",
+     "alinti": "e) Rektör: İstanbul Teknik Üniversitesi Rektörünü,"
+    },
+    {
+     "kime": "Sektörel Danışma Kurulu",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Denizcilik Teçhizatı Test Uygulama ve Araştırma Merkezi (DETAM)’nin Sektörel Danışma Kurulunu ifade eder.",
+     "istisna": "",
+     "alinti": "f) Sektörel Danışma Kurulu: İstanbul Teknik Üniversitesi Denizcilik Teçhizatı Test Uygulama ve Araştırma Merkezi (DETAM)’nin Sektörel Danışma Kurulunu,"
+    },
+    {
+     "kime": "Senato",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Senatosunu ifade eder.",
+     "istisna": "",
+     "alinti": "g) Senato: İstanbul Teknik Üniversitesi Senatosunu,"
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesini ifade eder.",
+     "istisna": "",
+     "alinti": "ğ) Üniversite: İstanbul Teknik Üniversitesini,"
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Merkezin Yönetim Kurulunu ifade eder.",
+     "istisna": "",
+     "alinti": "h) Yönetim Kurulu: Merkezin Yönetim Kurulunu,"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Akademik Danışma Kurulu ne demek?",
+     "kural": 1
+    },
+    {
+     "soru": "DETAM kısaltması neyi ifade ediyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Merkez birimi nedir?",
+     "kural": 3
+    },
+    {
+     "soru": "Merkez çalışma grubu ne anlama geliyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Müdür kimdir?",
+     "kural": 5
+    },
+    {
+     "soru": "Rektör kimdir?",
+     "kural": 6
+    },
+    {
+     "soru": "Sektörel Danışma Kurulu ne demek?",
+     "kural": 7
+    },
+    {
+     "soru": "Senato ne anlama geliyor?",
+     "kural": 8
+    },
+    {
+     "soru": "Üniversite kelimesi hangi okulu ifade ediyor?",
+     "kural": 9
+    },
+    {
+     "soru": "Yönetim Kurulu kimleri kapsıyor?",
+     "kural": 10
+    }
+   ]
+  },
+  "34310_madde_5": {
+   "hash": "273ee1ca05d1",
+   "etiket": "Madde 5",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Denizcilik ve lojistik sektörlerinde sertifika gerektiren ürünler ile ilgili araştırma, geliştirme, test ve sertifikalandırma konusunda bütün boyutlarıyla ilgili çalışmalar ve araştırmalar yapar, projeler üretir, raporlar ve yayınlar hazırlar, ulusal, bölgesel ve küresel gelişmeleri takip eder, veri tabanları oluşturur, Ar-Ge faaliyetleri ve sertifikasyon testleri yapar, testlere dayalı ürün araştırma ve geliştirme çalışmaları yapar.",
+     "istisna": "",
+     "alinti": "a) Denizcilik ve lojistik sektörlerinde sertifika gerektiren ürünler ile ilgili araştırma, geliştirme, test ve sertifikalandırma konusunda bütün boyutlarıyla ilgili çalışmalar ve araştırmalar yapmak, projeler üretmek, raporlar ve yayınlar hazırlamak, ulusal, bölgesel ve küresel gelişmeleri takip etmek, veri tabanları oluşturmak, Ar-Ge faaliyetleri ve sertifikasyon testleri yapmak, testlere dayalı ürün araştırma ve geliştirme çalışmaları yapmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Merkezin faaliyet alanlarında akademik ve sektörel çalışmalara test ve mühendislik hizmetleri sağlar, test standartlarını incelemek, hazırlamak, nicel ve nitel olarak katkı sağlamak amacıyla ulusal ve uluslararası ilgili kurum ve kuruluşlarla akademik ve sektörel alanlarda işbirliği yapar.",
+     "istisna": "",
+     "alinti": "b) Merkezin faaliyet alanlarında akademik ve sektörel çalışmalara test ve mühendislik hizmetleri sağlamak, test standartlarını incelemek, hazırlamak, nicel ve nitel olarak katkı sağlamak amacıyla ulusal ve uluslararası ilgili kurum ve kuruluşlarla akademik ve sektörel alanlarda işbirliği yapmak."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Merkez ne tür araştırma yapıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkez hangi sektörlerde çalışıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkez rapor hazırlıyor mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkez test yapıyor mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkez hangi kurumlarla işbirliği yapıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Merkez test standartlarıyla ilgileniyor mu?",
+     "kural": 2
+    },
+    {
+     "soru": "Merkez mühendislik hizmeti veriyor mu?",
+     "kural": 2
+    }
+   ]
+  },
+  "34310_madde_6": {
+   "hash": "b28e60b7ad9d",
+   "etiket": "Madde 6",
+   "baslik": "Merkezin faaliyet alanları",
+   "kurallar": [
+    {
+     "kime": "Merkez",
+     "kosul": "Türkiye’de denizcilik, ulaştırma, ambalaj ve benzeri sektörlerin test ve sertifikasyon ihtiyaçları tespit edildiğinde",
+     "sonuc": "test hizmetleri sunmak ve testlere dayalı ürün araştırma ve geliştirme çalışmaları yapmak",
+     "istisna": "",
+     "alinti": "Türkiye’de denizcilik, ulaştırma, ambalaj ve benzeri sektörlerin test ve sertifikasyon ihtiyaçlarını tespit etmek, test hizmetleri sunmak, testlere dayalı ürün araştırma ve geliştirme çalışmaları yapmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "Gerek duyulan test ve sertifikasyon kabiliyetlerinin artırılması için",
+     "sonuc": "proje çalışmalarında bulunmak",
+     "istisna": "",
+     "alinti": "Gerek duyulan test ve sertifikasyon kabiliyetlerinin artırımı için proje çalışmalarında bulunmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "Akademik ve sektörel çalışmalarda testlere dayalı ürün araştırma ve geliştirme çalışmaları desteklenmek istenildiğinde",
+     "sonuc": "destek vermek",
+     "istisna": "",
+     "alinti": "Akademik ve sektörel çalışmalarda testlere dayalı ürün araştırma ve geliştirme çalışmalarına destek vermek."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "Geliştirilmiş ürünlerin çalışacağı ortamda değerlendirilebilmesi amacıyla",
+     "sonuc": "ortam simülasyonu testleri gerçekleştirmek",
+     "istisna": "",
+     "alinti": "Geliştirilmiş ürünlerin, çalışacağı ortamda değerlendirilebilmesi amacıyla ortam simülasyonu testleri gerçekleştirmek."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "Mühendislik analiz yöntemleri ile ürünleşme süreçlerine destek sağlanmak istenildiğinde",
+     "sonuc": "destek hizmetleri sunmak",
+     "istisna": "",
+     "alinti": "Mühendislik analiz yöntemleri ile ürünleşme süreçlerine destek hizmetleri sunmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "Ürün geliştirme safhalarındaki tasarım, geliştirme, test ve sertifikasyon süreçleri konularında",
+     "sonuc": "seminer, çalıştay, sempozyum, konferans, kongre veya fuarlar düzenlemek, eğitim ve tanıtım faaliyetlerinde bulunmak",
+     "istisna": "",
+     "alinti": "Ürün geliştirme safhalarındaki tasarım, geliştirme, test ve sertifikasyon süreçleri konularında seminer, çalıştay, sempozyum, konferans, kongre veya fuarlar düzenlemek, eğitim ve tanıtım faaliyetlerinde bulunmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "Ürün test ve sertifikasyonu sağlayan ulusal ve uluslararası kuruluşlar ile işbirliği yapılmak istenildiğinde",
+     "sonuc": "işbirliği yapmak",
+     "istisna": "",
+     "alinti": "Ürün test ve sertifikasyonu sağlayan ulusal ve uluslararası kuruluşlar ile işbirliği yapmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "İlgili mevzuat hükümleri ve Merkezin yeterlilikleri doğrultusunda Merkezin yetkilendirilmesine yönelik çalışmalar ve belgelendirme faaliyetleri yapılmak istenildiğinde",
+     "sonuc": "çalışmalarda ve belgelendirme faaliyetlerinde bulunmak",
+     "istisna": "",
+     "alinti": "İlgili mevzuat hükümleri ve Merkezin yeterlilikleri doğrultusunda Merkezin yetkilendirilmesine yönelik çalışmalarda ve belgelendirme faaliyetlerinde bulunmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "Yurt dışı araştırma ve test merkezleri ile ortak çalışma yapılmak istenildiğinde",
+     "sonuc": "ortak çalışmalar yapmak",
+     "istisna": "",
+     "alinti": "Yurt dışı araştırma ve test merkezleri ile ortak çalışmalar yapmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "Türkiye’deki diğer akademik laboratuvarların sektörel hizmetlerde kullanılması amacıyla",
+     "sonuc": "sözleşmeler düzenlemek, plan ve koordinasyon faaliyetlerinde bulunmak",
+     "istisna": "",
+     "alinti": "Türkiye’deki diğer akademik laboratuvarların sektörel hizmetlerde kullanımı amacıyla sözleşmeler düzenlemek, plan ve koordinasyon faaliyetlerinde bulunmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "Merkezin yeterlilikleri doğrultusunda araştırma yapmak, veri tabanları oluşturmak ve raporlar yayımlamak istenildiğinde",
+     "sonuc": "araştırma yapmak, veri tabanları oluşturmak ve raporlar yayımlamak",
+     "istisna": "",
+     "alinti": "Merkezin yeterlilikleri doğrultusunda araştırma yapmak, veri tabanları oluşturmak ve raporlar yayımlamak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "Merkezin amaçları kapsamında ulusal ve uluslararası standartlar konusunda çalışma ve faaliyetler yapılmak istenildiğinde",
+     "sonuc": "çalışma ve faaliyetlerde bulunmak",
+     "istisna": "",
+     "alinti": "Merkezin amaçları kapsamında ulusal ve uluslararası standartlar konusunda çalışma ve faaliyetlerde bulunmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "Merkezin amaçlarına uygun diğer çalışmalar yapılmak istenildiğinde",
+     "sonuc": "diğer çalışmaları yapmak",
+     "istisna": "",
+     "alinti": "Merkezin amaçlarına uygun diğer çalışmaları yapmak."
+    }
+   ],
+   "sorular": []
+  },
+  "34310_madde_7": {
+   "hash": "adc11b4bfe60",
+   "etiket": "Madde 7",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Merkezin yönetim organları",
+     "kosul": "",
+     "sonuc": "Müdür, Yönetim Kurulu, Akademik Danışma Kurulu ve Sektörel Danışma Kurulu olmak üzere bu organlar bulunur.",
+     "istisna": "",
+     "alinti": "Merkezin yönetim organları şunlardır: a) Müdür. b) Yönetim Kurulu. c) Akademik Danışma Kurulu. ç) Sektörel Danışma Kurulu."
+    }
+   ],
+   "sorular": []
+  },
+  "34310_madde_8": {
+   "hash": "1226d246935d",
+   "etiket": "Madde 8",
+   "baslik": "Müdür",
+   "kurallar": [
+    {
+     "kime": "Müdür",
+     "kosul": "Üniversitede tam gün çalışan öğretim üyeleri arasından",
+     "sonuc": "Rektör tarafından üç yıl için görevlendirilir",
+     "istisna": "",
+     "alinti": "Müdür, Üniversitede tam gün çalışan öğretim üyeleri arasından Rektör tarafından üç yıl için görevlendirilir."
+    },
+    {
+     "kime": "Süresi biten Müdür",
+     "kosul": "",
+     "sonuc": "Aynı usulle tekrar görevlendirilebilir",
+     "istisna": "",
+     "alinti": "Süresi biten Müdür aynı usulle tekrar görevlendirilebileceği gibi"
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "Gerektiğinde görev süresi dolmadan",
+     "sonuc": "Rektör tarafından görevden alınabilir",
+     "istisna": "",
+     "alinti": "gerektiğinde görev süresi dolmadan Rektör tarafından görevden alınabilir."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Merkezin tüm faaliyetlerinden Rektöre karşı sorumludur",
+     "istisna": "",
+     "alinti": "Müdür, Merkezin tüm faaliyetlerinden Rektöre karşı sorumludur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Müdür kim tarafından seçiliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Müdürlük görevi kaç yıl sürüyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Süresi dolan müdür tekrar müdür olabilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Müdür süresi bitmeden görevden çıkarılabilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Müdür kimden sorumlu?",
+     "kural": 4
+    }
+   ]
+  },
+  "34310_madde_9": {
+   "hash": "37c84368d568",
+   "etiket": "Madde 9",
+   "baslik": "Müdürün görevleri",
+   "kurallar": [
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Merkezi temsil etmek",
+     "istisna": "",
+     "alinti": "Müdürün görevleri şunlardır: a) Merkezi temsil etmek."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Merkez ve bağlı birimlerinin bu Yönetmelikte belirlenen amaçlar doğrultusunda düzenli ve etkin çalışmasını sağlamak",
+     "istisna": "",
+     "alinti": "b) Merkez ve bağlı birimlerinin bu Yönetmelikte belirlenen amaçlar doğrultusunda düzenli ve etkin çalışmasını sağlamak."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Merkezi geliştirmek için hedefler belirlemek",
+     "istisna": "",
+     "alinti": "c) Merkezi geliştirmek için hedefler belirlemek."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Yönetim Kurulu ve Danışma Kurullarının gündemlerini oluşturmak, üyeleri toplantıya çağırmak, Yönetim Kuruluna başkanlık etmek ve Yönetim Kurulunda alınan kararları uygulamak",
+     "istisna": "",
+     "alinti": "ç) Yönetim Kurulu ve Danışma Kurullarının gündemlerini oluşturmak, üyeleri toplantıya çağırmak, Yönetim Kuruluna başkanlık etmek ve Yönetim Kurulunda alınan kararları uygulamak."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Merkezin yıllık faaliyet raporunu ve sonraki yıla ait yıllık çalışma programını hazırlamak ve Rektörlüğe sunmak",
+     "istisna": "",
+     "alinti": "d) Merkezin yıllık faaliyet raporunu ve sonraki yıla ait yıllık çalışma programını hazırlamak ve Rektörlüğe sunmak."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Yönetim Kurulunu yapılan çalışmalar hakkında bilgilendirmek",
+     "istisna": "",
+     "alinti": "e) Yapılan çalışmalar hakkında Yönetim Kurulunu bilgilendirmek."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Merkezde görev alacak her türlü akademik, idari, teknik ve diğer personel ihtiyacını ve görevlendirilmeleriyle ilgili teklifleri Rektörlüğe sunmak",
+     "istisna": "",
+     "alinti": "f) Merkezde görev alacak her türlü akademik, idari, teknik ve diğer personel ihtiyacını ve görevlendirilmeleriyle ilgili teklifleri Rektörlüğe sunmak."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Müdürün üniversitede merkezi kim temsil ediyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Müdürün merkezde çalışmayı nasıl düzenli ve etkin tutması gerekiyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Müdürün merkezi geliştirmek için ne yapması lazım?",
+     "kural": 3
+    },
+    {
+     "soru": "Müdür toplantı gündemini kim hazırlıyor ve kimleri çağırıyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Müdür yıl sonu raporunu ve yeni yıl planını kimden onaylatıyor?",
+     "kural": 5
+    },
+    {
+     "soru": "Müdür yönetim kurulu ne hakkında bilgilendiriliyor?",
+     "kural": 6
+    },
+    {
+     "soru": "Müdür personel ihtiyacı ve görevlendirme tekliflerini kime sunuyor?",
+     "kural": 7
+    }
+   ]
+  },
+  "34310_madde_10": {
+   "hash": "a6fab8494d4a",
+   "etiket": "Madde 10",
+   "baslik": "Müdür yardımcıları ve görevleri",
+   "kurallar": [
+    {
+     "kime": "universitenin öğretim elemanları",
+     "kosul": "Müdür tarafından belirlenen görevleri yerine getirmek üzere, Müdürün önerisi ve Rektörün onayı ile",
+     "sonuc": "en fazla üç kişi müdür yardımcısı olarak görevlendirilebilir",
+     "istisna": "",
+     "alinti": "Üniversitenin öğretim elemanları arasından Müdür tarafından belirlenen görevleri yerine getirmek üzere, Müdürün önerisi ve Rektörün onayı ile en fazla üç kişi müdür yardımcısı olarak görevlendirilebilir."
+    },
+    {
+     "kime": "müdür yardımcılarının",
+     "kosul": "",
+     "sonuc": "görev süresi Müdürün görev süresi ile sınırlıdır",
+     "istisna": "",
+     "alinti": "Müdür yardımcılarının görev süresi Müdürün görev süresi ile sınırlıdır."
+    },
+    {
+     "kime": "görev süresi biten müdür yardımcısı",
+     "kosul": "",
+     "sonuc": "aynı yöntemle yeniden görevlendirilebilir",
+     "istisna": "",
+     "alinti": "Görev süresi biten müdür yardımcısı aynı yöntemle yeniden görevlendirilebilir."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "görevi başında olmadığı zaman",
+     "sonuc": "yardımcılarından biri Müdüre vekâlet eder",
+     "istisna": "",
+     "alinti": "Müdür görevi başında olmadığı zaman yardımcılarından biri Müdüre vekâlet eder."
+    },
+    {
+     "kime": "Müdür yardımcıları",
+     "kosul": "",
+     "sonuc": "Merkezde yürütülen işler ile Müdür tarafından verilen faaliyetlerin yürütülmesinden ve Müdür tarafından görevlendirilmek suretiyle Merkez birimlerinin yönetiminden sorumludurlar",
+     "istisna": "",
+     "alinti": "Müdür yardımcıları, Merkezde yürütülen işler ile Müdür tarafından verilen faaliyetlerin yürütülmesinden ve Müdür tarafından görevlendirilmek suretiyle Merkez birimlerinin yönetiminden sorumludurlar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Kaç müdür yardımcısı olabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Müdür yardımcısı ne kadar süre görev yapar?",
+     "kural": 2
+    },
+    {
+     "soru": "Süresi biten yardımcı tekrar görev alabilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Müdür yoksa kim vekalet eder?",
+     "kural": 4
+    },
+    {
+     "soru": "Müdür yardımcısının sorumluluğu ne?",
+     "kural": 5
+    }
+   ]
+  },
+  "34310_madde_11": {
+   "hash": "7215d58f372f",
+   "etiket": "Madde 11",
+   "baslik": "Yönetim Kurulu",
+   "kurallar": [
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Müdürün başkanlığında müdür yardımcıları ve Merkezin çalışma alanları ile ilgili olarak Müdürün önerisi üzerine Rektör tarafından üç yıl süreyle görevlendirilen beş üye dahil olmak üzere en fazla dokuz kişiden oluşur.",
+     "istisna": "",
+     "alinti": "Yönetim Kurulu; Müdürün başkanlığında müdür yardımcıları ve Merkezin çalışma alanları ile ilgili olarak Müdürün önerisi üzerine Rektör tarafından üç yıl süreyle görevlendirilen beş üye dahil olmak üzere en fazla dokuz kişiden oluşur."
+    },
+    {
+     "kime": "Yönetim Kurulu üyeleri",
+     "kosul": "Üniversite dışından Merkezin faaliyet konularıyla ilgili alanlarda çalışan kişiler arasından belirlenmek üzere",
+     "sonuc": "En az üçü bu kişiler arasından belirlenir.",
+     "istisna": "",
+     "alinti": "Yönetim Kurulu üyelerinden en az üçü Üniversite dışından Merkezin faaliyet konularıyla ilgili alanlarda çalışan kişiler arasından belirlenir."
+    },
+    {
+     "kime": "Görev süresi dolan üye",
+     "kosul": "",
+     "sonuc": "Aynı usul ile yeniden görevlendirilebilir.",
+     "istisna": "",
+     "alinti": "Görev süresi dolan üye aynı usul ile yeniden görevlendirilebilir."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Müdürün çağrısı üzerine",
+     "sonuc": "En az altı ayda bir toplanır.",
+     "istisna": "",
+     "alinti": "Yönetim Kurulu, Müdürün çağrısı üzerine en az altı ayda bir toplanır."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Toplantılar",
+     "sonuc": "Salt çoğunlukla yapılır ve kararlar toplantıya katılanların oy çokluğu ile alınır.",
+     "istisna": "Oyların eşit olması halinde Müdürün oyu yönünde karar alınmış sayılır.",
+     "alinti": "Toplantılar salt çoğunlukla yapılır ve kararlar toplantıya katılanların oy çokluğu ile alınır. Oyların eşit olması halinde Müdürün oyu yönünde karar alınmış sayılır."
+    },
+    {
+     "kime": "Toplantılara katılım",
+     "kosul": "",
+     "sonuc": "Video konferans usulü veya internet üzerinden de yapılabilir.",
+     "istisna": "",
+     "alinti": "Toplantılara katılım video konferans usulü veya internet üzerinden de yapılabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yönetim Kurulu'nda kaç kişi olabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Üye seçilirken üniversite dışından kaç kişi olmak zorunda?",
+     "kural": 2
+    },
+    {
+     "soru": "Süresi dolan bir üye tekrar görev alabilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Kurul ne sıklıkta toplanıyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Oylar eşitse kim oyunun değerli sayılır?",
+     "kural": 5
+    },
+    {
+     "soru": "Toplantıya online katılım mümkün mü?",
+     "kural": 6
+    }
+   ]
+  },
+  "34310_madde_12": {
+   "hash": "34b2c79d558f",
+   "etiket": "Madde 12",
+   "baslik": "Yönetim Kurulunun görevleri",
+   "kurallar": [
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Merkezin çalışma ve yönetimi ile ilgili konularda kararlar almak",
+     "istisna": "",
+     "alinti": "a) Merkezin çalışma ve yönetimi ile ilgili konularda kararlar almak."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Merkezin yıllık faaliyet raporunu ve yıllık çalışma programını görüşerek karara bağlamak",
+     "istisna": "",
+     "alinti": "b) Merkezin yıllık faaliyet raporunu ve yıllık çalışma programını görüşerek karara bağlamak."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Araştırma, eğitim-öğretim, uygulama, danışmanlık, yayım ve diğer çalışma alanlarına ilişkin konularda karar almak",
+     "istisna": "",
+     "alinti": "c) Araştırma, eğitim-öğretim, uygulama, danışmanlık, yayım ve diğer çalışma alanlarına ilişkin konularda karar almak."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Merkezde görevli personelin hizmet içi eğitim programlarını planlamak",
+     "istisna": "",
+     "alinti": "ç) Merkezde görevli personelin hizmet içi eğitim programlarını planlamak."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Merkezin bünyesinde kurulacak olan birimler ile çalışma ve proje gruplarını oluşturmak ve çalışma usul ve esaslarını belirlemek",
+     "istisna": "",
+     "alinti": "d) Merkezin bünyesinde kurulacak olan birimler ile çalışma ve proje gruplarını oluşturmak, çalışma usul ve esaslarını belirlemek."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Merkezin yatırım plan ve programlarını hazırlamak",
+     "istisna": "",
+     "alinti": "e) Merkezin yatırım plan ve programlarını hazırlamak."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Merkezde ücret karşılığında sunulacak hizmetler ile ilgili fiyatlandırma ve ödeme usullerine ilişkin önerileri Rektöre sunmak",
+     "istisna": "",
+     "alinti": "f) Merkezde ücret karşılığında sunulacak hizmetler ile ilgili fiyatlandırma ve ödeme usullerine ilişkin önerileri Rektöre sunmak."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Yurt içi ve yurt dışındaki kamu ve özel kuruluşlar ile ortaklaşa yürütülecek çalışmaların usul ve esaslarını tespit etmek",
+     "istisna": "",
+     "alinti": "g) Yurt içi ve yurt dışındaki kamu ve özel kuruluşlar ile ortaklaşa yürütülecek çalışmaların usul ve esaslarını tespit etmek."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Müdürün gündeme getirdiği diğer konular",
+     "sonuc": "Kararlar almak",
+     "istisna": "",
+     "alinti": "ğ) Müdürün gündeme getirdiği diğer konularda kararlar almak."
+    }
+   ],
+   "sorular": []
+  },
+  "34310_madde_13": {
+   "hash": "c00e90d170b0",
+   "etiket": "Madde 13",
+   "baslik": "Danışma Kurulları ve görevleri",
+   "kurallar": [
+    {
+     "kime": "Merkezin Danışma Kurulları",
+     "kosul": "",
+     "sonuc": "Akademik Danışma Kurulu ve Sektörel Danışma Kurulundan oluşur",
+     "istisna": "",
+     "alinti": "Merkezin Danışma Kurulları; Akademik Danışma Kurulu ve Sektörel Danışma Kurulundan oluşur."
+    },
+    {
+     "kime": "Akademik ve Sektörel Danışma Kurulları",
+     "kosul": "Yönetim Kurulunun önerisiyle",
+     "sonuc": "Üniversite içinden veya dışından Merkezin faaliyet alanıyla ilgili konularda deneyimli kişiler arasından Rektör tarafından en fazla on beşer üyeden oluşur",
+     "istisna": "",
+     "alinti": "Akademik ve Sektörel Danışma Kurulları, Yönetim Kurulunun önerisiyle Üniversite içinden veya dışından Merkezin faaliyet alanıyla ilgili konularda deneyimli kişiler arasından Rektör tarafından görevlendirilen en fazla on beşer üyeden oluşur."
+    },
+    {
+     "kime": "Akademik ve Sektörel Danışma Kurulu üyeleri",
+     "kosul": "",
+     "sonuc": "Görev süresi üç yıldır",
+     "istisna": "",
+     "alinti": "Akademik ve Sektörel Danışma Kurulu üyelerinin görev süresi üç yıldır."
+    },
+    {
+     "kime": "Süresi biten üyeler",
+     "kosul": "",
+     "sonuc": "Yeniden görevlendirilebilir",
+     "istisna": "",
+     "alinti": "Süresi biten üyeler yeniden görevlendirilebilir."
+    },
+    {
+     "kime": "Akademik Danışma Kurulu ve Sektörel Danışma Kurulu",
+     "kosul": "",
+     "sonuc": "Merkezin çalışmalarını değerlendirir ve yeni çalışmalar konusunda görüş ve önerilerini Yönetim Kuruluna bildirir",
+     "istisna": "",
+     "alinti": "Akademik Danışma Kurulu ve Sektörel Danışma Kurulu, Merkezin çalışmalarını değerlendirir ve yeni çalışmalar konusunda görüş ve önerilerini Yönetim Kuruluna bildirir."
+    },
+    {
+     "kime": "Akademik Danışma Kurulu",
+     "kosul": "",
+     "sonuc": "Merkezde yapılan çalışmaları akademik bakımdan değerlendirir ve ülke menfaatleri doğrultusunda Merkezde yürütülen veya yürütülmesi gereken araştırma ve geliştirme çalışmaları bakımından stratejik ve pratik tavsiyelerde bulunur",
+     "istisna": "",
+     "alinti": "Akademik Danışma Kurulunun amacı, Merkezde yapılan çalışmaları akademik bakımdan değerlendirmek ve ülke menfaatleri doğrultusunda Merkezde yürütülen veya yürütülmesi gereken araştırma ve geliştirme çalışmaları bakımından stratejik ve pratik tavsiyelerde bulunmaktır."
+    },
+    {
+     "kime": "Sektörel Danışma Kurulu",
+     "kosul": "",
+     "sonuc": "Merkezde yapılan çalışmaların sektöre katkısını ve ilgili sektörlerdeki eksiklikleri değerlendirerek ülke menfaatleri doğrultusunda yapılması gereken yeni testler, uygulamalar, araştırma ve geliştirme çalışmaları ile test hizmetleri bakımından stratejik ve pratik tavsiyelerde bulunur",
+     "istisna": "",
+     "alinti": "Sektörel Danışma Kurulunun amacı, Merkezde yapılan çalışmaların sektöre katkısını ve ilgili sektörlerdeki eksiklikleri değerlendirerek ülke menfaatleri doğrultusunda yapılması gereken yeni testler, uygulamalar, araştırma ve geliştirme çalışmaları ile test hizmetleri bakımından stratejik ve pratik tavsiyelerde bulunmaktır."
+    },
+    {
+     "kime": "Danışma Kurulları",
+     "kosul": "Yılda bir kez olağan olarak",
+     "sonuc": "Toplanır",
+     "istisna": "",
+     "alinti": "Danışma Kurulları yılda bir kez olağan olarak toplanır."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "Gerekli gördüğü takdirde",
+     "sonuc": "Her bir Danışma Kurulunu toplantıya çağırabilir",
+     "istisna": "",
+     "alinti": "Müdür, gerekli gördüğü takdirde her bir Danışma Kurulunu toplantıya çağırabilir."
+    },
+    {
+     "kime": "Danışma Kurullarının toplantıları",
+     "kosul": "",
+     "sonuc": "Salt çoğunluk aranmaz",
+     "istisna": "",
+     "alinti": "Danışma Kurullarının toplantılarında salt çoğunluk aranmaz."
+    },
+    {
+     "kime": "Toplantılara katılım",
+     "kosul": "",
+     "sonuc": "Video konferans usulü veya internet üzerinden de yapılabilir",
+     "istisna": "",
+     "alinti": "Toplantılara katılım video konferans usulü veya internet üzerinden de yapılabilir."
+    },
+    {
+     "kime": "Akademik Danışma Kurulunda olan bir üye",
+     "kosul": "",
+     "sonuc": "Sektörel Danışma Kurulunda da görev alabilir",
+     "istisna": "",
+     "alinti": "Akademik Danışma Kurulunda olan bir üye Sektörel Danışma Kurulunda da görev alabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Danışma kurulu üyesi en fazla kaç yıl görev yapabilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Süre dolan bir üye tekrar seçilebilir mi?",
+     "kural": 4
+    },
+    {
+     "soru": "Danışma kurulları ne sıklıkta toplanır?",
+     "kural": 8
+    },
+    {
+     "soru": "Danışma kurulu toplantısı online olabilir mi?",
+     "kural": 11
+    },
+    {
+     "soru": "Aynı kişi hem akademik hem sektörel kurulda olabilir mi?",
+     "kural": 12
+    }
+   ]
+  },
+  "34310_madde_14": {
+   "hash": "42ff2962bcfb",
+   "etiket": "Madde 14",
+   "baslik": "Merkezin birimleri ve çalışma grupları",
+   "kurallar": [
+    {
+     "kime": "Merkez",
+     "kosul": "Gerektiğinde Merkezin çalışma alanına giren konularda iş bölümünü sağlamak üzere; Müdürün önerisi, Yönetim Kurulu kararı veya Akademik ve Sektörel Danışma Kurullarının tavsiyeleri uyarınca; Merkez amaçları doğrultusunda yürütülen faaliyetlerdeki ihtiyaçlara göre",
+     "sonuc": "Merkez bünyesinde Tehlikeli Madde Ambalaj Testleri Birimi, Performans Testleri Birimi, Merkez Araştırma ve Geliştirme Birimi, Kalite Koordinasyon Birimi ve benzeri birimler kurulabilir.",
+     "istisna": "",
+     "alinti": "Gerektiğinde Merkezin çalışma alanına giren konularda iş bölümünü sağlamak üzere; Müdürün önerisi, Yönetim Kurulu kararı veya Akademik ve Sektörel Danışma Kurullarının tavsiyeleri uyarınca; a) Merkez amaçları doğrultusunda yürütülen faaliyetlerdeki ihtiyaçlara göre Merkez bünyesinde Tehlikeli Madde Ambalaj Testleri Birimi, Performans Testleri Birimi, Merkez Araştırma ve Geliştirme Birimi, Kalite Koordinasyon Birimi ve benzeri birimler kurulabilir."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "Merkezin amaçları doğrultusunda detay araştırma ve çalışma gerektiren konularda",
+     "sonuc": "Çalışma veya proje grupları kurulabilir.",
+     "istisna": "",
+     "alinti": "b) Merkezin amaçları doğrultusunda detay araştırma ve çalışma gerektiren konularda çalışma veya proje grupları kurulabilir."
+    },
+    {
+     "kime": "Merkez birimlerinde görevlendirilmiş olan kişiler",
+     "kosul": "",
+     "sonuc": "Alt çalışma grupları veya proje gruplarında da görevlendirilebilirler.",
+     "istisna": "",
+     "alinti": "Merkez birimlerinde görevlendirilmiş olan kişiler alt çalışma grupları veya proje gruplarında da görevlendirilebilirler."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Merkez içinde yeni bir birim açılabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Araştırma için proje grubu kurulabilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Bir birimde çalışan kişi başka bir gruba da katkıda bulunabilir mi?",
+     "kural": 3
+    }
+   ]
+  },
+  "34310_madde_15": {
+   "hash": "9992aae5f7d3",
+   "etiket": "Madde 15",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Merkezin akademik, idari ve teknik personeli",
+     "kosul": "Müdürün teklifi üzerine",
+     "sonuc": "2547 sayılı Kanunun 13 üncü maddesine göre Rektör tarafından görevlendirilir",
+     "istisna": "",
+     "alinti": "Merkezin akademik, idari ve teknik personel ihtiyacı, Müdürün teklifi üzerine, 2547 sayılı Kanunun 13 üncü maddesine göre Rektör tarafından görevlendirilecek personel tarafından karşılanır."
+    }
+   ],
+   "sorular": []
+  },
+  "34310_madde_16": {
+   "hash": "eca138dfee7a",
+   "etiket": "Madde 16",
+   "baslik": "Ekipman ve demirbaşlar",
+   "kurallar": [
+    {
+     "kime": "Merkez tarafından desteklenen araştırmalar kapsamında alınan her türlü alet, ekipman, yazılım, test cihazları ve kabinleri, araçlar ve taşıtlar ile Merkezin kullanımı için tedarik edilen diğer tüm taşınmaz mallar",
+     "kosul": "",
+     "sonuc": "Merkezin kullanımına tahsis edilir",
+     "istisna": "",
+     "alinti": "Merkez tarafından desteklenen araştırmalar kapsamında alınan her türlü alet, ekipman, yazılım, test cihazları ve kabinleri, araçlar ve taşıtlar ile Merkezin kullanımı için tedarik edilen diğer tüm taşınmaz mallar Merkezin kullanımına tahsis edilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Araştırma için alınan aletler kime ait olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Ekipmanlar merkeze mi tahsis edilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Yazılımlar merkezin kullanımına geçer mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Test cihazları kime verilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Araçlar merkeze mi bağlanır?",
+     "kural": 1
+    }
+   ]
+  },
+  "34310_madde_17": {
+   "hash": "bea5959a1168",
+   "etiket": "Madde 17",
+   "baslik": "Hüküm bulunmayan haller",
+   "kurallar": [
+    {
+     "kime": "",
+     "kosul": "Bu Yönetmelikte hüküm bulunmayan haller",
+     "sonuc": "İlgili mevzuat hükümleri uygulanır",
+     "istisna": "",
+     "alinti": "Bu Yönetmelikte hüküm bulunmayan hallerde ilgili mevzuat hükümleri uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönetmelikte yoksa ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Boşluk doldurmak için hangi kurallara bakılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Yoksa hangi mevzuat geçerli olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu yönetmelik kapsam dışında kalırsa ne yapılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Eksik yerlerde hangi kurallar uygulanır?",
+     "kural": 1
+    }
+   ]
+  },
+  "34310_madde_18": {
+   "hash": "eb62a6f63b34",
+   "etiket": "Madde 18",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "yayımı tarihinde",
+     "sonuc": "yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer."
+    }
+   ],
+   "sorular": []
+  },
+  "34310_madde_19": {
+   "hash": "961137624cbc",
+   "etiket": "Madde 19",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörü",
+     "kosul": "",
+     "sonuc": "Bu Yönetmelik hükümlerini yürütür.",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik hükümlerini İstanbul Teknik Üniversitesi Rektörü yürütür."
+    }
+   ],
+   "sorular": []
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "grup": "DETAM",
+  "anahtar": [
+   "DETAM Yönetmeliği",
+   "Denizcilik Teçhizatı Test Uygulama ve Araştırma Merkezi Yönetmeliği",
+   "ITÜ DETAM Yönetmeliği",
+   "DETAM Müdürü",
+   "DETAM Yönetim Kurulu",
+   "DETAM Akademik Danışma Kurulu",
+   "DETAM Sektörel Danışma Kurulu"
+  ]
+ }
+}

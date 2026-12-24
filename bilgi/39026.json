@@ -1,0 +1,946 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ İLERİ ARAÇ TEKNOLOJİLERİ UYGULAMA VE ARAŞTIRMA MERKEZİ YÖNETMELİĞİ",
+ "maddeler": {
+  "39026_madde_1": {
+   "hash": "89ffea587d4b",
+   "etiket": "Madde 1",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi İleri Araç Teknolojileri Uygulama ve Araştırma Merkezi",
+     "kosul": "",
+     "sonuc": "Amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin usul ve esasları düzenlemek",
+     "istisna": "",
+     "alinti": "Bu Yönetmeliğin amacı; İstanbul Teknik Üniversitesi İleri Araç Teknolojileri Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin usul ve esasları düzenlemektir."
+    }
+   ],
+   "sorular": []
+  },
+  "39026_madde_2": {
+   "hash": "18bcdf96f2b8",
+   "etiket": "Madde 2",
+   "baslik": "Kapsam",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi İleri Araç Teknolojileri Uygulama ve Araştırma Merkezi",
+     "kosul": "",
+     "sonuc": "Bu Yönetmelik, merkezin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin hükümleri kapsar.",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik; İstanbul Teknik Üniversitesi İleri Araç Teknolojileri Uygulama ve Araştırma Merkezinin amaçlarına, faaliyet alanlarına, yönetim organlarına, yönetim organlarının görevlerine ve çalışma şekline ilişkin hükümleri kapsar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönetmelik neyi kapsıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkezin amaçları bu yönetmelikte mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönetim organlarının görevleri burada mı yazıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkezin çalışma şekli bu yönetmelikle mi belirleniyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Faaliyet alanları bu yönetmelikte mi yer alıyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "39026_madde_3": {
+   "hash": "9fc73ca715c3",
+   "etiket": "Madde 3",
+   "baslik": "Dayanak",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi İleri Araç Teknolojileri Uygulama ve Araştırma Merkezi Yönetmeliği",
+     "kosul": "",
+     "sonuc": "4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanarak hazırlanmıştır",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik; 4/11/1981 tarihli ve 2547 sayılı Yükseköğretim Kanununun 7 nci maddesinin birinci fıkrasının (d) bendinin (2) numaralı alt bendi ile 14 üncü maddesine dayanılarak hazırlanmıştır."
+    }
+   ],
+   "sorular": []
+  },
+  "39026_madde_4": {
+   "hash": "408896400e37",
+   "etiket": "Madde 4",
+   "baslik": "Tanımlar",
+   "kurallar": [
+    {
+     "kime": "Danışma Kurulu",
+     "kosul": "",
+     "sonuc": "Merkezin Danışma Kurulunu ifade eder.",
+     "istisna": "",
+     "alinti": "a) Danışma Kurulu: Merkezin Danışma Kurulunu,"
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi İleri Araç Teknolojileri Uygulama ve Araştırma Merkezini ifade eder.",
+     "istisna": "",
+     "alinti": "b) Merkez: İstanbul Teknik Üniversitesi İleri Araç Teknolojileri Uygulama ve Araştırma Merkezini,"
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Merkezin Müdürünü ifade eder.",
+     "istisna": "",
+     "alinti": "c) Müdür: Merkezin Müdürünü,"
+    },
+    {
+     "kime": "Rektör",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesi Rektörünü ifade eder.",
+     "istisna": "",
+     "alinti": "ç) Rektör: İstanbul Teknik Üniversitesi Rektörünü,"
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "",
+     "sonuc": "İstanbul Teknik Üniversitesini ifade eder.",
+     "istisna": "",
+     "alinti": "d) Üniversite: İstanbul Teknik Üniversitesini,"
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Merkezin Yönetim Kurulunu ifade eder.",
+     "istisna": "",
+     "alinti": "e) Yönetim Kurulu: Merkezin Yönetim Kurulunu,"
+    }
+   ],
+   "sorular": []
+  },
+  "39026_madde_5": {
+   "hash": "d56867714ad6",
+   "etiket": "Madde 5",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "İleri araç teknolojileri alanında ulusal ve uluslararası, disiplinlerarası, teorik ve/veya uygulamalı araştırmalar yapmak, teknoloji geliştirmek ve araştırmaların sonuçlarının karar vericilere ve son kullanıcılara ulaşması için faaliyetlerde bulunmak",
+     "istisna": "",
+     "alinti": "a) İleri araç teknolojileri alanında ulusal ve uluslararası, disiplinlerarası, teorik ve/veya uygulamalı araştırmalar yapmak, teknoloji geliştirmek ve araştırmaların sonuçlarının karar vericilere ve son kullanıcılara ulaşması için faaliyetlerde bulunmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "İleri araç teknolojileri alanındaki bilimsel faaliyetleri desteklemek, sunmak ve yayımlamak",
+     "istisna": "",
+     "alinti": "b) İleri araç teknolojileri alanındaki bilimsel faaliyetleri desteklemek, sunmak ve yayımlamak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "İleri araç teknolojilerinin gelecekte yaşam ve farklı sektörlere yapabileceği etkileri belirlemek",
+     "istisna": "",
+     "alinti": "c) İleri araç teknolojilerinin gelecekte yaşam ve farklı sektörlere yapabileceği etkileri belirlemek."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Ulusal ve uluslararası platformlarda ileri araç teknolojileri ile ilgili konularda yer almak, ilgili kuruluşlarla iş birliğini arttırmak veya karar vericilere önerilerde bulunmak",
+     "istisna": "",
+     "alinti": "ç) Ulusal ve uluslararası platformlarda ileri araç teknolojileri ile ilgili konularda yer almak, ilgili kuruluşlarla iş birliğini arttırmak veya karar vericilere önerilerde bulunmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "İleri araç teknolojileri konusunda kamu kurumları veya özel sektörden ilgilileri ve öğrencileri eğitmek, farkındalık arttırıcı kurslar, bilimsel toplantılar düzenlemek, toplumu bu konuda bilimsel verilerle aydınlatmak ve bilinçlendirmek",
+     "istisna": "",
+     "alinti": "d) İleri araç teknolojileri konusunda kamu kurumları veya özel sektörden ilgilileri ve öğrencileri eğitmek, farkındalık arttırıcı kurslar, bilimsel toplantılar düzenlemek, toplumu bu konuda bilimsel verilerle aydınlatmak ve bilinçlendirmek."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "İleri araç teknolojileri konusunda, ülkemizde ve dünyada yapılan çalışmaları takip etmek ve veri tabanı oluşturmak, veri ve araştırmalarda sürdürülebilirliği sağlamak",
+     "istisna": "",
+     "alinti": "e) İleri araç teknolojileri konusunda, ülkemizde ve dünyada yapılan çalışmaları takip etmek ve veri tabanı oluşturmak, veri ve araştırmalarda sürdürülebilirliği sağlamak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Ülkemizde, ulusal ve uluslararası ilgili kuruluşların, ileri araç teknolojilerinin etkileri ile ilgili tüm alanlarda proje, araştırma, planlama, eğitim ve danışmanlık konularında odak ve iş birliği noktası olmak, karar vericilere bilgi desteği sağlamak",
+     "istisna": "",
+     "alinti": "f) Ülkemizde, ulusal ve uluslararası ilgili kuruluşların, ileri araç teknolojilerinin etkileri ile ilgili tüm alanlarda proje, araştırma, planlama, eğitim ve danışmanlık konularında odak ve iş birliği noktası olmak, karar vericilere bilgi desteği sağlamak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "İleri araç teknolojileri konusunda sorumlulukları olan kurumlarla iş birliği protokolleri ile güç birliği yapmak, projeler geliştirmek ve Türkiye’nin bu alandaki uygulamalı araştırma potansiyelini arttırmak",
+     "istisna": "",
+     "alinti": "g) İleri araç teknolojileri konusunda sorumlulukları olan kurumlarla iş birliği protokolleri ile güç birliği yapmak, projeler geliştirmek ve Türkiye’nin bu alandaki uygulamalı araştırma potansiyelini arttırmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "İleri araç teknolojileri ile ilgili konularda sorun ve çözümlerle ilgili olarak yerel yönetimler, kamu kurumları ve özel sektör işletmeleri için uzman sistem yazılımları hazırlamak",
+     "istisna": "",
+     "alinti": "ğ) İleri araç teknolojileri ile ilgili konularda sorun ve çözümlerle ilgili olarak yerel yönetimler, kamu kurumları ve özel sektör işletmeleri için uzman sistem yazılımları hazırlamak."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Merkez ne yapmak istiyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Bilimsel çalışmaları nasıl destekliyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Etkileri nasıl belirliyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Platformlarda ne yapıyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Kurslar düzenliyor mu?",
+     "kural": 5
+    },
+    {
+     "soru": "Veri tabanı oluşturuyor mu?",
+     "kural": 6
+    },
+    {
+     "soru": "Danışmanlık yapıyor mu?",
+     "kural": 7
+    },
+    {
+     "soru": "Protokol imzalıyor mu?",
+     "kural": 8
+    },
+    {
+     "soru": "Yazılım hazırlıyor mu?",
+     "kural": 9
+    }
+   ]
+  },
+  "39026_madde_6": {
+   "hash": "dab7dd398525",
+   "etiket": "Madde 6",
+   "baslik": "Merkezin faaliyet alanları",
+   "kurallar": [
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "İleri araç teknolojilerinin etkileri konularında araştırma yapar, projeler geliştirir, veri tabanı oluşturur, veri analizi yapar, çözümler üretir ve takip eder.",
+     "istisna": "",
+     "alinti": "a) İleri araç teknolojilerinin etkileri konularında araştırma yapmak, projeler geliştirmek, veri tabanı oluşturmak, veri analizi yapmak, çözümler üretmek ve takip etmek."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "İleri araç teknolojilerinin gelecekte farklı senaryolar kullanılarak analizini yapar, analizdeki değişikliklere göre uygulama projeleri hazırlar ve bunların uygulanmasını sağlar.",
+     "istisna": "",
+     "alinti": "b) İleri araç teknolojilerinin gelecekte farklı senaryolar kullanılarak analizini yapmak, analizdeki değişikliklere göre uygulama projeleri hazırlamak ve bunların uygulanmasını sağlamak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "İleri araç teknolojilerinin farklı sektörlere yapabileceği etkileri araştırır.",
+     "istisna": "",
+     "alinti": "c) İleri araç teknolojilerinin farklı sektörlere yapabileceği etkileri araştırmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "İleri araç teknolojilerinin etkileri alanında ulusal ve uluslararası iş birliği yapar, kamu kurumları ve/veya özel sektör kuruluşları ile ortak projeler geliştirir, projeler yapar ve bilimsel toplantılar düzenler.",
+     "istisna": "",
+     "alinti": "ç) İleri araç teknolojilerinin etkileri alanında ulusal ve uluslararası iş birliği yapmak, kamu kurumları ve/veya özel sektör kuruluşları ile ortak projeler geliştirmek, projeler yapmak ve bilimsel toplantılar düzenlemek."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Araştırmalardan elde edilen sonuçları ilgililere ve son kullanıcılara iletir, bilimsel yayınlar yapar.",
+     "istisna": "",
+     "alinti": "d) Araştırmalardan elde edilen sonuçları ilgililere ve son kullanıcılara iletmek, bilimsel yayınlar yapmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "İleri araç teknolojileri konusunda ilgili kurum ve kuruluşlara bilimsel danışmanlık ve eğitim hizmetleri verir.",
+     "istisna": "",
+     "alinti": "e) İleri araç teknolojileri konusunda ilgili kurum ve kuruluşlara bilimsel danışmanlık ve eğitim hizmetleri vermek."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "İleri araç teknolojilerine ilişkin çalışmaları uluslararası güncel yöntem ve teknolojilerle belirler, uygulamalı ve teorik olarak araştırmalarını yapar.",
+     "istisna": "",
+     "alinti": "f) İleri araç teknolojilerine ilişkin çalışmaları uluslararası güncel yöntem ve teknolojilerle belirlemek, uygulamalı ve teorik olarak araştırmalarını yapmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Ulusal ve uluslararası nitelikte bilimsel etkinlikler düzenler ve sertifika düzeyinde çeşitli eğitsel programların açılmasını sağlar ve yürütür.",
+     "istisna": "",
+     "alinti": "g) Ulusal ve uluslararası nitelikte bilimsel etkinlikler düzenlemek ve sertifika düzeyinde çeşitli eğitsel programların açılmasını sağlamak ve yürütmek."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Üretilen çözümlerin yaygınlaştırılmasını sağlayacak internet üzerinden etkinlikler hazırlar.",
+     "istisna": "",
+     "alinti": "ğ) Üretilen çözümlerin yaygınlaştırılmasını sağlayacak internet üzerinden etkinlikler hazırlamak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Hazırlanan çözümlerin kullanımını kolaylaştırmak üzere uzman sistemler hazırlar.",
+     "istisna": "",
+     "alinti": "h) Hazırlanan çözümlerin kullanımını kolaylaştırmak üzere uzman sistemler hazırlamak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "İlgili mevzuatla verilen Merkezin amaçlarına uygun",
+     "sonuc": "Diğer çalışmaları yapar.",
+     "istisna": "",
+     "alinti": "ı) İlgili mevzuatla verilen Merkezin amaçlarına uygun diğer çalışmaları yapmak."
+    },
+    {
+     "kime": "Merkez",
+     "kosul": "Ulaştırma konularında gelen bilirkişilik talepleri",
+     "sonuc": "İlgili mevzuat hükümleri çerçevesinde yerine getirir.",
+     "istisna": "",
+     "alinti": "i) Ulaştırma konularında gelen bilirkişilik taleplerini ilgili mevzuat hükümleri çerçevesinde yerine getirmek."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Merkez araç teknolojileri hakkında araştırma yapıyor mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Merkez gelecekteki farklı senaryoları nasıl analiz ediyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Merkez farklı sektörlerdeki etkileri araştırıyor mu?",
+     "kural": 3
+    },
+    {
+     "soru": "Merkez kamu kurumlarıyla ortak proje yapabiliyor mu?",
+     "kural": 4
+    },
+    {
+     "soru": "Araştırma sonuçları son kullanıcılara iletiliyor mu?",
+     "kural": 5
+    },
+    {
+     "soru": "Merkez kurumlara danışmanlık hizmeti veriyor mu?",
+     "kural": 6
+    },
+    {
+     "soru": "Merkez sertifika programı açabiliyor mu?",
+     "kural": 8
+    }
+   ]
+  },
+  "39026_madde_7": {
+   "hash": "5c7fe796ead3",
+   "etiket": "Madde 7",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Merkez",
+     "kosul": "",
+     "sonuc": "Yönetim organları Müdür, Yönetim Kurulu ve Danışma Kurulu şeklinde belirlenir.",
+     "istisna": "",
+     "alinti": "Merkezin yönetim organları şunlardır: a) Müdür. b) Yönetim Kurulu. c) Danışma Kurulu."
+    }
+   ],
+   "sorular": []
+  },
+  "39026_madde_8": {
+   "hash": "ce9924945a73",
+   "etiket": "Madde 8",
+   "baslik": "Müdür",
+   "kurallar": [
+    {
+     "kime": "Üniversitenin kadrolu ve tam zamanlı öğretim üyeleri",
+     "kosul": "Merkezin amaçları ve faaliyet alanları ile ilgili konularda araştırma yapanlar",
+     "sonuc": "Rektör tarafından üç yıl için Müdür olarak görevlendirilir",
+     "istisna": "",
+     "alinti": "Müdür, Merkezin amaçları ve faaliyet alanları ile ilgili konularda araştırmalar yapan Üniversitenin kadrolu ve tam zamanlı öğretim üyeleri arasından Rektör tarafından üç yıl için görevlendirilir."
+    },
+    {
+     "kime": "Süresi biten Müdür",
+     "kosul": "",
+     "sonuc": "Aynı usulle tekrar görevlendirilebilir",
+     "istisna": "",
+     "alinti": "Süresi biten Müdür aynı usulle tekrar görevlendirilebilir."
+    },
+    {
+     "kime": "Süresi tamamlanmadan ayrılan veya görevden alınan Müdür",
+     "kosul": "",
+     "sonuc": "Kalan süreyi tamamlamak üzere aynı usulle yeni Müdür görevlendirilir",
+     "istisna": "",
+     "alinti": "Süresi tamamlanmadan ayrılan veya görevden alınan Müdür yerine kalan süreyi tamamlamak üzere aynı usulle yeni Müdür görevlendirilir."
+    },
+    {
+     "kime": "Aynı öğretim üyesi",
+     "kosul": "",
+     "sonuc": "Arka arkaya iki dönemden fazla Müdür olarak görevlendirilemez",
+     "istisna": "",
+     "alinti": "Aynı öğretim üyesi arka arkaya iki dönemden fazla Müdür olarak görevlendirilemez."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "Altı aydan fazla görevinin başında bulunamaması halinde",
+     "sonuc": "Görevi kendiliğinden sona erer",
+     "istisna": "",
+     "alinti": "Müdürün altı aydan fazla görevinin başında bulunamaması halinde görevi kendiliğinden sona erer."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Merkezin amaçları doğrultusundaki çalışmaların düzenli bir şekilde yürütülmesinden ve geliştirilmesinden Rektöre karşı sorumludur",
+     "istisna": "",
+     "alinti": "Müdür, Merkezin amaçları doğrultusundaki çalışmaların düzenli bir şekilde yürütülmesinden ve geliştirilmesinden Rektöre karşı sorumludur."
+    },
+    {
+     "kime": "Merkezde görevli öğretim üyeleri veya görevliler",
+     "kosul": "Müdürün önerisi üzerine",
+     "sonuc": "Rektör tarafından üç yıl süre ile en çok iki kişi müdür yardımcısı olarak görevlendirilir",
+     "istisna": "",
+     "alinti": "Merkezde görevli öğretim üyeleri veya görevlileri arasından en çok iki kişi, Müdürün önerisi üzerine Rektör tarafından üç yıl süre ile müdür yardımcısı olarak görevlendirilir."
+    },
+    {
+     "kime": "Müdür yardımcıları",
+     "kosul": "",
+     "sonuc": "Müdürün kendilerine vereceği görevleri yapar",
+     "istisna": "",
+     "alinti": "Müdür yardımcıları, Müdürün kendilerine vereceği görevleri yapar."
+    },
+    {
+     "kime": "Müdür yardımcılarından biri",
+     "kosul": "Müdürün görevi başında bulunmaması durumunda",
+     "sonuc": "Müdürün vekâlet eder",
+     "istisna": "",
+     "alinti": "Müdürün görevi başında bulunmaması durumunda kendisine müdür yardımcılarından biri vekâlet eder."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Merkez müdürü kim olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Müdür süresi dolunca tekrar müdür olabilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Müdür görevinden önce ayrılırsa ne olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Bir öğretim üyesi kaç kez müdür olabilir?",
+     "kural": 4
+    },
+    {
+     "soru": "Müdür uzun süre yoksa görevi biter mi?",
+     "kural": 5
+    },
+    {
+     "soru": "Müdür kimden sorumludur?",
+     "kural": 6
+    },
+    {
+     "soru": "Müdür yardımcısı kimler olur?",
+     "kural": 7
+    },
+    {
+     "soru": "Müdür yardımcısı ne iş yapar?",
+     "kural": 8
+    },
+    {
+     "soru": "Müdür yoksa kim vekalet eder?",
+     "kural": 9
+    }
+   ]
+  },
+  "39026_madde_9": {
+   "hash": "a67365cd1b09",
+   "etiket": "Madde 9",
+   "baslik": "Müdürün görevleri",
+   "kurallar": [
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Merkezi temsil etmek",
+     "istisna": "",
+     "alinti": "Müdürün görevleri şunlardır: a) Merkezi temsil etmek."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Merkezin çalışmalarının düzenli yürütülmesini ve geliştirilmesini sağlamak",
+     "istisna": "",
+     "alinti": "b) Merkezin çalışmalarının düzenli yürütülmesini ve geliştirilmesini sağlamak."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Yönetim Kurulunu ve Danışma Kurulunu olağan ve olağanüstü toplantıya çağırmak, bu toplantıların gündemlerini hazırlamak ve toplantılara başkanlık etmek",
+     "istisna": "",
+     "alinti": "c) Yönetim Kurulunu ve Danışma Kurulunu olağan ve olağanüstü toplantıya çağırmak, bu toplantıların gündemlerini hazırlamak ve toplantılara başkanlık etmek."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Yönetim Kurulu kararlarının uygulanmasını sağlamak",
+     "istisna": "",
+     "alinti": "ç) Yönetim Kurulu kararlarının uygulanmasını sağlamak."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "",
+     "sonuc": "Merkezin yıllık faaliyet raporunu ve bir sonraki yıla ait yıllık çalışma programını hazırlamak ve Yönetim Kurulunun onayı ile Rektöre sunmak",
+     "istisna": "",
+     "alinti": "d) Merkezin yıllık faaliyet raporunu ve bir sonraki yıla ait yıllık çalışma programını hazırlamak ve Yönetim Kurulunun onayı ile Rektöre sunmak."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Müdür merkezi nasıl temsil ediyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Müdür merkezin çalışmalarını nasıl düzenli yürütüyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Müdür toplantıları nasıl çağırıyor ve başkanlık ediyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Müdür Yönetim Kurulu kararlarını nasıl uygulatıyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Müdür yıllık raporu ve çalışma programını kimden onaylatıp kime sunuyor?",
+     "kural": 5
+    }
+   ]
+  },
+  "39026_madde_10": {
+   "hash": "33d764353e5e",
+   "etiket": "Madde 10",
+   "baslik": "Yönetim Kurulu",
+   "kurallar": [
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Müdür ve müdür yardımcıları ile Merkezin amaçları ve faaliyet alanları ile ilgili konularda Üniversitede araştırmalar yapan tam zamanlı çalışan öğretim üyeleri veya görevlileri arasından Rektör tarafından görevlendirilen üç üye olmak üzere toplam en fazla altı üyeden oluşur.",
+     "istisna": "",
+     "alinti": "Yönetim Kurulu; Müdür ve müdür yardımcıları ile Merkezin amaçları ve faaliyet alanları ile ilgili konularda Üniversitede araştırmalar yapan tam zamanlı çalışan öğretim üyeleri veya görevlileri arasından Rektör tarafından görevlendirilen üç üye olmak üzere toplam en fazla altı üyeden oluşur."
+    },
+    {
+     "kime": "Yönetim Kurulu üyeleri",
+     "kosul": "",
+     "sonuc": "Görev süresi üç yıldır.",
+     "istisna": "",
+     "alinti": "Yönetim Kurulu üyelerinin görev süresi üç yıldır."
+    },
+    {
+     "kime": "Görev süresi biten Yönetim Kurulu üyeleri",
+     "kosul": "",
+     "sonuc": "Yeniden görevlendirilebilirler.",
+     "istisna": "",
+     "alinti": "Görev süresi biten üyeler yeniden görevlendirilebilir."
+    },
+    {
+     "kime": "Süresi bitmeden görevinden ayrılan Yönetim Kurulu üyesinin yerine",
+     "kosul": "",
+     "sonuc": "Kalan süreyi tamamlamak üzere aynı usulle yeni üye görevlendirilir.",
+     "istisna": "",
+     "alinti": "Süresi bitmeden görevinden ayrılan üyenin yerine kalan süreyi tamamlamak üzere aynı usulle yeni üye görevlendirilir."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Müdürün çağrısı üzerine",
+     "sonuc": "Üyelerin salt çoğunluğu ile en az üç ayda bir kere toplanır ve kararlar oy çokluğuyla alınır.",
+     "istisna": "",
+     "alinti": "Yönetim Kurulu, Müdürün çağrısı üzerine en az üç ayda bir kere üyelerin salt çoğunluğu ile toplanır ve kararlar oy çokluğuyla alınır."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "Oylamalarda eşitlik olması durumunda",
+     "sonuc": "Oyu iki oy olarak sayılır.",
+     "istisna": "",
+     "alinti": "Oylamalarda eşitlik olması durumunda Müdürün oyu iki oy olarak sayılır."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "Gerekli gördüğü takdirde",
+     "sonuc": "İlgili kurulları olağanüstü toplantıya çağırabilir.",
+     "istisna": "",
+     "alinti": "Müdür gerektiğinde ilgili kurulları olağanüstü toplantıya çağırabilir."
+    },
+    {
+     "kime": "İlgili kurul üyeleri",
+     "kosul": "Olağanüstü toplantıya çağrıldıklarında",
+     "sonuc": "Bu toplantılara katılmakla yükümlüdürler.",
+     "istisna": "",
+     "alinti": "İlgili kurul üyeleri bu toplantılara katılmakla yükümlüdür."
+    },
+    {
+     "kime": "Yönetim Kurulu toplantı tutanakları",
+     "kosul": "",
+     "sonuc": "Danışma Kurulu üyelerinin incelemesine açık tutulur.",
+     "istisna": "",
+     "alinti": "Yönetim Kurulu toplantı tutanakları, Danışma Kurulu üyelerinin incelemesine açık tutulur, ayrıca bu tutanakların birer nüshası Rektöre iletilir."
+    },
+    {
+     "kime": "Yönetim Kurulu toplantı tutanaklarının birer nüshası",
+     "kosul": "",
+     "sonuc": "Rektöre iletilir.",
+     "istisna": "",
+     "alinti": "Yönetim Kurulu toplantı tutanakları, Danışma Kurulu üyelerinin incelemesine açık tutulur, ayrıca bu tutanakların birer nüshası Rektöre iletilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yönetim Kurulu'nda kaç kişi olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Üye olarak kaç yıl görev alınır?",
+     "kural": 2
+    },
+    {
+     "soru": "Süre bitince tekrar üye olabilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Üye ortadan kalkarsa kim yerine girer?",
+     "kural": 4
+    },
+    {
+     "soru": "Toplantılar ne sıklıkta yapılır?",
+     "kural": 5
+    },
+    {
+     "soru": "Oy eşitliği olursa kim oyunu iki sayar?",
+     "kural": 6
+    },
+    {
+     "soru": "Müdür acil toplantı çağırabilir mi?",
+     "kural": 7
+    },
+    {
+     "soru": "Acil toplantıya gitmek zorunda mıyım?",
+     "kural": 8
+    },
+    {
+     "soru": "Toplantı kağıtlarını kim görebilir?",
+     "kural": 9
+    },
+    {
+     "soru": "Rektör'e toplantı kağıdı gider mi?",
+     "kural": 10
+    }
+   ]
+  },
+  "39026_madde_11": {
+   "hash": "9f6e0af1cb4c",
+   "etiket": "Madde 11",
+   "baslik": "Yönetim Kurulunun görevleri",
+   "kurallar": [
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Merkezin amaçları doğrultusunda çalışması ve yönetimi ile ilgili konularda",
+     "sonuc": "karar almak",
+     "istisna": "",
+     "alinti": "a) Merkezin amaçları doğrultusunda çalışması ve yönetimi ile ilgili konularda kararlar almak."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Danışma Kurulu üyelerinin tavsiyeleri görüşülürken",
+     "sonuc": "karara bağlamak",
+     "istisna": "",
+     "alinti": "b) Danışma Kurulu üyelerinin tavsiyelerini görüşüp karara bağlamak."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Merkezin yıllık faaliyet raporu ve yıllık çalışma programı görüşülürken",
+     "sonuc": "son şeklini vermek ve Rektöre sunmak",
+     "istisna": "",
+     "alinti": "c) Merkezin yıllık faaliyet raporunu ve yıllık çalışma programını görüşerek son şeklini vermek ve Rektöre sunmak."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Proje, araştırma, yayım ve diğer çalışma alanlarına ilişkin konularda",
+     "sonuc": "karar almak",
+     "istisna": "",
+     "alinti": "ç) Proje, araştırma, yayım ve diğer çalışma alanlarına ilişkin konularda karar almak."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Merkez faaliyetleri ile ilgili",
+     "sonuc": "çalışma grupları ve komisyonları oluşturmak",
+     "istisna": "",
+     "alinti": "d) Merkez faaliyetleri ile ilgili çalışma grupları ve komisyonları oluşturmak."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "Merkezin uzun vadeli bilimsel ve idari plan ve programı hazırlanıp değerlendirilmek üzere Rektöre sunulurken",
+     "sonuc": "hazırlamak ve değerlendirmek üzere Rektöre sunmak",
+     "istisna": "",
+     "alinti": "e) Merkezin uzun vadeli bilimsel ve idari plan ve programını hazırlamak ve değerlendirmek üzere Rektöre sunmak."
+    },
+    {
+     "kime": "Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Bilimsel ve idari plan önerileri geliştirmek",
+     "istisna": "",
+     "alinti": "f) Bilimsel ve idari plan önerileri geliştirmek."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Merkezin amaçlarına uygun çalışması ve yönetimiyle ilgili karar kim alıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Danışma Kurulu üyelerinin önerileri nasıl karara bağlanıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Yıllık faaliyet raporu ve çalışma programının son hali kim tarafından veriliyor ve kime sunuluyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Proje, araştırma ve yayın çalışmalarıyla ilgili kararları kim alıyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Merkez faaliyetleri için çalışma grupları ve komisyonları kim oluşturuyor?",
+     "kural": 5
+    },
+    {
+     "soru": "Uzun vadeli bilimsel ve idari plan ve programı kim hazırlıyor ve kime sunuyor?",
+     "kural": 6
+    },
+    {
+     "soru": "Bilimsel ve idari plan önerileri kim tarafından geliştiriliyor?",
+     "kural": 7
+    }
+   ]
+  },
+  "39026_madde_12": {
+   "hash": "83e1aafd1db8",
+   "etiket": "Madde 12",
+   "baslik": "Danışma Kurulu",
+   "kurallar": [
+    {
+     "kime": "Danışma Kurulu",
+     "kosul": "Müdür ile Merkezin faaliyet alanları doğrultusunda çalışan, bu konularda Merkeze katkıda bulunabilecek Üniversite öğretim üyeleri veya görevlileri ile istekleri halinde konuyla ilgili diğer üniversite öğretim üyeleri, kamu kurumları veya özel sektör kuruluşları temsilcileri ve bağımsız araştırmacılar arasından Yönetim Kurulunca önerilen ve Rektör tarafından görevlendirilen",
+     "sonuc": "en fazla on üyeden oluşur",
+     "istisna": "",
+     "alinti": "Danışma Kurulu; Müdür ile Merkezin faaliyet alanları doğrultusunda çalışan, bu konularda Merkeze katkıda bulunabilecek Üniversite öğretim üyeleri veya görevlileri ile istekleri halinde konuyla ilgili diğer üniversite öğretim üyeleri, kamu kurumları veya özel sektör kuruluşları temsilcileri ve bağımsız araştırmacılar arasından Yönetim Kurulunca önerilen ve Rektör tarafından görevlendirilen en fazla on üyeden oluşur."
+    },
+    {
+     "kime": "Danışma Kurulu üyeleri",
+     "kosul": "",
+     "sonuc": "görev süresi üç yıldır",
+     "istisna": "",
+     "alinti": "Danışma Kurulu üyelerinin görev süresi üç yıldır."
+    },
+    {
+     "kime": "Süresi biten Danışma Kurulu üyeleri",
+     "kosul": "",
+     "sonuc": "yeniden görevlendirilebilir",
+     "istisna": "",
+     "alinti": "Süresi biten üyeler yeniden görevlendirilebilir."
+    },
+    {
+     "kime": "Süresi bitmeden ayrılan Danışma Kurulu üyelerinin yerine",
+     "kosul": "kalan süreyi tamamlamak üzere",
+     "sonuc": "aynı usulle yeni üyeler görevlendirilir",
+     "istisna": "",
+     "alinti": "Süresi bitmeden ayrılan üyelerin yerine, kalan süreyi tamamlamak üzere aynı usulle yeni üyeler görevlendirilir."
+    },
+    {
+     "kime": "Danışma Kurulu",
+     "kosul": "yılda bir kez olağan olarak",
+     "sonuc": "toplanır",
+     "istisna": "",
+     "alinti": "Danışma Kurulu yılda bir kez olağan olarak toplanır."
+    },
+    {
+     "kime": "Müdür",
+     "kosul": "gerekli gördüğü takdirde",
+     "sonuc": "Danışma Kurulunu olağanüstü toplantıya çağırabilir",
+     "istisna": "",
+     "alinti": "Müdür gerekli gördüğü takdirde Danışma Kurulunu olağanüstü toplantıya çağırabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Danışma Kurulu en fazla kaç kişiden oluşur?",
+     "kural": 1
+    },
+    {
+     "soru": "Danışma Kurulu üyelerinin görevi kaç yıl sürer?",
+     "kural": 2
+    },
+    {
+     "soru": "Görevi bitmiş Danışma Kurulu üyeleri tekrar görevlendirilebilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Danışma Kurulu üyesi görevinden ayrılırsa yerine kim gelir?",
+     "kural": 4
+    },
+    {
+     "soru": "Danışma Kurulu kaç defa toplanır?",
+     "kural": 5
+    },
+    {
+     "soru": "Müdür Danışma Kurulunu nasıl toplantıya çağırabilir?",
+     "kural": 6
+    }
+   ]
+  },
+  "39026_madde_13": {
+   "hash": "55d137900302",
+   "etiket": "Madde 13",
+   "baslik": "Danışma Kurulunun görevleri",
+   "kurallar": [
+    {
+     "kime": "Danışma Kurulu",
+     "kosul": "Uzun vadeli bilimsel araştırma projeleri ve idari faaliyet planları değerlendirileceği zaman",
+     "sonuc": "Yönetim Kuruluna önerilerde bulunmak",
+     "istisna": "",
+     "alinti": "Uzun vadeli bilimsel araştırma projelerini ve idari faaliyet planlarını değerlendirerek Yönetim Kuruluna önerilerde bulunmak."
+    },
+    {
+     "kime": "Danışma Kurulu",
+     "kosul": "Merkez çalışmaları hakkında bilgi, deneyim ve öneri sunulmak istenildiği zaman",
+     "sonuc": "Merkez çalışmalarına bilimsel ve idari açıdan bilgi, deneyim ve önerilerde bulunmak",
+     "istisna": "",
+     "alinti": "Merkez çalışmalarına bilimsel ve idari açıdan bilgi, deneyim ve önerilerde bulunmak."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Danışma Kurulu uzun vadeli araştırma projelerini nasıl değerlendiriyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Danışma Kurulu Yönetim Kuruluna ne öneriyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Danışma Kurulu merkez çalışmalarına nasıl destek oluyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Danışma Kurulu merkez çalışmaları hakkında bilgi veriyor mu?",
+     "kural": 2
+    }
+   ]
+  },
+  "39026_madde_14": {
+   "hash": "6f4ab5dfa938",
+   "etiket": "Madde 14",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Merkez",
+     "kosul": "akademik, teknik ve idari personel ihtiyacı olduğunda",
+     "sonuc": "2547 sayılı Kanunun 13 üncü maddesi uyarınca, Rektör tarafından görevlendirilen personel ile karşılanır",
+     "istisna": "",
+     "alinti": "Merkezin akademik, teknik ve idari personel ihtiyacı, 2547 sayılı Kanunun 13 üncü maddesi uyarınca, Rektör tarafından görevlendirilen personel ile karşılanır."
+    }
+   ],
+   "sorular": []
+  },
+  "39026_madde_15": {
+   "hash": "684ff3d8361a",
+   "etiket": "Madde 15",
+   "baslik": "Hüküm bulunmayan haller",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi İleri Arac Teknolojileri Uygulama ve Araştırma Merkezi",
+     "kosul": "Bu Yönetmelikte hüküm bulunmayan haller",
+     "sonuc": "İlgili diğer mevzuat hükümleri uygulanır",
+     "istisna": "",
+     "alinti": "Bu Yönetmelikte hüküm bulunmayan hallerde ilgili diğer mevzuat hükümleri uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönetmelikte yoksa ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Boşluk dolduran hangi kurallar geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "Diğer mevzuat ne zaman devreye girer?",
+     "kural": 1
+    },
+    {
+     "soru": "Yoksa olan durumlar için ne yapılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Hangi kurallar eksiklikleri doldurur?",
+     "kural": 1
+    }
+   ]
+  },
+  "39026_madde_16": {
+   "hash": "eb62a6f63b34",
+   "etiket": "Madde 16",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "Bu Yönetmelik",
+     "kosul": "yayımı tarihinde",
+     "sonuc": "yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik yayımı tarihinde yürürlüğe girer."
+    }
+   ],
+   "sorular": []
+  },
+  "39026_madde_17": {
+   "hash": "961137624cbc",
+   "etiket": "Madde 17",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörü",
+     "kosul": "",
+     "sonuc": "Bu Yönetmelik hükümlerini yürütür",
+     "istisna": "",
+     "alinti": "Bu Yönetmelik hükümlerini İstanbul Teknik Üniversitesi Rektörü yürütür."
+    }
+   ],
+   "sorular": []
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "grup": "İTÜ İleri Araç Teknolojileri Uygulama ve Araştırma Merkezi",
+  "anahtar": [
+   "İTÜ İleri Araç Teknolojileri Uygulama ve Araştırma Merkezi Yönetmeliği",
+   "İleri Araç Teknolojileri UAM Yönetmeliği",
+   "İTÜ İleri Araç Teknolojileri Merkezi Yönetmeliği"
+  ]
+ }
+}

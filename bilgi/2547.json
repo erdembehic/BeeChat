@@ -6781,6 +6781,900 @@
     }
    ]
   },
+  "2547_madde_58": {
+   "hash": "07671d5ab5e4",
+   "etiket": "Madde 58",
+   "baslik": "Döner sermaye:[66][67]",
+   "kurallar": [
+    {
+     "kime": "üniversite yönetim kurulu ve Yükseköğretim Kurulu",
+     "kosul": "üniversite yönetim kurulu önerisi ve Yükseköğretim Kurulu onayı ile",
+     "sonuc": "yükseköğretim kurumunda döner sermaye işletmesi kurulabilir",
+     "istisna": "kurulacak döner sermaye işletmesinin başlangıç sermayesine ilgili yükseköğretim kurumu bütçesinde bu amaç için ödenek öngörülmek şartıyla katkı sağlanabilir",
+     "alinti": "Yükseköğretim kurumlarında üniversite yönetim kurulunun önerisi ve Yükseköğretim Kurulunun onayı ile döner sermaye işletmesi kurulabilir. Kurulacak döner sermaye işletmesinin başlangıç sermayesine ilgili yükseköğretim kurumu bütçesinde bu amaç için ödenek öngörülmek şartıyla katkı sağlanabilir."
+    },
+    {
+     "kime": "döner sermaye işletmesi",
+     "kosul": "",
+     "sonuc": "faaliyetlerinden elde edilen gelirler birimler itibarıyla ayrı hesaplarda izlenir",
+     "istisna": "",
+     "alinti": "Döner sermaye işletmesi faaliyetlerinden elde edilen gelirler, birimler itibarıyla ayrı hesaplarda izlenir."
+    },
+    {
+     "kime": "döner sermaye işletmesine tahsis edilen sermaye",
+     "kosul": "üniversite yönetim kurulu kararı ile",
+     "sonuc": "artırılabilir",
+     "istisna": "artırılan sermaye tutarı yıl sonu kârlarından karşılanır",
+     "alinti": "Döner sermaye işletmesine tahsis edilen sermaye, üniversite yönetim kurulu kararı ile artırılabilir. Artırılan sermaye tutarı yıl sonu kârlarından karşılanır."
+    },
+    {
+     "kime": "ödemiş sermaye tutarı",
+     "kosul": "tahsis edilen sermaye tutarına ulaştıktan sonra kalan yıl sonu kârı varsa",
+     "sonuc": "döner sermaye işletmesinin hizmetlerinde kullanılmak üzere ertesi yılın gelirine ilave edilir",
+     "istisna": "",
+     "alinti": "Ödenmiş sermaye tutarı, tahsis edilen sermaye tutarına ulaştıktan sonra kalan yıl sonu kârı, döner sermaye işletmesinin hizmetlerinde kullanılmak üzere ertesi yılın gelirine ilave edilir."
+    },
+    {
+     "kime": "döner sermaye işletmesi",
+     "kosul": "",
+     "sonuc": "gelirleri işletme adına yapılan mal ve hizmet satışları ile diğer gelirlerden oluşur",
+     "istisna": "",
+     "alinti": "Döner sermaye işletmesinin gelirleri, işletme adına yapılan mal ve hizmet satışları ile diğer gelirlerden oluşur."
+    },
+    {
+     "kime": "döner sermaye kaynakları",
+     "kosul": "süreklilik arz eden hizmet alımları ile maliyeti yüksek ve ileri teknoloji ürünü olan tıbbi cihazların hizmet alımı yoluyla temini veya kiralanması için",
+     "sonuc": "gelecek yıllara yaygın yüklenmelere girişilebilir",
+     "istisna": "",
+     "alinti": "Süreklilik arz eden hizmet alımları ile maliyeti yüksek ve ileri teknoloji ürünü olan tıbbi cihazların hizmet alımı yoluyla temini veya kiralanması için döner sermaye kaynaklarından gelecek yıllara yaygın yüklenmelere girişilebilir."
+    },
+    {
+     "kime": "tıp ve diş hekimliği fakülteleri sağlık uygulama ve araştırma merkezleri ile açık öğretim hizmeti veren yükseköğretim kurumları",
+     "kosul": "döner sermaye gelirlerinden tahsil edilen kısım kullanılırken",
+     "sonuc": "asgari yüzde 35'i ilgili yükseköğretim kurumunun ihtiyacı olan mal ve hizmet alımları, her türlü bakım, onarım, kiralama, devam etmekte olan projelerin tamamlanmasına yönelik inşaat işleri ve diğer ihtiyaçlar ile yönetici payları için kullanılır",
+     "istisna": "bu oranları yüzde 75'ine kadar artırmaya üniversite yönetim kurulu yetkilidir",
+     "alinti": "Döner sermaye gelirlerinden tahsil edilen kısmın, tıp ve diş hekimliği fakülteleri sağlık uygulama ve araştırma merkezleri ile açık öğretim hizmeti veren yükseköğretim kurumları için asgari yüzde 35'i, ziraat ve veteriner fakülteleri, sivil havacılık yüksekokulu, sürekli eğitim merkezleri ile bünyesinde atölye veya laboratuar bulunan yükseköğretim kurumları için asgari yüzde 30’u, diğer yükseköğretim kurumları için ise asgari yüzde 15'i, ilgili yükseköğretim kurumunun ihtiyacı olan mal ve hizmet alımları, her türlü bakım, onarım, kiralama, devam etmekte olan projelerin tamamlanmasına yönelik inşaat işleri ve diğer ihtiyaçlar ile yönetici payları için kullanılır. Bu oranları yüzde 75'ine kadar artırmaya üniversite yönetim kurulu yetkilidir."
+    },
+    {
+     "kime": "ziraat ve veteriner fakülteleri, sivil havacılık yüksekokulu, sürekli eğitim merkezleri ile bünyesinde atölye veya laboratuar bulunan yükseköğretim kurumları",
+     "kosul": "döner sermaye gelirlerinden tahsil edilen kısım kullanılırken",
+     "sonuc": "asgari yüzde 30'u ilgili yükseköğretim kurumunun ihtiyacı olan mal ve hizmet alımları, her türlü bakım, onarım, kiralama, devam etmekte olan projelerin tamamlanmasına yönelik inşaat işleri ve diğer ihtiyaçlar ile yönetici payları için kullanılır",
+     "istisna": "bu oranları yüzde 75'ine kadar artırmaya üniversite yönetim kurulu yetkilidir",
+     "alinti": "Döner sermaye gelirlerinden tahsil edilen kısmın, tıp ve diş hekimliği fakülteleri sağlık uygulama ve araştırma merkezleri ile açık öğretim hizmeti veren yükseköğretim kurumları için asgari yüzde 35'i, ziraat ve veteriner fakülteleri, sivil havacılık yüksekokulu, sürekli eğitim merkezleri ile bünyesinde atölye veya laboratuar bulunan yükseköğretim kurumları için asgari yüzde 30’u, diğer yükseköğretim kurumları için ise asgari yüzde 15'i, ilgili yükseköğretim kurumunun ihtiyacı olan mal ve hizmet alımları, her türlü bakım, onarım, kiralama, devam etmekte olan projelerin tamamlanmasına yönelik inşaat işleri ve diğer ihtiyaçlar ile yönetici payları için kullanılır. Bu oranları yüzde 75'ine kadar artırmaya üniversite yönetim kurulu yetkilidir."
+    },
+    {
+     "kime": "diğer yükseköğretim kurumları",
+     "kosul": "döner sermaye gelirlerinden tahsil edilen kısım kullanılırken",
+     "sonuc": "asgari yüzde 15'i ilgili yükseköğretim kurumunun ihtiyacı olan mal ve hizmet alımları, her türlü bakım, onarım, kiralama, devam etmekte olan projelerin tamamlanmasına yönelik inşaat işleri ve diğer ihtiyaçlar ile yönetici payları için kullanılır",
+     "istisna": "bu oranları yüzde 75'ine kadar artırmaya üniversite yönetim kurulu yetkilidir",
+     "alinti": "Döner sermaye gelirlerinden tahsil edilen kısmın, tıp ve diş hekimliği fakülteleri sağlık uygulama ve araştırma merkezleri ile açık öğretim hizmeti veren yükseköğretim kurumları için asgari yüzde 35'i, ziraat ve veteriner fakülteleri, sivil havacılık yüksekokulu, sürekli eğitim merkezleri ile bünyesinde atölye veya laboratuar bulunan yükseköğretim kurumları için asgari yüzde 30’u, diğer yükseköğretim kurumları için ise asgari yüzde 15'i, ilgili yükseköğretim kurumunun ihtiyacı olan mal ve hizmet alımları, her türlü bakım, onarım, kiralama, devam etmekte olan projelerin tamamlanmasına yönelik inşaat işleri ve diğer ihtiyaçlar ile yönetici payları için kullanılır. Bu oranları yüzde 75'ine kadar artırmaya üniversite yönetim kurulu yetkilidir."
+    },
+    {
+     "kime": "üniversite bünyesinde yürütülen bilimsel araştırma projeleri",
+     "kosul": "döner sermaye gelirlerinden tahsil edilen kısmın en az yüzde 5'i kullanılırken",
+     "sonuc": "finansmanı için kullanılır",
+     "istisna": "bu tutar döner sermaye muhasebe birimince, tahsilatı takip eden ayın yirmisine kadar ilgili yükseköğretim kurumu hesabına yatırılır; yatırılan bu tutarlar yükseköğretim kurumu bütçesine öz gelir olarak kaydedilir; kaydedilen bu tutarlar karşılığı olarak ilgili yükseköğretim kurumu bütçesine konulan ödenekler, gelir gerçekleşmelerine göre kullandırılır; süresi içinde yatırılmayan tutarların tahsilinde 6183 sayılı Kanun hükümleri uygulanır",
+     "alinti": "Döner sermaye gelirlerinden tahsil edilen kısmın en az yüzde 5'i, üniversite bünyesinde yürütülen bilimsel araştırma projelerinin finansmanı için kullanılır. Bu tutar döner sermaye muhasebe birimince, tahsilatı takip eden ayın yirmisine kadar ilgili yükseköğretim kurumu hesabına yatırılır. Yatırılan bu tutarlar, yükseköğretim kurumu bütçesine öz gelir olarak kaydedilir. Kaydedilen bu tutarlar karşılığı olarak ilgili yükseköğretim kurumu bütçesine konulan ödenekler, gelir gerçekleşmelerine göre kullandırılır. Süresi içinde yatırılmayan tutarların tahsilinde 6183 sayılı Kanun hükümleri uygulanır."
+    },
+    {
+     "kime": "bilimsel araştırma projeleri",
+     "kosul": "üniversite yönetim kurulu gerekli gördüğü takdirde",
+     "sonuc": "her bir proje için avans verilmek suretiyle ödenekler kullandırılabilir",
+     "istisna": "",
+     "alinti": "Bilimsel araştırma projelerine ilişkin ödenekler, üniversite yönetim kurulunca gerekli görüldüğü takdirde, her bir proje için avans verilmek suretiyle de kullandırılabilir."
+    },
+    {
+     "kime": "bilimsel araştırma projeleri",
+     "kosul": "seçilmesi, uygulanması ve izlenmesi, ulusal veya uluslararası kuruluşlar tarafından desteklenen projelere kaynak aktarımı, proje değerlendirmesini yapacak uzmanlara ücretin belirlenmesi ile ödeneklerin kullandırılması, genel hükümlerin ön ödemelere ilişkin sınırlamalarına bağlı kalınmaksızın avans verilmesi ve bu avansın mahsubuna dair usul ve esaslar",
+     "sonuc": "Hazine ve Maliye Bakanlığı ile Strateji ve Bütçe Başkanlığının uygun görüşü alınarak Yükseköğretim Kurulu tarafından çıkarılacak yönetmelikle belirlenir",
+     "istisna": "ulusal veya uluslararası kuruluşlar tarafından desteklenen projelere, toplam proje bedelinin yüzde otuzunu aşmamak kaydıyla kaynak aktarımı; proje değerlendirmesini yapacak uzmanlara 10.000 gösterge rakamının memur aylık katsayısı ile çarpımı sonucu bulunacak tutarı geçmemek üzere ödenecek ücretin belirlenmesi",
+     "alinti": "Bilimsel araştırma projelerinin seçilmesi, uygulanması ve izlenmesi, ulusal veya uluslararası kuruluşlar tarafından desteklenen projelere, toplam proje bedelinin yüzde otuzunu aşmamak kaydıyla kaynak aktarımı, proje değerlendirmesini yapacak uzmanlara 10.000 gösterge rakamının memur aylık katsayısı ile çarpımı sonucu bulunacak tutarı geçmemek üzere ödenecek ücretin belirlenmesi ile ödeneklerin kullandırılması, genel hükümlerin ön ödemelere ilişkin sınırlamalarına bağlı kalınmaksızın avans verilmesi ve bu avansın mahsubuna dair usul ve esaslar Hazine ve Maliye Bakanlığı ile Strateji ve Bütçe Başkanlığının uygun görüşü alınarak Yükseköğretim Kurulu tarafından çıkarılacak yönetmelikle belirlenir."
+    },
+    {
+     "kime": "üniversite yönetim kurulu ve Yükseköğretim Kurulu",
+     "kosul": "üniversite yönetim kurulu önerisi ve Yükseköğretim Kurulu onayı ile",
+     "sonuc": "yükseköğretim kurumunda döner sermaye işletmesi kurulabilir",
+     "istisna": "",
+     "alinti": "a) Yükseköğretim kurumlarında üniversite yönetim kurulunun önerisi ve Yükseköğretim Kurulunun onayı ile döner sermaye işletmesi kurulabilir."
+    },
+    {
+     "kime": "üniversite yönetim kurulu",
+     "kosul": "",
+     "sonuc": "döner sermaye işletmesine tahsis edilen sermaye artırılabilir",
+     "istisna": "",
+     "alinti": "Döner sermaye işletmesine tahsis edilen sermaye, üniversite yönetim kurulu kararı ile artırılabilir."
+    },
+    {
+     "kime": "döner sermaye işletmesi",
+     "kosul": "sermaye artırıldığında",
+     "sonuc": "artırılan sermaye tutarı yıl sonu kârlarından karşılanır",
+     "istisna": "",
+     "alinti": "Artırılan sermaye tutarı yıl sonu kârlarından karşılanır."
+    },
+    {
+     "kime": "döner sermaye işletmesi",
+     "kosul": "ödenmiş sermaye tutarı tahsis edilen sermaye tutarına ulaştıktan sonra",
+     "sonuc": "kalan yıl sonu kârı ertesi yılın gelirine ilave edilir ve işletmenin hizmetlerinde kullanılır",
+     "istisna": "",
+     "alinti": "Ödenmiş sermaye tutarı, tahsis edilen sermaye tutarına ulaştıktan sonra kalan yıl sonu kârı, döner sermaye işletmesinin hizmetlerinde kullanılmak üzere ertesi yılın gelirine ilave edilir."
+    },
+    {
+     "kime": "tıp ve diş hekimliği fakülteleri sağlık uygulama ve araştırma merkezleri ile açık öğretim hizmeti veren yükseköğretim kurumları",
+     "kosul": "döner sermaye gelirlerinden tahsil edilen kısım",
+     "sonuc": "asgari yüzde 35'i ilgili yükseköğretim kurumunun ihtiyacı olan mal ve hizmet alımları, her türlü bakım, onarım, kiralama, devam etmekte olan projelerin tamamlanmasına yönelik inşaat işleri ve diğer ihtiyaçlar ile yönetici payları için kullanılır",
+     "istisna": "",
+     "alinti": "b) Döner sermaye gelirlerinden tahsil edilen kısmın, tıp ve diş hekimliği fakülteleri sağlık uygulama ve araştırma merkezleri ile açık öğretim hizmeti veren yükseköğretim kurumları için asgari yüzde 35'i, ziraat ve veteriner fakülteleri, sivil havacılık yüksekokulu, sürekli eğitim merkezleri ile bünyesinde atölye veya laboratuar bulunan yükseköğretim kurumları için asgari yüzde 30’u, diğer yükseköğretim kurumları için ise asgari yüzde 15'i, ilgili yükseköğretim kurumunun ihtiyacı olan mal ve hizmet alımları, her türlü bakım, onarım, kiralama, devam etmekte olan projelerin tamamlanmasına yönelik inşaat işleri ve diğer ihtiyaçlar ile yönetici payları için kullanılır."
+    },
+    {
+     "kime": "ziraat ve veteriner fakülteleri, sivil havacılık yüksekokulu, sürekli eğitim merkezleri ile bünyesinde atölye veya laboratuar bulunan yükseköğretim kurumları",
+     "kosul": "döner sermaye gelirlerinden tahsil edilen kısım",
+     "sonuc": "asgari yüzde 30'u ilgili yükseköğretim kurumunun ihtiyacı olan mal ve hizmet alımları, her türlü bakım, onarım, kiralama, devam etmekte olan projelerin tamamlanmasına yönelik inşaat işleri ve diğer ihtiyaçlar ile yönetici payları için kullanılır",
+     "istisna": "",
+     "alinti": "b) Döner sermaye gelirlerinden tahsil edilen kısmın, tıp ve diş hekimliği fakülteleri sağlık uygulama ve araştırma merkezleri ile açık öğretim hizmeti veren yükseköğretim kurumları için asgari yüzde 35'i, ziraat ve veteriner fakülteleri, sivil havacılık yüksekokulu, sürekli eğitim merkezleri ile bünyesinde atölye veya laboratuar bulunan yükseköğretim kurumları için asgari yüzde 30’u, diğer yükseköğretim kurumları için ise asgari yüzde 15'i, ilgili yükseköğretim kurumunun ihtiyacı olan mal ve hizmet alımları, her türlü bakım, onarım, kiralama, devam etmekte olan projelerin tamamlanmasına yönelik inşaat işleri ve diğer ihtiyaçlar ile yönetici payları için kullanılır."
+    },
+    {
+     "kime": "diğer yükseköğretim kurumları",
+     "kosul": "döner sermaye gelirlerinden tahsil edilen kısım",
+     "sonuc": "asgari yüzde 15'i ilgili yükseköğretim kurumunun ihtiyacı olan mal ve hizmet alımları, her türlü bakım, onarım, kiralama, devam etmekte olan projelerin tamamlanmasına yönelik inşaat işleri ve diğer ihtiyaçlar ile yönetici payları için kullanılır",
+     "istisna": "",
+     "alinti": "b) Döner sermaye gelirlerinden tahsil edilen kısmın, tıp ve diş hekimliği fakülteleri sağlık uygulama ve araştırma merkezleri ile açık öğretim hizmeti veren yükseköğretim kurumları için asgari yüzde 35'i, ziraat ve veteriner fakülteleri, sivil havacılık yüksekokulu, sürekli eğitim merkezleri ile bünyesinde atölye veya laboratuar bulunan yükseköğretim kurumları için asgari yüzde 30’u, diğer yükseköğretim kurumları için ise asgari yüzde 15'i, ilgili yükseköğretim kurumunun ihtiyacı olan mal ve hizmet alımları, her türlü bakım, onarım, kiralama, devam etmekte olan projelerin tamamlanmasına yönelik inşaat işleri ve diğer ihtiyaçlar ile yönetici payları için kullanılır."
+    },
+    {
+     "kime": "üniversite yönetim kurulu",
+     "kosul": "",
+     "sonuc": "bu oranları yüzde 75'ine kadar artırabilir",
+     "istisna": "",
+     "alinti": "Bu oranları yüzde 75'ine kadar artırmaya üniversite yönetim kurulu yetkilidir.[68]"
+    },
+    {
+     "kime": "süresi içinde yatırılmayan tutarlar",
+     "kosul": "",
+     "sonuc": "tahsilinde 6183 sayılı Kanun hükümleri uygulanır",
+     "istisna": "",
+     "alinti": "Süresi içinde yatırılmayan tutarların tahsilinde 6183 sayılı Kanun hükümleri uygulanır.68"
+    },
+    {
+     "kime": "tezli yüksek lisans ve doktora programlarındaki öğrenciler",
+     "kosul": "bilimsel araştırma projelerine ilişkin ödeneklerin kullandırılmasında proje kapsamında görevlendirilmek",
+     "sonuc": "5102 sayılı Kanun hükümlerine tabi olmaksızın belirlenecek miktarlarda burs verilir",
+     "istisna": "",
+     "alinti": "Bilimsel araştırma projelerine ilişkin ödeneklerin kullandırılmasında, proje kapsamında görevlendirilecek tezli yüksek lisans ve doktora programlarındaki öğrencilere 3/3/2004 tarihli ve 5102 sayılı Yüksek Öğrenim Öğrencilerine Burs, Kredi Verilmesine İlişkin Kanun hükümlerine tabi olmaksızın belirlenecek miktarlarda burs verilir."
+    },
+    {
+     "kime": "öğretim üyesi ve öğretim görevlileri",
+     "kosul": "Tıp ve diş hekimliği fakülteleri ile sağlık uygulama ve araştırma merkezlerinin hesabında toplanan döner sermaye gelirleri bakiyesinden gelir getiren görevlerde çalışmak",
+     "sonuc": "ek ödeme matrahının yüzde 950’si kadar aylık ek ödeme yapılır",
+     "istisna": "makam, temsil ve görev tazminatı ile yabancı dil tazminatı hariç",
+     "alinti": "1) Gelir getiren görevlerde çalışan öğretim üyesi ve öğretim görevlilerine aylık (ek gösterge dahil), yan ödeme, ödenek (geliştirme ödeneği hariç) ve her türlü tazminat (28/3/1983 tarihli ve 2809 sayılı Kanunun geçici 3 üncü maddesinin beşinci fıkrası uyarınca ödenen tazminat dahil, makam, temsil ve görev tazminatı ile yabancı dil tazminatı hariç) toplamından oluşan ek ödeme matrahının yüzde 950’sini"
+    },
+    {
+     "kime": "araştırma görevlileri",
+     "kosul": "Tıp ve diş hekimliği fakülteleri ile sağlık uygulama ve araştırma merkezlerinin hesabında toplanan döner sermaye gelirleri bakiyesinden gelir getiren görevlerde çalışmak",
+     "sonuc": "ek ödeme matrahının yüzde 650’si kadar aylık ek ödeme yapılır",
+     "istisna": "",
+     "alinti": "araştırma görevlilerine ise yüzde 650’sini"
+    },
+    {
+     "kime": "yan dal uzmanlıkları bulunan öğretim üyeleri",
+     "kosul": "Tıp ve diş hekimliği fakülteleri ile sağlık uygulama ve araştırma merkezlerinin hesabında toplanan döner sermaye gelirleri bakiyesinden gelir getiren görevlerde çalışmak ve tıpta uzmanlık mevzuatına göre yan dal uzmanlıkları bulunmak",
+     "sonuc": "ek ödeme matrahının yüzde 1150’si kadar aylık ek ödeme yapılır",
+     "istisna": "",
+     "alinti": "tıpta uzmanlık mevzuatına göre yan dal uzmanlıkları bulunan öğretim üyelerine yüzde 1150’sini"
+    },
+    {
+     "kime": "yan dal uzmanlık eğitimi yapan araştırma görevlileri",
+     "kosul": "Tıp ve diş hekimliği fakülteleri ile sağlık uygulama ve araştırma merkezlerinin hesabında toplanan döner sermaye gelirleri bakiyesinden gelir getiren görevlerde çalışmak ve tıpta uzmanlık mevzuatına göre yan dal uzmanlık eğitimi yapmak",
+     "sonuc": "ek ödeme matrahının yüzde 750’si kadar aylık ek ödeme yapılır",
+     "istisna": "",
+     "alinti": "yan dal uzmanlık eğitimi yapan araştırma görevlilerine yüzde 750’sini"
+    },
+    {
+     "kime": "gelire katkısı olmayan öğretim üyesi ve öğretim görevlileri",
+     "kosul": "Tıp ve diş hekimliği fakülteleri ile sağlık uygulama ve araştırma merkezlerinde görevli olmak",
+     "sonuc": "ek ödeme matrahının yüzde 750’si kadar aylık ek ödeme yapılır",
+     "istisna": "",
+     "alinti": "bu yerlerde görevli olmakla birlikte gelire katkısı olmayan öğretim üyesi ve öğretim görevlilerine yüzde 750’sini"
+    },
+    {
+     "kime": "gelire katkısı olmayan araştırma görevlileri",
+     "kosul": "Tıp ve diş hekimliği fakülteleri ile sağlık uygulama ve araştırma merkezlerinde görevli olmak",
+     "sonuc": "ek ödeme matrahının yüzde 375’i kadar aylık ek ödeme yapılır",
+     "istisna": "",
+     "alinti": "araştırma görevlilerine ise yüzde 375’ini"
+    },
+    {
+     "kime": "uzman tabipler",
+     "kosul": "Tıp ve diş hekimliği fakülteleri ile sağlık uygulama ve araştırma merkezlerinin hesabında toplanan döner sermaye gelirleri bakiyesinden çalışmak",
+     "sonuc": "ek ödeme matrahının yüzde 750’sini geçmeyecek şekilde aylık ek ödeme yapılır",
+     "istisna": "",
+     "alinti": "uzman tabipler için yüzde 750’sini"
+    },
+    {
+     "kime": "tıpta uzmanlık mevzuatına göre yan dal uzmanlıkları bulunan uzman tabipler",
+     "kosul": "Tıp ve diş hekimliği fakülteleri ile sağlık uygulama ve araştırma merkezlerinin hesabında toplanan döner sermaye gelirleri bakiyesinden çalışmak",
+     "sonuc": "ek ödeme matrahının yüzde 950’sini geçmeyecek şekilde aylık ek ödeme yapılır",
+     "istisna": "",
+     "alinti": "tıpta uzmanlık mevzuatına göre yan dal uzmanlıkları bulunan uzman tabipler için yüzde 950’sini"
+    },
+    {
+     "kime": "hastaneler başmüdürü ve eczacılar",
+     "kosul": "Tıp ve diş hekimliği fakülteleri ile sağlık uygulama ve araştırma merkezlerinin hesabında toplanan döner sermaye gelirleri bakiyesinden çalışmak",
+     "sonuc": "ek ödeme matrahının yüzde 305’ini geçmeyecek şekilde aylık ek ödeme yapılır",
+     "istisna": "",
+     "alinti": "hastaneler başmüdürü ve eczacılar için yüzde 305’ini"
+    },
+    {
+     "kime": "başhemşireler",
+     "kosul": "Tıp ve diş hekimliği fakülteleri ile sağlık uygulama ve araştırma merkezlerinin hesabında toplanan döner sermaye gelirleri bakiyesinden çalışmak",
+     "sonuc": "ek ödeme matrahının yüzde 255’ini geçmeyecek şekilde aylık ek ödeme yapılır",
+     "istisna": "",
+     "alinti": "başhemşireler için yüzde 255’ini"
+    },
+    {
+     "kime": "yoğun bakım, doğumhane, yeni doğan, süt çocuğu, yanık, diyaliz, ameliyathane, enfeksiyon, özel bakım gerektiren ruh sağlığı, organ ve doku nakli, acil servis ve benzeri sağlık hizmetlerinde çalışan personel",
+     "kosul": "Tıp ve diş hekimliği fakülteleri ile sağlık uygulama ve araştırma merkezlerinin hesabında toplanan döner sermaye gelirleri bakiyesinden çalışmak ve işin ve hizmetin özelliği dikkate alınarak belirli birimlerde çalışmak",
+     "sonuc": "ek ödeme matrahının yüzde 260’ını geçmeyecek şekilde aylık ek ödeme yapılır",
+     "istisna": "",
+     "alinti": "işin ve hizmetin özelliği dikkate alınarak yoğun bakım, doğumhane, yeni doğan, süt çocuğu, yanık, diyaliz, ameliyathane, enfeksiyon, özel bakım gerektiren ruh sağlığı, organ ve doku nakli, acil servis ve benzeri sağlık hizmetlerinde çalışan personel için yüzde 260’ını geçmeyecek şekilde aylık ek ödeme yapılır."
+    },
+    {
+     "kime": "sözleşmeli personel",
+     "kosul": "ek ödeme matrahı belirlenirken çalıştığı birim ve bulunduğu pozisyon unvanı itibarıyla aynı veya benzer unvanlı memur kadrosunda çalışan, hizmet yılı ve öğrenim durumu aynı olan emsali personel bulunmak",
+     "sonuc": "emsali personel dikkate alınarak ek ödeme matrahı belirlenir",
+     "istisna": "",
+     "alinti": "Sözleşmeli personele yapılacak ek ödeme matrahı, sözleşmeli personelin çalıştığı birim ve bulunduğu pozisyon unvanı itibarıyla aynı veya benzer unvanlı memur kadrosunda çalışan, hizmet yılı ve öğrenim durumu aynı olan emsali personel dikkate alınarak belirlenir."
+    },
+    {
+     "kime": "emsali bulunmayan sözleşmeli personel",
+     "kosul": "ek ödeme matrahı belirlenirken emsali personel bulunmamak",
+     "sonuc": "ek ödeme matrahı brüt sözleşme ücretlerinin yüzde 25'ini geçemez",
+     "istisna": "",
+     "alinti": "Emsali bulunmayan sözleşmeli personelin ek ödeme matrahı ise brüt sözleşme ücretlerinin yüzde 25'ini geçemez."
+    },
+    {
+     "kime": "(1) numaralı bentte belirtilen personel",
+     "kosul": "Nöbet hizmetleri hariç olmak üzere mesai saatleri dışında gelir getirici çalışmalarından doğan katkılarına karşılık olarak çalışmak",
+     "sonuc": "yüzde 50’sini geçmeyecek şekilde ayrıca aylık ek ödeme yapılır",
+     "istisna": "nöbet hizmetleri",
+     "alinti": "Nöbet hizmetleri hariç olmak üzere mesai saatleri dışında gelir getirici çalışmalarından doğan katkılarına karşılık olarak (1) numaralı bentte belirtilen personel için yüzde 50’sini, (2) numaralı bentte belirtilen personel için yüzde 20’sini geçmeyecek şekilde ayrıca aylık ek ödeme yapılır."
+    },
+    {
+     "kime": "(2) numaralı bentte belirtilen personel",
+     "kosul": "Nöbet hizmetleri hariç olmak üzere mesai saatleri dışında gelir getirici çalışmalarından doğan katkılarına karşılık olarak çalışmak",
+     "sonuc": "yüzde 20’sini geçmeyecek şekilde ayrıca aylık ek ödeme yapılır",
+     "istisna": "nöbet hizmetleri",
+     "alinti": "Nöbet hizmetleri hariç olmak üzere mesai saatleri dışında gelir getirici çalışmalarından doğan katkılarına karşılık olarak (1) numaralı bentte belirtilen personel için yüzde 50’sini, (2) numaralı bentte belirtilen personel için yüzde 20’sini geçmeyecek şekilde ayrıca aylık ek ödeme yapılır."
+    },
+    {
+     "kime": "(1) numaralı bentte belirtilen personel",
+     "kosul": "Yükseköğretim Kurulu tarafından, Hazine ve Maliye Bakanlığının onayı ile belirlenen özellikli tıbbi işlemler karşılığı ek ödeme yapmak",
+     "sonuc": "yüzde 800 oranı beş kata kadar artırılarak uygulanabilir",
+     "istisna": "mesai dışı çalışmalarda uygulanacak artırımlı oranın hesaplanmasında dikkate alınmaz",
+     "alinti": "Yükseköğretim Kurulu tarafından, Hazine ve Maliye Bakanlığının onayı ile belirlenen özellikli tıbbi işlemler karşılığı yapılacak ek ödemelerde, (1) numaralı bentte belirtilen yüzde 800 oranı beş kata kadar artırılarak uygulanabilir. Ancak bu oran mesai dışı çalışmalarda uygulanacak artırımlı oranın hesaplanmasında dikkate alınmaz."
+    },
+    {
+     "kime": "yönetmelik",
+     "kosul": "bu bursun verilmesine ilişkin usul ve esasların belirlenmesi",
+     "sonuc": "bu fıkra uyarınca çıkarılan yönetmelikle belirlenir",
+     "istisna": "",
+     "alinti": "Bu bursun verilmesine ilişkin usul ve esaslar bu fıkra uyarınca çıkarılan yönetmelikle belirlenir."
+    },
+    {
+     "kime": "Tıp ve diş hekimliği fakülteleri ile sağlık uygulama ve araştırma merkezleri",
+     "kosul": "hesabında toplanan döner sermaye gelirleri bakiyesinden",
+     "sonuc": "bu yerlerde ödeme yapılır",
+     "istisna": "",
+     "alinti": "c) Tıp ve diş hekimliği fakülteleri ile sağlık uygulama ve araştırma merkezlerinin hesabında toplanan döner sermaye gelirleri bakiyesinden, bu yerlerde;"
+    },
+    {
+     "kime": "bu fıkra uyarınca yapılacak ödeme",
+     "kosul": "",
+     "sonuc": "sigorta prim kesintisine tabi tutulmaz",
+     "istisna": "",
+     "alinti": "Bu fıkra uyarınca yapılacak ödeme sigorta prim kesintisine tabi tutulmaz."
+    },
+    {
+     "kime": "diğer kamu kurum ve kuruluşlarında görevli sağlık personeli",
+     "kosul": "yükseköğretim kurumlarının tıp ve diş hekimliği fakülteleri ile sağlık uygulama ve araştırma merkezlerinde ihtiyaç duyulması halinde, ilgilinin isteği ve kurumların muvafakati",
+     "sonuc": "haftanın belirli gün veya saatlerinde veyahut belirli vakalar ve işler için görevlendirilebilir",
+     "istisna": "",
+     "alinti": "Yükseköğretim kurumlarının tıp ve diş hekimliği fakülteleri ile sağlık uygulama ve araştırma merkezlerinde ihtiyaç duyulması halinde ilgilinin isteği ve kurumlarının muvafakatiyle diğer kamu kurum ve kuruluşlarında görevli sağlık personeli haftanın belirli gün veya saatlerinde veyahut belirli vakalar ve işler için görevlendirilebilir."
+    },
+    {
+     "kime": "belirli bir vaka ve iş için görevlendirilen sağlık personeli",
+     "kosul": "",
+     "sonuc": "kadrosunun bulunduğu kurumdaki döner sermaye işletmesinden yapılan ödemenin yanı sıra, görevlendirildiği sağlık kuruluşundaki döner sermaye işletmesinden ek ödeme yapılır",
+     "istisna": "bu maddede belirtilen esaslar çerçevesinde ve toplamda tavan oranları geçmemek üzere",
+     "alinti": "Belirli bir vaka ve iş için görevlendirilenlere, kadrosunun bulunduğu kurumdaki döner sermaye işletmesinden yapılan ödemenin yanı sıra, katkı sağladıkları vaka ve iş dolayısıyla görevlendirildiği sağlık kuruluşundaki döner sermaye işletmesinden, bu maddede belirtilen esaslar çerçevesinde ve toplamda tavan oranları geçmemek üzere döner sermayeden ek ödeme yapılır."
+    },
+    {
+     "kime": "uluslararası sağlık hizmetlerinde görev alan personel",
+     "kosul": "uluslararası sağlık hizmetleri kapsamında elde edilen gelir",
+     "sonuc": "gelirin yüzde 50’sine kadar olan kısmı ek ödeme olarak dağıtılabilir",
+     "istisna": "",
+     "alinti": "Uluslararası sağlık hizmetleri kapsamında elde edilen gelirin yüzde 50’sine kadar olan kısmı bu hizmetlerde görev alan personele ek ödeme olarak dağıtılabilir."
+    },
+    {
+     "kime": "(1) numaralı bent kapsamındaki öğretim üyeleri",
+     "kosul": "uluslararası sağlık hizmetleri kapsamında yürütülen tıbbi işlemlerde görev almak ve uluslararası sağlık hizmetleri kapsamında olmayan çalışmalardan hak ettiği ek ödemenin, (1) numaralı bentte belirlenmiş tavan oranlarının yüzde 60’ını geçmesi",
+     "sonuc": "tavan oranının bir katı olarak uygulanır",
+     "istisna": "",
+     "alinti": "Bu kapsamda yürütülen tıbbi işlemlerde görev alan personelden (1) numaralı bent kapsamındaki öğretim üyeleri için söz konusu bentte, uzman tabipler için (2) numaralı bentte belirlenen tavan oranları; uluslararası sağlık hizmetleri kapsamında olmayan çalışmalarından hak ettiği ek ödemenin, söz konusu bentlerde belirlenmiş tavan oranlarının yüzde 60’ını geçmesi halinde bir kat, yüzde 80’ini geçmesi halinde iki kat olarak uygulanır."
+    },
+    {
+     "kime": "(1) numaralı bent kapsamındaki öğretim üyeleri",
+     "kosul": "uluslararası sağlık hizmetleri kapsamında yürütülen tıbbi işlemlerde görev almak ve uluslararası sağlık hizmetleri kapsamında olmayan çalışmalardan hak ettiği ek ödemenin, (1) numaralı bentte belirlenmiş tavan oranlarının yüzde 80’ini geçmesi",
+     "sonuc": "tavan oranının iki katı olarak uygulanır",
+     "istisna": "",
+     "alinti": "Bu kapsamda yürütülen tıbbi işlemlerde görev alan personelden (1) numaralı bent kapsamındaki öğretim üyeleri için söz konusu bentte, uzman tabipler için (2) numaralı bentte belirlenen tavan oranları; uluslararası sağlık hizmetleri kapsamında olmayan çalışmalarından hak ettiği ek ödemenin, söz konusu bentlerde belirlenmiş tavan oranlarının yüzde 60’ını geçmesi halinde bir kat, yüzde 80’ini geçmesi halinde iki kat olarak uygulanır."
+    },
+    {
+     "kime": "(1) numaralı bent kapsamındaki öğretim üyeleri",
+     "kosul": "uluslararası sağlık hizmetleri kapsamında yürütülen tıbbi işlemlerde görev almak ve uluslararası sağlık hizmetleri kapsamında olmayan çalışmalardan hak ettiği ek ödemenin, (1) numaralı bentte belirlenmiş tavan oranlarının yüzde 100’ü olması",
+     "sonuc": "üst limit olmaksızın ek ödeme yapılır",
+     "istisna": "",
+     "alinti": "Bu kapsamda yürütülen tıbbi işlemlerde görev alan personelden (1) numaralı bent kapsamındaki öğretim üyeleri için söz konusu bentte, uzman tabipler için (2) numaralı bentte belirlenen tavan oranları; uluslararası sağlık hizmetleri kapsamında olmayan çalışmalarından hak ettiği ek ödemenin, söz konusu bentlerde belirlenmiş tavan oranlarının yüzde 60’ını geçmesi halinde bir kat, yüzde 80’ini geçmesi halinde iki kat olarak uygulanır. Yüzde 100’ü olması halinde üst limit olmaksızın ek ödeme yapılır."
+    },
+    {
+     "kime": "(2) numaralı bent kapsamındaki uzman tabipler",
+     "kosul": "uluslararası sağlık hizmetleri kapsamında yürütülen tıbbi işlemlerde görev almak ve uluslararası sağlık hizmetleri kapsamında olmayan çalışmalardan hak ettiği ek ödemenin, (2) numaralı bentte belirlenmiş tavan oranlarının yüzde 60’ını geçmesi",
+     "sonuc": "tavan oranının bir katı olarak uygulanır",
+     "istisna": "",
+     "alinti": "Bu kapsamda yürütülen tıbbi işlemlerde görev alan personelden (1) numaralı bent kapsamındaki öğretim üyeleri için söz konusu bentte, uzman tabipler için (2) numaralı bentte belirlenen tavan oranları; uluslararası sağlık hizmetleri kapsamında olmayan çalışmalarından hak ettiği ek ödemenin, söz konusu bentlerde belirlenmiş tavan oranlarının yüzde 60’ını geçmesi halinde bir kat, yüzde 80’ini geçmesi halinde iki kat olarak uygulanır."
+    },
+    {
+     "kime": "(2) numaralı bent kapsamındaki uzman tabipler",
+     "kosul": "uluslararası sağlık hizmetleri kapsamında yürütülen tıbbi işlemlerde görev almak ve uluslararası sağlık hizmetleri kapsamında olmayan çalışmalardan hak ettiği ek ödemenin, (2) numaralı bentte belirlenmiş tavan oranlarının yüzde 80’ini geçmesi",
+     "sonuc": "tavan oranının iki katı olarak uygulanır",
+     "istisna": "",
+     "alinti": "Bu kapsamda yürütülen tıbbi işlemlerde görev alan personelden (1) numaralı bent kapsamındaki öğretim üyeleri için söz konusu bentte, uzman tabipler için (2) numaralı bentte belirlenen tavan oranları; uluslararası sağlık hizmetleri kapsamında olmayan çalışmalarından hak ettiği ek ödemenin, söz konusu bentlerde belirlenmiş tavan oranlarının yüzde 60’ını geçmesi halinde bir kat, yüzde 80’ini geçmesi halinde iki kat olarak uygulanır."
+    },
+    {
+     "kime": "(2) numaralı bent kapsamındaki uzman tabipler",
+     "kosul": "uluslararası sağlık hizmetleri kapsamında yürütülen tıbbi işlemlerde görev almak ve uluslararası sağlık hizmetleri kapsamında olmayan çalışmalardan hak ettiği ek ödemenin, (2) numaralı bentte belirlenmiş tavan oranlarının yüzde 100’ü olması",
+     "sonuc": "üst limit olmaksızın ek ödeme yapılır",
+     "istisna": "",
+     "alinti": "Bu kapsamda yürütülen tıbbi işlemlerde görev alan personelden (1) numaralı bent kapsamındaki öğretim üyeleri için söz konusu bentte, uzman tabipler için (2) numaralı bentte belirlenen tavan oranları; uluslararası sağlık hizmetleri kapsamında olmayan çalışmalarından hak ettiği ek ödemenin, söz konusu bentlerde belirlenmiş tavan oranlarının yüzde 60’ını geçmesi halinde bir kat, yüzde 80’ini geçmesi halinde iki kat olarak uygulanır. Yüzde 100’ü olması halinde üst limit olmaksızın ek ödeme yapılır."
+    },
+    {
+     "kime": "ikinci cümlede belirlenen tavan oranlarını geçmeyecek şekilde aynı cümle kapsamındaki personel",
+     "kosul": "uluslararası sağlık hizmetleri kapsamında elde edilen gelir",
+     "sonuc": "dağıtılacak tutarın yüzde 80’i ek ödeme olarak ödenebilir",
+     "istisna": "",
+     "alinti": "Dağıtılacak tutarın; yüzde 80’i ikinci cümlede belirlenen tavan oranlarını geçmeyecek şekilde aynı cümle kapsamındaki personele, yüzde 20’si ile ikinci cümledeki tavan oranlarını aşan kısmı ise ikinci cümlede belirtilen personel dışında uluslararası sağlık hizmetlerinde görev yapan (1) ve (2) numaralı bent kapsamındaki diğer personele aynı bentlerde kendileri için belirlenmiş olan tavan oranlarının bir katını geçmemek üzere ek ödeme olarak ödenebilir."
+    },
+    {
+     "kime": "uluslararası sağlık hizmetlerinde görev yapan (1) ve (2) numaralı bent kapsamındaki diğer personel",
+     "kosul": "ikinci cümledeki tavan oranlarını aşan kısım",
+     "sonuc": "dağıtılacak tutarın yüzde 20’si ek ödeme olarak ödenebilir",
+     "istisna": "aynı bentlerde kendileri için belirlenmiş olan tavan oranlarının bir katını geçmemek üzere",
+     "alinti": "Dağıtılacak tutarın; yüzde 80’i ikinci cümlede belirlenen tavan oranlarını geçmeyecek şekilde aynı cümle kapsamındaki personele, yüzde 20’si ile ikinci cümledeki tavan oranlarını aşan kısmı ise ikinci cümlede belirtilen personel dışında uluslararası sağlık hizmetlerinde görev yapan (1) ve (2) numaralı bent kapsamındaki diğer personele aynı bentlerde kendileri için belirlenmiş olan tavan oranlarının bir katını geçmemek üzere ek ödeme olarak ödenebilir."
+    },
+    {
+     "kime": "uluslararası sağlık hizmetleri kapsamında elde edilen gelirler ve ilgili personele yapılacak ek ödemeler",
+     "kosul": "",
+     "sonuc": "ayrı bir hesapta izlenir",
+     "istisna": "",
+     "alinti": "Uluslararası sağlık hizmetleri kapsamında elde edilen gelirler ve ilgili personele yapılacak ek ödemeler ayrı bir hesapta izlenir."
+    },
+    {
+     "kime": "üretilen mal ve hizmetlerden elde edilen döner sermaye gelirlerine katkısı bulunan öğretim elemanları",
+     "kosul": "ziraat ve veteriner fakülteleri, sivil havacılık yüksekokulu ve bünyesinde atölye veya laboratuvar bulunan yükseköğretim kurumları ile sürekli eğitim merkezleri, açık öğretim hizmeti veren yükseköğretim kurumları ile düzenli döner sermaye geliri olan yükseköğretim kurumlarında çalışmak",
+     "sonuc": "(c) fıkrası hükümleri uygulanır",
+     "istisna": "",
+     "alinti": "d) Ziraat ve veteriner fakülteleri, sivil havacılık yüksekokulu ve bünyesinde atölye veya laboratuvar bulunan yükseköğretim kurumları ile sürekli eğitim merkezleri, açık öğretim hizmeti veren yükseköğretim kurumları ile düzenli döner sermaye geliri olan yükseköğretim kurumlarında üretilen mal ve hizmetlerden elde edilen döner sermaye gelirlerine katkısı bulunan öğretim elemanlarına yapılacak ek ödemeler hakkında da (c) fıkrası hükümleri uygulanır."
+    },
+    {
+     "kime": "hizmeti veren öğretim elemanları",
+     "kosul": "yükseköğretim kurumlarının (c) ve (d) fıkraları kapsamına girenler haricindeki diğer birimlerinde döner sermaye işletmesi hesabına yapılan iş veya hizmetler karşılığında tahsil edilen gelirlerden kanuni kesintiler ile varsa yapılan iş veya hizmetle bağlantılı giderler düşüldükten sonra geri kalan tutar",
+     "sonuc": "hizmet karşılığı olarak gelir tahsilatının yapıldığı tarihi izleyen bir ay içinde, veya hizmet bedelinin peşin tahsil edilmesi halinde hizmetin gerçekleşme oranına bağlı olarak aylara bölünerek ödenir",
+     "istisna": "",
+     "alinti": "e) Yükseköğretim kurumlarının (c) ve (d) fıkraları kapsamına girenler haricindeki diğer birimlerinde döner sermaye işletmesi hesabına yapılan iş veya hizmetler karşılığında tahsil edilen gelirlerden kanuni kesintiler ile varsa yapılan iş veya hizmetle bağlantılı giderler düşüldükten sonra geri kalan tutar, hizmet karşılığı olarak gelir tahsilatının yapıldığı tarihi izleyen bir ay içinde, veya hizmet bedelinin peşin tahsil edilmesi halinde hizmetin gerçekleşme oranına bağlı olarak aylara bölünerek hizmeti veren öğretim elemanlarına ödenir."
+    },
+    {
+     "kime": "Tıp ve diş hekimliği fakültelerindeki öğretim elemanları",
+     "kosul": "Sağlık hizmeti dışında verdikleri hizmetler karşılığında döner sermaye hesabına tahsil edilen paradan pay alma",
+     "sonuc": "Bu fıkra hükümleri uygulanır",
+     "istisna": "",
+     "alinti": "Tıp ve diş hekimliği fakültelerindeki öğretim elemanlarının sağlık hizmeti dışında verdikleri hizmetler karşılığında döner sermaye hesabına tahsil edilen paradan pay alma hususunda bu fıkra hükümleri uygulanır."
+    },
+    {
+     "kime": "Bu kapsamda bulunan hizmetler ile öğretim elemanlarının yükseköğretim kurumlarının imkanlarını kullanmaksızın verdikleri hizmetler karşılığında elde edilen gelirler",
+     "kosul": "(b) fıkrasının birinci bendi uyarınca yapılacak kesintilerin uygulanmasında",
+     "sonuc": "Asgari yüzde 15 oranı uygulanır",
+     "istisna": "",
+     "alinti": "Bu kapsamda bulunan hizmetler ile öğretim elemanlarının yükseköğretim kurumlarının imkanlarını kullanmaksızın verdikleri hizmetler karşılığında elde edilen gelirlerden (b) fıkrasının birinci bendi uyarınca yapılacak kesintilerin uygulanmasında asgari yüzde 15 oranı uygulanır."
+    },
+    {
+     "kime": "Rektör, rektör yardımcısı ve genel sekreter",
+     "kosul": "Gelir getirici katkılarına bakılmaksızın, üniversite yönetim kurulunun uygun gördüğü birimin döner sermaye hesabından yönetici payı olarak ayrılan tutardan ek ödeme yapılması",
+     "sonuc": "Ek ödeme yapılır",
+     "istisna": "Yapılacak ek ödemenin tutarı ek ödeme matrahının, rektörler için yüzde 600’ünü, rektör yardımcıları için yüzde 300’ünü, genel sekreterler için yüzde 200’ünü geçemez",
+     "alinti": "f) Rektör, rektör yardımcısı ve genel sekreterlere gelir getirici katkılarına bakılmaksızın, üniversite yönetim kurulunun uygun gördüğü birimin döner sermaye hesabından yönetici payı olarak ayrılan tutardan ek ödeme yapılır. Yapılacak ek ödemenin tutarı ek ödeme matrahının, rektörler için yüzde 600’ünü, rektör yardımcıları için yüzde 300’ünü, genel sekreterler için yüzde 200’ünü geçemez."
+    },
+    {
+     "kime": "Rektör, rektör yardımcısı ve genel sekreter",
+     "kosul": "Döner sermaye gelirleri dışında üniversitenin; teknokent, teknopark, teknoloji transfer ofisi, iktisadi işletmeler ve iştirakleri gibi gelir getirici müesseseler ve birimleri sebebiyle",
+     "sonuc": "Huzur hakkı, yönetici payı, koordinatörlük, danışmanlık ve benzeri ücret ödenmez",
+     "istisna": "",
+     "alinti": "Bu kimselere döner sermaye gelirleri dışında üniversitenin; teknokent, teknopark, teknoloji transfer ofisi, iktisadi işletmeler ve iştirakleri gibi gelir getirici müesseseler ve birimleri sebebiyle ayrıca huzur hakkı, yönetici payı, koordinatörlük, danışmanlık ve benzeri ücret ödenmez."
+    },
+    {
+     "kime": "Döner sermaye gelirinin elde edildiği birimlerin dekan, başhekim ve enstitü ve yüksekokul müdürleri ile bunların yardımcıları",
+     "kosul": "Gelir getirici katkılarına bakılmaksızın, görev yaptıkları birimin döner sermaye gelirlerinden yönetici payı olarak ayrılan tutardan ek ödeme yapılması",
+     "sonuc": "Ek ödeme yapılır",
+     "istisna": "Yapılacak ek ödemenin tutarı, ek ödeme matrahının, dekan, enstitü ve yüksekokul müdürü için yüzde 250’sini, bunların yardımcıları için yüzde 100’ünü, tıp ve diş hekimliği fakülteleri dekanları ile sağlık uygulama ve araştırma merkezleri başhekimleri için yüzde 500’ünü, bunların yardımcıları için yüzde 300’ünü geçemez",
+     "alinti": "Döner sermaye gelirinin elde edildiği birimlerin dekan, başhekim ve enstitü ve yüksekokul müdürleri ile bunların yardımcılarına, gelir getirici katkılarına bakılmaksızın, görev yaptıkları birimin döner sermaye gelirlerinden yönetici payı olarak ayrılan tutardan ek ödeme yapılır. Yapılacak ek ödemenin tutarı, ek ödeme matrahının, dekan, enstitü ve yüksekokul müdürü için yüzde 250’sini, bunların yardımcıları için yüzde 100’ünü, tıp ve diş hekimliği fakülteleri dekanları ile sağlık uygulama ve araştırma merkezleri başhekimleri için yüzde 500’ünü, bunların yardımcıları için yüzde 300’ünü geçemez."
+    },
+    {
+     "kime": "Bu fıkra kapsamında bulunan yöneticiler",
+     "kosul": "Mesai saatleri içerisinde verdikleri mesleki hizmetlerinden dolayı",
+     "sonuc": "Ayrıca ek ödeme yapılmaz",
+     "istisna": "",
+     "alinti": "Bu fıkra kapsamında bulunan yöneticilere, mesai saatleri içerisinde verdikleri mesleki hizmetlerinden dolayı ayrıca ek ödeme yapılmaz."
+    },
+    {
+     "kime": "Bu fıkra kapsamında bulunan yöneticiler",
+     "kosul": "Mesai saatleri dışında döner sermaye gelirlerine katkıları bulunması hâlinde",
+     "sonuc": "Alabilecekleri toplam ek ödeme tutarı, hiçbir şekilde yönetici payı dahil ilgisine göre (c) ve (d) fıkralarında belirtilen esaslara göre hesaplanacak tutarı geçemez",
+     "istisna": "",
+     "alinti": "Mesai saatleri dışında döner sermaye gelirlerine katkıları bulunması hâlinde alabilecekleri toplam ek ödeme tutarı, hiçbir şekilde yönetici payı dahil ilgisine göre (c) ve (d) fıkralarında belirtilen esaslara göre hesaplanacak tutarı geçemez."
+    },
+    {
+     "kime": "11/10/1983 tarihli ve 2914 sayılı Yüksek Öğretim Personel Kanununa tabi personele bu madde uyarınca yapılan ödemeler",
+     "kosul": "",
+     "sonuc": "27/1/2000 tarihli ve 4505 sayılı Sosyal Güvenlikle İlgili Bazı Kanunlarda Değişiklik Yapılması ve Temsil Tazminatı Ödenmesi Hakkında Kanunun 5 inci maddesinin (c) fıkrası ile 4/7/2001 tarihli ve 631 sayılı Memurlar ve Diğer Kamu Görevlilerinin Mali ve Sosyal Haklarında Düzenlemeler ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılması Hakkında Kanun Hükmünde Kararnamenin 16 ncı maddesi hükümlerinin uygulanmasında dikkate alınmaz",
+     "istisna": "",
+     "alinti": "g) Bu madde uyarınca 11/10/1983 tarihli ve 2914 sayılı Yüksek Öğretim Personel Kanununa tabi personele yapılan ödemeler, 27/1/2000 tarihli ve 4505 sayılı Sosyal Güvenlikle İlgili Bazı Kanunlarda Değişiklik Yapılması ve Temsil Tazminatı Ödenmesi Hakkında Kanunun 5 inci maddesinin (c) fıkrası ile 4/7/2001 tarihli ve 631 sayılı Memurlar ve Diğer Kamu Görevlilerinin Mali ve Sosyal Haklarında Düzenlemeler ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılması Hakkında Kanun Hükmünde Kararnamenin 16 ncı maddesi hükümlerinin uygulanmasında dikkate alınmaz."
+    },
+    {
+     "kime": "Bu maddenin (c) ve (f) fıkraları kapsamında bulunanlar dışındaki 657 sayılı Devlet Memurları Kanununa tabi memurlar ile aynı Kanunun 4 üncü maddesinin (B) fıkrasına göre sözleşmeli olarak çalışan personel",
+     "kosul": "",
+     "sonuc": "375 sayılı Kanun Hükmünde Kararnamenin ek 9 uncu maddesi kapsamında ödeme yapılır ve bunlara bu madde uyarınca ayrıca ek ödeme yapılmaz",
+     "istisna": "",
+     "alinti": "Bu maddenin (c) ve (f) fıkraları kapsamında bulunanlar dışındaki 657 sayılı Devlet Memurları Kanununa tabi memurlar ile aynı Kanunun 4 üncü maddesinin (B) fıkrasına göre sözleşmeli olarak çalışan personele 375 sayılı Kanun Hükmünde Kararnamenin ek 9 uncu maddesi kapsamında ödeme yapılır ve bunlara bu madde uyarınca ayrıca ek ödeme yapılmaz."
+    },
+    {
+     "kime": "öğretim üyeleri",
+     "kosul": "mesai saatleri dışında üniversitede bizzat sundukları sağlık hizmetlerinden dolayı 5510 sayılı Kanunun 73. maddesinin üçüncü fıkrası uyarınca alınan ilave ücretler",
+     "sonuc": "döner sermaye işletmesinin ayrı bir hesabında toplanır",
+     "istisna": "",
+     "alinti": "Öğretim üyelerinin mesai saatleri dışında üniversitede bizzat sundukları sağlık hizmetlerinden dolayı 31/5/2006 tarihli ve 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun 73 üncü maddesinin üçüncü fıkrası uyarınca alınan ilave ücretler döner sermaye işletmesinin ayrı bir hesabında toplanır."
+    },
+    {
+     "kime": "döner sermaye işletmesinin ayrı bir hesabında toplanan tutar",
+     "kosul": "Hazine payı kesintisi ve (b) fıkrası uyarınca kesinti yapılacak",
+     "sonuc": "kesinti yapılmaz",
+     "istisna": "",
+     "alinti": "Bu tutardan ayrıca Hazine payı kesintisi ve (b) fıkrası uyarınca kesinti yapılmaz."
+    },
+    {
+     "kime": "mesai saatleri dışında sağlık hizmeti sunan öğretim üyesi",
+     "kosul": "mesai içinde gerçekleştirilen iş miktarı ve çeşidi dikkate alınarak belirlenen toplam performansı aşmamak kaydıyla",
+     "sonuc": "ek ödeme matrahının yüzde 950’sini geçmemek üzere her ay ayrıca ödenir",
+     "istisna": "tıpta uzmanlık mevzuatına göre yan dal uzmanlıkları bulunan öğretim üyelerine yüzde 1150’sini geçmemek üzere",
+     "alinti": "bizzat mesai saatleri dışında sağlık hizmeti sunan öğretim üyesine, mesai içinde gerçekleştirilen iş miktarı ve çeşidi dikkate alınarak belirlenen toplam performansı aşmamak kaydıyla, ek ödeme matrahının yüzde 950’sini, tıpta uzmanlık mevzuatına göre yan dal uzmanlıkları bulunan öğretim üyelerine yüzde 1150’sini geçmemek üzere her ay ayrıca ödenir."
+    },
+    {
+     "kime": "mesai saatleri dışında ilave ücret alınmayacak sağlık hizmetlerini veren öğretim üyeleri",
+     "kosul": "mesai saatleri dışında ilave ücret alınmayacak sağlık hizmeti verme",
+     "sonuc": "ek ödeme matrahının yüzde 950’si oranı uygulanır",
+     "istisna": "tıpta uzmanlık mevzuatına göre yan dal uzmanlıkları bulunan öğretim üyelerine yüzde 1150 oranı uygulanır",
+     "alinti": "Mesai saatleri dışında ilave ücret alınmayacak sağlık hizmetlerini veren öğretim üyeleri için de yüzde 950, tıpta uzmanlık mevzuatına göre yan dal uzmanlıkları bulunan öğretim üyelerine yüzde 1150 oranı uygulanır."
+    },
+    {
+     "kime": "öğretim üyelerine yapılacak ek ödeme ile (c) ve (f) fıkraları uyarınca yapılacak ek ödeme toplamı",
+     "kosul": "özellikli tıbbi işlemler ve uluslararası sağlık hizmetleri kapsamında yapılacak ek ödeme hariç olmak üzere",
+     "sonuc": "ek ödeme matrahının yüzde 1900’ünü geçemez",
+     "istisna": "tıpta uzmanlık mevzuatına göre yan dal uzmanlıkları bulunan öğretim üyeleri için yüzde 2300’ünü geçemez",
+     "alinti": "Ancak bu fıkra kapsamında öğretim üyelerine yapılacak ek ödeme ile (c) ve (f) fıkraları uyarınca yapılacak ek ödeme toplamı, özellikli tıbbi işlemler ve uluslararası sağlık hizmetleri kapsamında yapılacak ek ödeme hariç olmak üzere, ek ödeme matrahının yüzde 1900’ünü, tıpta uzmanlık mevzuatına göre yan dal uzmanlıkları bulunan öğretim üyeleri için yüzde 2300’ünü geçemez."
+    },
+    {
+     "kime": "bu fıkra uyarınca dağıtılan gelirlerden kalan tutarlar",
+     "kosul": "(b) fıkrasında belirtilen işler ile (c) fıkrasının ikinci paragrafı uyarınca fiilen mesai dışında çalışan diğer personele yapılacak ek ödemede",
+     "sonuc": "kullanılır",
+     "istisna": "",
+     "alinti": "Bu fıkra uyarınca dağıtılan gelirlerden kalan tutarlar (b) fıkrasında belirtilen işler ile (c) fıkrasının ikinci paragrafı uyarınca fiilen mesai dışında çalışan diğer personele yapılacak ek ödemede kullanılır."
+    },
+    {
+     "kime": "öğretim üyeleri",
+     "kosul": "36 ncı maddenin yedinci fıkrası uyarınca çalışmaları karşılığı elde edilen gelirler",
+     "sonuc": "döner sermaye işletmesinin ayrı bir hesabında toplanır",
+     "istisna": "",
+     "alinti": "Öğretim üyelerinin 36 ncı maddenin yedinci fıkrası uyarınca çalışmaları karşılığı elde edilen gelirler döner sermaye işletmesinin ayrı bir hesabında toplanır."
+    },
+    {
+     "kime": "bu tutar",
+     "kosul": "(b) fıkrası uyarınca kesinti yapılacak",
+     "sonuc": "kesinti yapılmaz",
+     "istisna": "",
+     "alinti": "Bu tutardan (b) fıkrası uyarınca kesinti yapılmaz."
+    },
+    {
+     "kime": "hizmeti sunan öğretim üyesi",
+     "kosul": "36 ncı maddenin yedinci fıkrası uyarınca çalışmaları karşılığı elde edilen gelirlerin yüzde 50’si",
+     "sonuc": "herhangi bir limite bağlı olmaksızın ödenir",
+     "istisna": "",
+     "alinti": "Bu gelirin yüzde 50’si, herhangi bir limite bağlı olmaksızın hizmeti sunan öğretim üyesine ödenir"
+    },
+    {
+     "kime": "kalan tutar",
+     "kosul": "36 ncı maddenin yedinci fıkrası uyarınca çalışmaları karşılığı elde edilen gelirlerin yüzde 50’si hizmeti sunan öğretim üyesine ödendikten sonra",
+     "sonuc": "(b) fıkrasında belirtilen işler için kullanılır",
+     "istisna": "",
+     "alinti": "ve kalan tutar (b) fıkrasında belirtilen işler için kullanılır."
+    },
+    {
+     "kime": "döner sermaye işletmesi faaliyetlerinin gerçekleştirilmesi",
+     "kosul": "kaynakların ekonomik, verimli ve tasarruflu kullanılması esastır",
+     "sonuc": "yapılacak ödemelerde gelir-gider dengesinin gözetilmesi zorunludur",
+     "istisna": "",
+     "alinti": "Döner sermaye işletmesi faaliyetlerinin gerçekleştirilmesinde, kaynakların ekonomik, verimli ve tasarruflu kullanılması esastır. Yapılacak olan ödemelerde gelir-gider dengesinin gözetilmesi zorunludur."
+    },
+    {
+     "kime": "Maliye Bakanlığı ve Yükseköğretim Kurulu",
+     "kosul": "ek ödemenin oranları ile bu ödemelerin esas ve usulleri belirlenmek istendiğinde",
+     "sonuc": "Maliye Bakanlığının uygun görüşü üzerine Yükseköğretim Kurulu tarafından çıkartılacak yönetmelikle belirlenir",
+     "istisna": "",
+     "alinti": "Yapılacak ek ödemenin oranları ile bu ödemelerin esas ve usulleri; yükseköğretim kurumlarının hizmet sunum şartları ve kriterleri, personelin kadro ve görev unvanı, görev yeri, çalışma şartları ve süresi, eğitim-öğretim ve araştırma faaliyetleri ve mesleki uygulamalar ile ilgili performansı ve özellik arz eden riskli bölümlerde çalışma gibi hizmete katkı unsurları esas alınarak Maliye Bakanlığının uygun görüşü üzerine Yükseköğretim Kurulu tarafından çıkartılacak yönetmelikle belirlenir."
+    },
+    {
+     "kime": "üniversite yönetim kurulları",
+     "kosul": "yönetmelikte belirlenen temel ilkeler çerçevesinde",
+     "sonuc": "gerekli düzenlemeleri yapmaya yetkilidir",
+     "istisna": "",
+     "alinti": "Bu yönetmelikte belirlenen temel ilkeler çerçevesinde üniversite yönetim kurulları gerekli düzenlemeleri yapmaya yetkilidir."
+    },
+    {
+     "kime": "döner sermaye işletmesi",
+     "kosul": "faaliyetlerinin gerçekleştirilmesinde",
+     "sonuc": "kaynakların ekonomik, verimli ve tasarruflu kullanılması esastır",
+     "istisna": "",
+     "alinti": "Döner sermaye işletmesi faaliyetlerinin gerçekleştirilmesinde, kaynakların ekonomik, verimli ve tasarruflu kullanılması esastır."
+    },
+    {
+     "kime": "(c) ve (f) fıkraları kapsamındaki üniversite personeli",
+     "kosul": "Bu madde uyarınca her ay yapılacak ek ödemenin net tutarı, 375 sayılı Kanun Hükmünde Kararnamenin ek 9 uncu maddesi uyarınca kadro ve görev unvanı veya pozisyon unvanı itibarıyla belirlenmiş olan ek ödemenin net tutarından az olduğunda",
+     "sonuc": "Bu madde uyarınca her ay yapılacak ek ödemenin net tutarı, 375 sayılı Kanun Hükmünde Kararnamenin ek 9 uncu maddesi uyarınca kadro ve görev unvanı veya pozisyon unvanı itibarıyla belirlenmiş olan ek ödemenin net tutarından az olamaz ve bu kapsamda söz konusu ek 9 uncu maddeye göre belirlenen ek ödeme tutarı bu fıkralar uyarınca döner sermaye gelirlerinden yapılacak ek ödemeden mahsup edilmek üzere merkezî yönetim bütçesinden karşılanır",
+     "istisna": "",
+     "alinti": "Üniversitelerin (c) ve (f) fıkraları kapsamındaki personeline bu madde uyarınca her ay yapılacak ek ödemenin net tutarı, 375 sayılı Kanun Hükmünde Kararnamenin ek 9 uncu maddesi uyarınca kadro ve görev unvanı veya pozisyon unvanı itibarıyla belirlenmiş olan ek ödemenin net tutarından az olamaz ve bu kapsamda söz konusu ek 9 uncu maddeye göre belirlenen ek ödeme tutarı bu fıkralar uyarınca döner sermaye gelirlerinden yapılacak ek ödemeden mahsup edilmek üzere merkezî yönetim bütçesinden karşılanır."
+    },
+    {
+     "kime": "Döner sermaye işletmeleri",
+     "kosul": "",
+     "sonuc": "Döner sermaye işletmelerinin faaliyet alanları, gelir ve giderleri, sermaye limitleri ile işletmelerin yönetimine ilişkin esas ve usuller Maliye Bakanlığının uygun görüşü üzerine Yükseköğretim Kurulunca çıkarılacak yönetmelikle belirlenir",
+     "istisna": "",
+     "alinti": "Döner sermaye işletmelerinin faaliyet alanları, gelir ve giderleri, sermaye limitleri ile işletmelerin yönetimine ilişkin esas ve usuller Maliye Bakanlığının uygun görüşü üzerine Yükseköğretim Kurulunca çıkarılacak yönetmelikle belirlenir."
+    },
+    {
+     "kime": "Üniversite-sanayi işbirliği kapsamında araştırma ve geliştirme, tasarım ve yenilik projeleri ile faaliyetleri sonucunda elde edilen gelirler",
+     "kosul": "",
+     "sonuc": "Bu gelirler döner sermaye işletmesinin ayrı bir hesabında toplanır",
+     "istisna": "",
+     "alinti": "Üniversite-sanayi işbirliği kapsamında araştırma ve geliştirme, tasarım ve yenilik projeleri ile faaliyetleri sonucunda elde edilen gelirler döner sermaye işletmesinin ayrı bir hesabında toplanır."
+    },
+    {
+     "kime": "Döner sermaye işletmesinin ayrı hesabında toplanan gelirler",
+     "kosul": "",
+     "sonuc": "Bu gelirlerden (b) fıkrası uyarınca yapılacak olan kesintiler de dahil herhangi bir kesinti yapılmaz",
+     "istisna": "",
+     "alinti": "Bu gelirlerden (b) fıkrası uyarınca yapılacak olan kesintiler de dâhil herhangi bir kesinti yapılmaz."
+    },
+    {
+     "kime": "Bu kapsamda görev yapan öğretim elemanı",
+     "kosul": "",
+     "sonuc": "Bu gelirlerin yüzde 85’i, herhangi bir vergi kesintisi yapılmaksızın ilgili öğretim elemanına ödenir",
+     "istisna": "",
+     "alinti": "Bu kapsamda görev yapan öğretim elemanına ödenecek gelirin yüzde 85’i, herhangi bir vergi kesintisi yapılmaksızın ilgili öğretim elemanına ödenir."
+    },
+    {
+     "kime": "Kalan tutar",
+     "kosul": "Öğretim elemanına yüzde 85’i ödenen sonra kalan tutar",
+     "sonuc": "(b) fıkrasında belirtilen işler için kullanılır",
+     "istisna": "",
+     "alinti": "Kalan tutar, (b) fıkrasında belirtilen işler için kullanılır."
+    },
+    {
+     "kime": "Proje ve faaliyetler",
+     "kosul": "Öğretim elemanının müracaatı doğrultusunda ve üniversite yönetim kurulunun izni ile",
+     "sonuc": "Değerlendirilecek proje ve faaliyetlere üniversite yönetim kurulu tarafından karar verilir",
+     "istisna": "",
+     "alinti": "Bu kapsamda değerlendirilecek proje ve faaliyetlere, öğretim elemanının müracaatı doğrultusunda, üniversite yönetim kurulunun izni ile karar verilir."
+    },
+    {
+     "kime": "Ek 43 üncü madde gereğince Ar-Ge faaliyetleri için bir koordinatör yükseköğretim kurumunun bünyesinde birden fazla yükseköğretim kurumunun iş birliği ile kurulan ortak uygulama ve araştırma merkezinde yürütülen projeler sonucunda elde edilen gelirler",
+     "kosul": "",
+     "sonuc": "Koordinatör üniversitenin döner sermaye işletmesinin ayrı bir hesabında toplanır",
+     "istisna": "",
+     "alinti": "Ek 43 üncü madde gereğince Ar-Ge faaliyetleri için bir koordinatör yükseköğretim kurumunun bünyesinde birden fazla yükseköğretim kurumunun iş birliği ile kurulan ortak uygulama ve araştırma merkezinde yürütülen projeler sonucunda elde edilen gelirler, koordinatör üniversitenin döner sermaye işletmesinin ayrı bir hesabında toplanır."
+    },
+    {
+     "kime": "İlgili öğretim elemanları",
+     "kosul": "Gelire katkıları oranında",
+     "sonuc": "Elde edilen gelirin en fazla yüzde 50’si ödenir",
+     "istisna": "",
+     "alinti": "Bu kapsamda elde edilen gelirin en fazla yüzde 50’si, gelire katkıları oranında ilgili öğretim elemanlarına ödenir."
+    },
+    {
+     "kime": "Kalan tutar",
+     "kosul": "Öğretim elemanlarına en fazla yüzde 50’si ödenen sonra kalan tutar",
+     "sonuc": "(b) fıkrasında belirtilen işler için kullanılır",
+     "istisna": "",
+     "alinti": "Kalan tutar, (b) fıkrasında belirtilen işler için kullanılır."
+    },
+    {
+     "kime": "(c) ve (d) fıkrası kapsamına giren öğretim elemanları",
+     "kosul": "Ortak uygulama ve araştırma merkezindeki görevleri süresince",
+     "sonuc": "Kadrolarının bulunduğu yükseköğretim kurumlarından ilgili mevzuatı kapsamında döner sermaye ek ödemesi yapılmaya devam edilir",
+     "istisna": "",
+     "alinti": "Bu maddenin (c) ve (d) fıkrası kapsamına giren öğretim elemanlarına ortak uygulama ve araştırma merkezindeki görevleri süresince kadrolarının bulunduğu yükseköğretim kurumlarından ilgili mevzuatı kapsamında döner sermaye ek ödemesi yapılmaya devam edilir."
+    },
+    {
+     "kime": "Yürütülen proje gelirlerinden alınan dayanıklı taşınırlar",
+     "kosul": "",
+     "sonuc": "Koordinatör üniversitenin envanterine kaydedilerek proje kapsamında ortak uygulama ve araştırma merkezi üniversitelerine tahsis edilebilir",
+     "istisna": "",
+     "alinti": "Yürütülen proje gelirlerinden alınan dayanıklı taşınırlar koordinatör üniversitenin envanterine kaydedilerek proje kapsamında ortak uygulama ve araştırma merkezi üniversitelerine tahsis edilebilir."
+    },
+    {
+     "kime": "Ortak uygulama ve araştırma merkezi yönetim kurulu",
+     "kosul": "Proje tamamlandığında dayanıklı taşınırların kurumlar arası bedelsiz devirle hangi yükseköğretim kurumuna verileceğine karar verileceği durumda",
+     "sonuc": "Hangi yükseköğretim kurumuna verileceğine ortak uygulama ve araştırma merkezi yönetim kurulu tarafından karar verilir",
+     "istisna": "",
+     "alinti": "Proje tamamlandığında dayanıklı taşınırların kurumlar arası bedelsiz devirle hangi yükseköğretim kurumuna verileceğine ortak uygulama ve araştırma merkezi yönetim kurulunca karar verilir."
+    },
+    {
+     "kime": "Yeni koordinatör üniversite",
+     "kosul": "Koordinatör üniversite değişikliği olduğunda",
+     "sonuc": "Ortak uygulama ve araştırma merkezinin borç, alacak ve nakit bakiyeleri yeni koordinatör üniversiteye devredilir",
+     "istisna": "",
+     "alinti": "Koordinatör üniversite değişikliğinde ortak uygulama ve araştırma merkezinin borç, alacak ve nakit bakiyeleri yeni koordinatör üniversiteye devredilir."
+    },
+    {
+     "kime": "ilişki kuran üniversiteler",
+     "kosul": "birlikte kullanımdaki sağlık tesisinin bir önceki yıl gayrisafi hasılatı varsa",
+     "sonuc": "gayrisafi hasılatın yüzde 2,5 oranı dikkate alınarak bilimsel araştırma projelerinin desteklenmesi amacıyla yılı merkezi yönetim bütçesinde gerekli ödenek ilgili üniversite bütçesine tahsis edilir",
+     "istisna": "",
+     "alinti": "7/5/1987 tarihli ve 3359 sayılı Sağlık Hizmetleri Temel Kanununun ek 9 uncu maddesi kapsamında birlikte kullanımdaki sağlık tesislerinin bir önceki yıl gayrisafi hasılatının yüzde 2,5 oranı dikkate alınarak ilgili üniversitelerin bünyesinde yürütülen bilimsel araştırma projelerinin desteklenmesi amacıyla yılı merkezi yönetim bütçesinde gerekli ödenek ilgili üniversite bütçesine tahsis edilir."
+    },
+    {
+     "kime": "birlikte kullanımdaki sağlık tesisi",
+     "kosul": "birden fazla üniversite ile protokol akdetmişse",
+     "sonuc": "yüzde 2,5 oranı; üniversitelerin birlikte kullanımdaki sağlık tesisinde görevlendirdiği öğretim elemanı sayısıyla orantılı şekilde bölünerek hesaplanır",
+     "istisna": "",
+     "alinti": "Birlikte kullanımdaki bir sağlık tesisinin birden fazla üniversite ile protokol akdetmiş olması hâlinde ise yüzde 2,5 oranı; üniversitelerin birlikte kullanımdaki sağlık tesisinde görevlendirdiği öğretim elemanı sayısıyla orantılı şekilde bölünerek hesaplanır."
+    },
+    {
+     "kime": "Yükseköğretim Kurulu",
+     "kosul": "Hazine ve Maliye Bakanlığı ile Sağlık Bakanlığının uygun görüşü alınmışsa",
+     "sonuc": "bu kapsamda yürütülecek işlemlere ilişkin usul ve esasları belirleyen yönetmelik çıkarılır",
+     "istisna": "",
+     "alinti": "Bu kapsamda yürütülecek işlemlere ilişkin usul ve esaslar Hazine ve Maliye Bakanlığı ile Sağlık Bakanlığının uygun görüşü alınarak Yükseköğretim Kurulu tarafından çıkarılacak yönetmelikle belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Döner sermaye işletmesi açmak için kimlerin onayı lazım?",
+     "kural": 1
+    },
+    {
+     "soru": "Döner sermaye işletmesinin para biriktikten sonra ne olur?",
+     "kural": 4
+    },
+    {
+     "soru": "Döner sermaye gelirinden ne kadar kısım araştırma projelerine ayrılır?",
+     "kural": 10
+    },
+    {
+     "soru": "Tıp fakültesi döner sermaye gelirinden ne kadarını kendi ihtiyaçları için kullanabilir?",
+     "kural": 7
+    },
+    {
+     "soru": "Döner sermaye işletmesinin sermayesi artırılabilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Döner sermaye gelirinden araştırma projelerine ayrılan para ne zaman yatırılmalı?",
+     "kural": 10
+    },
+    {
+     "soru": "Bilimsel araştırma projelerine avans verilebilir mi?",
+     "kural": 11
+    },
+    {
+     "soru": "Döner sermaye gelirinden ne kadar kısım ziraat fakültesi için ayrılır?",
+     "kural": 8
+    },
+    {
+     "soru": "Araştırma projesi için burs alabilir miyim?",
+     "kural": 22
+    },
+    {
+     "soru": "Burs almak için şartlarım neler?",
+     "kural": 22
+    },
+    {
+     "soru": "Burs miktarı kim tarafından belirlenir?",
+     "kural": 22
+    },
+    {
+     "soru": "Doktora öğrencisi olarak burs alabilir miyim?",
+     "kural": 22
+    },
+    {
+     "soru": "Yüksek lisans öğrencisi olarak burs alabilir miyim?",
+     "kural": 22
+    },
+    {
+     "soru": "Doktorum ek ödeme alabilir miyim?",
+     "kural": 23
+    },
+    {
+     "soru": "Araştırma görevlisine ne kadar ek ödeme yapılır?",
+     "kural": 24
+    },
+    {
+     "soru": "Yan dal uzmanlığım varsa daha fazla para alabilir miyim?",
+     "kural": 25
+    },
+    {
+     "soru": "Gelire katkım yoksa ne kadar ek ödeme alırım?",
+     "kural": 27
+    },
+    {
+     "soru": "Uzman tabip olarak ek ödeme alabilir miyim?",
+     "kural": 29
+    },
+    {
+     "soru": "Diğer kurumdaki doktorları ne zaman üniversitemize çağırabiliriz?",
+     "kural": 42
+    },
+    {
+     "soru": "Çağırdığımız sağlık personeline ek para nasıl ödüyoruz?",
+     "kural": 43
+    },
+    {
+     "soru": "Uluslararası sağlık hizmetinden para kazanıyorsak personelimize ek ödeme yapabilir miyiz?",
+     "kural": 44
+    },
+    {
+     "soru": "Öğretim üyesinin ek ödemesi üst sınırı ne zaman kalkar?",
+     "kural": 47
+    },
+    {
+     "soru": "Uluslararası sağlık hizmeti gelirleri ayrı hesapta mı takip ediliyor?",
+     "kural": 53
+    },
+    {
+     "soru": "Ziraat fakültesindeki öğretim elemanına ek ödeme yapabilir miyiz?",
+     "kural": 54
+    },
+    {
+     "soru": "Diğer birimlerden gelen hizmet geliri öğretim elemanına ne zaman ödenir?",
+     "kural": 55
+    },
+    {
+     "soru": "Dekanlar ve başhekimler ek para alabilir mi?",
+     "kural": 60
+    },
+    {
+     "soru": "Rektörler için ek ödeme sınırı ne kadar?",
+     "kural": 58
+    },
+    {
+     "soru": "Mesai saatleri içinde ek ödeme alınır mı?",
+     "kural": 61
+    },
+    {
+     "soru": "Teknokentten gelen para için ek ücret ödenir mi?",
+     "kural": 59
+    },
+    {
+     "soru": "Sözleşmeli memurlara ek ödeme yapılır mı?",
+     "kural": 64
+    },
+    {
+     "soru": "Tıp fakültesi öğretim elemanı hizmetten para alırsa ne olur?",
+     "kural": 56
+    },
+    {
+     "soru": "Ek ödeme matrahının yüzde kaçı kadar olabilir?",
+     "kural": 58
+    },
+    {
+     "soru": "Mesai dışında ek ödeme alınırsa sınır var mı?",
+     "kural": 62
+    },
+    {
+     "soru": "Ders dışında hastanede hasta görürsen ek para alabilir misin?",
+     "kural": 67
+    },
+    {
+     "soru": "Üniversitede dışarıdan hasta kabul edip para alıyorsan bu para nereye gider?",
+     "kural": 65
+    },
+    {
+     "soru": "Ek ödeme almak için performansım yeterli olmalı mı?",
+     "kural": 67
+    },
+    {
+     "soru": "Uzmanlık dalım farklıysa daha fazla ek para alabilir miyim?",
+     "kural": 67
+    },
+    {
+     "soru": "Ek ödemenin toplamı belirli bir oranı geçebilir mi?",
+     "kural": 69
+    },
+    {
+     "soru": "Para kalırsa kimler kullanır?",
+     "kural": 70
+    },
+    {
+     "soru": "Başka bir işten para kazanıyorsan bu para da özel hesaba mı yatırılır?",
+     "kural": 71
+    },
+    {
+     "soru": "Kazandığın paranın yarısı senin olur mu?",
+     "kural": 73
+    },
+    {
+     "soru": "Döner sermaye işletmesinde para boşa harcanabilir mi?",
+     "kural": 75
+    },
+    {
+     "soru": "Döner sermaye işletmesinden aldığım ek ödeme, kadroma göre belirlenen ödemeden az olabilir mi?",
+     "kural": 79
+    },
+    {
+     "soru": "Döner sermaye işletmelerinin gelir ve giderleri kim tarafından belirlenir?",
+     "kural": 80
+    },
+    {
+     "soru": "Sanayi işbirliğiyle elde ettiğim geliri ayrı bir hesaba mı yatıracaksınız?",
+     "kural": 81
+    },
+    {
+     "soru": "Proje gelirimden kesinti yapılıyor mu?",
+     "kural": 82
+    },
+    {
+     "soru": "Projeden para kazanıyorsam ne kadarını kendim alıyorum?",
+     "kural": 83
+    },
+    {
+     "soru": "Proje parasının geri kalanı nereye kullanılıyor?",
+     "kural": 84
+    },
+    {
+     "soru": "Hangi projelerin yapılacağına kim karar veriyor?",
+     "kural": 85
+    },
+    {
+     "soru": "Farklı üniversitelerle ortak projeden para kazanıyorsam bu para nereye yatırılıyor?",
+     "kural": 86
+    },
+    {
+     "soru": "Ortak projeden elde edilen gelirin en fazla yüzde kaçı öğretim elemanlarına ödenir?",
+     "kural": 87
+    },
+    {
+     "soru": "Ortak projeden kalan para nereye gidiyor?",
+     "kural": 88
+    },
+    {
+     "soru": "Birlikte kullanılan hastanenin karı varsa üniversiteye para mı düşer?",
+     "kural": 93
+    },
+    {
+     "soru": "Birden fazla üniversite aynı hastaneyle anlaşmışsa para nasıl bölünür?",
+     "kural": 94
+    },
+    {
+     "soru": "Bu para nasıl harcanacak, kim belirler?",
+     "kural": 95
+    }
+   ]
+  },
   "2547_madde_59": {
    "hash": "445d43d926cb",
    "etiket": "Madde 59",
