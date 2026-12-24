@@ -134,8 +134,8 @@ python tools/validate_llm.py --model <id>        # madde bazlı atomik denetim �
 
 ## Bilgi katmanı: kurallar, öğrenci soruları ve bağlar (`bilgi/`)
 
-Mevzuat değişince elle kural yazılmaz; katman belgelerden yeniden üretilir (2240 madde, 13361 kural, 13800 kadar öğrenci sorusu,
-2259 maddeler arası bağ):
+Mevzuat değişince elle kural yazılmaz; katman belgelerden yeniden üretilir (2301 madde, 13516 kural, 13800 kadar öğrenci sorusu,
+2315 maddeler arası bağ):
 
 ```bash
 python tools/build_knowledge.py                 # yalnızca metni değişen maddeler yeniden işlenir
