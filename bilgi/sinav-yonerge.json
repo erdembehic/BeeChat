@@ -515,6 +515,183 @@
     }
    ]
   },
+  "sinav-yonerge_madde_9": {
+   "hash": "cd65db50bc88",
+   "etiket": "Madde 9",
+   "baslik": "Farklı Sınav Türlerindeki Genel Kurallar",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "çizim, eskiz veya tasarım sınavında ilan edilen araç ve gereçler dışında materyal kullanımı tespit edilirse",
+     "sonuc": "sınavı geçersiz sayılır",
+     "istisna": "",
+     "alinti": "İlan edilen araç ve gereçler dışında materyal kullanımı tespit edilen öğrencinin sınavı geçersiz sayılır"
+    },
+    {
+     "kime": "sınav sorumlusu",
+     "kosul": "çizim, eskiz ve tasarım sınavlarında kullanılabilecek araç ve gereçler",
+     "sonuc": "sınavdan önce ilan edilir",
+     "istisna": "",
+     "alinti": "Çizim, eskiz ve tasarım sınavlarında kullanılabilecek araç ve gereçler sınav sorumlusu tarafından sınavdan önce ilan edilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "notlar açık sınavda sınavdan önce açıkça ilan edilen kaynaklar dışında her türlü materyal kullanırsa",
+     "sonuc": "kopya kapsamında değerlendirilir",
+     "istisna": "",
+     "alinti": "İlan edilenler dışında her türlü materyalin kullanımı kopya kapsamında değerlendirilir."
+    },
+    {
+     "kime": "sınav sorumlusu",
+     "kosul": "notlar açık sınavlarda kullanılmasına izin verilen kaynaklar, kaynakların türü, kapsamı ve sınırları",
+     "sonuc": "sınavdan önce açıkça ilan edilir",
+     "istisna": "",
+     "alinti": "Bu sınavlarda kullanılmasına izin verilen kaynaklar, kaynakların türü (basılı, el yazısı, dijital vb.), kapsamı ve sınırları sınavdan önce açıkça ilan edilir."
+    },
+    {
+     "kime": "sınav sorumlusu",
+     "kosul": "notlar açık sınavlarda elektronik cihaz kullanımına izin verilip verilmeyeceği",
+     "sonuc": "ayrılarak belirtilir",
+     "istisna": "",
+     "alinti": "Notlar açık sınavlarda elektronik cihaz kullanımına izin verilip verilmeyeceği sınav sorumlusu tarafından ayrıca belirtilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "zamana yayılı (take-home) sınavda sınavdan önce açıkça ilan edilen sürede ve ilan edilen teslim biçiminde sınavı tamamlamak",
+     "sonuc": "sınav salonu dışında tamamlanması beklenir",
+     "istisna": "",
+     "alinti": "Bu sınavlarda; sınav süresi, teslim tarihi ve saati, teslim biçimi (basılı, dijital, çevrim içi platform vb.), kullanılmasına izin verilen kaynaklar, bireysel veya grup çalışması olup olmadığı sınavdan önce açıkça ilan edilir."
+    },
+    {
+     "kime": "sınav sorumlusu",
+     "kosul": "zamana yayılı (take-home) sınavı",
+     "sonuc": "sınav süresi, teslim tarihi ve saati, teslim biçimi, kullanılmasına izin verilen kaynaklar, bireysel veya grup çalışması olup olmadığı sınavdan önce açıkça ilan edilir",
+     "istisna": "",
+     "alinti": "Bu sınavlarda; sınav süresi, teslim tarihi ve saati, teslim biçimi (basılı, dijital, çevrim içi platform vb.), kullanılmasına izin verilen kaynaklar, bireysel veya grup çalışması olup olmadığı sınavdan önce açıkça ilan edilir."
+    },
+    {
+     "kime": "zamana yayılı (take-home) sınavı",
+     "kosul": "bilgi ezberinden ziyade analiz, yorumlama, tasarım geliştirme, sentez ve eleştirel düşünme becerilerini ölçmeye yönelik olarak hazırlanması",
+     "sonuc": "hazırlanır",
+     "istisna": "",
+     "alinti": "Zamana yayılı (take-home) sınavlar, bilgi ezberinden ziyade analiz, yorumlama, tasarım geliştirme, sentez ve eleştirel düşünme becerilerini ölçmeye yönelik olarak hazırlanır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "zamana yayılı (take-home) sınavında üretilen çalışmanın özgünlüğü",
+     "sonuc": "öğrenci sorumludur",
+     "istisna": "",
+     "alinti": "Bu sınavlarda, öğrenci tarafından üretilen çalışmanın özgünlüğünden öğrenci sorumludur."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "zamana yayılı (take-home) sınavında başka kişi veya kişiler tarafından hazırlanan çalışmaların aynen veya kısmen kullanılması veya sınav sorumlusu tarafından açıkça izin verilmediği sürece yapay zekâ destekli araçlar, dijital üretim yazılımları ve dış destek kullanımı",
+     "sonuc": "yasaktır; aksi halde öğrencinin sınavı geçersiz sayılır",
+     "istisna": "sınav sorumlusu tarafından açıkça izin verilmesi",
+     "alinti": "Başka kişi veya kişiler tarafından hazırlanan çalışmaların aynen veya kısmen kullanılması, sınav sorumlusu tarafından açıkça izin verilmediği sürece yapay zekâ destekli araçlar, dijital üretim yazılımları ve dış destek kullanımı yasaktır. Aksi halde öğrencinin sınavı geçersiz sayılır."
+    },
+    {
+     "kime": "Mimarlık Fakültesi Lisans programlarında yürütülen jüri ve sözlü değerlendirmeler",
+     "kosul": "ölçme ve değerlendirmenin bir parçası olarak kabul edilmesi",
+     "sonuc": "kabul edilir",
+     "istisna": "",
+     "alinti": "Mimarlık Fakültesi Lisans programlarında yürütülen jüri ve sözlü değerlendirmeler, ölçme ve değerlendirmenin bir parçası olarak kabul edilir."
+    },
+    {
+     "kime": "sınav sorumlusu",
+     "kosul": "Mimarlık Fakültesi Lisans programlarında yürütülen jüri ve sözlü değerlendirmelerde değerlendirme ölçütleri, jüri üyeleri ve puanlama yöntemi",
+     "sonuc": "sınavdan önce ilan edilir",
+     "istisna": "",
+     "alinti": "Değerlendirme ölçütleri, jüri üyeleri ve puanlama yöntemi sınavdan önce ilan edilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bilgisayar ortamında gerçekleştirilen sınavlarda sınav sorumlusu tarafından belirtilen ve sınavın gerçekleştirildiği platform dışındaki uygulamalar ve dijital kaynakların kullanımı",
+     "sonuc": "yasaktır",
+     "istisna": "",
+     "alinti": "Bilgisayar ortamında gerçekleştirilen sınavlarda, sınav sorumlusu tarafından belirtilen ve sınavın gerçekleştirildiği platform dışındaki uygulamalar ve dijital kaynakların kullanımı yasaktır."
+    },
+    {
+     "kime": "Denizcilik Fakültesi programlarında yer alan uygulamalı, simülatör destekli ve yeterlik esaslı sınavlar",
+     "kosul": "bilgi, beceri ve davranışın birlikte ölçülmesi",
+     "sonuc": "esas alınır",
+     "istisna": "",
+     "alinti": "Denizcilik Fakültesi programlarında yer alan uygulamalı, simülatör destekli ve yeterlik esaslı sınavlar; yazılı sınavlardan farklı olarak bilgi, beceri ve davranışın birlikte ölçülmesini esas alır."
+    },
+    {
+     "kime": "Denizcilik Fakültesi programlarında yer alan uygulamalı, simülatör destekli ve yeterlik esaslı sınavlar",
+     "kosul": "köprüüstü simülatörü, makine dairesi simülatörü, yük elleçleme, yangınla mücadele, can kurtarma araçları, denizde emniyet ve acil durum senaryoları gibi ortamlarda gerçekleştirilmesi",
+     "sonuc": "gerçekleştirilebilir",
+     "istisna": "",
+     "alinti": "Bu sınavlar; köprüüstü simülatörü, makine dairesi simülatörü, yük elleçleme, yangınla mücadele, can kurtarma araçları, denizde emniyet ve acil durum senaryoları gibi ortamlarda gerçekleştirilebilir."
+    },
+    {
+     "kime": "sınav sorumlusu",
+     "kosul": "Denizcilik Fakültesi programlarında yer alan uygulamalı, simülatör destekli ve yeterlik esaslı sınavlarda sınav süresi, senaryo içeriği, değerlendirme kriterleri ve başarı ölçütleri",
+     "sonuc": "sınavdan önce öğrencilere ilan edilir",
+     "istisna": "",
+     "alinti": "Sınav süresi, senaryo içeriği, değerlendirme kriterleri ve başarı ölçütleri sınavdan önce öğrencilere ilan edilir."
+    },
+    {
+     "kime": "Değerlendirme",
+     "kosul": "Denizcilik Fakültesi programlarında yer alan uygulamalı, simülatör destekli ve yeterlik esaslı sınavlar",
+     "sonuc": "STCW yeterlik tabloları ve dersin öğrenme çıktıları esas alınarak yapılır",
+     "istisna": "",
+     "alinti": "Değerlendirme; STCW yeterlik tabloları ve dersin öğrenme çıktıları esas alınarak yapılır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "notlar açık sınavda",
+     "sonuc": "sınav sorumlusu tarafından önceden ilan edilen yazılı, basılı veya dijital notlardan yararlanabilir",
+     "istisna": "",
+     "alinti": "(2) Notlar açık sınav; öğrencilerin sınav sırasında, sınav sorumlusu tarafından önceden ilan edilen yazılı, basılı veya dijital notlardan yararlanmasına izin verilen sınav türüdür."
+    },
+    {
+     "kime": "notlar açık sınavlar",
+     "kosul": "",
+     "sonuc": "bilgi ezberinden ziyade analiz, yorumlama, sentez ve problem çözme becerilerini ölçmeye yönelik olarak uygulanır",
+     "istisna": "",
+     "alinti": "Notlar açık sınavlar; bilgi ezberinden ziyade analiz, yorumlama, sentez ve problem çözme becerilerini ölçmeye yönelik olarak uygulanır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "zamana yayılı (take-home) sınavda",
+     "sonuc": "sınav sorularının belirli bir süre için verilmesiyle, sınav salonu dışında ve ilan edilen süre içinde tamamlaması beklenir",
+     "istisna": "",
+     "alinti": "(3) Zamana yayılı (take-home) sınav; sınav sorularının belirli bir süre için öğrenciye verilerek, sınav salonu dışında ve ilan edilen süre içinde tamamlanmasının beklendiği sınav türüdür."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Çizim sınavında izin verilmeyen bir alet kullansam ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Notlar açık sınavda ilan edilmeyen bir kitap kullanabilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Take-home sınavda başkasının hazırladığı ödevi kopyalayabilir miyim?",
+     "kural": 10
+    },
+    {
+     "soru": "Bilgisayar sınavında başka bir programı açabilir miyim?",
+     "kural": 13
+    },
+    {
+     "soru": "Take-home sınavda yapay zeka aracı kullanabilir miyim?",
+     "kural": 10
+    },
+    {
+     "soru": "Notlar açık sınavda elektronik cihaz kullanabilir miyim?",
+     "kural": 5
+    },
+    {
+     "soru": "Take-home sınavı evde yapabilir miyim?",
+     "kural": 6
+    }
+   ]
+  },
   "sinav-yonerge_madde_10": {
    "hash": "a9894447732e",
    "etiket": "Madde 10",
@@ -635,6 +812,127 @@
     {
      "soru": "Öğrencileri nereye oturtmam gerekir?",
      "kural": 1
+    }
+   ]
+  },
+  "sinav-yonerge_madde_12": {
+   "hash": "e0451543c01f",
+   "etiket": "Madde 12",
+   "baslik": "Sınav Sırasındaki Yükümlülükler",
+   "kurallar": [
+    {
+     "kime": "gözetmenler",
+     "kosul": "sınav süresince salon içinde",
+     "sonuc": "aktif şekilde dolaşarak sınav düzenini sağlamakla yükümlüdürler",
+     "istisna": "",
+     "alinti": "Gözetmenler, sınav süresince salon içinde aktif şekilde dolaşarak sınav düzenini sağlamakla yükümlüdür."
+    },
+    {
+     "kime": "gözetmenler",
+     "kosul": "şüpheli davranışların tespiti halinde",
+     "sonuc": "uyarıda bulunma ve gerekli müdahaleleri yapma yetkisi vardır",
+     "istisna": "",
+     "alinti": "Şüpheli davranışların tespiti halinde gözetmenlerin uyarıda bulunma ve gerekli müdahaleleri yapma yetkisi vardır."
+    },
+    {
+     "kime": "gözetmenler",
+     "kosul": "gerekli görülen hallerde",
+     "sonuc": "öğrencilerin oturma planındaki yerlerini değiştirebilirler",
+     "istisna": "",
+     "alinti": "Gerekli görülen hallerde öğrencilerin oturma planındaki yerlerini değiştirebilirler."
+    },
+    {
+     "kime": "gözetmenler",
+     "kosul": "sınav süresince",
+     "sonuc": "kişisel amaçlı olarak cep telefonu, tablet veya bilgisayar kullanamazlar",
+     "istisna": "",
+     "alinti": "Gözetmenler sınav süresince kişisel amaçlı olarak cep telefonu, tablet veya bilgisayar kullanamaz."
+    },
+    {
+     "kime": "kopya veya kural ihlali tespit edilen öğrenci",
+     "kosul": "kopya veya kural ihlali tespit edilmesi halinde",
+     "sonuc": "istisnasız olarak kopya tutanağı düzenlenir ve varsa deliller tutanağa eklenir; öğrencinin sınavı sonlandırılır ve öğrenci sınav salonu dışına çıkarılır",
+     "istisna": "",
+     "alinti": "Kopya veya kural ihlali tespit edilmesi halinde, istisnasız olarak kopya tutanağı düzenlenir ve varsa deliller tutanağa eklenir. Gözetmenler gerekli hallerde görsel veya sesli kanıt alabilir. Öğrencinin sınavı sonlandırılır ve öğrenci sınav salonu dışına çıkarılır."
+    },
+    {
+     "kime": "gözetmenler",
+     "kosul": "gerekli hallerde",
+     "sonuc": "görsel veya sesli kanıt alabilirler",
+     "istisna": "",
+     "alinti": "Gözetmenler gerekli hallerde görsel veya sesli kanıt alabilir."
+    },
+    {
+     "kime": "salondan çıkmaya itiraz eden öğrenci",
+     "kosul": "kopya veya kural ihlali tespit edilmesi halinde sınav salonu dışına çıkarıldığında",
+     "sonuc": "Madde 10 kapsamında işlem yapılır",
+     "istisna": "",
+     "alinti": "Salondan çıkmaya itiraz eden öğrenci için Madde 10 kapsamında işlem yapılır."
+    },
+    {
+     "kime": "gözetmenler",
+     "kosul": "sınav soruları hakkında",
+     "sonuc": "açıklama yapmaları yasaktır",
+     "istisna": "",
+     "alinti": "Gözetmenlerin sınav soruları hakkında açıklama yapmaları yasaktır."
+    },
+    {
+     "kime": "yetkili personel / gözetmenler",
+     "kosul": "olağandışı veya kurallara aykırı tüm durumlar",
+     "sonuc": "geciktirilmeksizin resmi tutanak ile kayıt altına alınır",
+     "istisna": "",
+     "alinti": "Olağandışı veya kurallara aykırı tüm durumlar geciktirilmeksizin resmi tutanak ile kayıt altına alınır."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "yangın, deprem ve benzeri acil durumlarda",
+     "sonuc": "sınav evraklarını sıraların üzerinde bırakarak gözetmenlerin talimatları doğrultusunda sınav salonunu terk ederler",
+     "istisna": "bu tür durumlarda sınav evraklarına müdahale edilemez ve sınav hakkında iletişim kurulamaz",
+     "alinti": "Yangın, deprem ve benzeri acil durumlarda öğrenciler sınav evraklarını sıraların üzerinde bırakarak gözetmenlerin talimatları doğrultusunda sınav salonunu terk eder. Bu tür durumlarda sınav evraklarına müdahale edilemez ve sınav hakkında iletişim kurulamaz."
+    },
+    {
+     "kime": "gözetmenler",
+     "kosul": "kopya veya kural ihlali tespit edilmesi halinde",
+     "sonuc": "istisnasız olarak kopya tutanağı düzenlenir ve varsa deliller tutanağa eklenir",
+     "istisna": "",
+     "alinti": "Kopya veya kural ihlali tespit edilmesi halinde, istisnasız olarak kopya tutanağı düzenlenir ve varsa deliller tutanağa eklenir."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "yangın, deprem ve benzeri acil durumlarda",
+     "sonuc": "sınav evraklarını sıraların üzerinde bırakarak gözetmenlerin talimatları doğrultusunda sınav salonunu terk ederler",
+     "istisna": "",
+     "alinti": "Yangın, deprem ve benzeri acil durumlarda öğrenciler sınav evraklarını sıraların üzerinde bırakarak gözetmenlerin talimatları doğrultusunda sınav salonunu terk eder."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Sınav sırasında gözlemci dolaşmak zorunda mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Gözlemci telefonuna bakabilir mi?",
+     "kural": 4
+    },
+    {
+     "soru": "Cezalı öğrenci sınava devam edebilir mi?",
+     "kural": 5
+    },
+    {
+     "soru": "Gözlemci soruyu açıklayabilir mi?",
+     "kural": 8
+    },
+    {
+     "soru": "Acil durumda kağıtları alıp gidebilir miyim?",
+     "kural": 10
+    },
+    {
+     "soru": "Gözlemci beni yer değiştirebilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Gözlemciye itiraz edersem ne olur?",
+     "kural": 7
     }
    ]
   },
@@ -775,5 +1073,21 @@
    ]
   }
  },
- "baglar": []
+ "baglar": [],
+ "profil": {
+  "genel": true,
+  "grup": "önlisans ve lisans",
+  "anahtar": [
+   "önlisans",
+   "yazılı",
+   "ara sınav",
+   "yarıyıl sonu",
+   "mazeret",
+   "havuz",
+   "stüdyo",
+   "çizim",
+   "eskiz",
+   "simülatör"
+  ]
+ }
 }

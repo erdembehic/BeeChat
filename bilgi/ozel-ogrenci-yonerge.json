@@ -782,5 +782,21 @@
    ]
   }
  },
- "baglar": []
+ "baglar": [],
+ "profil": {
+  "genel": false,
+  "grup": "lisans özel öğrenci",
+  "anahtar": [
+   "özel öğrenci",
+   "kabul şartları",
+   "başvuru",
+   "süre",
+   "kredi",
+   "katkı payı",
+   "öğrenim ücreti",
+   "disiplin",
+   "aktarım",
+   "kontenjan"
+  ]
+ }
 }

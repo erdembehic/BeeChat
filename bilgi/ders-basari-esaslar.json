@@ -1154,5 +1154,21 @@
    ]
   }
  },
- "baglar": []
+ "baglar": [],
+ "profil": {
+  "genel": true,
+  "grup": "ITÜ lisans ve lisansüstü öğrencileri",
+  "anahtar": [
+   "lisansüstü",
+   "önlisans",
+   "konservatuvar",
+   "yüksekokul",
+   "meslek yüksekokulu",
+   "ders başarısı",
+   "değerlendirme",
+   "ek sınav",
+   "sınırsız sınav",
+   "harf notu"
+  ]
+ }
 }

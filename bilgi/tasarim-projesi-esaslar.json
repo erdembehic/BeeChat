@@ -1,0 +1,610 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ TASARIM PROJESİ / DİPLOMA PROJESİ ALINMASI, TESLİMİ VE SINAVI HAKKINDA SENATO ESASLARI",
+ "maddeler": {
+  "tasarim-projesi-esaslar_madde_1": {
+   "hash": "d5f83138273b",
+   "etiket": "Madde 1",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "İstanbul Teknik Üniversitesi Lisans Eğitim ve Öğretim Yönetmeliğinin 18. maddesi uyarınca Tasarım Projesi II dersini almak istiyorsa",
+     "sonuc": "Tasarım Projesi I ön şartı, tasarım projesi çalışmasının dağıtılması, teslimi, sınavı ve değerlendirilmesi bu esaslarla belirlenir",
+     "istisna": "",
+     "alinti": "(1) İstanbul Teknik Üniversitesi Lisans Eğitim ve Öğretim Yönetmeliğinin 18. maddesi uyarınca öğrencilerin almaları gereken Tasarım Projesi ll dersi ile bu dersin ön şartı olan Tasarım Projesi I dersi ve Mimarlık Fakültesi bölümlerinde yer alan Diploma Projesi dersini alabilme şartları, tasarım projesi/diploma projesi çalışmasının dağıtılması, teslimi, sınavı ve değerlendirilmesi bu esaslarla belirlenmiştir."
+    },
+    {
+     "kime": "Mimarlık Fakültesi öğrencisi",
+     "kosul": "İstanbul Teknik Üniversitesi Lisans Eğitim ve Öğretim Yönetmeliğinin 18. maddesi uyarınca Diploma Projesi dersini almak istiyorsa",
+     "sonuc": "Diploma projesi çalışmasının dağıtılması, teslimi, sınavı ve değerlendirilmesi Fakülte Kurulunca belirlenip, Senatoda onaylanacak esaslara göre Bölüm Başkanlıklarınca yürütülür",
+     "istisna": "",
+     "alinti": "(2) İstanbul Teknik Üniversitesi Lisans Eğitim ve Öğretim Yönetmeliğinin 18. maddesi uyarınca Mimarlık Fakültesi öğrencilerinin almaları gereken Diploma Projesi dersini alabilme şartları, diploma projesi çalışmasının dağıtılması, teslimi, sınavı ve değerlendirilmesi Fakülte Kurulunca belirlenip, Senatoda onaylanacak esaslara göre Bölüm Başkanlıklarınca yürütülür."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Tasarım Projesi 2'yi almak için Tasarım Projesi 1'mi bitirmemiş olabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Tasarım projesi nasıl dağıtılıyor, teslim ediliyor ve sınavı nasıl yapılıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Diploma projesi çalışması nasıl dağıtılıyor, teslim ediliyor ve sınavı nasıl yapılıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Diploma projesi dersi almak için ne şartlar aranıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Diploma projesi işlemleri kimler tarafından yürütülüyor?",
+     "kural": 2
+    }
+   ]
+  },
+  "tasarim-projesi-esaslar_madde_2": {
+   "hash": "cdc5888545dd",
+   "etiket": "Madde 2",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "kayıtlı olduğu programın ders planının 7. yarıyılında yer alan Tasarım Projesi I dersine yazılmak istiyorsa",
+     "sonuc": "son sınıf öğrencisi olması, ders planının ilk 4 yarıyılında, Denizcilik Fakültesinde kayıtlı bir öğrencinin ise ilk 3 yarıyılında yer alan Temel Bilim (Havuz) derslerinden başarılı olması, ayrıca programın gereksinimlerine bağlı olarak, ilgili ders için önşart olarak konulmuş olan diğer derslerden başarılı olması gerekmektedir",
+     "istisna": "",
+     "alinti": "Bir öğrencinin kayıtlı olduğu programın ders planının 7. yarıyılında yer alan Tasarım Projesi I dersine yazılabilmesi için; son sınıf öğrencisi olması, ders planının ilk 4 yarıyılında, Denizcilik Fakültesinde kayıtlı bir öğrencinin ise ilk 3 yarıyılında yer alan Temel Bilim (Havuz) derslerinden başarılı olması, ayrıca programın gereksinimlerine bağlı olarak, ilgili ders için önşart olarak konulmuş olan diğer derslerden başarılı olması gerekmektedir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yukarıda belirtilen şartlar yerine getirilmezse",
+     "sonuc": "tasarım projesi çalışma konusu alınamaz, Tasarım Projesi 1 dersine kayıt olunamaz",
+     "istisna": "",
+     "alinti": "Yukarıda belirtilen şartlar yerine getirilmedikçe tasarım projesi çalışma konusu alınamaz, Tasarım Projesi 1 dersine kayıt olunamaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Tasarım Projesi 1'e kayıt olabilmek için son sınıf öğrencisi olmak zorunda mıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Denizcilik Fakültesi öğrencisi olarak kaçıncı yarıyılda Temel Bilim derslerinden geçmeliyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Tasarım Projesi 1'e yazılmak için ön şart derslerden geçmiş olmam gerekir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Şartları karşılamazsam Tasarım Projesi 1'e kayıt olabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Tasarım projesi konusunu almak için şartları sağlamam yeterli mi?",
+     "kural": 2
+    }
+   ]
+  },
+  "tasarim-projesi-esaslar_madde_3": {
+   "hash": "84332cf70b5d",
+   "etiket": "Madde 3",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Tasarım projesine yazılan öğrenciler",
+     "kosul": "",
+     "sonuc": "Haftalık ders programında tasarım projesi için programda belirtilen saat kadar yer verilir.",
+     "istisna": "",
+     "alinti": "(1) Tasarım projesine yazılan öğrencilerin haftalık ders programında tasarım projesi için programda belirtilen saat kadar yer verilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Projeye yazılmış bir öğrenci haftada kaç saat ders programında proje dersi alabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Ders programında projeye ayrılan saat kim tarafından belirlenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Projeye yazılan her öğrencinin ders programında proje saati olur mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Ders programında proje saati yoksa ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Proje saati haftalık ders programında nasıl yer alır?",
+     "kural": 1
+    }
+   ]
+  },
+  "tasarim-projesi-esaslar_madde_4": {
+   "hash": "d48c7f8b990c",
+   "etiket": "Madde 4",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Tasarım projesi konuları",
+     "kosul": "Tasarım projesi konularının belirlenmesinde",
+     "sonuc": "Tasarım Projesi I ve Tasarım Projesi II bütünleşik olarak değerlendirilir ve dağıtımı bölüm başkanlıklarınca düzenlenir",
+     "istisna": "",
+     "alinti": "Tasarım projesi konularının belirlenmesinde, Tasarım Projesi I ve Tasarım Projesi II bütünleşik olarak değerlendirilir ve dağıtımı bölüm başkanlıklarınca düzenlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Proje konuları nasıl seçiliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Proje I ve Proje II bir arada mı değerlendiriliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Proje konularını kim dağıtıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Bölüm başkanı proje konularını mı düzenliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Proje konuları nasıl paylaşılıyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "tasarim-projesi-esaslar_madde_5": {
+   "hash": "ce6cbf5159fb",
+   "etiket": "Madde 5",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Tasarım Projesi II alan öğrenci",
+     "kosul": "çalışmanın ders olarak alındığı yarıyılı izleyen final sınav dönemi başında teslim edilmemişse",
+     "sonuc": "öğrenci başarısız sayılır ve FF harf notu verilir",
+     "istisna": "",
+     "alinti": "Tasarım Projesi II süresi içinde teslim edilmediği takdirde öğrenci başarısız sayılır ve FF harf notu verilir."
+    },
+    {
+     "kime": "Tasarım Projesi II dersinden FF harf notu alan öğrenci",
+     "kosul": "",
+     "sonuc": "bir sonraki yarıyıl başında Tasarım Projesi I dersinin alınmasına gerek olmadan Tasarım Projesi II dersine yazılır",
+     "istisna": "",
+     "alinti": "Tasarım Projesi II dersinden FF harf notu alan öğrenci, bir sonraki yarıyıl başında Tasarım Projesi I dersinin alınmasına gerek olmadan Tasarım Projesi II dersine yazılır."
+    },
+    {
+     "kime": "bahar yarıyılında yapılan Tasarım Projesi II çalışması",
+     "kosul": "Danışman öğretim üyesinin veya görevlisinin olumlu görüşü, bölüm başkanlığının önerisi ve Fakülte Yönetim Kurulu onayı ile",
+     "sonuc": "en geç bunu izleyen yaz öğretimi final sınav döneminin başında teslimi için süre uzatımı yapılabilir",
+     "istisna": "",
+     "alinti": "Danışman öğretim üyesinin veya görevlisinin olumlu görüşü, bölüm başkanlığının önerisi ve Fakülte Yönetim Kurulu onayı ile bahar yarıyılında yapılan Tasarım Projesi II çalışması en geç bunu izleyen yaz öğretimi final sınav döneminin başında, güz yarıyılında yapılan Tasarım Projesi II çalışmasının ise en geç bahar yarıyılı final sınav döneminin başında teslimi için süre uzatımı yapılabilir."
+    },
+    {
+     "kime": "güz yarıyılında yapılan Tasarım Projesi II çalışması",
+     "kosul": "Danışman öğretim üyesinin veya görevlisinin olumlu görüşü, bölüm başkanlığının önerisi ve Fakülte Yönetim Kurulu onayı ile",
+     "sonuc": "en geç bahar yarıyılı final sınav döneminin başında teslimi için süre uzatımı yapılabilir",
+     "istisna": "",
+     "alinti": "Danışman öğretim üyesinin veya görevlisinin olumlu görüşü, bölüm başkanlığının önerisi ve Fakülte Yönetim Kurulu onayı ile bahar yarıyılında yapılan Tasarım Projesi II çalışması en geç bunu izleyen yaz öğretimi final sınav döneminin başında, güz yarıyılında yapılan Tasarım Projesi II çalışmasının ise en geç bahar yarıyılı final sınav döneminin başında teslimi için süre uzatımı yapılabilir."
+    },
+    {
+     "kime": "öğretim üyesi",
+     "kosul": "süre uzatımı için",
+     "sonuc": "yazılı görüşünü final sınav döneminden en geç bir hafta önce Bölüm Başkanlığına bildirmesi gerekir",
+     "istisna": "",
+     "alinti": "Bu süre uzatımı için öğretim üyesinin, yazılı görüşünü final sınav döneminden en geç bir hafta önce Bölüm Başkanlığına bildirmesi gereklidir."
+    },
+    {
+     "kime": "",
+     "kosul": "süre uzatımı için",
+     "sonuc": "Bölüm Eğitim Komisyonu veya Bölüm Kurulu kararı gerekir",
+     "istisna": "",
+     "alinti": "Süre uzatımı için Bölüm Eğitim Komisyonu veya Bölüm Kurulu kararı gerekir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Tasarım Projesi II dersini almış ve çalışma teslim süresi gelmiş",
+     "sonuc": "çalışmanın ders olarak alındığı yarıyılı izleyen final sınav dönemi başında bölüm başkanlığına teslim edilir",
+     "istisna": "",
+     "alinti": "(1) Tasarım Projesi II en geç çalışmanın ders olarak alındığı yarıyılı izleyen final sınav dönemi başında bölüm başkanlığına teslim edilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Projeyi son tarihten sonra teslim edersem ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "FF aldım, bir sonraki yıl önceki dersi mi almalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "Proje teslim tarihini uzatabilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Uzatma için hocam ne zaman yazılı vermeli?",
+     "kural": 5
+    },
+    {
+     "soru": "Uzatma kararı kim verir?",
+     "kural": 6
+    }
+   ]
+  },
+  "tasarim-projesi-esaslar_madde_6": {
+   "hash": "857793d48547",
+   "etiket": "Madde 6",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "çalışması kabul edilmesine rağmen Tasarım Projesi II sınavında başarısız olan",
+     "sonuc": "bir sonraki yarıyıl Tasarım Projesi II dersine yazılır",
+     "istisna": "",
+     "alinti": "(1) Tasarım Projesi II çalışması yetersiz görülen veya çalışması kabul edilmesine rağmen Tasarım Projesi Il sınavında başarısız olan öğrenciler bir sonraki yarıyıl Tasarım Projesi II dersine yazılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Projem yetersiz sayılırsa bir sonraki yarıyıla mı geçerim?",
+     "kural": null
+    },
+    {
+     "soru": "Sınavdan kaldıysam tekrar mı ders alırım?",
+     "kural": 1
+    },
+    {
+     "soru": "Proje kabul edilsin ama sınavdan başarısız olsam ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yetersiz projeyle bir sonraki yarıyıla mı devam ederim?",
+     "kural": null
+    }
+   ]
+  },
+  "tasarim-projesi-esaslar_madde_7": {
+   "hash": "2d64c1836fae",
+   "etiket": "Madde 7",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "danışman öğretim üyesi veya görevlisi",
+     "kosul": "Tasarım Projesi II teslim edilmişse",
+     "sonuc": "yarıyıl sonu final sınav döneminin ilk haftası içinde incelenir",
+     "istisna": "",
+     "alinti": "Teslim edilen Tasarım Projesi II, danışman öğretim üyesi veya görevlisi tarafından yarıyıl sonu final sınav döneminin ilk haftası içinde incelenir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Tasarım Projesi II inceleme sonucu kabul edilmişse",
+     "sonuc": "Tasarım Projesi II sınavına girebilir",
+     "istisna": "",
+     "alinti": "İnceleme sonucu Tasarım Projesi II nin kabul edilip edilmediği ve öğrencinin Tasarım Projesi II sınavına girip giremeyeceği yarıyıl sonu final sınav döneminin ikinci haftası içerisinde dekanlığa bildirilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Tasarım Projesi II inceleme sonucu kabul edilmemişse",
+     "sonuc": "Tasarım Projesi II sınavına giremez",
+     "istisna": "",
+     "alinti": "İnceleme sonucu Tasarım Projesi II nin kabul edilip edilmediği ve öğrencinin Tasarım Projesi II sınavına girip giremeyeceği yarıyıl sonu final sınav döneminin ikinci haftası içerisinde dekanlığa bildirilir."
+    },
+    {
+     "kime": "danışman öğretim üyesi veya görevlisi",
+     "kosul": "Tasarım Projesi II incelemesi tamamlanmışsa",
+     "sonuc": "yarıyıl sonu final sınav döneminin ikinci haftası içerisinde dekanlığa Tasarım Projesi II nin kabul edilip edilmediği ve öğrencinin sınava girip giremeyeceği bildirilir",
+     "istisna": "",
+     "alinti": "İnceleme sonucu Tasarım Projesi II nin kabul edilip edilmediği ve öğrencinin Tasarım Projesi II sınavına girip giremeyeceği yarıyıl sonu final sınav döneminin ikinci haftası içerisinde dekanlığa bildirilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Projem final haftasının ilk haftasında mı incelenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Projem onaylanmazsa sınava girebilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Danışmanım sonucu ne zaman dekanlığa bildirir?",
+     "kural": 4
+    },
+    {
+     "soru": "Projem kabul edilirse sınava girebilir miyim?",
+     "kural": 2
+    }
+   ]
+  },
+  "tasarim-projesi-esaslar_madde_8": {
+   "hash": "0e8006712f32",
+   "etiket": "Madde 8",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Tasarım Projesi II sınavı",
+     "kosul": "akademik takvimde belirlenen günlerde",
+     "sonuc": "bölüm kurulunca seçilen biri çalışmayı yöneten öğretim elemanı olmak üzere en az üç öğretim üyesi veya görevlisinden oluşan sınav komisyonu tarafından sözlü olarak yapılır",
+     "istisna": "",
+     "alinti": "(1) Tasarım Projesi II sınavı, bölüm kurulunca seçilen biri çalışmayı yöneten öğretim elemanı olmak üzere en az üç öğretim üyesi veya görevlisinden oluşan sınav komisyonu tarafından sözlü olarak akademik takvimde belirlenen günlerde yapılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Tasarım Projesi II sınavı kimler tarafından yapılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınav komisyonunda kaç öğretim üyesi veya görevli olmalı?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınav komisyonunda çalışmayı yöneten kim olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınav hangi günlerde yapılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınav nasıl yapılır?",
+     "kural": 1
+    }
+   ]
+  },
+  "tasarim-projesi-esaslar_madde_9": {
+   "hash": "52d063430b48",
+   "etiket": "Madde 9",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Tasarım Projesi II çalışması kabul edilen ve Tasarım Projesi II sınavını başaran öğrenci",
+     "kosul": "Tasarım Projesi II çalışması kabul edilmiş ve Tasarım Projesi II sınavı başarıılmış",
+     "sonuc": "Başarı derecesi, hazırlanan çalışma ve sınavdaki başarısı göz önüne alınarak tespit edilir",
+     "istisna": "",
+     "alinti": "(1) Tasarım Projesi II çalışması kabul edilen ve Tasarım Projesi II sınavını başaran öğrencinin başarı derecesi, hazırladığı çalışma ve sınavdaki başarısı göz önüne alınarak tespit edilir."
+    },
+    {
+     "kime": "Programlar",
+     "kosul": "",
+     "sonuc": "Başarı ölçme-değerlendirme ölçütlerini bölüm kurulu esaslarına göre yürütürler",
+     "istisna": "",
+     "alinti": "Programlar başarı ölçme-değerlendirme ölçütlerini bölüm kurulu esaslarına göre yürütürler."
+    },
+    {
+     "kime": "Tasarım Projesi I ve Tasarım Projesi II'yi başarmak isteyen öğrenci",
+     "kosul": "Tasarım Projesi I ve Tasarım Projesi II'nin başarılmış sayılması",
+     "sonuc": "En az (BB) seviyesinde not alınmış olması gerekir",
+     "istisna": "",
+     "alinti": "(2) Tasarım Projesi I ve Tasarım Projesi II'nin başarılmış sayılabilmesi için en az (BB) seviyesinde not alınmış olması gereklidir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Proje notum BB'den düşerse geçer mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Proje sınavı ve çalışma notuma göre nasıl hesaplanır?",
+     "kural": 1
+    },
+    {
+     "soru": "Notları kimin belirliyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Proje dersi geçmek için en düşük not kaç olmalı?",
+     "kural": 3
+    },
+    {
+     "soru": "Proje çalışmam onaylanmış ve sınavı geçtiyse notumu nasıl bulurlar?",
+     "kural": 1
+    }
+   ]
+  },
+  "tasarim-projesi-esaslar_madde_10": {
+   "hash": "4661c0376050",
+   "etiket": "Madde 10",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Tasarım Projesi I ve Tasarım Projesi II",
+     "kosul": "",
+     "sonuc": "yönlendirilmesi, programlanması, izlenmesi, denetlenmesi, teslim, koşul ve formatı Bölüm Kurulu kararları doğrultusunda düzenlenir",
+     "istisna": "",
+     "alinti": "(1) Tasarım Projesi I ve Tasarım Projesi II'nin yönlendirilmesi, programlanması, izlenmesi, denetlenmesi, teslim, koşul ve formatı Bölüm Kurulu kararları doğrultusunda düzenlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Tasarım projelerimin nasıl takip edileceğini kim belirler?",
+     "kural": 1
+    },
+    {
+     "soru": "Projemin teslim biçimini kim karar verir?",
+     "kural": 1
+    },
+    {
+     "soru": "Tasarım projelerinin koşulları kim tarafından ayarlanır?",
+     "kural": 1
+    },
+    {
+     "soru": "Projemin programını kim düzenler?",
+     "kural": 1
+    },
+    {
+     "soru": "Projemin denetimini kim yapar?",
+     "kural": 1
+    }
+   ]
+  },
+  "tasarim-projesi-esaslar_madde_11": {
+   "hash": "735b0587dea3",
+   "etiket": "Madde 11",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Bölüm Kurulu",
+     "kosul": "Tasarım Projesi I ve Tasarım Projesi II'nin grup çalışması şeklinde yapılacağına karar verildiğinde",
+     "sonuc": "Bölüm Kurul Kararı ile bu projeler grup çalışması olarak yaptırılır",
+     "istisna": "",
+     "alinti": "Bölüm Kurul Kararı ile Tasarım Projesi I ve Tasarım Projesi II grup çalışması şeklinde yaptırılabilir."
+    },
+    {
+     "kime": "Bölüm Kurulu",
+     "kosul": "İstisnai durumlar hariç",
+     "sonuc": "Bir gruptaki öğrenci sayısı asgari iki, azami altı kişidir",
+     "istisna": "Bölüm Kurulunun belirleyeceği istisnai durumlar",
+     "alinti": "Bölüm Kurulunun belirleyeceği istisnai durumlar hariç, bir gruptaki öğrenci sayısı asgari iki azami altı kişidir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Tasarım projelerini grupla mı yapabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Bir projede en az kaç kişi olmalı?",
+     "kural": 2
+    },
+    {
+     "soru": "Bir projede en fazla kaç kişi olabilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Kaç kişilik bir grup kurabilirim?",
+     "kural": 2
+    },
+    {
+     "soru": "Grup projesi yapmak için kim karar verir?",
+     "kural": 1
+    },
+    {
+     "soru": "Kurala uymayan bir grup olabilir mi?",
+     "kural": 2
+    }
+   ]
+  },
+  "tasarim-projesi-esaslar_madde_12": {
+   "hash": "bf106001e56e",
+   "etiket": "Madde 12",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "Bahar yarıyılı sonunda süre uzatımı verilmiş Tasarım Projesi II dışında",
+     "sonuc": "yaz öğretiminde yeni tasarım projesi dersi alınamaz",
+     "istisna": "süre uzatımı verilmiş Tasarım Projesi II",
+     "alinti": "(1) Bahar yarıyılı sonunda süre uzatımı verilmiş Tasarım Projesi II dışında yaz öğretiminde yeni tasarım projesi dersi alınamaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yaz döneminde yeni bir tasarım projesi dersi alabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz okulunda yeni proje dersi kaydı yapabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz döneminde yeni tasarım projesi alıp almayacağımı kim belirliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz döneminde yeni proje dersi almak yasak mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Yaz döneminde yeni tasarım projesi alabilir miyim?",
+     "kural": 1
+    }
+   ]
+  },
+  "tasarim-projesi-esaslar_madde_13": {
+   "hash": "d72b0adaf0a1",
+   "etiket": "Madde 13",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "",
+     "sonuc": "20.7.2000 günlü, 303 sayılı toplantısında kabul edilen “Bitirme Çalışmasının Alınması, Teslimi ve Sınavı Hakkında Senato Esasları” yürürlükten kaldırılmıştır.",
+     "istisna": "",
+     "alinti": "Üniversite senatosunun 20.7.2000 günlü, 303 sayılı toplantısında kabul edilen “Bitirme Çalışmasının Alınması, Teslimi ve Sınavı Hakkında Senato Esasları” yürürlükten kaldırılmıştır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Eski bitirme çalışması kuralı hala geçerli mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Bitirme projesi için eski esaslar mı kullanılıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "2000 yılında kabul edilen bitirme çalışması kuralı iptal mi oldu?",
+     "kural": 1
+    },
+    {
+     "soru": "Diploma projesi alıp teslim etme kuralları değişti mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Eski bitirme sınavı esasları artık geçerli değil mi?",
+     "kural": 1
+    }
+   ]
+  },
+  "tasarim-projesi-esaslar_madde_14": {
+   "hash": "bd353c7e1a4f",
+   "etiket": "Madde 14",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "2020-2021 Eğitim-Öğretim yılından itibaren",
+     "sonuc": "Bu esaslar uygulanmaya başlayacaktır",
+     "istisna": "",
+     "alinti": "bu esaslar, 2020-2021 Eğitim-Öğretim yılından itibaren uygulanmaya başlayacaktır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu kurallar ne zaman başlıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Hangi senat toplantısı bu kuralları onayladı?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu esaslar hangi senenin başında geçerli oluyor?",
+     "kural": 1
+    }
+   ]
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "genel": false,
+  "grup": "Mimarlık Fakültesi",
+  "anahtar": [
+   "tasarım projesi",
+   "diploma projesi",
+   "mimarlık",
+   "önşart",
+   "sınav komisyonu",
+   "grup projesi",
+   "yaz dönemi",
+   "bitirme projesi"
+  ]
+ }
+}

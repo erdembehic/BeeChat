@@ -738,62 +738,48 @@
    ]
   },
   "masterbee-esaslar_madde_17": {
-   "hash": "cc328e3ca3a4",
+   "hash": "fb633ed0faba",
    "etiket": "Madde 17",
-   "baslik": "Sanayi/Sektör Odaklı Bütünleşik Uygulama Stajı (BUS",
+   "baslik": "Sanayi/Sektör Odaklı Bütünleşik Uygulama Stajı (BUS)",
    "kurallar": [
     {
      "kime": "Bütünleşik programdaki lisans ve yüksek lisans öğrencileri",
      "kosul": "",
-     "sonuc": "tez çalışmalarını Sanayi/Sektör Odaklı olarak gerçekleştirebilirler",
+     "sonuc": "Tez çalışmalarını Sanayi/Sektör Odaklı olarak gerçekleştirebilirler",
      "istisna": "",
      "alinti": "Bütünleşik programdaki lisans ve yüksek lisans öğrencileri tez çalışmalarını Sanayi/Sektör Odaklı olarak da gerçekleştirebilirler."
     },
     {
-     "kime": "Bütünleşik programdaki öğrenciler",
+     "kime": "Programdaki uygulama stajları",
      "kosul": "",
-     "sonuc": "uygulama stajları program boyunca toplam 200 işgününe kadar sürebilir",
-     "istisna": "",
-     "alinti": "Bu kapsamdaki uygulama stajları, program boyunca toplam 200 işgününe kadar sürebilir."
-    },
-    {
-     "kime": "Bütünleşik programdaki öğrenciler",
-     "kosul": "",
-     "sonuc": "uygulama stajları lisans programındaki zorunlu stajlar yerine sayılabilir",
-     "istisna": "",
-     "alinti": "Programdaki uygulama stajları, lisans programındaki zorunlu stajlar yerine sayılabilir."
-    },
-    {
-     "kime": "Bütünleşik programdaki öğrenciler",
-     "kosul": "akademik danışmanın aktif olarak içinde bulunması",
-     "sonuc": "bitirme projesi ve yüksek lisans tez çalışmasına yönelik olarak Sanayi/Araştırma Kurumu/Kamu Kurumu ile Üniversite işbirliği çerçevesinde bütünleşik uygulama stajları gerçekleştirilebilir",
-     "istisna": "",
-     "alinti": "Bütünleşik uygulama stajları, öğrencinin akademik danışmanının aktif olarak içinde bulunacağı bitirme projesi ve yüksek lisans tez çalışmasına yönelik olarak Sanayi/Araştırma Kurumu/Kamu Kurumu ile Üniversite işbirliği çerçevesinde gerçekleştirilebilir."
-    },
-    {
-     "kime": "öğrencinin staj yaptığı sanayi/araştırma/kamu kurumu",
-     "kosul": "",
-     "sonuc": "kurum içi bir sorumlu belirlenir",
-     "istisna": "",
-     "alinti": "Öğrencinin staj yaptığı sanayi/araştırma/kamu kurumu tarafından da kurum içi bir sorumlu belirlenir."
-    },
-    {
-     "kime": "Bu kapsamdaki uygulama stajları",
-     "kosul": "",
-     "sonuc": "program boyunca toplam 200 işgününe kadar sürebilir",
+     "sonuc": "Program boyunca toplam 200 işgününe kadar sürebilir",
      "istisna": "",
      "alinti": "Bu kapsamdaki uygulama stajları, program boyunca toplam 200 işgününe kadar sürebilir."
     },
     {
      "kime": "Programdaki uygulama stajları",
      "kosul": "",
-     "sonuc": "lisans programındaki zorunlu stajlar yerine sayılabilir",
+     "sonuc": "Lisans programındaki zorunlu stajlar yerine sayılabilir",
      "istisna": "",
      "alinti": "Programdaki uygulama stajları, lisans programındaki zorunlu stajlar yerine sayılabilir."
     },
     {
      "kime": "Bütünleşik uygulama stajları",
-     "kosul": "öğrencinin akademik danışmanının aktif olarak içinde bulunacağı bitirme projesi ve yüksek lisans tez çalışmasına yönelik olarak Sanayi/Araştırma Kurumu/Kamu Kurumu ile Üniversite işbirliği çerçevesinde",
+     "kosul": "Öğrencinin akademik danışmanının aktif olarak içinde bulunduğu bitirme projesi ve yüksek lisans tez çalışmasına yönelik olarak",
+     "sonuc": "Sanayi/Araştırma Kurumu/Kamu Kurumu ile Üniversite işbirliği çerçevesinde gerçekleştirilebilir",
+     "istisna": "",
+     "alinti": "Bütünleşik uygulama stajları, öğrencinin akademik danışmanının aktif olarak içinde bulunacağı bitirme projesi ve yüksek lisans tez çalışmasına yönelik olarak Sanayi/Araştırma Kurumu/Kamu Kurumu ile Üniversite işbirliği çerçevesinde gerçekleştirilebilir."
+    },
+    {
+     "kime": "Öğrencinin staj yaptığı sanayi/araştırma/kamu kurumu",
+     "kosul": "",
+     "sonuc": "Kurum içi bir sorumlu belirlenir",
+     "istisna": "",
+     "alinti": "Öğrencinin staj yaptığı sanayi/araştırma/kamu kurumu tarafından da kurum içi bir sorumlu belirlenir."
+    },
+    {
+     "kime": "Bütünleşik uygulama stajları",
+     "kosul": "öğrencinin akademik danışmanının aktif olarak içinde bulunduğu bitirme projesi ve yüksek lisans tez çalışmasına yönelik olarak Sanayi/Araştırma Kurumu/Kamu Kurumu ile Üniversite işbirliği çerçevesinde gerçekleştirilmek istendiğinde",
      "sonuc": "gerçekleştirilebilir",
      "istisna": "",
      "alinti": "Bütünleşik uygulama stajları, öğrencinin akademik danışmanının aktif olarak içinde bulunacağı bitirme projesi ve yüksek lisans tez çalışmasına yönelik olarak Sanayi/Araştırma Kurumu/Kamu Kurumu ile Üniversite işbirliği çerçevesinde gerçekleştirilebilir."
@@ -801,11 +787,15 @@
    ],
    "sorular": [
     {
-     "soru": "Stajımı ne kadar sürebilir?",
+     "soru": "Stajımı işyerinde mi yapabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Stajım en fazla kaç gün olabilir?",
      "kural": 2
     },
     {
-     "soru": "Stajım zorunlu stajımın yerine geçer mi?",
+     "soru": "Bu staj zorunlu stajımın yerine geçer mi?",
      "kural": 3
     },
     {
@@ -813,12 +803,8 @@
      "kural": 4
     },
     {
-     "soru": "Staj yerinde kim sorumlu olacak?",
+     "soru": "İşyerinde stajdan sorumlu kim olur?",
      "kural": 5
-    },
-    {
-     "soru": "Tezimi sektörle ilgili yapabilir miyim?",
-     "kural": 1
     }
    ]
   },
@@ -1123,5 +1109,22 @@
    ]
   }
  },
- "baglar": []
+ "baglar": [],
+ "profil": {
+  "genel": false,
+  "grup": "bütünleşik yüksek lisans (masterbee)",
+  "anahtar": [
+   "masterbee",
+   "bütünleşik",
+   "yüksek lisans",
+   "kontenjan",
+   "senato",
+   "staj",
+   "mezuniyet",
+   "danışman",
+   "transkript",
+   "ayrılma",
+   "geçerlilik"
+  ]
+ }
 }

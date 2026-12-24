@@ -4170,9 +4170,9 @@
    ]
   },
   "lisansustu-esaslar_madde_48": {
-   "hash": "3be3070f87aa",
+   "hash": "9fd83e48a674",
    "etiket": "Madde 48",
-   "baslik": "Avrupa kredi transfer sistemi (AKTS",
+   "baslik": "Avrupa kredi transfer sistemi (AKTS)",
    "kurallar": [
     {
      "kime": "diploma eki",
@@ -4182,9 +4182,9 @@
      "alinti": "Diploma eki olarak AKTS kredi sistemi geçerlidir."
     },
     {
-     "kime": "anabilim dalı başkanlığı ve enstitü yönetim kurulu",
-     "kosul": "derslerin AKTS kredileri kesinleşmek istendiğinde",
-     "sonuc": "anabilim dalı başkanlığı kararı ve enstitü yönetim kurulu kararıyla kesinleşir",
+     "kime": "derslerin AKTS kredileri",
+     "kosul": "anabilim dalı başkanlığı kararı ve enstitü yönetim kurulu kararıyla",
+     "sonuc": "kesinleşir",
      "istisna": "",
      "alinti": "Derslerin AKTS kredileri anabilim dalı başkanlığı kararı ve enstitü yönetim kurulu kararıyla kesinleşir."
     },
@@ -4219,27 +4219,27 @@
    ],
    "sorular": [
     {
-     "soru": "Tezli yüksek lisans için kaç AKTS lazım?",
+     "soru": "Tezli yüksek lisans için kaç AKTS kredisi lazım?",
      "kural": 3
     },
     {
-     "soru": "Tezsiz yüksek lisans için kaç kredi gerekir?",
+     "soru": "Tezsiz yüksek lisans için en az kaç kredi gerekir?",
      "kural": 4
     },
     {
-     "soru": "Yüksek lisans bitirip doktora başlasam kaç AKTS lazım olur?",
+     "soru": "Yüksek lisans bitirip doktora başlasam kaç kredi almalıyım?",
      "kural": 5
     },
     {
-     "soru": "Lisans bitirip doğrudan doktora başlasam kaç kredi lazım?",
+     "soru": "Lisans bitirip doğrudan doktora başlasam kaç kredi lazım olur?",
      "kural": 6
     },
     {
-     "soru": "Derslerin AKTS kredisi kimler tarafından kesinleşir?",
+     "soru": "Derslerin AKTS kredileri kimler tarafından kesinleştirilir?",
      "kural": 2
     },
     {
-     "soru": "Diploma ekinde AKTS geçerli mi?",
+     "soru": "Diploma ekimde AKTS kredi sistemi mi geçerli?",
      "kural": 1
     }
    ]
@@ -5457,5 +5457,21 @@
    ]
   }
  },
- "baglar": []
+ "baglar": [],
+ "profil": {
+  "genel": false,
+  "grup": "lisansüstü",
+  "anahtar": [
+   "yüksek lisans",
+   "doktora",
+   "tez",
+   "seminer",
+   "danışman",
+   "jürü",
+   "yeterlik",
+   "kayıt",
+   "başvuru",
+   "mezuniyet"
+  ]
+ }
 }

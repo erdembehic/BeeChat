@@ -1,6 +1,63 @@
 {
  "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ STAJ GENEL ESASLARI",
  "maddeler": {
+  "staj-esaslar_madde_1": {
+   "hash": "8e15738b09ff",
+   "etiket": "Madde 1",
+   "baslik": "Amaç",
+   "kurallar": [
+    {
+     "kime": "Üniversitemiz öğrencileri",
+     "kosul": "11 Temmuz 2016 tarih ve 29767 sayılı Resmi Gazetede yayımlanan İTÜ Lisans Eğitim ve Öğretim Yönetmeliği'nin 15. Maddesinin 5. Fıkrası uyarınca",
+     "sonuc": "zorunlu staja tabi tutulmaktadırlar",
+     "istisna": "",
+     "alinti": "Üniversitemiz öğrencileri, 11 Temmuz 2016 tarih ve 29767 sayılı Resmi Gazetede yayımlanan İTÜ Lisans Eğitim ve Öğretim Yönetmeliği'nin 15. Maddesinin 5. Fıkrası uyarınca zorunlu staja tabi tutulmaktadırlar."
+    },
+    {
+     "kime": "Üniversitemizin önlisans veya lisans eğitimi sırasında staj yapacak öğrenciler",
+     "kosul": "",
+     "sonuc": "zorunlu/zorunlu olmayan staj çalışmaları bu esaslar ile belirlenmiştir",
+     "istisna": "",
+     "alinti": "Üniversitemizin önlisans veya lisans eğitimi sırasında staj yapacak öğrencilerin zorunlu/zorunlu olmayan staj çalışmaları ile yüksek lisans düzeyindeki isteğe bağlı, bütünleşik programda zorunlu olan stajlar, bu esaslar ile belirlenmiştir."
+    },
+    {
+     "kime": "yüksek lisans düzeyindeki öğrenciler",
+     "kosul": "isteğe bağlı, bütünleşik programda",
+     "sonuc": "zorunlu olan stajlar bu esaslar ile belirlenmiştir",
+     "istisna": "",
+     "alinti": "Üniversitemizin önlisans veya lisans eğitimi sırasında staj yapacak öğrencilerin zorunlu/zorunlu olmayan staj çalışmaları ile yüksek lisans düzeyindeki isteğe bağlı, bütünleşik programda zorunlu olan stajlar, bu esaslar ile belirlenmiştir."
+    },
+    {
+     "kime": "Üniversitemiz öğrencileri",
+     "kosul": "Yükseköğretim kurumlarında alınan mesleki bilgilerin uygulanmasını yerinde görmek ve uygulamalara katılmak, formasyonu aldığı mühendislik dalı ile ilişkili mühendislik problemlerini ve çözümlerini takım çalışmalarının içinde yer alarak öğrenmek, mesleki etik çerçevesinde elde edilen sonuçların toplum yararına yazılı ve sözlü olarak sunumu konusunda deneyim sahibi olmaları amaçlanıyorsa",
+     "sonuc": "11 Temmuz 2016 tarih ve 29767 sayılı Resmi Gazetede yayımlanan İTÜ Lisans Eğitim ve Öğretim Yönetmeliği'nin 15. Maddesinin 5. Fıkrası uyarınca zorunlu staja tabi tutulurlar",
+     "istisna": "",
+     "alinti": "Yükseköğretim kurumlarında alınan mesleki bilgilerin uygulanmasını yerinde görmek ve uygulamalara katılmak, formasyonu aldığı mühendislik dalı ile ilişkili mühendislik problemlerini ve çözümlerini takım çalışmalarının içinde yer alarak öğrenmek, mesleki etik çerçevesinde elde edilen sonuçların toplum yararına yazılı ve sözlü olarak sunumu konusunda deneyim sahibi olmalarını sağlamak amaçları ile Üniversitemiz öğrencileri, 11 Temmuz 2016 tarih ve 29767 sayılı Resmi Gazetede yayımlanan İTÜ Lisans Eğitim ve Öğretim Yönetmeliği'nin 15. Maddesinin 5. Fıkrası uyarınca zorunlu staja tabi tutulmaktadırlar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ben staj yapmak zorunlu muyum?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj nasıl yapılır?",
+     "kural": 2
+    },
+    {
+     "soru": "Yüksek lisans öğrencileri staj yapmalı mı?",
+     "kural": 3
+    },
+    {
+     "soru": "Staj zorunlu mu yoksa isteğe bağlı mı?",
+     "kural": 2
+    },
+    {
+     "soru": "Kimler staj yapıyor?",
+     "kural": 1
+    }
+   ]
+  },
   "staj-esaslar_madde_2": {
    "hash": "21df5f447fa1",
    "etiket": "Madde 2",
@@ -323,6 +380,102 @@
     }
    ]
   },
+  "staj-esaslar_madde_9": {
+   "hash": "c7afdb2efcee",
+   "etiket": "Madde 9",
+   "baslik": "Zorunlu Staj Tarihi ve Süreleri",
+   "kurallar": [
+    {
+     "kime": "her öğrenci",
+     "kosul": "zorunlu staj yapmak durumunda",
+     "sonuc": "toplam zorunlu staj süresi en az 30 iş günüdür",
+     "istisna": "",
+     "alinti": "Toplam zorunlu staj süresi en az 30, en fazla 45 iş günüdür."
+    },
+    {
+     "kime": "her öğrenci",
+     "kosul": "zorunlu staj yapmak durumunda",
+     "sonuc": "toplam zorunlu staj süresi en fazla 45 iş günüdür",
+     "istisna": "",
+     "alinti": "Toplam zorunlu staj süresi en az 30, en fazla 45 iş günüdür."
+    },
+    {
+     "kime": "Siber Güvenlik Meslek Yüksekokulu ve İnşaat ve Mimarlık Fakültesi öğrencileri",
+     "kosul": "zorunlu staj yapmak durumunda",
+     "sonuc": "zorunlu staj süresi en fazla 60 iş günüdür",
+     "istisna": "",
+     "alinti": "Siber Güvenlik Meslek Yüksekokulu, İnşaat ve Mimarlık Fakültesi'nde zorunlu staj süresi en fazla 60 iş günüdür."
+    },
+    {
+     "kime": "bölüm staj komisyonları ve Fakülte veya Meslek Yüksek Okulu Yönetim Kurulu",
+     "kosul": "her bölüm için zorunlu staj süresi ve staj türlerine dağılımı belirlenmek istendiğinde",
+     "sonuc": "bölüm staj komisyonlarının uygun görüşü ve Fakülte veya Meslek Yüksek Okulu Yönetim Kurulu kararları ile ayrı ayrı belirlenir",
+     "istisna": "",
+     "alinti": "Zorunlu staj süresi ve bu sürenin yapılacak staj türlerine dağılımı, her bölüm için bölüm staj komisyonlarının uygun görüşü ve Fakülte veya Meslek Yüksek Okulu Yönetim Kurulu kararları ile ayrı ayrı belirlenir."
+    },
+    {
+     "kime": "Denizcilik Fakültesi",
+     "kosul": "mesleki mevzuat ve zorunluluklar nedeniyle",
+     "sonuc": "bu koşula dahil değildir",
+     "istisna": "",
+     "alinti": "Mesleki mevzuat ve zorunluluklar nedeniyle Denizcilik Fakültesi bu koşula dahil değildir."
+    },
+    {
+     "kime": "her öğrenci",
+     "kosul": "mezun olmak istediğinde",
+     "sonuc": "zorunlu staj süresinin tamamlanmış olması gerekmektedir",
+     "istisna": "",
+     "alinti": "Mezun olunabilmesi için zorunlu staj süresinin tamamlanmış olması gerekmektedir"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "toplam zorunlu staj süresi",
+     "sonuc": "en az 30, en fazla 45 iş günüdür",
+     "istisna": "",
+     "alinti": "Toplam zorunlu staj süresi en az 30, en fazla 45 iş günüdür."
+    },
+    {
+     "kime": "Siber Güvenlik Meslek Yüksekokulu, İnşaat ve Mimarlık Fakültesi",
+     "kosul": "zorunlu staj süresi",
+     "sonuc": "en fazla 60 iş günüdür",
+     "istisna": "",
+     "alinti": "Siber Güvenlik Meslek Yüksekokulu, İnşaat ve Mimarlık Fakültesi'nde zorunlu staj süresi en fazla 60 iş günüdür."
+    },
+    {
+     "kime": "bölüm staj komisyonları, Fakülte veya Meslek Yüksek Okulu Yönetim Kurulu",
+     "kosul": "zorunlu staj süresi ve bu sürenin yapılacak staj türlerine dağılımı",
+     "sonuc": "her bölüm için bölüm staj komisyonlarının uygun görüşü ve Fakülte veya Meslek Yüksek Okulu Yönetim Kurulu kararları ile ayrı ayrı belirlenir",
+     "istisna": "",
+     "alinti": "Zorunlu staj süresi ve bu sürenin yapılacak staj türlerine dağılımı, her bölüm için bölüm staj komisyonlarının uygun görüşü ve Fakülte veya Meslek Yüksek Okulu Yönetim Kurulu kararları ile ayrı ayrı belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "En az kaç gün staj yapmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "En fazla kaç gün staj yapabilirim?",
+     "kural": 2
+    },
+    {
+     "soru": "Mimarlık fakültesinde staj süresi en fazla kaç gün olabilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Bölümümdeki staj türleri ve süreleri kim belirler?",
+     "kural": 4
+    },
+    {
+     "soru": "Gemi fakültesi öğrencileri bu staj sınırlarından muaf mı?",
+     "kural": 5
+    },
+    {
+     "soru": "Stajımı bitirmeden mezun olabilir miyim?",
+     "kural": 6
+    }
+   ]
+  },
   "staj-esaslar_madde_10": {
    "hash": "eb89149dbae2",
    "etiket": "Madde 10",
@@ -359,6 +512,149 @@
     {
      "soru": "Staja başlamadan önce hangi dersleri bitirmem gerekiyor?",
      "kural": 2
+    }
+   ]
+  },
+  "staj-esaslar_madde_11": {
+   "hash": "11106672eaf9",
+   "etiket": "Madde 11",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "zorunlu staj süresi",
+     "sonuc": "her defasında en az 10, en fazla 30 iş günü olabilir",
+     "istisna": "",
+     "alinti": "Zorunlu staj süresi, istenen staj alanlarını sağlamak şartı ile her defasında en az 10, en fazla 30 iş günü olabilir."
+    },
+    {
+     "kime": "Siber Güvenlik Meslek Yüksekokulu",
+     "kosul": "zorunlu staj süresi",
+     "sonuc": "en az 42 iş günü ve en fazla 60 iş günüdür",
+     "istisna": "",
+     "alinti": "Siber Güvenlik Meslek Yüksekokulu’nda bu süre en az 42 iş günü ve en fazla 60 iş günüdür."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "staj çalışma takvimi",
+     "sonuc": "haftada en az 3 ve en fazla 6 gün staj yapılabilir",
+     "istisna": "",
+     "alinti": "Staj çalışma takvimi içerisinde haftada en az 3 ve en fazla 6 gün staj yapılabilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "haklı mazeretin varlığı halinde bölüm staj komisyonunun onayı ile",
+     "sonuc": "kalan zorunlu staj süresinin üzerinde; ancak en fazla 30 işgününe kadar staj yapabilir",
+     "istisna": "",
+     "alinti": "Öğrenci, haklı mazeretin varlığı halinde bölüm staj komisyonunun onayı ile kalan zorunlu staj süresinin üzerinde; ancak en fazla 30 işgününe kadar staj yapabilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "kalan zorunlu staj süresinin üzerinde; ancak en fazla 30 işgününe kadar staj yapmak",
+     "sonuc": "zorunlu staj süresi kadar olan kısım zorunlu, diğer kısım ise gönüllü staj olarak kabul edilir",
+     "istisna": "",
+     "alinti": "Bu durumda zorunlu staj süresi kadar olan kısım zorunlu, diğer kısım ise gönüllü staj olarak kabul edilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bu yöndeki talebini iletmek",
+     "sonuc": "mazereti ile birlikte zorunlu staj başvurusunda iletmelidir",
+     "istisna": "",
+     "alinti": "Öğrenci bu yöndeki talebini, mazereti ile birlikte zorunlu staj başvurusunda iletmelidir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Staj en az kaç gün sürmeli?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj en fazla kaç gün olabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Siber Güvenlik Meslek Yüksekokulu'nda staj süresi ne kadar?",
+     "kural": 2
+    },
+    {
+     "soru": "Haftada kaç gün staj yapabilirim?",
+     "kural": 3
+    },
+    {
+     "soru": "Ekstra staj yapabilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Ekstra staj zorunlu mu?",
+     "kural": 5
+    },
+    {
+     "soru": "Ekstra staj nasıl başvurabilirim?",
+     "kural": 6
+    }
+   ]
+  },
+  "staj-esaslar_madde_12": {
+   "hash": "33eb2f023350",
+   "etiket": "Madde 12",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Öğrenciler",
+     "kosul": "Staj günlerinde devamsızlık yapmak",
+     "sonuc": "Staj günlerinin en fazla %10'u kadar devamsızlık yapılabilir",
+     "istisna": "",
+     "alinti": "Öğrenciler staj günlerinin en fazla %10’u kadar devamsızlık yapabilir."
+    },
+    {
+     "kime": "Öğrenciler",
+     "kosul": "DAN kodlu dersler ve bitirme projelerinin ara/final sunum günleri de dahil, sınav ve ders günlerinde staj yapmak",
+     "sonuc": "Staj yapılamamaktadır",
+     "istisna": "",
+     "alinti": "DAN kodlu dersler ve bitirme projelerinin ara/final sunum günleri de dahil, sınav ve ders günlerinde staj yapılamamaktadır."
+    },
+    {
+     "kime": "Öğrenciler",
+     "kosul": "Staj iş günlerinin resmî tatil ve dini bayramların arife günleriyle denk gelmesi",
+     "sonuc": "Denk gelmemesi gerekmektedir",
+     "istisna": "İşyerinin resmî tatillerde çalıştığı belgelenebiliyorsa, adı geçen günlerde de staj yapılması mümkündür",
+     "alinti": "Staj iş günlerinin resmî tatil ve dini bayramların arife günleriyle denk gelmemesi gerekmektedir. Ancak işyerinin resmî tatillerde çalıştığı belgelenebiliyorsa, adı geçen günlerde de staj yapılması mümkündür."
+    },
+    {
+     "kime": "Öğrenciler",
+     "kosul": "Öğrencinin tasarrufunda olmayan ve staj gününün sınav günleri ile çakışması",
+     "sonuc": "Devamsızlığa ilişkin mazeret olarak sayılabilir",
+     "istisna": "",
+     "alinti": "Öğrencinin tasarrufunda olmayan ve staj gününün sınav günleri ile çakıştığı haller, devamsızlığa ilişkin mazeret olarak sayılabilir."
+    },
+    {
+     "kime": "Bölüm staj komisyonları",
+     "kosul": "",
+     "sonuc": "Devamsızlığa ilişkin ek mazeret hallerini belirlemeye yetkilidir",
+     "istisna": "",
+     "alinti": "Devamsızlığa ilişkin ek mazeret hallerini belirlemeye bölüm staj komisyonları yetkilidir"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Stajda kaç gün devamsız olabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınav günlerinde staj yapabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Tatil günlerinde staja devam edebilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Sınavla çakışan staj gününü mazeret olarak gösterebilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Ek mazeret kriterlerini kim belirler?",
+     "kural": 5
     }
    ]
   },
@@ -455,6 +751,373 @@
     }
    ]
   },
+  "staj-esaslar_madde_15": {
+   "hash": "eafd0302d31f",
+   "etiket": "Madde 15",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "ön lisans, lisans ve yüksek lisans öğrencileri",
+     "kosul": "Sanayi/Sektör Odaklı Ön Lisans-Lisans-Yüksek Lisans Programı kapsamında uzun dönemli staj çalışması yapıyorsa",
+     "sonuc": "bu staj çalışması zorunlu staj yerine sayılır",
+     "istisna": "",
+     "alinti": "Sanayi/Sektör Odaklı Ön Lisans-Lisans-Yüksek Lisans Programı kapsamında ön lisans, lisans ve yüksek lisans öğrencilerinin uzun dönemli staj çalışmaları, zorunlu staj yerine sayılır."
+    },
+    {
+     "kime": "Rektörlük ve Sanayi/Sektör Kuruluşu",
+     "kosul": "bu staj çalışmaları için",
+     "sonuc": "protokol yapılır",
+     "istisna": "",
+     "alinti": "Bu staj çalışmaları için Rektörlük ile Sanayi/Sektör Kuruluşu arasında protokol yapılır."
+    },
+    {
+     "kime": "ön lisans ve lisans seviyesinde öğrenciler",
+     "kosul": "bu kuruluşlarda staj yapacaksa",
+     "sonuc": "ilişki bölüm staj komisyonu ve Fakülte veya Meslek Yüksek Okulu yöneticisi tarafından sözleşme düzenlenir",
+     "istisna": "",
+     "alinti": "Bu kuruluşlarda yapılacak stajlar için her öğrenci özelinde; ön lisans ve lisans seviyesinde öğrenciler için ilgili bölüm staj komisyonu ve Fakülte veya Meslek Yüksek Okulu yöneticisi tarafından, lisansüstü öğrenciler için ise ilgili Enstitü tarafından sözleşme düzenlenir."
+    },
+    {
+     "kime": "lisansüstü öğrenciler",
+     "kosul": "bu kuruluşlarda staj yapacaksa",
+     "sonuc": "ilişki Enstitü tarafından sözleşme düzenlenir",
+     "istisna": "",
+     "alinti": "lisansüstü öğrenciler için ise ilgili Enstitü tarafından sözleşme düzenlenir."
+    },
+    {
+     "kime": "Enstitü",
+     "kosul": "ilgili anabilim dalı önerisi sonrasında",
+     "sonuc": "lisansüstü öğrencilerin stajlarına ilişkin sözleşmeyi onaylar",
+     "istisna": "",
+     "alinti": "Lisansüstü öğrencilerin stajlarına ilişkin sözleşmeleri, ilgili anabilim dalı önerisi sonrasında Enstitü onaylar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Stajımı nerede yapabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Stajım zorunlu staj olarak sayılır mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Sözleşmeyi kim düzenler?",
+     "kural": 3
+    },
+    {
+     "soru": "Yüksek lisans öğrencisi için sözleşmeyi kim onaylar?",
+     "kural": 5
+    },
+    {
+     "soru": "Protokol kimle yapılır?",
+     "kural": 2
+    }
+   ]
+  },
+  "staj-esaslar_madde_16": {
+   "hash": "d75d244cf418",
+   "etiket": "Madde 16",
+   "baslik": "Uzun Dönem Stajı",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "üniversite ile iş birliği anlaşması imzalanmış olan kurumlarda",
+     "sonuc": "uzun dönem staj yapabilir",
+     "istisna": "",
+     "alinti": "Öğrenciler, üniversitemiz ile iş birliği anlaşması imzalanmış olan kurumlarda uzun dönem staj yapabilir."
+    },
+    {
+     "kime": "Fakülte Dekanlıkları veya Meslek Yüksek Okulu Müdürü",
+     "kosul": "uzun dönem staja ilişkin yapılacak anlaşmalara ilişkin teklif, ilgili bölüm staj komisyonundan görüş alınarak",
+     "sonuc": "sunulur",
+     "istisna": "",
+     "alinti": "Uzun dönem staja ilişkin yapılacak anlaşmalara ilişkin teklif, ilgili bölüm staj komisyonundan görüş alınarak Fakülte Dekanlıkları veya Meslek Yüksek Okulu Müdürü tarafından sunulur."
+    },
+    {
+     "kime": "Rektörlük Makamı",
+     "kosul": "sunulan anlaşma teklifi, Kariyer ve Staj Merkezi ile Hukuk Müşavirliği'nin görüşü alınarak",
+     "sonuc": "onaylanır",
+     "istisna": "",
+     "alinti": "Sunulan anlaşma teklifi, Kariyer ve Staj Merkezi ile Hukuk Müşavirliği'nin görüşü alınarak Rektörlük Makamınca onaylanır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yapacak çalışmanın öğrencinin öğrenim görmekte olduğu programla ilişkili bir meslek bakımından deneyim kazandıracak nitelikte olması",
+     "sonuc": "uzun dönem staj yapabilir",
+     "istisna": "",
+     "alinti": "Öğrencilerin uzun dönem staj yapabilmeleri için, yapacakları çalışmanın öğrencinin öğrenim görmekte olduğu programla ilişkili bir meslek bakımından deneyim kazandıracak nitelikte olması gerekmektedir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "uzun dönem staj ikinci sınıfın sonunda, en az kırk beş iş günü olmak üzere, tüm eğitim dönemi boyunca devam edecek şekilde yapılmak isteniyorsa",
+     "sonuc": "yapılabilir",
+     "istisna": "",
+     "alinti": "Uzun dönem staj ikinci sınıfın sonunda, en az kırk beş iş günü olmak üzere, tüm eğitim dönemi boyunca devam edecek şekilde yapılabilir."
+    },
+    {
+     "kime": "uzun dönem staj yapan öğrenci",
+     "kosul": "zorunlu bölüm stajlarının gereklerini yerine getirmesi ve staj raporunu sunması",
+     "sonuc": "Bölüm Staj Komisyonu’nun takdirinde olmak üzere, zorunlu bölüm stajından muaf tutulabilir",
+     "istisna": "",
+     "alinti": "Uzun dönem staj yapan öğrenci, zorunlu bölüm stajlarının gereklerini yerine getirmesi ve staj raporunu sunması halinde; Bölüm Staj Komisyonu’nun takdirinde olmak üzere, zorunlu bölüm stajından muaf tutulabilir."
+    },
+    {
+     "kime": "Kariyer ve Staj Merkezi",
+     "kosul": "Üniversite ile Kurum arasında yapılan anlaşma hükümleri gözetilerek",
+     "sonuc": "uzun dönem stajların başvuru, başlangıç, devam ve bitişine ilişkin tüm süreç yürütülür",
+     "istisna": "",
+     "alinti": "Uzun dönem stajların başvuru, başlangıç, devam ve bitişine ilişkin tüm süreç, Üniversite ile Kurum arasında yapılan anlaşma hükümleri gözetilerek Kariyer ve Staj Merkezi tarafından yürütülür."
+    },
+    {
+     "kime": "uzun dönem staj yapan öğrenci",
+     "kosul": "zorunlu bölüm stajlarının gereklerini yerine getirmesi ve staj raporunu sunması",
+     "sonuc": "Bölüm Staj Komisyonu’nun takdirinde olmak üzere, zorunlu bölüm stajından muaf tutulabilir",
+     "istisna": "",
+     "alinti": "ii) Uzun dönem staj yapan öğrenci, zorunlu bölüm stajlarının gereklerini yerine getirmesi ve staj raporunu sunması halinde; Bölüm Staj Komisyonu’nun takdirinde olmak üzere, zorunlu bölüm stajından muaf tutulabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "İkinci sınıfı bitirdikten sonra ne kadar süre staj yapabilirim?",
+     "kural": 5
+    },
+    {
+     "soru": "Uzun staj yaparsam zorunlu stajdan kurtulabilir miyim?",
+     "kural": 6
+    },
+    {
+     "soru": "Staj başvurularını kim yapıyor?",
+     "kural": 7
+    },
+    {
+     "soru": "Herhangi bir yerde staj yapabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj teklifini kim onaylıyor?",
+     "kural": 3
+    }
+   ]
+  },
+  "staj-esaslar_madde_17": {
+   "hash": "5a66badac71a",
+   "etiket": "Madde 17",
+   "baslik": "Erasmus Stajı ve Yurtdışı Stajları",
+   "kurallar": [
+    {
+     "kime": "Erasmus staj hibesi hakkı kazanan öğrenci",
+     "kosul": "Erasmus stajı yapmak istediğinde",
+     "sonuc": "Erasmus Birimi tarafından hazırlanan sözleşmesinin Bölüm Staj Komisyonu ve Bölüm Erasmus Koordinatörü tarafından onaylanıp, Fakülte veya Meslek Yüksek Okulu Yönetim Kurulu tarafından kabul edilmesi gerekir",
+     "istisna": "",
+     "alinti": "Erasmus staj hibesi hakkı kazanan öğrencinin, Erasmus Birimi tarafından hazırlanan sözleşmesi, Bölüm Staj Komisyonu ve Bölüm Erasmus Koordinatörünce onaylanıp, Fakülte veya Meslek Yüksek Okulu Yönetim Kurulu tarafından kabul edilmelidir."
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Staj sigorta işlemleri sırasında",
+     "sonuc": "Erasmus Birimi tarafından onaylanmış ve karşı kurumca imzalanmış sözleşme dikkate alınarak gerekli olan yurtdışı sigorta süreçleri ile staja ilişkin diğer süreçler Üniversitemizin Erasmus Ofisi tarafından ayrıca açıklanır",
+     "istisna": "",
+     "alinti": "Öğrencinin staj sigorta işlemlerinde, Erasmus Birimi tarafından onaylanmış ve karşı kurumca imzalanmış sözleşme dikkate alınarak gerekli olan yurtdışı sigorta süreçleri ile staja ilişkin diğer süreçler Üniversitemizin Erasmus Ofisi tarafından ayrıca açıklanır."
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "SGK sisteminden yapılan sigortalar yurtdışını kapsamadığı için Erasmus stajı veya isteğe bağlı olarak yurtdışında yapmak istediği staj için gideceği ülkede",
+     "sonuc": "Geçerliliği olan özel sigorta yaptırması gerekir",
+     "istisna": "",
+     "alinti": "SGK sisteminden yapılan sigortalar yurtdışını kapsamamakta olup gerek Erasmus stajları gerekse öğrencinin isteğine bağlı olarak yurtdışında yapmak istediği stajlar için gidecek olduğu ülkede geçerliliği olan özel sigorta yaptırması gerekmektedir."
+    },
+    {
+     "kime": "Erasmus veya isteğe bağlı olarak yurtdışında gerçekleştirilecek stajlar",
+     "kosul": "Üniversite tarafından sigortaları yapılamayacağı için",
+     "sonuc": "Portal sistemine kaydedilmeyecekler",
+     "istisna": "",
+     "alinti": "Erasmus veya isteğe bağlı olarak yurtdışında gerçekleştirilecek stajların sigortaları üniversitemiz tarafından yapılamayacağından bu stajlar portal sistemine kaydedilmeyecek olup"
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Zorunlu staj olarak sayılması istenildiğinde",
+     "sonuc": "Fakültesine veya meslek yüksek okuluna staj kabul belgesi ve iş sözleşmeleri, sigorta yaptırdığına dair belge, pasaport fotokopisi, staj raporu ve varsa fakülte staj komisyonu tarafından talep edilen diğer belgeler ile başvurabilir",
+     "istisna": "",
+     "alinti": "bu stajlar portal sistemine kaydedilmeyecek olup zorunlu staj olarak sayılmasının istenmesi durumunda öğrenci firmadan alacağı staj tarihlerini de içeren staj kabul belgesi ve iş sözleşmeleri, sigorta yaptırdığına dair belge, pasaport fotokopisi, staj raporu ve varsa fakülte staj komisyonu tarafından talep edilen diğer belgeler ile fakültesine veya meslek yüksek okuluna başvurabilir."
+    },
+    {
+     "kime": "Erasmus staj hibesi hakkı kazanan öğrenci",
+     "kosul": "Erasmus stajı yapmak istediğinde",
+     "sonuc": "Erasmus Birimi tarafından hazırlanan sözleşme, Bölüm Staj Komisyonu ve Bölüm Erasmus Koordinatörünce onaylanıp, Fakülte veya Meslek Yüksek Okulu Yönetim Kurulu tarafından kabul edilmelidir",
+     "istisna": "",
+     "alinti": "Erasmus staj hibesi hakkı kazanan öğrencinin, Erasmus Birimi tarafından hazırlanan sözleşmesi, Bölüm Staj Komisyonu ve Bölüm Erasmus Koordinatörünce onaylanıp, Fakülte veya Meslek Yüksek Okulu Yönetim Kurulu tarafından kabul edilmelidir."
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "SGK sisteminden yapılan sigortalar yurtdışını kapsamadığı için Erasmus stajı veya isteğe bağlı olarak yurtdışında yapmak istediği staj için gideceği ülkede",
+     "sonuc": "Geçerliliği olan özel sigorta yaptırması gerekmektedir",
+     "istisna": "",
+     "alinti": "SGK sisteminden yapılan sigortalar yurtdışını kapsamamakta olup gerek Erasmus stajları gerekse öğrencinin isteğine bağlı olarak yurtdışında yapmak istediği stajlar için gidecek olduğu ülkede geçerliliği olan özel sigorta yaptırması gerekmektedir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Erasmus stajı yapmak için hangi belgeleri onaylatmam lazım?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurtdışı staj için sigortamı kim hazırlıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "SGK sigortam yurtdışında geçerli mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Yurtdışı stajımı sisteme kaydedebilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Yurtdışı stajımı zorunlu staj olarak nasıl kabul ettirebilirim?",
+     "kural": 5
+    }
+   ]
+  },
+  "staj-esaslar_madde_18": {
+   "hash": "28b59ccc2fac",
+   "etiket": "Madde 18",
+   "baslik": "Gönüllü/Zorunlu Olmayan Staj",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "yapılacak çalışmanın, öğrencinin öğrenim görmekte olduğu programla ilgili uygulama deneyimlerini arttıracak nitelikte olması",
+     "sonuc": "öğrenci, gönüllü staj yapabilir",
+     "istisna": "",
+     "alinti": "Yapılacak çalışmanın, öğrencinin öğrenim görmekte olduğu programla ilgili uygulama deneyimlerini arttıracak nitelikte olması halinde öğrenci, gönüllü staj yapabilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "gönüllü staj tek seferde veya bölünerek yapılacak",
+     "sonuc": "en az 10, en fazla 50 iş günü olacaktır",
+     "istisna": "",
+     "alinti": "Gönüllü staj en az 10, en fazla 50 iş günü olacak şekilde tek seferde veya bölünerek yapılabilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "tüm eğitim dönemi boyunca",
+     "sonuc": "en fazla 50 iş günü gönüllü staj yapma hakkı bulunmaktadır",
+     "istisna": "",
+     "alinti": "Bir öğrencinin tüm eğitim dönemi boyunca en fazla 50 iş günü gönüllü staj yapma hakkı bulunmaktadır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "kural olarak zorunlu stajlar tamamlanmamışsa",
+     "sonuc": "gönüllü staj yapılamaz",
+     "istisna": "Ulusal Staj, İTÜ Masterbee Programları ve Siber Güvenlik Meslek Yüksekokulu uhdesinde staj yapacak öğrenciler ile İstanbul Teknik Üniversitesi ile New York Eyalet Üniversitesi, Moda Teknoloji Enstitüsü (Fashion Institute of Technology – FIT) arasında yapılan Uluslararası Ortak Lisans Diploma Programı öğrencileri, programların akademik yapısı gereği zorunlu stajlarını tamamlamadan gönüllü staj yapabilirler. Ayrıca istisnai durumlarda, gönüllü staj yapılacak kurumun niteliği ve stajın içeriği göz önünde bulundurularak, zorunlu stajlar tamamlanmadan gönüllü staj yapılamayacağı kuralına istisna tanınabilir.",
+     "alinti": "Kural olarak zorunlu stajlar tamamlanmadan gönüllü staj yapılamaz. Ancak Ulusal Staj, İTÜ Masterbee Programları ve Siber Güvenlik Meslek Yüksekokulu uhdesinde staj yapacak öğrenciler ile İstanbul Teknik Üniversitesi ile New York Eyalet Üniversitesi, Moda Teknoloji Enstitüsü (Fashion Institute of Technology – FIT) arasında yapılan Uluslararası Ortak Lisans Diploma Programı öğrencileri, programların akademik yapısı gereği zorunlu stajlarını tamamlamadan gönüllü staj yapabilirler. Ayrıca istisnai durumlarda, gönüllü staj yapılacak kurumun niteliği ve stajın içeriği göz önünde bulundurularak, zorunlu stajlar tamamlanmadan gönüllü staj yapılamayacağı kuralına istisna tanınabilir."
+    },
+    {
+     "kime": "ilişki staj bölüm komisyonu",
+     "kosul": "istisnai durumlarda gönüllü staj yapılacak kurumun niteliği ve stajın içeriği göz önünde bulundurularak zorunlu stajlar tamamlanmadan gönüllü staj yapılması isteniyorsa",
+     "sonuc": "istisnanın kabulüne ilişkin takdir ve değerlendirme hakkı, ilgili staj bölüm komisyonuna aittir",
+     "istisna": "",
+     "alinti": "İstisnanın kabulüne ilişkin takdir ve değerlendirme hakkı, ilgili staj bölüm komisyonuna aittir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "gönüllü staj başvurusu",
+     "sonuc": "en geç staj başlangıç tarihinden on beş gün önce Portal üzerinden yapılır",
+     "istisna": "",
+     "alinti": "Gönüllü staj başvurusu en geç staj başlangıç tarihinden on beş gün önce Portal üzerinden yapılır."
+    },
+    {
+     "kime": "bölüm staj komisyonları",
+     "kosul": "staj başvurusuna ilişkin belgeler değerlendirilecek",
+     "sonuc": "değerlendirilir",
+     "istisna": "",
+     "alinti": "Staj başvurusuna ilişkin belgeler bölüm staj komisyonlarınca değerlendirilir."
+    },
+    {
+     "kime": "halihazırda bir işte sigortalı olarak çalışan öğrenci",
+     "kosul": "aynı döneme denk gelen süreler içinde",
+     "sonuc": "gönüllü staj yapamaz",
+     "istisna": "",
+     "alinti": "Halihazırda bir işte sigortalı olarak çalışan öğrenci, aynı döneme denk gelen süreler içinde gönüllü staj yapamaz"
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "gönüllü staj süresince 5510 sayılı Kanun’un 5’inci maddesinin (b) fıkrası hükmü gereğince",
+     "sonuc": "iş kazası ve meslek hastalığı sigortası primleri karşılanır",
+     "istisna": "",
+     "alinti": "Gönüllü staj süresince 5510 sayılı Kanun’un 5’inci maddesinin (b) fıkrası hükmü gereğince iş kazası ve meslek hastalığı sigortası primleri Üniversite tarafından karşılanır."
+    },
+    {
+     "kime": "bölüm staj komisyonları",
+     "kosul": "gönüllü stajlarda",
+     "sonuc": "staj raporunun talep edilip edilmeyeceğine dair karar verir",
+     "istisna": "",
+     "alinti": "Gönüllü stajlarda staj raporunun talep edilip edilmeyeceğine dair karar, bölüm staj komisyonlarına aittir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "gönüllü staj başladıktan sonra geçerli mazereti olmadan stajını bitirmezse",
+     "sonuc": "sigorta kaydı açılan ve onay aldığı gün kadar gönüllü staj hakkını kullanmış sayılır",
+     "istisna": "",
+     "alinti": "Gönüllü staj başladıktan sonra geçerli mazereti olmadan stajını bitirmeyen öğrenci, sigorta kaydı açılan ve onay aldığı gün kadar gönüllü staj hakkını kullanmış sayılır"
+    },
+    {
+     "kime": "",
+     "kosul": "diğer konularda",
+     "sonuc": "genel hükümler uygulanır",
+     "istisna": "",
+     "alinti": "Diğer konularda genel hükümler uygulanır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "zorunlu stajlar tamamlanmamışsa",
+     "sonuc": "gönüllü staj yapılamaz",
+     "istisna": "",
+     "alinti": "Kural olarak zorunlu stajlar tamamlanmadan gönüllü staj yapılamaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Gönüllü staj yapabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Gönüllü staj en az kaç gün olmalı?",
+     "kural": 2
+    },
+    {
+     "soru": "Gönüllü staj en fazla kaç gün olabilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Tüm okul süresi boyunca en fazla kaç gün gönüllü staj yapabilirim?",
+     "kural": 3
+    },
+    {
+     "soru": "Zorunlu stajımı bitirmeden gönüllü staj yapabilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Staj başvurusunu ne zaman yapmalıyım?",
+     "kural": 6
+    },
+    {
+     "soru": "Sigortalı olarak çalışıyorum, gönüllü staj yapabilir miyim?",
+     "kural": 8
+    },
+    {
+     "soru": "Gönüllü staj yaparken sigorta primini kim öder?",
+     "kural": 9
+    },
+    {
+     "soru": "Staj raporu vermem gerekir mi?",
+     "kural": 10
+    },
+    {
+     "soru": "Stajı bitirmezsem hakkımın tükenmesi olur mu?",
+     "kural": 11
+    }
+   ]
+  },
   "staj-esaslar_madde_19": {
    "hash": "7206ba70c5b4",
    "etiket": "Madde 19",
@@ -490,7 +1153,1440 @@
      "kural": 1
     }
    ]
+  },
+  "staj-esaslar_madde_22": {
+   "hash": "b2cfbe76d7dc",
+   "etiket": "Madde 22",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Öğrenciler",
+     "kosul": "kendilerinin buldukları ve Bölüm Staj Komisyonunca uygun görülen işyerlerinde",
+     "sonuc": "stajlarını yaparlar",
+     "istisna": "",
+     "alinti": "Öğrenciler, kendilerinin buldukları ve Bölüm Staj Komisyonunca uygun görülen işyerlerinde stajlarını yaparlar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Benim bulduğum işyerinde staj yapabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj yeri seçerken Bölüm Staj Komisyonunun onayı gerekir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Kendi bulduğum işyeri uygun görülmezse ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj yeri ben mi buluyorum yoksa bölüm mü?",
+     "kural": 1
+    },
+    {
+     "soru": "Bölüm Staj Komisyonu işyerini onaylamalı mı?",
+     "kural": 1
+    }
+   ]
+  },
+  "staj-esaslar_madde_23": {
+   "hash": "75525e684453",
+   "etiket": "Madde 23",
+   "baslik": "Staj Aşamaları",
+   "kurallar": [
+    {
+     "kime": "öğrenciler",
+     "kosul": "tüm stajlarda",
+     "sonuc": "staj süreçleri ve sigorta işlemleri, Kariyer ve Staj Merkezi web sayfasında ilan edilen şekilde yürütülür",
+     "istisna": "",
+     "alinti": "Öğrencilerin yapacakları tüm stajlarda staj süreçleri ve sigorta işlemleri, Kariyer ve Staj Merkezi web sayfasında (https://ikm.itu.edu.tr/staj- merkezi/ ) ilan edilen şekilde yürütülür."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "istisnai durumlarda bölüm onayıyla ve SGK mevzuatı açısından sorun teşkil etmemek koşuluyla",
+     "sonuc": "ek süre tanınabilir",
+     "istisna": "bölüm onayı ve SGK mevzuatı açısından sorun teşkil etmemek",
+     "alinti": "İstisnai durumlarda bölüm onayıyla ve SGK mevzuatı açısından sorun teşkil etmemek koşuluyla, ek süre tanınabilir"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Stajımı nasıl yapmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Sigortamı nasıl yaptırırım?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj süremi uzatabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Bölümüm onaylarsa staj süremi uzatabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Staj süremi uzatmak için ne şartı aranır?",
+     "kural": 2
+    },
+    {
+     "soru": "Staj işlemleri nerede ilan ediliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj süremi uzatabilir miyim?",
+     "kural": 2
+    }
+   ]
+  },
+  "staj-esaslar_madde_24": {
+   "hash": "fe6e3721f61f",
+   "etiket": "Madde 24",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Bölüm Staj Komisyonu",
+     "kosul": "",
+     "sonuc": "öneri sunar",
+     "istisna": "",
+     "alinti": "Bölüm Staj Komisyonu'nun önerisi"
+    },
+    {
+     "kime": "Fakülte veya Meslek Yüksek Okulu Kurulu",
+     "kosul": "",
+     "sonuc": "onay verir",
+     "istisna": "",
+     "alinti": "Fakülte veya Meslek Yüksek Okulu Kurulu'nun onayı ile yürürlüğe girecek olan Bölüm Staj Ek Esaslarıyla belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Staj nerede yapılır?",
+     "kural": null
+    },
+    {
+     "soru": "Staj ne kadar sürer?",
+     "kural": null
+    },
+    {
+     "soru": "Staj önce şartı var mı?",
+     "kural": null
+    },
+    {
+     "soru": "Staj ne işe yarar?",
+     "kural": null
+    },
+    {
+     "soru": "Staj kim tarafından onaylanır?",
+     "kural": 2
+    }
+   ]
+  },
+  "staj-esaslar_madde_25": {
+   "hash": "3d3b26d7a71c",
+   "etiket": "Madde 25",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "her staj çalışmasından sonra",
+     "sonuc": "stajda yapılan çalışmaları anlatan staj raporu hazırlanır",
+     "istisna": "",
+     "alinti": "Her staj çalışmasından sonra, öğrenci tarafından stajda yapılan çalışmaları anlatan staj raporu hazırlanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Staj bittiğinde ne yapmam lazım?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj raporu kim tarafından hazırlanıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj raporunda ne anlatılmalı?",
+     "kural": 1
+    },
+    {
+     "soru": "Her stajdan sonra mı rapor yazıyorum?",
+     "kural": 1
+    }
+   ]
+  },
+  "staj-esaslar_madde_26": {
+   "hash": "61baf44dfd7f",
+   "etiket": "Madde 26",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "staj yapan öğrenci",
+     "kosul": "",
+     "sonuc": "staj raporu kapak, içindekiler, giriş, firma hakkında bilgiler, günlük raporlar, sonuç ve ekler bölümlerinden oluşur",
+     "istisna": "",
+     "alinti": "Staj raporu aşağıda belirtilen bölümlerden oluşur: 1. Kapak, 2. İçindekiler, 3. Giriş, 4. Firma Hakkında Bilgiler, 5. Günlük Raporlar, 6. Sonuç ve Ekler (öğrenci staj sözleşmesi, staj başvuru formu (EK1), staj çalışma takvimi, staj başlangıç formu (EK2) ve staj bitiş formu (EK3)"
+    },
+    {
+     "kime": "staj yapan öğrenci",
+     "kosul": "",
+     "sonuc": "staj raporu ve ek belgeler Portala yüklenmelidir",
+     "istisna": "",
+     "alinti": "Staj raporu ve ek belgelerin Portala yüklenmesi gerekmektedir."
+    },
+    {
+     "kime": "staj yapan öğrenci",
+     "kosul": "yaz döneminde yapılan stajlar",
+     "sonuc": "staj raporu akademik yılın başlama tarihinden itibaren en fazla bir ay içerisinde teslim edilmelidir",
+     "istisna": "",
+     "alinti": "Staj raporlarının teslimi; yaz döneminde yapılan stajlar için, akademik yılın başlama tarihinden itibaren en fazla bir ay içerisinde, dönem içi stajlarda staj bitimini takip eden 15 gün içerisinde gerçekleştirilmelidir."
+    },
+    {
+     "kime": "staj yapan öğrenci",
+     "kosul": "dönem içi stajlar",
+     "sonuc": "staj raporu staj bitimini takip eden 15 gün içerisinde teslim edilmelidir",
+     "istisna": "",
+     "alinti": "... dönem içi stajlarda staj bitimini takip eden 15 gün içerisinde gerçekleştirilmelidir."
+    },
+    {
+     "kime": "staj yapan öğrenci",
+     "kosul": "yaz döneminde akademik yıl başlama tarihinden itibaren bir ay süresine uyulmaması veya dönem içi stajlarda staj bitimini takip eden 15 gün süresine uyulmaması",
+     "sonuc": "takdir ve değerlendirme hakkı staj bölüm komisyonlarında olmak üzere, staj ve staj raporu reddedilir",
+     "istisna": "",
+     "alinti": "Bu sürelere uyulmaması, takdir ve değerlendirme hakkı staj bölüm komisyonlarında olmak üzere, stajı ve staj raporunu red gerekçesidir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Staj raporunu ne zaman teslim etmem lazım?",
+     "kural": 3
+    },
+    {
+     "soru": "Staj bittikten sonra kaç gün içinde raporu vermek gerekiyor?",
+     "kural": 4
+    },
+    {
+     "soru": "Raporu zamanında teslim etmezsem ne olur?",
+     "kural": 5
+    },
+    {
+     "soru": "Staj raporunun içeriği nelerden oluşuyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj raporunu nereye yüklemem gerekiyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Yaz stajının raporunu hangi tarihe kadar vermek zorundayım?",
+     "kural": 3
+    }
+   ]
+  },
+  "staj-esaslar_madde_27": {
+   "hash": "1ae4a319d6d6",
+   "etiket": "Madde 27",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "mezuniyet aşamasındaki öğrenci",
+     "kosul": "akademik takvimde belirtilen staj son giriş tarihinden en geç 15 gün önce staj raporunu teslim etmek zorundadır",
+     "sonuc": "staj raporu teslimi",
+     "istisna": "",
+     "alinti": "Mezuniyet aşamasındaki öğrencilerin akademik takvimde belirtilen staj son giriş tarihinden en geç 15 gün önce staj raporunu teslim etmiş olması zorunludur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Staj raporunu en geç ne zaman vermem lazım?",
+     "kural": 1
+    },
+    {
+     "soru": "Bitirme sınıfındayken staj raporunu teslim etme süresi ne kadar?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj bitiş tarihinden kaç gün önce raporu teslim etmem gerekiyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Mezun olmadan önce staj raporunu teslim etmek zorunlu mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj raporunu teslim etme son tarihi kim belirliyor?",
+     "kural": 1
+    }
+   ]
+  },
+  "staj-esaslar_madde_28": {
+   "hash": "74aedcfbca67",
+   "etiket": "Madde 28",
+   "baslik": "Staj Raporu",
+   "kurallar": [
+    {
+     "kime": "staj yapan",
+     "kosul": "",
+     "sonuc": "staj raporu madde 30’da verilen formata uygun hazırlanmalıdır",
+     "istisna": "",
+     "alinti": "Staj raporu madde 30’da verilen formata uygun hazırlanmalıdır."
+    },
+    {
+     "kime": "bölümler",
+     "kosul": "mesleki mevzuat zorunlulukları nedeniyle ekleme yapılması gerekiyorsa",
+     "sonuc": "eklemelere Bölüm Staj esaslarında yer verilir",
+     "istisna": "",
+     "alinti": "Bölümler tarafından mesleki mevzuat zorunlulukları nedeniyle yapılması gereken eklemelere, Bölüm Staj esaslarında yer verilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Staj raporunu nasıl hazırlamalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj raporu için hangi formata uygun olmalı?",
+     "kural": 1
+    },
+    {
+     "soru": "Bölümüm staj raporuna ekleme yapabilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Bölüm staj esaslarında neye yer verir?",
+     "kural": 2
+    },
+    {
+     "soru": "Staj raporu formatı kim tarafından belirlenir?",
+     "kural": 1
+    }
+   ]
+  },
+  "staj-esaslar_madde_29": {
+   "hash": "71890cdfc5d2",
+   "etiket": "Madde 29",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "staj raporu yazılırken",
+     "sonuc": "rapor Türkçe veya İngilizce dilinde yazılır",
+     "istisna": "",
+     "alinti": "Staj raporu yazımında kullanılacak dil Türkçe veya İngilizcedir."
+    },
+    {
+     "kime": "kendi olanakları ile yurtdışında staj yapan öğrenci",
+     "kosul": "staj raporu Türkçe veya İngilizceden herhangi birinde yazılmamış ise",
+     "sonuc": "staj raporu yeminli bürolar tarafından Türkçeye tercüme ettirilerek teslim edilir",
+     "istisna": "",
+     "alinti": "Kendi olanakları ile yurtdışında staj yapan öğrencinin staj raporu yukarıda belirtilen dillerden herhangi birinde yazılmamış ise, staj raporunu yeminli bürolar tarafından Türkçeye tercüme ettirerek teslim etmesi gerekmektedir."
+    },
+    {
+     "kime": "%100 İngilizce programlarda eğitim alan öğrenci",
+     "kosul": "staj raporu İngilizce olarak hazırlanmamışsa",
+     "sonuc": "rapora geniş bir İngilizce özet (en az 5 sayfa) koyulur",
+     "istisna": "",
+     "alinti": "%100 İngilizce programlarda eğitim alan öğrenciler staj raporlarını eğer İngilizce olarak hazırlamamışlarsa, rapora geniş bir İngilizce özet (en az 5 sayfa) koyulması zorunludur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Staj raporumu hangi dillerde yazabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurtdışında kendi masraflarıma staj yapsam raporu Türkçe mi çevirmem lazım?",
+     "kural": 2
+    },
+    {
+     "soru": "İngilizce programda okuyorum ama raporu Türkçe yazsam ne olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Raporun İngilizce özeti kaç sayfa olmalı?",
+     "kural": 3
+    },
+    {
+     "soru": "Yeminli büroyla çevirttiğim raporu kabul ederler mi?",
+     "kural": 2
+    }
+   ]
+  },
+  "staj-esaslar_madde_30": {
+   "hash": "002f949d98d3",
+   "etiket": "Madde 30",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "staj raporu hazırlayan öğrenci",
+     "kosul": "rapor bilgisayar ortamında yazılıyorsa",
+     "sonuc": "Türkçe veya İngilizce olarak kitap harfleriyle yazılmalıdır",
+     "istisna": "",
+     "alinti": "Rapor; bilgisayar ortamında, Türkçe veya İngilizce olarak kitap harfleriyle yazılmalıdır."
+    },
+    {
+     "kime": "staj raporu hazırlayan öğrenci",
+     "kosul": "staj raporu hazırlanırken",
+     "sonuc": "A4 boyutunda olmalıdır",
+     "istisna": "",
+     "alinti": "Staj raporu, A4 boyutunda olmalıdır."
+    },
+    {
+     "kime": "staj raporu hazırlayan öğrenci",
+     "kosul": "staj raporu düzenlenirken",
+     "sonuc": "sayfa soldan ve sağdan 2,5 cm, yukarıdan ve aşağıdan 2 cm boşluk olacak şekilde düzenlenmelidir",
+     "istisna": "",
+     "alinti": "Sayfa soldan ve sağdan 2,5 cm, yukarıdan ve aşağıdan 2 cm boşluk olacak şekilde düzenlenmelidir."
+    },
+    {
+     "kime": "staj raporu hazırlayan öğrenci",
+     "kosul": "raporda yazı karakteri kullanılacaksa",
+     "sonuc": "Times New Roman, 12 punto ve yazım aralığı 1.0 olmalıdır",
+     "istisna": "",
+     "alinti": "Raporda kullanılacak olan yazı karakteri Times New Roman, 12 punto ve yazım aralığı 1.0 olmalıdır"
+    },
+    {
+     "kime": "staj raporu hazırlayan öğrenci",
+     "kosul": "sayfa numarası eklenecekse",
+     "sonuc": "ortalanmış olarak sayfanın alt kısmında yer almalıdır",
+     "istisna": "",
+     "alinti": "Sayfa numarası ortalanmış olarak sayfanın alt kısmında yer almalıdır"
+    },
+    {
+     "kime": "staj raporu hazırlayan öğrenci",
+     "kosul": "her sayfa hazırlanırken",
+     "sonuc": "çalışmanın yapıldığı birim, yapılan uygulama ve tarih belirtilmelidir",
+     "istisna": "",
+     "alinti": "Her sayfada çalışmanın yapıldığı birim, yapılan uygulama ve tarih belirtilmelidir."
+    },
+    {
+     "kime": "staj raporu hazırlayan öğrenci",
+     "kosul": "başlıklar yazılırken",
+     "sonuc": "büyük ve kalın harfler ile yazılmalıdır",
+     "istisna": "",
+     "alinti": "Başlıklar büyük ve kalın harfler ile yazılmalıdır."
+    },
+    {
+     "kime": "staj raporu hazırlayan öğrenci",
+     "kosul": "alt başlıklar yazılırken",
+     "sonuc": "baş harfler büyük, devamı küçük harfler olacak şekilde yazılmalı ve altları çizilmelidir",
+     "istisna": "",
+     "alinti": "Alt başlıklar ise, baş harfler büyük, devamı küçük harfler olacak şekilde yazılmalı ve altları çizilmelidir"
+    },
+    {
+     "kime": "staj raporu hazırlayan öğrenci",
+     "kosul": "staj raporunda pratik olarak gerçekleştirilmiş işler anlatılırken",
+     "sonuc": "anlatıma ağırlık verilmeli, işin anlaşılması için gerekli olan teorik bilgilere sadece kısaca değinilmelidir",
+     "istisna": "",
+     "alinti": "Staj raporunda pratik olarak gerçekleştirilmiş olan işlerin anlatımına ağırlık verilmeli, işin anlaşılması için gerekli olan teorik bilgilere sadece kısaca değinilmelidir."
+    },
+    {
+     "kime": "staj raporu hazırlayan öğrenci",
+     "kosul": "staj raporu hazırlanırken",
+     "sonuc": "madde 26’daki bölümleri kapsamalıdır",
+     "istisna": "",
+     "alinti": "Staj raporu madde 26’daki bölümleri kapsamalıdır."
+    },
+    {
+     "kime": "Denizcilik, Gemi İnşaatı ve Deniz Bilimleri, İnşaat ve Mimarlık Fakültesi",
+     "kosul": "mesleki mevzuat ve zorunluluklar gereği",
+     "sonuc": "staj raporunda şekilsel ve içerik olarak değişiklikler olabilir",
+     "istisna": "",
+     "alinti": "Mesleki mevzuat ve zorunluluklar gereği, Denizcilik, Gemi İnşaatı ve Deniz Bilimleri, İnşaat ve Mimarlık Fakültesi'nin staj raporunda şekilsel ve içerik olarak değişiklikler olabilir."
+    },
+    {
+     "kime": "rapor detaylarını belirleyen birim",
+     "kosul": "raporlara ilişkin detaylar belirlenmek istenirse",
+     "sonuc": "Bölüm Ek Staj Esaslarında yer alır",
+     "istisna": "",
+     "alinti": "Raporlara ilişkin detaylar Bölüm Ek Staj Esaslarında yer alır."
+    },
+    {
+     "kime": "staj raporu hazırlayan öğrenci",
+     "kosul": "içindekiler bölümü hazırlanırken",
+     "sonuc": "üst başlıklar ve bulundukları sayfa numaraları yer almalıdır",
+     "istisna": "",
+     "alinti": "İçindekiler bölümünde üst başlıklar ve bulundukları sayfa numaraları yer almalıdır."
+    },
+    {
+     "kime": "staj raporu hazırlayan öğrenci",
+     "kosul": "kuruluş hakkında bilgiler bölümü hazırlanırken",
+     "sonuc": "aşağıda sıralanan bilgilere yer verilmelidir: a) Kuruluşun adı, b) İş yerinin örgütlenmesi ve görevleri, c) İşyerinde yapılan işler veya uygulanan yöntemler hakkında açıklamalar, d) Kuruluşun çalışma konusu",
+     "istisna": "",
+     "alinti": "Kuruluş hakkında bilgiler bölümünde aşağıda sıralanan bilgilere yer verilmelidir: a) Kuruluşun adı, b) İş yerinin örgütlenmesi ve görevleri, c) İşyerinde yapılan işler veya uygulanan yöntemler hakkında açıklamalar d) Kuruluşun çalışma konusu."
+    },
+    {
+     "kime": "staj raporu hazırlayan öğrenci",
+     "kosul": "giriş bölümü hazırlanırken",
+     "sonuc": "staj konusu ve amacı hakkında kısa bilgiler verilmelidir",
+     "istisna": "",
+     "alinti": "Giriş bölümünde staj konusu ve amacı hakkında kısa bilgiler verilmelidir."
+    },
+    {
+     "kime": "staj raporu hazırlayan öğrenci",
+     "kosul": "günlük raporlarda staj konuları dikkate alınarak ilgili kurumda çalışmalar yapılmışsa",
+     "sonuc": "yapılmış olan çalışmalar ayrıntılı olarak açıklanacaktır; veriler, tablolar ve resimler numaralanacak ve \"Ekler\" bölümünde sunulacaktır",
+     "istisna": "",
+     "alinti": "Günlük raporlarda staj konuları dikkate alınarak, ilgili kurumda yapılmış olan çalışmalar ayrıntılı olarak açıklanacaktır. Veriler, tablolar ve resimler numaralanacak ve \"Ekler\" bölümünde sunulacaktır."
+    },
+    {
+     "kime": "staj raporu hazırlayan öğrenci",
+     "kosul": "sonuç bölümü hazırlanırken",
+     "sonuc": "stajda elde edilen veriler ve beceriler değerlendirilecek, işletme teknik çalışma yönünden incelenecek ve uygun önerilerde bulunulacaktır",
+     "istisna": "",
+     "alinti": "Sonuç bölümünde stajda elde edilen veriler ve beceriler değerlendirilecek, işletme teknik çalışma yönünden incelenecek ve uygun önerilerde bulunulacaktır."
+    },
+    {
+     "kime": "staj raporu hazırlayan öğrenci",
+     "kosul": "ekler bölümü hazırlanırken",
+     "sonuc": "veriler, tablolar ve resimler verilmelidir",
+     "istisna": "",
+     "alinti": "Ekler bölümünde veriler, tablolar ve resimler verilmelidir"
+    },
+    {
+     "kime": "staj raporu hazırlayan öğrenci",
+     "kosul": "staj raporunda herhangi bir kaynaktan bilgi kullanılıyorsa",
+     "sonuc": "kes-yapıştır yapılmış bilgi içermemelidir; kaynak göstererek kullanılan bilgilerin öğrencinin kendi cümleleriyle yazılmış olması gerekmektedir",
+     "istisna": "",
+     "alinti": "Staj raporu, herhangi bir kaynaktan (bildiri, tez, makale, kitap, kullanım kılavuzu, internet kaynağı vb.) kes-yapıştır yapılmış bilgi içermemelidir. Kaynak göstererek kullanılan bilgilerin, öğrencinin kendi cümleleriyle yazılmış olması gerekmektedir"
+    },
+    {
+     "kime": "staj raporu hazırlayan öğrenci",
+     "kosul": "staj raporunun her sayfası hazırlanırken",
+     "sonuc": "ilişki birimin müdürü ve/veya şefi tarafından imzalanması gerekmektedir",
+     "istisna": "",
+     "alinti": "Staj raporunun her sayfasının, ilgili birimin müdürü ve/veya şefi tarafından imzalanması gerekmektedir."
+    },
+    {
+     "kime": "staj raporu hazırlayan öğrenci",
+     "kosul": "günlük raporlar hazırlanırken",
+     "sonuc": "şirketin resmi kaşesinin de bulunması zorunludur",
+     "istisna": "",
+     "alinti": "Günlük raporlarda ayrıca şirketin resmi kaşesinin de bulunması zorunludur"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "günlük raporunda",
+     "sonuc": "staj konuları dikkate alınarak ilgili kurumda yapılan çalışmalar ayrıntılı olarak açıklanmalıdır",
+     "istisna": "",
+     "alinti": "viii) Günlük raporlarda staj konuları dikkate alınarak, ilgili kurumda yapılmış olan çalışmalar ayrıntılı olarak açıklanacaktır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "staj raporunda",
+     "sonuc": "herhangi bir kaynaktan kes-yapıştır yapılmış bilgi içermemelidir",
+     "istisna": "",
+     "alinti": "xi) Staj raporu, herhangi bir kaynaktan (bildiri, tez, makale, kitap, kullanım kılavuzu, internet kaynağı vb.) kes-yapıştır yapılmış bilgi içermemelidir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Raporu hangi dille ve hangi harflerle yazmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Kağıt boyutu ne olmalı?",
+     "kural": 2
+    },
+    {
+     "soru": "Kenar boşlukları kaç cm olmalı?",
+     "kural": 3
+    },
+    {
+     "soru": "Yazı tipi ve büyüklük ne olmalı?",
+     "kural": 4
+    },
+    {
+     "soru": "Sayfa numarası nereye yazılmalı?",
+     "kural": 5
+    },
+    {
+     "soru": "Her sayfada ne bilgiler yer almalı?",
+     "kural": 6
+    },
+    {
+     "soru": "Başlıklar nasıl yazılmalı?",
+     "kural": 7
+    },
+    {
+     "soru": "Alt başlıklar nasıl yazılmalı?",
+     "kural": 8
+    },
+    {
+     "soru": "Teorik bilgilere çok yer vermek zorunlu mu?",
+     "kural": 9
+    },
+    {
+     "soru": "Rapor hangi maddenin bölümlerini kapsamalı?",
+     "kural": 10
+    }
+   ]
+  },
+  "staj-esaslar_madde_31": {
+   "hash": "7b4a56660a40",
+   "etiket": "Madde 31",
+   "baslik": "Staj Değerlendirmesi",
+   "kurallar": [
+    {
+     "kime": "Bölüm Staj Komisyonu",
+     "kosul": "Staj raporu değerlendirileceği zaman",
+     "sonuc": "Staj raporu, Bölüm Staj Komisyonu tarafından değerlendirilir",
+     "istisna": "",
+     "alinti": "Staj raporu, Bölüm Staj Komisyonu tarafından değerlendirilir."
+    },
+    {
+     "kime": "Her bölüm",
+     "kosul": "Staj raporu türlerine göre raporların onaylanabileceği meslek mensupları belirlenmek istendiğinde",
+     "sonuc": "Bu raporların hangi meslek mensupları tarafından onaylanabileceğini kendi bölüm staj esaslarında belirlemek ve ilan etmekle yükümlüdür",
+     "istisna": "",
+     "alinti": "Ancak her bölüm, staj raporu türlerine göre bu raporların hangi meslek mensupları tarafından onaylanabileceğini kendi bölüm staj esaslarında belirlemek ve ilan etmekle yükümlüdür."
+    },
+    {
+     "kime": "Staj yapan öğrencinin bağlı olduğu fakültenin staj komisyonu",
+     "kosul": "Staj raporunda imza yetkilisinin kim olacağına ve bu kapsamda imzanın geçerliliğine ilişkin takdir ve değerlendirme yapılması gerektiğinde",
+     "sonuc": "Yetkisi staj yapan öğrencinin bağlı olduğu fakültenin staj komisyonuna aittir",
+     "istisna": "",
+     "alinti": "Staj raporunda imza yetkilisinin kim olacağına ve bu kapsamda imzanın geçerliliğine ilişkin takdir ve değerlendirme yetkisi, staj yapan öğrencinin bağlı olduğu fakültenin staj komisyonuna aittir"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Staj raporumu kim değerlendiriyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Raporumu onaylayacak kişi kim olabilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Staj raporumdaki imza geçerli mi?",
+     "kural": 3
+    },
+    {
+     "soru": "İmza kim tarafından yapılıyor?",
+     "kural": 3
+    }
+   ]
+  },
+  "staj-esaslar_madde_32": {
+   "hash": "0ad1c9a0dcdb",
+   "etiket": "Madde 32",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Bölüm Staj Komisyonu",
+     "kosul": "staj raporunun teslim edilmesinden sonra",
+     "sonuc": "staj değerlendirmesini en geç bir ay içinde tamamlar",
+     "istisna": "",
+     "alinti": "Bölüm Staj Komisyonu, staj değerlendirmesini staj raporunun teslim edilmesinden sonra en geç bir ay içinde tamamlar."
+    },
+    {
+     "kime": "mezuniyet durumunda olan öğrenciler",
+     "kosul": "değerlendirme sürecinde oluşacak gecikmeler",
+     "sonuc": "Katkı Payı ödemelerine neden olabilmektedir",
+     "istisna": "",
+     "alinti": "Değerlendirme sürecinde oluşacak gecikmeler mezuniyet durumunda olan öğrencilerin Katkı Payı ödemelerine neden olabilmektedir."
+    },
+    {
+     "kime": "Staj komisyonları",
+     "kosul": "bu durumdaki öğrencilerin mağdur olmaması için",
+     "sonuc": "gerekli tedbirleri alır",
+     "istisna": "",
+     "alinti": "Staj komisyonları bu durumdaki öğrencilerin mağdur olmaması için gereken tedbirleri alır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Raporu verdiğimden sonra staj notum en geç ne zaman biter?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj değerlendirmesi geç kalırsa mezuniyet ödemem etkilenir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Değerlendirme gecikirse beni mağdur etmemesi için ne yapılır?",
+     "kural": 3
+    }
+   ]
+  },
+  "staj-esaslar_madde_33": {
+   "hash": "e8143d32f7af",
+   "etiket": "Madde 33",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "staj raporu",
+     "kosul": "staj sonunda teslim edilecek",
+     "sonuc": "staj yerlerinde yapılan pratik ve teknik çalışmaları kapsar",
+     "istisna": "kitap bilgilerine yer verilmez",
+     "alinti": "Staj sonunda teslim edilecek rapor, staj yerlerinde yapılan pratik ve teknik çalışmaları kapsayacak, kitap bilgilerine yer verilmeyecektir."
+    },
+    {
+     "kime": "staj raporu",
+     "kosul": "her gün yapılan çalışmalar için",
+     "sonuc": "en az bir sayfa bilgi verilir",
+     "istisna": "",
+     "alinti": "Ayrıca, her gün yapılacak çalışmalar için raporda en az bir sayfa bilgi verilmelidir."
+    },
+    {
+     "kime": "staj raporu",
+     "kosul": "staj yapılan kurumun tarihçeleri, kapasiteleri gibi bilgiler",
+     "sonuc": "staj raporunda yer verilebilir",
+     "istisna": "günlük yapılan işlere dahil edilemez",
+     "alinti": "Staj yapılan kurumun tarihçeleri, kapasiteleri gibi bilgilere staj raporlarında yer verilebilir ancak günlük yapılan işlere dahil edilemez."
+    },
+    {
+     "kime": "staj raporu",
+     "kosul": "kurumun iş/staj başlangıcı öncesi alınması gereken iş güvenliği eğitimine ait notlar",
+     "sonuc": "bir bütün halinde staj raporunda yer alınamaz ancak atıflarda bulunulabilir",
+     "istisna": "",
+     "alinti": "Kurumun iş/staj başlangıcı öncesi alınması gereken iş güvenliği eğitimine ait notlar bir bütün halinde staj raporunda yer alamaz ancak atıflarda bulunulabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Raporumda staj yaptığım yerde ne yaptığınımı anlatabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Günde en az kaç sayfa yazmam lazım?",
+     "kural": 2
+    },
+    {
+     "soru": "Şirket hakkında bilgi verebilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "İş güvenliği eğitimi notlarını rapora ekleyebilir miyim?",
+     "kural": 4
+    }
+   ]
+  },
+  "staj-esaslar_madde_34": {
+   "hash": "567e63f170b1",
+   "etiket": "Madde 34",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Bölüm Staj Komisyonu",
+     "kosul": "raporu biçim ve içerik olarak incelediğinde",
+     "sonuc": "raporu kabul eder ya da düzeltme ister",
+     "istisna": "",
+     "alinti": "Bölüm Staj Komisyonu, biçim ve içerik olarak incelediği raporu kabul eder ya da düzeltme ister."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Staj raporumu onaylamıyorsa ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Raporum düzeltme isterse kim bunu söyler?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj raporum kabul edilip edilmediğini kim karar verir?",
+     "kural": 1
+    },
+    {
+     "soru": "Raporumun biçimi ve içeriği incelenip onaylanıyor mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Raporumu düzeltmem istenirse ne yapmalıyım?",
+     "kural": 1
+    }
+   ]
+  },
+  "staj-esaslar_madde_35": {
+   "hash": "2e919ae0ede8",
+   "etiket": "Madde 35",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "staj raporu için düzeltme istenmesi durumunda",
+     "sonuc": "istem tarihinden itibaren iki haftalık süresi vardır",
+     "istisna": "",
+     "alinti": "Staj raporu için düzeltme istenmesi durumunda, öğrencinin istem tarihinden itibaren iki haftalık süresi vardır."
+    },
+    {
+     "kime": "Bölüm staj komisyonu",
+     "kosul": "öğrencinin staj raporunun değerlendirmesi",
+     "sonuc": "en geç iki hafta içinde tamamlar",
+     "istisna": "",
+     "alinti": "Bölüm staj komisyonu öğrencinin staj raporunun değerlendirmesini en geç iki hafta içinde tamamlar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Raporumu düzeltmem istenirse kaç gün sürem var?",
+     "kural": 1
+    },
+    {
+     "soru": "Düzeltme talebini ne zaman kadar iade etmeliyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Bölüm staj komisyonu raporumu en geç ne zaman değerlendirmeli?",
+     "kural": 2
+    },
+    {
+     "soru": "Rapor değerlendirmesi için komisyonun kaç hafta süresi var?",
+     "kural": 2
+    },
+    {
+     "soru": "Düzeltme süresi ne zaman başlar?",
+     "kural": 1
+    }
+   ]
+  },
+  "staj-esaslar_madde_36": {
+   "hash": "5d455b7bb526",
+   "etiket": "Madde 36",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "staj yapan",
+     "kosul": "staj raporu kabul edilirse",
+     "sonuc": "staj başarılı sayılır",
+     "istisna": "",
+     "alinti": "Staj raporunun kabul edilmesi durumunda staj başarılı"
+    },
+    {
+     "kime": "staj yapan",
+     "kosul": "raporun ikinci kez reddedilmesi",
+     "sonuc": "staj başarısız sayılır",
+     "istisna": "",
+     "alinti": "ikinci kez reddedilmesi durumunda ise staj başarısız sayılır"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Raporum onaylanırsa stajım geçer mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Düzeltmeyi zamanında yapmazsam ne olur?",
+     "kural": null
+    },
+    {
+     "soru": "Rapor iki kez reddedilirse stajım başarısız mı olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Raporu düzeltip tekrar teslim etmem gerekirse ne zaman yapmalıyım?",
+     "kural": null
+    },
+    {
+     "soru": "Raporum kabul edilmezse stajım başarısız olur mu?",
+     "kural": 2
+    }
+   ]
+  },
+  "staj-esaslar_madde_37": {
+   "hash": "60df8ac089a3",
+   "etiket": "Madde 37",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "staja fiilen devam etmek zorundadır",
+     "sonuc": "staja devam etmesi gerekir",
+     "istisna": "",
+     "alinti": "Öğrenci staja fiilen devam etmek zorundadır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "staja devam etmediği günler, toplam staj süresinin %10 undan fazla olamaz",
+     "sonuc": "devamsızlık günleri toplam staj süresinin %10 undan fazla olamaz",
+     "istisna": "",
+     "alinti": "Staja devam etmediği günler, toplam staj süresinin %10 undan fazla olamaz."
+    },
+    {
+     "kime": "bölüm staj komisyonu",
+     "kosul": "devamsızlık hallerinin İTÜ Mazeretlerin Kabulü ve Mazeret Sınavlarının Yapılış Esaslarında sayılan hallerden biri olması",
+     "sonuc": "stajın geçerli sayılacağı kısmı hakkında karar verir",
+     "istisna": "",
+     "alinti": "Devamsızlık hallerinin İTÜ Mazeretlerin Kabulü ve Mazeret Sınavlarının Yapılış Esaslarında sayılan hallerden biri olması durumunda, stajın geçerli sayılacağı kısmı hakkında karar, bölüm staj komisyonlarına aittir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Stajda kaç gün devamsız olabilirim?",
+     "kural": 2
+    },
+    {
+     "soru": "Staja gitmek zorunda mıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "İzinli olduğum günler staj süremi etkiler mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Stajım geçerli sayılmazsa kim karar verir?",
+     "kural": 3
+    },
+    {
+     "soru": "Stajda izin hakkım var mı?",
+     "kural": 2
+    },
+    {
+     "soru": "Devamsızlığım fazla olursa ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Staj komisyonu ne işe yarar?",
+     "kural": 3
+    }
+   ]
+  },
+  "staj-esaslar_madde_38": {
+   "hash": "960c888f6c2b",
+   "etiket": "Madde 38",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Denizcilik Fakültesi",
+     "kosul": "mesleki mevzuat ve zorunluluklar nedeniyle",
+     "sonuc": "rapor değerlendirmelerinde bu esaslardan muaftır",
+     "istisna": "",
+     "alinti": "Denizcilik Fakültesi, mesleki mevzuat ve zorunluluklar nedeniyle, rapor değerlendirmelerinde bu esaslardan muaftır."
+    },
+    {
+     "kime": "Bölümler",
+     "kosul": "",
+     "sonuc": "değerlendirme kriterlerini Bölüm Staj Ek Esaslarında belirtirler",
+     "istisna": "",
+     "alinti": "Bölümler değerlendirme kriterlerini Bölüm Staj Ek Esaslarında belirtirler."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Denizcilik Fakültesi staj raporlarını bu esaslara göre mi değerlendiriyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Denizcilik Fakültesi staj raporlarını nasıl değerlendiriyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Bölümler staj raporlarını nasıl değerlendiriyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Staj rapor değerlendirme kriterleri nerede belirtiliyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Denizcilik Fakültesi staj rapor değerlendirmesinde özel bir kural mı var?",
+     "kural": 1
+    }
+   ]
+  },
+  "staj-esaslar_madde_39": {
+   "hash": "0c31d5ec6591",
+   "etiket": "Madde 39",
+   "baslik": "İntibak",
+   "kurallar": [
+    {
+     "kime": "yatay veya dikey geçişle kayıt yaptıran öğrenciler",
+     "kosul": "daha önceki bölümlerinde kabul edilmiş eski stajları olsun ve stajın içeriği uygun olsun",
+     "sonuc": "yapılan stajla ilgili belgelerin sunulması durumunda kabul edilir",
+     "istisna": "",
+     "alinti": "Yatay veya dikey geçişle kayıt yaptıran öğrencilerin daha önceki bölümlerinde kabul edilmiş eski stajları, içeriği uygun olmak koşulu ile yapılan stajla ilgili belgelerin sunulması durumunda kabul edilir."
+    },
+    {
+     "kime": "yatay veya dikey geçişle kayıt yaptıran öğrenciler",
+     "kosul": "daha önceki bölümlerinde başlamış ancak onaylanmamış stajları olsun ve geçiş yaptığı bölüm staj komisyonu tarafından ilgili tüm evraklar teslim alınıp incelendikten sonra uygun bulunulsun",
+     "sonuc": "kabul edilebilir",
+     "istisna": "",
+     "alinti": "Yatay veya dikey geçişle kayıt yaptıran öğrencilerin daha önceki bölümlerinde başlamış ancak onaylanmamış stajları, geçiş yaptığı bölüm staj komisyonu tarafından ilgili tüm evraklar teslim alınıp incelendikten sonra uygun bulunması durumunda kabul edilebilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Eski bölümümden geçtiğim stajı yeni bölümümde onaylatabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Bitirmemiş stajımı yeni bölümümde bitirebilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Bölüm değiştirdim, eski stajımın belgesini vereceğim, kabul ederler mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj komisyonu evrakları inceledikten sonra onay vermesi gerekir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Eski stajımın içeriği uygun değilse kabul edilir mi?",
+     "kural": 1
+    }
+   ]
+  },
+  "staj-esaslar_madde_40": {
+   "hash": "8127280130d9",
+   "etiket": "Madde 40",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Çift Ana Dal Programı (ÇAP) öğrencileri",
+     "kosul": "daha önceki bölümlerinde kabul edilmiş eski stajları, içeriği uygun olmak ve istenen ek belgelerin sağlanması",
+     "sonuc": "ikinci bölümde yapılan stajlardan birinin yerine kabul edilebilir",
+     "istisna": "",
+     "alinti": "Çift Ana Dal Programı (ÇAP) öğrencilerinin daha önceki bölümlerinde kabul edilmiş eski stajları, içeriği uygun olmak koşulu ve istenen ek belgelerin sağlanması halinde, ikinci bölümde yapılan stajlardan birinin yerine kabul edilebilir."
+    },
+    {
+     "kime": "Çift Ana Dal Programı (ÇAP) öğrencileri",
+     "kosul": "istenen ek belgelerin sağlanması",
+     "sonuc": "istenen ek belgeler, Bölüm Staj Ek Esaslarında belirtilir",
+     "istisna": "",
+     "alinti": "İstenen ek belgeler, Bölüm Staj Ek Esaslarında belirtilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Eski stajımı yeni bölümümde kullanabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Eski stajımı hangi şartlarla geçtiirebilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Eski stajım için ek belge gerekiyor mu?",
+     "kural": 2
+    },
+    {
+     "soru": "Ek belgeleri nerden bulabilirim?",
+     "kural": 2
+    },
+    {
+     "soru": "Eski stajımın içeriği uygun mu?",
+     "kural": 1
+    }
+   ]
+  },
+  "staj-esaslar_madde_41": {
+   "hash": "e104d41b77a4",
+   "etiket": "Madde 41",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "meslek liselerinden mezun olup kamu-özel kurum veya kuruluşunda çalışmış ve daha sonra ilgili bölümde önlisans/lisans öğretimine başlamış olan öğrenciler",
+     "kosul": "bu kurumlardaki işgünleri, staj esasları kapsamındaki staj konularını içeriyor olsa bile",
+     "sonuc": "staj olarak kabul edilmez",
+     "istisna": "",
+     "alinti": "Meslek liselerinden mezun olduktan sonra kamu-özel kurum veya kuruluşunda çalışmış ve daha sonra ilgili bölümde önlisans/lisans öğretimine başlamış olan öğrencilerin, bu kurumlardaki işgünleri, staj esasları kapsamındaki staj konularını içeriyor olsa bile staj olarak kabul edilmez"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Meslek lisesinden mezun olup iş yerinde çalışmış bir öğrenci, oradaki günlerini staj olarak saydırabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Lise mezunu olan bir öğrenci, önceki işindeki günlerini staj olarak kabul ettirebilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Meslek lisesi bitmiş bir öğrenci, eski iş yerindeki günlerini staj olarak gösterirse olur mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Meslek lisesinden mezun olan bir öğrenci, işteki günlerini staj olarak saydırabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Meslek lisesi mezunu bir öğrenci, eski işindeki günleri staj olarak kabul edebilir mi?",
+     "kural": 1
+    }
+   ]
+  },
+  "staj-esaslar_madde_42": {
+   "hash": "f9abd8158dde",
+   "etiket": "Madde 42",
+   "baslik": "Özel Koşullar",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "Başvurusu yapılmış veya başlamış stajın mazeret bildirmeden yapılmaması/ kesilmesi",
+     "sonuc": "Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliği uyarınca, fakültesi veya meslek yüksek okulu tarafından öğrenci hakkında gerekli işlemler başlatılacaktır",
+     "istisna": "",
+     "alinti": "Başvurusu yapılmış veya başlamış stajın mazeret bildirmeden yapılmaması/ kesilmesi durumunda, Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliği uyarınca, öğrenci hakkında fakültesi veya meslek yüksek okulu tarafından gerekli işlemler başlatılacaktır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Stajıma izin almadan gitmezsem ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Stajımı bitirmeden bırakırsam ceza alırım mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Stajıma başlamayı unutursam fakülte ne yapar?",
+     "kural": 1
+    },
+    {
+     "soru": "Stajımı mazeretsiz kesersem ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Stajıma gitmemeyi bildirmezsem işlem başlatılır mı?",
+     "kural": 1
+    }
+   ]
+  },
+  "staj-esaslar_madde_43": {
+   "hash": "d050692aa961",
+   "etiket": "Madde 43",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "staj yapan",
+     "kosul": "özel koşul (sağlık sorunu, kaza vb.) yoksa",
+     "sonuc": "belirtilen tarihte başlamalı ve kesintisiz olarak bitirilmelidir",
+     "istisna": "",
+     "alinti": "Staj, özel koşullar dışında (sağlık sorunları, kaza vb.) belirtilen tarihte başlamalı ve kesintisiz olarak bitirilmelidir."
+    },
+    {
+     "kime": "başvurusu yapılmış veya başlamış stajın sahibi",
+     "kosul": "tarih değişikliği veya iptali isteniyorsa",
+     "sonuc": "İTÜ Mazeretlerin Kabulü ve Mazeret Sınavlarının Yapılışı Esaslarında belirtilen şartların oluşması gerekir",
+     "istisna": "",
+     "alinti": "Başvurusu yapılmış veya başlamış stajın tarih değişikliği veya iptali için, İTÜ Mazeretlerin Kabulü ve Mazeret Sınavlarının Yapılışı Esaslarında belirtilen şartların oluşması gereklidir."
+    },
+    {
+     "kime": "geçerli mazeret sahibi",
+     "kosul": "staj tarihi değişikliği isteniyorsa",
+     "sonuc": "staj başlangıç tarihine 3 iş günü kalana kadar yapılabilir",
+     "istisna": "",
+     "alinti": "Geçerli mazeret durumlarında, staj tarihi değişikliği staj başlangıç tarihine 3 iş günü kalana kadar yapılabilecektir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Stajımı planlanan günden farklı bir güne başlatabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Stajı başlatmadan önce iptal edebilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Staj başlangıcına üç iş günü kala tarihimi değiştirebilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Stajı aralıklı yapabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj tarihimi değiştirmek için ne yapmalıyım?",
+     "kural": 2
+    }
+   ]
+  },
+  "staj-esaslar_madde_44": {
+   "hash": "690c21c097e9",
+   "etiket": "Madde 44",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "Staj Raporunun incelenmesi sırasında, staj evrakında ve ekli belgelerinde tahrifat yapan veya çalışma yapmadığı halde Staj Raporu düzenleyip teslim ettiği belirlenirse",
+     "sonuc": "Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliği uyarınca fakültesi veya meslek yüksek okulu tarafından gerekli işlemler başlatılacaktır",
+     "istisna": "",
+     "alinti": "Staj Raporunun incelenmesi sırasında, staj evrakında ve ekli belgelerinde tahrifat yapan veya çalışma yapmadığı halde Staj Raporu düzenleyip teslim ettiği belirlenen öğrenci hakkında, Yükseköğretim Kurumları Öğrenci Disiplin Yönetmeliği uyarınca fakültesi veya meslek yüksek okulu tarafından gerekli işlemler başlatılacaktır"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Staj raporunda belge sahteciliği yaparsam ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj yapmadım ama rapor teslim ederim, işlem başlatılır mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj evraklarında değişiklik yapıp teslim edersem ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Sahte staj raporu veren öğrenci hakkında kim işlem başlatır?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj raporunda tahrifat yapıldığında hangi yönetmelik uygulanır?",
+     "kural": 1
+    }
+   ]
+  },
+  "staj-esaslar_madde_45": {
+   "hash": "2c3dab50c148",
+   "etiket": "Madde 45",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "kayıt dondurulmuş öğrenci",
+     "kosul": "üniversite ile geçici olarak kısa veya uzun süreli ilişki kesilmiş",
+     "sonuc": "bu zaman zarfında staj yapamaz",
+     "istisna": "",
+     "alinti": "Üniversitemiz ile geçici olarak kısa veya uzun süreli ilişiği kesilmiş öğrenci (kayıt dondurma, uzaklaştırma cezası alma vb.), bu zaman zarfında staj yapamaz."
+    },
+    {
+     "kime": "uzaklaştırma cezası alan öğrenci",
+     "kosul": "üniversite ile geçici olarak kısa veya uzun süreli ilişki kesilmiş",
+     "sonuc": "bu zaman zarfında staj yapamaz",
+     "istisna": "",
+     "alinti": "Üniversitemiz ile geçici olarak kısa veya uzun süreli ilişiği kesilmiş öğrenci (kayıt dondurma, uzaklaştırma cezası alma vb.), bu zaman zarfında staj yapamaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Kayıt dondurulmuşken staj yapabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Uzaklaştırma cezası almışken staja gidebilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Okul ile bağlantım kesikken staj yapabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Kayıt dondurulmuşken staj yapmak yasak mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Uzaklaştırma cezası almışken staj yapmak yasak mı?",
+     "kural": 2
+    }
+   ]
+  },
+  "staj-esaslar_madde_46": {
+   "hash": "9c637f99fb6a",
+   "etiket": "Madde 46",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Bölümler",
+     "kosul": "staj genel esaslarına bağlı kalarak",
+     "sonuc": "bölümlerinin özelliğine göre stajın alanı, türü, süresi, içeriği ve varsa ön şartları, mesleki mevzuat ve zorunluluklardan doğan rapor formatı ve rapor değerlendirme detaylarını Bölüm Staj Ek Esaslarında belirtirler",
+     "istisna": "",
+     "alinti": "Bölümler, staj genel esaslarına bağlı kalarak, bölümlerinin özelliğine göre stajın alanı, türü, süresi, içeriği ve varsa ön şartları, mesleki mevzuat ve zorunluluklardan doğan rapor formatı ve rapor değerlendirme detaylarını Bölüm Staj Ek Esaslarında belirtirler."
+    },
+    {
+     "kime": "Ek esaslar",
+     "kosul": "bölüm Staj Komisyonu'nun teklifi, Fakülte veya Meslek Yüksekokulu Kurulu'nun onayı ile",
+     "sonuc": "yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Ek esaslar, bölüm Staj Komisyonu'nun teklifi, Fakülte veya Meslek Yüksekokulu Kurulu'nun onayı ile yürürlüğe girer."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Stajımın ne kadar süreceğini kim belirliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj raporu nasıl hazırlanmalı?",
+     "kural": 1
+    },
+    {
+     "soru": "Stajdan önce şart var mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj ek esasları kim onaylıyor?",
+     "kural": 2
+    }
+   ]
+  },
+  "staj-esaslar_madde_47": {
+   "hash": "a7798122f35b",
+   "etiket": "Madde 47",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "öğrenim gördüğü programla ilgili sektörde faaliyet gösteren bir işyerinde Sosyal Güvenlik Kurumu’na (SGK’ya) tabi sigortalı olarak çalışmakta olmak",
+     "sonuc": "zorunlu stajdan muaf olmak için başvuruda bulunabilir",
+     "istisna": "",
+     "alinti": "Öğrenim gördüğü programla ilgili sektörde faaliyet gösteren bir işyerinde, Sosyal Güvenlik Kurumu’na (SGK’ya) tabi sigortalı olarak çalışmakta olan öğrenciler zorunlu stajdan muaf olmak için başvuruda bulunabilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "çalışmakta oldukları işyerinde en az zorunlu staj süresi kadar çalışmış olmak",
+     "sonuc": "zorunlu stajdan muafiyet başvurusu yapabilir",
+     "istisna": "",
+     "alinti": "Başvuruda bulunmak isteyen öğrenciler çalışmakta oldukları işyerinde en az zorunlu staj süresi kadar çalışmış olmalıdır."
+    },
+    {
+     "kime": "öğrencinin öğrenim görmekte olduğu bölümün staj komisyonu",
+     "kosul": "öğrencilerin zorunlu staj uygulamasından muaf olmalarına ilişkin başvuruları",
+     "sonuc": "değerlendirilir ve sonuçlandırılır",
+     "istisna": "",
+     "alinti": "Öğrencilerin zorunlu staj uygulamasından muaf olmalarına ilişkin başvuruları, öğrenim görmekte oldukları bölümün staj komisyonu tarafından değerlendirilir ve sonuçlandırılır."
+    },
+    {
+     "kime": "muafiyet başvuruları",
+     "kosul": "işyerinde yapılan çalışmanın SGK kayıtları ile belgelendirilmesi",
+     "sonuc": "değerlendirmeye tabi tutulur",
+     "istisna": "",
+     "alinti": "Muafiyet başvurularının değerlendirmeye tabi tutulması işyerinde yapılan çalışmanın SGK kayıtları ile belgelendirilmesine bağlıdır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "öğrenim gördükleri bölümün ilgili staj modülü içeriği ile çalışılan kurumdaki çalışma konusunun uyumlu olması",
+     "sonuc": "muafiyet değerlendirmesi sonuçlandırılır",
+     "istisna": "",
+     "alinti": "Muafiyete ilişkin değerlendirmenin sonuçlandırılması için başvuruda bulunan öğrencilerin öğrenim gördükleri bölümün ilgili staj modülü içeriği ile çalışılan kurumdaki çalışma konusunun uyumlu olması, zorunlu staj esasları çerçevesinde staj raporu hazırlamaları ve raporun bölüm staj komisyonu tarafından uygun bulunması gerekir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "zorunlu staj esasları çerçevesinde staj raporu hazırlamak",
+     "sonuc": "muafiyet değerlendirmesi sonuçlandırılır",
+     "istisna": "",
+     "alinti": "Muafiyete ilişkin değerlendirmenin sonuçlandırılması için başvuruda bulunan öğrencilerin öğrenim gördükleri bölümün ilgili staj modülü içeriği ile çalışılan kurumdaki çalışma konusunun uyumlu olması, zorunlu staj esasları çerçevesinde staj raporu hazırlamaları ve raporun bölüm staj komisyonu tarafından uygun bulunması gerekir."
+    },
+    {
+     "kime": "rapor",
+     "kosul": "bölüm staj komisyonu tarafından uygun bulunmak",
+     "sonuc": "muafiyet değerlendirmesi sonuçlandırılır",
+     "istisna": "",
+     "alinti": "Muafiyete ilişkin değerlendirmenin sonuçlandırılması için başvuruda bulunan öğrencilerin öğrenim gördükleri bölümün ilgili staj modülü içeriği ile çalışılan kurumdaki çalışma konusunun uyumlu olması, zorunlu staj esasları çerçevesinde staj raporu hazırlamaları ve raporun bölüm staj komisyonu tarafından uygun bulunması gerekir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "SGK’ya sigortalı olarak çalışıyorum, stajdan muaf olabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Ne kadar süre çalışmış olmam lazım?",
+     "kural": 2
+    },
+    {
+     "soru": "Kim benim başvurumu inceliyor?",
+     "kural": 3
+    },
+    {
+     "soru": "SGK kayıtlarım lazım mı?",
+     "kural": 4
+    },
+    {
+     "soru": "Staj raporu vermem gerekir mi?",
+     "kural": 6
+    },
+    {
+     "soru": "Rapor onaylanmazsa ne olur?",
+     "kural": 7
+    }
+   ]
+  },
+  "staj-esaslar_madde_48": {
+   "hash": "19746c5cd23d",
+   "etiket": "Madde 48",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Fakülte veya Meslek Yüksekokulu Yönetim Kurulu",
+     "kosul": "Bu uygulama esaslarında belirtilmeyen veya öngörülemeyen durumlarla ilgili hususlar",
+     "sonuc": "Bölüm Staj Komisyonu'nun teklifi ile Kariyer ve Staj Merkezi'nin görüşü alınarak karara bağlanır",
+     "istisna": "",
+     "alinti": "Bu uygulama esaslarında belirtilmeyen veya öngörülemeyen durumlarla ilgili hususlar, Bölüm Staj Komisyonu'nun teklifi ile Kariyer ve Staj Merkezi 'nin görüşü alınarak, Fakülte veya Meslek Yüksekokulu Yönetim Kurulu tarafından karara bağlanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Staj esaslarında yazılmayan bir durum çıkarsa kim karar verir?",
+     "kural": 1
+    },
+    {
+     "soru": "Beklenmeyen bir staj konusu için kimden teklif alınır?",
+     "kural": 1
+    },
+    {
+     "soru": "Karar vermeden önce hangi birimden görüş alınır?",
+     "kural": 1
+    }
+   ]
+  },
+  "staj-esaslar_madde_49": {
+   "hash": "6bd68a24f2b1",
+   "etiket": "Madde 49",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "bölüm",
+     "kosul": "pandemi koşulları nedeniyle yarıyıl süresince",
+     "sonuc": "kabul edilen stajlar çevrimiçi (iş yerine gitmeden) yürütülür",
+     "istisna": "",
+     "alinti": "Pandemi koşulları nedeniyle yarıyıl süresince, bölüm tarafından kabul edilen stajlar çevrimiçi (iş yerine gitmeden) yürütülür."
+    },
+    {
+     "kime": "staj komisyonları/fakülteler",
+     "kosul": "imzaları tamamlanmış staj dokümanları elektronik olarak iletilirse",
+     "sonuc": "işlemlerin yürütülmesi açısından yeterli olur",
+     "istisna": "",
+     "alinti": "İmzaları tamamlanmış staj dokümanlarının staj komisyonlarına/fakültelere elektronik olarak iletilmesi işlemlerin yürütülmesi açısından yeterli olur."
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi Staj Genel Esasları",
+     "kosul": "4 Temmuz 2017 tarih ve 655 sayılı Üniversitesi Senatosu toplantısı ile yürürlüğe girilmesi",
+     "sonuc": "Bu esasların yürürlüğe girmesi",
+     "istisna": "",
+     "alinti": "Bu esaslar, Üniversite Senatosu'nun 4 Temmuz 2017 tarih ve 655 sayılı toplantısı ile yürürlüğe girmiştir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Pandemi sırasında stajımı evden mi yapabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj belgelerimi online mı gönderebilirim?",
+     "kural": 2
+    },
+    {
+     "soru": "Stajımın yarım yılı kadar online olabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Staj kağıdını elektronik olarak yollamak yeterli mi?",
+     "kural": 2
+    }
+   ]
   }
  },
- "baglar": []
+ "baglar": [],
+ "profil": {
+  "genel": true,
+  "grup": "ITÜ lisans ve önlisans öğrencileri",
+  "anahtar": [
+   "staj",
+   "önlisans",
+   "lisansüstü",
+   "staj komisyonu",
+   "zorunlu staj",
+   "uzun dönem stajı",
+   "erasmus stajı",
+   "yurtdışı stajı",
+   "gönüllü staj",
+   "staj raporu",
+   "staj değlendirmesi",
+   "intibak"
+  ]
+ }
 }

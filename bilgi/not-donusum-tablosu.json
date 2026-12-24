@@ -165,5 +165,17 @@
    ]
   }
  },
- "baglar": []
+ "baglar": [],
+ "profil": {
+  "genel": true,
+  "grup": "tüm lisans öğrencileri",
+  "anahtar": [
+   "harf",
+   "sayı",
+   "çevrim",
+   "tablo",
+   "muafiyet",
+   "intibak"
+  ]
+ }
 }

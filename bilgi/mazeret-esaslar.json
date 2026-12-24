@@ -604,5 +604,20 @@
    "sorular": []
   }
  },
- "baglar": []
+ "baglar": [],
+ "profil": {
+  "genel": true,
+  "grup": "tüm lisans ve lisansüstü birimler",
+  "anahtar": [
+   "mazeret sınavı",
+   "telafi",
+   "sağlık raporu",
+   "vize",
+   "final",
+   "devamsızlık",
+   "önlisans",
+   "lisansüstü",
+   "meslek yüksekokulu"
+  ]
+ }
 }

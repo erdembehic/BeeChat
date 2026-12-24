@@ -456,5 +456,19 @@
    ]
   }
  },
- "baglar": []
+ "baglar": [],
+ "profil": {
+  "genel": false,
+  "grup": "lisans son sınıf öğrencileri",
+  "anahtar": [
+   "azami",
+   "sınıf",
+   "ek sınav",
+   "kayıt",
+   "mezun",
+   "yıllık",
+   "süre",
+   "staj"
+  ]
+ }
 }

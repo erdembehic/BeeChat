@@ -88,5 +88,18 @@
    ]
   }
  },
- "baglar": []
+ "baglar": [],
+ "profil": {
+  "genel": false,
+  "grup": "staj tamamlayamamış mezun durumda olan öğrenciler",
+  "anahtar": [
+   "staj",
+   "mezuniyet tarihi",
+   "akademik takvim",
+   "öğrenci işleri",
+   "ders kaydı",
+   "yarıyıl sonu",
+   "derece ilanı"
+  ]
+ }
 }

@@ -1,0 +1,1056 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ LİSANS PROGRAMLARINA YURT DIŞINDAN ÖĞRENCİ KABULÜNE İLİŞKİN BAŞVURU VE KAYIT-KABUL YÖNERGESİ",
+ "maddeler": {
+  "yurtdisi-ogrenci-yonerge_madde_1": {
+   "hash": "0f7397ff3db2",
+   "etiket": "Madde 1",
+   "baslik": "Amaç ve kapsam",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi lisans programları",
+     "kosul": "",
+     "sonuc": "Yurtdışından öğrenci alımına ilişkin başvuru ve kayıt-kabul koşulları ve süreci düzenlenir, hükümleri kapsanır",
+     "istisna": "",
+     "alinti": "Bu Yönerge, İstanbul Teknik Üniversitesine bağlı lisans programlarına yurtdışından öğrenci alımına ilişkin başvuru ve kayıt-kabul koşullarını ve sürecini düzenler, hükümlerini kapsar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurtdışından üniversiteye başvurmak için ne yapmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Yabancı bir öğrenci olarak kayıt olabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu kurallar hangi bölümler için geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurtdışından gelen öğrenci kabul süreci nasıl işliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Lisans programına girmek için hangi şartları sağlamalıyım?",
+     "kural": 1
+    }
+   ]
+  },
+  "yurtdisi-ogrenci-yonerge_madde_2": {
+   "hash": "49f335e9d1f4",
+   "etiket": "Madde 2",
+   "baslik": "Dayanak",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "6287 sayılı Kanunun 14/f maddesi uyarınca Yükseköğretim Kurulu Başkanlığınca belirlenen yurtdışından öğrenci kabulüne ilişkin esaslar ile ilgili mevzuat hükümleri çerçevesinde",
+     "sonuc": "Bu Yönerge hazırlanmıştır",
+     "istisna": "",
+     "alinti": "Bu Yönerge, 6287 sayılı Kanunun 14/f maddesi uyarınca Yükseköğretim Kurulu Başkanlığınca belirlenen yurtdışından öğrenci kabulüne ilişkin esaslar ile ilgili mevzuat hükümleri çerçevesinde hazırlanmıştır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu kuralları kim hazırladı?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu yönerge hangi kanuna dayanıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yükseköğretim Kurulu bu işte ne yapıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu kurallar hangi öğrenciler için?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu yönergeyi kimler belirledi?",
+     "kural": 1
+    }
+   ]
+  },
+  "yurtdisi-ogrenci-yonerge_madde_3": {
+   "hash": "a56cf44b220f",
+   "etiket": "Madde 3",
+   "baslik": "Tanımlar",
+   "kurallar": [
+    {
+     "kime": "yabancı uyruklu öğrenci",
+     "kosul": "İstanbul Teknik Üniversitesine bağlı birimlere başvuran",
+     "sonuc": "Aday olarak tanımlanır",
+     "istisna": "",
+     "alinti": "a) Aday: İstanbul Teknik Üniversitesine bağlı birimlere başvuran yabancı uyruklu öğrenciyi,"
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "bağlı fakülte/konservatuarı",
+     "sonuc": "Birim olarak tanımlanır",
+     "istisna": "",
+     "alinti": "b) Birim: İstanbul Teknik Üniversitesine bağlı fakülte/konservatuarı,"
+    },
+    {
+     "kime": "yabancı uyruklu öğrenci",
+     "kosul": "İstanbul Teknik Üniversitesi bağlı birimlere başvurusu kabul edilen",
+     "sonuc": "Öğrenci olarak tanımlanır",
+     "istisna": "",
+     "alinti": "c) Öğrenci: İstanbul Teknik Üniversitesine bağlı birimlere başvurusu kabul edilen yabancı uyruklu öğrenciyi,"
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi Öğrenci İşleri Daire Başkanlığı",
+     "kosul": "",
+     "sonuc": "Öğrenci İşleri Daire Başkanlığı olarak tanımlanır",
+     "istisna": "",
+     "alinti": "d) Öğrenci İşleri Daire Başkanlığı: İstanbul Teknik Üniversitesi Öğrenci İşleri Daire Başkanlığını,"
+    },
+    {
+     "kime": "Lisans düzeyinde eğitim-öğretim faaliyetlerinde bulunan programlar",
+     "kosul": "",
+     "sonuc": "Program olarak tanımlanır",
+     "istisna": "",
+     "alinti": "e) Program: Lisans düzeyinde eğitim-öğretim faaliyetlerinde bulunan programları,"
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörü",
+     "kosul": "",
+     "sonuc": "Rektör olarak tanımlanır",
+     "istisna": "",
+     "alinti": "f) Rektör: İstanbul Teknik Üniversitesi Rektörünü,"
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi Senatosu",
+     "kosul": "",
+     "sonuc": "Senato olarak tanımlanır",
+     "istisna": "",
+     "alinti": "g) Senato: İstanbul Teknik Üniversitesi Senatosunu,"
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "",
+     "sonuc": "Üniversite olarak tanımlanır",
+     "istisna": "",
+     "alinti": "h) Üniversite: İstanbul Teknik Üniversitesini,"
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "Üniversite Yönetim Kurulu olarak tanımlanır",
+     "istisna": "",
+     "alinti": "ı) Üniversite Yönetim Kurulu: İstanbul Teknik Üniversitesi Yönetim Kurulunu,"
+    },
+    {
+     "kime": "Kuzey Kıbrıs Türk Cumhuriyeti",
+     "kosul": "",
+     "sonuc": "KKTC olarak tanımlanır",
+     "istisna": "",
+     "alinti": "i) KKTC: Kuzey Kıbrıs Türk Cumhuriyetini"
+    },
+    {
+     "kime": "\"General Certificate of Education\" Cambridge A Level belgesi",
+     "kosul": "",
+     "sonuc": "GCE AL olarak tanımlanır",
+     "istisna": "",
+     "alinti": "j) GCE AL: “General Certificate of Education” Cambridge A Level belgesini"
+    },
+    {
+     "kime": "Yükseköğretim Kurulu",
+     "kosul": "",
+     "sonuc": "YÖK olarak tanımlanır",
+     "istisna": "",
+     "alinti": "k) YÖK: Yükseköğretim Kurulu’nu"
+    },
+    {
+     "kime": "Üniversite Yönetim Kurulu",
+     "kosul": "",
+     "sonuc": "ÜYK olarak tanımlanır",
+     "istisna": "",
+     "alinti": "l) ÜYK: Üniversite Yönetim Kurulu’nu ifade eder."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yabancı olan başvuru yapan kim?",
+     "kural": 1
+    },
+    {
+     "soru": "Fakülte veya konservatuar ne denir?",
+     "kural": 2
+    },
+    {
+     "soru": "Kabul edilen yabancı kim olur?",
+     "kural": 3
+    },
+    {
+     "soru": "Öğrenci İşleri Daire Başkanlığı kısaltması ne?",
+     "kural": 4
+    },
+    {
+     "soru": "Lisans programı ne anlama gelir?",
+     "kural": 5
+    },
+    {
+     "soru": "Rektör kimdir?",
+     "kural": 6
+    },
+    {
+     "soru": "Senato ne?",
+     "kural": 7
+    },
+    {
+     "soru": "İstanbul Teknik Üniversitesi kısaca ne denir?",
+     "kural": 8
+    },
+    {
+     "soru": "Yönetim Kurulu kısaltması nedir?",
+     "kural": 9
+    },
+    {
+     "soru": "KKTC hangi bölgeyi ifade eder?",
+     "kural": 10
+    }
+   ]
+  },
+  "yurtdisi-ogrenci-yonerge_madde_4": {
+   "hash": "c03c302727d8",
+   "etiket": "Madde 4",
+   "baslik": "Başvuru için temel şartlar",
+   "kurallar": [
+    {
+     "kime": "Türkiye Cumhuriyeti Makamlarınca lise seviyesinde denkliği onaylanmış bir ortaöğretim kurumunun son sınıfında olan ya da mezun olmuş adaylar",
+     "kosul": "Üniversitenin yurtdışından öğrenci kabul edeceğini ilan ettiği programlara başvurmak",
+     "sonuc": "Ek listede belirtilen sınavların birinden yeterli puanı sağlayanlar başvurabilir",
+     "istisna": "",
+     "alinti": "Üniversitenin yurtdışından öğrenci kabul edeceğini ilan ettiği programlara, Türkiye Cumhuriyeti Makamlarınca lise seviyesinde denkliği onaylanmış bir ortaöğretim kurumunun son sınıfında olan ya da mezun olmuş adaylardan ek listede belirtilen sınavların birinden yeterli puanı sağlayanlar başvurabilir."
+    },
+    {
+     "kime": "YÖK’ün “Yurtdışından Öğrenci Kabulüne İlişkin Esaslar”da belirtilen koşulları sağlayan adaylar",
+     "kosul": "Yurt dışından öğrenci alımı için ilan edilen kontenjanlara başvurmak",
+     "sonuc": "Başvurabilir",
+     "istisna": "",
+     "alinti": "Yurt dışından öğrenci alımı için ilan edilen kontenjanlara YÖK’ün “Yurtdışından Öğrenci Kabulüne İlişkin Esaslar”da belirtilen koşulları sağlayan adaylar başvurabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Liseyi bitirmemiş ama son sınıfdayım, başvurabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Lise diploması denkliği onaylanmalı mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Hangi sınavdan puan almalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Yeterli puan ne kadar olmalı?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurt dışından öğrenci alımı kontenjanı varsa ne yapmalıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "YÖK esaslarında ne gibi koşullar var?",
+     "kural": 2
+    },
+    {
+     "soru": "Kontenjan başvurusu için lise denkliği gerekli mi?",
+     "kural": 2
+    }
+   ]
+  },
+  "yurtdisi-ogrenci-yonerge_madde_5": {
+   "hash": "e3067d189cd6",
+   "etiket": "Madde 5",
+   "baslik": "Başvuru için Önkoşullar",
+   "kurallar": [
+    {
+     "kime": "Başvuruda bulunacak adaylar",
+     "kosul": "Başvuru yapmak istiyor",
+     "sonuc": "YÖK’ün “Yurtdışından Öğrenci Kabulüne İlişkin Esaslar”da belirtilen koşulları sağlamak",
+     "istisna": "",
+     "alinti": "Başvuruda bulunacak adaylar için aşağıdaki hususlar önkoşuldur. a) YÖK’ün “Yurtdışından Öğrenci Kabulüne İlişkin Esaslar”da belirtilen koşulları sağlamak."
+    },
+    {
+     "kime": "Başvuruda bulunacak adaylar",
+     "kosul": "Başvuru yapmak istiyor",
+     "sonuc": "Yönerge ekinde listelenen sınav sonuçlarından veya diplomalardan birinden asgari puana sahip olmak",
+     "istisna": "",
+     "alinti": "b) Yönerge ekinde listelenen sınav sonuçlarından veya diplomalardan birinden asgari puana sahip olmak."
+    },
+    {
+     "kime": "başvuruda bulunacak adaylar",
+     "kosul": "başvuru yapmak istiyor",
+     "sonuc": "aşağıdaki husulların önkoşul sağlaması gerekir",
+     "istisna": "",
+     "alinti": "(1) Başvuruda bulunacak adaylar için aşağıdaki hususlar önkoşuldur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurtdan gelen bir öğrenci başvuru yapmak için ne şartları sağlamalı?",
+     "kural": 1
+    },
+    {
+     "soru": "Yurtdan diplomu olan bir aday hangi sınav sonucuna sahip olmalı?",
+     "kural": 2
+    },
+    {
+     "soru": "Yurtdan okul bitirmiş biri üniversiteye başvurabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Başvuru için hangi sınav sonucu yeterli?",
+     "kural": 2
+    },
+    {
+     "soru": "Yurtdan gelen bir öğrenci ne yapmalı ki kayıt olabilsin?",
+     "kural": 1
+    }
+   ]
+  },
+  "yurtdisi-ogrenci-yonerge_madde_6": {
+   "hash": "c62c25ac77b5",
+   "etiket": "Madde 6",
+   "baslik": "Başvuruda kullanılabilecek sınavlar ve taban puanları",
+   "kurallar": [
+    {
+     "kime": "yurt dışından kabul edilecek öğrenciler",
+     "kosul": "üniversite programlarına kabul edilebilmek için",
+     "sonuc": "başvurdukları program türüne göre, girmiş oldukları ulusal ve/veya uluslararası sınavlar ve sahip olmaları gereken minimum puanlar Senato tarafından belirlenir ve YÖK onayının ardından yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Yurt dışından kabul edilecek öğrencilerin; Üniversite programlarına kabul edilebilmeleri için, başvurdukları program türüne göre, girmiş oldukları ulusal ve/veya uluslararası sınavlar ve sahip olmaları gereken minimum puanlar Senato tarafından belirlenir ve YÖK onayının ardından yürürlüğe girer."
+    },
+    {
+     "kime": "üniversite giriş statüsünde olan sınavlar (SAT vb.)",
+     "kosul": "",
+     "sonuc": "geçerlilik süresi 2 (iki) yıldır",
+     "istisna": "",
+     "alinti": "Üniversite giriş statüsünde olan sınavların (SAT vb.) geçerlilik süresi 2 (iki) yıldır."
+    },
+    {
+     "kime": "lise bitirme sınavları statüsünde olan sınavlar (ABİTUR vb.)",
+     "kosul": "",
+     "sonuc": "süresiz geçerlidir",
+     "istisna": "",
+     "alinti": "Lise bitirme sınavları statüsünde olan sınavlar süresiz geçerlidir.(ABİTUR vb)."
+    },
+    {
+     "kime": "Ek-1’deki tabloda yer alan puanlar",
+     "kosul": "",
+     "sonuc": "Senato kararı ve YÖK onayı ile değiştirilebilir",
+     "istisna": "",
+     "alinti": "Ek-1’deki tabloda yer alan puanlar Senato kararı ve YÖK onayı ile değiştirilebilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurtdışından üniversiteye girmek için hangi sınavı vermeliyim?",
+     "kural": 1
+    },
+    {
+     "soru": "SAT sınavım kaç yıl geçerli?",
+     "kural": 2
+    },
+    {
+     "soru": "Lise bitirme sınavımın süresi doluyor mu?",
+     "kural": 3
+    },
+    {
+     "soru": "Minimum puanlar değişebilir mi?",
+     "kural": 4
+    }
+   ]
+  },
+  "yurtdisi-ogrenci-yonerge_madde_7": {
+   "hash": "dd5753eb92ba",
+   "etiket": "Madde 7",
+   "baslik": "Öğrenci Kontenjanları",
+   "kurallar": [
+    {
+     "kime": "Üniversite Senatosu",
+     "kosul": "Her eğitim-öğretim yılı için yurt dışından kabul edilecek öğrenci kontenjanları belirlenirken",
+     "sonuc": "Fakülte-konservatuvar yönetim kurullarının görüşü alınarak belirlenir ve Yükseköğretim Kurulu’nun onayına sunulur",
+     "istisna": "",
+     "alinti": "Her eğitim-öğretim yılı için yurt dışından kabul edilecek öğrenci kontenjanları, fakülte-konservatuvar yönetim kurullarının görüşü alınarak, Üniversite Senatosu tarafından belirlenir ve Yükseköğretim Kurulu’nun onayına sunulur."
+    },
+    {
+     "kime": "Programlar",
+     "kosul": "Gerekli durumlarda",
+     "sonuc": "Kontenjan aktarımı yapılabilir",
+     "istisna": "",
+     "alinti": "Gerekli durumlarda programlar arasında kontenjan aktarımı yapılabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yabancı öğrenci kotası kim tarafından belirlenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Yükseköğretim Kurulu onay vermesi gerekir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Farklı bölümler arasında kontenjan aktarımı yapılabilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Kontenjan aktarımı hangi durumda olur?",
+     "kural": 2
+    }
+   ]
+  },
+  "yurtdisi-ogrenci-yonerge_madde_8": {
+   "hash": "bdeb087de386",
+   "etiket": "Madde 8",
+   "baslik": "Başvuru Esasları ve Başvuru İçin Gerekli Belgeler",
+   "kurallar": [
+    {
+     "kime": "Senato",
+     "kosul": "akademik takvimde belirlenen tarihlerde",
+     "sonuc": "başvuru şartları, başvuru tarihleri, başvuruda istenecek belgeler ve Yükseköğretim Kurulu tarafından onaylanan kontenjanları Üniversitenin internet sayfasında ilan eder",
+     "istisna": "",
+     "alinti": "Senato tarafından belirlenen başvuru şartları, başvuru tarihleri, başvuruda istenecek belgeler ve Yükseköğretim Kurulu tarafından onaylanan kontenjanlar, akademik takvimde belirlenen tarihlerde Üniversitenin internet sayfasında ilan edilir."
+    },
+    {
+     "kime": "başvuru yapanlar",
+     "kosul": "ilanda belirtilen tarihler arasında",
+     "sonuc": "Üniversitenin ilgili internet sayfasından başvuru yapar",
+     "istisna": "",
+     "alinti": "Başvurular, ilanda belirtilen tarihler arasında Üniversitenin ilgili internet sayfasından yapılır."
+    },
+    {
+     "kime": "adayı",
+     "kosul": "başvuru formunda belirlenen sayıda program tercihi yapmak istediğinde",
+     "sonuc": "tercih önceliğine göre yerleştirme yapılır",
+     "istisna": "",
+     "alinti": "Adaylar başvuru formunda belirlenen sayıda program tercihi yapabilirler. Yerleştirme adayın tercih önceliğine göre yapılır."
+    },
+    {
+     "kime": "başvuru yapanlar",
+     "kosul": "başvuru duyurusunda belirtilen belgeler sunulurken",
+     "sonuc": "eksiksiz bir biçimde ve ilgili duyuruda belirtilen yöntemle sunulur",
+     "istisna": "",
+     "alinti": "Başvuru duyurusunda belirtilen belgeler, eksiksiz bir biçimde ve ilgili duyuruda belirtilen yöntemle sunulur."
+    },
+    {
+     "kime": "adayı",
+     "kosul": "gerekli belgeler Türkçe veya İngilizce dilinde değilse",
+     "sonuc": "belgelerin Türkçe veya İngilizce dilinde onaylı tercümesi de belgelerin asıllarıyla birlikte başvuruda ibraz edilir",
+     "istisna": "",
+     "alinti": "Başvuru için gerekli belgeler Türkçe veya İngilizce dilinde değilse, belgelerin Türkçe veya İngilizce dilinde onaylı tercümesi de belgelerin asıllarıyla birlikte başvuruda ibraz edilir."
+    },
+    {
+     "kime": "adayı",
+     "kosul": "lise son sınıfta olmak ya da lise mezunu olmak",
+     "sonuc": "başvuru yapabilir",
+     "istisna": "",
+     "alinti": "Adaylar, lise son sınıfta olmaları ya da lise mezunu durumda olmaları koşuluyla başvurabilirler."
+    },
+    {
+     "kime": "adayı",
+     "kosul": "liselerinin verdiği tahmini IB veya A-level puanlarıyla başvuru yapmak istediğinde",
+     "sonuc": "başvuru yapabilir; değerlendirme tahmini puan üzerinden yapılır",
+     "istisna": "kesin kayıt esnasında kesin sonuç belgelerini ibraz etmek zorunludur; kesin sonuç puanları tahmini puanlardan düşük olan öğrenciler kayıt yapamaz",
+     "alinti": "Adaylar, liselerinin verdiği tahmini IB veya A-level puanlarıyla başvuru yapabilirler. Kesin kayıt esnasında adayların kesin sonuç belgelerini ibraz etmeleri zorunlu olup, kesin sonuç puanları tahmini puanlarından düşük olan öğrenciler kayıt yapamaz. Değerlendirme tahmini puan üzerinden yapılacaktır."
+    },
+    {
+     "kime": "Adaylar",
+     "kosul": "Başvuru formunda belirlenen sayıda program tercihi yapmak istediklerinde",
+     "sonuc": "Başvuru formunda belirlenen sayıda program tercihi yapabilirler",
+     "istisna": "",
+     "alinti": "(3) Adaylar başvuru formunda belirlenen sayıda program tercihi yapabilirler."
+    },
+    {
+     "kime": "Adaylar",
+     "kosul": "Liselerinin verdiği tahmini IB veya A-level puanlarıyla başvuru yapmak istediklerinde",
+     "sonuc": "Liselerinin verdiği tahmini IB veya A-level puanlarıyla başvuru yapabilirler",
+     "istisna": "",
+     "alinti": "(7) Adaylar, liselerinin verdiği tahmini IB veya A-level puanlarıyla başvuru yapabilirler."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "lise son sınıfındayım, başvuru yapabilir miyim?",
+     "kural": 6
+    },
+    {
+     "soru": "liseyi bitirdim ama başvuru yapabilir miyim?",
+     "kural": 6
+    },
+    {
+     "soru": "tahmini IB puanıyla başvuru yapabilir miyim?",
+     "kural": 7
+    },
+    {
+     "soru": "tahmini A-level puanıyla başvuru yapabilir miyim?",
+     "kural": 7
+    },
+    {
+     "soru": "tahmini puanla başvurduğumda kesin puan daha düşükse kayıt olabilir miyim?",
+     "kural": 7
+    },
+    {
+     "soru": "belgelerim İngilizce değilse ne yapmalıyım?",
+     "kural": 5
+    },
+    {
+     "soru": "kaç tane program tercihi yapabilirim?",
+     "kural": 3
+    }
+   ]
+  },
+  "yurtdisi-ogrenci-yonerge_madde_9": {
+   "hash": "d8b2b033c640",
+   "etiket": "Madde 9",
+   "baslik": "Değerlendirme",
+   "kurallar": [
+    {
+     "kime": "yurt dışından Üniversiteye başvuran öğrenciler",
+     "kosul": "başvuru yapıldığında",
+     "sonuc": "başvuruları ilgili fakülte-konservatuar bölüm başkanlıkları tarafından değerlendirilerek, ilgili fakülte/konservatuar yönetim kurulunun onayına sunulur",
+     "istisna": "",
+     "alinti": "Yurt dışından Üniversiteye başvuran öğrencilerin başvuruları, ilgili fakülte-konservatuar bölüm başkanlıkları tarafından değerlendirilerek, ilgili fakülte/konservatuar yönetim kurulunun onayına sunulur."
+    },
+    {
+     "kime": "adayı",
+     "kosul": "başvuruların değerlendirilmesinde",
+     "sonuc": "ulusal/uluslararası sınavlardaki başarısı, diploma notu, motivasyon mektubu gibi ölçütler bütüncül değerlendirmeyle dikkate alınabilir",
+     "istisna": "",
+     "alinti": "Başvuruların değerlendirilmesinde, adayın ulusal/uluslararası sınavlardaki başarısı, diploma notu, motivasyon mektubu gibi ölçütler bütüncül değerlendirmeyle dikkate alınabilir."
+    },
+    {
+     "kime": "Özel yetenek sınavı ile öğrenci alan programlara başvuran adaylar",
+     "kosul": "Özel yetenek sınavı ile öğrenci alan programlara başvurulurken",
+     "sonuc": "Üniversite tarafından yapılacak Özel Yetenek Sınavında başarılı olmaları gerekmektedir",
+     "istisna": "",
+     "alinti": "Özel yetenek sınavı ile öğrenci alan programlara başvuran adayların, ayrıca Üniversite tarafından yapılacak Özel Yetenek Sınavında başarılı olmaları gerekmektedir."
+    },
+    {
+     "kime": "İlgili birimler",
+     "kosul": "Özel yetenek sınavı ile öğrenci alan programlara başvuran adayların başvurularının değerlendirilmesi yapılırken",
+     "sonuc": "özel yetenek sınav yönergesinde belirtilen hususlara göre yapılır",
+     "istisna": "",
+     "alinti": "Başvuruların değerlendirilmesi, ilgili birimlerin özel yetenek sınav yönergesinde belirtilen hususlara göre yapılır."
+    },
+    {
+     "kime": "başvuru koşullarını sağlamış olan adaylar",
+     "kosul": "başvuru koşullarını sağlamış olmakla birlikte",
+     "sonuc": "programa kabul edilmeyi garanti etmez",
+     "istisna": "",
+     "alinti": "Başvuru koşullarını sağlamış olmak programa kabul edilmeyi garanti etmez."
+    },
+    {
+     "kime": "Lisans programlarına kabul edilen adaylar",
+     "kosul": "Lisans programlarına kabul edildiklerinde",
+     "sonuc": "Öğrenci İşleri Daire Başkanlığına beyan ettikleri e-posta adreslerine vize alabilmeleri için resmi kabul mektubu gönderilir",
+     "istisna": "",
+     "alinti": "Lisans programlarına kabul edilen adaylara, Öğrenci İşleri Daire Başkanlığına beyan ettikleri e-posta adreslerine vize alabilmeleri için resmi kabul mektubu gönderilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Başvurularımı kimler inceliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Notlarım ve mektubum dikkate alınır mı?",
+     "kural": 2
+    },
+    {
+     "soru": "Özel yetenek sınavı zorunlu mu?",
+     "kural": 3
+    },
+    {
+     "soru": "Şartları sağlasam da kabul garantili mi?",
+     "kural": 5
+    },
+    {
+     "soru": "Kabul mektubunu nasıl alırım?",
+     "kural": 6
+    }
+   ]
+  },
+  "yurtdisi-ogrenci-yonerge_madde_10": {
+   "hash": "a949f6ab23ef",
+   "etiket": "Madde 10",
+   "baslik": "Maddi güvence",
+   "kurallar": [
+    {
+     "kime": "yurt dışından öğrenci kabul kontenjanları kapsamında başvuru yapan adaylar",
+     "kosul": "ülkemizde yükseköğretimlerini sürdürmeye yeterli maddi durumunun belgelenmesi gerekir",
+     "sonuc": "maddi bir güvence göstererek belgelemeleri gerekir",
+     "istisna": "",
+     "alinti": "Yurt dışından öğrenci kabul kontenjanları kapsamında başvuru yapan adayların, maddi durumlarının ülkemizde yükseköğretimlerini sürdürmeye yeterli olduğunu maddi bir güvence göstererek belgelemeleri gerekir."
+    },
+    {
+     "kime": "yurt dışından öğrenci kabul kontenjanları kapsamında başvuru yapan adaylar",
+     "kosul": "her akademik yıl için",
+     "sonuc": "maddi güvence niteliği ve miktarı ile bu kapsamda talep edilecek belgeler ÜYK tarafından belirlenir ve ilgili internet sayfasında duyurulur",
+     "istisna": "",
+     "alinti": "Maddi güvence niteliği ve miktarı ile bu kapsamda talep edilecek belgeler her akademik yıl için ÜYK tarafından belirlenir ve ilgili internet sayfasında duyurulur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Para güvencesi nasıl gösterilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Maddi güvence için hangi belgeler lazım?",
+     "kural": 2
+    },
+    {
+     "soru": "Ne kadar para garanti etmem gerekiyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Maddi güvence belgesi nerede duyurulur?",
+     "kural": 2
+    },
+    {
+     "soru": "Güvence miktarı her yıl değişir mi?",
+     "kural": 2
+    }
+   ]
+  },
+  "yurtdisi-ogrenci-yonerge_madde_11": {
+   "hash": "6639ab18cd44",
+   "etiket": "Madde 11",
+   "baslik": "Kayıt",
+   "kurallar": [
+    {
+     "kime": "Öğrencilik hakkı kazanan adaylar",
+     "kosul": "akademik takvimde belirlenen tarihlerde",
+     "sonuc": "kesin kayıtları Öğrenci İşleri Daire Başkanlığı tarafından yapılır",
+     "istisna": "",
+     "alinti": "Öğrencilik hakkı kazanan adayların kesin kayıtları, akademik takvimde belirlenen tarihlerde Öğrenci İşleri Daire Başkanlığı tarafından yapılır."
+    },
+    {
+     "kime": "Senato",
+     "kosul": "kesin kayıt için gerekli belgelerin belirlenmesi",
+     "sonuc": "belgeler Senato tarafından belirlenir ve Üniversitenin Öğrenci İşleri Daire Başkanlığı internet sitesinde duyurulur",
+     "istisna": "",
+     "alinti": "Kesin kayıt için gerekli belgeler Senato tarafından belirlenir ve Üniversitenin Öğrenci İşleri Daire Başkanlığı internet sitesinde duyurulur."
+    },
+    {
+     "kime": "“Türk Soy Belgesi” sahibi olanlar",
+     "kosul": "kayıt sırasında",
+     "sonuc": "ibraz etmek zorundadır",
+     "istisna": "",
+     "alinti": "“Türk Soy Belgesi” sahibi olanlar kayıt sırasında ibraz etmek zorundadır."
+    },
+    {
+     "kime": "Öğrenciler",
+     "kosul": "daha sonra getireceği belgeler",
+     "sonuc": "kabul esnasındaki statülerini değiştirmez",
+     "istisna": "",
+     "alinti": "Öğrencilerin daha sonra getireceği belgeler kabul esnasındaki statülerini değiştirmez."
+    },
+    {
+     "kime": "Lisans programlarına yurt dışından kabul edilen öğrenciler",
+     "kosul": "programa kabul edildikleri ilk yarıyılda ve akademik takvimde ilan edilen tarihlerde",
+     "sonuc": "kayıt yaptırmaları zorunludur",
+     "istisna": "",
+     "alinti": "Lisans programlarına yurt dışından kabul edilen öğrencilerin, programa kabul edildikleri ilk yarıyılda ve akademik takvimde ilan edilen tarihlerde kayıt yaptırmaları zorunludur."
+    },
+    {
+     "kime": "Bu öğrenciler",
+     "kosul": "kayıt yaptırabilmeleri için",
+     "sonuc": "Öğrenim Meşruhatlı Vize sahibi olmaları veya Emniyet Genel Müdürlüğü’nün belirlediği ilkeler çerçevesinde Öğrenim Vizesi istenmeyecek yabancılar statüsünde olmaları gerekir",
+     "istisna": "",
+     "alinti": "Bu öğrencilerin kayıt yaptırabilmeleri için Öğrenim Meşruhatlı Vize sahibi olmaları veya Emniyet Genel Müdürlüğü’nün belirlediği ilkeler çerçevesinde Öğrenim Vizesi istenmeyecek yabancılar statüsünde olmaları gerekir."
+    },
+    {
+     "kime": "Kayıt için",
+     "kosul": "kesin kayıt sırasında",
+     "sonuc": "ilan edilen tüm belgelerin eksiksiz olarak sunulması zorunludur",
+     "istisna": "",
+     "alinti": "Kesin kayıt sırasında kayıt için ilan edilen tüm belgelerin eksiksiz olarak sunulması zorunludur."
+    },
+    {
+     "kime": "İlan edilen kayıt süresi içinde kaydını yaptırmayan veya kayıt için gerekli olan belgelerini sunamayanlar",
+     "kosul": "",
+     "sonuc": "kayıt hakkını kaybetmiş sayılırlar",
+     "istisna": "",
+     "alinti": "İlan edilen kayıt süresi içinde kaydını yaptırmayan veya kayıt için gerekli olan belgelerini sunamayanlar kayıt hakkını kaybetmiş sayılırlar."
+    },
+    {
+     "kime": "Kayıt yaptırarak kabul edilen yabancı uyruklu öğrenciler",
+     "kosul": "Türkiye'de öğrenim görmek üzere ikamet edebilmeleri için",
+     "sonuc": "6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu hükümleri çerçevesinde İçişleri Bakanlığı yetkili makamları tarafından verilen öğrenci ikamet iznini almaları zorunludur",
+     "istisna": "",
+     "alinti": "Kayıt yaptırarak kabul edilen yabancı uyruklu öğrencilerin Türkiye'de öğrenim görmek üzere ikamet edebilmeleri için 6458 sayılı Yabancılar ve Uluslararası Koruma Kanunu hükümleri çerçevesinde İçişleri Bakanlığı yetkili makamları tarafından verilen öğrenci ikamet iznini almaları zorunludur."
+    },
+    {
+     "kime": "Üniversiteye kabul edilen yabancı uyruklu öğrenciler",
+     "kosul": "",
+     "sonuc": "Üniversitenin mevzuat ve yönetmeliklerine tabidir ve uymakla yükümlüdür",
+     "istisna": "",
+     "alinti": "Üniversiteye kabul edilen yabancı uyruklu öğrenciler, Üniversitenin mevzuat ve yönetmeliklerine tabidir ve uymakla yükümlüdür."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Kayıt işlemi ne zaman yapılıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Kayıt için hangi belgeler lazım?",
+     "kural": 2
+    },
+    {
+     "soru": "Türk soy belgesi ne zaman gösterilmeli?",
+     "kural": 3
+    },
+    {
+     "soru": "Sonradan verilen belge statümü değiştirir mi?",
+     "kural": 4
+    },
+    {
+     "soru": "Yabancı öğrenci ilk yarıyılda mı kayıt olmalı?",
+     "kural": 5
+    },
+    {
+     "soru": "Kayıt için hangi vizeye ihtiyaç var?",
+     "kural": 6
+    },
+    {
+     "soru": "Kayıt sırasında eksik belge verirsam olur mu?",
+     "kural": 7
+    },
+    {
+     "soru": "Süre içinde kayıt olmazsam ne olur?",
+     "kural": 8
+    },
+    {
+     "soru": "Yabancı öğrenci ikamet izni almalı mı?",
+     "kural": 9
+    },
+    {
+     "soru": "Yabancı öğrenci üniversite kurallarına uymalı mı?",
+     "kural": 10
+    }
+   ]
+  },
+  "yurtdisi-ogrenci-yonerge_madde_12": {
+   "hash": "32fa065aaa88",
+   "etiket": "Madde 12",
+   "baslik": "Öğretim Dili",
+   "kurallar": [
+    {
+     "kime": "üniversite",
+     "kosul": "",
+     "sonuc": "öğretim dili en az %30 İngilizcedir",
+     "istisna": "",
+     "alinti": "(1) Üniversitede öğretim dili en az %30 İngilizcedir."
+    },
+    {
+     "kime": "yurt dışı kontenjanından kayıt yapan öğrenciler",
+     "kosul": "Fakültelerin en az %30 İngilizce eğitim verilen lisans programları ile Türk Musikisi Devlet Konservatuarına(%100 İngilizce eğitim verilen müzikoloji programı hariç) kabul edilmişler",
+     "sonuc": "öğrenimlerine başlayabilmek için C1 düzeyinde Türkçe Yeterlilik Belgesi ibraz etmesi zorunludur",
+     "istisna": "",
+     "alinti": "(2)Yurt dışı kontenjanlarından Üniversiteye kayıt yaptıran öğrencilerden Fakültelerin en az %30 İngilizce eğitim verilen lisans programları ile Türk Musikisi Devlet Konservatuarına(%100 İngilizce eğitim verilen müzikoloji programı hariç) kabul edilen öğrencilerin; a) Öğrenimlerine başlayabilmeleri için C1 düzeyinde Türkçe Yeterlilik Belgesi ibraz etmeleri zorunludur."
+    },
+    {
+     "kime": "yurt dışı kontenjanından kayıt yapan öğrenciler",
+     "kosul": "Fakültelerin %100 İngilizce eğitim verilen lisans programları ile Türk Musikisi Devlet Konservatuarı Müzikoloji bölümüne kabul edilmişler",
+     "sonuc": "öğrenimlerine başlayabilmek için İTÜ Senatosu tarafından kabul edilen İngilizce yeterlilik belgelerinden birini ibraz etmesi zorunludur",
+     "istisna": "",
+     "alinti": "(3) Yurt dışı kontenjanlarından Üniversiteye kayıt yaptıran öğrencilerden Fakültelerin %100 İngilizce eğitim verilen lisans programları ile Türk Musikisi Devlet Konservatuarı Müzikoloji bölümüne kabul edilen öğrencilerin; a) Öğrenimlerine başlayabilmeleri için İTÜ Senatosu tarafından kabul edilen İngilizce yeterlilik belgelerinden birini ibraz etmeleri zorunludur."
+    },
+    {
+     "kime": "Türkçe Yeterlilik Belgeleri",
+     "kosul": "Üniversitenin Türkçe Öğretimi Uygulama ve Araştırma Merkezi ya da yurt dışındaki Yunus Emre Enstitüleri’nden alınmışsa",
+     "sonuc": "geçerlidir",
+     "istisna": "",
+     "alinti": "(4) Türkçe Yeterlilik Belgeleri, Üniversitenin Türkçe Öğretimi Uygulama ve Araştırma Merkezi ya da yurt dışındaki Yunus Emre Enstitüleri’nden alındığı takdirde geçerlidir."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "yasal süreler içerisinde Türkçe Yeterlilik Belgesini ibraz etmiyorsa",
+     "sonuc": "Üniversiteyle ilişkisi kesilir",
+     "istisna": "",
+     "alinti": "(5) Yasal süreler içerisinde Türkçe Yeterlilik Belgesini ibraz etmeyen öğrencilerin Üniversiteyle ilişiği kesilir."
+    },
+    {
+     "kime": "yabancı uyruklu olup liseyi Türkiye'de okumuş öğrenciler",
+     "kosul": "Fakültelerin en az %30 ya da %100 İngilizce eğitim veren programlarına kabul edilmişler",
+     "sonuc": "Türkçe Yeterlik Belgesi ibraz etmesi gerekmemektedir",
+     "istisna": "",
+     "alinti": "(6) Fakültelerin en az %30 ya da %100 İngilizce eğitim veren programlarına kabul edilen yabancı uyruklu olup liseyi Türkiye'de okumuş öğrencilerin Türkçe Yeterlik Belgesi ibraz etmeleri gerekmemektedir."
+    },
+    {
+     "kime": "KKTC uyruklu öğrenciler",
+     "kosul": "Fakültelerin en az %30 ya da %100 İngilizce eğitim veren programlarına kabul edilmişler",
+     "sonuc": "Türkçe Yeterlilik Belgesi ibraz etmesi gerekmemektedir",
+     "istisna": "",
+     "alinti": "(7) Fakültelerin en az %30 ya da %100 İngilizce eğitim veren programlarına kabul edilen KKTC uyruklu öğrencilerin Türkçe Yeterlilik Belgesi ibraz etmeleri gerekmemektedir."
+    },
+    {
+     "kime": "C1 düzeyinde Türkçe Yeterlilik Belgesi bulunmayan öğrenciler",
+     "kosul": "Yurt dışı kontenjanından kayıt yaptıran öğrenci, Fakültenin en az %30 İngilizce eğitim verilen lisans programı veya Türk Musikisi Devlet Konservatuarına (%100 İngilizce eğitim verilen müzikoloji programı hariç) kabul edilmişse",
+     "sonuc": "İlgili belgeyi alabilmeleri için kesin kayıt tarihinden itibaren 1 (bir) yıl süre verilir",
+     "istisna": "",
+     "alinti": "b) C1 düzeyinde Türkçe Yeterlilik Belgesi bulunmayan öğrencilere, ilgili belgeyi alabilmeleri için kesin kayıt tarihinden itibaren 1 (bir) yıl süre verilir."
+    },
+    {
+     "kime": "C1 düzeyinde Türkçe Yeterlilik Belgesi bulunmayan öğrenciler",
+     "kosul": "Yurt dışı kontenjanından kayıt yaptıran öğrenci, Fakültenin en az %30 İngilizce eğitim verilen lisans programı veya Türk Musikisi Devlet Konservatuarına (%100 İngilizce eğitim verilen müzikoloji programı hariç) kabul edilmişse",
+     "sonuc": "İngilizce hazırlık eğitimi de dahil olmak üzere, Üniversitede eğitimlerine başlayamazlar",
+     "istisna": "",
+     "alinti": "c) C1 düzeyinde Türkçe Yeterlilik Belgesi bulunmayan öğrenciler, İngilizce hazırlık eğitimi de dahil olmak üzere, Üniversitede eğitimlerine başlayamazlar."
+    },
+    {
+     "kime": "C1 düzeyinde Türkçe Yeterlilik belgesi bulunan ancak İTÜ Senatosu tarafından kabul edilen İngilizce yeterlilik belgesi bulunmayan öğrenciler",
+     "kosul": "Yurt dışı kontenjanından kayıt yaptıran öğrenci, Fakültenin en az %30 İngilizce eğitim verilen lisans programı veya Türk Musikisi Devlet Konservatuarına (%100 İngilizce eğitim verilen müzikoloji programı hariç) kabul edilmişse",
+     "sonuc": "İstanbul Teknik Üniversitesi Lisans İngilizce Hazırlık Programı Eğitim ve Öğretim Yönetmeliği hükümleri uyarınca İngilizce hazırlık eğitimine tabi tutulurlar",
+     "istisna": "",
+     "alinti": "d) C1 düzeyinde Türkçe Yeterlilik belgesi bulunan ancak İTÜ Senatosu tarafından kabul edilen İngilizce yeterlilik belgesi bulunmayan öğrenciler, İstanbul Teknik Üniversitesi Lisans İngilizce Hazırlık Programı Eğitim ve Öğretim Yönetmeliği hükümleri uyarınca İngilizce hazırlık eğitimine tabi tutulurlar."
+    },
+    {
+     "kime": "C1 düzeyinde Türkçe Yeterlilik Belgesi ve İTÜ Senatosu tarafından kabul edilen İngilizce yeterlilik belgesi ibraz eden öğrenciler",
+     "kosul": "Yurt dışı kontenjanından kayıt yaptıran öğrenci, Fakültenin en az %30 İngilizce eğitim verilen lisans programı veya Türk Musikisi Devlet Konservatuarına (%100 İngilizce eğitim verilen müzikoloji programı hariç) kabul edilmişse",
+     "sonuc": "Takip eden yarıyılda lisans eğitimlerine başlayabilirler",
+     "istisna": "",
+     "alinti": "e) C1 düzeyinde Türkçe Yeterlilik Belgesi ve İTÜ Senatosu tarafından kabul edilen İngilizce yeterlilik belgesi ibraz eden öğrenciler, takip eden yarıyılda lisans eğitimlerine başlayabilirler."
+    },
+    {
+     "kime": "İTÜ Senatosu tarafından kabul edilen İngilizce yeterlilik belgelerinden birini ibraz etmeyen öğrenciler",
+     "kosul": "Yurt dışı kontenjanından kayıt yaptıran öğrenci, Fakültenin %100 İngilizce eğitim verilen lisans programı veya Türk Musikisi Devlet Konservatuarı Müzikoloji bölümüne kabul edilmişse",
+     "sonuc": "İstanbul Teknik Üniversitesi Lisans İngilizce Hazırlık Programı Eğitim ve Öğretim Yönetmeliği hükümleri uyarınca İngilizce hazırlık eğitimine tabi tutulurlar",
+     "istisna": "",
+     "alinti": "b) İTÜ Senatosu tarafından kabul edilen İngilizce yeterlilik belgelerinden birini ibraz etmeyen öğrenciler, İstanbul Teknik Üniversitesi Lisans İngilizce Hazırlık Programı Eğitim ve Öğretim Yönetmeliği hükümleri uyarınca İngilizce hazırlık eğitimine tabi tutulurlar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "İngilizce ders veren bölümlerde okuyabilmek için ne kadar Türkçe bilmem lazım?",
+     "kural": 2
+    },
+    {
+     "soru": "Türkçe belgem yoksa ne kadar süreyle belgem alabilirim?",
+     "kural": null
+    },
+    {
+     "soru": "Türkçe belgem yoksa derslere başlayabilir miyim?",
+     "kural": null
+    },
+    {
+     "soru": "Türkçe belgem var ama İngilizce belgem yoksa ne olur?",
+     "kural": null
+    },
+    {
+     "soru": "Türkçe ve İngilizce belgelerim varsa ne zaman ders başlayabilirim?",
+     "kural": null
+    },
+    {
+     "soru": "Tam İngilizce bölümde okuyacaksa hangi İngilizce belgesi lazım?",
+     "kural": 3
+    },
+    {
+     "soru": "İngilizce belgem yoksa hazırlık dersine girer miyim?",
+     "kural": null
+    },
+    {
+     "soru": "Türkçe belgem nereden alınabilir?",
+     "kural": 4
+    },
+    {
+     "soru": "Türkçe belgem zamanında vermemekle üniversiteden çıkarılamam mı?",
+     "kural": 5
+    },
+    {
+     "soru": "Türkiye'de lise bitirmiş yabancı öğrenci Türkçe belgesi vermesi gerekir mi?",
+     "kural": 6
+    }
+   ]
+  },
+  "yurtdisi-ogrenci-yonerge_madde_13": {
+   "hash": "64ad7321b726",
+   "etiket": "Madde 13",
+   "baslik": "Öğrenim Ücretleri ve Burs Olanakları",
+   "kurallar": [
+    {
+     "kime": "yurt dışından kabul edilen öğrenciler",
+     "kosul": "her yıl Bakanlar Kurulu Kararları ve ilgili mevzuat hükümlerine göre belirlenen öğretim ücretleri varsa",
+     "sonuc": "öğretim ücretlerini öderler",
+     "istisna": "",
+     "alinti": "Yurt dışından kabul edilen öğrenciler her yıl Bakanlar Kurulu Kararları ve ilgili mevzuat hükümlerine göre belirlenen öğretim ücretlerini öderler."
+    },
+    {
+     "kime": "yurt dışından kabul edilen öğrenciler",
+     "kosul": "öğrenim ücretinden muafiyet veya indirim koşulları için",
+     "sonuc": "esaslar Üniversite Yönetim Kurulu tarafından belirlenir",
+     "istisna": "",
+     "alinti": "Bu öğrencilerin öğrenim ücretinden muafiyet veya indirim koşullarına ilişkin esaslar Üniversite Yönetim Kurulu tarafından belirlenir."
+    },
+    {
+     "kime": "yurt dışından kabul edilen öğrenciler",
+     "kosul": "her yıl",
+     "sonuc": "Bakanlar Kurulu Kararları ve ilgili mevzuat hükümlerine göre belirlenen öğretim ücretlerini öderler",
+     "istisna": "",
+     "alinti": "Yurt dışından kabul edilen öğrenciler her yıl Bakanlar Kurulu Kararları ve ilgili mevzuat hükümlerine göre belirlenen öğretim ücretlerini öderler."
+    },
+    {
+     "kime": "yurt dışından kabul edilen öğrenciler",
+     "kosul": "öğrenim ücretinden muafiyet veya indirim koşulları",
+     "sonuc": "Üniversite Yönetim Kurulu tarafından belirlenen esaslara göre muafiyet veya indirim uygulanır",
+     "istisna": "",
+     "alinti": "Bu öğrencilerin öğrenim ücretinden muafiyet veya indirim koşullarına ilişkin esaslar Üniversite Yönetim Kurulu tarafından belirlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurt dışından gelen öğrenci her yıl ne kadar ödeme yapacak?",
+     "kural": 1
+    },
+    {
+     "soru": "Ücretten muaf olabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Ücret indirimi alabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Ücreti kim belirliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Muafiyet kurallarını kim koyuyor?",
+     "kural": 2
+    }
+   ]
+  },
+  "yurtdisi-ogrenci-yonerge_madde_14": {
+   "hash": "0e5d0d6a074d",
+   "etiket": "Madde 14",
+   "baslik": "Yönergede hüküm bulunmayan haller",
+   "kurallar": [
+    {
+     "kime": "yabancı uyruklu öğrenci başvuru ve kayıt-kabul işlemleri",
+     "kosul": "Yönergede hüküm bulunmayan haller",
+     "sonuc": "2922 sayılı Kanun, Türkiye’de Öğrenim Gören Yabancı Uyruklu Öğrencilere İlişkin Yönetmelik ve Yükseköğretim Kurulu Başkanlığınca belirlenen yurtdışından öğrenci kabulüne ilişkin esaslar, İstanbul Teknik Üniversitesi Lisans Eğitim ve Öğretim Yönetmeliği, ilgili diğer mevzuat hükümleri ile Senato kararları uygulanır",
+     "istisna": "",
+     "alinti": "Bu Yönergede hüküm bulunmayan hallerde; 2922 sayılı Kanun, Türkiye’de Öğrenim Gören Yabancı Uyruklu Öğrencilere İlişkin Yönetmelik ve Yükseköğretim Kurulu Başkanlığınca belirlenen yurtdışından öğrenci kabulüne ilişkin esaslar, İstanbul Teknik Üniversitesi Lisans Eğitim ve Öğretim Yönetmeliği, ilgili diğer mevzuat hükümleri ile Senato kararları uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönergede yazmayan bir durum olursa ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Kural yoksa hangi kanun geçerli olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Senato ne zaman karar verir?",
+     "kural": 1
+    },
+    {
+     "soru": "Diğer mevzuat hangi durumda uygulanır?",
+     "kural": 1
+    }
+   ]
+  },
+  "yurtdisi-ogrenci-yonerge_madde_15": {
+   "hash": "69a9cf7b25d0",
+   "etiket": "Madde 15",
+   "baslik": "Yürürlükten Kaldırılan Yönerge",
+   "kurallar": [
+    {
+     "kime": "Lisans Programlarına Yurt Dışından Öğrenci Kabulüne İlişkin Başvuru ve Kayıt-Kabul Yönergesi",
+     "kosul": "19.04.2016 tarih ve 631 sayılı Senato kararı ile yürürlüğe girmiş olması",
+     "sonuc": "yürürlükten kaldırılmıştır",
+     "istisna": "",
+     "alinti": "19.04.2016 tarih ve 631 sayılı Senato kararı ile yürürlüğe giren “Lisans Programlarına Yurt Dışından Öğrenci Kabulüne İlişkin Başvuru ve Kayıt-Kabul Yönergesi” yürürlükten kaldırılmıştır."
+    }
+   ],
+   "sorular": []
+  },
+  "yurtdisi-ogrenci-yonerge_madde_16": {
+   "hash": "cbc4353750f2",
+   "etiket": "Madde 16",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "Bu Yönerge",
+     "kosul": "Senatoda kabul edildiği tarihte",
+     "sonuc": "yürürlüğe girer",
+     "istisna": "",
+     "alinti": "Bu Yönerge Senatoda kabul edildiği tarihte yürürlüğe girer."
+    }
+   ],
+   "sorular": []
+  },
+  "yurtdisi-ogrenci-yonerge_madde_17": {
+   "hash": "7a4507ec1283",
+   "etiket": "Madde 17",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörü",
+     "kosul": "",
+     "sonuc": "Bu Yönerge hükümlerini yürütür",
+     "istisna": "",
+     "alinti": "Bu Yönerge hükümlerini İstanbul Teknik Üniversitesi Rektörü yürütür."
+    },
+    {
+     "kime": "",
+     "kosul": "",
+     "sonuc": "Başvuruda geçerli olan sınavlar ve taban puanlarına ilişkin tablo eklenir",
+     "istisna": "",
+     "alinti": "1- Başvuruda geçerli olan sınavlar ve taban puanlarına ilişkin tablo"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu kuralları kim uyguluyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönergeyi kim yürütür?",
+     "kural": 1
+    },
+    {
+     "soru": "Kuralları kim yerine getirir?",
+     "kural": 1
+    },
+    {
+     "soru": "Rektörün burada ne işi var?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönergeyi kim yönetiyor?",
+     "kural": 1
+    }
+   ]
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "genel": false,
+  "grup": "yurtdışından lisans başvuru yapan yabancı uyruklu öğrenciler",
+  "anahtar": [
+   "yurtdışından",
+   "yabancı",
+   "kabul",
+   "kontenjan",
+   "öğrenci işleri",
+   "ücret",
+   "burs",
+   "öğretim dili",
+   "kayıt",
+   "vize",
+   "muaf"
+  ]
+ }
+}

@@ -1,0 +1,806 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ UZAKTAN EĞİTİM İÇİN UYGULAMA ESAS VE USULLERİ",
+ "maddeler": {
+  "uzaktan-egitim-esaslar_madde_1": {
+   "hash": "328f28217544",
+   "etiket": "Madde 1",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "",
+     "sonuc": "Lisans ve lisansüstü (birinci ve ikinci öğretimde) düzeyinde uzaktan eğitimle yürütülecek programlar açılır",
+     "istisna": "",
+     "alinti": "Bu düzenlemenin amacı, İstanbul Teknik Üniversitesinde, lisans ve lisansüstü (birinci ve ikinci öğretimde) düzeyinde uzaktan eğitimle yürütülecek programlar açılması"
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "",
+     "sonuc": "Örgün eğitim programlarındaki bazı dersler uzaktan öğretim yöntemiyle verilir",
+     "istisna": "",
+     "alinti": "ve örgün eğitim programlarındaki bazı derslerin uzaktan öğretim yöntemiyle verilmesi"
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "",
+     "sonuc": "Derslerdeki ölçme ve değerlendirmeye ilişkin usul ve esaslar belirlenir",
+     "istisna": "",
+     "alinti": "ve derslerdeki ölçme ve değerlendirmeye ilişkin usul ve esasları belirlemektir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Uzaktan ders açabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Normal programdaki dersleri uzaktan mı alabilirim?",
+     "kural": 2
+    },
+    {
+     "soru": "Uzakta sınav nasıl yapılır?",
+     "kural": 3
+    }
+   ]
+  },
+  "uzaktan-egitim-esaslar_madde_2": {
+   "hash": "c62095699b25",
+   "etiket": "Madde 2",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "uzaktan iletişim teknolojileri ile ders verilecek olan lisans ve lisansüstü programlarının yürütülmesi",
+     "sonuc": "bu usul ve esaslar kapsamına girer",
+     "istisna": "",
+     "alinti": "Bu usul ve esaslar İstanbul Teknik Üniversitesinde uzaktan iletişim teknolojileri ile ders verilecek olan lisans ve lisansüstü programlarının yürütülmesine"
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "örgün öğretim (birinci ve ikinci öğretim) programlarındaki bazı derslerin uzaktan iletişim teknolojileri ile verilmesi",
+     "sonuc": "bu usul ve esaslar kapsamına girer",
+     "istisna": "",
+     "alinti": "örgün öğretim (birinci ve ikinci öğretim) programlarındaki bazı derslerin uzaktan iletişim teknolojileri ile verilmesine"
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "uzaktan eğitim platformlarının kullanılması",
+     "sonuc": "bu usul ve esaslar kapsamına girer",
+     "istisna": "",
+     "alinti": "uzaktan eğitim platformlarının kullanılmasına"
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "ders materyallerinin hazırlanması",
+     "sonuc": "bu usul ve esaslar kapsamına girer",
+     "istisna": "",
+     "alinti": "ders materyallerinin hazırlanmasına"
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "ders ölçme ve değerlendirmelerinin yapılması",
+     "sonuc": "bu usul ve esaslar kapsamına girer",
+     "istisna": "",
+     "alinti": "ders ölçme ve değerlendirmelerinin yapılmasına ilişkin konuları kapsar"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Online dersler bu kuralların içinde mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Normal sınıftaki bazı dersler internetle anlatılabilir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Ders notlarını hazırlarken nelere dikkat etmeliyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Sınavlar online yapılıyor mu?",
+     "kural": 5
+    },
+    {
+     "soru": "Eğitim platformu kullanmak zorunlu mu?",
+     "kural": 3
+    }
+   ]
+  },
+  "uzaktan-egitim-esaslar_madde_3": {
+   "hash": "50236a52f1f2",
+   "etiket": "Madde 3",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi",
+     "kosul": "Uzakta eğitim için usul ve esaslar hazırlanırken",
+     "sonuc": "2547 sayılı Yükseköğretim Kanunu'nun 44 üncü ve 46 ncı maddelerine ve Yükseköğretim Kurumlarında Uzaktan Öğretime İlişkin Usul ve Esaslarına dayanılır",
+     "istisna": "",
+     "alinti": "Bu usul ve esaslar 2547 sayılı Yükseköğretim Kanunu'nun 44 üncü ve 46 ncı maddelerine ve Yükseköğretim Kurumlarında Uzaktan Öğretime İlişkin Usul ve Esaslarına dayanılarak hazırlanmıştır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Uzak derslerin kuralları hangi yasaya dayanıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Uzaktan eğitim için hangi esaslar kullanılıyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu kurallar hangi kanunun hangi maddelerine göre hazırlandı?",
+     "kural": 1
+    }
+   ]
+  },
+  "uzaktan-egitim-esaslar_madde_4": {
+   "hash": "68804457025d",
+   "etiket": "Madde 4",
+   "baslik": "Uzaktan Eğitime ilişkin Temel Esaslar",
+   "kurallar": [
+    {
+     "kime": "üniversite",
+     "kosul": "uzaktan eğitimle yürütülecek programların açılması, yürütülmesi, gelir elde edilmesi ve diğer mali konularda",
+     "sonuc": "Yükseköğretim Kurumlarında Uzaktan Öğretime İlişkin Usul ve Esaslar uygulanır",
+     "istisna": "",
+     "alinti": "Uzaktan eğitimle yürütülecek programların açılması, yürütülmesi, gelir elde edilmesi ve diğer mali konularda Yükseköğretim Kurumlarında Uzaktan Öğretime İlişkin Usul ve Esaslar uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Uzaktan ders açmak için hangi kuralları takip etmem lazım?",
+     "kural": 1
+    },
+    {
+     "soru": "Uzaktan eğitimden para kazanma konusunda ne yapmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Uzaktan ders programını nasıl yürütürüm?",
+     "kural": 1
+    },
+    {
+     "soru": "Uzaktan eğitime dair mali işler için hangi talimatı kullanmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Uzaktan ders açarken hangi usullere uygun olmalıyım?",
+     "kural": 1
+    }
+   ]
+  },
+  "uzaktan-egitim-esaslar_madde_5": {
+   "hash": "f2b87e8f899f",
+   "etiket": "Madde 5",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "lisans programları",
+     "kosul": "belli bir dersin veya derslerin toplam saati/müfredatının %40'ını aşmayacak şekilde uzaktan eğitim yöntemi ile verilmek isteniyorsa",
+     "sonuc": "bölüm başkanlığının önerisi ve fakülte kurulunun onayından sonra senato kararı ile kabul edilir",
+     "istisna": "",
+     "alinti": "Örgün eğitimle yürütülen lisans programlarındaki bazı derslerin veya bir dersin toplam saati/müfredatının % 40'ını aşmayacak şekilde belli bir kısmının uzaktan eğitim yöntemi ile verilmesi bölüm başkanlığının önerisi ve fakülte kurulunun onayından sonra senato kararı ile kabul edilir."
+    },
+    {
+     "kime": "lisansüstü programları",
+     "kosul": "belli bir dersin veya derslerin toplam saati/müfredatının %40'ını aşmayacak şekilde uzaktan eğitim yöntemi ile verilmek isteniyorsa",
+     "sonuc": "anabilim dalı başkanlığının önerisi ve enstitü kurulu onayından sonra senato kararı ile kabul edilir",
+     "istisna": "",
+     "alinti": "Örgün eğitimle yürütülen lisansüstü programlarındaki bazı derslerin veya bir dersin toplam saati/müfredatının % 40'ını aşmayacak şekilde belli bir kısmının uzaktan eğitim yöntemi ile verilmesi anabilim dalı başkanlığının önerisi ve enstitü kurulu onayından sonra senato kararı ile kabul edilir."
+    },
+    {
+     "kime": "uzaktan öğretim yoluyla verilecek dersler",
+     "kosul": "internet üzerinden senkron (eşzamanlı) olarak verilecekse",
+     "sonuc": "üniversitenin onay verdiği çevrimiçi platformlar aracılığıyla ve bizzat öğretim elemanı tarafından verilir",
+     "istisna": "Rektörlüğün belirleyeceği istisnai hallerde asenkron (farklı zamanlı) olabilir",
+     "alinti": "Uzaktan öğretim yoluyla verilecek dersler internet üzerinden senkron (eşzamanlı) ve Rektörlüğün belirleyeceği istisnai hallerde asenkron (farklı zamanlı) olacak şekilde üniversitenin onay verdiği çevrimiçi platformlar aracılığıyla ve bizzat öğretim elemanı tarafından verilir."
+    },
+    {
+     "kime": "laboratuvar dersleri",
+     "kosul": "uzaktan öğretim yoluyla yürütülecekse",
+     "sonuc": "senkron veya asenkron olarak yürütülür",
+     "istisna": "",
+     "alinti": "Laboratuvar dersleri senkron veya asenkron olarak yürütülür."
+    },
+    {
+     "kime": "bölüm başkanlıkları",
+     "kosul": "laboratuvar derslerinin yürütülme şekli belirlenmek isteniyorsa",
+     "sonuc": "laboratuvar derslerinin ne şekilde yürütüleceğine karar verir",
+     "istisna": "",
+     "alinti": "Laboratuvar derslerinin ne şekilde yürütüleceğine bölüm başkanlıkları karar verir."
+    },
+    {
+     "kime": "öğretim üyeleri",
+     "kosul": "platformlar dışında ders veya sınav yapılması talebi gerekçesi ile birlikte Rektörlük makamına iletilirse",
+     "sonuc": "Rektörlük bu özel durumlar için onay verebilir",
+     "istisna": "",
+     "alinti": "Öğretim üyelerinin platformlar dışında ders veya sınav yapılması talebi, gerekçesi ile birlikte Rektörlük makamına iletildiği takdirde Rektörlük bu özel durumlar için onay verebilir."
+    },
+    {
+     "kime": "uzaktan öğretim yoluyla yürütülen programların sınavları veya örgün eğitim içinde uzaktan verilmesi uygun görülen derslerin sınavları",
+     "kosul": "",
+     "sonuc": "yüzüze veya elektronik ortamda gerçekleştirilebilir",
+     "istisna": "",
+     "alinti": "Uzaktan öğretim yoluyla yürütülen programların sınavları veya örgün eğitim içinde uzaktan verilmesi uygun görülen derslerin sınavları yüzyüze veya elektronik ortamda gerçekleştirilebilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bir dersin yüzde kaçına kadar uzaktan verilebilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Uzaktan dersler canlı mı yoksa kayıtlı mı olmalı?",
+     "kural": 3
+    },
+    {
+     "soru": "Laboratuvar dersleri nasıl yapılır?",
+     "kural": 4
+    },
+    {
+     "soru": "Dersi platform dışında vermek istiyorsam ne yapmalıyım?",
+     "kural": 6
+    },
+    {
+     "soru": "Sınavlar yüzüze mi yoksa online mi olur?",
+     "kural": 7
+    }
+   ]
+  },
+  "uzaktan-egitim-esaslar_madde_6": {
+   "hash": "5c492e1507f7",
+   "etiket": "Madde 6",
+   "baslik": "Uzaktan Eğitim ile Verilecek Derslerin Yürütülmesi Esasları",
+   "kurallar": [
+    {
+     "kime": "bölüm/programlar",
+     "kosul": "öğrenim programlarında lisans ve lisansüstü eğitimde dersler açılacak",
+     "sonuc": "en az %10 ve en fazla %40'ı ilgili kurulların onayı alınarak uzaktan eğitim yoluyla verilebilir",
+     "istisna": "",
+     "alinti": "Örgün eğitim programlarında lisans ve lisansüstü eğitimde bölüm/programlar için açılan derslerin en az %10 ve en fazla % 40'ı ilgili kurulların onayı alınarak uzaktan eğitim yoluyla verilebilir."
+    },
+    {
+     "kime": "her bir ders",
+     "kosul": "özelinde",
+     "sonuc": "toplam ders saatinin %40'ı aşılmamak üzere bir kısmı uzaktan öğretim ile verilebilir",
+     "istisna": "",
+     "alinti": "Her bir ders özelinde ise o dersin toplam ders saatinin % 40'ı aşılmamak üzere bir kısmı uzaktan öğretim ile verilebilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Dersimin yüzde kaçı uzaktan verilebilir?",
+     "kural": 1
+    },
+    {
+     "soru": "En az yüzde kaç ders uzaktan olabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Tek bir dersin yüzde kaçı uzaktan öğretimle verilebilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Ders saatinin yüzde kaçı uzaktan olabilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Uzaktan ders açmak için kimden onay lazım?",
+     "kural": 1
+    },
+    {
+     "soru": "Lisans dersleri uzaktan mı verilebilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Yüksek lisans dersleri uzaktan mı verilebilir?",
+     "kural": 1
+    }
+   ]
+  },
+  "uzaktan-egitim-esaslar_madde_7": {
+   "hash": "acead1766bfb",
+   "etiket": "Madde 7",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "lisans programındaki ders",
+     "kosul": "öğrenim türü örgün eğitim ve ders uzaktan eğitim ile açılmışsa",
+     "sonuc": "her şube (CRN) başına öğrenci sayısı 200 ile sınırlıdır",
+     "istisna": "",
+     "alinti": "Örgün eğitimde uzaktan eğitim ile açılan bir dersin her şube (CRN) başına öğrenci sayısı; lisans programında 200, yüksek lisans programında ise 100 öğrenci ile sınırlıdır."
+    },
+    {
+     "kime": "yüksek lisans programındaki ders",
+     "kosul": "öğrenim türü örgün eğitim ve ders uzaktan eğitim ile açılmışsa",
+     "sonuc": "her şube (CRN) başına öğrenci sayısı 100 ile sınırlıdır",
+     "istisna": "",
+     "alinti": "Örgün eğitimde uzaktan eğitim ile açılan bir dersin her şube (CRN) başına öğrenci sayısı; lisans programında 200, yüksek lisans programında ise 100 öğrenci ile sınırlıdır."
+    },
+    {
+     "kime": "mezuniyet durumunda olan öğrenciler",
+     "kosul": "derse kaydolmamış ve talebi üzerine",
+     "sonuc": "kontenjanlar fakülte yönetim kurulu kararı ile arttırılabilir",
+     "istisna": "",
+     "alinti": "Derse kaydolamamış öğrencilerden mezuniyet durumunda olanların talebi üzerine bu kontenjanlar fakülte yönetim kurulu kararı ile arttırılabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Uzakta açılan bir lisans dersine en fazla kaç öğrenci alabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Yüksek lisans dersine en fazla kaç öğrenci kaydolabilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Kaydolamayan mezun öğrenci ders kontenjanını artırabilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Kontenjanı kim artırabilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Sınıf kontenjanı doluysa mezun öğrenci girer mi?",
+     "kural": 3
+    }
+   ]
+  },
+  "uzaktan-egitim-esaslar_madde_8": {
+   "hash": "027981a3c1f8",
+   "etiket": "Madde 8",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğretim elemanı",
+     "kosul": "dersin niteliği elverdiği ölçüde",
+     "sonuc": "ders içeriğini öğrenci ile etkileşim içinde olacak şekilde aktarır",
+     "istisna": "",
+     "alinti": "Öğretim elemanı ders içeriğini öğrenciye dersin niteliği elverdiği ölçüde öğrenci ile etkileşim içinde olacak şekilde aktarır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ders anlatırken öğrenciyle nasıl etkileşime girmeliyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Ders içeriğini öğrenciyle etkileşimli mi aktarmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Dersin türüne göre etkileşim mi yapmalıyım?",
+     "kural": 1
+    },
+    {
+     "soru": "Öğrenciyle etkileşimli ders verebilmek zorunlu mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Ders içeriğini nasıl aktarmalıyım?",
+     "kural": 1
+    }
+   ]
+  },
+  "uzaktan-egitim-esaslar_madde_9": {
+   "hash": "e10ec0883204",
+   "etiket": "Madde 9",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "uzaktan eğitim ile verilen dersler",
+     "sonuc": "ders içeriği örgün eğitim yoluyla verilen derslerle birebir aynıdır",
+     "istisna": "",
+     "alinti": "Uzaktan eğitim ile verilen derslerin içeriği, örgün eğitim yoluyla verilen derslerle birebir aynıdır."
+    },
+    {
+     "kime": "öğretim elemanı",
+     "kosul": "dersin içeriğinin öğrenciye çevrimiçi platformda daha iyi aktarılması amacıyla",
+     "sonuc": "dersin niteliğine uygun görsel materyallerden, videolardan ve yazılımlardan yararlanır",
+     "istisna": "",
+     "alinti": "Dersin içeriğinin öğrenciye çevrimiçi platformda daha iyi aktarılması amacıyla öğretim elemanı, dersin niteliğine uygun görsel materyallerden, videolardan ve yazılımlardan yararlanır."
+    },
+    {
+     "kime": "dersi yürütmekle görevli öğretim üyesi veya görevlisi",
+     "kosul": "",
+     "sonuc": "ders anlatımının tamamını kayıt altına alır",
+     "istisna": "",
+     "alinti": "Dersi yürütmekle görevli öğretim üyesi veya görevlisi, ders anlatımının tamamını kayıt altına alır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "kaydedilen ders videoları Ninova e-öğrenme platformunda erişime açık tutulur",
+     "sonuc": "ders sonrasında videoları izleyebilir",
+     "istisna": "",
+     "alinti": "Kaydedilen ders videoları, Ninova e-öğrenme platformunda ders sonrasında öğrencilerin izleyebilmeleri için erişime açık tutulur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Uzaktan eğitim dersleri sınıfta verilenlerle aynı mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Hocam ders videosunu kaydetmek zorunda mı?",
+     "kural": 3
+    },
+    {
+     "soru": "Kayıtlı dersi Ninova'dan sonra izleyebilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Ders videosu ne kadar süreyle kalır?",
+     "kural": 4
+    }
+   ]
+  },
+  "uzaktan-egitim-esaslar_madde_10": {
+   "hash": "8ac624d401ed",
+   "etiket": "Madde 10",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "Uzaktan eğitim derslerine kayıtlı öğrenciler",
+     "kosul": "derse devama ilişkin olarak",
+     "sonuc": "İTÜ Lisans ve Lisansüstü Eğitim Öğretim Yönetmeliklerinde yer alan düzenlemelere tabidir",
+     "istisna": "",
+     "alinti": "Uzaktan eğitim derslerine kayıtlı öğrenciler, derse devama ilişkin olarak İTÜ Lisans ve Lisansüstü Eğitim Öğretim Yönetmeliklerinde yer alan düzenlemelere tabidir."
+    },
+    {
+     "kime": "ilişkili öğretim üyesi",
+     "kosul": "ders devam koşulu için gereken faaliyetler belirlenirken",
+     "sonuc": "faaliyetler belirlenir ve eğitim dönemi başında öğrencilere duyurulur",
+     "istisna": "",
+     "alinti": "Ders devam koşulu için gereken faaliyetler ilgili öğretim üyesi tarafından belirlenir ve eğitim dönemi başında öğrencilere duyurulur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Dersi geçebilmek için ne yapmam lazım?",
+     "kural": 2
+    },
+    {
+     "soru": "Devam şartları ne zaman öğrenirim?",
+     "kural": 2
+    },
+    {
+     "soru": "Kim bana devam kurallarını söyler?",
+     "kural": 2
+    },
+    {
+     "soru": "Uzak derslerde devam zorunlu mu?",
+     "kural": 1
+    },
+    {
+     "soru": "Devam kuralları her ders için aynı mı?",
+     "kural": 2
+    }
+   ]
+  },
+  "uzaktan-egitim-esaslar_madde_11": {
+   "hash": "60975b1e2e06",
+   "etiket": "Madde 11",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "Örgün eğitim içinde uzaktan yürütülen dersin yıliçi değerlendirme sınavı",
+     "sonuc": "yüzüze veya elektronik ortamda gerçekleştirilir",
+     "istisna": "",
+     "alinti": "Örgün eğitim içinde uzaktan ile yürütülen derslerin yıliçi değerlendirme sınavları yüzyüze veya elektronik ortamda, final sınavı ise yüzyüze gerçekleştirilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Tamamen uzaktan öğretim ile yürütülen programın yıliçi değerlendirme sınavı",
+     "sonuc": "online gerçekleştirilir",
+     "istisna": "",
+     "alinti": "Tamamen uzaktan öğretim ile yürütülen programların gerek yıliçi değerlendirme gerekse final sınavları online gerçekleştirilir"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Tamamen uzaktan öğretim ile yürütülen programın final sınavı",
+     "sonuc": "online gerçekleştirilir",
+     "istisna": "",
+     "alinti": "Tamamen uzaktan öğretim ile yürütülen programların gerek yıliçi değerlendirme gerekse final sınavları online gerçekleştirilir"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Pandemi dönemi",
+     "sonuc": "bu hüküm uygulanmaz",
+     "istisna": "",
+     "alinti": "Pandemi döneminde bu hüküm uygulanmaz"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Vize sınavımı online yapabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Final sınavımı mı yüzüze giricem?",
+     "kural": null
+    },
+    {
+     "soru": "Tamamen uzaktan dersimde final online olur mu?",
+     "kural": 3
+    },
+    {
+     "soru": "Korona döneminde bu kurallar geçerli mi?",
+     "kural": 4
+    }
+   ]
+  },
+  "uzaktan-egitim-esaslar_madde_12": {
+   "hash": "eccf18a5124d",
+   "etiket": "Madde 12",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenciler",
+     "kosul": "öğretim platformu üzerinden yapılacak sınavlarda",
+     "sonuc": "kameralarını açmaları suretiyle kimlik ibrazı istenir",
+     "istisna": "",
+     "alinti": "Öğretim platformu üzerinden yapılacak sınavlarda öğrencilerden kameralarını açmaları suretiyle kimlik ibrazı istenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Sınav sırasında kameramı açmamı isterler mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Online sınavda kimliğimi nasıl gösteririm?",
+     "kural": 1
+    },
+    {
+     "soru": "Kameramı açmadan sınava girebilir miyim?",
+     "kural": 1
+    }
+   ]
+  },
+  "uzaktan-egitim-esaslar_madde_13": {
+   "hash": "2a77793dee40",
+   "etiket": "Madde 13",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "uzaktan eğitimde bir dersteki başarının ölçülmesi",
+     "sonuc": "o derse ait yarıyıl içi çalışmaları ile yarıyıl sonu sınavlarında sağlanan başarı dikkate alınır",
+     "istisna": "",
+     "alinti": "Uzaktan eğitimde bir dersteki başarının ölçülmesinde o derse ait yarıyıl içi çalışmaları ile yarıyıl sonu sınavlarında sağlanan başarı dikkate alınır."
+    },
+    {
+     "kime": "yarıyıl sonu sınavı",
+     "kosul": "başarı notuna katkısı",
+     "sonuc": "%20'den az, %40'dan fazla olamaz",
+     "istisna": "",
+     "alinti": "Yarıyıl sonu sınavının başarı notuna katkısı %20'den az, %40'dan fazla olamaz."
+    },
+    {
+     "kime": "yarıyıl içi çalışmalar",
+     "kosul": "",
+     "sonuc": "ödev, proje, sunum, sözlü sınav, ucu açık/evde sınav, açık kaynak sınav, kısa sınav (quiz), derse devam gibi farklı yöntemlerle değerlendirilebilir",
+     "istisna": "",
+     "alinti": "Yarıyıl içi çalışmalar ödev, proje, sunum, sözlü sınav, ucu açık/evde sınav, açık kaynak sınav, kısa sınav (quiz), derse devam gibi farklı yöntemlerle değerlendirilebilir."
+    },
+    {
+     "kime": "ders",
+     "kosul": "dersin niteliğinin uygun olması",
+     "sonuc": "yukarıda sayılan yöntemlerden en az ikisi toplam yarıyıl içi başarısının değerlendirmesi için baz alınır",
+     "istisna": "",
+     "alinti": "Dersin niteliğinin uygun olması koşuluyla bu sayılan yöntemlerinden en az ikisi toplam yarıyıliçi başarısının değerlendirmesi için baz alınır."
+    },
+    {
+     "kime": "derse devam",
+     "kosul": "yarıyıl içi değerlendirme kriteri olarak",
+     "sonuc": "yılsonu toplam başarının en fazla %10'u kadar dikkate alınabilir",
+     "istisna": "",
+     "alinti": "Yarıyıl içi değerlendirme kriteri olarak derse devam yılsonu toplam başarının en fazla %10'u kadar dikkate alınabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Final sınavı notuma yüzde kaç kadar katkı sağlayabilir?",
+     "kural": 2
+    },
+    {
+     "soru": "Vize sınavı yerine ödev veya proje verilebilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Dersi takip etme notu toplam notuma yüzde kaç kadar eklenebilir?",
+     "kural": 5
+    },
+    {
+     "soru": "Sadece bir tür sınavla notlandırılabilir mi?",
+     "kural": 4
+    },
+    {
+     "soru": "Yarıyıl içi çalışmalar ne anlama geliyor?",
+     "kural": 3
+    }
+   ]
+  },
+  "uzaktan-egitim-esaslar_madde_14": {
+   "hash": "b8b9baf85bc6",
+   "etiket": "Madde 14",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "bölüm/program/koordinatörlük",
+     "kosul": "Aynı bölüm/program/koordinatörlük tarafından paralel şubeler halinde verilen bir ders için",
+     "sonuc": "aynı sınav tipi uygulanır",
+     "istisna": "",
+     "alinti": "Aynı bölüm/program/ koordinatörlük tarafından paralel şubeler halinde verilen bir ders için aynı sınav tipi uygulanır."
+    },
+    {
+     "kime": "İlgili bölüm/program/koordinatör başkanlıkları",
+     "kosul": "",
+     "sonuc": "gerekli koordinasyonu sağlar",
+     "istisna": "",
+     "alinti": "İlgili bölüm/ program/ koordinatör başkanlıkları gerekli koordinasyonu sağlar."
+    },
+    {
+     "kime": "Dersin öğretim elemanı",
+     "kosul": "sınavda uygulayacağı sınav tipini",
+     "sonuc": "en geç öğretimin son ders haftasında öğrencilere e-öğretim platformu üzerinden bildirir",
+     "istisna": "",
+     "alinti": "Dersin öğretim elemanı, sınavda uygulayacağı sınav tipini, en geç öğretimin son ders haftasında öğrencilere e-öğretim platformu üzerinden bildirir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Sınav türünü öğrencilere en geç hangi haftada söyleyebilir öğretim elemanı?",
+     "kural": 3
+    },
+    {
+     "soru": "Aynı sınıfın farklı şubeleri için farklı sınav tipi uygulanabilir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınav türünü öğrencilere hangi platform üzerinden bildirmek zorundadır?",
+     "kural": 3
+    },
+    {
+     "soru": "Paralel şubelerdeki derslerin sınav türünü kimler uyumlu tutmalı?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınav türünü bildirmek için son tarih ne zaman?",
+     "kural": 3
+    },
+    {
+     "soru": "Paralel şubelerde sınav türünü aynı tutmak için kimler koordinasyon yapmalı?",
+     "kural": 2
+    },
+    {
+     "soru": "Öğretim elemanı sınav türünü öğrencilere son ders haftasında mı söyleyecek?",
+     "kural": 3
+    }
+   ]
+  },
+  "uzaktan-egitim-esaslar_madde_15": {
+   "hash": "329e57ea1cb1",
+   "etiket": "Madde 15",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "teknik aksaklıklar nedeniyle online sınavın tamamlanamaması",
+     "sonuc": "fakülte yönetim kurulu onayıyla mazeret sınavı hakkını kullanır",
+     "istisna": "",
+     "alinti": "Teknik aksaklıklar nedeniyle online sınavların tamamlanamaması halinde öğrenci mazeret sınavı hakkını fakülte yönetim kurulu onayıyla kullanır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "tek bir mazeret sınavı hakkı vardır",
+     "istisna": "",
+     "alinti": "Öğrencinin tek bir mazeret sınavı hakkı vardır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "İnternet kesintisi yüzden sınavı bitiremezsem ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Sınav sırasında sistem hatası çıkarsa tekrar sınava girebilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Mazeret sınavı için izin kimden alınır?",
+     "kural": 1
+    },
+    {
+     "soru": "Kaç kez mazeret sınavı hakkı kullanabilirim?",
+     "kural": 2
+    },
+    {
+     "soru": "Birden fazla mazeret sınavı hakkım olur mu?",
+     "kural": 2
+    }
+   ]
+  },
+  "uzaktan-egitim-esaslar_madde_16": {
+   "hash": "996d1ce4b5f7",
+   "etiket": "Madde 16",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "ilişkili akademik birimler",
+     "kosul": "engelli öğrencilerin uzaktan eğitimde fırsat eşitliğinin sağlanması ve sınavlara katılmaları",
+     "sonuc": "Yüksek Öğretim Kurumunun 07 Mayıs 2020 tarihli 'Engelli Öğrencilere Yönelik Uzaktan Eğitimde Dikkat Edilmesi Gereken Hususları İçeren' kararı çerçevesinde gerekli tedbirleri alırlar",
+     "istisna": "",
+     "alinti": "Engelli öğrencilerin uzaktan eğitimde fırsat eşitliğinin sağlanması ve sınavlara katılmaları konusunda Yüksek Öğretim Kurumunun 07 Mayıs 2020 tarihli \"Engelli Öğrencilere Yönelik Uzaktan Eğitimde Dikkat Edilmesi Gereken Hususları İçeren\" kararı çerçevesinde ilgili akademik birimler gerekli tedbirleri alırlar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Engelli öğrenciler uzaktan derslerde nasıl destek alabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Uzaktan sınavlara engelli öğrenciler nasıl girebilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Bölümler engelli öğrenciler için ne yapmalı?",
+     "kural": 1
+    },
+    {
+     "soru": "Engelli öğrenciler uzaktan eğitimde eşit haklara mı sahip?",
+     "kural": 1
+    },
+    {
+     "soru": "Akademik birimler engelli öğrenciler için hangi tedbirleri almalı?",
+     "kural": 1
+    }
+   ]
+  },
+  "uzaktan-egitim-esaslar_madde_17": {
+   "hash": "5ef1e2d073f5",
+   "etiket": "Madde 17",
+   "baslik": "",
+   "kurallar": [
+    {
+     "kime": "İTÜ Senatosu",
+     "kosul": "14.05.2020 tarih ve 734 sayılı karar",
+     "sonuc": "İstanbul Teknik Üniversitesi Çevrimiçi (Online) ve Çevrimdışı (Offline) Sınav Uygulaması Esasları yürürlükten kaldırılır",
+     "istisna": "",
+     "alinti": "Bu esaslar İTÜ Senatosunun 14.05.2020 tarih ve 734 sayılı kararı ile yürürlüğe giren İstanbul Teknik Üniversitesi Çevrimiçi (Online) ve Çevrimdışı (Offline) Sınav Uygulaması Esaslarını yürürlükten kaldırır."
+    },
+    {
+     "kime": "İTÜ Rektörlüğü",
+     "kosul": "Bu esaslar ilan edildiği tarihten itibaren yürürlüğe girer",
+     "sonuc": "Bu esaslar yürütülür",
+     "istisna": "",
+     "alinti": "Bu esaslar ilan edildiği tarihten itibaren yürürlüğe girer ve İTÜ Rektörlüğü tarafından yürütülür."
+    }
+   ],
+   "sorular": []
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "genel": true,
+  "grup": "lisans ve lisansüstü uzaktan eğitim",
+  "anahtar": [
+   "uzaktan",
+   "lisansüstü",
+   "platform",
+   "materyal",
+   "ölçme",
+   "değerlendirme",
+   "devam",
+   "kontenjan",
+   "engelli"
+  ]
+ }
+}

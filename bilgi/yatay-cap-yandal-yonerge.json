@@ -1,0 +1,2994 @@
+{
+ "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ LİSANS PROGRAMLARI YATAY GEÇİŞ, ÇİFT ANADAL PROGRAMI (ÇAP) VE YANDAL PROGRAMI YÖNERGESİ",
+ "maddeler": {
+  "yatay-cap-yandal-yonerge_madde_1": {
+   "hash": "59180b18ee78",
+   "etiket": "Madde 1",
+   "baslik": "Amaç",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi lisans programları",
+     "kosul": "",
+     "sonuc": "Yatay geçiş, çift anadal ve yandal programlarına ilişkin esas ve usuller düzenlenir",
+     "istisna": "",
+     "alinti": "Bu yönergenin amacı, İstanbul Teknik Üniversitesi lisans programlarında yürütülen yatay geçiş, çift anadal ve yandal programlarına ilişkin esas ve usulleri düzenlemektir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu kagit hangi isleri kapsiyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yatay gecis icin neler lazim?",
+     "kural": 1
+    },
+    {
+     "soru": "Cift anadal ne anlama geliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yandal program nedir?",
+     "kural": 1
+    },
+    {
+     "soru": "Bu kurallar hangi ogrenciler icin?",
+     "kural": 1
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_2": {
+   "hash": "0ca3e64dbb57",
+   "etiket": "Madde 2",
+   "baslik": "Kapsam",
+   "kurallar": [
+    {
+     "kime": "Öğrenci",
+     "kosul": "İstanbul Teknik Üniversitesi lisans programlarında yatay geçiş, çift anadal veya yandal programlarına kabul ve kayıt işlemleri ile uygulamalarına ilişkin",
+     "sonuc": "Bu yönergenin hükümleri kapsanır",
+     "istisna": "",
+     "alinti": "Bu yönerge, İstanbul Teknik Üniversitesi lisans programlarında yürütülen yatay geçiş, çift anadal ve yandal programlarına öğrenci kabul ve kayıt işlemleri ile uygulamalarına ilişkin hükümleri kapsar."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yataya geçiş yapmak istiyorum, bu yönerge benim için mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Çift anadal programına kayıt olabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Yandal programıyla ilgili kurallar burada mı?",
+     "kural": 1
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_3": {
+   "hash": "d47d382352f5",
+   "etiket": "Madde 3",
+   "baslik": "Dayanak",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi lisans programları",
+     "kosul": "",
+     "sonuc": "2547 sayılı Yükseköğretim Kanununun 7. Maddesinin birinci fıkrasının (e) bendine ve 44. Maddesinin (c) fıkrasına, Yükseköğretim Kurumlarında Ön lisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yandal İle Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik hükümlerine ve İstanbul Teknik Üniversitesi Lisans Eğitim ve Öğretim Yönetmeliği hükümlerine dayanarak hazırlanır",
+     "istisna": "",
+     "alinti": "Bu yönerge, 2547 sayılı Yükseköğretim Kanununun 7. Maddesinin birinci fıkrasının (e) bendine ve 44. Maddesinin (c) fıkrasına, Yükseköğretim Kurumlarında Ön lisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yandal İle Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik hükümlerine, İstanbul Teknik Üniversitesi Lisans Eğitim ve Öğretim Yönetmeliği hükümlerine dayanılarak hazırlanmıştır."
+    }
+   ],
+   "sorular": []
+  },
+  "yatay-cap-yandal-yonerge_madde_4": {
+   "hash": "bc652443d5a0",
+   "etiket": "Madde 4",
+   "baslik": "Tanımlar",
+   "kurallar": [
+    {
+     "kime": "Bu Yönerge",
+     "kosul": "",
+     "sonuc": "Üniversite/İTÜ, İstanbul Teknik Üniversitesi anlamına gelir.",
+     "istisna": "",
+     "alinti": "a) Üniversite/İTÜ: İstanbul Teknik Üniversitesini,"
+    },
+    {
+     "kime": "Bu Yönerge",
+     "kosul": "",
+     "sonuc": "Rektör, İstanbul Teknik Üniversitesi Rektörü anlamına gelir.",
+     "istisna": "",
+     "alinti": "b) Rektör: İstanbul Teknik Üniversitesi Rektörünü,"
+    },
+    {
+     "kime": "Bu Yönerge",
+     "kosul": "",
+     "sonuc": "Senato, İstanbul Teknik Üniversitesi Senatosu anlamına gelir.",
+     "istisna": "",
+     "alinti": "c) Senato: İstanbul Teknik Üniversitesi Senatosunu,"
+    },
+    {
+     "kime": "Bu Yönerge",
+     "kosul": "",
+     "sonuc": "Üniversite Yönetim Kurulu, İstanbul Teknik Üniversitesi Yönetim Kurulu anlamına gelir.",
+     "istisna": "",
+     "alinti": "d) Üniversite Yönetim Kurulu: İstanbul Teknik Üniversitesi Yönetim Kurulunu,"
+    },
+    {
+     "kime": "Bu Yönerge",
+     "kosul": "",
+     "sonuc": "İlgili yönetim kurulu, İstanbul Teknik Üniversitesi Fakülte/Konservatuar yönetim kurulu anlamına gelir.",
+     "istisna": "",
+     "alinti": "e) İlgili yönetim kurulu: İstanbul Teknik Üniversitesi Fakülte/Konservatuar yönetim kurulunu,"
+    },
+    {
+     "kime": "Bir öğrenci",
+     "kosul": "kayıtlı olduğu bir diploma programından Üniversite içinde aynı düzeydeki diğer diploma programına geçmek istediğinde",
+     "sonuc": "Bu durum kurum içi yatay geçiş olarak tanımlanır.",
+     "istisna": "",
+     "alinti": "f) Kurum içi yatay geçiş: Bir öğrencinin kayıtlı olduğu bir diploma programından Üniversite içinde aynı düzeydeki diğer diploma programına geçişini,"
+    },
+    {
+     "kime": "Bir öğrenci",
+     "kosul": "başka bir yükseköğretim kurumundan üniversitenin aynı düzeydeki diploma programına geçmek istediğinde",
+     "sonuc": "Bu durum kurumlar arası yatay geçiş olarak tanımlanır.",
+     "istisna": "",
+     "alinti": "g) Kurumlar arası yatay geçiş: Başka bir yükseköğretim kurumundan üniversitenin aynı düzeydeki diploma programına geçişi,"
+    },
+    {
+     "kime": "İlgili yönetim kurulları",
+     "kosul": "diploma programlarının içeriklerinin en az %80’inin aynı olduğu tespit edildiğinde",
+     "sonuc": "Bu programlar eşdeğer diploma programı olarak tanımlanır.",
+     "istisna": "",
+     "alinti": "h) Eşdeğer diploma programı: İsimleri aynı olan veya ilgili yönetim kurulları tarafından içeriklerinin en az %80’inin aynı olduğu tespit edilen diploma programını,"
+    },
+    {
+     "kime": "Üniversitenin bir diploma programına kayıtlı öğrenci",
+     "kosul": "başarı şartını ve diğer koşulları sağlayarak Üniversitenin iki farklı diploma programından eş zamanlı olarak ders almak ve iki ayrı diploma almak istediğinde",
+     "sonuc": "Bu durum Çift Anadal Programı (ÇAP) olarak tanımlanır.",
+     "istisna": "",
+     "alinti": "i) Çift Anadal Programı (ÇAP): Üniversitenin bir diploma programına kayıtlı öğrencinin başarı şartını ve diğer koşulları sağlayarak Üniversitenin iki farklı diploma programından eş zamanlı olarak ders alarak, iki ayrı diploma alabilmesini sağlayan programını,"
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "başvurduğu ve kabul edildiği ikinci lisans programı",
+     "sonuc": "Çift Anadal (İkinci Anadal) olarak tanımlanır.",
+     "istisna": "",
+     "alinti": "j) Çift Anadal (İkinci Anadal): Öğrencinin başvurduğu ve kabul edildiği ikinci lisans programını,"
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Çift Anadal programına başvuru tarihinde kayıtlı olduğu lisans programı",
+     "sonuc": "Anadal olarak tanımlanır.",
+     "istisna": "",
+     "alinti": "k) Anadal: Öğrencinin Çift Anadal programına başvuru tarihinde kayıtlı olduğu lisans programını,"
+    },
+    {
+     "kime": "Üniversitenin bir diploma programına kayıtlı öğrenci",
+     "kosul": "öngörülen şartları taşıması koşuluyla, Üniversitenin içinde belirli bir konuya yönelik sınırlı sayıda dersi almak suretiyle, diploma yerine geçmeyen bir belge (yandal sertifikası) almak istediğinde",
+     "sonuc": "Bu durum Yandal programı olarak tanımlanır.",
+     "istisna": "",
+     "alinti": "l) Yandal programı: Üniversitenin bir diploma programına kayıtlı öğrencinin öngörülen şartları taşıması koşuluyla, Üniversitenin içinde belirli bir konuya yönelik sınırlı sayıda dersi almak suretiyle, diploma yerine geçmeyen bir belge (yandal sertifikası) alabilmesini sağlayan programı,"
+    },
+    {
+     "kime": "Önceden belirlenip ilan edilen öğrenci sayısı",
+     "kosul": "",
+     "sonuc": "Kontenjan olarak tanımlanır.",
+     "istisna": "",
+     "alinti": "m) Kontenjan: Önceden belirlenip ilan edilen öğrenci sayısını,"
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "anadalında ortalamasına katılan tüm derslere ait kredilerin başarı notları ile çarpımından oluşan toplam değerin kredi toplamına bölümü hesaplandığında",
+     "sonuc": "Bu değer Ağırlıklı Genel Not Ortalaması (AGNO) olarak tanımlanır.",
+     "istisna": "",
+     "alinti": "n) (Değişik: Üniversite Senatosu / 09.07.2026 / 916) Ağırlıklı Genel Not Ortalaması (AGNO): Öğrencinin anadalında ortalamasına katılan tüm derslere ait kredilerin başarı notları ile çarpımından oluşan toplam değerin kredi toplamına bölümünü,"
+    },
+    {
+     "kime": "Bir yükseköğretim kurumunun diploma programı",
+     "kosul": "T.C. Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından merkezi sınavla yerleştirilen en düşük puanlı öğrencinin giriş puanı belirlendiğinde",
+     "sonuc": "Bu puan taban puan olarak tanımlanır.",
+     "istisna": "",
+     "alinti": "o) Taban puan: Bir yükseköğretim kurumunun diploma programına T.C. Ölçme, Seçme ve Yerleştirme Merkezi (ÖSYM) tarafından merkezi sınavla yerleştirilen en düşük puanlı öğrencinin giriş puanını,"
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Üniversitede aldığı derslere ait bütün notları ve işaretleri gösteren belge gerektiğinde",
+     "sonuc": "Bu belge Öğrenim Belgesi (Transkript) olarak tanımlanır.",
+     "istisna": "",
+     "alinti": "p) Öğrenim Belgesi (Transkript): Öğrencinin Üniversitede aldığı derslere ait bütün notları ve işaretleri gösteren belgeyi,"
+    },
+    {
+     "kime": "Üniversitenin Öğrenci İşleri Daire Başkanlığı",
+     "kosul": "",
+     "sonuc": "Elektronik bilgi yönetim sistemi Öğrenci Bilgi Sistemi olarak tanımlanır.",
+     "istisna": "",
+     "alinti": "q) Öğrenci Bilgi Sistemi: Üniversitenin Öğrenci İşleri Daire Başkanlığı’na ait elektronik bilgi yönetim sistemini,"
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "",
+     "sonuc": "Resmi internet adresi www.sis.itu.edu.tr olarak tanımlanır.",
+     "istisna": "",
+     "alinti": "r) Üniversitenin Resmi İnternet Adresi: Üniversitenin öğrenci işleri resmi internet adresini (www.sis.itu.edu.tr),"
+    },
+    {
+     "kime": "Eğitim-öğretim yılı",
+     "kosul": "başlama ve bitiş tarihleri ile kayıt ve sınav tarihleri gibi önemli tarihleri içeren takvim ifade edildiğinde",
+     "sonuc": "Bu takvim akademik takvim olarak tanımlanır.",
+     "istisna": "",
+     "alinti": "s) Akademik takvim: Eğitim-öğretim yılının başlama ve bitiş tarihleri ile kayıt ve sınav tarihleri gibi önemli tarihleri içeren takvimi ifade eder."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "İTÜ kısaltması ne anlama geliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Rektör kimdir?",
+     "kural": 2
+    },
+    {
+     "soru": "Senato nedir?",
+     "kural": 3
+    },
+    {
+     "soru": "Üniversite Yönetim Kurulu ne işe yarar?",
+     "kural": 4
+    },
+    {
+     "soru": "İlgili yönetim kurulu hangi birimlere ait?",
+     "kural": 5
+    },
+    {
+     "soru": "Aynı üniversite içinde başka bir bölüme nasıl geçebilirim?",
+     "kural": 6
+    },
+    {
+     "soru": "Başka bir üniversiteden İTÜ'ye nasıl geçiş yapabilirim?",
+     "kural": 7
+    },
+    {
+     "soru": "İki bölüm eşdeğer mi nasıl anlaşılır?",
+     "kural": 8
+    },
+    {
+     "soru": "İki farklı bölümden aynı anda nasıl ders alabilirim?",
+     "kural": 9
+    },
+    {
+     "soru": "İkinci anadal nedir?",
+     "kural": 10
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_5": {
+   "hash": "2e51d75a09b0",
+   "etiket": "Madde 5",
+   "baslik": "Kurum İçi Yatay Geçiş Kontenjanı",
+   "kurallar": [
+    {
+     "kime": "başarılı öğrenci",
+     "kosul": "izlediği program ile başvurduğu program eşdeğer düzeyde",
+     "sonuc": "ilişki yönetim kurulu tarafından belirlenen kontenjan ile yatay geçiş yapabilir",
+     "istisna": "",
+     "alinti": "İzlemiş olduğu program ile başvurduğu program eşdeğer düzeyde olan başarılı öğrenciler için ilgili yönetim kurulu tarafından belirlenen kontenjandır."
+    },
+    {
+     "kime": "kurum içi programlar arası yatay geçiş yapan öğrenci",
+     "kosul": "lisans diploma programının hazırlık sınıfına, ilk iki yarıyılına veya son iki yarıyılına geçiş",
+     "sonuc": "kontenjan açılmaz",
+     "istisna": "",
+     "alinti": "Kurum içi programlar arası yatay geçişlerde, lisans diploma programlarının hazırlık sınıfına, ilk iki yarıyılına ve son iki yarıyılına kontenjan açılmaz."
+    },
+    {
+     "kime": "kurum içi programlar arası yatay geçiş",
+     "kosul": "ilan edilen kontenjan",
+     "sonuc": "ÖSYM kılavuzunda her yıl için belirtilen programın genel kontenjanının yüzde on beşini geçemez",
+     "istisna": "",
+     "alinti": "Kurum içi programlar arası yatay geçişlerde ilan edilen kontenjan ÖSYM kılavuzunda her yıl için belirtilen programın genel kontenjanının yüzde on beşini geçemez."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Hangi sınıflara geçiş yapmak için kontenjan açılmıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Yatay geçiş için en fazla yüzde kaç kontenjan açılabilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Kaç tane yarıyıl için kontenjan açılmıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Yatay geçiş yapmak için notum iyi olmalı mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Kaç tane farklı programdan geçiş yapabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Yatay geçiş kontenjanını kim belirliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yüzde on beş kuralı her yıl geçerli mi?",
+     "kural": 3
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_6": {
+   "hash": "00fc130a2924",
+   "etiket": "Madde 6",
+   "baslik": "Kurumlar Arası Yatay Geçiş Kontenjanı",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "eşdeğer diploma programına başvuran",
+     "sonuc": "Yükseköğretim Kurulu Başkanlığı tarafından yayınlanan kontenjan kapsamında başvuru yapılır",
+     "istisna": "",
+     "alinti": "Eşdeğer diploma programına başvuran öğrenciler için Yükseköğretim Kurulu Başkanlığı tarafından yayınlanan kontenjandır."
+    },
+    {
+     "kime": "lisans diploma programı",
+     "kosul": "kurumlar arası yatay geçiş kontenjanı",
+     "sonuc": "hazırlık sınıfına kontenjan açılmaz",
+     "istisna": "",
+     "alinti": "Kurumlar arası yatay geçiş kontenjanında, lisans diploma programlarının hazırlık sınıfına, ilk iki yarıyılına ve son iki yarıyılına kontenjan açılmaz."
+    },
+    {
+     "kime": "lisans diploma programı",
+     "kosul": "kurumlar arası yatay geçiş kontenjanı",
+     "sonuc": "ilk iki yarıyıla kontenjan açılmaz",
+     "istisna": "",
+     "alinti": "Kurumlar arası yatay geçiş kontenjanında, lisans diploma programlarının hazırlık sınıfına, ilk iki yarıyılına ve son iki yarıyılına kontenjan açılmaz."
+    },
+    {
+     "kime": "lisans diploma programı",
+     "kosul": "kurumlar arası yatay geçiş kontenjanı",
+     "sonuc": "son iki yarıyıla kontenjan açılmaz",
+     "istisna": "",
+     "alinti": "Kurumlar arası yatay geçiş kontenjanında, lisans diploma programlarının hazırlık sınıfına, ilk iki yarıyılına ve son iki yarıyılına kontenjan açılmaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Başka bir üniversiteden buraya geçmek için kaç kontenjan var?",
+     "kural": 1
+    },
+    {
+     "soru": "Hazırlık sınıfına geçiş yapabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "İlk iki yarıyıla geçiş yapabilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Son iki yarıyıla geçiş yapabilir miyim?",
+     "kural": 4
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_7": {
+   "hash": "ee71458d6e96",
+   "etiket": "Madde 7",
+   "baslik": "Yurt Dışı Yükseköğretim Kurumlarından Yatay Geçiş Kontenjanı",
+   "kurallar": [
+    {
+     "kime": "başarılı lisans öğrencileri",
+     "kosul": "Denkliği Yükseköğretim Kurulunca tanınan ve eşdeğerliği başvurulan programın bulunduğu Üniversite tarafından kabul edilen programda öğrenimlerini sürdürmek",
+     "sonuc": "Senato tarafından belirlenen kontenjan ile yatay geçiş yapabilirler",
+     "istisna": "",
+     "alinti": "Denkliği Yükseköğretim Kurulunca tanınan ve eşdeğerliği başvurulan programın bulunduğu Üniversite tarafından kabul edilen programda öğrenimlerini sürdüren başarılı lisans öğrencileri için Senato tarafından belirlenen kontenjandır."
+    },
+    {
+     "kime": "yurt dışı Yükseköğretim Kurumlarından yatay geçiş yapan lisans öğrencileri",
+     "kosul": "lisans diploma programının hazırlık sınıfına, ilk iki yarıyılına veya son iki yarıyılına geçiş yapmak",
+     "sonuc": "kontenjan açılmaz",
+     "istisna": "",
+     "alinti": "Yurt dışı Yükseköğretim Kurumlarından yatay geçişlerde, lisans diploma programlarının hazırlık sınıfına, ilk iki yarıyılına ve son iki yarıyılına kontenjan açılmaz."
+    },
+    {
+     "kime": "yurt dışı yükseköğretim kurumlarından yatay geçiş kontenjanı",
+     "kosul": "",
+     "sonuc": "kurumlar arası yatay geçiş kontenjanın yarısını geçemez",
+     "istisna": "",
+     "alinti": "Yurt dışı yükseköğretim kurumlarından yatay geçiş kontenjanı, kurumlar arası yatay geçiş kontenjanın yarısını geçemez."
+    },
+    {
+     "kime": "yatay geçiş kontenjanları",
+     "kosul": "ilan tarihinden sonra",
+     "sonuc": "değişiklik veya kontenjanlar arasında aktarma yapılamaz",
+     "istisna": "",
+     "alinti": "Yatay geçiş kontenjanlarında ilan tarihinden sonra değişiklik veya kontenjanlar arasında aktarma yapılamaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yurtdışından üniversiteye geçiş yapmak istiyorum, kontenjan var mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Hazırlık sınıfına geçiş yapabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Sınıfı baştan mı başlayacağım yoksa devam edeceğim mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Yurtdışından geçiş için kaç kişi alınabilir?",
+     "kural": 3
+    },
+    {
+     "soru": "İlan çıkınca kontenjan sayısı değişebilir mi?",
+     "kural": 4
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_8": {
+   "hash": "e7b70dfdb53b",
+   "etiket": "Madde 8",
+   "baslik": "Kurum İçi Yatay Geçiş Başvuru Koşulları",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "üniversitenin fakülte ve bölümleri arasında yatay geçiş yapmak istiyorsa",
+     "sonuc": "İngilizce Yeterlik şartı aranmaz",
+     "istisna": "",
+     "alinti": "Üniversitenin Fakülte ve Bölümleri arasında yapılan yatay geçişlerde İngilizce Yeterlik şartı aranmaz."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "başvuru sırasında üniversitedeki bir lisans programına kayıtlı olması ve o dönem sonunda hangi nedenle olursa olsun üniversite ile ilişkisinin kesilmemiş olması",
+     "sonuc": "başvuru yapabilir",
+     "istisna": "",
+     "alinti": "b) Öğrencinin başvuru sırasında Üniversitedeki bir lisans programına kayıtlı olması ve o dönem sonunda hangi nedenle olursa olsun, Üniversite ile ilişiğinin kesilmemiş olması zorunludur."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "aynı düzeyde öğrenci kabul eden diploma programları arasında yatay geçiş başvurusu yapmak istiyorsa",
+     "sonuc": "merkezi yerleştirme puanının, geçmek istediği diploma programına eşdeğer yurt içindeki diğer üniversitelerin diploma programlarının en düşük taban puanından az olmaması gerekir",
+     "istisna": "",
+     "alinti": "Aynı düzeyde öğrenci kabul eden diploma programları arasında yatay geçiş başvurusu yapılabilmesi için, öğrencinin merkezi sınava girdiği yıl itibarıyla geçmek istediği diploma programı için geçerli olan puan türünde aldığı merkezi yerleştirme puanının, geçmek istediği diploma programına eşdeğer yurt içindeki diğer üniversitelerin diploma programlarının en düşük taban puanından az olmaması gerekir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "lisans programında (İngilizce Hazırlık Sınıfı dışında) en az iki yarıyıl tamamlamış olması",
+     "sonuc": "başvuru şartı sağlanır",
+     "istisna": "",
+     "alinti": "Öğrencinin lisans programında (İngilizce Hazırlık Sınıfı dışında) en az iki yarıyılı tamamlamış olması zorunludur."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "lisans programında hazırlık hariç dört yarıyıl öğrenim görmüş olan öğrencilerden (irregular öğrencilerde beş yarıyıl) başardığı genel kredi 60-94.99 (3. sınıf) arasında olması",
+     "sonuc": "5. Yarıyıla başvuru yapabilir",
+     "istisna": "",
+     "alinti": "lisans programında hazırlık hariç dört yarıyıl öğrenim görmüş olan öğrencilerden (irregular öğrencilerde beş yarıyıl) başardığı genel kredi 60-94.99 (3.sınıf) arasında olanlar ise 5.Yarıyıla başvuru yapabilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "belirtilen kredi aralıkları dışında kredi başarmış olması",
+     "sonuc": "başvuruları değerlendirilmez",
+     "istisna": "",
+     "alinti": "Belirtilen kredi aralıkları dışında kredi başaran öğrencilerin başvuruları değerlendirilmez."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "fakülteler arası ve kayıtlı olunan fakültenin bölümleri arasında 3. Yarıyıl için yatay geçiş başvurusu yapmak istiyorsa",
+     "sonuc": "ayrılacağı programın 1. ve 2. yarıyıla ait ders planındaki bütün dersleri almış ve başlamış olması, ek olarak üst yarıyıllardan almış olduğu derslere ait notların da ağırlıklı ortalamaya katılması, bu şekilde hesaplanacak ağırlıklı genel not ortalamasının en az 2.50 olması gerekir",
+     "istisna": "",
+     "alinti": "Fakülteler arası ve kayıtlı olunan Fakültenin bölümleri arasında 3. Yarıyıl için yapılacak yatay geçiş başvurularında ; öğrencinin ayrılacağı programın 1. ve 2. yarıyıla ait ders planındaki bütün dersleri almış ve başarmış olması, ek olarak üst yarıyıllardan almış olduğu derslere ait notların da ağırlıklı ortalamaya katılması, bu şekilde hesaplanacak ağırlıklı genel not ortalamasının en az 2.50 olması gereklidir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "kayıtlı olunan fakültenin bölümleri arasında 5. Yarıyıl için yatay geçiş başvurusu yapmak istiyorsa",
+     "sonuc": "ayrılacağı programın 1. ve 2. yarıyıla ait ders planındaki derslerin tamamı ile anadal öğretim planından en az 60 kredilik dersi almış ve başlamış olması ve anadal not ortalamasının en az 2.60 olması gerekir",
+     "istisna": "",
+     "alinti": "Kayıtlı olunan Fakültenin bölümleri arasında 5. Yarıyıl için yapılacak yatay geçiş başvurularında; öğrencinin ayrılacağı programın 1. ve 2. yarıyıla ait ders planındaki derslerin tamamı ile Anadal öğretim planından en az (60) altmış kredilik dersi almış ve başarmış olması ve Anadal not ortalamasının en az 2.60 olması gereklidir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "bulunduğu programda yatay geçiş yapacağı yarıyıla kayıtlı olması ve o yarıyılı okumamış olması",
+     "sonuc": "başvuru şartı sağlanır",
+     "istisna": "",
+     "alinti": "Öğrencinin bulunduğu programda yatay geçiş yapacağı yarıyıla kayıtlı olması ve o yarıyılı okumamış olması zorunludur."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "kayıtlı olduğu anadal programında almış olduğu tüm dersleri başlamış olması",
+     "sonuc": "başvuru şartı sağlanır",
+     "istisna": "",
+     "alinti": "Öğrencinin kayıtlı olduğu Anadal programında almış olduğu tüm dersleri başarmış olması zorunludur."
+    },
+    {
+     "kime": "%30 İngilizce programı öğrencisi",
+     "kosul": "%100 İngilizce programına yatay geçiş başvurusu yapmak istiyorsa",
+     "sonuc": "sadece 3. yarıyılda başvuruda bulunulabilir",
+     "istisna": "",
+     "alinti": "%30 İngilizce programı öğrencisi sadece 3.yarıyılda %100 İngilizce programına yatay geçiş başvurusunda bulunulabilir."
+    },
+    {
+     "kime": "%30 İngilizce programı öğrencisi",
+     "kosul": "%100 İngilizce programına 5. yarıyıl için yatay geçiş yapmak istiyorsa",
+     "sonuc": "yapamaz",
+     "istisna": "",
+     "alinti": "%30 İngilizce programı öğrencisi %100 İngilizce programına 5. yarıyıl için yatay geçiş yapamaz."
+    },
+    {
+     "kime": "İTÜ Uluslararası Ortak Lisans Programı (UOLP) öğrencisi",
+     "kosul": "üniversitenin diğer lisans programlarına 5. yarıyıla yatay geçiş başvurusu yapmak istiyorsa",
+     "sonuc": "diploma programının eşdeğer olması ve en az 3.00 ortalamanın sağlanması koşulları ile başvuruda bulunabilir",
+     "istisna": "",
+     "alinti": "İTÜ Uluslararası Ortak Lisans Programı (UOLP) öğrencisi, Üniversitenin diğer lisans programlarına, diploma programının eşdeğer olması ve en az 3.00 ortalamanın sağlanması koşulları ile 5. yarıyıla yatay geçiş başvurusunda bulunabilir."
+    },
+    {
+     "kime": "yatay geçiş yapan öğrenci",
+     "kosul": "daha önceki yükseköğretim programlarında geçirdiği süre",
+     "sonuc": "öğrencinin başvuracağı yarıyıl hesabına katılır",
+     "istisna": "",
+     "alinti": "j) Yatay geçiş yapan öğrencinin daha önceki yükseköğretim programlarında geçirdiği süre öğrencinin başvuracağı yarıyıl hesabına katılır."
+    },
+    {
+     "kime": "Merkezi Yerleştirme Puanı ile Üniversite'ye yatay geçiş yapan ve Dikey Geçiş Sınavı (DGS) ile bir lisans programına kayıt yaptırmış olan öğrencilerden, daha önceki programından hiç ders saydırmamış ve ders intibakı yapılmamış olanlar",
+     "kosul": "",
+     "sonuc": "daha önceki yükseköğretim programlarında geçirdiği süreye bakılmaksızın Yatay Geçiş başvurusu yapabilir",
+     "istisna": "",
+     "alinti": "Merkezi Yerleştirme Puanı (Ek Madde 1) ile Üniversitemize yatay geçiş yapan ve Dikey Geçiş Sınavı (DGS) ile bir lisans programına kayıt yaptırmış olan öğrencilerden, daha önceki programından hiç ders saydırmamış ve ders intibakı yapılmamış öğrenciler, daha önceki yükseköğretim programlarında geçirdiği süreye bakılmaksızın Yatay Geçiş başvurusu yapabilir."
+    },
+    {
+     "kime": "İTÜ KKTC programlarında kayıtlı lisans öğrencisi",
+     "kosul": "Üniversitenin diğer lisans programlarına bu madde de yer alan diğer şartları sağlaması",
+     "sonuc": "3. Yarıyıla yatay geçiş başvurusunda bulunabilir",
+     "istisna": "eşdeğer diploma programı olması durumunda 5. yarıyıla yatay geçiş başvurusunda bulunabilir",
+     "alinti": "İTÜ KKTC programlarında kayıtlı lisans öğrencisi, Üniversitenin diğer lisans programlarına bu madde de yer alan diğer şartları sağlaması durumunda; 3. Yarıyıla, ayrıca eşdeğer diploma programı olması durumunda 5. yarıyıla yatay geçiş başvurusunda bulunabilir."
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Başvuru sırasında bu yönergenin 28. Maddesinde geçiş yapmak istediği programa ilişkin istenen koşulları sağlaması",
+     "sonuc": "Başvuru yapabilir",
+     "istisna": "",
+     "alinti": "Öğrencinin başvuru sırasında bu yönergenin 28. Maddesinde geçiş yapmak istediği programa ilişkin istenen koşulları sağlaması gerekmektedir."
+    },
+    {
+     "kime": "Dikey Geçiş Sınavı (DGS) öğrencileri",
+     "kosul": "DGS Kılavuzunda tanımlanan ön lisans alanlarının devam edebileceği yükseköğretim lisans programlarına başvuru yapmak istiyorlarsa",
+     "sonuc": "Başvuru yapabilirler",
+     "istisna": "",
+     "alinti": "Dikey Geçiş Sınavı (DGS) öğrencileri, DGS Kılavuzunda tanımlanan ön lisans alanlarının devam edebileceği yükseköğretim lisans programlarına başvuru yapabilirler."
+    },
+    {
+     "kime": "Kurum İçi yapılacak olan Yatay Geçiş başvuruları",
+     "kosul": "Yükseköğretim Kurumlarında Ön lisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yandal İle Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmeliğin Ek Madde 1 uyarınca yapılıyorsa",
+     "sonuc": "Yukarıda belirtilen şartlar aranmaz",
+     "istisna": "",
+     "alinti": "Yükseköğretim Kurumlarında Ön lisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yandal İle Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmeliğin Ek Madde 1 uyarınca Kurum İçi yapılacak olan Yatay Geçiş başvurularında yukarıda belirtilen şartlar aranmaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "İngilizce sınavı zorunlu mu?",
+     "kural": 1
+    },
+    {
+     "soru": "devam ediyorum mu kontrol ediliyor mu?",
+     "kural": 2
+    },
+    {
+     "soru": "puanım yeterli mi?",
+     "kural": 3
+    },
+    {
+     "soru": "iki yarıyıl geçti mi?",
+     "kural": 4
+    },
+    {
+     "soru": "kaç kredim var?",
+     "kural": null
+    },
+    {
+     "soru": "kaç kredim var?",
+     "kural": 5
+    },
+    {
+     "soru": "kredi aralığım dışında mı?",
+     "kural": 6
+    },
+    {
+     "soru": "not ortalamam yeterli mi?",
+     "kural": 7
+    },
+    {
+     "soru": "not ortalamam yeterli mi?",
+     "kural": 8
+    },
+    {
+     "soru": "bu yarıyıla kayıtlıyım ve okumadım mı?",
+     "kural": 9
+    },
+    {
+     "soru": "KKTC programında okuyorum, başka bir bölüme geçebilir miyim?",
+     "kural": 16
+    },
+    {
+     "soru": "Eşdeğer diploma programı varsa kaçıncı yarıyıla geçiş yapabilirim?",
+     "kural": 16
+    },
+    {
+     "soru": "DGS ile geldim, başka bir programa başvurabilir miyim?",
+     "kural": 18
+    },
+    {
+     "soru": "Yönetmelikteki özel kural geçerliyse şartlar mı aranır?",
+     "kural": 19
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_9": {
+   "hash": "714db4b61b69",
+   "etiket": "Madde 9",
+   "baslik": "Kurumlar Arası Yatay Geçiş Başvuru Koşulları",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "İngilizce yeterliliğini gösteren ve Üniversitenin resmi internet adresinde ilan edilen belgelerden birini başvuru esnasında sunmak",
+     "sonuc": "başvuru yapabilmesi",
+     "istisna": "Türk Musikisi Devlet Konservatuarı Türkçe programlarına başvurular",
+     "alinti": "Öğrencinin başvuru yapabilmesi için aşağıda belirtilen koşulları sağlaması gerekir: a) İngilizce yeterliliğini gösteren ve Üniversitenin resmi internet adresinde ilan edilen belgelerden birisini başvuru esnasında (Türk Musikisi Devlet Konservatuarı Türkçe programlarına başvurular hariç) sunmaları gerekmektedir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "başvuru sırasında eşdeğer bir yükseköğretim kurumunda eşdeğer diploma programına kayıtlı veya izinli olması ve öğrencilik haklarından yararlanıyor olması",
+     "sonuc": "zorunludur",
+     "istisna": "",
+     "alinti": "b) Öğrencinin başvuru sırasında eşdeğer bir yükseköğretim kurumunda eşdeğer diploma programına kayıtlı veya izinli olması ve öğrencilik haklarından yararlanıyor olması zorunludur."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "programında (İngilizce Hazırlık Sınıfı dışında) en az iki yarıyılı tamamlamış olması",
+     "sonuc": "zorunludur",
+     "istisna": "",
+     "alinti": "c) Öğrencinin programında (İngilizce Hazırlık Sınıfı dışında) en az iki yarıyılı tamamlamış olması zorunludur."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "kayıtlı bulunduğu programda, bitirmiş olduğu dönemlere ait öğretim planlarında belirtilen tüm dersleri dönem kaybı olmaksızın almış ve başarmış olması",
+     "sonuc": "zorunludur",
+     "istisna": "",
+     "alinti": "d) Öğrencinin kayıtlı bulunduğu programda, bitirmiş olduğu dönemlere ait öğretim planlarında belirtilen tüm dersleri dönem kaybı olmaksızın almış ve başarmış olması (kredili derslerde en az CC, kredisiz derslerde BL) zorunludur."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "kayıtlı olduğu dönemlerde, öğretim planında yer alan tüm dersleri almamış olması ya da herhangi bir dersten notu 4'lük not sistemine göre (2.00)'den daha düşük olması",
+     "sonuc": "başvurusu değerlendirmeye alınmaz",
+     "istisna": "",
+     "alinti": "e) Kayıtlı olduğu dönemlerde, öğretim planında yer alan tüm dersleri almamış olan ya da herhangi bir dersten notu 4'lük not sistemine göre (2.00)'den daha düşük olan öğrencinin başvurusu değerlendirmeye alınmaz."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "ağırlıklı genel not ortalamasının en az 2.50/ 4.00 (yüzlük sistemi kullanan programlar için en az 60/100) olması",
+     "sonuc": "zorunludur",
+     "istisna": "",
+     "alinti": "f) Öğrencinin ağırlıklı genel not ortalamasının en az 2.50/ 4.00 (yüzlük sistemi kullanan programlar için en az 60/100) olması zorunludur."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "geçiş yapmak istediği programın, varsa diğer başvuru koşullarını (mülakat, portfolyo vb.) yerine getirmiş olması",
+     "sonuc": "zorunludur",
+     "istisna": "",
+     "alinti": "g) Öğrencinin geçiş yapmak istediği programın, varsa diğer başvuru koşullarını (mülakat, portfolyo vb.) yerine getirmiş olması zorunludur."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "kayıtlı bulunduğu programda yatay geçiş yapacağı yarıyıla kayıt olup, o yarıyılı okumamış olması",
+     "sonuc": "zorunludur",
+     "istisna": "",
+     "alinti": "h) Öğrencinin kayıtlı bulunduğu programda yatay geçiş yapacağı yarıyıla kayıt olup, o yarıyılı okumamış olması zorunludur."
+    },
+    {
+     "kime": "yatay geçiş ile gelen öğrenci",
+     "kosul": "daha önceki yükseköğretim kurumlarında geçirdiği süreler",
+     "sonuc": "öğrencinin başvuracağı yarıyıl hesabına katılır",
+     "istisna": "",
+     "alinti": "i) Yatay geçiş ile gelen öğrencinin daha önceki yükseköğretim kurumlarında geçirdiği süreler de öğrencinin başvuracağı yarıyıl hesabına katılır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "merkezi yerleştirme ile öğrenci alan diploma programlarından özel yetenek sınavı ile öğrenci alınan diploma programına geçişlerde, diğer şartların yanı sıra yetenek sınavında başarılı olma",
+     "sonuc": "şartı aranır",
+     "istisna": "",
+     "alinti": "j) Merkezi yerleştirme ile öğrenci alan diploma programlarından özel yetenek sınavı ile öğrenci alınan diploma programına geçişlerde, diğer şartların yanı sıra yetenek sınavında da başarılı olma şartı aranır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "özel yetenek sınavı ile öğrenci alınan diploma programlarından merkezi yerleştirme ile öğrenci alan diploma programlarına yatay geçiş yapmak",
+     "sonuc": "yapılamaz",
+     "istisna": "",
+     "alinti": "Özel yetenek sınavı ile öğrenci alınan diploma programlarından, merkezi yerleştirme ile öğrenci alan diploma programlarına yatay geçiş yapılamaz."
+    },
+    {
+     "kime": "özel yetenek sınavı ile öğrenci alınan diploma programlarından gelen kurum dışı öğrenciler",
+     "kosul": "diğer şartların yanı sıra, başvuru yapılan bölümün belirlediği kriterler doğrultusunda uygulanan kabul sınavında başarılı olma",
+     "sonuc": "şartı aranır",
+     "istisna": "",
+     "alinti": "Özel yetenek sınavı ile öğrenci alınan diploma programlarından gelen kurum dışı öğrenciler için de diğer şartların yanı sıra, başvuru yapılan bölümün belirlediği kriterler doğrultusunda uygulanan kabul sınavında başarılı olma şartı aranır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Türkçe veya %30 İngilizce programlarından 5.yarıyıl için %100 İngilizce programlarına yatay geçiş yapmak",
+     "sonuc": "yapılamaz",
+     "istisna": "",
+     "alinti": "k) Türkçe veya %30 İngilizce programlarından 5.yarıyıl için %100 İngilizce programlarına yatay geçiş yapılamaz."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "başvuru sırasında bu yönergenin 28. Maddesinde geçiş yapmak istediği programa ilişkin istenen koşulları sağlaması",
+     "sonuc": "gerekmektedir",
+     "istisna": "",
+     "alinti": "l) Öğrencinin başvuru sırasında bu yönergenin 28. Maddesinde geçiş yapmak istediği programa ilişkin istenen koşulları sağlaması gerekmektedir."
+    },
+    {
+     "kime": "Kurumlar arası yapılacak olan Yatay Geçiş başvuruları",
+     "kosul": "Yükseköğretim Kurumlarında Ön lisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yandal İle Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmeliğin Ek Madde 1 uyarınca",
+     "sonuc": "yukarıda belirtilen şartlar aranmaz",
+     "istisna": "",
+     "alinti": "m) Yükseköğretim Kurumlarında Ön lisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yandal İle Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmeliğin Ek Madde 1 uyarınca Kurumlar arası yapılacak olan Yatay Geçiş başvurularında yukarıda belirtilen şartlar aranmaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "İngilizce yeterliliğini nasıl ispatlarım?",
+     "kural": 1
+    },
+    {
+     "soru": "Başvuru yaparken hangi belgeyi vermem lazım?",
+     "kural": 1
+    },
+    {
+     "soru": "Türkçe konservatöar programına başvuruyorsam İngilizce belgesi gerekir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Başvuru anında başka bir üniversitede kayıtlı olmalı mıyım?",
+     "kural": 2
+    },
+    {
+     "soru": "İzinli olduğum sırada başvuru yapabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "En az kaç yarıyıl tamamlamış olmalıyım?",
+     "kural": 3
+    },
+    {
+     "soru": "Hazırlık sınıfı süresi iki yarıyıl sayılır mı?",
+     "kural": 3
+    },
+    {
+     "soru": "Dönem kaybı olmadan tüm dersleri geçmiş olmalı mıyım?",
+     "kural": 4
+    },
+    {
+     "soru": "Kredisiz derslerde kaç not almalıyım?",
+     "kural": 4
+    },
+    {
+     "soru": "Notum 2.00'ın altındaysa başvurabilir miyim?",
+     "kural": 5
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_10": {
+   "hash": "6f54e29d75c8",
+   "etiket": "Madde 10",
+   "baslik": "Yurt Dışı Yükseköğretim Kurumlarından Yatay Geçiş Başvuru Koşulları",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "yurt dışı yükseköğretim kurumundan yatay geçiş başvurusu yapmak istiyorsa",
+     "sonuc": "aşağıda belirtilen tüm koşulları sağlaması gerekir",
+     "istisna": "",
+     "alinti": "Öğrencinin başvuru yapabilmesi için aşağıda belirtilen koşulları sağlaması gerekir:"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "İngilizce yeterliliğini gösteren ve Üniversitenin resmi internet adresinde ilan edilen belgelerden birini başvuru esnasında sunuyorsa",
+     "sonuc": "başvuru yapabilir",
+     "istisna": "Türk Musikisi Devlet Konservatuarı Türkçe programlarına başvurular hariç",
+     "alinti": "İngilizce yeterliliğini gösteren ve Üniversitenin resmi internet adresinde ilan edilen belgelerden birisini başvuru esnasında (Türk Musikisi Devlet Konservatuarı Türkçe programlarına başvurular hariç) sunmaları gerekmektedir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "başvuru sırasında eşdeğer bir yükseköğretim kurumunda eşdeğer diploma programına kayıtlı veya izinli (öğrenci statüsünde) ise",
+     "sonuc": "başvuru şartı sağlanmış sayılır",
+     "istisna": "",
+     "alinti": "Öğrencinin başvuru sırasında eşdeğer bir yükseköğretim kurumunda eşdeğer diploma programına kayıtlı veya izinli (öğrenci statüsünde) olması zorunludur."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "programında (İngilizce Hazırlık Sınıfı dışında) en az iki yarıyılı tamamlamışsa",
+     "sonuc": "başvuru şartı sağlanmış sayılır",
+     "istisna": "",
+     "alinti": "Öğrencinin programında (İngilizce Hazırlık Sınıfı dışında) en az iki yarıyılı tamamlamış olması zorunludur."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "kayıtlı olduğu programda, bitirmiş olduğu dönemlere ait öğretim planlarında belirtilen tüm dersleri dönem kaybı olmaksızın almış ve başarmışsa",
+     "sonuc": "başvuru şartı sağlanmış sayılır",
+     "istisna": "kredili derslerde en az CC, kredisiz derslerde BL",
+     "alinti": "Öğrencinin kayıtlı bulunduğu programda, bitirmiş olduğu dönemlere ait öğretim planlarında belirtilen tüm dersleri dönem kaybı olmaksızın almış ve başarmış olması (kredili derslerde en az CC, kredisiz derslerde BL) zorunludur."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "kayıtlı olduğu dönemlerde, öğretim planında yer alan tüm dersleri almamışsa ya da herhangi bir dersten notu CC altındaki notlarla başvuruyorsa",
+     "sonuc": "başvurusu değerlendirmeye alınmaz",
+     "istisna": "",
+     "alinti": "Kayıtlı olduğu dönemlerde, öğretim planında yer alan tüm dersleri almamış olan ya da herhangi bir dersten notu CC altındaki notlarla başvuran öğrencinin başvurusu değerlendirmeye alınmaz."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Ağırlıklı Genel Not Ortalaması en az 2.50/4.00 veya eşdeğeri ise",
+     "sonuc": "başvuru şartı sağlanmış sayılır",
+     "istisna": "",
+     "alinti": "Öğrencinin Ağırlıklı Genel Not Ortalamasının en az 2.50/ 4.00 veya eşdeğeri olması zorunludur."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "geçiş yapmak istediği programın varsa diğer başvuru koşullarını (mülakat, portfolyo vb.) yerine getirmişse",
+     "sonuc": "başvuru şartı sağlanmış sayılır",
+     "istisna": "",
+     "alinti": "Öğrencinin geçiş yapmak istediği programın, varsa diğer başvuru koşullarını (mülakat, portfolyo vb.) yerine getirmiş olması zorunludur."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "kayıtlı olduğu programda yatay geçiş yapacağı yarıyıla kayıtlı ve o yarıyılı okumamışsa",
+     "sonuc": "başvuru şartı sağlanmış sayılır",
+     "istisna": "",
+     "alinti": "Öğrencinin kayıtlı bulunduğu programda yatay geçiş yapacağı yarıyıla kayıtlı ve o yarıyılı okumamış olması zorunludur."
+    },
+    {
+     "kime": "yatay geçiş ile gelen öğrenci",
+     "kosul": "daha önceki yükseköğretim kurumlarında geçirdiği süreler varsa",
+     "sonuc": "bu süreler öğrencinin başvuracağı yarıyıl hesabına katılır",
+     "istisna": "",
+     "alinti": "Yatay geçiş ile gelen öğrencinin daha önceki yükseköğretim kurumlarında geçirdiği süreler öğrencinin başvuracağı yarıyıl hesabına katılır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "başvuru sırasında bu yönergenin 28. Maddesinde geçiş yapmak istediği programa ilişkin istenen koşulları sağlamışsa",
+     "sonuc": "başvuru şartı sağlanmış sayılır",
+     "istisna": "",
+     "alinti": "Öğrencinin başvuru sırasında bu yönergenin 28. Maddesinde geçiş yapmak istediği programa ilişkin istenen koşulları sağlaması gerekmektedir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "İngilizce yeterliliğimi nasıl gösteririm?",
+     "kural": 2
+    },
+    {
+     "soru": "Başvuru yaparken başka bir üniversitede kayıtlı mı olmalıyım?",
+     "kural": 3
+    },
+    {
+     "soru": "Kaç yarıyıl okumuş olmam lazım?",
+     "kural": 4
+    },
+    {
+     "soru": "Derslerden en az kaç not almalıyım?",
+     "kural": 5
+    },
+    {
+     "soru": "Notum CC'nin altında olursa başvurabilir miyim?",
+     "kural": 6
+    },
+    {
+     "soru": "Not ortalamam kaç olmalı?",
+     "kural": 7
+    },
+    {
+     "soru": "İstediğim bölümde ek şart var mı?",
+     "kural": 8
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_11": {
+   "hash": "5f638745e836",
+   "etiket": "Madde 11",
+   "baslik": "Muafiyet ve İntibak İşlemleri",
+   "kurallar": [
+    {
+     "kime": "yatay geçiş ile kabul edilen ve kesin kaydı yapılan öğrenci",
+     "kosul": "muafiyet ve intibak işlemleri yapılacak",
+     "sonuc": "İstanbul Teknik Üniversitesi Muafiyet ve İntibak İşlemleri Yönergesi hükümlerine göre yapılır",
+     "istisna": "",
+     "alinti": "Yatay geçiş ile kabul edilen ve kesin kaydı yapılan öğrencinin muafiyet ve intibak işlemleri “İstanbul Teknik Üniversitesi Muafiyet ve İntibak İşlemleri Yönergesi” hükümlerine göre yapılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Ders muafiyeti nasıl alınır?",
+     "kural": 1
+    },
+    {
+     "soru": "İntibak işlemleri kimler için geçerli?",
+     "kural": 1
+    },
+    {
+     "soru": "Yatay geçiş yapan öğrenci hangi kurallara tabi?",
+     "kural": 1
+    },
+    {
+     "soru": "Kesin kayıt yaptıktan sonra ders intibakı nasıl yapılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Muafiyet işlemleri hangi yönergeye göre yapılır?",
+     "kural": 1
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_12": {
+   "hash": "a8596612fc1c",
+   "etiket": "Madde 12",
+   "baslik": "Azami Süre",
+   "kurallar": [
+    {
+     "kime": "yatay geçiş ile Kurum/Bölüm değiştiren öğrenci",
+     "kosul": "önceki kurumlarında/programlarında geçen süre varsa",
+     "sonuc": "geçen süre öğrenim süresi hesabına katılır; toplam süre 2547 sayılı Yükseköğretim Kanununda belirtilen azami süreleri aşamaz",
+     "istisna": "",
+     "alinti": "(1) Yatay geçiş ile Kurum/Bölüm değiştiren öğrencinin önceki kurumlarında/programlarında geçen süresi öğrenim süresi hesabına katılır. Toplam süre, 2547 sayılı Yükseköğretim Kanununda belirtilen azami sürelerini aşamaz."
+    },
+    {
+     "kime": "Eğitim gördüğü programdan farklı bir programa yatay geçiş yapan öğrenci",
+     "kosul": "Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik'in Ek 1. Maddesi kapsamında eğitim gördüğü programdan farklı bir programa yatay geçiş yapıyorsa",
+     "sonuc": "azami süresi, programın azami süresinden kabul edildiği sınıf çıkartılarak hesaplanır",
+     "istisna": "",
+     "alinti": "(2) “Yükseköğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Anadal, Yan Dal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik”in Ek 1. Maddesi kapsamında eğitim gördüğü programdan farklı bir programa yatay geçiş yapan öğrencilerin azami süreleri, programın azami süresinden kabul edildiği sınıf çıkartılarak hesaplanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Başka bir bölüme geçtiysem, önceki okulda geçirdiğim zaman da yeni bölüm sürem içinde sayılır mı?",
+     "kural": 1
+    },
+    {
+     "soru": "Farklı bir programa geçiş yaparsam, en fazla kaç yıl okuyabilirim?",
+     "kural": 2
+    },
+    {
+     "soru": "Geçiş yaptığım sınıf, okuma süremi nasıl etkiler?",
+     "kural": 2
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_13": {
+   "hash": "2d9886175baa",
+   "etiket": "Madde 13",
+   "baslik": "Programın Açılması",
+   "kurallar": [
+    {
+     "kime": "ÇAP programı",
+     "kosul": "ilişki programlarını yürüten bölümlerin önerisi, İkinci Anadal programının bulunduğu Fakültenin Kurul kararı ve Senatonun onayı ile açılarak",
+     "sonuc": "izleyen yarıyılda uygulanır",
+     "istisna": "",
+     "alinti": "ÇAP programı, ilgili programları yürüten bölümlerin önerisi, İkinci Anadal programının bulunduğu Fakültenin Kurul kararı ve Senatonun onayı ile açılarak izleyen yarıyılda uygulanır."
+    },
+    {
+     "kime": "Üniversitenin herhangi iki bölümü",
+     "kosul": "",
+     "sonuc": "arasında ÇAP yapılabilir",
+     "istisna": "",
+     "alinti": "Üniversitenin herhangi iki bölümü arasında ÇAP yapılabilir."
+    },
+    {
+     "kime": "Bir ÇAP programı",
+     "kosul": "",
+     "sonuc": "en az 36 kredi, en çok 70 kredi olacak şekilde düzenlenir",
+     "istisna": "program gereklilikleri sağlanması için kredi üst sınırı artırılabilir",
+     "alinti": "Bir ÇAP programı en az 36 kredi, en çok 70 kredi olacak şekilde düzenlenir. Ancak program gereklilikleri sağlanması için kredi üst sınırı artırılabilir."
+    },
+    {
+     "kime": "Aynı bölüm altında açılacak ÇAP programlarında",
+     "kosul": "",
+     "sonuc": "36 kredi alt sınır şartı aranmaz",
+     "istisna": "",
+     "alinti": "Aynı bölüm altında açılacak ÇAP programlarında 36 kredi alt sınır şartı aranmaz."
+    },
+    {
+     "kime": "ÇAP programı",
+     "kosul": "",
+     "sonuc": "en az 36 kredi, en çok 70 kredi olacak şekilde düzenlenir",
+     "istisna": "",
+     "alinti": "Bir ÇAP programı en az 36 kredi, en çok 70 kredi olacak şekilde düzenlenir."
+    },
+    {
+     "kime": "ÇAP programı",
+     "kosul": "program gereklilikleri sağlanması için",
+     "sonuc": "kredi üst sınırı artırılabilir",
+     "istisna": "",
+     "alinti": "Ancak program gereklilikleri sağlanması için kredi üst sınırı artırılabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "ÇAP programı açmak için kimlerin onayı lazım?",
+     "kural": 1
+    },
+    {
+     "soru": "ÇAP programı ne zaman başlar?",
+     "kural": 1
+    },
+    {
+     "soru": "Her iki bölüm arasında mı ÇAP yapılabilir?",
+     "kural": 2
+    },
+    {
+     "soru": "ÇAP programı en az kaç kredi olmalı?",
+     "kural": 3
+    },
+    {
+     "soru": "ÇAP programı en çok kaç kredi olabilir?",
+     "kural": 3
+    },
+    {
+     "soru": "ÇAP kredi üst sınırı artırılabilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Aynı bölümdeki ÇAP için en az 36 kredi şartı var mı?",
+     "kural": 4
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_14": {
+   "hash": "efe857340280",
+   "etiket": "Madde 14",
+   "baslik": "Çift Anadal Programı Kontenjanı",
+   "kurallar": [
+    {
+     "kime": "bölümler",
+     "kosul": "her eğitim-öğretim yılının Bahar yarıyılı içerisinde",
+     "sonuc": "kontenjan önerileri yaparlar",
+     "istisna": "",
+     "alinti": "bölümlerin önerdiği ve Fakülte Kurulunda karara bağlanan kontenjanlar Senato’ya sunulur."
+    },
+    {
+     "kime": "Fakülte Kurulu",
+     "kosul": "her eğitim-öğretim yılının Bahar yarıyılı içerisinde bölümlerin önerdiği kontenjanlar",
+     "sonuc": "karara bağlar",
+     "istisna": "",
+     "alinti": "bölümlerin önerdiği ve Fakülte Kurulunda karara bağlanan kontenjanlar Senato’ya sunulur."
+    },
+    {
+     "kime": "Senato",
+     "kosul": "Fakülte Kurulu tarafından karara bağlanan kontenjanlar",
+     "sonuc": "kontenjanlar Senato’ya sunulur ve Senatonun kararı ve onayı ile kontenjanlar açılır",
+     "istisna": "",
+     "alinti": "bölümlerin önerdiği ve Fakülte Kurulunda karara bağlanan kontenjanlar Senato’ya sunulur. Senatonun kararı ve onayı ile kontenjanlar açılır."
+    },
+    {
+     "kime": "ÇAP kontenjanı",
+     "kosul": "ilgili programın o yıla ait birinci sınıf, birinci dönem Anadal öğrenci sayısı",
+     "sonuc": "bu sayının %5'inden az ve %20'sinden fazla olamaz",
+     "istisna": "",
+     "alinti": "ÇAP kontenjanı, ilgili programın o yıla ait birinci sınıf, birinci dönem Anadal öğrenci sayısının %5'inden az, %20'sinden fazla olamaz."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "iki anadal için kaç kişi alınır?",
+     "kural": 4
+    },
+    {
+     "soru": "kontenjanı kimler belirler?",
+     "kural": 3
+    },
+    {
+     "soru": "kontenjan ne zaman açılır?",
+     "kural": 3
+    },
+    {
+     "soru": "en az kaç tane öğrenci olabilir?",
+     "kural": 4
+    },
+    {
+     "soru": "en fazla kaç tane öğrenci alınır?",
+     "kural": 4
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_15": {
+   "hash": "1bc68eca42a9",
+   "etiket": "Madde 15",
+   "baslik": "Başvuru, Kabul ve Kayıt Koşulları",
+   "kurallar": [
+    {
+     "kime": "Öğrenci",
+     "kosul": "İlan edilen ÇAP'a başvurmak istiyorsa",
+     "sonuc": "Anadal lisans programının en erken 3. ve en geç 5. dönemi başında başvurabilir",
+     "istisna": "",
+     "alinti": "Öğrenci ilan edilen ÇAP'a, Anadal lisans programının en erken 3. ve en geç 5. dönemi başında başvurabilir."
+    },
+    {
+     "kime": "Yatay geçiş ile gelen öğrenci",
+     "kosul": "Daha önceki yükseköğretim kurumunda geçirdiği süreyi hesaplamak istiyorsa",
+     "sonuc": "Bu süre, öğrencinin başvuracağı yarıyıl hesabına katılır",
+     "istisna": "",
+     "alinti": "Yatay geçiş ile gelen öğrencilerin daha önceki yükseköğretim kurumlarında geçirdikleri süreler, öğrencinin başvuracağı yarıyıl hesabına katılır."
+    },
+    {
+     "kime": "Merkezi Yerleştirme Puanı ile yatay geçiş yapan öğrenci",
+     "kosul": "Daha önceki programından hiç ders saydırmamış ve ders intibakı yapılmamış ve ÇAP başvurusu yapmak istiyorsa",
+     "sonuc": "Daha önceki yükseköğretim kurumlarında geçirdiği sürece bakılmaksızın ÇAP başvurusu yapabilir",
+     "istisna": "",
+     "alinti": "Merkezi Yerleştirme Puanı (Ek Madde 1) ile Üniversitemize yatay geçiş yapan, daha önceki programından hiç ders saydırmamış ve ders intibakı yapılmamış öğrenciler, daha önceki yükseköğretim kurumlarında geçirdikleri süreye bakılmaksızın Çift Anadal Programı (ÇAP) başvurusu yapabilir."
+    },
+    {
+     "kime": "Lisans programında hazırlık hariç dört yarıyıl öğrenim görmüş öğrenci (irregular öğrencilerde beş yarıyıl)",
+     "kosul": "Anadalda başardığı genel kredi 60-94.99 (3. sınıf) arasında ise",
+     "sonuc": "5. Yarıyıla başvuru yapabilir",
+     "istisna": "",
+     "alinti": "lisans programında hazırlık hariç dört yarıyıl öğrenim görmüş olan öğrencilerden (irregular öğrencilerde beş yarıyıl) anadalda başardığı genel kredi 60-94.99 (3.sınıf) arasında olanlar ise 5.Yarıyıla başvuru yapabilir."
+    },
+    {
+     "kime": "Belirtilen kredi aralıkları dışında kredi başaran öğrenci",
+     "kosul": "ÇAP başvurusu yapmak istiyorsa",
+     "sonuc": "Başvurusu değerlendirilmez",
+     "istisna": "",
+     "alinti": "Belirtilen kredi aralıkları dışında kredi başaran öğrencilerin başvuruları değerlendirilmez."
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "ÇAP başvurusu yapmak istiyorsa",
+     "sonuc": "Anadal lisans programında almış olduğu dersleri başarmış olması, başvuru sırasında Anadal not ortalamasının 4.00 üzerinden en az 3.00 olması ve Anadal programının başarı sıralaması itibarı ile en üst % 20'de bulunması gerekir",
+     "istisna": "",
+     "alinti": "Anadal lisans programında almış olduğu dersleri başarmış olması, başvuru sırasında Anadal not ortalamasının 4.00 üzerinden en az 3.00 olması ve Anadal programının başarı sıralaması itibarı ile en üst % 20'de bulunması gerekir."
+    },
+    {
+     "kime": "Çift anadal yapmak isteyen öğrenci",
+     "kosul": "Başarı sıralaması şartı aranan programda kayıt olduğu yıldaki ilgili programın Yükseköğretim Kurulu tarafından belirlenen başarı sıralaması şartını sağlamak istiyorsa",
+     "sonuc": "Bu şartı sağlamış olması gerekir",
+     "istisna": "",
+     "alinti": "Başarı sıralaması şartı aranan programlarda çift anadal yapmak isteyen öğrencinin, bu yönergede belirlenen diğer şartların yanı sıra kayıt olduğu yıldaki ilgili programın Yükseköğretim Kurulu tarafından belirlenen başarı sıralaması şartını sağlamış olması gerekir."
+    },
+    {
+     "kime": "Yurt dışından öğrenci kabul kontenjanları kapsamında kayıt olan öğrenci",
+     "kosul": "ÇAP başvurusu yapmak istiyorsa",
+     "sonuc": "Başvuramaz",
+     "istisna": "",
+     "alinti": "Yurt dışından öğrenci kabul kontenjanları kapsamında kayıt olan öğrenciler ile yurt dışından yatay geçiş ile gelen, Dikey Geçiş Sınavı (DGS) ile bir lisans programına kayıt yaptırmış olan ve YKS başarı sırasını sağlamayan öğrenciler başvuramaz."
+    },
+    {
+     "kime": "Yurt dışından yatay geçiş ile gelen öğrenci",
+     "kosul": "ÇAP başvurusu yapmak istiyorsa",
+     "sonuc": "Başvuramaz",
+     "istisna": "",
+     "alinti": "Yurt dışından öğrenci kabul kontenjanları kapsamında kayıt olan öğrenciler ile yurt dışından yatay geçiş ile gelen, Dikey Geçiş Sınavı (DGS) ile bir lisans programına kayıt yaptırmış olan ve YKS başarı sırasını sağlamayan öğrenciler başvuramaz."
+    },
+    {
+     "kime": "Dikey Geçiş Sınavı (DGS) ile bir lisans programına kayıt yaptırmış olan ve YKS başarı sırasını sağlamayan öğrenci",
+     "kosul": "ÇAP başvurusu yapmak istiyorsa",
+     "sonuc": "Başvuramaz",
+     "istisna": "",
+     "alinti": "Yurt dışından öğrenci kabul kontenjanları kapsamında kayıt olan öğrenciler ile yurt dışından yatay geçiş ile gelen, Dikey Geçiş Sınavı (DGS) ile bir lisans programına kayıt yaptırmış olan ve YKS başarı sırasını sağlamayan öğrenciler başvuramaz."
+    },
+    {
+     "kime": "Türk Musikisi Devlet Konservatuvarı'nda çift anadal programına başvuracak öğrenci",
+     "kosul": "Başvurmak istiyorsa",
+     "sonuc": "Başvurdukları bölümün belirlediği kriterler çerçevesinde yapılacak kabul sınavında başarılı olmaları gerekir",
+     "istisna": "",
+     "alinti": "Türk Musikisi Devlet Konservatuvarı’nda çift anadal programına başvuracak öğrencilerin, bu yönergede belirtilen genel şartların yanı sıra, başvurdukları bölümün belirlediği kriterler çerçevesinde yapılacak kabul sınavında başarılı olmaları gerekir."
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Adı aynı olan programlar arasında ÇAP yapmak istiyorsa",
+     "sonuc": "ÇAP yapılamaz",
+     "istisna": "",
+     "alinti": "Adı aynı olan programlar arasında ÇAP yapılamaz."
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "Adı aynı olan programlar arasında geçiş yapmak istiyorsa",
+     "sonuc": "Sadece yatay geçiş yapılabilir",
+     "istisna": "",
+     "alinti": "Bu programlar arasında sadece yatay geçiş yapılabilir."
+    },
+    {
+     "kime": "ÇAP'a kayıtlı olan öğrenci",
+     "kosul": "Yatay geçiş yapması (kurum içi veya EK MADDE-1 gereğince, I.anadalını değiştirmesi) durumunda",
+     "sonuc": "ÇAP'taki kaydı düşürülür",
+     "istisna": "",
+     "alinti": "ÇAP’a kayıtlı olan öğrencinin, yatay geçiş yapması (kurum içi veya EK MADDE-1 gereğince, I.anadalını değiştirmesi) durumunda ÇAP’taki kaydı düşürülür."
+    },
+    {
+     "kime": "ÇAP öğrencisi",
+     "kosul": "Kayıt dönemi içerisinde",
+     "sonuc": "Her iki anadala birlikte ders kaydı yaptırır",
+     "istisna": "",
+     "alinti": "ÇAP öğrencisi kayıt dönemi içerisinde her iki anadala birlikte ders kaydı yaptırır."
+    },
+    {
+     "kime": "ÇAP için",
+     "kosul": "",
+     "sonuc": "Ek sınıf açılmaz",
+     "istisna": "",
+     "alinti": "ÇAP için ek sınıf açılmaz."
+    },
+    {
+     "kime": "ÇAP öğrencileri",
+     "kosul": "",
+     "sonuc": "Anadal programı öğrencileri ile birlikte derslere devam ederler",
+     "istisna": "",
+     "alinti": "ÇAP öğrencileri anadal programı öğrencileri ile birlikte derslere devam ederler."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Çift anadala hangi dönemde başvurabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Başka bir üniversiteden geçiş yapıp buraya geldim, geçtiğim süreyi hesaba katıyor musunuz?",
+     "kural": 2
+    },
+    {
+     "soru": "Ders saydırmadan geçiş yapıp buraya geldim, çift anadala başvurabilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "İki yarıyıl okudum ve 30-59 kredi aldım, hangi yarıyıla başvurabilirim?",
+     "kural": null
+    },
+    {
+     "soru": "Dört yarıyıl okudum ve 60-94 kredi aldım, hangi yarıyıla başvurabilirim?",
+     "kural": 4
+    },
+    {
+     "soru": "Kredi aralığın dışındaysam başvurabilir miyim?",
+     "kural": 5
+    },
+    {
+     "soru": "Not ortalamam kaç olmalı ve kaçıncı yüzde içinde olmalıyım?",
+     "kural": 6
+    },
+    {
+     "soru": "Başarı sıralaması şartı var mı?",
+     "kural": 7
+    },
+    {
+     "soru": "Yurt dışından kontenjanla geldim, çift anadala başvurabilir miyim?",
+     "kural": 8
+    },
+    {
+     "soru": "DGS ile geldim ve YKS sıram yoksa başvurabilir miyim?",
+     "kural": 10
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_16": {
+   "hash": "83a47fee3030",
+   "etiket": "Madde 16",
+   "baslik": "Danışmanlık",
+   "kurallar": [
+    {
+     "kime": "Fakülte Kurulu",
+     "kosul": "fakülte bünyesinde bulunan her program için",
+     "sonuc": "en az bir ÇAP danışmanı seçer",
+     "istisna": "",
+     "alinti": "Fakülte kurulu, fakülte bünyesinde bulunan her program için en az bir ÇAP danışmanı seçer"
+    },
+    {
+     "kime": "seçilen danışmanlar",
+     "kosul": "",
+     "sonuc": "Fakülte ÇAP komisyonunu oluşturur",
+     "istisna": "",
+     "alinti": "ve seçilen danışmanlar Fakülte ÇAP komisyonunu oluşturur"
+    },
+    {
+     "kime": "Komisyon",
+     "kosul": "her yıl Temmuz ayında",
+     "sonuc": "değerlendirme raporunu hazırlar ve Senato’ya iletilmek üzere Fakülte Dekanlığına sunar",
+     "istisna": "",
+     "alinti": "Komisyon her yıl Temmuz ayında hazırlayacağı değerlendirme raporunu Senato’ya iletilmek üzere Fakülte Dekanlığına sunar"
+    },
+    {
+     "kime": "ÇAP öğrencisine",
+     "kosul": "ikinci Anadal programı",
+     "sonuc": "ÇAP danışmanları içerisinden bir kişi danışman olarak atanır",
+     "istisna": "",
+     "alinti": "ÇAP öğrencisine ikinci Anadal programı ÇAP danışmanları içerisinden bir kişi danışman olarak atanır"
+    },
+    {
+     "kime": "ÇAP danışmanları",
+     "kosul": "Çift Anadal Programları",
+     "sonuc": "3 yıl için izlenir",
+     "istisna": "",
+     "alinti": "(1) Çift Anadal Programları, ilgili bölümün önerisi ve Fakülte Kurulu kararı ile 3 yıl için seçilecek ÇAP danışmanlarınca izlenir."
+    },
+    {
+     "kime": "Komisyon",
+     "kosul": "her yıl Temmuz ayında",
+     "sonuc": "hazırlayacağı değerlendirme raporunu Senato’ya iletilmek üzere Fakülte Dekanlığına sunar",
+     "istisna": "",
+     "alinti": "Komisyon her yıl Temmuz ayında hazırlayacağı değerlendirme raporunu Senato’ya iletilmek üzere Fakülte Dekanlığına sunar"
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "İki anadalı okuyacak öğrencilere kim danışmanlık yapar?",
+     "kural": 4
+    },
+    {
+     "soru": "Danışmanlar her yıl ne zaman rapor hazırlarlar?",
+     "kural": 3
+    },
+    {
+     "soru": "Her bölümde kaç tane danışman seçilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Danışmanlar bir araya gelince ne olur?",
+     "kural": 2
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_17": {
+   "hash": "28cd43037d39",
+   "etiket": "Madde 17",
+   "baslik": "Anadal ve Çift Anadal Programı İlişkileri",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "Çift Anadal Programı (ÇAP) nedeniyle",
+     "sonuc": "anadal programındaki başarısı ve mezuniyeti hiç bir biçimde etkilenmez",
+     "istisna": "",
+     "alinti": "ÇAP nedeniyle, öğrencinin anadal programındaki başarısı ve mezuniyeti hiç bir biçimde etkilenmez."
+    },
+    {
+     "kime": "ÇAP öğrencisi",
+     "kosul": "her iki anadalda ders aldığı zaman",
+     "sonuc": "her iki anadalda aldığı dersleri birlikte gösteren tek bir öğrenim belgesi verilir",
+     "istisna": "",
+     "alinti": "ÇAP öğrencisine her iki anadalda aldığı dersleri birlikte gösteren tek bir öğrenim belgesi verilir."
+    },
+    {
+     "kime": "Birinci anadal programında alınan dersler",
+     "kosul": "",
+     "sonuc": "birinci anadal ortalamasına sayılır ve gösterilir",
+     "istisna": "",
+     "alinti": "Birinci anadal programında alınan dersler birinci anadal ortalamasına, ikinci anadal programından alınan fark dersleri ikinci anadal ortalamasına, tüm dersler ise üniversite genel not ortalamasına sayılır ve gösterilir."
+    },
+    {
+     "kime": "İkinci anadal programından alınan fark dersleri",
+     "kosul": "",
+     "sonuc": "ikinci anadal ortalamasına sayılır ve gösterilir",
+     "istisna": "",
+     "alinti": "Birinci anadal programında alınan dersler birinci anadal ortalamasına, ikinci anadal programından alınan fark dersleri ikinci anadal ortalamasına, tüm dersler ise üniversite genel not ortalamasına sayılır ve gösterilir."
+    },
+    {
+     "kime": "tüm dersler",
+     "kosul": "",
+     "sonuc": "üniversite genel not ortalamasına sayılır ve gösterilir",
+     "istisna": "",
+     "alinti": "Birinci anadal programında alınan dersler birinci anadal ortalamasına, ikinci anadal programından alınan fark dersleri ikinci anadal ortalamasına, tüm dersler ise üniversite genel not ortalamasına sayılır ve gösterilir."
+    },
+    {
+     "kime": "İkinci anadal programının mezuniyeti",
+     "kosul": "1. 2. ve 3. Tespitinde",
+     "sonuc": "üniversite genel not ortalaması dikkate alınır",
+     "istisna": "",
+     "alinti": "İkinci anadal programının mezuniyete bağlı olarak yapılan 1.2.ve 3. Tespitinde, Lisansüstü (Y.Lisans, Doktora) başvuruları ile iş başvurularında Üniversite geneli not ortalaması dikkate alınır."
+    },
+    {
+     "kime": "Lisansüstü (Y.Lisans, Doktora) başvuruları",
+     "kosul": "",
+     "sonuc": "üniversite genel not ortalaması dikkate alınır",
+     "istisna": "",
+     "alinti": "İkinci anadal programının mezuniyete bağlı olarak yapılan 1.2.ve 3. Tespitinde, Lisansüstü (Y.Lisans, Doktora) başvuruları ile iş başvurularında Üniversite geneli not ortalaması dikkate alınır."
+    },
+    {
+     "kime": "iş başvuruları",
+     "kosul": "",
+     "sonuc": "üniversite genel not ortalaması dikkate alınır",
+     "istisna": "",
+     "alinti": "İkinci anadal programının mezuniyete bağlı olarak yapılan 1.2.ve 3. Tespitinde, Lisansüstü (Y.Lisans, Doktora) başvuruları ile iş başvurularında Üniversite geneli not ortalaması dikkate alınır."
+    },
+    {
+     "kime": "İkinci anadala 3. yarıyılda başlayan öğrenci",
+     "kosul": "her yarıyıl",
+     "sonuc": "en az 6 kredilik ders almak zorundadır",
+     "istisna": "",
+     "alinti": "İkinci anadala 3. yarıyılda başlayan öğrenci her yarıyıl en az 6, 5. yarıyılda başlayan öğrenci ise her yarıyıl en az 9 kredilik ders almak zorundadır."
+    },
+    {
+     "kime": "5. yarıyılda başlayan öğrenci",
+     "kosul": "her yarıyıl",
+     "sonuc": "en az 9 kredilik ders almak zorundadır",
+     "istisna": "",
+     "alinti": "İkinci anadala 3. yarıyılda başlayan öğrenci her yarıyıl en az 6, 5. yarıyılda başlayan öğrenci ise her yarıyıl en az 9 kredilik ders almak zorundadır."
+    },
+    {
+     "kime": "ÇAP öğrencisi",
+     "kosul": "talep etmesi halinde ve akademik takvimde ilan edilen bir dersten tümüyle çekilme tarihi sonuna kadar",
+     "sonuc": "ÇAP Koordinatörünün uygun görüşü ve Fakülte Yönetim Kurulu Kararı ile İkinci anadaldan alınması gereken yarıyıl kredisi yarıya kadar düşürülebilir",
+     "istisna": "",
+     "alinti": "Öğrencinin talep etmesi halinde, akademik takvimde ilan edilen, bir dersten tümüyle çekilme tarihi sonuna kadar, ÇAP Koordinatörünün uygun görüşü ve Fakülte Yönetim Kurulu Kararı ile İkinci anadaldan alınması gereken yarıyıl kredisi yarıya kadar düşürülebilir."
+    },
+    {
+     "kime": "ÇAP öğrencileri",
+     "kosul": "devam ettikleri her iki programda da",
+     "sonuc": "İTÜ Lisans Eğitim ve Öğretim Yönetmeliğinin hükümlerinden sorumludurlar",
+     "istisna": "",
+     "alinti": "ÇAP öğrencileri devam ettikleri her iki programda da İTÜ Lisans Eğitim ve Öğretim Yönetmeliğinin hükümlerinden sorumludurlar."
+    },
+    {
+     "kime": "ÇAP öğrencisi",
+     "kosul": "hem anadal hem de ikinci anadala ait uygulamalar, proje ve stüdyolar, laboratuvar ve atölye çalışmaları, pratik çalışmalar, stajlar, eskizler, arazi üzerinde uygulamalar, seminerler, bitirme tasarım projesi/bitirme ödevi ve benzeri çalışmaları yapması durumunda",
+     "sonuc": "yapması zorunludur",
+     "istisna": "bu çalışmaların eşdeğerliğine ve ikinci anadalda hangilerinin yapılması gerektiğine ÇAP komisyonu karar verir",
+     "alinti": "ÇAP öğrencisinin hem anadal hem de ikinci anadala ait uygulamalar, proje ve stüdyolar, laboratuvar ve atölye çalışmaları, pratik çalışmalar, stajlar, eskizler, arazi üzerinde uygulamalar, seminerler, bitirme tasarım projesi/bitirme ödevi ve benzeri çalışmaları yapması zorunludur. Ancak bu çalışmaların eşdeğerliğine ve ikinci anadalda hangilerinin yapılması gerektiğine ÇAP komisyonu karar verir."
+    },
+    {
+     "kime": "Çift Anadal programının ders planında yer alan derslerden biri",
+     "kosul": "II. Anadal programında iki ayrı kademede verilmekte olan ancak I. Anadal ders planında tek ders olarak verilmekte olan ders",
+     "sonuc": "Çift Anadal programının ders planında yer alan derslerden birincisine sayılacaktır",
+     "istisna": "",
+     "alinti": "Çift Anadal programında yer alan dersler için II. Anadal programında iki ayrı kademede verilmekte olan ancak I. Anadal ders planında tek ders olarak verilmekte olan ders, Çift Anadal programının ders planında yer alan derslerden birincisine sayılacaktır."
+    },
+    {
+     "kime": "Lisans öğrenimi görülen Anadal ve İkinci Anadal programlarında kredi ve içerik olarak eşdeğer olan dersler için",
+     "kosul": "",
+     "sonuc": "Anadal programındaki derslerin başarılmış olması gerekir",
+     "istisna": "",
+     "alinti": "Lisans öğrenimi görülen Anadal ve İkinci Anadal programlarında kredi ve içerik olarak eşdeğer olan dersler için Anadal programındaki derslerin başarılmış olması gerekir."
+    },
+    {
+     "kime": "herhangi bir anadaldan alınmış ve başarılmış dersler",
+     "kosul": "Eşdeğerliliği Senato tarafından kabul edilmişse",
+     "sonuc": "tekrar alınmasına gerek yoktur",
+     "istisna": "",
+     "alinti": "Eşdeğerliliği Senato tarafından kabul edilen, herhangi bir anadaldan alınmış ve başarılmış derslerin tekrar alınmasına gerek yoktur."
+    },
+    {
+     "kime": "Ortak kodlu ders",
+     "kosul": "1. Anadalda zorunlu ders ise",
+     "sonuc": "kredisi 1. Anadal başarılan kredisine sayılır ve 1. Anadal ortalamasına katılır, 2. Anadalda bu dersten muaf olunur fakat dersin kredisi 2. Anadal ortalamasına ve başarılan kredisine eklenmez",
+     "istisna": "",
+     "alinti": "Ortak kodlu ders 1. Anadalda zorunlu ders ise kredisi 1. Anadal başarılan kredisine sayılır ve 1. Anadal ortalamasına katılır, 2. Anadalda bu dersten muaf olunur fakat dersin kredisi 2. Anadal ortalamasına ve başarılan kredisine eklenmez."
+    },
+    {
+     "kime": "Ortak kodlu ders",
+     "kosul": "1. Anadalda seçmeli ders ise ve öğrenci ÇAP ders kayıt formunda aksini belirtmediği sürece",
+     "sonuc": "kredisi 1. Anadala sayılır ve 1. Anadal ortalamasına katılır",
+     "istisna": "",
+     "alinti": "Ortak kodlu ders 1. Anadalda seçmeli ders ise, öğrenci ÇAP ders kayıt formunda aksini belirtmediği sürece, kredisi 1. Anadala sayılır ve 1. Anadal ortalamasına katılır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Ders 2. Anadal için alınıyorsa",
+     "sonuc": "dersin kredisi 2. Anadala sayılacağından ve 2. Anadal ortalamasına katılacağından, öğrenci 1. Anadal için başka bir seçmeli ders alarak 1. Anadal eksik ders ve kredisini tamamlamak zorundadır",
+     "istisna": "",
+     "alinti": "Ders 2. Anadal için alınıyorsa, dersin kredisi 2. Anadala sayılacağından ve 2. Anadal ortalamasına katılacağından, öğrenci 1. Anadal için başka bir seçmeli ders alarak 1. Anadal eksik ders ve kredisini tamamlamak zorundadır."
+    },
+    {
+     "kime": "ÇAP öğrencisi",
+     "kosul": "hem anadal hem de ikinci anadala ait uygulamalar, proje ve stüdyolar, laboratuvar ve atölye çalışmaları, pratik çalışmalar, stajlar, eskizler, arazi üzerinde uygulamalar, seminerler, bitirme tasarım projesi/bitirme ödevi ve benzeri çalışmaları",
+     "sonuc": "yapması zorunludur",
+     "istisna": "",
+     "alinti": "ÇAP öğrencisinin hem anadal hem de ikinci anadala ait uygulamalar, proje ve stüdyolar, laboratuvar ve atölye çalışmaları, pratik çalışmalar, stajlar, eskizler, arazi üzerinde uygulamalar, seminerler, bitirme tasarım projesi/bitirme ödevi ve benzeri çalışmaları yapması zorunludur."
+    },
+    {
+     "kime": "İki Anadalda da ortak olan dersler",
+     "kosul": "1. ve 2. Anadal programlarının ortalamasına katılmasında",
+     "sonuc": "aşağıdaki hususlar göz önünde bulundurulur",
+     "istisna": "",
+     "alinti": "İki Anadalda da ortak olan derslerin kredisi ve başarı notunun 1. ve 2. Anadal programlarının ortalamasına katılmasında aşağıdaki hususlar göz önünde bulundurulur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "İki bölüm okuyunca not ortalamamı nasıl hesaplar?",
+     "kural": 3
+    },
+    {
+     "soru": "Çift anadalda her yarıyıl kaç ders almalıyım?",
+     "kural": 9
+    },
+    {
+     "soru": "Dersi bırakıp geri çekilmek istiyorsam ne olur?",
+     "kural": 11
+    },
+    {
+     "soru": "İki bölümde aynı dersi almışsam iki kez not alabilir miyim?",
+     "kural": 17
+    },
+    {
+     "soru": "Bir dersi iki bölümde de geçtiysem notum her iki ortalamaya da girer mi?",
+     "kural": 17
+    },
+    {
+     "soru": "İki bölümde de ortak olan seçmeli dersi alıp geçtiysem ne olur?",
+     "kural": 18
+    },
+    {
+     "soru": "İki bölümde aynı olan dersi sadece birinde geçip diğerinde muaf olabilir miyim?",
+     "kural": 17
+    },
+    {
+     "soru": "İki bölümde aynı seçmeli dersi geçtiysem diğer bölümde başka ders almalı mıyım?",
+     "kural": 19
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_18": {
+   "hash": "3970e529771c",
+   "etiket": "Madde 18",
+   "baslik": "Başarı ve Mezuniyet Koşulları",
+   "kurallar": [
+    {
+     "kime": "ÇAP öğrencisi",
+     "kosul": "Anadal programında mezuniyet hakkını elde edip ikinci anadal programını başarıyla tamamlamışsa",
+     "sonuc": "İkinci anadal yaptığı fakülte/bölümün lisans diploması ayrıca verilir",
+     "istisna": "",
+     "alinti": "Anadal programında mezuniyet hakkını elde eden ve ikinci anadal programını başarıyla tamamlayan öğrenciye ayrıca ikinci anadal yaptığı fakülte/bölümün lisans diploması verilir."
+    },
+    {
+     "kime": "ÇAP öğrencisi",
+     "kosul": "İkinci anadal programından mezuniyet hakkı elde etmiş ama anadal programından mezuniyet hakkı elde etmemişse",
+     "sonuc": "İkinci anadal programının lisans diploması verilmez",
+     "istisna": "",
+     "alinti": "İkinci anadal programından mezuniyet hakkı elde eden öğrenciye, anadal programından mezuniyet hakkı elde etmeden ikinci anadal programının lisans diploması verilmez."
+    },
+    {
+     "kime": "ÇAP öğrencileri",
+     "kosul": "",
+     "sonuc": "Başarı sıralaması yapılmaz",
+     "istisna": "",
+     "alinti": "ÇAP öğrencileri arasında başarı sıralaması yapılmaz."
+    },
+    {
+     "kime": "Birinci anadaldan mezun olan ÇAP öğrencisi",
+     "kosul": "ÇAP öğrenimi sırasında birinci anadaldan mezun olursa",
+     "sonuc": "Devam eden ikinci anadal öğrencilik işlemleri, ikinci anadala ait fakülte tarafından yürütülür",
+     "istisna": "",
+     "alinti": "ÇAP öğrenimi sırasında birinci anadaldan mezun olan öğrencinin devam eden ikinci anadal öğrencilik işlemleri, ikinci anadala ait fakülte tarafından yürütülür."
+    },
+    {
+     "kime": "Lisans programları",
+     "kosul": "",
+     "sonuc": "ÇAP'ı tektir",
+     "istisna": "",
+     "alinti": "Lisans programlarının ÇAP’ı tektir."
+    },
+    {
+     "kime": "İkinci anadal programları",
+     "kosul": "Alınan derslerin kredisi için",
+     "sonuc": "İngilizce yüzdesi mezuniyet koşulu olarak aranmaz",
+     "istisna": "",
+     "alinti": "İkinci anadal programlarında alınan derslerin kredisi için İngilizce yüzdesi mezuniyet koşulu olarak aranmaz."
+    },
+    {
+     "kime": "%100 İngilizce programa kayıtlı ve ikinci anadala (ÇAP) başvurusu kabul edilen öğrenci",
+     "kosul": "İkinci anadal programını tamamladığında",
+     "sonuc": "Mezun olunan programın %30 İngilizce programında verilen lisans diploması verilir",
+     "istisna": "",
+     "alinti": "%100 İngilizce programa kayıtlı olan ve ikinci anadala (ÇAP) başvurusu kabul edilen öğrencilere ikinci anadal programlarını tamamladıklarında, mezun olunan programın %30 İngilizce programında verilen lisans diploması verilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "İki anadalı da bitirdim, iki diplomalı mı olurum?",
+     "kural": 1
+    },
+    {
+     "soru": "Sadece ikinci anadalıyı bitirip birinciyi bitirmezsem diplomalı olur muyum?",
+     "kural": 2
+    },
+    {
+     "soru": "ÇAP'ta not ortalamama göre sıralama yapılır mı?",
+     "kural": 3
+    },
+    {
+     "soru": "İlk anadalı bitirince ikinci anadal işlemleri kimle ilgilenir?",
+     "kural": 4
+    },
+    {
+     "soru": "Her bölümde aynı mı çift anadal programı var?",
+     "kural": 5
+    },
+    {
+     "soru": "İkinci anadaldan aldığım dersler İngilizce yüzdesiyle ilgili mi?",
+     "kural": 6
+    },
+    {
+     "soru": "Tamamen İngilizce bölümdeyken ikinci anadalı bitirince ne tür diploma alırım?",
+     "kural": 7
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_19": {
+   "hash": "58852725a32b",
+   "etiket": "Madde 19",
+   "baslik": "Geçici veya Sürekli Ayrılma, İlişik kesme",
+   "kurallar": [
+    {
+     "kime": "Öğrenci",
+     "kosul": "ÇAP'ı kendi isteği, danışman görüşü ve ikinci anadal Fakülte Yönetim Kurulu kararı ile bırakmak istiyorsa",
+     "sonuc": "İstediği zaman bırakabilir",
+     "istisna": "Kayıt silme talebi, akademik takvimde ilan edilen, bir dersten tümüyle çekilme tarihi sonuna kadar ilgili birimlere iletilmelidir",
+     "alinti": "Öğrenci ÇAP'ı kendi isteği, danışman görüşü ve ikinci anadal Fakülte Yönetim Kurulu kararı ile istediği zaman bırakabilir. Ancak kayıt silme talebi, akademik takvimde ilan edilen, bir dersten tümüyle çekilme tarihi sonuna kadar ilgili birimlere iletilmelidir."
+    },
+    {
+     "kime": "ÇAP'dan ayrılan öğrenci",
+     "kosul": "Programdan ayrıldığı döneme kadar almış olduğu dersler ile, çift anadal verilen bölüm tarafından yandal programının olması ve başvurması halinde, yandal programının tüm gereklerini yerine getirmek koşuluyla",
+     "sonuc": "İlgili yandal programına ait sertifikayı almaya hak kazanır",
+     "istisna": "Öğrenci başvuru yaptığı ilgili yandal programının tüm gereklerini yerine getirememişse, yandal programının azami süresini geçirmemek koşulu ve eksik derslerini tamamlayabilme amacıyla, kendisine ilgili yandal programına kayıt hakkı tanınır",
+     "alinti": "ÇAP'dan ayrılan bir öğrenci, programdan ayrıldığı döneme kadar almış olduğu dersler ile, çift anadal verilen bölüm tarafından yandal programının olması ve başvurması halinde, yandal programının tüm gereklerini yerine getirmek koşuluyla, ilgili yandal programına ait sertifikayı almaya hak kazanır. Öğrenci başvuru yaptığı ilgili yandal programının tüm gereklerini yerine getirememişse, yandal programının azami süresini geçirmemek koşulu ve eksik derslerini tamamlayabilme amacıyla, kendisine ilgili yandal programına kayıt hakkı tanınır."
+    },
+    {
+     "kime": "ÇAP'a kayıtlı öğrenciler",
+     "kosul": "Başvuru koşullarını sağlamak koşulu ile başka çift anadal programlarına başvururlar ve kabul alırlarsa",
+     "sonuc": "Önceki programından kaydı silinir",
+     "istisna": "",
+     "alinti": "ÇAP'a kayıtlı öğrenciler başvuru koşullarını sağlamak koşulu ile başka çift anadal programlarına başvurabilirler ve kabul alması durumunda önceki programından kaydı silinir."
+    },
+    {
+     "kime": "ÇAP'taki öğrenci",
+     "kosul": "",
+     "sonuc": "Birinci anadalı olan programdan yatay geçiş yapamaz",
+     "istisna": "",
+     "alinti": "ÇAP'taki öğrenci, birinci anadalı olan programdan yatay geçiş yapamaz."
+    },
+    {
+     "kime": "Anadal programında izinli sayılan öğrenci",
+     "kosul": "",
+     "sonuc": "Talep aranmaksızın ikinci anadal programında da izinli sayılır",
+     "istisna": "",
+     "alinti": "Anadal programında izinli sayılan öğrenci, talep aranmaksızın ikinci anadal programında da izinli sayılır."
+    },
+    {
+     "kime": "ÇAP’da izinsiz üst üste iki yarıyıl ders almayan öğrenci",
+     "kosul": "",
+     "sonuc": "İkinci Anadal programından kaydı silinir",
+     "istisna": "",
+     "alinti": "ÇAP’da izinsiz üst üste iki yarıyıl ders almayan öğrencinin ikinci Anadal programından kaydı silinir."
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "ÇAP’dan ayrıldığında",
+     "sonuc": "Baarısız olduğu çift anadal programı derslerini tekrarlamak zorunda değildir",
+     "istisna": "",
+     "alinti": "Öğrenci ÇAP’dan ayrıldığında, başarısız olduğu çift anadal programı derslerini tekrarlamak zorunda değildir."
+    },
+    {
+     "kime": "İkinci anadal programından ayrılan veya kaydı silinen öğrenci",
+     "kosul": "Aldığı ve başardığı dersler, anadal programının yürütüldüğü bölüm intibak komisyonu önerisi üzerine ilgili yönetim kurulu kararıyla",
+     "sonuc": "Anadal programındaki zorunlu veya seçmeli derslerin yerine sayılabilir",
+     "istisna": "",
+     "alinti": "İkinci anadal programından ayrılan veya kaydı silinen öğrencinin aldığı ve başardığı dersler, anadal programının yürütüldüğü bölüm intibak komisyonu önerisi üzerine ilgili yönetim kurulu kararıyla anadal programındaki zorunlu veya seçmeli derslerin yerine sayılabilir."
+    },
+    {
+     "kime": "ÇAP'dan ayrılan öğrenci",
+     "kosul": "",
+     "sonuc": "Aynı ÇAP'a veya başka bir ÇAP'a tekrar başvuramaz",
+     "istisna": "",
+     "alinti": "ÇAP'dan ayrılan öğrenci aynı ÇAP'a veya başka bir ÇAP'a tekrar başvuramaz."
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "İkinci anadal programından mezun olabilmek için",
+     "sonuc": "Üniversite genel not ortalamasının en az 2,5; ikinci anadal not ortalamasının ise en az 2,00 olması gerekir",
+     "istisna": "Tüm çift anadal öğrenimi süresince öğrencinin üniversite genel not ortalaması bir defaya mahsus olmak üzere 4 üzerinden 2.5 altına düşebilir",
+     "alinti": "Öğrencinin ikinci anadal programından mezun olabilmesi için üniversite genel not ortalamasının en az 2,5; ikinci anadal not ortalamasının ise en az 2,00 olması gerekir. Tüm çift anadal öğrenimi süresince öğrencinin üniversite genel not ortalaması bir defaya mahsus olmak üzere 4 üzerinden 2.5 altına düşebilir."
+    },
+    {
+     "kime": "Ağırlıklı genel not ortalaması ikinci kez 4 üzerinden 2.5’in altına düşen öğrenci",
+     "kosul": "",
+     "sonuc": "İkinci anadal diploma programından kaydı silinir",
+     "istisna": "",
+     "alinti": "Ağırlıklı genel not ortalaması ikinci kez 4 üzerinden 2.5’in altına düşen öğrencinin ikinci anadal diploma programından kaydı silinir."
+    },
+    {
+     "kime": "Anadal programından mezuniyet hakkını elde eden ancak çift anadal programını bitiremeyen öğrenciler",
+     "kosul": "Öğrenim süresi çift anadal diploma programına kayıt yaptırdığı eğitim öğretim yılından itibaren 2547 sayılı Kanunun 44üncü maddesinin (c) fıkrasında belirtilen azami süredir",
+     "sonuc": "Bu süre içinde ikinci anadal programından mezun olamayan öğrencinin programla ilişiği kesilir",
+     "istisna": "",
+     "alinti": "Anadal programından mezuniyet hakkını elde eden ancak çift anadal programını bitiremeyen öğrencilerin öğrenim süresi çift anadal diploma programına kayıt yaptırdığı eğitim öğretim yılından itibaren 2547 sayılı Kanunun 44üncü maddesinin (c) fıkrasında belirtilen azami süredir. Bu süre içinde ikinci anadal programından mezun olamayan öğrencinin programla ilişiği kesilir."
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "ÇAP'ı kendi isteği, danışman görüşü ve ikinci anadal Fakülte Yönetim Kurulu kararı ile istediği zaman bırakmak istiyorsa",
+     "sonuc": "ÇAP'ı bırakabilir",
+     "istisna": "",
+     "alinti": "a) Öğrenci ÇAP'ı kendi isteği, danışman görüşü ve ikinci anadal Fakülte Yönetim Kurulu kararı ile istediği zaman bırakabilir."
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "ÇAP'dan ayrıldığı döneme kadar almış olduğu dersler ile, çift anadal verilen bölüm tarafından yandal programının olması ve başvurması halinde, yandal programının tüm gereklerini yerine getirmek koşuluyla",
+     "sonuc": "İlgili yandal programına ait sertifikayı almaya hak kazanır",
+     "istisna": "",
+     "alinti": "b) ÇAP'dan ayrılan bir öğrenci, programdan ayrıldığı döneme kadar almış olduğu dersler ile, çift anadal verilen bölüm tarafından yandal programının olması ve başvurması halinde, yandal programının tüm gereklerini yerine getirmek koşuluyla, ilgili yandal programına ait sertifikayı almaya hak kazanır."
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "ÇAP'da dersin açılmaması veya ders çakışması gibi nedenlerle ders alamayacak olursa",
+     "sonuc": "ÇAP programını yürüten bölümün önerisi ve ikinci Anadal programının bağlı olduğu Fakülte Yönetim Kurulu kararı ile dönem izni verilebilir",
+     "istisna": "",
+     "alinti": "f) ÇAP'da dersin açılmaması veya ders çakışması gibi nedenlerle ders alamayacak olan öğrencilere ÇAP programını yürüten bölümün önerisi ve ikinci Anadal programının bağlı olduğu Fakülte Yönetim Kurulu kararı ile dönem izni verilebilir."
+    },
+    {
+     "kime": "Öğrenci",
+     "kosul": "İkinci anadal programından mezun olmak istiyorsa",
+     "sonuc": "Üniversite genel not ortalaması en az 2,5 ve ikinci anadal not ortalaması en az 2,00 olmalıdır",
+     "istisna": "",
+     "alinti": "k) Öğrencinin ikinci anadal programından mezun olabilmesi için üniversite genel not ortalamasının en az 2,5; ikinci anadal not ortalamasının ise en az 2,00 olması gerekir."
+    },
+    {
+     "kime": "Anadal programından mezuniyet hakkını elde eden ancak çift anadal programını bitiremeyen öğrenci",
+     "kosul": "Çift anadal diploma programına kayıt yaptırdığı eğitim öğretim yılından itibaren 2547 sayılı Kanunun 44üncü maddesinin (c) fıkrasında belirtilen azami süre içinde",
+     "sonuc": "Öğrenim süresi bu azami süreyle sınırlıdır",
+     "istisna": "",
+     "alinti": "l) Anadal programından mezuniyet hakkını elde eden ancak çift anadal programını bitiremeyen öğrencilerin öğrenim süresi çift anadal diploma programına kayıt yaptırdığı eğitim öğretim yılından itibaren 2547 sayılı Kanunun 44üncü maddesinin (c) fıkrasında belirtilen azami süredir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "ÇAP'ı istediğim zaman bırakabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "ÇAP'tan ayrılsam yandal sertifikası alabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Başka bir çift anadal programına geçebilir miyim?",
+     "kural": 3
+    },
+    {
+     "soru": "Birinci anadalımdan başka yere yatay geçiş yapabilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "İzinli olduğumda ikinci anadalımda da izinli olur muyum?",
+     "kural": 5
+    },
+    {
+     "soru": "Ders alınamayınca dönem izni alabilir miyim?",
+     "kural": null
+    },
+    {
+     "soru": "İzinsiz iki yarıyıl ders almazsam kaydım silinir mi?",
+     "kural": 6
+    },
+    {
+     "soru": "ÇAP'tan ayrılsam başarısız olduğum dersleri tekrar almalı mıyım?",
+     "kural": 7
+    },
+    {
+     "soru": "ÇAP'tan ayrılsam aynı veya başka bir ÇAP'a tekrar başvurabilir miyim?",
+     "kural": 9
+    },
+    {
+     "soru": "İkinci anadaldan mezun olabilmek için not ortalamam kaç olmalı?",
+     "kural": 10
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_20": {
+   "hash": "c9ecd3515bb0",
+   "etiket": "Madde 20",
+   "baslik": "Yandal Programı Açılması",
+   "kurallar": [
+    {
+     "kime": "bölüm ve fakülte",
+     "kosul": "yandal programı açılmak istenildiğinde",
+     "sonuc": "öneri yapar",
+     "istisna": "",
+     "alinti": "Yandal programları, ilgili bölüm ve fakülte kurullarının önerisi ve Üniversite Senatosu'nun onayı ile;"
+    },
+    {
+     "kime": "Üniversite Senatosu",
+     "kosul": "yandal programı açılmak istenildiğinde",
+     "sonuc": "onay verir",
+     "istisna": "",
+     "alinti": "Yandal programları, ilgili bölüm ve fakülte kurullarının önerisi ve Üniversite Senatosu'nun onayı ile;"
+    },
+    {
+     "kime": "üniversitenin her bölümü",
+     "kosul": "yandal programı açılmak istenildiğinde",
+     "sonuc": "her programında yandal programı açılabilir",
+     "istisna": "",
+     "alinti": "(1) Üniversite’nin her bölümü, her programında açılabilir."
+    },
+    {
+     "kime": "üniversite",
+     "kosul": "yandal programı açılmak istenildiğinde",
+     "sonuc": "programları arasında disiplinlerarası yandal programları da açılabilir",
+     "istisna": "",
+     "alinti": "(2) Üniversite’nin programları arasında disiplinlerarası yandal programları da açılabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Hangi bölümler yandal program açabilir?",
+     "kural": 3
+    },
+    {
+     "soru": "Yandal program açmak için kimlerin onayı gerekir?",
+     "kural": 2
+    },
+    {
+     "soru": "Farklı bölümler arası ortak yandal program açılabilir mi?",
+     "kural": 4
+    },
+    {
+     "soru": "Yandal program açmak için bölüm ve fakülte ne yapmalı?",
+     "kural": 1
+    },
+    {
+     "soru": "Her bölümde her program için yandal program açılabilir mi?",
+     "kural": 3
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_21": {
+   "hash": "a39dd9c02237",
+   "etiket": "Madde 21",
+   "baslik": "YANDAL Programı Kontenjanı",
+   "kurallar": [
+    {
+     "kime": "bölümler",
+     "kosul": "her eğitim-öğretim yılının Bahar yarıyılı içerisinde",
+     "sonuc": "kontenjan önerisinde bulunurlar",
+     "istisna": "",
+     "alinti": "Her eğitim-öğretim yılının Bahar yarıyılı içerisinde, bölümlerin önerdiği ve Fakülte Kurulunda karara bağlanan kontenjanlar Senato’ya sunulur."
+    },
+    {
+     "kime": "Fakülte Kurulu",
+     "kosul": "bölümlerin önerdiği kontenjanlar",
+     "sonuc": "karara bağlar",
+     "istisna": "",
+     "alinti": "bölümlerin önerdiği ve Fakülte Kurulunda karara bağlanan kontenjanlar Senato’ya sunulur."
+    },
+    {
+     "kime": "Senato",
+     "kosul": "kontenjanlar Senato’ya sunulur",
+     "sonuc": "kararı ve onayı ile kontenjanlar açılır",
+     "istisna": "",
+     "alinti": "Senatonun kararı ve onayı ile kontenjanlar açılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bölümler hangi dönemde kontenjan önerisi yapabilir?",
+     "kural": 1
+    },
+    {
+     "soru": "Kontenjanı kim onaylıyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Fakülte Kurulu kontenjan önerisine ne yapıyor?",
+     "kural": 2
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_22": {
+   "hash": "d59936e209df",
+   "etiket": "Madde 22",
+   "baslik": "Yandal Programına Başvuru, Kabul ve Kayıt Koşulları Koşulları",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "Yandal programına başvurmak için başvurduğu yarıyıla kadar Anadalda aldığı tüm kredili dersleri başarıyla tamamlamış ve başvuru sırasındaki Anadal Not Ortalaması en az 2.50 olmalıdır",
+     "sonuc": "Yandal programına başvurabilir",
+     "istisna": "",
+     "alinti": "Öğrencinin Yandal programına başvurabilmesi için başvurduğu yarıyıla kadar Anadalda aldığı tüm kredili dersleri başarıyla tamamlamış olması ve başvuru sırasındaki Anadal Not Ortalamasının en az 2.50 olması gerekir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Lisans programında hazırlık hariç dört yarıyıl öğrenim görmüş (irregular öğrencilerde beş yarıyıl) ve anadalda başardığı genel kredi en az 60 olanlar",
+     "sonuc": "5. Yarıyıla başvuru yapabilir",
+     "istisna": "",
+     "alinti": "lisans programında hazırlık hariç dört yarıyıl öğrenim görmüş olan öğrencilerden (irregular öğrencilerde beş yarıyıl) anadalda başardığı genel kredi en az 60 olanlar ise 5.Yarıyıla başvuru yapabilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Belirtilen kredilerden daha az kredi başaran",
+     "sonuc": "Başvuruları değerlendirilmez",
+     "istisna": "",
+     "alinti": "Belirtilen kredilerden daha az kredi başaran öğrencilerin başvuruları değerlendirilmez."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Anadal lisans programının en erken 3. ve en geç 5. dönemi başında",
+     "sonuc": "İlan edilen Yandal programına başvurabilir",
+     "istisna": "",
+     "alinti": "Öğrenci ilan edilen Yandal programına, Anadal lisans programının en erken 3. ve en geç 5. dönemi başında başvurabilir."
+    },
+    {
+     "kime": "Yatay Geçiş ile gelen öğrenci",
+     "kosul": "Daha önceki yükseköğretim kurumlarında geçirdiği süreler",
+     "sonuc": "Öğrencinin başvuracağı dönem hesabına katılır",
+     "istisna": "",
+     "alinti": "Yatay Geçiş ile gelen öğrencilerin daha önceki yükseköğretim kurumlarında geçirdikleri süreler de öğrencinin başvuracağı dönem hesabına katılır."
+    },
+    {
+     "kime": "Merkezi Yerleştirme Puanı ile yatay geçiş yapan veya DGS ile lisans programına kayıt yapmış öğrenci",
+     "kosul": "Daha önceki programından hiç ders saydırmamış ve ders intibakı yapılmamış",
+     "sonuc": "Daha önceki yükseköğretim kurumlarında geçirdikleri sürece bakılmaksızın Yandal başvurusu yapabilir",
+     "istisna": "",
+     "alinti": "Merkezi Yerleştirme Puanı  ile Üniversitemize yatay geçiş yapan ve Dikey Geçiş Sınavı (DGS) ile bir lisans programına kayıt yaptırmış olan öğrencilerden, daha önceki programından hiç ders saydırmamış ve ders intibakı yapılmamış öğrenciler, daha önceki yükseköğretim kurumlarında geçirdikleri süreye bakılmaksızın Yandal başvurusu yapabilir."
+    },
+    {
+     "kime": "Yandal’dan ayrılan öğrenci",
+     "kosul": "",
+     "sonuc": "Aynı Yandal’a veya başka bir Yandal’a tekrar başvuramaz",
+     "istisna": "",
+     "alinti": "Yandal’dan ayrılan öğrenci aynı Yandal’a veya başka bir Yandal’a tekrar başvuramaz."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Türk Musikisi Devlet Konservatuarına Yandal başvurusu yapmak için",
+     "sonuc": "Konservatuar Lisans Kayıt Kabul Esasları ve Giriş Sınavı Kriterleri doğrultusunda uygulanan eleme ve kesin kabul sınavlarından, kesin kabul sınavının kriterlerinin başarılması gerekir",
+     "istisna": "",
+     "alinti": "Konservatuarın programlarında Yandal yapabilmek için \"Konservatuar Lisans Kayıt Kabul Esasları ve Giriş Sınavı Kriterleri \" doğrultusunda uygulanan eleme ve kesin kabul sınavlarından, kesin kabul sınavının kriterlerinin başarılması gereklidir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Adı aynı olan programlar arasında",
+     "sonuc": "Yandal yapılamaz",
+     "istisna": "",
+     "alinti": "Adı aynı olan programlar arasında Yandal yapılamaz."
+    },
+    {
+     "kime": "ÇAP programına kayıtlı olan öğrenci",
+     "kosul": "Başvuru koşullarını sağlamak kaydı ile",
+     "sonuc": "Başka Yandal programına başvurabilir; kabul alması durumunda kayıt olabilir",
+     "istisna": "",
+     "alinti": "ÇAP programına kayıtlı olan öğrenciler, başvuru koşullarını sağlamak kaydı ile başka Yandal programına başvurabilir. Kabul alması durumunda kayıt olabilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Yandal Programına Başvuru, Kabul ve Kayıt Koşulları konusunda",
+     "sonuc": "başvuru, kabul ve kayıt koşulları uygulanır",
+     "istisna": "",
+     "alinti": "Yandal Programına Başvuru, Kabul ve Kayıt Koşulları Koşulları"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Üniversitenin tüm lisans programlarından Türk Musikisi Devlet Konservatuarına Yandal başvurusu yapmak istiyorsa",
+     "sonuc": "başvuru yapılabilir",
+     "istisna": "",
+     "alinti": "e) Üniversitenin tüm lisans programlarından Türk Musikisi Devlet Konservatuarına Yandal başvurusu yapılabilir."
+    },
+    {
+     "kime": "ÇAP programına kayıtlı olan öğrenci",
+     "kosul": "başvuru koşullarını sağlamak kaydıyla",
+     "sonuc": "başka Yandal programına başvurabilir; kabul alması durumunda kayıt olabilir",
+     "istisna": "",
+     "alinti": "g) ÇAP programına kayıtlı olan öğrenciler, başvuru koşullarını sağlamak kaydı ile başka Yandal programına başvurabilir. Kabul alması durumunda kayıt olabilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yandal'a başvurmak için not ortalamam kaç olmalı?",
+     "kural": 1
+    },
+    {
+     "soru": "Kaç kredi almışsam 3. yarıyıla başvurabilirim?",
+     "kural": null
+    },
+    {
+     "soru": "Kaç kredi almışsam 5. yarıyıla başvurabilirim?",
+     "kural": 2
+    },
+    {
+     "soru": "Yeterli kredi alamazsam başvurum değerlendirilir mi?",
+     "kural": 3
+    },
+    {
+     "soru": "Hangi dönemlerde Yandal'a başvurabilirim?",
+     "kural": 4
+    },
+    {
+     "soru": "Başka üniversiteden geçiş yapmışsam sürem hesaba katılır mı?",
+     "kural": 5
+    },
+    {
+     "soru": "DGS ile geldim ve ders saydırmadım, başvurabilir miyim?",
+     "kural": 6
+    },
+    {
+     "soru": "Yandal'dan ayrılsam tekrar başvurabilir miyim?",
+     "kural": 7
+    },
+    {
+     "soru": "Aynı isimli iki bölüm arasında Yandal yapabilir miyim?",
+     "kural": 9
+    },
+    {
+     "soru": "ÇAP'a kayıtlıyım, başka bir Yandal'a başvurabilir miyim?",
+     "kural": 10
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_23": {
+   "hash": "02ef9498852c",
+   "etiket": "Madde 23",
+   "baslik": "Danışmanlık ı",
+   "kurallar": [
+    {
+     "kime": "Fakülte Kurulu",
+     "kosul": "Fakülte bünyesinde bulunan her program için",
+     "sonuc": "En az bir Yandal danışmanı seçer ve seçilen danışmanlar Fakülte Yandal komisyonunu oluşturur",
+     "istisna": "",
+     "alinti": "Fakülte kurulu, fakülte bünyesinde bulunan her program için en az bir Yandal danışmanı seçer ve seçilen danışmanlar Fakülte Yandal komisyonunu oluşturur."
+    },
+    {
+     "kime": "Komisyon",
+     "kosul": "Her yıl Temmuz ayında",
+     "sonuc": "Hazırlayacağı değerlendirme raporunu Senato’ya iletilmek üzere Fakülte Dekanlığına sunar",
+     "istisna": "",
+     "alinti": "Komisyon her yıl Temmuz ayında hazırlayacağı değerlendirme raporunu Senato’ya iletilmek üzere Fakülte Dekanlığına sunar."
+    },
+    {
+     "kime": "Yandal öğrencisine",
+     "kosul": "Yandal programı danışmanları içerisinden",
+     "sonuc": "Bir kişi danışman olarak atanır",
+     "istisna": "",
+     "alinti": "Yandal öğrencisine, Yandal programı danışmanları içerisinden bir kişi danışman olarak atanır."
+    },
+    {
+     "kime": "Yandal Programları",
+     "kosul": "",
+     "sonuc": "3 yıl için seçilecek Yandal danışmanlarınca izlenir",
+     "istisna": "",
+     "alinti": "Yandal Programları, ilgili bölümün önerisi ve Fakülte Kurulu kararı ile 3 yıl için seçilecek Yandal danışmanlarınca izlenir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yandal dersimi kim takip ediyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Yandal danışmanı nasıl seçiliyor?",
+     "kural": 1
+    },
+    {
+     "soru": "Yandal komisyonu ne zaman rapor veriyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Her bölümden en az bir danışman mı olmalı?",
+     "kural": 1
+    },
+    {
+     "soru": "Yandal raporu kime gidiyor?",
+     "kural": 2
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_24": {
+   "hash": "f9f998a2c85f",
+   "etiket": "Madde 24",
+   "baslik": "Önkoşul ve İngilizce Dersleri",
+   "kurallar": [
+    {
+     "kime": "Yandal programını izleyen öğrenciler",
+     "kosul": "programda yer alan ders veya derslerin önşartı olması durumunda talepte bulunmaları",
+     "sonuc": "önşart olan dersi alabilirler",
+     "istisna": "",
+     "alinti": "Yandal programını izleyen öğrenciler programda yer alan ders veya derslerin önşartı olması durumunda talepte bulunmaları halinde önşart olan dersi alabilir."
+    },
+    {
+     "kime": "önşort olan dersi alan öğrenciler",
+     "kosul": "önşart olan dersin alınması",
+     "sonuc": "bu dersin başarı notu ve kredisi Yandal ve Üniversite geneli ortalamasına katılır ve öğrenim belgesinde yer alır",
+     "istisna": "",
+     "alinti": "Önşart olan dersin alınması halinde bu dersin başarı notu ve kredisi Yandal ve Üniversite geneli ortalamasına katılır ve öğrenim belgesinde yer alır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yandal programında ön şart olan bir dersi alabilir miyim?",
+     "kural": 1
+    },
+    {
+     "soru": "Ön şart dersi aldığımda notum ve kredim ortalamama girer mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Ön şart dersim belgemde görünür mü?",
+     "kural": 2
+    },
+    {
+     "soru": "Yandal dersler için ön şart talebi nasıl yapılır?",
+     "kural": 1
+    },
+    {
+     "soru": "Ön şart dersi almak zorunlu mu?",
+     "kural": 1
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_25": {
+   "hash": "d2d2e21616ad",
+   "etiket": "Madde 25",
+   "baslik": "Anadal ve Yandal Programı İlişkileri",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "Yandal Programı nedeniyle",
+     "sonuc": "Anadal programındaki başarısı ve mezuniyeti hiç bir biçimde etkilenmez",
+     "istisna": "",
+     "alinti": "Yandal nedeniyle, öğrencinin Anadal programındaki başarısı ve mezuniyeti hiç bir biçimde etkilenmez."
+    },
+    {
+     "kime": "Yandal öğrencisine",
+     "kosul": "",
+     "sonuc": "her iki programda aldığı dersleri birlikte gösteren tek bir öğrenim belgesi verilir",
+     "istisna": "",
+     "alinti": "Yandal öğrencisine her iki programda aldığı dersleri birlikte gösteren tek bir öğrenim belgesi verilir."
+    },
+    {
+     "kime": "tüm dersler",
+     "kosul": "",
+     "sonuc": "Üniversite Genel Not Ortalamasına sayılır ve gösterilir",
+     "istisna": "",
+     "alinti": "tüm dersler ise Üniversite Genel Not Ortalamasına sayılır ve gösterilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Ortak kodlu ders Anadalda zorunlu bir ders ise ve ders Yandal için de zorunlu ise",
+     "sonuc": "dersin kredisi Anadalın başarılan kredisi ve ortalamasına katılır; Yandal programında yer alan “Anadalda benzer ders olması durumunda alınabilecek tamamlama dersleri “ grubundan farklı bir ders alınarak Yandal programı tamamlanmalıdır",
+     "istisna": "Yandal planında tamamlama derslerinin bulunmaması halinde, Yandal programının bulunduğu bölümün belirleyeceği başka bir zorunlu ders alınarak Yandal programı tamamlanacaktır",
+     "alinti": "a) Ortak kodlu ders Anadalda zorunlu bir ders ise dersin kredisi Anadalın başarılan kredisi ve ortalamasına katılır, ders Yandal için de zorunlu ise Yandal programında yer alan “Anadalda benzer ders olması durumunda alınabilecek tamamlama dersleri “ grubundan farklı bir ders alınarak Yandal programı tamamlanmalıdır. Yandal planında tamamlama derslerinin bulunmaması halinde, Yandal programının bulunduğu bölümün belirleyeceği başka bir zorunlu ders alınarak Yandal programı tamamlanacaktır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Ortak kodlu ders Anadalda seçmeli, Yandalda zorunlu bir ders ise",
+     "sonuc": "Anadal programı için başka bir seçmeli ders alınmalıdır",
+     "istisna": "",
+     "alinti": "b) Ortak kodlu ders Anadalda seçmeli, Yandalda zorunlu bir ders ise, Anadal programı için başka bir seçmeli ders alınmalıdır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Bu seçmeli ders Yandala başlamadan önce Anadal için alınmış ise",
+     "sonuc": "Yandal programında yer alan “Anadalda benzer ders olması durumunda alınabilecek tamamlama dersleri “ grubundan farklı bir ders alınarak Yandal programı tamamlanmalıdır",
+     "istisna": "Yandal planında tamamlama derslerinin bulunmaması halinde, Yandal programının bulunduğu bölümün belirleyeceği başka bir zorunlu ders alınarak Yandal programı tamamlanacaktır",
+     "alinti": "Bu seçmeli ders Yandala başlamadan önce Anadal için alınmış ise, Yandal programında yer alan “Anadalda benzer ders olması durumunda alınabilecek tamamlama dersleri “ grubundan farklı bir ders alınarak Yandal programı tamamlanmalıdır. Yandal planında tamamlama derslerinin bulunmaması halinde, Yandal programının bulunduğu bölümün belirleyeceği başka bir zorunlu ders alınarak Yandal programı tamamlanacaktır."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "dönem başında her iki programda da bulunan ortak dersler için",
+     "sonuc": "“YANDAL Kayıt Formu ”nu doldurarak Öğrenci İşleri Daire Başkanlığına bildirir",
+     "istisna": "",
+     "alinti": "c) Öğrenciler dönem başında her iki programda da bulunan ortak dersler için “YANDAL Kayıt Formu ”nu doldurarak Öğrenci İşleri Daire Başkanlığına bildirir."
+    },
+    {
+     "kime": "Yandal öğrencileri",
+     "kosul": "devam ettikleri her iki programda da",
+     "sonuc": "İTÜ Lisans Eğitim ve Öğretim Yönetmeliğinin hükümlerinden sorumludurlar",
+     "istisna": "",
+     "alinti": "Yandal öğrencileri devam ettikleri her iki programda da İTÜ Lisans Eğitim ve Öğretim Yönetmeliğinin hükümlerinden sorumludurlar."
+    },
+    {
+     "kime": "Yandal programları",
+     "kosul": "",
+     "sonuc": "en az 18 en çok 24 krediden oluşacak şekilde düzenlenir",
+     "istisna": "",
+     "alinti": "Yandal programları en az 18 en çok 24 krediden oluşacak şekilde düzenlenir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "kendi bölümünün lisans programı ile Yandal Programı'nın ayrılığı esastır",
+     "istisna": "",
+     "alinti": "Öğrencinin kendi bölümünün lisans programı ile Yandal Programı'nın ayrılığı esastır."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "",
+     "sonuc": "Yandal nedeniyle, öğrencinin Anadal programındaki başarısı ve mezuniyeti hiç bir biçimde etkilenmez",
+     "istisna": "",
+     "alinti": "Yandal nedeniyle, öğrencinin Anadal programındaki başarısı ve mezuniyeti hiç bir biçimde etkilenmez."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "Anadal ve Yandal programında ortak olan derslerin kredisi ve başarı notunun Anadal ve Yandal programlarının ortalamasına katılmasında",
+     "sonuc": "aşağıdaki hususlar göz önünde bulundurulur",
+     "istisna": "",
+     "alinti": "Anadal ve Yandal programında ortak olan derslerin kredisi ve başarı notunun Anadal ve Yandal programlarının ortalamasına katılmasında aşağıdaki hususlar göz önünde bulundurulur."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yandal dersleri benim not ortalamamı etkiler mi?",
+     "kural": null
+    },
+    {
+     "soru": "Yandal programıyla birlikte tek bir belge mi alırım?",
+     "kural": 2
+    },
+    {
+     "soru": "Yandal dersi almam beni mezun olmaktan engeller mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Aynı dersi iki programda da saydırabilir miyim?",
+     "kural": 4
+    },
+    {
+     "soru": "Yandal programı kaç krediden oluşabilir?",
+     "kural": 9
+    },
+    {
+     "soru": "Ortak ders için form doldurmak zorunlu mu?",
+     "kural": 7
+    },
+    {
+     "soru": "Yandal dersleri de üniversite not ortalamasına girer mi?",
+     "kural": 3
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_26": {
+   "hash": "3e239ba5dd99",
+   "etiket": "Madde 26",
+   "baslik": "Başarı ve Programı Tamamlama Koşulları",
+   "kurallar": [
+    {
+     "kime": "Yandal programını en az 2.00 ortalamayla tamamlayan ve anadal programından mezuniyet hakkını elde eden öğrenci",
+     "kosul": "Anadal programından mezuniyet hakkını elde etmek ve Yandal programını en az 2.00 ortalamayla tamamlamak",
+     "sonuc": "Yandal sertifikası verilir",
+     "istisna": "",
+     "alinti": "Anadal programından mezuniyet hakkını elde eden ve Yandal programını en az 2.00 ortalamayla tamamlayan öğrenciye Yandal sertifikası verilir."
+    },
+    {
+     "kime": "Yandal Programına kayıtlı olan öğrenci",
+     "kosul": "Yatay geçiş yapması (kurum içi veya EK MADDE-1 gereğince, I.anadalını değiştirmesi)",
+     "sonuc": "Yandal kaydı düşürülür",
+     "istisna": "Öğrencinin talebi, Yandal programının bağlı olduğu Fakülte Yönetim Kurulu kararı ile Yandal programına devam edebilir",
+     "alinti": "Yandal Programına kayıtlı olan öğrencinin, yatay geçiş yapması (kurum içi veya EK MADDE-1 gereğince, I.anadalını değiştirmesi) durumunda Yandal kaydı düşürülür. Ancak öğrencinin talebi, Yandal programının bağlı olduğu Fakülte Yönetim Kurulu kararı ile Yandal programına devam edebilir."
+    },
+    {
+     "kime": "Yeni Anadal programından mezuniyet hakkını elde eden ve Yandal programını en az 2.00 ortalamayla tamamlayan öğrenci",
+     "kosul": "Yandal kaydı devam ettirilmesi ve yeni Anadal programından mezuniyet hakkını elde etmek ve Yandal programını en az 2.00 ortalamayla tamamlamak",
+     "sonuc": "Yandal sertifikası verilir",
+     "istisna": "",
+     "alinti": "Yeni Anadal programından mezuniyet hakkını elde eden ve Yandal programını en az 2.00 ortalamayla tamamlayan öğrenciye Yandal sertifikası verilir."
+    },
+    {
+     "kime": "Yandal programına kayıtlı öğrenciler",
+     "kosul": "",
+     "sonuc": "Sınıf içinde başarı sıralaması yapılmaz",
+     "istisna": "",
+     "alinti": "Yandal programına kayıtlı öğrenciler için sınıf içinde başarı sıralaması yapılmaz."
+    },
+    {
+     "kime": "Yandal programını tamamlayan öğrenci",
+     "kosul": "",
+     "sonuc": "Yandal alanında lisans ve önlisans diplomasıyla verilen hak ve yetkilerden yararlanamaz",
+     "istisna": "",
+     "alinti": "Yandal programını tamamlayan öğrenci, Yandal alanında lisans ve önlisans diplomasıyla verilen hak ve yetkilerden yararlanamaz."
+    },
+    {
+     "kime": "Yandal öğrenimi sırasında Anadalından mezun olan öğrenci",
+     "kosul": "Yandal öğrenimi sırasında Anadalından mezun olmak",
+     "sonuc": "Öğrencilik işlemleri Yandal programının bağlı olduğu Fakülte tarafından yürütülür",
+     "istisna": "",
+     "alinti": "Yandal öğrenimi sırasında Anadalından mezun olan öğrencinin öğrencilik işlemleri Yandal programının bağlı olduğu Fakülte tarafından yürütülür."
+    },
+    {
+     "kime": "Yandal programı",
+     "kosul": "",
+     "sonuc": "%30 veya %100 İngilizce ders koşulu aranmaz",
+     "istisna": "",
+     "alinti": "Yandal programında %30 veya %100 İngilizce ders koşulu aranmaz."
+    },
+    {
+     "kime": "Yandal Programına kayıtlı olan öğrenci",
+     "kosul": "yatay geçiş yapması (kurum içi veya EK MADDE-1 gereğince, I.anadalını değiştirmesi)",
+     "sonuc": "Yandal kaydı düşürülür",
+     "istisna": "öğrencinin talebi, Yandal programının bağlı olduğu Fakülte Yönetim Kurulu kararı ile Yandal programına devam edebilir",
+     "alinti": "b) Yandal Programına kayıtlı olan öğrencinin, yatay geçiş yapması (kurum içi veya EK MADDE-1 gereğince, I.anadalını değiştirmesi) durumunda Yandal kaydı düşürülür."
+    },
+    {
+     "kime": "yeni Anadal programı",
+     "kosul": "yatay geçiş sonucu",
+     "sonuc": "Anadal olarak dikkate alınır",
+     "istisna": "",
+     "alinti": "Anadal olarak yeni programı dikkate alınır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yandal sertifikasını almak için not ortalamam kaç olmalı?",
+     "kural": 1
+    },
+    {
+     "soru": "Anadalımı değiştirirsem yandal kaydım silinir mi?",
+     "kural": 2
+    },
+    {
+     "soru": "Yandal derslerimde sınıf sıralaması yapılır mı?",
+     "kural": 4
+    },
+    {
+     "soru": "Yandal bitince lisans diplomasıyla aynı haklara sahip olur muyum?",
+     "kural": 5
+    },
+    {
+     "soru": "Yandal programında zorunlu İngilizce yüzdesi var mı?",
+     "kural": 7
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_27": {
+   "hash": "968e08cfa10f",
+   "etiket": "Madde 27",
+   "baslik": "Yandal Programından Geçici veya Sürekli Ayrılma, İlişik Kesilme",
+   "kurallar": [
+    {
+     "kime": "öğrenci",
+     "kosul": "yandal programını kendi isteği ile bırakmak istiyorsa",
+     "sonuc": "akademik takvimde ilan edilen, bir dersten tümüyle çekilme tarihi sonuna kadar Yandal programının bağlı olduğu Fakülteye başvurmalıdır",
+     "istisna": "",
+     "alinti": "Öğrenci yandal programını kendi isteği ile bırakabilir. Kayıt silme talebi için akademik takvimde ilan edilen, bir dersten tümüyle çekilme tarihi sonuna kadar Yandal programının bağlı olduğu Fakülteye başvurmalıdır."
+    },
+    {
+     "kime": "yandal programından kaydı silinen öğrenci",
+     "kosul": "aynı Yandal programına tekrar kayıt yapmak istiyorsa",
+     "sonuc": "kayıt yaptıramaz",
+     "istisna": "",
+     "alinti": "Yandal Programından kaydı silinen öğrenci, aynı Yandal programına tekrar kayıt yaptıramaz."
+    },
+    {
+     "kime": "Anadal programında Ağırlıklı Genel Not Ortalaması 2.00'nin altına düşen öğrenci",
+     "kosul": "Ağırlıklı Genel Not Ortalaması 2.00'nin altına düşmesi",
+     "sonuc": "yandal programından kaydı silinir",
+     "istisna": "",
+     "alinti": "Anadal programında Ağırlıklı Genel Not Ortalaması 2.00'nin altına düşen öğrencinin yandal programından kaydı silinir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "başarılı olduğu ve Anadal programına sayılmayan dersler varsa",
+     "sonuc": "Ağırlıklı Genel Not Ortalamasına dahil edilmeksizin öğrenim belgesinde yer alır",
+     "istisna": "",
+     "alinti": "Öğrencinin başarılı olduğu ve Anadal programına sayılmayan dersler, Ağırlıklı Genel Not Ortalamasına dahil edilmeksizin öğrenim belgesinde yer alır."
+    },
+    {
+     "kime": "Yandal programına kayıtlı öğrenci",
+     "kosul": "başka Yandal Programlarına başvuru koşullarını sağlamak ve kabul alması",
+     "sonuc": "önceki programından kaydı silinir",
+     "istisna": "",
+     "alinti": "Yandal programına kayıtlı öğrenciler başvuru koşullarını sağlamak kaydı ile başka Yandal Programlarına başvurabilir ve kabul alması durumunda önceki programından kaydı silinir."
+    },
+    {
+     "kime": "Yandal programına kayıtlı öğrenci",
+     "kosul": "başka Çift Anadal Programlarına başvuru koşullarını sağlamak ve kabul alması",
+     "sonuc": "kayıt olabilir",
+     "istisna": "",
+     "alinti": "Yandal programına kayıtlı öğrenciler başvuru koşullarını sağlamak kaydı ile başka Çift Anadal Programlarına başvurabilir. Kabul alması durumunda kayıt olabilir."
+    },
+    {
+     "kime": "Anadal programında izinli sayılan öğrenci",
+     "kosul": "Anadal programında izinli sayılması",
+     "sonuc": "Yandal programında da izinli sayılır",
+     "istisna": "",
+     "alinti": "Anadal programında izinli sayılan bir öğrenci, talep aranmaksızın, Yandal programında da izinli sayılır."
+    },
+    {
+     "kime": "Yandal programından izinsiz iki yarıyıl üst üste ders almayan öğrenci",
+     "kosul": "izinsiz iki yarıyıl üst üste ders almaması",
+     "sonuc": "Yandal programından kaydı silinir",
+     "istisna": "",
+     "alinti": "Yandal programından izinsiz iki yarıyıl üst üste ders almayan öğrencinin Yandal programından kaydı silinir."
+    },
+    {
+     "kime": "Yandal programında dersin açılmaması veya ders çakışması gibi nedenlerle ders alamayacak olan öğrenci",
+     "kosul": "dersin açılmaması veya ders çakışması gibi nedenlerle ders alamaması",
+     "sonuc": "Yandal programının yürütüldüğü bölümün önerisi ve Yandal programının bağlı olduğu Fakülte Yönetim Kurulu kararı ile Yandal programından dönem izni verilebilir",
+     "istisna": "",
+     "alinti": "Yandal programında dersin açılmaması veya ders çakışması gibi nedenlerle ders alamayacak olan öğrencilere Yandal programının yürütüldüğü bölümün önerisi ve Yandal programının bağlı olduğu Fakülte Yönetim Kurulu kararı ile Yandal programından dönem izni verilebilir."
+    },
+    {
+     "kime": "Yandal programından ayrılan veya kaydı silinen öğrenci",
+     "kosul": "aldığı ve başardığı derslerin Anadal programındaki zorunlu veya seçmeli derslerin yerine sayılması istenmesi",
+     "sonuc": "Anadal programının yürütüldüğü bölüm intibak komisyonu önerisi üzerine ilgili yönetim kurulu kararıyla Anadal programındaki zorunlu veya seçmeli derslerin yerine sayılabilir",
+     "istisna": "",
+     "alinti": "Yandal programından ayrılan veya kaydı silinen öğrencinin aldığı ve başardığı dersler, Anadal programının yürütüldüğü bölüm intibak komisyonu önerisi üzerine ilgili yönetim kurulu kararıyla Anadal programındaki zorunlu veya seçmeli derslerin yerine sayılabilir."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yandal programını kendi isteği ile bırakmak istiyorsa",
+     "sonuc": "yandal programını kendi isteği ile bırakabilir",
+     "istisna": "",
+     "alinti": "a) Öğrenci yandal programını kendi isteği ile bırakabilir."
+    },
+    {
+     "kime": "yandal programına kayıtlı öğrenciler",
+     "kosul": "başvuru koşullarını sağlamak kaydı ile başka Çift Anadal Programlarına başvurmak istiyorsa",
+     "sonuc": "başka Çift Anadal Programlarına başvurabilir",
+     "istisna": "",
+     "alinti": "f) Yandal programına kayıtlı öğrenciler başvuru koşullarını sağlamak kaydı ile başka Çift Anadal Programlarına başvurabilir."
+    },
+    {
+     "kime": "Anadal programından mezuniyet hakkını elde eden ve henüz Yandal programını bitiremeyen öğrenciler",
+     "kosul": "ilgili yönetim kurulu kararı ile",
+     "sonuc": "en fazla iki yarıyıl ek süre tanınır",
+     "istisna": "",
+     "alinti": "j) Anadal programından mezuniyet hakkını elde eden ve henüz Yandal programını bitiremeyen öğrencilere ilgili yönetim kurulu kararı ile en fazla iki yarıyıl ek süre tanınır."
+    },
+    {
+     "kime": "Bu süre sonunda Yandal programının derslerini başarı ile tamamlayamayan öğrenciler",
+     "kosul": "Bu süre sonunda Yandal programının derslerini başarı ile tamamlayamaması",
+     "sonuc": "programla ilişki kesilir",
+     "istisna": "",
+     "alinti": "Bu süre sonunda Yandal programının derslerini başarı ile tamamlayamayan öğrencilerin programla ilişiği kesilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yandal programından kendi isteğimle nasıl ayrılabilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Kaydım silinirse aynı yandal programına tekrar kayıt olabilir miyim?",
+     "kural": 2
+    },
+    {
+     "soru": "Not ortalamam 2'nin altına düşerse yandal programımdan çıkarılırım mı?",
+     "kural": 3
+    },
+    {
+     "soru": "Yandal derslerim not ortalamama girer mi?",
+     "kural": 4
+    },
+    {
+     "soru": "Başka bir yandal programına geçebilir miyim?",
+     "kural": 5
+    },
+    {
+     "soru": "Çift anadal programına geçiş yapabilir miyim?",
+     "kural": 6
+    },
+    {
+     "soru": "Anadalda izinliyim, yandalda da izinli olur muyum?",
+     "kural": 7
+    },
+    {
+     "soru": "İki yarıyıl ders almazsam kaydım silinir mi?",
+     "kural": 8
+    },
+    {
+     "soru": "Ders açılmazsa izin alabilir miyim?",
+     "kural": 9
+    },
+    {
+     "soru": "Anadalda mezun olsam yandalda kalan derslerim için süre uzatılır mı?",
+     "kural": null
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_28": {
+   "hash": "4de1d8330c17",
+   "etiket": "Madde 28",
+   "baslik": "ÖSS/LYS ve Eşdeğeri Puanlara İlişkin Koşullar",
+   "kurallar": [
+    {
+     "kime": "Uyruklarından biri TC veya KKTC olan adaylar",
+     "kosul": "",
+     "sonuc": "ÖSS/LYS puanı ile başvurmak zorundadır",
+     "istisna": "",
+     "alinti": "Uyruklarından biri TC veya KKTC olan adaylar kurumlar arası ve kurum içi yatay geçiş kontenjanlarına ÖSS/LYS puanı ile başvurmak zorundadır."
+    },
+    {
+     "kime": "kurumlar arası yatay geçiş yapan öğrenciler",
+     "kosul": "",
+     "sonuc": "başvurulan programın yerleştirme puan türü kullanılır",
+     "istisna": "",
+     "alinti": "Kurumlar arası yatay geçişte göz önüne alınacak ÖSS/LYS puan türü, başvurulan programın yerleştirme puan türüdür."
+    },
+    {
+     "kime": "öğrenciler",
+     "kosul": "",
+     "sonuc": "üniversiteye girdikleri yıl almış olduğu ÖSS/LYS puanları arasından bu puan göz önüne alınır",
+     "istisna": "",
+     "alinti": "Değerlendirmede öğrencinin üniversiteye girdiği yıl almış olduğu ÖSS/LYS puanları arasından, öğrencinin yatay geçiş yapmak istediği program için geçerli olan türdeki puanı göz önüne alınır."
+    },
+    {
+     "kime": "yurt dışındaki veya yurt içindeki bir yükseköğretim kurumundan başvuran yabancı uyruklu öğrenciler",
+     "kosul": "",
+     "sonuc": "Lisans Programlarına Yurt Dışından Öğrenci Kabulüne İlişkin Başvuru ve Kayıt-Kabul Yönergesi’nde belirtilen başvuru şartlarını sağlamak zorundadır",
+     "istisna": "",
+     "alinti": "Yurt dışındaki veya yurt içindeki bir yükseköğretim kurumundan başvuran yabancı uyruklu öğrenci kayıtlı olduğu programa kabul edilmesini sağlayan “Lisans Programlarına Yurt Dışından Öğrenci Kabulüne İlişkin Başvuru ve Kayıt-Kabul Yönergesi”nde belirtilen başvuru şartlarını sağlamak zorundadır."
+    },
+    {
+     "kime": "yurtiçi yükseköğretim kurumunda lisans düzeyinde öğretime devam eden ve programı gereği ÖSS/LYS puanı bulunmayan öğrenciler",
+     "kosul": "",
+     "sonuc": "Lisans Programlarına Yurt Dışından Öğrenci Kabulüne İlişkin Başvuru ve Kayıt-Kabul Yönergesi’nde belirtilen ve ÖSS-LYS eşdeğeri bir sınav sonuç belgesini sunmak zorundadır",
+     "istisna": "",
+     "alinti": "Yurtiçi yükseköğretim kurumunda lisans düzeyinde öğretime devam eden ve programı gereği ÖSS/LYS puanı bulunmayan öğrenci başvurusu sırasında “Lisans Programlarına Yurt Dışından Öğrenci Kabulüne İlişkin Başvuru ve Kayıt-Kabul Yönergesi”nde belirtilen ve ÖSS-LYS eşdeğeri bir sınav sonuç belgesini sunmak zorundadır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "TC vatandaşı olan bir öğrenci yatay geçiş yapmak için sınav sonucu vermesi gerekir mi?",
+     "kural": 1
+    },
+    {
+     "soru": "Farklı bir üniversiteden geçiş yaparken hangi puan türü dikkate alınır?",
+     "kural": 2
+    },
+    {
+     "soru": "Önceki yıl aldığım puan mı yoksa şu anki puanım mı hesaba katılır?",
+     "kural": 3
+    },
+    {
+     "soru": "Yabancı bir öğrenci yatay geçiş yapmak için hangi şartları sağlamalı?",
+     "kural": 4
+    },
+    {
+     "soru": "Sınav sonucu olmayan bir öğrenci hangi belgeyi sunmalı?",
+     "kural": 5
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_29": {
+   "hash": "a979efbcf174",
+   "etiket": "Madde 29",
+   "baslik": "Başvuru Tarihi ve İşlemleri",
+   "kurallar": [
+    {
+     "kime": "Yükseköğretim Kurulu Başkanlığı ve Üniversite",
+     "kosul": "Kurumlar arası yatay geçiş başvuru tarihleri ilan edileceği durumda",
+     "sonuc": "İlgili yönetmelik kapsamında resmi internet sitelerinde ilan edilir",
+     "istisna": "",
+     "alinti": "(1) Kurumlar arası yatay geçiş başvuru tarihleri, ilgili yönetmelik kapsamında Yükseköğretim Kurulu Başkanlığı ve Üniversite resmi internet sitelerinde ilan edilir."
+    },
+    {
+     "kime": "Başvuru yapan",
+     "kosul": "Yurtiçi (kurumlar arası) ve yurtdışı yatay geçiş için yapılmış olan duyuruda belirtilen belgelerin değerlendirmeye alınabilmesi",
+     "sonuc": "Akademik takvimde belirtilen son başvuru tarihine kadar Üniversitenin resmi internet sitesi adresinden yüklenmesi gerekir",
+     "istisna": "",
+     "alinti": "(2) Başvurunun değerlendirmeye alınabilmesi için yurtiçi (kurumlar arası) ve yurtdışı yatay geçiş için yapılmış olan duyuruda belirtilen belgelerin, akademik takvimde belirtilen son başvuru tarihine kadar Üniversitenin resmi internet sitesi adresinden yüklenmesi gerekir."
+    },
+    {
+     "kime": "Üniversite",
+     "kosul": "Kurum içi yatay geçiş, ÇAP ve YANDAL programlarının kontenjanları ve ilgili diploma programlarının son dört yıla ait taban puanları ilan edileceği durumda",
+     "sonuc": "Üniversitenin resmi internet sitesinde akademik takvimde belirtilen tarihte ilan edilir",
+     "istisna": "",
+     "alinti": "(3) Kurum içi yatay geçiş, ÇAP ve YANDAL programlarının kontenjanları ve ilgili diploma programlarının son dört yıla ait taban puanları, Üniversitenin resmi internet sitesinde akademik takvimde belirtilen tarihte ilan edilir."
+    },
+    {
+     "kime": "Kurum içinden yatay geçiş başvuru yapan ve ÇAP ve YANDAL programları için başvuru yapan",
+     "kosul": "Kurum içinden yapılacak yatay geçiş başvuruları ile ÇAP ve YANDAL programları için yapılacak başvurular",
+     "sonuc": "Herhangi bir belge sunulmasına gerek yoktur, Başvurular Öğrenci Bilgi Sistemi üzerinden yapılır",
+     "istisna": "",
+     "alinti": "(4) Kurum içinden yapılacak yatay geçiş başvuruları ile ÇAP ve YANDAL programları için yapılacak başvurular için herhangi bir belge sunulmasına gerek yoktur, Başvurular Öğrenci Bilgi Sistemi üzerinden yapılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Yatay geçiş başvuruları hangi tarihe kadar yapılıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Belge yüklemek zorunda mıyım?",
+     "kural": 4
+    },
+    {
+     "soru": "Başvuruları nereden yapabilirim?",
+     "kural": 4
+    },
+    {
+     "soru": "Kontenjanlar ne zaman açıklanıyor?",
+     "kural": 3
+    },
+    {
+     "soru": "Başvuru tarihleri nerden öğrenebilirim?",
+     "kural": 1
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_30": {
+   "hash": "4a4de7ccc632",
+   "etiket": "Madde 30",
+   "baslik": "Başvuru Değerlendirme",
+   "kurallar": [
+    {
+     "kime": "Öğrenci İşleri Daire Başkanlığı",
+     "kosul": "Başvurular ilan edilen koşullar çerçevesinde yapıldığında",
+     "sonuc": "Başvuru koşulları açısından değerlendirilir",
+     "istisna": "",
+     "alinti": "Başvurular ilan edilen koşullar çerçevesinde Öğrenci İşleri Daire Başkanlığı’nca, başvuru koşulları açısından değerlendirilir."
+    },
+    {
+     "kime": "Koşulları sağlamayan adaylar",
+     "kosul": "Başvuru koşullarını sağlamadıklarında",
+     "sonuc": "Başvuruları reddedilir",
+     "istisna": "",
+     "alinti": "Koşulları sağlamayan adayların başvuruları reddedilir."
+    },
+    {
+     "kime": "Başvuru koşullarını sağlayan aday",
+     "kosul": "Ön değerlendirme yapıldığında",
+     "sonuc": "Yüksek Öğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Ana Dal, Yan Dal ile, Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik ve bu yönergede belirtilen ilkeler esas alınarak, ilgili yönetim kurullarının belirlediği yatay geçiş komisyonları tarafından ön değerlendirme yapılır",
+     "istisna": "",
+     "alinti": "Başvuru koşullarını sağlayan adaya ilişkin ön değerlendirme, “Yüksek Öğretim Kurumlarında Önlisans ve Lisans Düzeyindeki Programlar Arasında Geçiş, Çift Ana Dal, Yan Dal ile, Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelik” ve bu yönergede belirtilen ilkeler esas alınarak, ilgili yönetim kurullarının belirlediği yatay geçiş komisyonları tarafından yapılır."
+    },
+    {
+     "kime": "Kurumlar arası ve yurtdışı yükseköğretim kurumlarından yapılan yatay geçiş başvuruları",
+     "kosul": "Değerlendirmesinde",
+     "sonuc": "ÖSYS/YKS (veya eşdeğeri) puanı etkisi %49, ağırlıklı genel not ortalaması etkisi %31, temel bilim dersleri etkisi %20 olarak uygulanır",
+     "istisna": "",
+     "alinti": "Kurumlar arası ve yurtdışı yükseköğretim kurumlarından yapılan yatay geçiş başvurularının değerlendirmesinde, aşağıdaki kriterler uygulanır: - ÖSYS/YKS (veya eşdeğeri) puanı etkisi: (%49) (Bu maddenin 6. bendine göre hesap edilen puanın %49’u) - Ağırlıklı genel not ortalaması etkisi: (%31) - Temel bilim dersleri etkisi: (%20)"
+    },
+    {
+     "kime": "Kurum içi yatay geçiş başvuruları",
+     "kosul": "Değerlendirmesinde",
+     "sonuc": "Öğrencinin ÖSYS/YKS puanının 100’lük sistemdeki karşılığını gösteren Senato tarafından kabul edilen formüle göre hesaplanan puan karşılığının %40’ı, ağırlıklı genel not ortalamasının %60’ı alınır",
+     "istisna": "",
+     "alinti": "Kurum içi yatay geçiş başvurularının değerlendirmesinde öğrencinin ÖSYS/YKS puanının 100’lük sistemdeki karşılığını gösteren Senato tarafından kabul edilen formüle göre hesaplanan puan karşılığının %40’ı, ağırlıklı genel not ortalamasının % 60’ı alınır."
+    },
+    {
+     "kime": "Yapılan başvuru sayısının kontenjanını aşan kurum içi yatay geçiş başvuruları",
+     "kosul": "Kontenjan aşıldığında",
+     "sonuc": "Öncelikle değerlendirme puanına, değerlendirme puanının eşit olması halinde Ağırlıklı Genel Not Ortalamasına, ortalamanın eşitliği halinde öğrencinin tamamlamış olduğu toplam kredisine bakılır; fazla kredi tamamlamış olan öğrencilere öncelik verilir; toplam kredi sayısının da eşit olması halinde yükseköğretim kurumuna girdiği yıldaki ÖSYM sıralaması dikkate alınarak seçim yapılır",
+     "istisna": "",
+     "alinti": "Yapılan başvuru sayısının kontenjanı aşması halinde, öncelikle değerlendirme puanına, değerlendirme puanının eşit olması halinde Ağırlıklı Genel Not Ortalamasına, ortalamanın eşitliği halinde öğrencinin tamamlamış olduğu toplam kredisine bakılır. Fazla kredi tamamlamış olan öğrencilere öncelik verilir. Toplam kredi sayısının da eşit olması halinde, yükseköğretim kurumuna girdiği yıldaki ÖSYM sıralaması dikkate alınarak seçim yapılır."
+    },
+    {
+     "kime": "Yurt dışından öğrenci kabul kontenjanları kapsamında kayıt olan ve DGS öğrencilerinin yatay geçiş başvuruları",
+     "kosul": "Değerlendirmesinde",
+     "sonuc": "Öğrencinin programa kayıt olduğu yıldaki programın ÖSYS/YKS minimum puanı YKS Puanı olarak kabul edilir",
+     "istisna": "",
+     "alinti": "Yurt dışından öğrenci kabul kontenjanları kapsamında kayıt olan ve DGS öğrencilerinin yatay geçiş başvurularının değerlendirilmesinde öğrencinin programa kayıt olduğu yıldaki programın ÖSYS/YKS minimum puanının YKS Puanı olarak kabul edilecektir."
+    },
+    {
+     "kime": "Kurumlar arası ve yurtdışı yükseköğretim kurumlarından yapılan yatay geçiş başvuruları",
+     "kosul": "ÖSYS/YKS puanı etkisinin hesaplanmasında",
+     "sonuc": "Aşağıdaki formül uygulanır",
+     "istisna": "",
+     "alinti": "Kurumlar arası ve yurtdışı yükseköğretim kurumlarından yapılan yatay geçiş başvurularının değerlendirmesinde, aşağıdaki formül uygulanır."
+    },
+    {
+     "kime": "Kurumlar arası ve yurtdışı yükseköğretim kurumlarının konservatuar programlarından yapılan yatay geçiş başvuruları",
+     "kosul": "ÖSYS/YKS puanı etkisinin hesaplanmasında",
+     "sonuc": "Aşağıdaki formül uygulanır",
+     "istisna": "",
+     "alinti": "Kurumlar arası ve yurtdışı yükseköğretim kurumlarının konservatuar programlarından yapılan yatay geçiş başvurularının değerlendirmesinde, aşağıdaki formül uygulanır."
+    },
+    {
+     "kime": "Kurum içinden yapılan yatay geçiş başvuruları",
+     "kosul": "ÖSYS/YKS puanı etkisinin hesaplanmasında",
+     "sonuc": "Aşağıdaki formül uygulanır",
+     "istisna": "",
+     "alinti": "Kurumiçinden yapılan yatay geçiş başvurularının değerlendirmesinde, aşağıdaki formül uygulanır:"
+    },
+    {
+     "kime": "Kurum içinden yapılan konservatuar programlarına yatay geçiş başvuruları",
+     "kosul": "ÖSYS/YKS puanı etkisinin hesaplanmasında",
+     "sonuc": "Aşağıdaki formül uygulanır",
+     "istisna": "",
+     "alinti": "Kurumiçinden yapılan konservatuar programlarına yatay geçiş başvurularının değerlendirmesinde, aşağıdaki formül uygulanır:"
+    },
+    {
+     "kime": "Değerlendirme puanı",
+     "kosul": "Uygulama sırasında",
+     "sonuc": "Virgülden sonra beş haneli olarak uygulanır",
+     "istisna": "",
+     "alinti": "Değerlendirme puanı virgülden sonra beş haneli olarak uygulanır."
+    },
+    {
+     "kime": "ÇAP başvuruları",
+     "kosul": "Değerlendirilmesinde %20 başarı sırası hesaplandığında",
+     "sonuc": "Aynı sınıftaki ve program adı aynı olan %30 ve %100 İngilizce programlarında kayıtlı öğrencilerin değerlendirmesi birlikte yapılır",
+     "istisna": "",
+     "alinti": "ÇAP başvurularının değerlendirilmesinde %20 başarı sırası hesaplanırken, aynı sınıftaki ve program adı aynı olan %30 ve %100 İngilizce programlarında kayıtlı öğrencilerin değerlendirmesi birlikte yapılır."
+    },
+    {
+     "kime": "Fizik ve Matematik programları dışındaki ÇAP ve Yandal başvuruları",
+     "kosul": "Değerlendirilmesinde",
+     "sonuc": "Öncelikle Ağırlıklı Genel Not Ortalamasına, ortalamanın eşitliği halinde öğrencinin tamamlamış olduğu anadal toplam kredisine bakılır; fazla kredi tamamlamış olan öğrencilere öncelik verilir; anadal toplam kredi sayısının da eşit olması halinde yükseköğretim kurumuna girdiği yıldaki ÖSYM sıralaması dikkate alınarak seçim yapılır",
+     "istisna": "",
+     "alinti": "Fizik ve Matematik programları dışındaki ÇAP ve Yandal başvurularının değerlendirilmesinde öncelikle Ağırlıklı Genel Not Ortalamasına, ortalamanın eşitliği halinde öğrencinin tamamlamış olduğu anadal toplam kredisine bakılır. Fazla kredi tamamlamış olan öğrencilere öncelik verilir. Anadal toplam kredi sayısının da eşit olması halinde, yükseköğretim kurumuna girdiği yıldaki ÖSYM sıralaması dikkate alınarak seçim yapılır."
+    },
+    {
+     "kime": "Fizik Programı",
+     "kosul": "Değerlendirme puanı hesaplanması için",
+     "sonuc": "Değerlendirme puanı hesaplanır",
+     "istisna": "",
+     "alinti": "Fizik Programı için değerlendirme puanı;"
+    },
+    {
+     "kime": "Matematik Programı",
+     "kosul": "Değerlendirme puanı hesaplanması için",
+     "sonuc": "Değerlendirme puanı hesaplanır",
+     "istisna": "",
+     "alinti": "Matematik Programı için değerlendirme puanı;"
+    },
+    {
+     "kime": "Fizik ve Matematik programları dışındaki ÇAP ve Yandal başvurularının değerlendirmesi yapan yetkili",
+     "kosul": "Ağırlıklı Genel Not Ortalaması eşit olması",
+     "sonuc": "Öğrencinin tamamlamış olduğu anadal toplam kredisine bakılır",
+     "istisna": "",
+     "alinti": "ortalamanın eşitliği halinde öğrencinin tamamlamış olduğu anadal toplam kredisine bakılır"
+    },
+    {
+     "kime": "Fizik ve Matematik programları dışındaki ÇAP ve Yandal başvurularının değerlendirmesi yapan yetkili",
+     "kosul": "Anadal toplam kredi sayısının eşit olması",
+     "sonuc": "Yükseköğretim kurumuna girdiği yıldaki ÖSYM sıralaması dikkate alınarak seçim yapılır",
+     "istisna": "",
+     "alinti": "Anadal toplam kredi sayısının da eşit olması halinde, yükseköğretim kurumuna girdiği yıldaki ÖSYM sıralaması dikkate alınarak seçim yapılır"
+    },
+    {
+     "kime": "Fizik ve Matematik programları dışındaki ÇAP ve Yandal başvurularının değerlendirmesi yapan yetkili",
+     "kosul": "Fazla kredi tamamlanmış olması",
+     "sonuc": "Öğrencilere öncelik verilir",
+     "istisna": "",
+     "alinti": "Fazla kredi tamamlamış olan öğrencilere öncelik verilir"
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "aynı anda birden fazla yatay geçiş, ÇAP veya yandal programına yerleştirilmek isteniyorsa",
+     "sonuc": "yerleştirilmez",
+     "istisna": "",
+     "alinti": "Öğrenci aynı anda, birden fazla yatay geçiş, ÇAP veya yandal programına yerleştirilemez."
+    },
+    {
+     "kime": "öğrenci",
+     "kosul": "yerleştirme yapılırken",
+     "sonuc": "tercih sırası göz önünde bulundurulur",
+     "istisna": "",
+     "alinti": "Öğrencinin tercih sırası göz önünde bulundurularak yerleştirme yapılır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Başvuru koşullarını sağlamazsam ne olur?",
+     "kural": 2
+    },
+    {
+     "soru": "Başvurular kim tarafından incelenir?",
+     "kural": 1
+    },
+    {
+     "soru": "Kredi kontenjanı dolarsa kimler öncelikli olur?",
+     "kural": 6
+    },
+    {
+     "soru": "Yabancı üniversiteden geçiş yapmak için hangi notlar hesaplanır?",
+     "kural": 4
+    },
+    {
+     "soru": "Aynı sınıftaki İngilizce programdaki arkadaşlarla birlikte mi değerlendirilirim?",
+     "kural": 13
+    },
+    {
+     "soru": "Not ortalamam eşitse krediye bakılır mı?",
+     "kural": 6
+    },
+    {
+     "soru": "DGS öğrencisi olarak yatay geçiş yapabilir miyim?",
+     "kural": 7
+    },
+    {
+     "soru": "Puan hesaplanırken virgülden sonra kaç hane alınır?",
+     "kural": 12
+    },
+    {
+     "soru": "Aynı anda iki farklı programa kayıt olabilir miyim?",
+     "kural": 20
+    },
+    {
+     "soru": "Birden fazla yatay geçişe aynı anda başvurabilir miyim?",
+     "kural": 20
+    },
+    {
+     "soru": "İki yandal programına aynı anda yerleşebilir miyim?",
+     "kural": 20
+    },
+    {
+     "soru": "Hangi sıraya göre programa yerleştirilirim?",
+     "kural": 21
+    },
+    {
+     "soru": "Tercih sıram yerleşimimi etkiler mi?",
+     "kural": 21
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_31": {
+   "hash": "7abd615156f0",
+   "etiket": "Madde 31",
+   "baslik": "Sonuçların İlanı ve Kayıt",
+   "kurallar": [
+    {
+     "kime": "Kurumlararası/Kurum içi yatay geçiş, ÇAP ve Yandal yapmaya hak kazanan öğrenciler (asil ve yedek)",
+     "kosul": "Üniversitenin resmi internet sayfasında ilan edilen akademik takvimde belirtilen tarih",
+     "sonuc": "Üniversitenin resmi internet sayfasında duyurulur",
+     "istisna": "",
+     "alinti": "Kurumlararası/Kurum içi yatay geçiş, ÇAP ve Yandal yapmaya hak kazanan öğrenciler asil ve yedekleri ile birlikte Üniversitenin resmi internet sayfasında ilan edilen akademik takvimde belirtilen tarihte duyurulur."
+    },
+    {
+     "kime": "Kurumlararası, kurum içi yatay geçiş, ÇAP veya Yandal programlarına ilgili Fakülte Yönetim Kurulu kararı ile kabul edilen öğrenciler",
+     "kosul": "İlgili Fakülte Yönetim Kurulu kararı ile kabul edilmiş olmak",
+     "sonuc": "Kesin kayıt işlemleri akademik takvimde belirtilen tarihlerde Öğrenci İşleri Daire Başkanlığı tarafından yürütülür",
+     "istisna": "",
+     "alinti": "Kurumlararası, kurum içi yatay geçiş, ÇAP veya Yandal programlarına ilgili Fakülte Yönetim Kurulu kararı ile kabul edilen öğrencilerin, kesin kayıt işlemleri akademik takvimde belirtilen tarihlerde Öğrenci İşleri Daire Başkanlığı tarafından yürütülür."
+    },
+    {
+     "kime": "Kurum içi yatay geçiş, ÇAP ve Yandal’a hak kazanan öğrenci",
+     "kosul": "Akademik takvimde ilan edilen süre içerisinde",
+     "sonuc": "Kesin kayıt işlemlerini Öğrenci Bilgi Sisteminden yapar",
+     "istisna": "",
+     "alinti": "Kurum içi yatay geçiş, ÇAP ve Yandal’a hak kazanan öğrenci, kesin kayıt işlemlerini Akademik takvimde ilan edilen süre içerisinde Öğrenci Bilgi Sisteminden yapar."
+    },
+    {
+     "kime": "Kurumlararası yatay geçiş hakkı kazanan öğrenci",
+     "kosul": "Akademik takvimde ilan edilen süre içerisinde",
+     "sonuc": "Kesin kayıt işlemlerini duyuruda belirtildiği şekilde yapar",
+     "istisna": "",
+     "alinti": "Kurumlararası yatay geçiş hakkı kazanan öğrenci, kesin kayıt işlemlerini Akademik takvimde ilan edilen süre içerisinde duyuruda belirtildiği şekilde yapar."
+    },
+    {
+     "kime": "Her öğrenci",
+     "kosul": "Kurum içi yatay geçiş, ÇAP ve Yandal başvuru değerlendirme sonuçlarına göre",
+     "sonuc": "1 kez asil ve 1 kez de yedek listesinde yer alabilir",
+     "istisna": "",
+     "alinti": "Kurum içi yatay geçiş, ÇAP ve Yandal başvuru değerlendirme sonuçlarına göre her öğrenci 1 kez asil ve 1 kez de yedek listesinde yer alabilir"
+    },
+    {
+     "kime": "Kesin kayıt yaptırmayan asil olarak kayıt hakkı kazanan öğrencilerden bir defaya mahsus kayıt hakkı kazanan yedek öğrenciler",
+     "kosul": "Asil olarak kayıt hakkı kazanan öğrencilerden kesin kayıt yaptırmayan olması durumunda",
+     "sonuc": "Yedek öğrencilerin listesi Üniversitenin resmi internet sitesinde ilan edilir ve yedek listede bulunan öğrenci kesin kayıt işlemlerini Akademik takvimde ilan edilen süre içerisinde yapar",
+     "istisna": "",
+     "alinti": "Asil olarak kayıt hakkı kazanan öğrencilerden kesin kayıt yaptırmayan olması durumunda, bir defaya mahsus kayıt hakkı kazanan yedek öğrencilerin listesi Üniversitenin resmi internet sitesinde ilan edilir. Yedek listede bulunan öğrenci, kesin kayıt işlemlerini Akademik takvimde ilan edilen süre içerisinde yapar."
+    },
+    {
+     "kime": "yedek öğrenci",
+     "kosul": "asil olarak kayıt hakkı kazanan öğrencilerden kesin kayıt yaptırmayan olması",
+     "sonuc": "bir defaya mahsus kayıt hakkı kazanan yedek öğrencilerin listesi Üniversitenin resmi internet sitesinde ilan edilir",
+     "istisna": "",
+     "alinti": "Asil olarak kayıt hakkı kazanan öğrencilerden kesin kayıt yaptırmayan olması durumunda, bir defaya mahsus kayıt hakkı kazanan yedek öğrencilerin listesi Üniversitenin resmi internet sitesinde ilan edilir."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Sonuçları nereden öğrenebilirim?",
+     "kural": 1
+    },
+    {
+     "soru": "Kayıt işlemlerini kim yapıyor?",
+     "kural": 2
+    },
+    {
+     "soru": "Kayıt işlemlerini nereden yapabilirim?",
+     "kural": 3
+    },
+    {
+     "soru": "Kayıt işlemlerini nasıl yapmalıyım?",
+     "kural": 4
+    },
+    {
+     "soru": "Kaç kez asil ve yedek listesine girebilirim?",
+     "kural": 5
+    },
+    {
+     "soru": "Yedek listesindeyim, kayıt işlemimi nasıl yapabilirim?",
+     "kural": 6
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_32": {
+   "hash": "5b03d61f0ce5",
+   "etiket": "Madde 32",
+   "baslik": "Hüküm Bulunmayan Haller",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi lisans programları",
+     "kosul": "Bu yönergede hüküm bulunmayan haller",
+     "sonuc": "İlgili mevzuat hükümleri uygulanır",
+     "istisna": "",
+     "alinti": "Bu yönergede hüküm bulunmayan hallerde ilgili mevzuat hükümleri, ilgili mevzuat hükümlerinin de bulunmaması halinde, Yükseköğretim Kurulu, Senato, Üniversite ve ilgili yönetim kurulu kararları uygulanır."
+    },
+    {
+     "kime": "İstanbul Teknik Üniversitesi lisans programları",
+     "kosul": "İlgili mevzuat hükümleri de bulunmaması halinde",
+     "sonuc": "Yükseköğretim Kurulu, Senato, Üniversite ve ilgili yönetim kurulu kararları uygulanır",
+     "istisna": "",
+     "alinti": "Bu yönergede hüküm bulunmayan hallerde ilgili mevzuat hükümleri, ilgili mevzuat hükümlerinin de bulunmaması halinde, Yükseköğretim Kurulu, Senato, Üniversite ve ilgili yönetim kurulu kararları uygulanır."
+    }
+   ],
+   "sorular": [
+    {
+     "soru": "Bu yönergede yazmadığı bir durum olursa ne olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Yönergede yoksa hangi kurallar geçerli olur?",
+     "kural": 1
+    },
+    {
+     "soru": "Hiçbir yerde yoksa kim karar verir?",
+     "kural": 2
+    },
+    {
+     "soru": "Yükseköğretim Kurulu ne zaman devreye girer?",
+     "kural": 2
+    }
+   ]
+  },
+  "yatay-cap-yandal-yonerge_madde_33": {
+   "hash": "5498a0858195",
+   "etiket": "Madde 33",
+   "baslik": "Yürürlükten Kaldırılan Yönerge",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Lisans Programları Yatay Geçiş, Çift Anadal Programı (ÇAP) ve Yandal Programı Yönergesi",
+     "kosul": "20.06.2023 gün ve 837 sayılı toplantıda kabul edilmiş olması",
+     "sonuc": "yürürlükten kaldırılmıştır",
+     "istisna": "",
+     "alinti": "“ İstanbul Teknik Üniversitesi Lisans Programları Yatay Geçiş, Çift Anadal Programı (ÇAP) ve Yandal Programı Yönergesi” yürürlükten kaldırılmıştır."
+    }
+   ],
+   "sorular": []
+  },
+  "yatay-cap-yandal-yonerge_madde_34": {
+   "hash": "09d1dc61ed81",
+   "etiket": "Madde 34",
+   "baslik": "Yürürlük",
+   "kurallar": [
+    {
+     "kime": "yönerge",
+     "kosul": "Üniversite Senatosu'nun 07.08.2025 tarihli 888 sayılı kararı ile kabul edilmiş ve 2025-2026 Eğitim-Öğretim yılı Güz Yarıyılından itibaren uygulanmak üzere yürürlüğe girilmesi",
+     "sonuc": "yürürlüğe girmiştir",
+     "istisna": "",
+     "alinti": "İş bu yönerge, Üniversite Senatosu'nun 07.08.2025 tarihli 888 sayılı kararı ile kabul edilmiş ve 2025-2026 Eğitim-Öğretim yılı Güz Yarıyılından itibaren uygulanmak üzere yürürlüğe girmiştir."
+    }
+   ],
+   "sorular": []
+  },
+  "yatay-cap-yandal-yonerge_madde_35": {
+   "hash": "12f433d0a4c5",
+   "etiket": "Madde 35",
+   "baslik": "Yürütme",
+   "kurallar": [
+    {
+     "kime": "İstanbul Teknik Üniversitesi Rektörü",
+     "kosul": "",
+     "sonuc": "bu yönergeyi yürütür",
+     "istisna": "",
+     "alinti": "İş bu yönergeyi İstanbul Teknik Üniversitesi Rektörü yürütür."
+    }
+   ],
+   "sorular": []
+  }
+ },
+ "baglar": [],
+ "profil": {
+  "genel": true,
+  "grup": "ITÜ lisans programları",
+  "anahtar": [
+   "yatay geçiş",
+   "çift anadal",
+   "çap",
+   "yandal",
+   "kontenjan",
+   "eşdeğer diploma",
+   "danışmanlık",
+   "mezuniyet",
+   "kayıt"
+  ]
+ }
+}
