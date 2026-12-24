@@ -588,7 +588,96 @@
    "sorular": []
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "mobbing-yonerge_madde_1#1",
+   "b": "mobbing-yonerge_madde_2#1",
+   "tur": "tanim",
+   "kanit": "itü psiko"
+  },
+  {
+   "a": "mobbing-yonerge_madde_2#1",
+   "b": "mobbing-yonerge_madde_4#3",
+   "tur": "tanim",
+   "kanit": "önlem kurul"
+  },
+  {
+   "a": "mobbing-yonerge_madde_4#2",
+   "b": "mobbing-yonerge_madde_1#2",
+   "tur": "tanim",
+   "kanit": "kötü muame"
+  },
+  {
+   "a": "mobbing-yonerge_madde_5#10",
+   "b": "2547_madde_6#17",
+   "tur": "paralel",
+   "kanit": "oy çoklu"
+  },
+  {
+   "a": "mobbing-yonerge_madde_5#4",
+   "b": "2547_madde_8#6",
+   "tur": "tanim",
+   "kanit": "üç yıldı"
+  },
+  {
+   "a": "mobbing-yonerge_madde_5#6",
+   "b": "2547_madde_8#10",
+   "tur": "paralel",
+   "kanit": "üyele yenid"
+  },
+  {
+   "a": "mobbing-yonerge_madde_5#6",
+   "b": "2547_madde_8#17",
+   "tur": "paralel",
+   "kanit": "süres dolan"
+  },
+  {
+   "a": "mobbing-yonerge_madde_5#9",
+   "b": "2547_madde_8#11",
+   "tur": "paralel",
+   "kanit": "üyeni kalan"
+  },
+  {
+   "a": "mobbing-yonerge_madde_6#1",
+   "b": "mobbing-yonerge_madde_6#5",
+   "tur": "paralel"
+  },
+  {
+   "a": "mobbing-yonerge_madde_8#1",
+   "b": "mobbing-yonerge_madde_8#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "mobbing-yonerge_madde_8#1",
+   "b": "mobbing-yonerge_madde_8#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "mobbing-yonerge_madde_8#10",
+   "b": "mobbing-yonerge_madde_8#11",
+   "tur": "istisna"
+  },
+  {
+   "a": "mobbing-yonerge_madde_8#2",
+   "b": "mobbing-yonerge_madde_8#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "mobbing-yonerge_madde_8#2",
+   "b": "mobbing-yonerge_madde_8#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "mobbing-yonerge_madde_8#2",
+   "b": "mobbing-yonerge_madde_8#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "mobbing-yonerge_madde_8#7",
+   "b": "mobbing-yonerge_madde_8#9",
+   "tur": "sonraki"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "personel",

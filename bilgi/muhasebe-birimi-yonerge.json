@@ -1,7 +1,26 @@
 {
  "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ MUHASEBE KESİN HESAP VE RAPORLAMA BİRİMİNİN ÇALIŞMA USUL VE ESASLARI YÖNERGESİ",
  "maddeler": {},
- "baglar": [],
+ "baglar": [
+  {
+   "a": "muhasebe-birimi-yonerge_madde_12",
+   "b": "muhasebe-birimi-yonerge_madde_10",
+   "tur": "atif",
+   "alinti": "Ödeme emri belgesi ve eki belgeler üzerinde 10 uncu maddeye göre yapılan kontroller sonucunda noksanlığı tespit edilerek tamamlanmak üzere ilgili birimine iade edilen ödeme emri belgeleri tamamlanarak muhasebe birimi kayıtlarına girdikten sonra, yeni giriş sırasına göre ödenir."
+  },
+  {
+   "a": "muhasebe-birimi-yonerge_madde_7",
+   "b": "muhasebe-birimi-yonerge_madde_10",
+   "tur": "atif",
+   "alinti": "Muhasebe yetkililerinin ret ve iadeler ile ayrılıp gönderilmesi gereken paylara ilişkin fazla ve yersiz ödemelerde sorumluluğu, bu yönergenin 10 uncu maddesi uyarınca yapması gereken kontrollerle sınırlıdır."
+  },
+  {
+   "a": "muhasebe-birimi-yonerge_madde_7",
+   "b": "muhasebe-birimi-yonerge_madde_6",
+   "tur": "atif",
+   "alinti": "a) Bu Yönergenin 6 ıncı maddesinde sayılan hizmetlerin zamanında yapılmasından ve muhasebe kayıtlarının usulüne uygun, saydam ve erişilebilir şekilde tutulmasından,"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "muhasebe kesin hesap ve raporlama birimi",

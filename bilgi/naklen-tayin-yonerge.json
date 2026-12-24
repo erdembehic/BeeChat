@@ -1,7 +1,14 @@
 {
  "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ İDARİ PERSONEL NAKLEN TAYİN YÖNERGESİ",
  "maddeler": {},
- "baglar": [],
+ "baglar": [
+  {
+   "a": "naklen-tayin-yonerge_madde_13",
+   "b": "naklen-tayin-yonerge_madde_6",
+   "tur": "atif",
+   "alinti": "(1) Personelin kendisinin veya yasal olarak bakmakla yükümlü olduğu anne, baba, eş ve çocukları ile yasal vasisi olduğu kardeşlerinin uzun süreli tedavisinin gerektiğini belirtir tayine esas sağlık kurulu raporu ve bu tedavinin İstanbul ili bünyesinde yapılamayacağını gösterir belgenin ve muvafakat "
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "idari personel",

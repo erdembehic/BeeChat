@@ -984,7 +984,357 @@
    "sorular": []
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "sosyal-medya-yonerge_madde_1#1",
+   "b": "sosyal-medya-yonerge_madde_15#1",
+   "tur": "sonraki",
+   "kanit": "web sitel"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_1#1",
+   "b": "sosyal-medya-yonerge_madde_2#1",
+   "tur": "tanim",
+   "kanit": "görev kulla"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_1#1",
+   "b": "sosyal-medya-yonerge_madde_3#10",
+   "tur": "tanim",
+   "kanit": "kulla esasl"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_1#1",
+   "b": "sosyal-medya-yonerge_madde_3#11",
+   "tur": "tanim",
+   "kanit": "istan tekni"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_1#1",
+   "b": "sosyal-medya-yonerge_madde_3#12",
+   "tur": "tanim",
+   "kanit": "ünive ne"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_1#1",
+   "b": "sosyal-medya-yonerge_madde_3#14",
+   "tur": "tanim",
+   "kanit": "yöner istan"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_1#1",
+   "b": "sosyal-medya-yonerge_madde_3#3",
+   "tur": "tanim",
+   "kanit": "ünive ne"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_1#1",
+   "b": "sosyal-medya-yonerge_madde_3#4",
+   "tur": "tanim",
+   "kanit": "ünive ne"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_1#1",
+   "b": "sosyal-medya-yonerge_madde_3#9",
+   "tur": "tanim",
+   "kanit": "ünive ait"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_10#1",
+   "b": "sosyal-medya-yonerge_madde_10#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_10#1",
+   "b": "sosyal-medya-yonerge_madde_10#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_10#1",
+   "b": "sosyal-medya-yonerge_madde_10#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_10#1",
+   "b": "sosyal-medya-yonerge_madde_3#9",
+   "tur": "tanim",
+   "kanit": "hesap yönet"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_10#2",
+   "b": "sosyal-medya-yonerge_madde_3#9",
+   "tur": "tanim",
+   "kanit": "yönet ünive"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_10#3",
+   "b": "sosyal-medya-yonerge_madde_3#9",
+   "tur": "tanim",
+   "kanit": "yönet ünive"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_11#1",
+   "b": "sosyal-medya-yonerge_madde_10#3",
+   "tur": "sonraki",
+   "kanit": "bilgi işlem"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_11#1",
+   "b": "sosyal-medya-yonerge_madde_10#4",
+   "tur": "sonraki",
+   "kanit": "bilgi işlem"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_11#2",
+   "b": "sosyal-medya-yonerge_madde_10#1",
+   "tur": "tanim",
+   "kanit": "bilgi işlem"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_11#2",
+   "b": "sosyal-medya-yonerge_madde_10#4",
+   "tur": "tanim",
+   "kanit": "bilgi işlem"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_11#3",
+   "b": "sosyal-medya-yonerge_madde_10#1",
+   "tur": "tanim",
+   "kanit": "bilgi işlem"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_11#3",
+   "b": "sosyal-medya-yonerge_madde_10#4",
+   "tur": "tanim",
+   "kanit": "bilgi işlem"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_12#1",
+   "b": "sosyal-medya-yonerge_madde_12#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_12#1",
+   "b": "sosyal-medya-yonerge_madde_12#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_13#1",
+   "b": "sosyal-medya-yonerge_madde_13#2",
+   "tur": "paralel"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_15#1",
+   "b": "sosyal-medya-yonerge_madde_3#12",
+   "tur": "tanim",
+   "kanit": "tr uzant"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_2#1",
+   "b": "sosyal-medya-yonerge_madde_3#6",
+   "tur": "tanim",
+   "kanit": "ünive doğru"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_3#1",
+   "b": "sosyal-medya-yonerge_madde_3#10",
+   "tur": "tanim"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_3#1",
+   "b": "sosyal-medya-yonerge_madde_3#11",
+   "tur": "tanim"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_3#1",
+   "b": "sosyal-medya-yonerge_madde_3#12",
+   "tur": "tanim"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_3#1",
+   "b": "sosyal-medya-yonerge_madde_3#13",
+   "tur": "tanim"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_3#1",
+   "b": "sosyal-medya-yonerge_madde_3#14",
+   "tur": "tanim"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_3#1",
+   "b": "sosyal-medya-yonerge_madde_3#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_3#1",
+   "b": "sosyal-medya-yonerge_madde_3#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_3#1",
+   "b": "sosyal-medya-yonerge_madde_3#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_3#1",
+   "b": "sosyal-medya-yonerge_madde_3#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_3#1",
+   "b": "sosyal-medya-yonerge_madde_3#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_3#1",
+   "b": "sosyal-medya-yonerge_madde_3#7",
+   "tur": "tanim"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_3#1",
+   "b": "sosyal-medya-yonerge_madde_3#8",
+   "tur": "tanim"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_3#1",
+   "b": "sosyal-medya-yonerge_madde_3#9",
+   "tur": "tanim"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_3#10",
+   "b": "sosyal-medya-yonerge_madde_3#11",
+   "tur": "tanim"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_3#10",
+   "b": "sosyal-medya-yonerge_madde_3#12",
+   "tur": "tanim"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_3#10",
+   "b": "sosyal-medya-yonerge_madde_3#13",
+   "tur": "tanim"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_3#10",
+   "b": "sosyal-medya-yonerge_madde_3#14",
+   "tur": "tanim"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_3#10",
+   "b": "sosyal-medya-yonerge_madde_3#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_3#10",
+   "b": "sosyal-medya-yonerge_madde_3#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_3#10",
+   "b": "sosyal-medya-yonerge_madde_3#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_3#10",
+   "b": "sosyal-medya-yonerge_madde_3#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_3#10",
+   "b": "sosyal-medya-yonerge_madde_3#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_3#10",
+   "b": "sosyal-medya-yonerge_madde_3#7",
+   "tur": "tanim"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_3#10",
+   "b": "sosyal-medya-yonerge_madde_3#8",
+   "tur": "tanim"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_3#10",
+   "b": "sosyal-medya-yonerge_madde_3#9",
+   "tur": "tanim"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_3#6",
+   "b": "sosyal-medya-yonerge_madde_8#1",
+   "tur": "sonraki",
+   "kanit": "ünive ait"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_3#9",
+   "b": "sosyal-medya-yonerge_madde_8#1",
+   "tur": "sonraki",
+   "kanit": "hesap yönet"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_4#1",
+   "b": "sosyal-medya-yonerge_madde_4#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_4#1",
+   "b": "sosyal-medya-yonerge_madde_4#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_4#1",
+   "b": "sosyal-medya-yonerge_madde_4#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_4#10",
+   "b": "sosyal-medya-yonerge_madde_4#11",
+   "tur": "istisna"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_4#10",
+   "b": "sosyal-medya-yonerge_madde_4#12",
+   "tur": "istisna"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_4#10",
+   "b": "sosyal-medya-yonerge_madde_4#4",
+   "tur": "istisna"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_4#4",
+   "b": "sosyal-medya-yonerge_madde_9#1",
+   "tur": "paralel",
+   "kanit": "payla beğen"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_4#8",
+   "b": "sosyal-medya-yonerge_madde_4#9",
+   "tur": "istisna"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_5#3",
+   "b": "sosyal-medya-yonerge_madde_5#5",
+   "tur": "paralel"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_7#1",
+   "b": "sosyal-medya-yonerge_madde_7#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_8#2",
+   "b": "sosyal-medya-yonerge_madde_3#6",
+   "tur": "tanim",
+   "kanit": "ünive doğru"
+  },
+  {
+   "a": "sosyal-medya-yonerge_madde_8#4",
+   "b": "sosyal-medya-yonerge_madde_8#5",
+   "tur": "sonraki"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "tüm üniversite birimleri ve bireyleri",

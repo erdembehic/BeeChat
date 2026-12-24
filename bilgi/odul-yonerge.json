@@ -1807,7 +1807,599 @@
    "sorular": []
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "odul-yonerge_madde_12",
+   "b": "odul-yonerge_madde_13",
+   "tur": "atif",
+   "alinti": "(2) Hizmet Ödülü ve Özel Ödül için bireysel başvuru yapılmaz; yalnızca Madde 13’te belirtilen kişi ve kuruluşlar tarafından aday gösterilebilir."
+  },
+  {
+   "a": "odul-yonerge_madde_15",
+   "b": "odul-yonerge_madde_3",
+   "tur": "atif",
+   "alinti": "(1) Bilim Ödülleri, Madde 3’te belirtilen aday kriterlerini karşılayan kişilere verilir."
+  },
+  {
+   "a": "odul-yonerge_madde_2",
+   "b": "odul-yonerge_madde_14",
+   "tur": "atif",
+   "alinti": "(2) Bu yönerge 2547 sayılı Yükseköğretim Kanunun 4/c maddesi ve 14. maddesine dayanılarak hazırlanmıştır."
+  },
+  {
+   "a": "odul-yonerge_madde_20",
+   "b": "odul-yonerge_madde_8",
+   "tur": "atif",
+   "alinti": "(2) Başvurular, İTÜ çatısı altında geliştirilen ve Madde 8’de tanımı yapılan fikir, yazılım, buluş, girişim ve ürün gibi özgün ve yenilikçi çıktılara dayanmalıdır."
+  },
+  {
+   "a": "odul-yonerge_madde_21",
+   "b": "odul-yonerge_madde_9",
+   "tur": "atif",
+   "alinti": "Hizmet Ödülü, Madde 9’da verilen tanımı karşılayan adaylara verilir"
+  },
+  {
+   "a": "odul-yonerge_madde_25",
+   "b": "odul-yonerge_madde_3",
+   "tur": "atif",
+   "alinti": "Bilim ödülleri Madde 3’te verilen tanımı karşılayan adaya verilir"
+  },
+  {
+   "a": "odul-yonerge_madde_26",
+   "b": "odul-yonerge_madde_4",
+   "tur": "atif",
+   "alinti": "Eğitim ve Öğretim Ödülleri, Madde 4’te verilen tanımı karşılayan adaylara verilir"
+  },
+  {
+   "a": "odul-yonerge_madde_27",
+   "b": "odul-yonerge_madde_17",
+   "tur": "atif",
+   "alinti": "(1) Bilimsel Telif Eser Ödülü başvuruları, Madde 17’de tanımlanan koşullar ve usuller çerçevesinde değerlendirilir."
+  },
+  {
+   "a": "odul-yonerge_madde_28",
+   "b": "odul-yonerge_madde_6",
+   "tur": "atif",
+   "alinti": "Üniversite-Sanayi İş Birliği Ödülü, Madde 6’da verilen tanımı karşılayan adaylara verilir"
+  },
+  {
+   "a": "odul-yonerge_madde_29",
+   "b": "odul-yonerge_madde_7",
+   "tur": "atif",
+   "alinti": "Uluslararası İş Birliği Ödülü, Madde 7’de tanımlanan kriterleri karşılayan adaylara verilir"
+  },
+  {
+   "a": "odul-yonerge_madde_30",
+   "b": "odul-yonerge_madde_8",
+   "tur": "atif",
+   "alinti": "(1) İTÜ Yenilikçilik Ödülü, Madde 8’de tanımı karşılayan çalışmalara verilir."
+  },
+  {
+   "a": "odul-yonerge_madde_31",
+   "b": "odul-yonerge_madde_21",
+   "tur": "atif",
+   "alinti": "Ödül değerlendirmesi, Madde 21’de tanımlanan koşullar ve usuller çerçevesinde gerçekleştirilir."
+  },
+  {
+   "a": "odul-yonerge_madde_32",
+   "b": "odul-yonerge_madde_10",
+   "tur": "atif",
+   "alinti": "Özel Ödül, Madde 10’da verilen tanımı karşılayan adaya verilir"
+  },
+  {
+   "a": "odul-yonerge_madde_10#1",
+   "b": "odul-yonerge_madde_32#1",
+   "tur": "tanim",
+   "kanit": "atıf"
+  },
+  {
+   "a": "odul-yonerge_madde_10#2",
+   "b": "odul-yonerge_madde_22#4",
+   "tur": "tanim",
+   "kanit": "sanat başar"
+  },
+  {
+   "a": "odul-yonerge_madde_10#3",
+   "b": "odul-yonerge_madde_10#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "odul-yonerge_madde_12#1",
+   "b": "odul-yonerge_madde_12#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "odul-yonerge_madde_12#1",
+   "b": "odul-yonerge_madde_12#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "odul-yonerge_madde_12#2",
+   "b": "odul-yonerge_madde_12#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "odul-yonerge_madde_12#3",
+   "b": "odul-yonerge_madde_13#1",
+   "tur": "tanim",
+   "kanit": "atıf"
+  },
+  {
+   "a": "odul-yonerge_madde_13#2",
+   "b": "odul-yonerge_madde_12#3",
+   "tur": "istisna",
+   "kanit": "atıf"
+  },
+  {
+   "a": "odul-yonerge_madde_14#3",
+   "b": "odul-yonerge_madde_13#2",
+   "tur": "istisna",
+   "kanit": "komis üyele"
+  },
+  {
+   "a": "odul-yonerge_madde_14#4",
+   "b": "odul-yonerge_madde_14#6",
+   "tur": "paralel"
+  },
+  {
+   "a": "odul-yonerge_madde_14#5",
+   "b": "odul-yonerge_madde_14#4",
+   "tur": "derece"
+  },
+  {
+   "a": "odul-yonerge_madde_15#3",
+   "b": "odul-yonerge_madde_15#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "odul-yonerge_madde_15#3",
+   "b": "odul-yonerge_madde_15#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "odul-yonerge_madde_15#4",
+   "b": "odul-yonerge_madde_15#5",
+   "tur": "derece"
+  },
+  {
+   "a": "odul-yonerge_madde_17#1",
+   "b": "odul-yonerge_madde_17#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "odul-yonerge_madde_17#1",
+   "b": "odul-yonerge_madde_17#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "odul-yonerge_madde_17#2",
+   "b": "odul-yonerge_madde_17#4",
+   "tur": "derece"
+  },
+  {
+   "a": "odul-yonerge_madde_17#3",
+   "b": "odul-yonerge_madde_17#5",
+   "tur": "derece"
+  },
+  {
+   "a": "odul-yonerge_madde_18#1",
+   "b": "odul-yonerge_madde_18#3",
+   "tur": "paralel"
+  },
+  {
+   "a": "odul-yonerge_madde_20#2",
+   "b": "odul-yonerge_madde_8#1",
+   "tur": "tanim",
+   "kanit": "atıf"
+  },
+  {
+   "a": "odul-yonerge_madde_20#3",
+   "b": "odul-yonerge_madde_18#2",
+   "tur": "paralel",
+   "kanit": "başvu konu"
+  },
+  {
+   "a": "odul-yonerge_madde_20#4",
+   "b": "odul-yonerge_madde_14#2",
+   "tur": "istisna",
+   "kanit": "itü dışın"
+  },
+  {
+   "a": "odul-yonerge_madde_21#1",
+   "b": "odul-yonerge_madde_9#1",
+   "tur": "tanim",
+   "kanit": "atıf"
+  },
+  {
+   "a": "odul-yonerge_madde_21#1",
+   "b": "odul-yonerge_madde_9#2",
+   "tur": "derece",
+   "kanit": "atıf"
+  },
+  {
+   "a": "odul-yonerge_madde_21#3",
+   "b": "odul-yonerge_madde_9#1",
+   "tur": "tanim",
+   "kanit": "öneml katkı"
+  },
+  {
+   "a": "odul-yonerge_madde_21#6",
+   "b": "odul-yonerge_madde_9#1",
+   "tur": "tanim",
+   "kanit": "itü nün"
+  },
+  {
+   "a": "odul-yonerge_madde_22#1",
+   "b": "odul-yonerge_madde_22#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "odul-yonerge_madde_22#1",
+   "b": "odul-yonerge_madde_22#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "odul-yonerge_madde_22#2",
+   "b": "odul-yonerge_madde_22#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "odul-yonerge_madde_22#3",
+   "b": "odul-yonerge_madde_22#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "odul-yonerge_madde_24#2",
+   "b": "odul-yonerge_madde_24#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "odul-yonerge_madde_24#2",
+   "b": "odul-yonerge_madde_24#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "odul-yonerge_madde_24#3",
+   "b": "odul-yonerge_madde_24#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "odul-yonerge_madde_25#1",
+   "b": "odul-yonerge_madde_15#1",
+   "tur": "tanim",
+   "kanit": "bilim ödüll"
+  },
+  {
+   "a": "odul-yonerge_madde_26#1",
+   "b": "odul-yonerge_madde_26#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "odul-yonerge_madde_26#1",
+   "b": "odul-yonerge_madde_26#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "odul-yonerge_madde_26#1",
+   "b": "odul-yonerge_madde_26#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "odul-yonerge_madde_26#1",
+   "b": "odul-yonerge_madde_26#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "odul-yonerge_madde_26#1",
+   "b": "odul-yonerge_madde_26#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "odul-yonerge_madde_26#2",
+   "b": "odul-yonerge_madde_26#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "odul-yonerge_madde_26#3",
+   "b": "odul-yonerge_madde_26#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "odul-yonerge_madde_26#4",
+   "b": "odul-yonerge_madde_26#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "odul-yonerge_madde_26#5",
+   "b": "odul-yonerge_madde_26#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "odul-yonerge_madde_26#6",
+   "b": "odul-yonerge_madde_26#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "odul-yonerge_madde_27#1",
+   "b": "odul-yonerge_madde_17#1",
+   "tur": "tanim",
+   "kanit": "atıf"
+  },
+  {
+   "a": "odul-yonerge_madde_27#1",
+   "b": "odul-yonerge_madde_17#2",
+   "tur": "sonraki",
+   "kanit": "atıf"
+  },
+  {
+   "a": "odul-yonerge_madde_27#1",
+   "b": "odul-yonerge_madde_17#3",
+   "tur": "sonraki",
+   "kanit": "atıf"
+  },
+  {
+   "a": "odul-yonerge_madde_27#1",
+   "b": "odul-yonerge_madde_17#4",
+   "tur": "sonraki",
+   "kanit": "atıf"
+  },
+  {
+   "a": "odul-yonerge_madde_27#1",
+   "b": "odul-yonerge_madde_17#5",
+   "tur": "sonraki",
+   "kanit": "atıf"
+  },
+  {
+   "a": "odul-yonerge_madde_27#2",
+   "b": "odul-yonerge_madde_27#6",
+   "tur": "derece"
+  },
+  {
+   "a": "odul-yonerge_madde_27#3",
+   "b": "odul-yonerge_madde_27#6",
+   "tur": "derece"
+  },
+  {
+   "a": "odul-yonerge_madde_27#4",
+   "b": "odul-yonerge_madde_27#6",
+   "tur": "derece"
+  },
+  {
+   "a": "odul-yonerge_madde_27#5",
+   "b": "odul-yonerge_madde_27#6",
+   "tur": "derece"
+  },
+  {
+   "a": "odul-yonerge_madde_28#1",
+   "b": "odul-yonerge_madde_18#1",
+   "tur": "tanim",
+   "kanit": "birli ödülü"
+  },
+  {
+   "a": "odul-yonerge_madde_28#1",
+   "b": "odul-yonerge_madde_18#3",
+   "tur": "tanim",
+   "kanit": "birli ödülü"
+  },
+  {
+   "a": "odul-yonerge_madde_28#2",
+   "b": "odul-yonerge_madde_29#2",
+   "tur": "derece",
+   "kanit": "adayl ulusa"
+  },
+  {
+   "a": "odul-yonerge_madde_28#2",
+   "b": "odul-yonerge_madde_29#3",
+   "tur": "derece",
+   "kanit": "adayl ulusa"
+  },
+  {
+   "a": "odul-yonerge_madde_28#2",
+   "b": "odul-yonerge_madde_6#1",
+   "tur": "paralel",
+   "kanit": "sanay kurul"
+  },
+  {
+   "a": "odul-yonerge_madde_28#3",
+   "b": "odul-yonerge_madde_28#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "odul-yonerge_madde_28#4",
+   "b": "odul-yonerge_madde_28#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "odul-yonerge_madde_28#5",
+   "b": "odul-yonerge_madde_28#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "odul-yonerge_madde_28#6",
+   "b": "odul-yonerge_madde_28#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "odul-yonerge_madde_28#7",
+   "b": "odul-yonerge_madde_28#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "odul-yonerge_madde_29#1",
+   "b": "odul-yonerge_madde_29#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "odul-yonerge_madde_29#1",
+   "b": "odul-yonerge_madde_29#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "odul-yonerge_madde_29#1",
+   "b": "odul-yonerge_madde_7#2",
+   "tur": "tanim",
+   "kanit": "atıf"
+  },
+  {
+   "a": "odul-yonerge_madde_29#2",
+   "b": "odul-yonerge_madde_29#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "odul-yonerge_madde_3#1",
+   "b": "odul-yonerge_madde_3#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "odul-yonerge_madde_3#1",
+   "b": "odul-yonerge_madde_3#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "odul-yonerge_madde_3#1",
+   "b": "odul-yonerge_madde_3#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "odul-yonerge_madde_3#3",
+   "b": "odul-yonerge_madde_3#6",
+   "tur": "paralel"
+  },
+  {
+   "a": "odul-yonerge_madde_3#4",
+   "b": "odul-yonerge_madde_15#4",
+   "tur": "istisna",
+   "kanit": "yılın ilk"
+  },
+  {
+   "a": "odul-yonerge_madde_3#4",
+   "b": "odul-yonerge_madde_15#5",
+   "tur": "istisna",
+   "kanit": "yılın ilk"
+  },
+  {
+   "a": "odul-yonerge_madde_3#4",
+   "b": "odul-yonerge_madde_3#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "odul-yonerge_madde_3#5",
+   "b": "odul-yonerge_madde_15#4",
+   "tur": "tanim",
+   "kanit": "genç akade"
+  },
+  {
+   "a": "odul-yonerge_madde_3#5",
+   "b": "odul-yonerge_madde_15#5",
+   "tur": "tanim",
+   "kanit": "genç akade"
+  },
+  {
+   "a": "odul-yonerge_madde_3#5",
+   "b": "odul-yonerge_madde_3#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "odul-yonerge_madde_30#1",
+   "b": "odul-yonerge_madde_20#1",
+   "tur": "tanim",
+   "kanit": "itü mensu"
+  },
+  {
+   "a": "odul-yonerge_madde_30#2",
+   "b": "odul-yonerge_madde_30#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "odul-yonerge_madde_31#2",
+   "b": "odul-yonerge_madde_21#2",
+   "tur": "paralel",
+   "kanit": "atıf"
+  },
+  {
+   "a": "odul-yonerge_madde_31#2",
+   "b": "odul-yonerge_madde_21#3",
+   "tur": "paralel",
+   "kanit": "atıf"
+  },
+  {
+   "a": "odul-yonerge_madde_31#2",
+   "b": "odul-yonerge_madde_21#4",
+   "tur": "paralel",
+   "kanit": "atıf"
+  },
+  {
+   "a": "odul-yonerge_madde_31#2",
+   "b": "odul-yonerge_madde_21#5",
+   "tur": "paralel",
+   "kanit": "atıf"
+  },
+  {
+   "a": "odul-yonerge_madde_31#2",
+   "b": "odul-yonerge_madde_21#6",
+   "tur": "paralel",
+   "kanit": "atıf"
+  },
+  {
+   "a": "odul-yonerge_madde_32#1",
+   "b": "odul-yonerge_madde_10#2",
+   "tur": "tanim",
+   "kanit": "atıf"
+  },
+  {
+   "a": "odul-yonerge_madde_32#1",
+   "b": "odul-yonerge_madde_10#3",
+   "tur": "sonraki",
+   "kanit": "atıf"
+  },
+  {
+   "a": "odul-yonerge_madde_32#1",
+   "b": "odul-yonerge_madde_10#4",
+   "tur": "sonraki",
+   "kanit": "atıf"
+  },
+  {
+   "a": "odul-yonerge_madde_4#1",
+   "b": "odul-yonerge_madde_3#4",
+   "tur": "derece",
+   "kanit": "başar ödülü"
+  },
+  {
+   "a": "odul-yonerge_madde_4#2",
+   "b": "odul-yonerge_madde_3#4",
+   "tur": "derece",
+   "kanit": "başar ödülü"
+  },
+  {
+   "a": "odul-yonerge_madde_6#1",
+   "b": "odul-yonerge_madde_18#1",
+   "tur": "tanim",
+   "kanit": "sanay iş"
+  },
+  {
+   "a": "odul-yonerge_madde_6#1",
+   "b": "odul-yonerge_madde_18#3",
+   "tur": "tanim",
+   "kanit": "sanay iş"
+  },
+  {
+   "a": "odul-yonerge_madde_6#1",
+   "b": "odul-yonerge_madde_28#1",
+   "tur": "sonraki",
+   "kanit": "atıf"
+  },
+  {
+   "a": "odul-yonerge_madde_7#1",
+   "b": "odul-yonerge_madde_29#1",
+   "tur": "tanim",
+   "kanit": "atıf"
+  },
+  {
+   "a": "odul-yonerge_madde_7#1",
+   "b": "odul-yonerge_madde_7#2",
+   "tur": "tanim"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "akademisyen ve personel",

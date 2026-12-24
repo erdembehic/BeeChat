@@ -728,7 +728,114 @@
    "sorular": []
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "yemek-komisyonu-yonerge_madde_11#1",
+   "b": "yemek-komisyonu-yonerge_madde_11#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yemek-komisyonu-yonerge_madde_11#1",
+   "b": "yemek-komisyonu-yonerge_madde_11#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yemek-komisyonu-yonerge_madde_11#2",
+   "b": "yemek-komisyonu-yonerge_madde_11#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yemek-komisyonu-yonerge_madde_11#4",
+   "b": "yemek-komisyonu-yonerge_madde_11#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yemek-komisyonu-yonerge_madde_13#1",
+   "b": "yemek-komisyonu-yonerge_madde_13#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yemek-komisyonu-yonerge_madde_4#4",
+   "b": "yemek-komisyonu-yonerge_madde_4#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yemek-komisyonu-yonerge_madde_4#4",
+   "b": "yemek-komisyonu-yonerge_madde_4#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yemek-komisyonu-yonerge_madde_5#1",
+   "b": "yemek-komisyonu-yonerge_madde_5#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yemek-komisyonu-yonerge_madde_5#2",
+   "b": "yemek-komisyonu-yonerge_madde_5#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yemek-komisyonu-yonerge_madde_7#1",
+   "b": "yemek-komisyonu-yonerge_madde_7#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yemek-komisyonu-yonerge_madde_7#2",
+   "b": "yemek-komisyonu-yonerge_madde_7#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yemek-komisyonu-yonerge_madde_7#3",
+   "b": "yemek-komisyonu-yonerge_madde_7#4",
+   "tur": "istisna"
+  },
+  {
+   "a": "yemek-komisyonu-yonerge_madde_7#5",
+   "b": "yemek-komisyonu-yonerge_madde_7#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yemek-komisyonu-yonerge_madde_8#1",
+   "b": "yemek-komisyonu-yonerge_madde_8#3",
+   "tur": "derece"
+  },
+  {
+   "a": "yemek-komisyonu-yonerge_madde_8#1",
+   "b": "yemek-komisyonu-yonerge_madde_8#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yemek-komisyonu-yonerge_madde_8#2",
+   "b": "yemek-komisyonu-yonerge_madde_8#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yemek-komisyonu-yonerge_madde_8#3",
+   "b": "yemek-komisyonu-yonerge_madde_8#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yemek-komisyonu-yonerge_madde_9#1",
+   "b": "yemek-komisyonu-yonerge_madde_9#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "yemek-komisyonu-yonerge_madde_9#1",
+   "b": "yemek-komisyonu-yonerge_madde_9#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yemek-komisyonu-yonerge_madde_9#2",
+   "b": "yemek-komisyonu-yonerge_madde_9#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yemek-komisyonu-yonerge_madde_9#3",
+   "b": "yemek-komisyonu-yonerge_madde_6#9",
+   "tur": "sonraki",
+   "kanit": "yazıl rapor"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "yemek hizmetleri öğrenci denetim komitesi",

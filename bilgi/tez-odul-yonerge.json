@@ -973,7 +973,423 @@
    ]
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "tez-odul-yonerge_madde_6",
+   "b": "tez-odul-yonerge_madde_4",
+   "tur": "atif",
+   "alinti": "a) Madde 4’te belirtilen temel ilkeler doğrultusunda, tezin yazarı ve danışmanının beraber hazırlayacakları bir dosya ile ilgili enstitüye bizzat başvuru yapılır"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_1#1",
+   "b": "tez-odul-yonerge_madde_1#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_1#2",
+   "b": "tez-odul-yonerge_madde_1#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_3#1",
+   "b": "23368_madde_4#27",
+   "tur": "tanim",
+   "kanit": "ünive istan"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_3#2",
+   "b": "23368_madde_4#7",
+   "tur": "tanim",
+   "kanit": "ensti istan"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_3#3",
+   "b": "23368_madde_4#24",
+   "tur": "tanim",
+   "kanit": "yeter tezi"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_4#1",
+   "b": "tez-odul-yonerge_madde_1#1",
+   "tur": "tanim",
+   "kanit": "seviy tutma"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_4#1",
+   "b": "tez-odul-yonerge_madde_1#3",
+   "tur": "paralel",
+   "kanit": "seviy tutma"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_5#1",
+   "b": "tez-odul-yonerge_madde_5#2",
+   "tur": "derece"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_6#1",
+   "b": "tez-odul-yonerge_madde_6#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_6#1",
+   "b": "tez-odul-yonerge_madde_6#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_6#1",
+   "b": "tez-odul-yonerge_madde_6#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_6#1",
+   "b": "tez-odul-yonerge_madde_6#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_6#2",
+   "b": "tez-odul-yonerge_madde_6#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_6#2",
+   "b": "tez-odul-yonerge_madde_6#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_6#2",
+   "b": "tez-odul-yonerge_madde_6#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_6#3",
+   "b": "tez-odul-yonerge_madde_6#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_6#3",
+   "b": "tez-odul-yonerge_madde_6#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_6#4",
+   "b": "tez-odul-yonerge_madde_6#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_7#1",
+   "b": "tez-odul-yonerge_madde_7#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_7#2",
+   "b": "tez-odul-yonerge_madde_7#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_7#4",
+   "b": "tez-odul-yonerge_madde_7#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_7#5",
+   "b": "tez-odul-yonerge_madde_7#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_7#6",
+   "b": "tez-odul-yonerge_madde_7#7",
+   "tur": "derece"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_8#1",
+   "b": "tez-odul-yonerge_madde_7#4",
+   "tur": "sonraki",
+   "kanit": "alt komis"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_8#1",
+   "b": "tez-odul-yonerge_madde_8#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_8#10",
+   "b": "tez-odul-yonerge_madde_7#4",
+   "tur": "sonraki",
+   "kanit": "alt komis"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_8#2",
+   "b": "tez-odul-yonerge_madde_8#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_8#3",
+   "b": "tez-odul-yonerge_madde_8#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_8#4",
+   "b": "tez-odul-yonerge_madde_8#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_8#5",
+   "b": "tez-odul-yonerge_madde_8#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_8#6",
+   "b": "tez-odul-yonerge_madde_8#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_8#7",
+   "b": "tez-odul-yonerge_madde_8#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_8#8",
+   "b": "tez-odul-yonerge_madde_8#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_8#9",
+   "b": "tez-odul-yonerge_madde_8#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_8_dup2#1",
+   "b": "tez-odul-yonerge_madde_5#1",
+   "tur": "sonraki",
+   "kanit": "özel ödülü"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_8_dup2#1",
+   "b": "tez-odul-yonerge_madde_8_dup2#2",
+   "tur": "paralel"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_9#1",
+   "b": "tez-odul-yonerge_madde_9#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_9#2",
+   "b": "tez-odul-yonerge_madde_9#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_9#4",
+   "b": "tez-odul-yonerge_madde_7#2",
+   "tur": "sonraki",
+   "kanit": "alt komis"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_9#4",
+   "b": "tez-odul-yonerge_madde_9#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek1#7",
+   "b": "tez-odul-yonerge_madde_ek1#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek1#8",
+   "b": "tez-odul-yonerge_madde_ek1#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek1#9",
+   "b": "tez-odul-yonerge_madde_ek1#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#1",
+   "b": "tez-odul-yonerge_madde_ek2#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#1",
+   "b": "tez-odul-yonerge_madde_ek2#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#1",
+   "b": "tez-odul-yonerge_madde_ek2#12",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#1",
+   "b": "tez-odul-yonerge_madde_ek2#13",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#1",
+   "b": "tez-odul-yonerge_madde_ek2#14",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#1",
+   "b": "tez-odul-yonerge_madde_ek2#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#1",
+   "b": "tez-odul-yonerge_madde_ek2#16",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#1",
+   "b": "tez-odul-yonerge_madde_ek2#17",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#1",
+   "b": "tez-odul-yonerge_madde_ek2#18",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#1",
+   "b": "tez-odul-yonerge_madde_ek2#19",
+   "tur": "tanim"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#1",
+   "b": "tez-odul-yonerge_madde_ek2#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#1",
+   "b": "tez-odul-yonerge_madde_ek2#20",
+   "tur": "tanim"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#1",
+   "b": "tez-odul-yonerge_madde_ek2#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#1",
+   "b": "tez-odul-yonerge_madde_ek2#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#1",
+   "b": "tez-odul-yonerge_madde_ek2#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#1",
+   "b": "tez-odul-yonerge_madde_ek2#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#1",
+   "b": "tez-odul-yonerge_madde_ek2#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#1",
+   "b": "tez-odul-yonerge_madde_ek2#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#1",
+   "b": "tez-odul-yonerge_madde_ek2#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#10",
+   "b": "tez-odul-yonerge_madde_ek2#20",
+   "tur": "tanim"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#11",
+   "b": "tez-odul-yonerge_madde_ek2#20",
+   "tur": "tanim"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#12",
+   "b": "tez-odul-yonerge_madde_ek2#20",
+   "tur": "tanim"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#13",
+   "b": "tez-odul-yonerge_madde_ek2#20",
+   "tur": "tanim"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#14",
+   "b": "tez-odul-yonerge_madde_ek2#20",
+   "tur": "tanim"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#15",
+   "b": "tez-odul-yonerge_madde_ek2#20",
+   "tur": "tanim"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#16",
+   "b": "tez-odul-yonerge_madde_ek2#20",
+   "tur": "tanim"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#17",
+   "b": "tez-odul-yonerge_madde_ek2#20",
+   "tur": "tanim"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#18",
+   "b": "tez-odul-yonerge_madde_ek2#20",
+   "tur": "tanim"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#19",
+   "b": "tez-odul-yonerge_madde_ek2#20",
+   "tur": "sonraki"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#2",
+   "b": "tez-odul-yonerge_madde_ek2#20",
+   "tur": "tanim"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#3",
+   "b": "tez-odul-yonerge_madde_ek2#20",
+   "tur": "tanim"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#4",
+   "b": "tez-odul-yonerge_madde_ek2#20",
+   "tur": "tanim"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#5",
+   "b": "tez-odul-yonerge_madde_ek2#20",
+   "tur": "tanim"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#6",
+   "b": "tez-odul-yonerge_madde_ek2#20",
+   "tur": "tanim"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#7",
+   "b": "tez-odul-yonerge_madde_ek2#20",
+   "tur": "tanim"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#8",
+   "b": "tez-odul-yonerge_madde_ek2#20",
+   "tur": "tanim"
+  },
+  {
+   "a": "tez-odul-yonerge_madde_ek2#9",
+   "b": "tez-odul-yonerge_madde_ek2#20",
+   "tur": "tanim"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "lisansüstü",

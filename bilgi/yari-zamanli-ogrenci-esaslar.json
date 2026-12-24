@@ -726,7 +726,241 @@
    ]
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_1#1",
+   "b": "2547_madde_46#25",
+   "tur": "derece",
+   "kanit": "çalış öğren"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_1#1",
+   "b": "2547_madde_46#27",
+   "tur": "tanim",
+   "kanit": "hafta çalış"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_10#1",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_10#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_10#1",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_10#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_10#3",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_10#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_10#3",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_10#4",
+   "tur": "istisna"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_4#1",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_1#1",
+   "tur": "tanim",
+   "kanit": "geçic işler"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_4#1",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_3#2",
+   "tur": "tanim",
+   "kanit": "birim kısmi"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_4#1",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_6#1",
+   "tur": "derece",
+   "kanit": "geçic işler"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_4#1",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_7#1",
+   "tur": "sonraki",
+   "kanit": "başka bildi"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_4#1",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_7#4",
+   "tur": "sonraki",
+   "kanit": "başka bildi"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_4#2",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_5#2",
+   "tur": "sonraki",
+   "kanit": "çalış öğren"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_4#2",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_7#2",
+   "tur": "sonraki",
+   "kanit": "onayı sunul"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_4#3",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_1#1",
+   "tur": "tanim",
+   "kanit": "geçic işler"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_4#3",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_3#2",
+   "tur": "tanim",
+   "kanit": "birim kısmi"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_4#3",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_6#1",
+   "tur": "derece",
+   "kanit": "geçic işler"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_4#3",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_7#1",
+   "tur": "sonraki",
+   "kanit": "başka bildi"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_4#3",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_7#4",
+   "tur": "sonraki",
+   "kanit": "başka bildi"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_4#4",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_5#2",
+   "tur": "sonraki",
+   "kanit": "çalış öğren"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_4#4",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_7#2",
+   "tur": "sonraki",
+   "kanit": "onayı sunul"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_5#1",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_4#1",
+   "tur": "paralel",
+   "kanit": "öğren ihtiy"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_5#1",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_4#2",
+   "tur": "sonraki",
+   "kanit": "daire başka"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_5#1",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_4#3",
+   "tur": "sonraki",
+   "kanit": "öğren ihtiy"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_5#1",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_4#4",
+   "tur": "paralel",
+   "kanit": "daire başka"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_5#2",
+   "b": "2547_madde_46#27",
+   "tur": "tanim",
+   "kanit": "hafta çalış"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_5#2",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_1#1",
+   "tur": "tanim",
+   "kanit": "hafta çalış"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_5#2",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_3#2",
+   "tur": "tanim",
+   "kanit": "öğren çalış"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_5#2",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_8#1",
+   "tur": "sonraki",
+   "kanit": "öğren çalış"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_5#2",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_9#7",
+   "tur": "tanim",
+   "kanit": "karşı ödene"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_6#1",
+   "b": "2547_madde_46#24",
+   "tur": "paralel",
+   "kanit": "alma şartl"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_6#2",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_6#9",
+   "tur": "istisna"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_7#1",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_6#1",
+   "tur": "derece",
+   "kanit": "şartl taşıy"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_7#1",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_7#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_7#4",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_6#1",
+   "tur": "derece",
+   "kanit": "şartl taşıy"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_9#1",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_9#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_9#1",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_9#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_9#1",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_9#4",
+   "tur": "istisna"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_9#1",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_9#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_9#1",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_9#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_9#5",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_9#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yari-zamanli-ogrenci-esaslar_madde_9#7",
+   "b": "yari-zamanli-ogrenci-esaslar_madde_9#8",
+   "tur": "sonraki"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "kısmi zamanlı öğrenci",

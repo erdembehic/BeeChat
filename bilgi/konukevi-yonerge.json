@@ -1180,7 +1180,445 @@
    ]
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "konukevi-yonerge_madde_10#1",
+   "b": "konukevi-yonerge_madde_10#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "konukevi-yonerge_madde_11#1",
+   "b": "konukevi-yonerge_madde_11#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "konukevi-yonerge_madde_12#1",
+   "b": "konukevi-yonerge_madde_12#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "konukevi-yonerge_madde_12#1",
+   "b": "konukevi-yonerge_madde_12#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "konukevi-yonerge_madde_12#1",
+   "b": "konukevi-yonerge_madde_12#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "konukevi-yonerge_madde_12#1",
+   "b": "konukevi-yonerge_madde_12#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "konukevi-yonerge_madde_12#1",
+   "b": "konukevi-yonerge_madde_12#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "konukevi-yonerge_madde_12#1",
+   "b": "konukevi-yonerge_madde_12#7",
+   "tur": "istisna"
+  },
+  {
+   "a": "konukevi-yonerge_madde_12#1",
+   "b": "konukevi-yonerge_madde_12#8",
+   "tur": "tanim"
+  },
+  {
+   "a": "konukevi-yonerge_madde_12#1",
+   "b": "konukevi-yonerge_madde_12#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "konukevi-yonerge_madde_12#2",
+   "b": "konukevi-yonerge_madde_12#3",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_12#2",
+   "b": "konukevi-yonerge_madde_12#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_12#2",
+   "b": "konukevi-yonerge_madde_12#5",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_12#3",
+   "b": "konukevi-yonerge_madde_12#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_12#3",
+   "b": "konukevi-yonerge_madde_12#5",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_12#4",
+   "b": "konukevi-yonerge_madde_12#5",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_12#8",
+   "b": "konukevi-yonerge_madde_12#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "konukevi-yonerge_madde_12#8",
+   "b": "konukevi-yonerge_madde_12#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "konukevi-yonerge_madde_12#8",
+   "b": "konukevi-yonerge_madde_12#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "konukevi-yonerge_madde_12#8",
+   "b": "konukevi-yonerge_madde_12#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "konukevi-yonerge_madde_13#2",
+   "b": "konukevi-yonerge_madde_13#3",
+   "tur": "derece"
+  },
+  {
+   "a": "konukevi-yonerge_madde_14#1",
+   "b": "konukevi-yonerge_madde_14#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "konukevi-yonerge_madde_14#3",
+   "b": "konukevi-yonerge_madde_14#4",
+   "tur": "istisna"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#1",
+   "b": "konukevi-yonerge_madde_15#10",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#1",
+   "b": "konukevi-yonerge_madde_15#11",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#1",
+   "b": "konukevi-yonerge_madde_15#2",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#1",
+   "b": "konukevi-yonerge_madde_15#3",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#1",
+   "b": "konukevi-yonerge_madde_15#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#1",
+   "b": "konukevi-yonerge_madde_15#5",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#1",
+   "b": "konukevi-yonerge_madde_15#6",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#1",
+   "b": "konukevi-yonerge_madde_15#7",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#1",
+   "b": "konukevi-yonerge_madde_15#8",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#1",
+   "b": "konukevi-yonerge_madde_15#9",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#12",
+   "b": "konukevi-yonerge_madde_15#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#12",
+   "b": "konukevi-yonerge_madde_15#10",
+   "tur": "tanim"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#12",
+   "b": "konukevi-yonerge_madde_15#11",
+   "tur": "tanim"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#12",
+   "b": "konukevi-yonerge_madde_15#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#12",
+   "b": "konukevi-yonerge_madde_15#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#12",
+   "b": "konukevi-yonerge_madde_15#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#12",
+   "b": "konukevi-yonerge_madde_15#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#12",
+   "b": "konukevi-yonerge_madde_15#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#12",
+   "b": "konukevi-yonerge_madde_15#7",
+   "tur": "tanim"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#12",
+   "b": "konukevi-yonerge_madde_15#8",
+   "tur": "tanim"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#12",
+   "b": "konukevi-yonerge_madde_15#9",
+   "tur": "tanim"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#13",
+   "b": "konukevi-yonerge_madde_15#14",
+   "tur": "sonraki"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#14",
+   "b": "konukevi-yonerge_madde_15#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#14",
+   "b": "konukevi-yonerge_madde_15#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#14",
+   "b": "konukevi-yonerge_madde_15#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#14",
+   "b": "konukevi-yonerge_madde_15#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#14",
+   "b": "konukevi-yonerge_madde_15#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#14",
+   "b": "konukevi-yonerge_madde_15#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#14",
+   "b": "konukevi-yonerge_madde_15#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#14",
+   "b": "konukevi-yonerge_madde_15#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#14",
+   "b": "konukevi-yonerge_madde_15#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#14",
+   "b": "konukevi-yonerge_madde_15#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#14",
+   "b": "konukevi-yonerge_madde_15#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "konukevi-yonerge_madde_15#15",
+   "b": "konukevi-yonerge_madde_15#14",
+   "tur": "sonraki"
+  },
+  {
+   "a": "konukevi-yonerge_madde_17#1",
+   "b": "konukevi-yonerge_madde_17#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "konukevi-yonerge_madde_17#1",
+   "b": "konukevi-yonerge_madde_17#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "konukevi-yonerge_madde_17#2",
+   "b": "konukevi-yonerge_madde_17#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "konukevi-yonerge_madde_17#2",
+   "b": "konukevi-yonerge_madde_17#7",
+   "tur": "istisna"
+  },
+  {
+   "a": "konukevi-yonerge_madde_17#3",
+   "b": "konukevi-yonerge_madde_15#13",
+   "tur": "sonraki",
+   "kanit": "tesli alınm"
+  },
+  {
+   "a": "konukevi-yonerge_madde_17#4",
+   "b": "konukevi-yonerge_madde_15#13",
+   "tur": "sonraki",
+   "kanit": "tesli alınm"
+  },
+  {
+   "a": "konukevi-yonerge_madde_17#5",
+   "b": "konukevi-yonerge_madde_17#7",
+   "tur": "istisna"
+  },
+  {
+   "a": "konukevi-yonerge_madde_17#6",
+   "b": "konukevi-yonerge_madde_17#9",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_17#8",
+   "b": "konukevi-yonerge_madde_17#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "konukevi-yonerge_madde_17#8",
+   "b": "konukevi-yonerge_madde_17#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "konukevi-yonerge_madde_17#8",
+   "b": "konukevi-yonerge_madde_17#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "konukevi-yonerge_madde_17#8",
+   "b": "konukevi-yonerge_madde_17#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "konukevi-yonerge_madde_6#1",
+   "b": "konukevi-yonerge_madde_6#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "konukevi-yonerge_madde_7#6",
+   "b": "konukevi-yonerge_madde_7#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "konukevi-yonerge_madde_7#7",
+   "b": "konukevi-yonerge_madde_7#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "konukevi-yonerge_madde_8#1",
+   "b": "konukevi-yonerge_madde_8#2",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_8#1",
+   "b": "konukevi-yonerge_madde_8#3",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_8#1",
+   "b": "konukevi-yonerge_madde_8#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_8#1",
+   "b": "konukevi-yonerge_madde_8#5",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_8#1",
+   "b": "konukevi-yonerge_madde_8#6",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_8#2",
+   "b": "konukevi-yonerge_madde_8#3",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_8#2",
+   "b": "konukevi-yonerge_madde_8#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_8#2",
+   "b": "konukevi-yonerge_madde_8#5",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_8#2",
+   "b": "konukevi-yonerge_madde_8#6",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_8#3",
+   "b": "konukevi-yonerge_madde_8#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_8#3",
+   "b": "konukevi-yonerge_madde_8#5",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_8#3",
+   "b": "konukevi-yonerge_madde_8#6",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_8#4",
+   "b": "konukevi-yonerge_madde_8#5",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_8#4",
+   "b": "konukevi-yonerge_madde_8#6",
+   "tur": "paralel"
+  },
+  {
+   "a": "konukevi-yonerge_madde_8#5",
+   "b": "konukevi-yonerge_madde_8#6",
+   "tur": "paralel"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "yılmaz akdoruk öğrenci konukevi",

@@ -2341,7 +2341,379 @@
    ]
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "kktc-staj-esaslar_madde_10#1",
+   "b": "kktc-staj-esaslar_madde_12#1",
+   "tur": "sonraki",
+   "kanit": "staj yapab"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_11#1",
+   "b": "kktc-staj-esaslar_madde_11#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_13#2",
+   "b": "kktc-staj-esaslar_madde_41#1",
+   "tur": "istisna",
+   "kanit": "günle staj"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_14#1",
+   "b": "kktc-staj-esaslar_madde_14#2",
+   "tur": "derece"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_16#2",
+   "b": "kktc-staj-esaslar_madde_16#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_16#2",
+   "b": "kktc-staj-esaslar_madde_16#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_16#3",
+   "b": "kktc-staj-esaslar_madde_16#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_2#1",
+   "b": "kktc-staj-esaslar_madde_46#1",
+   "tur": "sonraki",
+   "kanit": "genel esasl"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_2#1",
+   "b": "kktc-staj-esaslar_madde_47#3",
+   "tur": "sonraki",
+   "kanit": "staj uygul"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_23#1",
+   "b": "kktc-staj-esaslar_madde_23#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_23#1",
+   "b": "kktc-staj-esaslar_madde_23#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_23#1",
+   "b": "kktc-staj-esaslar_madde_23#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_23#1",
+   "b": "kktc-staj-esaslar_madde_23#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_23#1",
+   "b": "kktc-staj-esaslar_madde_23#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_23#1",
+   "b": "kktc-staj-esaslar_madde_23#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_23#6",
+   "b": "kktc-staj-esaslar_madde_23#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_23#6",
+   "b": "kktc-staj-esaslar_madde_23#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_23#7",
+   "b": "kktc-staj-esaslar_madde_23#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_23#8",
+   "b": "kktc-staj-esaslar_madde_26#1",
+   "tur": "istisna",
+   "kanit": "imzal nüsha"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_25#1",
+   "b": "kktc-staj-esaslar_madde_32#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_25#1",
+   "b": "kktc-staj-esaslar_madde_47#7",
+   "tur": "sonraki",
+   "kanit": "rapor hazır"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_26#3",
+   "b": "kktc-staj-esaslar_madde_26#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_27#1",
+   "b": "kktc-staj-esaslar_madde_32#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_27#1",
+   "b": "kktc-staj-esaslar_madde_9#5",
+   "tur": "sonraki",
+   "kanit": "olmas zorun"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_30#1",
+   "b": "kktc-staj-esaslar_madde_30#19",
+   "tur": "paralel"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_30#1",
+   "b": "kktc-staj-esaslar_madde_30#20",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_30#11",
+   "b": "kktc-staj-esaslar_madde_28#2",
+   "tur": "paralel",
+   "kanit": "esasl yer"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_30#11",
+   "b": "kktc-staj-esaslar_madde_30#12",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_30#11",
+   "b": "kktc-staj-esaslar_madde_30#13",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_30#11",
+   "b": "kktc-staj-esaslar_madde_30#14",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_30#11",
+   "b": "kktc-staj-esaslar_madde_30#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_30#11",
+   "b": "kktc-staj-esaslar_madde_30#21",
+   "tur": "istisna"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_32#2",
+   "b": "kktc-staj-esaslar_madde_32#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_33#1",
+   "b": "kktc-staj-esaslar_madde_33#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_33#1",
+   "b": "kktc-staj-esaslar_madde_33#4",
+   "tur": "istisna"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_33#2",
+   "b": "kktc-staj-esaslar_madde_33#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_33#3",
+   "b": "kktc-staj-esaslar_madde_33#4",
+   "tur": "istisna"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_36#1",
+   "b": "kktc-staj-esaslar_madde_36#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_37#1",
+   "b": "kktc-staj-esaslar_madde_37#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_38#1",
+   "b": "kktc-staj-esaslar_madde_9#3",
+   "tur": "istisna",
+   "kanit": "zorun neden"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_43#1",
+   "b": "kktc-staj-esaslar_madde_43#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_43#1",
+   "b": "kktc-staj-esaslar_madde_43#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_43#2",
+   "b": "kktc-staj-esaslar_madde_43#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_44#1",
+   "b": "kktc-staj-esaslar_madde_42#1",
+   "tur": "derece",
+   "kanit": "disip yönet"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_45#1",
+   "b": "2547_madde_44#7",
+   "tur": "istisna",
+   "kanit": "ilişi kesil"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_46#2",
+   "b": "kktc-staj-esaslar_madde_24#1",
+   "tur": "paralel",
+   "kanit": "komis nun"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_47#1",
+   "b": "kktc-staj-esaslar_madde_47#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_47#1",
+   "b": "kktc-staj-esaslar_madde_47#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_47#2",
+   "b": "kktc-staj-esaslar_madde_47#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_47#3",
+   "b": "kktc-staj-esaslar_madde_47#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_47#3",
+   "b": "kktc-staj-esaslar_madde_47#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_47#3",
+   "b": "kktc-staj-esaslar_madde_47#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_47#3",
+   "b": "kktc-staj-esaslar_madde_47#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_47#4",
+   "b": "kktc-staj-esaslar_madde_47#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_47#4",
+   "b": "kktc-staj-esaslar_madde_47#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_47#5",
+   "b": "kktc-staj-esaslar_madde_47#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_47#6",
+   "b": "kktc-staj-esaslar_madde_47#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_48#1",
+   "b": "kktc-staj-esaslar_madde_24#1",
+   "tur": "sonraki",
+   "kanit": "kktc yönet"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_48#1",
+   "b": "kktc-staj-esaslar_madde_46#2",
+   "tur": "sonraki",
+   "kanit": "kktc yönet"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_5#1",
+   "b": "kktc-staj-esaslar_madde_5#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_5#1",
+   "b": "kktc-staj-esaslar_madde_5#7",
+   "tur": "tanim"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_5#3",
+   "b": "kktc-staj-esaslar_madde_5#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_5#3",
+   "b": "kktc-staj-esaslar_madde_5#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_5#3",
+   "b": "kktc-staj-esaslar_madde_5#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_6#1",
+   "b": "kktc-staj-esaslar_madde_26#1",
+   "tur": "istisna",
+   "kanit": "başvu formu"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_8#1",
+   "b": "kktc-staj-esaslar_madde_2#3",
+   "tur": "tanim",
+   "kanit": "kanun madde"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_8#3",
+   "b": "kktc-staj-esaslar_madde_8#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_9#1",
+   "b": "kktc-staj-esaslar_madde_9#2",
+   "tur": "derece"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_9#1",
+   "b": "kktc-staj-esaslar_madde_9#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_9#1",
+   "b": "kktc-staj-esaslar_madde_9#4",
+   "tur": "istisna"
+  },
+  {
+   "a": "kktc-staj-esaslar_madde_9#1",
+   "b": "kktc-staj-esaslar_madde_9#5",
+   "tur": "sonraki"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "İTÜ-KKTC lisans programları",

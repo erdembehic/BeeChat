@@ -1622,7 +1622,416 @@
    ]
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "dumansiz-hava-yonerge_madde_15",
+   "b": "dumansiz-hava-yonerge_madde_8",
+   "tur": "atif",
+   "alinti": "(1) Madde 8'de tanımlanan alanlarda tütün ve tütün mamulleri kullanılması durumunda Kabahatler Kanununun 39"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_10#1",
+   "b": "dumansiz-hava-yonerge_madde_8#1",
+   "tur": "istisna",
+   "kanit": "itü yerle"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_12#3",
+   "b": "dumansiz-hava-yonerge_madde_16#2",
+   "tur": "sonraki",
+   "kanit": "ağızl kağıt"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_13#14",
+   "b": "dumansiz-hava-yonerge_madde_13#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_13#14",
+   "b": "dumansiz-hava-yonerge_madde_20#8",
+   "tur": "sonraki",
+   "kanit": "sulh ceza"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_13#16",
+   "b": "dumansiz-hava-yonerge_madde_13#17",
+   "tur": "sonraki"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_13#18",
+   "b": "dumansiz-hava-yonerge_madde_13#19",
+   "tur": "sonraki"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_13#25",
+   "b": "dumansiz-hava-yonerge_madde_13#26",
+   "tur": "sonraki"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_13#28",
+   "b": "dumansiz-hava-yonerge_madde_13#15",
+   "tur": "paralel"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_13#30",
+   "b": "dumansiz-hava-yonerge_madde_13#15",
+   "tur": "istisna"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_13#34",
+   "b": "dumansiz-hava-yonerge_madde_13#35",
+   "tur": "paralel"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_13#34",
+   "b": "dumansiz-hava-yonerge_madde_13#36",
+   "tur": "paralel"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_13#35",
+   "b": "dumansiz-hava-yonerge_madde_13#36",
+   "tur": "paralel"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_13#38",
+   "b": "dumansiz-hava-yonerge_madde_13#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_14#1",
+   "b": "dumansiz-hava-yonerge_madde_4#1",
+   "tur": "tanim",
+   "kanit": "denet ekipl"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_16#1",
+   "b": "dumansiz-hava-yonerge_madde_16#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_2#1",
+   "b": "dumansiz-hava-yonerge_madde_5#2",
+   "tur": "tanim",
+   "kanit": "ünive tüm"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_2#2",
+   "b": "dumansiz-hava-yonerge_madde_5#2",
+   "tur": "tanim",
+   "kanit": "ünive tüm"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_2#3",
+   "b": "dumansiz-hava-yonerge_madde_5#2",
+   "tur": "tanim",
+   "kanit": "ünive tüm"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_2#4",
+   "b": "dumansiz-hava-yonerge_madde_5#2",
+   "tur": "tanim",
+   "kanit": "ünive tüm"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_20#10",
+   "b": "dumansiz-hava-yonerge_madde_20#19",
+   "tur": "sonraki"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_20#2",
+   "b": "dumansiz-hava-yonerge_madde_20#12",
+   "tur": "paralel"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_20#20",
+   "b": "dumansiz-hava-yonerge_madde_20#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_20#22",
+   "b": "dumansiz-hava-yonerge_madde_20#23",
+   "tur": "sonraki"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_20#23",
+   "b": "dumansiz-hava-yonerge_madde_20#24",
+   "tur": "sonraki"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_20#24",
+   "b": "dumansiz-hava-yonerge_madde_20#25",
+   "tur": "sonraki"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_20#25",
+   "b": "dumansiz-hava-yonerge_madde_20#26",
+   "tur": "sonraki"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_20#26",
+   "b": "dumansiz-hava-yonerge_madde_20#27",
+   "tur": "sonraki"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_20#27",
+   "b": "dumansiz-hava-yonerge_madde_20#28",
+   "tur": "sonraki"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_20#29",
+   "b": "dumansiz-hava-yonerge_madde_20#30",
+   "tur": "sonraki"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_20#3",
+   "b": "dumansiz-hava-yonerge_madde_20#13",
+   "tur": "paralel"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_20#3",
+   "b": "dumansiz-hava-yonerge_madde_20#14",
+   "tur": "sonraki"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_20#30",
+   "b": "dumansiz-hava-yonerge_madde_20#31",
+   "tur": "sonraki"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_20#31",
+   "b": "dumansiz-hava-yonerge_madde_20#32",
+   "tur": "sonraki"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_20#32",
+   "b": "dumansiz-hava-yonerge_madde_20#33",
+   "tur": "sonraki"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_20#33",
+   "b": "dumansiz-hava-yonerge_madde_20#34",
+   "tur": "sonraki"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_20#34",
+   "b": "dumansiz-hava-yonerge_madde_20#35",
+   "tur": "sonraki"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_20#35",
+   "b": "dumansiz-hava-yonerge_madde_20#36",
+   "tur": "sonraki"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_20#36",
+   "b": "dumansiz-hava-yonerge_madde_20#37",
+   "tur": "sonraki"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_20#37",
+   "b": "dumansiz-hava-yonerge_madde_20#38",
+   "tur": "sonraki"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_20#38",
+   "b": "dumansiz-hava-yonerge_madde_20#39",
+   "tur": "sonraki"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_20#39",
+   "b": "dumansiz-hava-yonerge_madde_20#40",
+   "tur": "sonraki"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_20#4",
+   "b": "dumansiz-hava-yonerge_madde_20#15",
+   "tur": "paralel"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_20#5",
+   "b": "dumansiz-hava-yonerge_madde_20#16",
+   "tur": "paralel"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_20#6",
+   "b": "dumansiz-hava-yonerge_madde_20#17",
+   "tur": "paralel"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_20#7",
+   "b": "dumansiz-hava-yonerge_madde_20#18",
+   "tur": "paralel"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_20#8",
+   "b": "dumansiz-hava-yonerge_madde_13#28",
+   "tur": "istisna",
+   "kanit": "sulh ceza"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_20#8",
+   "b": "dumansiz-hava-yonerge_madde_13#30",
+   "tur": "sonraki",
+   "kanit": "sulh ceza"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_4#1",
+   "b": "dumansiz-hava-yonerge_madde_11#1",
+   "tur": "sonraki",
+   "kanit": "kapsa denet"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_4#10",
+   "b": "dumansiz-hava-yonerge_madde_17#1",
+   "tur": "sonraki",
+   "kanit": "sayıl kabah"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_4#2",
+   "b": "dumansiz-hava-yonerge_madde_4#10",
+   "tur": "tanim"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_4#3",
+   "b": "dumansiz-hava-yonerge_madde_13#10",
+   "tur": "tanim",
+   "kanit": "karar defte"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_4#3",
+   "b": "dumansiz-hava-yonerge_madde_13#6",
+   "tur": "sonraki",
+   "kanit": "yaptı karar"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_4#4",
+   "b": "dumansiz-hava-yonerge_madde_4#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_4#5",
+   "b": "42444_madde_4#9",
+   "tur": "paralel",
+   "kanit": "ünive istan"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_4#7",
+   "b": "dumansiz-hava-yonerge_madde_4#10",
+   "tur": "tanim"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_4#8",
+   "b": "dumansiz-hava-yonerge_madde_20#22",
+   "tur": "sonraki",
+   "kanit": "tütün kontr"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_4#8",
+   "b": "dumansiz-hava-yonerge_madde_20#24",
+   "tur": "sonraki",
+   "kanit": "tütün kontr"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_4#9",
+   "b": "dumansiz-hava-yonerge_madde_7#1",
+   "tur": "paralel",
+   "kanit": "hava sahal"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_5#1",
+   "b": "dumansiz-hava-yonerge_madde_8#2",
+   "tur": "derece",
+   "kanit": "tüm kapal"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_5#5",
+   "b": "dumansiz-hava-yonerge_madde_5#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_5#5",
+   "b": "dumansiz-hava-yonerge_madde_5#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_6#1",
+   "b": "dumansiz-hava-yonerge_madde_2#1",
+   "tur": "tanim",
+   "kanit": "sahas uygul"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_6#1",
+   "b": "dumansiz-hava-yonerge_madde_2#2",
+   "tur": "tanim",
+   "kanit": "sahas uygul"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_6#1",
+   "b": "dumansiz-hava-yonerge_madde_2#3",
+   "tur": "tanim",
+   "kanit": "sahas uygul"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_6#1",
+   "b": "dumansiz-hava-yonerge_madde_2#4",
+   "tur": "tanim",
+   "kanit": "sahas uygul"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_6#1",
+   "b": "dumansiz-hava-yonerge_madde_2#5",
+   "tur": "tanim",
+   "kanit": "sahas uygul"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_6#1",
+   "b": "dumansiz-hava-yonerge_madde_2#6",
+   "tur": "tanim",
+   "kanit": "sahas uygul"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_8#1",
+   "b": "2547_madde_54#6",
+   "tur": "derece",
+   "kanit": "alanl dışın"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_8#1",
+   "b": "dumansiz-hava-yonerge_madde_15#1",
+   "tur": "sonraki",
+   "kanit": "atıf"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_8#7",
+   "b": "dumansiz-hava-yonerge_madde_15#1",
+   "tur": "sonraki",
+   "kanit": "atıf"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_8#8",
+   "b": "dumansiz-hava-yonerge_madde_13#3",
+   "tur": "sonraki",
+   "kanit": "ürünü tüket"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_8#8",
+   "b": "dumansiz-hava-yonerge_madde_13#37",
+   "tur": "sonraki",
+   "kanit": "ürünü tüket"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_8#8",
+   "b": "dumansiz-hava-yonerge_madde_15#1",
+   "tur": "sonraki",
+   "kanit": "atıf"
+  },
+  {
+   "a": "dumansiz-hava-yonerge_madde_9#1",
+   "b": "dumansiz-hava-yonerge_madde_18#2",
+   "tur": "sonraki",
+   "kanit": "tabi olduk"
+  }
+ ],
  "profil": {
   "genel": true,
   "grup": "tüm öğrenciler ve personel",

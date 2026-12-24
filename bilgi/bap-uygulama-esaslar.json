@@ -5223,7 +5223,2193 @@
    ]
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "bap-uygulama-esaslar_madde_b10#1",
+   "b": "bap-uygulama-esaslar_madde_b10#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b10#1",
+   "b": "bap-uygulama-esaslar_madde_b10#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b10#2",
+   "b": "bap-uygulama-esaslar_madde_b13#20",
+   "tur": "paralel",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b10#2",
+   "b": "bap-uygulama-esaslar_madde_b13#7",
+   "tur": "derece",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b10#2",
+   "b": "bap-uygulama-esaslar_madde_b14#10",
+   "tur": "derece",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b10#2",
+   "b": "bap-uygulama-esaslar_madde_b15#6",
+   "tur": "derece",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b10#2",
+   "b": "bap-uygulama-esaslar_madde_b16#7",
+   "tur": "derece",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b10#2",
+   "b": "bap-uygulama-esaslar_madde_b17#5",
+   "tur": "derece",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b10#2",
+   "b": "bap-uygulama-esaslar_madde_b19#3",
+   "tur": "derece",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b10#2",
+   "b": "bap-uygulama-esaslar_madde_b20#3",
+   "tur": "derece",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b10#2",
+   "b": "bap-uygulama-esaslar_madde_b20#5",
+   "tur": "derece",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b10#2",
+   "b": "bap-uygulama-esaslar_madde_b29#17",
+   "tur": "derece",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b10#2",
+   "b": "bap-uygulama-esaslar_madde_b33#2",
+   "tur": "derece",
+   "kanit": "proje ek"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b10#2",
+   "b": "bap-uygulama-esaslar_madde_b34#4",
+   "tur": "derece",
+   "kanit": "proje ek"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b11#1",
+   "b": "bap-uygulama-esaslar_madde_b11#6",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b11#3",
+   "b": "bap-uygulama-esaslar_madde_b11#7",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b11#4",
+   "b": "bap-uygulama-esaslar_madde_b11#8",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b12#1",
+   "b": "bap-uygulama-esaslar_madde_b12#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b12#1",
+   "b": "bap-uygulama-esaslar_madde_b12#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b12#1",
+   "b": "bap-uygulama-esaslar_madde_b12#12",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b12#1",
+   "b": "bap-uygulama-esaslar_madde_b12#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b12#1",
+   "b": "bap-uygulama-esaslar_madde_b12#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b12#1",
+   "b": "bap-uygulama-esaslar_madde_b12#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b12#1",
+   "b": "bap-uygulama-esaslar_madde_b12#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b12#1",
+   "b": "bap-uygulama-esaslar_madde_b12#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b12#1",
+   "b": "bap-uygulama-esaslar_madde_b12#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b12#1",
+   "b": "bap-uygulama-esaslar_madde_b12#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b12#1",
+   "b": "bap-uygulama-esaslar_madde_b12#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b12#2",
+   "b": "bap-uygulama-esaslar_madde_b20#3",
+   "tur": "paralel",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b12#3",
+   "b": "bap-uygulama-esaslar_madde_b12#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b12#4",
+   "b": "bap-uygulama-esaslar_madde_b12#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b12#4",
+   "b": "bap-uygulama-esaslar_madde_b12#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b12#4",
+   "b": "bap-uygulama-esaslar_madde_b12#12",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b12#4",
+   "b": "bap-uygulama-esaslar_madde_b12#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b12#4",
+   "b": "bap-uygulama-esaslar_madde_b12#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b12#4",
+   "b": "bap-uygulama-esaslar_madde_b12#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b12#4",
+   "b": "bap-uygulama-esaslar_madde_b12#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b12#4",
+   "b": "bap-uygulama-esaslar_madde_b12#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b13#1",
+   "b": "bap-uygulama-esaslar_madde_b13#14",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b13#10",
+   "b": "bap-uygulama-esaslar_madde_b13#23",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b13#11",
+   "b": "bap-uygulama-esaslar_madde_b13#24",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b13#12",
+   "b": "bap-uygulama-esaslar_madde_b13#25",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b13#13",
+   "b": "bap-uygulama-esaslar_madde_b13#26",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b13#2",
+   "b": "bap-uygulama-esaslar_madde_b13#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b13#3",
+   "b": "bap-uygulama-esaslar_madde_b13#16",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b13#4",
+   "b": "bap-uygulama-esaslar_madde_b13#17",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b13#5",
+   "b": "bap-uygulama-esaslar_madde_b13#18",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b13#6",
+   "b": "bap-uygulama-esaslar_madde_b13#19",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b13#7",
+   "b": "bap-uygulama-esaslar_madde_b13#20",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b13#8",
+   "b": "bap-uygulama-esaslar_madde_b13#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b13#9",
+   "b": "bap-uygulama-esaslar_madde_b13#22",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b14#1",
+   "b": "bap-uygulama-esaslar_madde_b14#8",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b14#4",
+   "b": "bap-uygulama-esaslar_madde_b14#9",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b14#5",
+   "b": "bap-uygulama-esaslar_madde_b14#10",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b14#6",
+   "b": "bap-uygulama-esaslar_madde_b14#11",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b15#1",
+   "b": "bap-uygulama-esaslar_madde_b14#8",
+   "tur": "paralel",
+   "kanit": "birim örgün"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b15#2",
+   "b": "bap-uygulama-esaslar_madde_b15#7",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b15#3",
+   "b": "bap-uygulama-esaslar_madde_b15#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b15#4",
+   "b": "bap-uygulama-esaslar_madde_b14#2",
+   "tur": "paralel",
+   "kanit": "öğren proje"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b15#5",
+   "b": "bap-uygulama-esaslar_madde_b14#3",
+   "tur": "paralel",
+   "kanit": "dört lisan"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b15#6",
+   "b": "bap-uygulama-esaslar_madde_b14#10",
+   "tur": "paralel",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b15#6",
+   "b": "bap-uygulama-esaslar_madde_b14#5",
+   "tur": "paralel",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b15#6",
+   "b": "bap-uygulama-esaslar_madde_b16#7",
+   "tur": "paralel",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b15#6",
+   "b": "bap-uygulama-esaslar_madde_b17#5",
+   "tur": "paralel",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b15#6",
+   "b": "bap-uygulama-esaslar_madde_b20#3",
+   "tur": "paralel",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b16#1",
+   "b": "bap-uygulama-esaslar_madde_b16#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b16#1",
+   "b": "bap-uygulama-esaslar_madde_b16#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b16#2",
+   "b": "bap-uygulama-esaslar_madde_b16#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b16#7",
+   "b": "bap-uygulama-esaslar_madde_b14#10",
+   "tur": "paralel",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b16#7",
+   "b": "bap-uygulama-esaslar_madde_b14#5",
+   "tur": "paralel",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b16#7",
+   "b": "bap-uygulama-esaslar_madde_b17#5",
+   "tur": "paralel",
+   "kanit": "sürel dahil"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b16#7",
+   "b": "bap-uygulama-esaslar_madde_b20#3",
+   "tur": "paralel",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b17#3",
+   "b": "bap-uygulama-esaslar_madde_b17#7",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b17#5",
+   "b": "bap-uygulama-esaslar_madde_b14#5",
+   "tur": "paralel",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b17#6",
+   "b": "bap-uygulama-esaslar_madde_b17#1",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b18#10",
+   "b": "bap-uygulama-esaslar_madde_b48#34",
+   "tur": "derece",
+   "kanit": "burs deste"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b18#11",
+   "b": "bap-uygulama-esaslar_madde_b18#9",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b18#12",
+   "b": "bap-uygulama-esaslar_madde_b18#7",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b18#12",
+   "b": "bap-uygulama-esaslar_madde_b18#9",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b18#13",
+   "b": "bap-uygulama-esaslar_madde_b18#7",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b18#13",
+   "b": "bap-uygulama-esaslar_madde_b18#9",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b18#3",
+   "b": "bap-uygulama-esaslar_madde_b18#7",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b18#3",
+   "b": "bap-uygulama-esaslar_madde_b18#9",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b18#4",
+   "b": "bap-uygulama-esaslar_madde_b18#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b18#4",
+   "b": "bap-uygulama-esaslar_madde_b18#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b18#7",
+   "b": "bap-uygulama-esaslar_madde_b18#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b18#7",
+   "b": "bap-uygulama-esaslar_madde_b48#35",
+   "tur": "derece",
+   "kanit": "proje yükse"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b18#7",
+   "b": "bap-uygulama-esaslar_madde_b51#12",
+   "tur": "derece",
+   "kanit": "tez proje"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b18#8",
+   "b": "bap-uygulama-esaslar_madde_b48#35",
+   "tur": "derece",
+   "kanit": "burs deste"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b18#9",
+   "b": "bap-uygulama-esaslar_madde_b18#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b18#9",
+   "b": "bap-uygulama-esaslar_madde_b48#34",
+   "tur": "derece",
+   "kanit": "proje dokto"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b19#1",
+   "b": "bap-uygulama-esaslar_madde_b19#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b19#1",
+   "b": "bap-uygulama-esaslar_madde_b19#5",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b19#18",
+   "b": "bap-uygulama-esaslar_madde_b19#19",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b19#22",
+   "b": "bap-uygulama-esaslar_madde_b19#18",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b19#3",
+   "b": "bap-uygulama-esaslar_madde_b12#2",
+   "tur": "derece",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b19#3",
+   "b": "bap-uygulama-esaslar_madde_b14#10",
+   "tur": "derece",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b19#3",
+   "b": "bap-uygulama-esaslar_madde_b15#6",
+   "tur": "derece",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b19#3",
+   "b": "bap-uygulama-esaslar_madde_b16#7",
+   "tur": "derece",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b19#3",
+   "b": "bap-uygulama-esaslar_madde_b17#5",
+   "tur": "derece",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b19#3",
+   "b": "bap-uygulama-esaslar_madde_b20#3",
+   "tur": "derece",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b19#3",
+   "b": "bap-uygulama-esaslar_madde_b22#4",
+   "tur": "derece",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b19#3",
+   "b": "bap-uygulama-esaslar_madde_b26#4",
+   "tur": "derece",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b20#1",
+   "b": "bap-uygulama-esaslar_madde_b20#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b20#3",
+   "b": "bap-uygulama-esaslar_madde_b20#5",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b21#1",
+   "b": "bap-uygulama-esaslar_madde_b21#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b21#3",
+   "b": "bap-uygulama-esaslar_madde_b21#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b21#3",
+   "b": "bap-uygulama-esaslar_madde_b21#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b21#3",
+   "b": "bap-uygulama-esaslar_madde_b21#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b21#4",
+   "b": "bap-uygulama-esaslar_madde_b21#7",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b21#5",
+   "b": "bap-uygulama-esaslar_madde_b21#8",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b21#6",
+   "b": "bap-uygulama-esaslar_madde_b21#8",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b21#9",
+   "b": "bap-uygulama-esaslar_madde_b48#1",
+   "tur": "istisna",
+   "kanit": "seyah bütçe"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b22#3",
+   "b": "bap-uygulama-esaslar_madde_b26#3",
+   "tur": "paralel",
+   "kanit": "ilave bütçe"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b22#3",
+   "b": "bap-uygulama-esaslar_madde_b27#2",
+   "tur": "paralel",
+   "kanit": "ilave bütçe"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b22#4",
+   "b": "bap-uygulama-esaslar_madde_b10#2",
+   "tur": "paralel",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b22#4",
+   "b": "bap-uygulama-esaslar_madde_b12#2",
+   "tur": "paralel",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b22#4",
+   "b": "bap-uygulama-esaslar_madde_b26#4",
+   "tur": "paralel",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b23#1",
+   "b": "bap-uygulama-esaslar_madde_b23#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b23#1",
+   "b": "bap-uygulama-esaslar_madde_b23#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b23#1",
+   "b": "bap-uygulama-esaslar_madde_b23#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b23#1",
+   "b": "bap-uygulama-esaslar_madde_b23#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b23#1",
+   "b": "bap-uygulama-esaslar_madde_b23#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b23#1",
+   "b": "bap-uygulama-esaslar_madde_b23#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b23#3",
+   "b": "bap-uygulama-esaslar_madde_b33#2",
+   "tur": "paralel",
+   "kanit": "sürey deste"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b23#3",
+   "b": "bap-uygulama-esaslar_madde_b34#4",
+   "tur": "paralel",
+   "kanit": "sürey deste"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b24#1",
+   "b": "bap-uygulama-esaslar_madde_b24#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b24#2",
+   "b": "bap-uygulama-esaslar_madde_b24#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b24#3",
+   "b": "bap-uygulama-esaslar_madde_b24#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b24#4",
+   "b": "bap-uygulama-esaslar_madde_b24#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b25#1",
+   "b": "bap-uygulama-esaslar_madde_b25#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b25#2",
+   "b": "bap-uygulama-esaslar_madde_b25#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b25#3",
+   "b": "bap-uygulama-esaslar_madde_b27#3",
+   "tur": "derece",
+   "kanit": "süres ek"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b25#3",
+   "b": "bap-uygulama-esaslar_madde_b27#5",
+   "tur": "derece",
+   "kanit": "süres ek"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b26#1",
+   "b": "bap-uygulama-esaslar_madde_b28#1",
+   "tur": "paralel",
+   "kanit": "nün ikili"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b26#1",
+   "b": "bap-uygulama-esaslar_madde_b28#5",
+   "tur": "paralel",
+   "kanit": "nün ikili"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b26#2",
+   "b": "bap-uygulama-esaslar_madde_b28#3",
+   "tur": "paralel",
+   "kanit": "kapsa işbir"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b26#3",
+   "b": "bap-uygulama-esaslar_madde_b27#2",
+   "tur": "paralel",
+   "kanit": "ensti deste"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b26#4",
+   "b": "bap-uygulama-esaslar_madde_b10#2",
+   "tur": "paralel",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b26#4",
+   "b": "bap-uygulama-esaslar_madde_b12#2",
+   "tur": "paralel",
+   "kanit": "ay süre"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b27#3",
+   "b": "bap-uygulama-esaslar_madde_b27#5",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b27#4",
+   "b": "bap-uygulama-esaslar_madde_b27#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b27#4",
+   "b": "bap-uygulama-esaslar_madde_b28#5",
+   "tur": "istisna",
+   "kanit": "itü nün"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b28#1",
+   "b": "bap-uygulama-esaslar_madde_b28#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b28#2",
+   "b": "bap-uygulama-esaslar_madde_b28#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b29#10",
+   "b": "bap-uygulama-esaslar_madde_b29#20",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b29#12",
+   "b": "bap-uygulama-esaslar_madde_b29#21",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b29#16",
+   "b": "bap-uygulama-esaslar_madde_b19#18",
+   "tur": "paralel",
+   "kanit": "cihaz alıml"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b29#16",
+   "b": "bap-uygulama-esaslar_madde_b19#22",
+   "tur": "paralel",
+   "kanit": "proje salt"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b29#16",
+   "b": "bap-uygulama-esaslar_madde_b29#17",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b29#8",
+   "b": "bap-uygulama-esaslar_madde_b29#18",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b29#9",
+   "b": "bap-uygulama-esaslar_madde_b29#19",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b3#1",
+   "b": "bap-uygulama-esaslar_madde_b17#3",
+   "tur": "tanim",
+   "kanit": "dokto sanat"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b3#2",
+   "b": "bap-uygulama-esaslar_madde_b17#3",
+   "tur": "tanim",
+   "kanit": "dokto sanat"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b30#1",
+   "b": "bap-uygulama-esaslar_madde_b30#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b30#2",
+   "b": "bap-uygulama-esaslar_madde_b27#3",
+   "tur": "derece",
+   "kanit": "süres ek"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b30#2",
+   "b": "bap-uygulama-esaslar_madde_b27#5",
+   "tur": "derece",
+   "kanit": "süres ek"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b32#1",
+   "b": "bap-uygulama-esaslar_madde_b32#7",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b32#5",
+   "b": "bap-uygulama-esaslar_madde_b32#8",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b32#6",
+   "b": "bap-uygulama-esaslar_madde_b25#3",
+   "tur": "paralel",
+   "kanit": "süres ek"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b32#6",
+   "b": "bap-uygulama-esaslar_madde_b30#2",
+   "tur": "paralel",
+   "kanit": "süres ek"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b32#6",
+   "b": "bap-uygulama-esaslar_madde_b32#9",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b33#1",
+   "b": "bap-uygulama-esaslar_madde_b33#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b33#2",
+   "b": "bap-uygulama-esaslar_madde_b12#2",
+   "tur": "derece",
+   "kanit": "proje ek"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b33#2",
+   "b": "bap-uygulama-esaslar_madde_b14#10",
+   "tur": "derece",
+   "kanit": "proje ek"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b33#2",
+   "b": "bap-uygulama-esaslar_madde_b15#6",
+   "tur": "derece",
+   "kanit": "proje ek"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b33#2",
+   "b": "bap-uygulama-esaslar_madde_b16#7",
+   "tur": "derece",
+   "kanit": "sürel dahil"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b33#2",
+   "b": "bap-uygulama-esaslar_madde_b17#5",
+   "tur": "derece",
+   "kanit": "sürel dahil"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b33#2",
+   "b": "bap-uygulama-esaslar_madde_b20#3",
+   "tur": "derece",
+   "kanit": "proje ek"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b33#2",
+   "b": "bap-uygulama-esaslar_madde_b20#5",
+   "tur": "derece",
+   "kanit": "proje ek"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b33#2",
+   "b": "bap-uygulama-esaslar_madde_b22#4",
+   "tur": "derece",
+   "kanit": "proje ek"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b33#2",
+   "b": "bap-uygulama-esaslar_madde_b26#4",
+   "tur": "derece",
+   "kanit": "sürel dahil"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b34#1",
+   "b": "bap-uygulama-esaslar_madde_b34#6",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b34#2",
+   "b": "bap-uygulama-esaslar_madde_b34#7",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b34#3",
+   "b": "bap-uygulama-esaslar_madde_b34#8",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b34#4",
+   "b": "bap-uygulama-esaslar_madde_b12#2",
+   "tur": "paralel",
+   "kanit": "proje ek"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b34#4",
+   "b": "bap-uygulama-esaslar_madde_b14#10",
+   "tur": "paralel",
+   "kanit": "proje ek"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b34#4",
+   "b": "bap-uygulama-esaslar_madde_b14#5",
+   "tur": "paralel",
+   "kanit": "proje ek"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b34#4",
+   "b": "bap-uygulama-esaslar_madde_b15#6",
+   "tur": "paralel",
+   "kanit": "proje ek"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b34#4",
+   "b": "bap-uygulama-esaslar_madde_b16#7",
+   "tur": "paralel",
+   "kanit": "sürel dahil"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b34#4",
+   "b": "bap-uygulama-esaslar_madde_b17#5",
+   "tur": "paralel",
+   "kanit": "sürel dahil"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b34#4",
+   "b": "bap-uygulama-esaslar_madde_b20#3",
+   "tur": "paralel",
+   "kanit": "proje ek"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b34#4",
+   "b": "bap-uygulama-esaslar_madde_b22#4",
+   "tur": "paralel",
+   "kanit": "proje ek"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b34#4",
+   "b": "bap-uygulama-esaslar_madde_b26#4",
+   "tur": "paralel",
+   "kanit": "sürel dahil"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b34#5",
+   "b": "bap-uygulama-esaslar_madde_b34#9",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b35#1",
+   "b": "bap-uygulama-esaslar_madde_b35#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b35#1",
+   "b": "bap-uygulama-esaslar_madde_b35#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b35#1",
+   "b": "bap-uygulama-esaslar_madde_b35#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b35#2",
+   "b": "bap-uygulama-esaslar_madde_b35#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b35#3",
+   "b": "bap-uygulama-esaslar_madde_b35#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b36#1",
+   "b": "2547_madde_53#110",
+   "tur": "tanim",
+   "kanit": "yayın etiği"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b36#1",
+   "b": "2547_madde_53#115",
+   "tur": "tanim",
+   "kanit": "yayın etiği"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b36#2",
+   "b": "2547_madde_53#110",
+   "tur": "tanim",
+   "kanit": "yayın etiği"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b36#2",
+   "b": "2547_madde_53#115",
+   "tur": "tanim",
+   "kanit": "yayın etiği"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b37#1",
+   "b": "bap-uygulama-esaslar_madde_b37#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b37#1",
+   "b": "bap-uygulama-esaslar_madde_b37#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b37#2",
+   "b": "bap-uygulama-esaslar_madde_b37#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b37#4",
+   "b": "bap-uygulama-esaslar_madde_b37#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b37#4",
+   "b": "bap-uygulama-esaslar_madde_b37#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b37#4",
+   "b": "bap-uygulama-esaslar_madde_b37#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b37#6",
+   "b": "bap-uygulama-esaslar_madde_b37#7",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b38#1",
+   "b": "bap-uygulama-esaslar_madde_b38#2",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b38#1",
+   "b": "bap-uygulama-esaslar_madde_b38#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b38#1",
+   "b": "bap-uygulama-esaslar_madde_b38#4",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b38#1",
+   "b": "bap-uygulama-esaslar_madde_b38#5",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b38#1",
+   "b": "bap-uygulama-esaslar_madde_b38#6",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b38#1",
+   "b": "bap-uygulama-esaslar_madde_b38#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b38#1",
+   "b": "bap-uygulama-esaslar_madde_b38#8",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b38#1",
+   "b": "bap-uygulama-esaslar_madde_b38#9",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b38#3",
+   "b": "bap-uygulama-esaslar_madde_b38#10",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b38#3",
+   "b": "bap-uygulama-esaslar_madde_b38#4",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b38#3",
+   "b": "bap-uygulama-esaslar_madde_b38#5",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b38#3",
+   "b": "bap-uygulama-esaslar_madde_b38#6",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b38#3",
+   "b": "bap-uygulama-esaslar_madde_b38#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b38#3",
+   "b": "bap-uygulama-esaslar_madde_b38#8",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b38#4",
+   "b": "bap-uygulama-esaslar_madde_b38#5",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b38#4",
+   "b": "bap-uygulama-esaslar_madde_b38#6",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b38#4",
+   "b": "bap-uygulama-esaslar_madde_b38#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b38#4",
+   "b": "bap-uygulama-esaslar_madde_b38#8",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b39#1",
+   "b": "bap-uygulama-esaslar_madde_b39#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b39#1",
+   "b": "bap-uygulama-esaslar_madde_b39#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b39#2",
+   "b": "bap-uygulama-esaslar_madde_b39#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b39#3",
+   "b": "bap-uygulama-esaslar_madde_b0#2",
+   "tur": "derece",
+   "kanit": "komis gerek"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b4#1",
+   "b": "bap-uygulama-esaslar_madde_b4#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b40#13",
+   "b": "bap-uygulama-esaslar_madde_b40#10",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b40#13",
+   "b": "bap-uygulama-esaslar_madde_b40#11",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b40#13",
+   "b": "bap-uygulama-esaslar_madde_b40#12",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b40#13",
+   "b": "bap-uygulama-esaslar_madde_b40#5",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b40#13",
+   "b": "bap-uygulama-esaslar_madde_b40#6",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b40#13",
+   "b": "bap-uygulama-esaslar_madde_b40#7",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b40#13",
+   "b": "bap-uygulama-esaslar_madde_b40#8",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b40#13",
+   "b": "bap-uygulama-esaslar_madde_b40#9",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b40#2",
+   "b": "bap-uygulama-esaslar_madde_b58#5",
+   "tur": "tanim",
+   "kanit": "kabul edili"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b41#1",
+   "b": "bap-uygulama-esaslar_madde_b41#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b41#1",
+   "b": "bap-uygulama-esaslar_madde_b41#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b41#1",
+   "b": "bap-uygulama-esaslar_madde_b41#9",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b41#3",
+   "b": "bap-uygulama-esaslar_madde_b49#20",
+   "tur": "paralel",
+   "kanit": "makal yayın"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b41#3",
+   "b": "bap-uygulama-esaslar_madde_b49#5",
+   "tur": "paralel",
+   "kanit": "makal yayın"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b41#4",
+   "b": "bap-uygulama-esaslar_madde_b41#5",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b41#4",
+   "b": "bap-uygulama-esaslar_madde_b41#6",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b41#5",
+   "b": "bap-uygulama-esaslar_madde_b41#6",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b41#9",
+   "b": "bap-uygulama-esaslar_madde_b41#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b41#9",
+   "b": "bap-uygulama-esaslar_madde_b41#5",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b41#9",
+   "b": "bap-uygulama-esaslar_madde_b41#6",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b44#1",
+   "b": "bap-uygulama-esaslar_madde_b44#2",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b45#1",
+   "b": "bap-uygulama-esaslar_madde_b48#9",
+   "tur": "tanim",
+   "kanit": "merke alına"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b45#2",
+   "b": "bap-uygulama-esaslar_madde_b48#6",
+   "tur": "tanim",
+   "kanit": "birim yönet"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b45#3",
+   "b": "bap-uygulama-esaslar_madde_b48#2",
+   "tur": "tanim",
+   "kanit": "gider ulaşı"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b45#5",
+   "b": "bap-uygulama-esaslar_madde_b48#9",
+   "tur": "sonraki",
+   "kanit": "alına katıl"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b45#6",
+   "b": "bap-uygulama-esaslar_madde_b48#10",
+   "tur": "tanim",
+   "kanit": "katıl belge"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b45#7",
+   "b": "bap-uygulama-esaslar_madde_b48#11",
+   "tur": "tanim",
+   "kanit": "türkç tercü"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b46#1",
+   "b": "bap-uygulama-esaslar_madde_b46#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b46#1",
+   "b": "bap-uygulama-esaslar_madde_b46#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b47#1",
+   "b": "bap-uygulama-esaslar_madde_b47#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b47#11",
+   "b": "bap-uygulama-esaslar_madde_b47#13",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b47#12",
+   "b": "bap-uygulama-esaslar_madde_b47#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b47#12",
+   "b": "bap-uygulama-esaslar_madde_b47#13",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b47#13",
+   "b": "bap-uygulama-esaslar_madde_b19#20",
+   "tur": "tanim",
+   "kanit": "katıl sağla"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b47#13",
+   "b": "bap-uygulama-esaslar_madde_b29#20",
+   "tur": "tanim",
+   "kanit": "katıl sağla"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b47#3",
+   "b": "bap-uygulama-esaslar_madde_b47#10",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b47#3",
+   "b": "bap-uygulama-esaslar_madde_b47#4",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b47#3",
+   "b": "bap-uygulama-esaslar_madde_b47#5",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b47#3",
+   "b": "bap-uygulama-esaslar_madde_b47#6",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b47#3",
+   "b": "bap-uygulama-esaslar_madde_b47#7",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b47#3",
+   "b": "bap-uygulama-esaslar_madde_b47#8",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b47#3",
+   "b": "bap-uygulama-esaslar_madde_b47#9",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b48#1",
+   "b": "bap-uygulama-esaslar_madde_b48#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b48#10",
+   "b": "bap-uygulama-esaslar_madde_b45#7",
+   "tur": "paralel",
+   "kanit": "tesli edilm"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b48#12",
+   "b": "bap-uygulama-esaslar_madde_b48#13",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b48#13",
+   "b": "bap-uygulama-esaslar_madde_b48#14",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b48#15",
+   "b": "bap-uygulama-esaslar_madde_b48#16",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b48#16",
+   "b": "bap-uygulama-esaslar_madde_b48#17",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b48#17",
+   "b": "bap-uygulama-esaslar_madde_b48#18",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b48#18",
+   "b": "bap-uygulama-esaslar_madde_b48#19",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b48#19",
+   "b": "bap-uygulama-esaslar_madde_b48#20",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b48#20",
+   "b": "bap-uygulama-esaslar_madde_b48#21",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b48#21",
+   "b": "bap-uygulama-esaslar_madde_b48#22",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b48#22",
+   "b": "bap-uygulama-esaslar_madde_b48#23",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b48#24",
+   "b": "bap-uygulama-esaslar_madde_b48#25",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b48#25",
+   "b": "bap-uygulama-esaslar_madde_b48#26",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b48#26",
+   "b": "bap-uygulama-esaslar_madde_b48#30",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b48#27",
+   "b": "bap-uygulama-esaslar_madde_b48#28",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b48#3",
+   "b": "bap-uygulama-esaslar_madde_b48#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b48#31",
+   "b": "bap-uygulama-esaslar_madde_b48#32",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b48#33",
+   "b": "bap-uygulama-esaslar_madde_b48#34",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b48#34",
+   "b": "bap-uygulama-esaslar_madde_b48#35",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b48#34",
+   "b": "bap-uygulama-esaslar_madde_b51#29",
+   "tur": "paralel",
+   "kanit": "tl burs"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b48#35",
+   "b": "bap-uygulama-esaslar_madde_b48#36",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b48#35",
+   "b": "bap-uygulama-esaslar_madde_b51#12",
+   "tur": "paralel",
+   "kanit": "tl burs"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b48#4",
+   "b": "bap-uygulama-esaslar_madde_b48#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b48#5",
+   "b": "bap-uygulama-esaslar_madde_b48#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b48#6",
+   "b": "bap-uygulama-esaslar_madde_b48#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b48#7",
+   "b": "bap-uygulama-esaslar_madde_b48#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b48#8",
+   "b": "bap-uygulama-esaslar_madde_b48#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#1",
+   "b": "bap-uygulama-esaslar_madde_b49#18",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#1",
+   "b": "bap-uygulama-esaslar_madde_b49#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#1",
+   "b": "bap-uygulama-esaslar_madde_b49#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#10",
+   "b": "bap-uygulama-esaslar_madde_b49#15",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#11",
+   "b": "bap-uygulama-esaslar_madde_b49#24",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#12",
+   "b": "bap-uygulama-esaslar_madde_b49#25",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#13",
+   "b": "bap-uygulama-esaslar_madde_b49#26",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#14",
+   "b": "bap-uygulama-esaslar_madde_b49#26",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#16",
+   "b": "bap-uygulama-esaslar_madde_b49#27",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#17",
+   "b": "bap-uygulama-esaslar_madde_b49#28",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#18",
+   "b": "bap-uygulama-esaslar_madde_b49#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#18",
+   "b": "bap-uygulama-esaslar_madde_b49#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#29",
+   "b": "bap-uygulama-esaslar_madde_b49#30",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#29",
+   "b": "bap-uygulama-esaslar_madde_b49#31",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#29",
+   "b": "bap-uygulama-esaslar_madde_b49#32",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#29",
+   "b": "bap-uygulama-esaslar_madde_b49#34",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#33",
+   "b": "bap-uygulama-esaslar_madde_b49#34",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#33",
+   "b": "bap-uygulama-esaslar_madde_b49#35",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#33",
+   "b": "bap-uygulama-esaslar_madde_b49#36",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#33",
+   "b": "bap-uygulama-esaslar_madde_b49#37",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#33",
+   "b": "bap-uygulama-esaslar_madde_b49#38",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#39",
+   "b": "bap-uygulama-esaslar_madde_b49#40",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#4",
+   "b": "bap-uygulama-esaslar_madde_b49#19",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#41",
+   "b": "bap-uygulama-esaslar_madde_b49#43",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#41",
+   "b": "bap-uygulama-esaslar_madde_b49#44",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#41",
+   "b": "bap-uygulama-esaslar_madde_b49#46",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#44",
+   "b": "bap-uygulama-esaslar_madde_b49#45",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#45",
+   "b": "bap-uygulama-esaslar_madde_b49#41",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#45",
+   "b": "bap-uygulama-esaslar_madde_b49#46",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#47",
+   "b": "bap-uygulama-esaslar_madde_b49#41",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#47",
+   "b": "bap-uygulama-esaslar_madde_b49#48",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#49",
+   "b": "bap-uygulama-esaslar_madde_b49#41",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#5",
+   "b": "bap-uygulama-esaslar_madde_b49#20",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#51",
+   "b": "bap-uygulama-esaslar_madde_b49#41",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#51",
+   "b": "bap-uygulama-esaslar_madde_b49#52",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#52",
+   "b": "bap-uygulama-esaslar_madde_b49#41",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#53",
+   "b": "bap-uygulama-esaslar_madde_b49#54",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#6",
+   "b": "bap-uygulama-esaslar_madde_b49#21",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#7",
+   "b": "bap-uygulama-esaslar_madde_b49#22",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#8",
+   "b": "bap-uygulama-esaslar_madde_b49#23",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b49#9",
+   "b": "bap-uygulama-esaslar_madde_b49#23",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b51#1",
+   "b": "bap-uygulama-esaslar_madde_b51#19",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b51#1",
+   "b": "bap-uygulama-esaslar_madde_b51#2",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b51#12",
+   "b": "bap-uygulama-esaslar_madde_b51#13",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b51#19",
+   "b": "bap-uygulama-esaslar_madde_b51#20",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b51#2",
+   "b": "bap-uygulama-esaslar_madde_b51#21",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b51#22",
+   "b": "bap-uygulama-esaslar_madde_b51#23",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b51#24",
+   "b": "bap-uygulama-esaslar_madde_b51#28",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b51#6",
+   "b": "bap-uygulama-esaslar_madde_b51#7",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b51#8",
+   "b": "bap-uygulama-esaslar_madde_b51#10",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b51#8",
+   "b": "bap-uygulama-esaslar_madde_b51#9",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b52#1",
+   "b": "bap-uygulama-esaslar_madde_b52#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b53#1",
+   "b": "bap-uygulama-esaslar_madde_b48#23",
+   "tur": "istisna",
+   "kanit": "ödeme yönel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b54#1",
+   "b": "bap-uygulama-esaslar_madde_b51#28",
+   "tur": "istisna",
+   "kanit": "deste üst"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b55#1",
+   "b": "bap-uygulama-esaslar_madde_b55#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b56#1",
+   "b": "bap-uygulama-esaslar_madde_b56#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b56#1",
+   "b": "bap-uygulama-esaslar_madde_b56#4",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b56#6",
+   "b": "bap-uygulama-esaslar_madde_b56#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b56#6",
+   "b": "bap-uygulama-esaslar_madde_b56#8",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b56#7",
+   "b": "bap-uygulama-esaslar_madde_b56#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b56#8",
+   "b": "bap-uygulama-esaslar_madde_b56#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b56#8",
+   "b": "bap-uygulama-esaslar_madde_b56#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b56#9",
+   "b": "bap-uygulama-esaslar_madde_b56#10",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b57#1",
+   "b": "bap-uygulama-esaslar_madde_b57#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b57#1",
+   "b": "bap-uygulama-esaslar_madde_b57#3",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b57#2",
+   "b": "bap-uygulama-esaslar_madde_b57#3",
+   "tur": "derece"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b58#1",
+   "b": "bap-uygulama-esaslar_madde_b58#10",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b58#1",
+   "b": "bap-uygulama-esaslar_madde_b58#11",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b58#1",
+   "b": "bap-uygulama-esaslar_madde_b58#12",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b58#1",
+   "b": "bap-uygulama-esaslar_madde_b58#13",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b58#1",
+   "b": "bap-uygulama-esaslar_madde_b58#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b58#1",
+   "b": "bap-uygulama-esaslar_madde_b58#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b58#1",
+   "b": "bap-uygulama-esaslar_madde_b58#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b58#1",
+   "b": "bap-uygulama-esaslar_madde_b58#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b58#1",
+   "b": "bap-uygulama-esaslar_madde_b58#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b58#1",
+   "b": "bap-uygulama-esaslar_madde_b58#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b58#2",
+   "b": "bap-uygulama-esaslar_madde_b58#10",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b58#2",
+   "b": "bap-uygulama-esaslar_madde_b58#11",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b58#2",
+   "b": "bap-uygulama-esaslar_madde_b58#12",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b58#2",
+   "b": "bap-uygulama-esaslar_madde_b58#13",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b58#2",
+   "b": "bap-uygulama-esaslar_madde_b58#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b58#2",
+   "b": "bap-uygulama-esaslar_madde_b58#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b58#2",
+   "b": "bap-uygulama-esaslar_madde_b58#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b58#2",
+   "b": "bap-uygulama-esaslar_madde_b58#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b58#2",
+   "b": "bap-uygulama-esaslar_madde_b58#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b58#6",
+   "b": "bap-uygulama-esaslar_madde_b58#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b58#8",
+   "b": "bap-uygulama-esaslar_madde_b58#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b59#1",
+   "b": "bap-uygulama-esaslar_madde_b59#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b59#1",
+   "b": "bap-uygulama-esaslar_madde_b59#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b59#2",
+   "b": "bap-uygulama-esaslar_madde_b59#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b6#1",
+   "b": "2547_madde_3#35",
+   "tur": "tanim",
+   "kanit": "yedi yıl"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b7#1",
+   "b": "bap-uygulama-esaslar_madde_b41#3",
+   "tur": "derece",
+   "kanit": "indek kapsa"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b7#1",
+   "b": "bap-uygulama-esaslar_madde_b49#13",
+   "tur": "derece",
+   "kanit": "kapsa yer"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b7#1",
+   "b": "bap-uygulama-esaslar_madde_b49#18",
+   "tur": "derece",
+   "kanit": "kapsa yer"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b7#1",
+   "b": "bap-uygulama-esaslar_madde_b49#19",
+   "tur": "derece",
+   "kanit": "kapsa yer"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b7#1",
+   "b": "bap-uygulama-esaslar_madde_b49#20",
+   "tur": "derece",
+   "kanit": "kapsa yer"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b7#1",
+   "b": "bap-uygulama-esaslar_madde_b49#21",
+   "tur": "derece",
+   "kanit": "kapsa yer"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b7#1",
+   "b": "bap-uygulama-esaslar_madde_b49#23",
+   "tur": "derece",
+   "kanit": "kapsa yer"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b7#1",
+   "b": "bap-uygulama-esaslar_madde_b49#26",
+   "tur": "derece",
+   "kanit": "kapsa yer"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b7#1",
+   "b": "bap-uygulama-esaslar_madde_b49#27",
+   "tur": "derece",
+   "kanit": "kapsa yer"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b7#1",
+   "b": "bap-uygulama-esaslar_madde_b49#33",
+   "tur": "derece",
+   "kanit": "kapsa yer"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b7#1",
+   "b": "bap-uygulama-esaslar_madde_b49#39",
+   "tur": "derece",
+   "kanit": "kapsa yer"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b7#1",
+   "b": "bap-uygulama-esaslar_madde_b49#4",
+   "tur": "derece",
+   "kanit": "kapsa yer"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b7#1",
+   "b": "bap-uygulama-esaslar_madde_b49#45",
+   "tur": "derece",
+   "kanit": "kapsa yer"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b7#1",
+   "b": "bap-uygulama-esaslar_madde_b49#46",
+   "tur": "derece",
+   "kanit": "kapsa yer"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b7#1",
+   "b": "bap-uygulama-esaslar_madde_b49#47",
+   "tur": "derece",
+   "kanit": "kapsa yer"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b7#1",
+   "b": "bap-uygulama-esaslar_madde_b49#49",
+   "tur": "derece",
+   "kanit": "kapsa yer"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b7#1",
+   "b": "bap-uygulama-esaslar_madde_b49#5",
+   "tur": "derece",
+   "kanit": "kapsa yer"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b7#1",
+   "b": "bap-uygulama-esaslar_madde_b49#51",
+   "tur": "derece",
+   "kanit": "kapsa yer"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b7#1",
+   "b": "bap-uygulama-esaslar_madde_b49#52",
+   "tur": "derece",
+   "kanit": "kapsa yer"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b7#1",
+   "b": "bap-uygulama-esaslar_madde_b49#6",
+   "tur": "derece",
+   "kanit": "kapsa yer"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b7#1",
+   "b": "bap-uygulama-esaslar_madde_b49#8",
+   "tur": "derece",
+   "kanit": "kapsa yer"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b8#1",
+   "b": "bap-uygulama-esaslar_madde_b8#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b8#1",
+   "b": "bap-uygulama-esaslar_madde_b8#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b8#1",
+   "b": "bap-uygulama-esaslar_madde_b8#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b8#1",
+   "b": "bap-uygulama-esaslar_madde_b8#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b8#2",
+   "b": "bap-uygulama-esaslar_madde_b8#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "bap-uygulama-esaslar_madde_b8#3",
+   "b": "bap-uygulama-esaslar_madde_b8#5",
+   "tur": "paralel"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "BAP",

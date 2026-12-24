@@ -685,7 +685,101 @@
    "sorular": []
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "yurt-komisyonu-yonerge_madde_10#1",
+   "b": "yurt-komisyonu-yonerge_madde_10#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "yurt-komisyonu-yonerge_madde_10#1",
+   "b": "yurt-komisyonu-yonerge_madde_10#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "yurt-komisyonu-yonerge_madde_10#2",
+   "b": "yurt-komisyonu-yonerge_madde_10#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-komisyonu-yonerge_madde_11#1",
+   "b": "yurt-komisyonu-yonerge_madde_11#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-komisyonu-yonerge_madde_11#1",
+   "b": "yurt-komisyonu-yonerge_madde_11#3",
+   "tur": "derece"
+  },
+  {
+   "a": "yurt-komisyonu-yonerge_madde_2#1",
+   "b": "yurt-komisyonu-yonerge_madde_4#1",
+   "tur": "tanim",
+   "kanit": "öğren yurtl"
+  },
+  {
+   "a": "yurt-komisyonu-yonerge_madde_4#4",
+   "b": "yurt-komisyonu-yonerge_madde_4#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-komisyonu-yonerge_madde_4#5",
+   "b": "yurt-komisyonu-yonerge_madde_4#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-komisyonu-yonerge_madde_5#1",
+   "b": "yurt-komisyonu-yonerge_madde_5#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-komisyonu-yonerge_madde_5#2",
+   "b": "yurt-komisyonu-yonerge_madde_5#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-komisyonu-yonerge_madde_6#7",
+   "b": "yurt-komisyonu-yonerge_madde_9#3",
+   "tur": "sonraki",
+   "kanit": "yazıl rapor"
+  },
+  {
+   "a": "yurt-komisyonu-yonerge_madde_7#1",
+   "b": "yurt-komisyonu-yonerge_madde_7#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-komisyonu-yonerge_madde_7#1",
+   "b": "yurt-komisyonu-yonerge_madde_7#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-komisyonu-yonerge_madde_7#2",
+   "b": "yurt-komisyonu-yonerge_madde_7#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-komisyonu-yonerge_madde_7#3",
+   "b": "yurt-komisyonu-yonerge_madde_7#4",
+   "tur": "derece"
+  },
+  {
+   "a": "yurt-komisyonu-yonerge_madde_7#4",
+   "b": "yurt-komisyonu-yonerge_madde_7#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-komisyonu-yonerge_madde_7#5",
+   "b": "yurt-komisyonu-yonerge_madde_7#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-komisyonu-yonerge_madde_7#7",
+   "b": "yurt-komisyonu-yonerge_madde_11#2",
+   "tur": "paralel",
+   "kanit": "rektö sunul"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "ITÜ öğrenci yurtları",

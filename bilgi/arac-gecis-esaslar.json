@@ -990,7 +990,443 @@
    ]
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "arac-gecis-esaslar_madde_1#1",
+   "b": "arac-gecis-esaslar_madde_1#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_1#1",
+   "b": "arac-gecis-esaslar_madde_1#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_1#1",
+   "b": "arac-gecis-esaslar_madde_1#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_1#3",
+   "b": "arac-gecis-esaslar_madde_3#1",
+   "tur": "derece",
+   "kanit": "abone yaptı"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_1#5",
+   "b": "arac-gecis-esaslar_madde_1#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2#1",
+   "b": "arac-gecis-esaslar_madde_b0#2",
+   "tur": "sonraki",
+   "kanit": "rektö gelen"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2#2",
+   "b": "arac-gecis-esaslar_madde_2#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2#2",
+   "b": "arac-gecis-esaslar_madde_3#10",
+   "tur": "sonraki",
+   "kanit": "eşini birin"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2#4",
+   "b": "arac-gecis-esaslar_madde_2.1#22",
+   "tur": "tanim",
+   "kanit": "ücret park"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2#4",
+   "b": "arac-gecis-esaslar_madde_2.1#23",
+   "tur": "tanim",
+   "kanit": "ücret park"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2.1#1",
+   "b": "arac-gecis-esaslar_madde_2.1#22",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2.1#1",
+   "b": "arac-gecis-esaslar_madde_2.1#23",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2.1#10",
+   "b": "arac-gecis-esaslar_madde_2.1#22",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2.1#10",
+   "b": "arac-gecis-esaslar_madde_3#11",
+   "tur": "paralel",
+   "kanit": "fayda isted"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2.1#10",
+   "b": "arac-gecis-esaslar_madde_3#12",
+   "tur": "paralel",
+   "kanit": "üzeri abone"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2.1#11",
+   "b": "arac-gecis-esaslar_madde_2.1#22",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2.1#12",
+   "b": "arac-gecis-esaslar_madde_2.1#22",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2.1#13",
+   "b": "arac-gecis-esaslar_madde_2.1#22",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2.1#13",
+   "b": "arac-gecis-esaslar_madde_4.7#3",
+   "tur": "paralel",
+   "kanit": "yenil koşul"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2.1#14",
+   "b": "arac-gecis-esaslar_madde_2.1#22",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2.1#15",
+   "b": "arac-gecis-esaslar_madde_2.1#22",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2.1#16",
+   "b": "arac-gecis-esaslar_madde_2.1#22",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2.1#17",
+   "b": "arac-gecis-esaslar_madde_2.1#22",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2.1#18",
+   "b": "arac-gecis-esaslar_madde_2.1#22",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2.1#19",
+   "b": "arac-gecis-esaslar_madde_2.1#22",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2.1#20",
+   "b": "arac-gecis-esaslar_madde_2.1#22",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2.1#21",
+   "b": "arac-gecis-esaslar_madde_2.1#22",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2.1#3",
+   "b": "arac-gecis-esaslar_madde_2.1#22",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2.1#4",
+   "b": "arac-gecis-esaslar_madde_2.1#22",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2.1#5",
+   "b": "arac-gecis-esaslar_madde_2.1#22",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2.1#6",
+   "b": "arac-gecis-esaslar_madde_2.1#22",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2.1#7",
+   "b": "arac-gecis-esaslar_madde_2.1#22",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2.1#8",
+   "b": "arac-gecis-esaslar_madde_2.1#22",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2.1#9",
+   "b": "arac-gecis-esaslar_madde_2.1#22",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_2.1#9",
+   "b": "arac-gecis-esaslar_madde_3#2",
+   "tur": "paralel",
+   "kanit": "ücret otopa"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_3#1",
+   "b": "arac-gecis-esaslar_madde_3#13",
+   "tur": "tanim"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_3#1",
+   "b": "arac-gecis-esaslar_madde_3#2",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_3#1",
+   "b": "arac-gecis-esaslar_madde_3#3",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_3#1",
+   "b": "arac-gecis-esaslar_madde_3#4",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_3#1",
+   "b": "arac-gecis-esaslar_madde_3#5",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_3#1",
+   "b": "arac-gecis-esaslar_madde_3#6",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_3#1",
+   "b": "arac-gecis-esaslar_madde_3#7",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_3#1",
+   "b": "arac-gecis-esaslar_madde_3#8",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_3#1",
+   "b": "arac-gecis-esaslar_madde_3#9",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_3#10",
+   "b": "arac-gecis-esaslar_madde_2#3",
+   "tur": "sonraki",
+   "kanit": "aracı itü"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_3#10",
+   "b": "arac-gecis-esaslar_madde_3#13",
+   "tur": "tanim"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_3#11",
+   "b": "arac-gecis-esaslar_madde_3#13",
+   "tur": "tanim"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_3#12",
+   "b": "arac-gecis-esaslar_madde_3#13",
+   "tur": "tanim"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_3#2",
+   "b": "arac-gecis-esaslar_madde_3#13",
+   "tur": "tanim"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_3#3",
+   "b": "arac-gecis-esaslar_madde_3#13",
+   "tur": "tanim"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_3#4",
+   "b": "arac-gecis-esaslar_madde_3#13",
+   "tur": "tanim"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_3#5",
+   "b": "arac-gecis-esaslar_madde_3#13",
+   "tur": "tanim"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_3#6",
+   "b": "arac-gecis-esaslar_madde_3#13",
+   "tur": "tanim"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_3#7",
+   "b": "arac-gecis-esaslar_madde_3#13",
+   "tur": "tanim"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_3#8",
+   "b": "arac-gecis-esaslar_madde_2.1#12",
+   "tur": "paralel",
+   "kanit": "itü geliş"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_3#8",
+   "b": "arac-gecis-esaslar_madde_3#13",
+   "tur": "tanim"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_3#9",
+   "b": "arac-gecis-esaslar_madde_3#13",
+   "tur": "tanim"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_4#1",
+   "b": "arac-gecis-esaslar_madde_4#2",
+   "tur": "paralel"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_4#10",
+   "b": "arac-gecis-esaslar_madde_4#13",
+   "tur": "tanim"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_4#11",
+   "b": "arac-gecis-esaslar_madde_4#10",
+   "tur": "paralel"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_4#11",
+   "b": "arac-gecis-esaslar_madde_4#9",
+   "tur": "paralel"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_4#13",
+   "b": "arac-gecis-esaslar_madde_4#14",
+   "tur": "sonraki"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_4#14",
+   "b": "arac-gecis-esaslar_madde_4#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_4#16",
+   "b": "arac-gecis-esaslar_madde_4#17",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_4#16",
+   "b": "arac-gecis-esaslar_madde_4#18",
+   "tur": "paralel"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_4#17",
+   "b": "arac-gecis-esaslar_madde_4#18",
+   "tur": "paralel"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_4#19",
+   "b": "arac-gecis-esaslar_madde_4#20",
+   "tur": "derece"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_4#20",
+   "b": "arac-gecis-esaslar_madde_4#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_4#21",
+   "b": "arac-gecis-esaslar_madde_4#22",
+   "tur": "sonraki"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_4#23",
+   "b": "arac-gecis-esaslar_madde_4#1",
+   "tur": "istisna"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_4#23",
+   "b": "arac-gecis-esaslar_madde_4#19",
+   "tur": "istisna"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_4#23",
+   "b": "arac-gecis-esaslar_madde_4#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_4#23",
+   "b": "arac-gecis-esaslar_madde_4#20",
+   "tur": "istisna"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_4#23",
+   "b": "arac-gecis-esaslar_madde_4#24",
+   "tur": "sonraki"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_4#25",
+   "b": "arac-gecis-esaslar_madde_4#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_4#4",
+   "b": "arac-gecis-esaslar_madde_4#1",
+   "tur": "istisna"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_4#4",
+   "b": "arac-gecis-esaslar_madde_4#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_4#4",
+   "b": "arac-gecis-esaslar_madde_4#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_4#8",
+   "b": "arac-gecis-esaslar_madde_4#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_4#8",
+   "b": "arac-gecis-esaslar_madde_4#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_b0#3",
+   "b": "arac-gecis-esaslar_madde_4#24",
+   "tur": "tanim",
+   "kanit": "kim itu"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_b0#8",
+   "b": "arac-gecis-esaslar_madde_2#4",
+   "tur": "tanim",
+   "kanit": "ücret park"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_b0#8",
+   "b": "arac-gecis-esaslar_madde_2.1#22",
+   "tur": "tanim",
+   "kanit": "ücret park"
+  },
+  {
+   "a": "arac-gecis-esaslar_madde_b0#8",
+   "b": "arac-gecis-esaslar_madde_2.1#23",
+   "tur": "tanim",
+   "kanit": "ücret park"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "ITÜ çalışanları ve misafirleri",

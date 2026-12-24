@@ -1,7 +1,14 @@
 {
  "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ KORUMA VE GÜVENLİK MÜDÜRLÜĞÜ KORUMA VE GÜVENLİK YÖNERGESİ",
  "maddeler": {},
- "baglar": [],
+ "baglar": [
+  {
+   "a": "guvenlik-yonerge_madde_44",
+   "b": "guvenlik-yonerge_madde_3",
+   "tur": "atif",
+   "alinti": "Bu Yönerge ile düzenlenmeyen hususlarda, 3. Maddede belirtilen mevzuat hükümleri geçerlidir."
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "İTÜ Koruma ve Güvenlik Müdürlüğü personeli",

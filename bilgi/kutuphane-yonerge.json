@@ -5456,7 +5456,2013 @@
    "sorular": []
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "kutuphane-yonerge_madde_1#1",
+   "b": "kutuphane-yonerge_madde_1#10",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1#1",
+   "b": "kutuphane-yonerge_madde_3.2#1",
+   "tur": "tanim",
+   "kanit": "bilim faali"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1#10",
+   "b": "kutuphane-yonerge_madde_3.2#1",
+   "tur": "tanim",
+   "kanit": "bilim faali"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1#10",
+   "b": "kutuphane-yonerge_madde_m4#1",
+   "tur": "tanim",
+   "kanit": "kütüp hizme"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1#2",
+   "b": "kutuphane-yonerge_madde_1#10",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1#3",
+   "b": "kutuphane-yonerge_madde_1#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1#4",
+   "b": "kutuphane-yonerge_madde_1#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1#5",
+   "b": "kutuphane-yonerge_madde_1#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1#6",
+   "b": "kutuphane-yonerge_madde_1#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1#7",
+   "b": "kutuphane-yonerge_madde_1#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1#8",
+   "b": "kutuphane-yonerge_madde_1#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1#9",
+   "b": "kutuphane-yonerge_madde_1#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.1#1",
+   "b": "kutuphane-yonerge_madde_1.1#17",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.1#1",
+   "b": "kutuphane-yonerge_madde_1.1#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.1#10",
+   "b": "kutuphane-yonerge_madde_m4#15",
+   "tur": "paralel",
+   "kanit": "sorum tutul"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.1#11",
+   "b": "kutuphane-yonerge_madde_m4#12",
+   "tur": "paralel",
+   "kanit": "kütüp girer"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.1#12",
+   "b": "kutuphane-yonerge_madde_1.1#19",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.1#12",
+   "b": "kutuphane-yonerge_madde_m6#56",
+   "tur": "paralel",
+   "kanit": "kütüp dışın"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.1#14",
+   "b": "kutuphane-yonerge_madde_m4#13",
+   "tur": "paralel",
+   "kanit": "kamer fotoğ"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.1#15",
+   "b": "kutuphane-yonerge_madde_m4#16",
+   "tur": "paralel",
+   "kanit": "dışın grup"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.1#16",
+   "b": "kutuphane-yonerge_madde_m4#17",
+   "tur": "paralel",
+   "kanit": "uyarı başla"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.1#18",
+   "b": "kutuphane-yonerge_madde_1.1#12",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.1#2",
+   "b": "kutuphane-yonerge_madde_1.1#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.1#4",
+   "b": "kutuphane-yonerge_madde_1.1#5",
+   "tur": "derece"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.1#4",
+   "b": "kutuphane-yonerge_madde_m5#3",
+   "tur": "paralel",
+   "kanit": "itü mezun"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.1#5",
+   "b": "kutuphane-yonerge_madde_1.2.2#1",
+   "tur": "paralel",
+   "kanit": "diğer ünive"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.1#6",
+   "b": "kutuphane-yonerge_madde_m4#7",
+   "tur": "paralel",
+   "kanit": "işlem ünive"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.1#7",
+   "b": "kutuphane-yonerge_madde_1.1#13",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.1#9",
+   "b": "kutuphane-yonerge_madde_1.1#10",
+   "tur": "istisna"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.2.1#1",
+   "b": "kutuphane-yonerge_madde_1.2.1#3",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.2.1#2",
+   "b": "kutuphane-yonerge_madde_1.2.1#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.2.1#2",
+   "b": "kutuphane-yonerge_madde_3.3.2#17",
+   "tur": "istisna",
+   "kanit": "kütüp başvu"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.2.1#2",
+   "b": "kutuphane-yonerge_madde_m4#2",
+   "tur": "paralel",
+   "kanit": "perso görev"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.2.3#1",
+   "b": "kutuphane-yonerge_madde_1.1#1",
+   "tur": "istisna",
+   "kanit": "perso itü"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.2.3#1",
+   "b": "kutuphane-yonerge_madde_1.1#17",
+   "tur": "istisna",
+   "kanit": "perso itü"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.2.3#1",
+   "b": "kutuphane-yonerge_madde_1.2.1#2",
+   "tur": "sonraki",
+   "kanit": "sözle idari"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.2.3#1",
+   "b": "kutuphane-yonerge_madde_1.2.1#4",
+   "tur": "sonraki",
+   "kanit": "sözle idari"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.2.3#1",
+   "b": "kutuphane-yonerge_madde_m5#2",
+   "tur": "sonraki",
+   "kanit": "elema idari"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.2.4#1",
+   "b": "kutuphane-yonerge_madde_1.2.4#7",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.2.4#1",
+   "b": "kutuphane-yonerge_madde_m6#38",
+   "tur": "tanim",
+   "kanit": "emekl istif"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.2.4#1",
+   "b": "kutuphane-yonerge_madde_m6#9",
+   "tur": "tanim",
+   "kanit": "emekl istif"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.2.4#2",
+   "b": "kutuphane-yonerge_madde_1.2.4#8",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.2.4#3",
+   "b": "kutuphane-yonerge_madde_1.2.4#9",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.2.4#4",
+   "b": "kutuphane-yonerge_madde_1.2.4#10",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.2.4#5",
+   "b": "kutuphane-yonerge_madde_1.2.4#11",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_1.2.4#6",
+   "b": "kutuphane-yonerge_madde_1.2.4#12",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.1#1",
+   "b": "kutuphane-yonerge_madde_2.1.1#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.2#2",
+   "b": "kutuphane-yonerge_madde_2.1.2#6",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.2#4",
+   "b": "kutuphane-yonerge_madde_2.1.2#10",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.2#4",
+   "b": "kutuphane-yonerge_madde_2.1.2#11",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.2#4",
+   "b": "kutuphane-yonerge_madde_2.1.2#12",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.2#4",
+   "b": "kutuphane-yonerge_madde_2.1.2#13",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.2#4",
+   "b": "kutuphane-yonerge_madde_2.1.2#14",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.2#4",
+   "b": "kutuphane-yonerge_madde_2.1.2#15",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.2#4",
+   "b": "kutuphane-yonerge_madde_2.1.2#8",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.2#4",
+   "b": "kutuphane-yonerge_madde_2.1.2#9",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.2#4",
+   "b": "kutuphane-yonerge_madde_2.1.3#3",
+   "tur": "paralel",
+   "kanit": "yayın dili"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.2#7",
+   "b": "kutuphane-yonerge_madde_2.1.2#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.2#7",
+   "b": "kutuphane-yonerge_madde_2.1.2#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.2#7",
+   "b": "kutuphane-yonerge_madde_2.1.2#12",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.2#7",
+   "b": "kutuphane-yonerge_madde_2.1.2#13",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.2#7",
+   "b": "kutuphane-yonerge_madde_2.1.2#14",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.2#7",
+   "b": "kutuphane-yonerge_madde_2.1.2#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.2#7",
+   "b": "kutuphane-yonerge_madde_2.1.2#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.2#7",
+   "b": "kutuphane-yonerge_madde_2.1.2#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.3#1",
+   "b": "kutuphane-yonerge_madde_2.1.3#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.3#2",
+   "b": "kutuphane-yonerge_madde_2.1.3#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.3#3",
+   "b": "kutuphane-yonerge_madde_2.1.2#11",
+   "tur": "paralel",
+   "kanit": "yayın nitel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.3#3",
+   "b": "kutuphane-yonerge_madde_2.1.2#12",
+   "tur": "paralel",
+   "kanit": "yayın konus"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.3#3",
+   "b": "kutuphane-yonerge_madde_2.1.2#13",
+   "tur": "paralel",
+   "kanit": "yayın dili"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.3#3",
+   "b": "kutuphane-yonerge_madde_2.1.2#14",
+   "tur": "paralel",
+   "kanit": "fizik özell"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.3#3",
+   "b": "kutuphane-yonerge_madde_2.1.2#8",
+   "tur": "paralel",
+   "kanit": "yayın konus"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.3#3",
+   "b": "kutuphane-yonerge_madde_2.1.3#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.3#3",
+   "b": "kutuphane-yonerge_madde_2.1.3#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.3#3",
+   "b": "kutuphane-yonerge_madde_2.1.3#7",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.3#3",
+   "b": "kutuphane-yonerge_madde_2.1.3#8",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.3#3",
+   "b": "kutuphane-yonerge_madde_2.1.3#9",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.3#4",
+   "b": "kutuphane-yonerge_madde_2.1.3#2",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.3#5",
+   "b": "kutuphane-yonerge_madde_2.1.2#8",
+   "tur": "paralel",
+   "kanit": "yayın konus"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.3#7",
+   "b": "kutuphane-yonerge_madde_2.1.2#11",
+   "tur": "paralel",
+   "kanit": "yayın nitel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.3#8",
+   "b": "kutuphane-yonerge_madde_2.1.2#13",
+   "tur": "paralel",
+   "kanit": "yayın dili"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.3#9",
+   "b": "kutuphane-yonerge_madde_2.1.2#14",
+   "tur": "paralel",
+   "kanit": "fizik özell"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.5#1",
+   "b": "kutuphane-yonerge_madde_2.1.5#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.5#1",
+   "b": "kutuphane-yonerge_madde_2.1.5#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.6#1",
+   "b": "kutuphane-yonerge_madde_2.1#1",
+   "tur": "paralel",
+   "kanit": "deste araşt"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.6#1",
+   "b": "kutuphane-yonerge_madde_m3#5",
+   "tur": "paralel",
+   "kanit": "deste araşt"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.6#10",
+   "b": "kutuphane-yonerge_madde_2.1.6#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.6#12",
+   "b": "kutuphane-yonerge_madde_2.1.6#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.6#12",
+   "b": "kutuphane-yonerge_madde_2.1.6#6",
+   "tur": "istisna"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.6#12",
+   "b": "kutuphane-yonerge_madde_2.1.6#8",
+   "tur": "istisna"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.6#12",
+   "b": "kutuphane-yonerge_madde_2.1.6#9",
+   "tur": "istisna"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.6#3",
+   "b": "kutuphane-yonerge_madde_2.1.6#6",
+   "tur": "istisna"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.6#4",
+   "b": "kutuphane-yonerge_madde_2.1.6#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.6#4",
+   "b": "kutuphane-yonerge_madde_2.1.6#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.6#4",
+   "b": "kutuphane-yonerge_madde_2.1.6#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_2.1.6#8",
+   "b": "kutuphane-yonerge_madde_2.1.6#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.1#1",
+   "b": "kutuphane-yonerge_madde_3.1#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.1#3",
+   "b": "kutuphane-yonerge_madde_3.1#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.1#3",
+   "b": "kutuphane-yonerge_madde_3.1#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.1#3",
+   "b": "kutuphane-yonerge_madde_3.3.1#6",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.1#5",
+   "b": "kutuphane-yonerge_madde_3.1#7",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2#2",
+   "b": "kutuphane-yonerge_madde_m3#8",
+   "tur": "paralel",
+   "kanit": "dolaş sağla"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.1#1",
+   "b": "kutuphane-yonerge_madde_3.2.1#9",
+   "tur": "istisna"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.1#2",
+   "b": "kutuphane-yonerge_madde_3.2.1#8",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.1#6",
+   "b": "kutuphane-yonerge_madde_3.2.1#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.1#8",
+   "b": "kutuphane-yonerge_madde_1.1#1",
+   "tur": "istisna",
+   "kanit": "elema öğren"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.1#8",
+   "b": "kutuphane-yonerge_madde_1.1#17",
+   "tur": "istisna",
+   "kanit": "elema öğren"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.1#8",
+   "b": "kutuphane-yonerge_madde_3.2.1#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.10#1",
+   "b": "kutuphane-yonerge_madde_3.2.10#11",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.10#2",
+   "b": "kutuphane-yonerge_madde_3.2.10#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.10#2",
+   "b": "kutuphane-yonerge_madde_3.2.10#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.10#5",
+   "b": "kutuphane-yonerge_madde_3.2.10#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.10#5",
+   "b": "kutuphane-yonerge_madde_3.2.10#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.10#6",
+   "b": "kutuphane-yonerge_madde_3.2.10#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.10#7",
+   "b": "kutuphane-yonerge_madde_1.2.4#4",
+   "tur": "derece",
+   "kanit": "alan kulla"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.10#7",
+   "b": "kutuphane-yonerge_madde_3.2.10#8",
+   "tur": "derece"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.10#9",
+   "b": "kutuphane-yonerge_madde_m6#33",
+   "tur": "sonraki",
+   "kanit": "cezal daire"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.2#1",
+   "b": "kutuphane-yonerge_madde_3.2.2#7",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.2#2",
+   "b": "kutuphane-yonerge_madde_3.2.2#8",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.2#2",
+   "b": "kutuphane-yonerge_madde_3.3.1#9",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.2#3",
+   "b": "kutuphane-yonerge_madde_3.2.2#9",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.2#3",
+   "b": "kutuphane-yonerge_madde_3.3.1#10",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.2#3",
+   "b": "kutuphane-yonerge_madde_m6#16",
+   "tur": "derece",
+   "kanit": "lisan oktor"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.2#3",
+   "b": "kutuphane-yonerge_madde_m6#42",
+   "tur": "derece",
+   "kanit": "lisan oktor"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.2#4",
+   "b": "kutuphane-yonerge_madde_3.2.2#10",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.2#4",
+   "b": "kutuphane-yonerge_madde_3.3.1#10",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.2#5",
+   "b": "kutuphane-yonerge_madde_3.2.2#11",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.2#5",
+   "b": "kutuphane-yonerge_madde_m6#18",
+   "tur": "paralel",
+   "kanit": "sadec öğret"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.2#6",
+   "b": "kutuphane-yonerge_madde_3.2.2#12",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.2#6",
+   "b": "kutuphane-yonerge_madde_3.2.3#13",
+   "tur": "paralel",
+   "kanit": "süres değiş"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.2#6",
+   "b": "kutuphane-yonerge_madde_m6#29",
+   "tur": "paralel",
+   "kanit": "süres değiş"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.3#7",
+   "b": "kutuphane-yonerge_madde_m6#25",
+   "tur": "paralel",
+   "kanit": "saat uzatm"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.4#1",
+   "b": "kutuphane-yonerge_madde_3.4.2#4",
+   "tur": "istisna",
+   "kanit": "uzatm işlem"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.4#1",
+   "b": "kutuphane-yonerge_madde_3.7.4#4",
+   "tur": "istisna",
+   "kanit": "uzatm işlem"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.4#2",
+   "b": "kutuphane-yonerge_madde_3.2.4#3",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.4#2",
+   "b": "kutuphane-yonerge_madde_3.2.4#4",
+   "tur": "istisna"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.4#2",
+   "b": "kutuphane-yonerge_madde_3.2.4#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.4#2",
+   "b": "kutuphane-yonerge_madde_3.2.4#6",
+   "tur": "istisna"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.4#2",
+   "b": "kutuphane-yonerge_madde_3.2.4#7",
+   "tur": "istisna"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.4#2",
+   "b": "kutuphane-yonerge_madde_3.4.2#4",
+   "tur": "istisna",
+   "kanit": "uzatm işlem"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.4#2",
+   "b": "kutuphane-yonerge_madde_3.7.4#4",
+   "tur": "istisna",
+   "kanit": "uzatm işlem"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.4#3",
+   "b": "kutuphane-yonerge_madde_3.2.4#4",
+   "tur": "istisna"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.4#3",
+   "b": "kutuphane-yonerge_madde_3.2.4#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.4#3",
+   "b": "kutuphane-yonerge_madde_3.2.4#6",
+   "tur": "istisna"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.4#3",
+   "b": "kutuphane-yonerge_madde_3.2.4#7",
+   "tur": "istisna"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.4#3",
+   "b": "kutuphane-yonerge_madde_3.4.2#4",
+   "tur": "istisna",
+   "kanit": "uzatm işlem"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.4#3",
+   "b": "kutuphane-yonerge_madde_3.7.4#4",
+   "tur": "istisna",
+   "kanit": "uzatm işlem"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.4#5",
+   "b": "kutuphane-yonerge_madde_3.2.4#6",
+   "tur": "derece"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.4#5",
+   "b": "kutuphane-yonerge_madde_3.2.4#7",
+   "tur": "derece"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.5#1",
+   "b": "kutuphane-yonerge_madde_3.2.5#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.5#1",
+   "b": "kutuphane-yonerge_madde_3.3.2#15",
+   "tur": "paralel",
+   "kanit": "halle iade"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.6#1",
+   "b": "kutuphane-yonerge_madde_3.2.6#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.6#2",
+   "b": "kutuphane-yonerge_madde_3.2.6#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.6#4",
+   "b": "kutuphane-yonerge_madde_3.3.1#22",
+   "tur": "istisna",
+   "kanit": "limit üzeri"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.6#5",
+   "b": "kutuphane-yonerge_madde_3.2.6#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.6#6",
+   "b": "kutuphane-yonerge_madde_3.2.6#8",
+   "tur": "derece"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.7#1",
+   "b": "kutuphane-yonerge_madde_3.2.7#17",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.7#10",
+   "b": "kutuphane-yonerge_madde_3.2.7#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.7#11",
+   "b": "kutuphane-yonerge_madde_3.2.7#12",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.7#12",
+   "b": "kutuphane-yonerge_madde_3.2.7#13",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.7#13",
+   "b": "kutuphane-yonerge_madde_3.2.7#14",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.7#16",
+   "b": "kutuphane-yonerge_madde_3.2.5#1",
+   "tur": "paralel",
+   "kanit": "yayın geri"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.7#16",
+   "b": "kutuphane-yonerge_madde_3.2.5#2",
+   "tur": "sonraki",
+   "kanit": "geri çağır"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.7#16",
+   "b": "kutuphane-yonerge_madde_3.3.2#15",
+   "tur": "paralel",
+   "kanit": "bekle yayın"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.7#19",
+   "b": "kutuphane-yonerge_madde_3.2.7#14",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.7#19",
+   "b": "kutuphane-yonerge_madde_3.2.7#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.7#19",
+   "b": "kutuphane-yonerge_madde_3.2.7#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.7#2",
+   "b": "kutuphane-yonerge_madde_3.2.7#20",
+   "tur": "istisna"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.7#2",
+   "b": "kutuphane-yonerge_madde_3.2.7#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.7#4",
+   "b": "kutuphane-yonerge_madde_3.2.7#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.7#5",
+   "b": "kutuphane-yonerge_madde_3.2.7#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.7#6",
+   "b": "kutuphane-yonerge_madde_3.2.7#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.7#7",
+   "b": "kutuphane-yonerge_madde_3.2.7#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.7#8",
+   "b": "kutuphane-yonerge_madde_3.2.7#14",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.7#9",
+   "b": "kutuphane-yonerge_madde_3.2.7#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.8#1",
+   "b": "kutuphane-yonerge_madde_3.2.8#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.8#1",
+   "b": "kutuphane-yonerge_madde_m6#58",
+   "tur": "tanim",
+   "kanit": "iade etmek"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.9#1",
+   "b": "kutuphane-yonerge_madde_3.2.9#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.9#3",
+   "b": "kutuphane-yonerge_madde_3.2.9#10",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.9#5",
+   "b": "kutuphane-yonerge_madde_3.2.9#6",
+   "tur": "derece"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.9#7",
+   "b": "kutuphane-yonerge_madde_3.2.9#11",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.2.9#9",
+   "b": "kutuphane-yonerge_madde_3.4.2#13",
+   "tur": "paralel",
+   "kanit": "tl gecik"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3#1",
+   "b": "kutuphane-yonerge_madde_3.3.1#2",
+   "tur": "tanim",
+   "kanit": "itü öğret"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3#1",
+   "b": "kutuphane-yonerge_madde_3.3.1#3",
+   "tur": "tanim",
+   "kanit": "itü öğret"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3#1",
+   "b": "kutuphane-yonerge_madde_3.3.1#4",
+   "tur": "tanim",
+   "kanit": "itü öğret"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.1#1",
+   "b": "kutuphane-yonerge_madde_3.3.1#29",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.1#11",
+   "b": "kutuphane-yonerge_madde_3.3.1#13",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.1#11",
+   "b": "kutuphane-yonerge_madde_3.3.1#16",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.1#13",
+   "b": "kutuphane-yonerge_madde_3.3.1#16",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.1#13",
+   "b": "kutuphane-yonerge_madde_3.3.1#30",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.1#14",
+   "b": "kutuphane-yonerge_madde_3.3.1#15",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.1#17",
+   "b": "kutuphane-yonerge_madde_3.2.7#18",
+   "tur": "paralel",
+   "kanit": "adres bildi"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.1#18",
+   "b": "kutuphane-yonerge_madde_3.3.1#19",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.1#19",
+   "b": "kutuphane-yonerge_madde_3.2.10#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.1#19",
+   "b": "kutuphane-yonerge_madde_3.2.10#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.1#2",
+   "b": "kutuphane-yonerge_madde_3.3.1#3",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.1#2",
+   "b": "kutuphane-yonerge_madde_3.3.1#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.1#20",
+   "b": "kutuphane-yonerge_madde_3.3.1#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.1#22",
+   "b": "kutuphane-yonerge_madde_3.3.1#23",
+   "tur": "derece"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.1#24",
+   "b": "kutuphane-yonerge_madde_3.3.1#28",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.1#24",
+   "b": "kutuphane-yonerge_madde_3.3.2#19",
+   "tur": "paralel",
+   "kanit": "doğac tüm"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.1#25",
+   "b": "kutuphane-yonerge_madde_3.3.1#26",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.1#25",
+   "b": "kutuphane-yonerge_madde_3.3.1#27",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.1#26",
+   "b": "kutuphane-yonerge_madde_3.3.1#27",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.1#27",
+   "b": "kutuphane-yonerge_madde_3.3.1#28",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.1#29",
+   "b": "kutuphane-yonerge_madde_3.3.1#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.1#29",
+   "b": "kutuphane-yonerge_madde_3.3.1#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.1#29",
+   "b": "kutuphane-yonerge_madde_3.3.1#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.1#3",
+   "b": "kutuphane-yonerge_madde_3.3.1#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.1#30",
+   "b": "kutuphane-yonerge_madde_3.3.1#11",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.1#5",
+   "b": "kutuphane-yonerge_madde_3.3.1#12",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.1#7",
+   "b": "kutuphane-yonerge_madde_3.3.1#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.1#7",
+   "b": "kutuphane-yonerge_madde_3.3.1#13",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.2#1",
+   "b": "kutuphane-yonerge_madde_3.3.1#18",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.2#1",
+   "b": "kutuphane-yonerge_madde_3.3.1#2",
+   "tur": "tanim",
+   "kanit": "belge sağla"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.2#1",
+   "b": "kutuphane-yonerge_madde_3.3.1#29",
+   "tur": "tanim",
+   "kanit": "belge sağla"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.2#1",
+   "b": "kutuphane-yonerge_madde_3.3.1#3",
+   "tur": "tanim",
+   "kanit": "belge sağla"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.2#1",
+   "b": "kutuphane-yonerge_madde_3.3.1#4",
+   "tur": "tanim",
+   "kanit": "belge sağla"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.2#1",
+   "b": "kutuphane-yonerge_madde_3.3.2#16",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.2#12",
+   "b": "kutuphane-yonerge_madde_3.3.2#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.2#14",
+   "b": "kutuphane-yonerge_madde_3.3.1#21",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.2#4",
+   "b": "kutuphane-yonerge_madde_3.3.2#17",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.2#5",
+   "b": "kutuphane-yonerge_madde_3.3.1#7",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.2#7",
+   "b": "kutuphane-yonerge_madde_3.3.2#19",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.3.2#8",
+   "b": "kutuphane-yonerge_madde_3.3.2#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.4.1#1",
+   "b": "kutuphane-yonerge_madde_3.4.1#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.4.1#2",
+   "b": "kutuphane-yonerge_madde_3.4.1#5",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.4.1#2",
+   "b": "kutuphane-yonerge_madde_3.9.5#28",
+   "tur": "tanim",
+   "kanit": "nadir eser"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.4.1#3",
+   "b": "kutuphane-yonerge_madde_3.4.1#6",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.4.1#5",
+   "b": "kutuphane-yonerge_madde_3.9.5#28",
+   "tur": "tanim",
+   "kanit": "nadir eser"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.4.2#12",
+   "b": "kutuphane-yonerge_madde_3.2.10#1",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.4.2#13",
+   "b": "kutuphane-yonerge_madde_3.2.9#1",
+   "tur": "derece",
+   "kanit": "zaman iade"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.4.2#13",
+   "b": "kutuphane-yonerge_madde_3.2.9#11",
+   "tur": "derece",
+   "kanit": "tl gecik"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.4.2#15",
+   "b": "kutuphane-yonerge_madde_3.3.2#10",
+   "tur": "istisna",
+   "kanit": "ayırt işlem"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.4.2#17",
+   "b": "kutuphane-yonerge_madde_3.4.2#16",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.4.2#18",
+   "b": "kutuphane-yonerge_madde_3.4.2#19",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.4.2#4",
+   "b": "kutuphane-yonerge_madde_3.2.4#4",
+   "tur": "istisna",
+   "kanit": "uzatm işlem"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.4.2#4",
+   "b": "kutuphane-yonerge_madde_3.2.4#7",
+   "tur": "istisna",
+   "kanit": "uzatm işlem"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.4.2#4",
+   "b": "kutuphane-yonerge_madde_3.7.4#4",
+   "tur": "istisna",
+   "kanit": "uzatm işlem"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.1#1",
+   "b": "kutuphane-yonerge_madde_3.7.1#10",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.1#2",
+   "b": "kutuphane-yonerge_madde_3.7.1#11",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.1#3",
+   "b": "kutuphane-yonerge_madde_3.7.1#12",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.1#4",
+   "b": "kutuphane-yonerge_madde_3.7.1#13",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.1#5",
+   "b": "kutuphane-yonerge_madde_3.7.1#14",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.1#6",
+   "b": "kutuphane-yonerge_madde_3.7.1#15",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.1#7",
+   "b": "kutuphane-yonerge_madde_3.7.1#16",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.1#8",
+   "b": "kutuphane-yonerge_madde_3.7.1#17",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.1#9",
+   "b": "kutuphane-yonerge_madde_3.7.1#18",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.2#1",
+   "b": "kutuphane-yonerge_madde_3.7.2#2",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.2#1",
+   "b": "kutuphane-yonerge_madde_3.7.2#3",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.2#1",
+   "b": "kutuphane-yonerge_madde_3.7.2#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.2#2",
+   "b": "kutuphane-yonerge_madde_3.7.2#3",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.2#2",
+   "b": "kutuphane-yonerge_madde_3.7.2#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.2#3",
+   "b": "kutuphane-yonerge_madde_3.7.2#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.3#1",
+   "b": "kutuphane-yonerge_madde_3.7.3#2",
+   "tur": "derece"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.3#1",
+   "b": "kutuphane-yonerge_madde_3.7.3#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.3#10",
+   "b": "kutuphane-yonerge_madde_3.7.3#11",
+   "tur": "derece"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.3#12",
+   "b": "kutuphane-yonerge_madde_3.7.3#13",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.3#12",
+   "b": "kutuphane-yonerge_madde_3.7.3#5",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.3#2",
+   "b": "kutuphane-yonerge_madde_3.7.3#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.3#5",
+   "b": "kutuphane-yonerge_madde_3.7.3#13",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.3#5",
+   "b": "kutuphane-yonerge_madde_3.7.3#6",
+   "tur": "istisna"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.3#7",
+   "b": "kutuphane-yonerge_madde_3.7.3#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.4#1",
+   "b": "kutuphane-yonerge_madde_3.7.4#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.4#1",
+   "b": "kutuphane-yonerge_madde_3.7.4#5",
+   "tur": "istisna"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.4#10",
+   "b": "kutuphane-yonerge_madde_3.7.4#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.4#10",
+   "b": "kutuphane-yonerge_madde_m6#32",
+   "tur": "paralel",
+   "kanit": "zaman iade"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.4#2",
+   "b": "kutuphane-yonerge_madde_3.7.4#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.4#2",
+   "b": "kutuphane-yonerge_madde_3.7.4#5",
+   "tur": "istisna"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.4#3",
+   "b": "kutuphane-yonerge_madde_3.7.4#9",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.4#6",
+   "b": "kutuphane-yonerge_madde_3.7.4#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.4#7",
+   "b": "kutuphane-yonerge_madde_3.7.4#1",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.4#7",
+   "b": "kutuphane-yonerge_madde_3.7.4#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.4#7",
+   "b": "kutuphane-yonerge_madde_3.7.4#5",
+   "tur": "istisna"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.4#8",
+   "b": "kutuphane-yonerge_madde_3.7.4#2",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.4#8",
+   "b": "kutuphane-yonerge_madde_3.7.4#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.7.4#8",
+   "b": "kutuphane-yonerge_madde_3.7.4#5",
+   "tur": "istisna"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.8#1",
+   "b": "kutuphane-yonerge_madde_3.8#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.8#14",
+   "b": "kutuphane-yonerge_madde_m3#14",
+   "tur": "paralel",
+   "kanit": "hesap yönet"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.8#3",
+   "b": "kutuphane-yonerge_madde_3.8#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.8#3",
+   "b": "kutuphane-yonerge_madde_m3#27",
+   "tur": "tanim",
+   "kanit": "hizme tanıt"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.8#4",
+   "b": "kutuphane-yonerge_madde_3.8#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.8#5",
+   "b": "kutuphane-yonerge_madde_m3#11",
+   "tur": "tanim",
+   "kanit": "bilgi okury"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.1#1",
+   "b": "kutuphane-yonerge_madde_3.9.1#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.1#1",
+   "b": "kutuphane-yonerge_madde_3.9.1#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.3#1",
+   "b": "kutuphane-yonerge_madde_3.9.3#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.3#1",
+   "b": "kutuphane-yonerge_madde_3.9.3#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.3#2",
+   "b": "kutuphane-yonerge_madde_3.9.3#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.3#2",
+   "b": "kutuphane-yonerge_madde_3.9.3#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.3#2",
+   "b": "kutuphane-yonerge_madde_3.9.3#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.3#2",
+   "b": "kutuphane-yonerge_madde_3.9.3#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.3#2",
+   "b": "kutuphane-yonerge_madde_3.9.3#8",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.3#2",
+   "b": "kutuphane-yonerge_madde_3.9.3#9",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.3#3",
+   "b": "kutuphane-yonerge_madde_3.9.3#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.3#7",
+   "b": "kutuphane-yonerge_madde_3.9.3#8",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.3#7",
+   "b": "kutuphane-yonerge_madde_3.9.3#9",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.5#10",
+   "b": "kutuphane-yonerge_madde_3.9.5#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.5#11",
+   "b": "kutuphane-yonerge_madde_3.9.5#12",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.5#16",
+   "b": "kutuphane-yonerge_madde_3.9.2#6",
+   "tur": "paralel",
+   "kanit": "kütüp diğer"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.5#16",
+   "b": "kutuphane-yonerge_madde_3.9.3#5",
+   "tur": "paralel",
+   "kanit": "salon kütüp"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.5#17",
+   "b": "kutuphane-yonerge_madde_3.9.2#6",
+   "tur": "paralel",
+   "kanit": "kütüp diğer"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.5#17",
+   "b": "kutuphane-yonerge_madde_3.9.3#5",
+   "tur": "paralel",
+   "kanit": "salon kütüp"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.5#18",
+   "b": "kutuphane-yonerge_madde_3.9.2#6",
+   "tur": "paralel",
+   "kanit": "kütüp diğer"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.5#18",
+   "b": "kutuphane-yonerge_madde_3.9.3#5",
+   "tur": "paralel",
+   "kanit": "salon kütüp"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.5#19",
+   "b": "kutuphane-yonerge_madde_3.9.5#20",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.5#19",
+   "b": "kutuphane-yonerge_madde_3.9.5#23",
+   "tur": "istisna"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.5#19",
+   "b": "kutuphane-yonerge_madde_3.9.5#30",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.5#20",
+   "b": "kutuphane-yonerge_madde_3.9.5#31",
+   "tur": "istisna"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.5#22",
+   "b": "kutuphane-yonerge_madde_3.9.5#31",
+   "tur": "istisna"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.5#23",
+   "b": "kutuphane-yonerge_madde_3.9.5#31",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.5#24",
+   "b": "kutuphane-yonerge_madde_3.9.5#32",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.5#25",
+   "b": "kutuphane-yonerge_madde_3.9.5#33",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.5#26",
+   "b": "kutuphane-yonerge_madde_3.9.5#33",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.5#27",
+   "b": "kutuphane-yonerge_madde_3.9.5#33",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.5#3",
+   "b": "kutuphane-yonerge_madde_1.1#7",
+   "tur": "paralel",
+   "kanit": "hakkı yasal"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.5#3",
+   "b": "kutuphane-yonerge_madde_1.2.4#6",
+   "tur": "paralel",
+   "kanit": "zarar veren"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.5#6",
+   "b": "kutuphane-yonerge_madde_3.9.5#13",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.5#6",
+   "b": "kutuphane-yonerge_madde_3.9.5#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_3.9.5#9",
+   "b": "kutuphane-yonerge_madde_3.9.5#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m3#1",
+   "b": "kutuphane-yonerge_madde_m3#20",
+   "tur": "derece"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m3#1",
+   "b": "kutuphane-yonerge_madde_m3#21",
+   "tur": "derece"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m3#11",
+   "b": "kutuphane-yonerge_madde_m3#27",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m3#12",
+   "b": "kutuphane-yonerge_madde_m3#28",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m3#13",
+   "b": "kutuphane-yonerge_madde_m3#29",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m3#14",
+   "b": "kutuphane-yonerge_madde_m3#30",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m3#2",
+   "b": "kutuphane-yonerge_madde_m3#3",
+   "tur": "derece"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m3#20",
+   "b": "kutuphane-yonerge_madde_m3#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m3#22",
+   "b": "kutuphane-yonerge_madde_m3#23",
+   "tur": "derece"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m3#22",
+   "b": "kutuphane-yonerge_madde_m3#24",
+   "tur": "derece"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m3#22",
+   "b": "kutuphane-yonerge_madde_m3#25",
+   "tur": "derece"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m3#22",
+   "b": "kutuphane-yonerge_madde_m3#26",
+   "tur": "derece"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m3#23",
+   "b": "kutuphane-yonerge_madde_m3#24",
+   "tur": "derece"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m3#23",
+   "b": "kutuphane-yonerge_madde_m3#25",
+   "tur": "derece"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m3#23",
+   "b": "kutuphane-yonerge_madde_m3#26",
+   "tur": "derece"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m3#24",
+   "b": "kutuphane-yonerge_madde_m3#25",
+   "tur": "derece"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m3#24",
+   "b": "kutuphane-yonerge_madde_m3#26",
+   "tur": "derece"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m3#25",
+   "b": "kutuphane-yonerge_madde_m3#26",
+   "tur": "derece"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m3#4",
+   "b": "kutuphane-yonerge_madde_m3#25",
+   "tur": "derece"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m3#4",
+   "b": "kutuphane-yonerge_madde_m3#26",
+   "tur": "derece"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m3#5",
+   "b": "kutuphane-yonerge_madde_2.1#1",
+   "tur": "paralel",
+   "kanit": "kulla sosya"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m3#5",
+   "b": "kutuphane-yonerge_madde_2.1#3",
+   "tur": "paralel",
+   "kanit": "abone bağış"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m3#9",
+   "b": "kutuphane-yonerge_madde_3.3.1#1",
+   "tur": "paralel",
+   "kanit": "kayna yurt"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m3#9",
+   "b": "kutuphane-yonerge_madde_3.3.1#29",
+   "tur": "paralel",
+   "kanit": "belge sağla"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m4#17",
+   "b": "kutuphane-yonerge_madde_3.2.1#4",
+   "tur": "sonraki",
+   "kanit": "kütüp kapan"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m4#19",
+   "b": "kutuphane-yonerge_madde_m4#21",
+   "tur": "derece"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m4#20",
+   "b": "kutuphane-yonerge_madde_3.3.1#20",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m4#6",
+   "b": "kutuphane-yonerge_madde_m4#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m4#9",
+   "b": "kutuphane-yonerge_madde_m4#19",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m5#2",
+   "b": "kutuphane-yonerge_madde_1.1#1",
+   "tur": "tanim",
+   "kanit": "kütüp üye"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m5#2",
+   "b": "kutuphane-yonerge_madde_1.1#17",
+   "tur": "tanim",
+   "kanit": "kütüp üye"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m5#2",
+   "b": "kutuphane-yonerge_madde_3.3.1#29",
+   "tur": "tanim"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m5#2",
+   "b": "kutuphane-yonerge_madde_m5#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m5#2",
+   "b": "kutuphane-yonerge_madde_m5#4",
+   "tur": "istisna"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m5#4",
+   "b": "kutuphane-yonerge_madde_m5#3",
+   "tur": "paralel",
+   "kanit": "elema misaf"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m6#1",
+   "b": "kutuphane-yonerge_madde_m6#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m6#1",
+   "b": "kutuphane-yonerge_madde_m6#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m6#10",
+   "b": "kutuphane-yonerge_madde_m6#39",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m6#2",
+   "b": "kutuphane-yonerge_madde_m6#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m6#32",
+   "b": "kutuphane-yonerge_madde_m6#33",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m6#32",
+   "b": "kutuphane-yonerge_madde_m6#36",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m6#33",
+   "b": "kutuphane-yonerge_madde_m6#34",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m6#34",
+   "b": "kutuphane-yonerge_madde_m6#35",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m6#4",
+   "b": "kutuphane-yonerge_madde_m6#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m6#41",
+   "b": "kutuphane-yonerge_madde_m6#45",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m6#42",
+   "b": "kutuphane-yonerge_madde_m6#46",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m6#43",
+   "b": "kutuphane-yonerge_madde_m6#47",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m6#44",
+   "b": "kutuphane-yonerge_madde_m6#49",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m6#50",
+   "b": "kutuphane-yonerge_madde_m6#57",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m6#51",
+   "b": "kutuphane-yonerge_madde_m6#52",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m6#53",
+   "b": "kutuphane-yonerge_madde_3.3.2#12",
+   "tur": "tanim",
+   "kanit": "çıkar uygun"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m6#53",
+   "b": "kutuphane-yonerge_madde_m6#54",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m6#54",
+   "b": "kutuphane-yonerge_madde_m6#55",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m6#56",
+   "b": "kutuphane-yonerge_madde_m6#57",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m6#57",
+   "b": "kutuphane-yonerge_madde_3.3.1#18",
+   "tur": "istisna"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m6#59",
+   "b": "kutuphane-yonerge_madde_3.2.10#5",
+   "tur": "derece"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m6#59",
+   "b": "kutuphane-yonerge_madde_m6#60",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m6#6",
+   "b": "kutuphane-yonerge_madde_m6#36",
+   "tur": "sonraki"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m6#61",
+   "b": "kutuphane-yonerge_madde_3.3.1#24",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m6#61",
+   "b": "kutuphane-yonerge_madde_3.3.1#28",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m6#7",
+   "b": "kutuphane-yonerge_madde_m6#37",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m6#8",
+   "b": "kutuphane-yonerge_madde_m6#12",
+   "tur": "paralel"
+  },
+  {
+   "a": "kutuphane-yonerge_madde_m6#9",
+   "b": "kutuphane-yonerge_madde_m6#38",
+   "tur": "paralel"
+  }
+ ],
  "profil": {
   "genel": true,
   "grup": "tüm itü öğrencileri",

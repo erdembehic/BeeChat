@@ -1461,7 +1461,448 @@
    ]
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "trafik-yonerge_madde_3",
+   "b": "trafik-yonerge_madde_7",
+   "tur": "atif",
+   "alinti": "7.maddede belirlenmiş kişilerin, yerleşkeye özel araçları ile girişi ve otopark kullanımı, güvenlik ve giriş kontrolü sağlamak amacı ile Kart İşlem Merkezince verilen, aracın, araç tanıma sistemince tanınmasını sağlayan ve aracın ön camına yapıştırılması gereken etiketi, Misafir Araç Giriş Kartı: Ar"
+  },
+  {
+   "a": "trafik-yonerge_madde_11#1",
+   "b": "trafik-yonerge_madde_8#11",
+   "tur": "derece",
+   "kanit": "kural ihlal"
+  },
+  {
+   "a": "trafik-yonerge_madde_3#1",
+   "b": "trafik-yonerge_madde_3#12",
+   "tur": "tanim"
+  },
+  {
+   "a": "trafik-yonerge_madde_3#1",
+   "b": "trafik-yonerge_madde_3#14",
+   "tur": "tanim"
+  },
+  {
+   "a": "trafik-yonerge_madde_3#1",
+   "b": "trafik-yonerge_madde_3#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "trafik-yonerge_madde_3#10",
+   "b": "trafik-yonerge_madde_3#11",
+   "tur": "derece"
+  },
+  {
+   "a": "trafik-yonerge_madde_3#12",
+   "b": "trafik-yonerge_madde_3#14",
+   "tur": "paralel"
+  },
+  {
+   "a": "trafik-yonerge_madde_3#4",
+   "b": "trafik-yonerge_madde_7#2",
+   "tur": "tanim",
+   "kanit": "atıf"
+  },
+  {
+   "a": "trafik-yonerge_madde_3#4",
+   "b": "trafik-yonerge_madde_7#3",
+   "tur": "tanim",
+   "kanit": "atıf"
+  },
+  {
+   "a": "trafik-yonerge_madde_3#4",
+   "b": "trafik-yonerge_madde_7#4",
+   "tur": "tanim",
+   "kanit": "atıf"
+  },
+  {
+   "a": "trafik-yonerge_madde_3#4",
+   "b": "trafik-yonerge_madde_7#5",
+   "tur": "tanim",
+   "kanit": "atıf"
+  },
+  {
+   "a": "trafik-yonerge_madde_3#4",
+   "b": "trafik-yonerge_madde_7#6",
+   "tur": "tanim",
+   "kanit": "atıf"
+  },
+  {
+   "a": "trafik-yonerge_madde_3#4",
+   "b": "trafik-yonerge_madde_7#8",
+   "tur": "tanim",
+   "kanit": "atıf"
+  },
+  {
+   "a": "trafik-yonerge_madde_3#4",
+   "b": "trafik-yonerge_madde_7#9",
+   "tur": "tanim",
+   "kanit": "atıf"
+  },
+  {
+   "a": "trafik-yonerge_madde_3#5",
+   "b": "trafik-yonerge_madde_7#7",
+   "tur": "tanim",
+   "kanit": "misaf araç"
+  },
+  {
+   "a": "trafik-yonerge_madde_3#9",
+   "b": "trafik-yonerge_madde_3#13",
+   "tur": "tanim"
+  },
+  {
+   "a": "trafik-yonerge_madde_4#10",
+   "b": "trafik-yonerge_madde_9#1",
+   "tur": "sonraki",
+   "kanit": "puan siste"
+  },
+  {
+   "a": "trafik-yonerge_madde_4#11",
+   "b": "trafik-yonerge_madde_9#2",
+   "tur": "sonraki",
+   "kanit": "puanl yanı"
+  },
+  {
+   "a": "trafik-yonerge_madde_7#1",
+   "b": "trafik-yonerge_madde_7#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "trafik-yonerge_madde_7#3",
+   "b": "trafik-yonerge_madde_7#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "trafik-yonerge_madde_7#3",
+   "b": "trafik-yonerge_madde_7#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "trafik-yonerge_madde_7#3",
+   "b": "trafik-yonerge_madde_7#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "trafik-yonerge_madde_7#4",
+   "b": "trafik-yonerge_madde_7#6",
+   "tur": "derece"
+  },
+  {
+   "a": "trafik-yonerge_madde_7#8",
+   "b": "trafik-yonerge_madde_7#9",
+   "tur": "istisna"
+  },
+  {
+   "a": "trafik-yonerge_madde_8#1",
+   "b": "trafik-yonerge_madde_8#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "trafik-yonerge_madde_8#12",
+   "b": "trafik-yonerge_madde_ek2#5",
+   "tur": "sonraki",
+   "kanit": "araç yıkam"
+  },
+  {
+   "a": "trafik-yonerge_madde_8#14",
+   "b": "trafik-yonerge_madde_8#15",
+   "tur": "paralel"
+  },
+  {
+   "a": "trafik-yonerge_madde_8#16",
+   "b": "trafik-yonerge_madde_8#17",
+   "tur": "sonraki"
+  },
+  {
+   "a": "trafik-yonerge_madde_8#17",
+   "b": "trafik-yonerge_madde_8#18",
+   "tur": "sonraki"
+  },
+  {
+   "a": "trafik-yonerge_madde_8#22",
+   "b": "trafik-yonerge_madde_8#23",
+   "tur": "sonraki"
+  },
+  {
+   "a": "trafik-yonerge_madde_8#24",
+   "b": "trafik-yonerge_madde_8#22",
+   "tur": "sonraki"
+  },
+  {
+   "a": "trafik-yonerge_madde_8#26",
+   "b": "trafik-yonerge_madde_8#32",
+   "tur": "paralel"
+  },
+  {
+   "a": "trafik-yonerge_madde_8#27",
+   "b": "trafik-yonerge_madde_8#28",
+   "tur": "paralel"
+  },
+  {
+   "a": "trafik-yonerge_madde_8#29",
+   "b": "trafik-yonerge_madde_8#30",
+   "tur": "tanim"
+  },
+  {
+   "a": "trafik-yonerge_madde_8#29",
+   "b": "trafik-yonerge_madde_8#31",
+   "tur": "tanim"
+  },
+  {
+   "a": "trafik-yonerge_madde_8#29",
+   "b": "trafik-yonerge_madde_8#33",
+   "tur": "tanim"
+  },
+  {
+   "a": "trafik-yonerge_madde_8#29",
+   "b": "trafik-yonerge_madde_8#34",
+   "tur": "tanim"
+  },
+  {
+   "a": "trafik-yonerge_madde_8#3",
+   "b": "trafik-yonerge_madde_8#4",
+   "tur": "derece"
+  },
+  {
+   "a": "trafik-yonerge_madde_8#35",
+   "b": "trafik-yonerge_madde_8#36",
+   "tur": "istisna"
+  },
+  {
+   "a": "trafik-yonerge_madde_8#5",
+   "b": "trafik-yonerge_madde_ek2#13",
+   "tur": "sonraki",
+   "kanit": "çevre rahat"
+  },
+  {
+   "a": "trafik-yonerge_madde_8#6",
+   "b": "trafik-yonerge_madde_ek2#3",
+   "tur": "sonraki",
+   "kanit": "yaya geçit"
+  },
+  {
+   "a": "trafik-yonerge_madde_8#7",
+   "b": "trafik-yonerge_madde_10#5",
+   "tur": "sonraki",
+   "kanit": "görev uyarı"
+  },
+  {
+   "a": "trafik-yonerge_madde_8#8",
+   "b": "trafik-yonerge_madde_8#10",
+   "tur": "paralel"
+  },
+  {
+   "a": "trafik-yonerge_madde_8#8",
+   "b": "trafik-yonerge_madde_8#9",
+   "tur": "paralel"
+  },
+  {
+   "a": "trafik-yonerge_madde_9#1",
+   "b": "trafik-yonerge_madde_9#11",
+   "tur": "tanim"
+  },
+  {
+   "a": "trafik-yonerge_madde_9#1",
+   "b": "trafik-yonerge_madde_9#16",
+   "tur": "sonraki"
+  },
+  {
+   "a": "trafik-yonerge_madde_9#1",
+   "b": "trafik-yonerge_madde_9#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "trafik-yonerge_madde_9#1",
+   "b": "trafik-yonerge_madde_9#5",
+   "tur": "derece"
+  },
+  {
+   "a": "trafik-yonerge_madde_9#1",
+   "b": "trafik-yonerge_madde_9#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "trafik-yonerge_madde_9#11",
+   "b": "trafik-yonerge_madde_9#17",
+   "tur": "paralel"
+  },
+  {
+   "a": "trafik-yonerge_madde_9#12",
+   "b": "trafik-yonerge_madde_9#13",
+   "tur": "sonraki"
+  },
+  {
+   "a": "trafik-yonerge_madde_9#13",
+   "b": "trafik-yonerge_madde_9#14",
+   "tur": "sonraki"
+  },
+  {
+   "a": "trafik-yonerge_madde_9#16",
+   "b": "trafik-yonerge_madde_9#10",
+   "tur": "istisna"
+  },
+  {
+   "a": "trafik-yonerge_madde_9#16",
+   "b": "trafik-yonerge_madde_9#12",
+   "tur": "istisna"
+  },
+  {
+   "a": "trafik-yonerge_madde_9#16",
+   "b": "trafik-yonerge_madde_9#13",
+   "tur": "istisna"
+  },
+  {
+   "a": "trafik-yonerge_madde_9#16",
+   "b": "trafik-yonerge_madde_9#14",
+   "tur": "istisna"
+  },
+  {
+   "a": "trafik-yonerge_madde_9#16",
+   "b": "trafik-yonerge_madde_9#8",
+   "tur": "istisna"
+  },
+  {
+   "a": "trafik-yonerge_madde_9#16",
+   "b": "trafik-yonerge_madde_9#9",
+   "tur": "istisna"
+  },
+  {
+   "a": "trafik-yonerge_madde_9#18",
+   "b": "trafik-yonerge_madde_9#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "trafik-yonerge_madde_9#2",
+   "b": "trafik-yonerge_madde_9#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "trafik-yonerge_madde_9#3",
+   "b": "trafik-yonerge_madde_9#11",
+   "tur": "tanim"
+  },
+  {
+   "a": "trafik-yonerge_madde_9#3",
+   "b": "trafik-yonerge_madde_9#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "trafik-yonerge_madde_9#3",
+   "b": "trafik-yonerge_madde_9#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "trafik-yonerge_madde_9#5",
+   "b": "trafik-yonerge_madde_9#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "trafik-yonerge_madde_9#5",
+   "b": "trafik-yonerge_madde_9#12",
+   "tur": "sonraki"
+  },
+  {
+   "a": "trafik-yonerge_madde_9#5",
+   "b": "trafik-yonerge_madde_9#13",
+   "tur": "sonraki"
+  },
+  {
+   "a": "trafik-yonerge_madde_9#5",
+   "b": "trafik-yonerge_madde_9#14",
+   "tur": "sonraki"
+  },
+  {
+   "a": "trafik-yonerge_madde_9#5",
+   "b": "trafik-yonerge_madde_9#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "trafik-yonerge_madde_9#5",
+   "b": "trafik-yonerge_madde_9#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "trafik-yonerge_madde_9#8",
+   "b": "trafik-yonerge_madde_9#9",
+   "tur": "derece",
+   "kanit": "limit doldu"
+  },
+  {
+   "a": "trafik-yonerge_madde_9#9",
+   "b": "trafik-yonerge_madde_9#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "trafik-yonerge_madde_ek1#1",
+   "b": "trafik-yonerge_madde_ek1#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "trafik-yonerge_madde_ek2#1",
+   "b": "trafik-yonerge_madde_ek2#11",
+   "tur": "paralel"
+  },
+  {
+   "a": "trafik-yonerge_madde_ek2#1",
+   "b": "trafik-yonerge_madde_ek2#2",
+   "tur": "istisna"
+  },
+  {
+   "a": "trafik-yonerge_madde_ek2#12",
+   "b": "trafik-yonerge_madde_8#6",
+   "tur": "tanim",
+   "kanit": "yaya geçit"
+  },
+  {
+   "a": "trafik-yonerge_madde_ek2#14",
+   "b": "trafik-yonerge_madde_ek2#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "trafik-yonerge_madde_ek2#14",
+   "b": "trafik-yonerge_madde_ek2#16",
+   "tur": "sonraki"
+  },
+  {
+   "a": "trafik-yonerge_madde_ek2#15",
+   "b": "trafik-yonerge_madde_ek2#16",
+   "tur": "sonraki"
+  },
+  {
+   "a": "trafik-yonerge_madde_ek2#3",
+   "b": "trafik-yonerge_madde_ek2#12",
+   "tur": "paralel"
+  },
+  {
+   "a": "trafik-yonerge_madde_ek2#4",
+   "b": "trafik-yonerge_madde_8#5",
+   "tur": "paralel",
+   "kanit": "çevre rahat"
+  },
+  {
+   "a": "trafik-yonerge_madde_ek2#4",
+   "b": "trafik-yonerge_madde_ek2#13",
+   "tur": "paralel"
+  },
+  {
+   "a": "trafik-yonerge_madde_ek2#6",
+   "b": "trafik-yonerge_madde_8#5",
+   "tur": "paralel",
+   "kanit": "araçt çöp"
+  },
+  {
+   "a": "trafik-yonerge_madde_ek2#7",
+   "b": "trafik-yonerge_madde_ek2#17",
+   "tur": "paralel"
+  },
+  {
+   "a": "trafik-yonerge_madde_ek2#9",
+   "b": "trafik-yonerge_madde_ek2#10",
+   "tur": "sonraki"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "tüm üniversite personeli ve öğrencileri",

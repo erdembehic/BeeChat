@@ -2012,7 +2012,564 @@
    ]
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_1#1",
+   "b": "fikri-mulkiyet-yonerge_madde_5#3",
+   "tur": "sonraki",
+   "kanit": "model tasar"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_10#1",
+   "b": "fikri-mulkiyet-yonerge_madde_10#12",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_10#1",
+   "b": "fikri-mulkiyet-yonerge_madde_10#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_10#10",
+   "b": "fikri-mulkiyet-yonerge_madde_10#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_10#11",
+   "b": "fikri-mulkiyet-yonerge_madde_10#12",
+   "tur": "tanim"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_10#13",
+   "b": "fikri-mulkiyet-yonerge_madde_10#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_10#2",
+   "b": "fikri-mulkiyet-yonerge_madde_10#12",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_10#3",
+   "b": "fikri-mulkiyet-yonerge_madde_10#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_10#5",
+   "b": "fikri-mulkiyet-yonerge_madde_10#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_10#5",
+   "b": "fikri-mulkiyet-yonerge_madde_10#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_10#5",
+   "b": "fikri-mulkiyet-yonerge_madde_10#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_10#9",
+   "b": "fikri-mulkiyet-yonerge_madde_10#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_11#1",
+   "b": "fikri-mulkiyet-yonerge_madde_11#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_11#1",
+   "b": "fikri-mulkiyet-yonerge_madde_11#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_11#10",
+   "b": "fikri-mulkiyet-yonerge_madde_11#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_11#11",
+   "b": "fikri-mulkiyet-yonerge_madde_11#12",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_11#12",
+   "b": "fikri-mulkiyet-yonerge_madde_6#10",
+   "tur": "paralel"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_11#13",
+   "b": "fikri-mulkiyet-yonerge_madde_11#14",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_11#13",
+   "b": "fikri-mulkiyet-yonerge_madde_11#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_11#14",
+   "b": "fikri-mulkiyet-yonerge_madde_11#15",
+   "tur": "paralel"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_11#2",
+   "b": "fikri-mulkiyet-yonerge_madde_11#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_11#3",
+   "b": "fikri-mulkiyet-yonerge_madde_11#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_11#5",
+   "b": "fikri-mulkiyet-yonerge_madde_4#10",
+   "tur": "sonraki",
+   "kanit": "bulun paten"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_11#7",
+   "b": "fikri-mulkiyet-yonerge_madde_6#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_11#7",
+   "b": "fikri-mulkiyet-yonerge_madde_6#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_11#8",
+   "b": "fikri-mulkiyet-yonerge_madde_6#1",
+   "tur": "paralel"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_11#8",
+   "b": "fikri-mulkiyet-yonerge_madde_6#10",
+   "tur": "paralel"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_12#1",
+   "b": "fikri-mulkiyet-yonerge_madde_12#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_12#2",
+   "b": "fikri-mulkiyet-yonerge_madde_12#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_12#3",
+   "b": "fikri-mulkiyet-yonerge_madde_12#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_12#4",
+   "b": "fikri-mulkiyet-yonerge_madde_12#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_14#1",
+   "b": "fikri-mulkiyet-yonerge_madde_14#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_14#2",
+   "b": "fikri-mulkiyet-yonerge_madde_14#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_14#2",
+   "b": "fikri-mulkiyet-yonerge_madde_14#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_14#5",
+   "b": "fikri-mulkiyet-yonerge_madde_14#6",
+   "tur": "derece"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_14#5",
+   "b": "fikri-mulkiyet-yonerge_madde_14#8",
+   "tur": "paralel"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_3#1",
+   "b": "fikri-mulkiyet-yonerge_madde_3#33",
+   "tur": "tanim"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_3#1",
+   "b": "fikri-mulkiyet-yonerge_madde_3#34",
+   "tur": "tanim"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_3#11",
+   "b": "fikri-mulkiyet-yonerge_madde_6#13",
+   "tur": "tanim"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_3#11",
+   "b": "fikri-mulkiyet-yonerge_madde_6#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_3#18",
+   "b": "fikri-mulkiyet-yonerge_madde_3#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_3#19",
+   "b": "fikri-mulkiyet-yonerge_madde_3#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_3#2",
+   "b": "fikri-mulkiyet-yonerge_madde_3#10",
+   "tur": "tanim"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_3#2",
+   "b": "fikri-mulkiyet-yonerge_madde_3#33",
+   "tur": "tanim"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_3#2",
+   "b": "fikri-mulkiyet-yonerge_madde_3#34",
+   "tur": "tanim"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_3#20",
+   "b": "fikri-mulkiyet-yonerge_madde_3#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_3#21",
+   "b": "fikri-mulkiyet-yonerge_madde_3#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_3#22",
+   "b": "fikri-mulkiyet-yonerge_madde_3#7",
+   "tur": "tanim"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_3#23",
+   "b": "fikri-mulkiyet-yonerge_madde_3#12",
+   "tur": "tanim"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_3#36",
+   "b": "fikri-mulkiyet-yonerge_madde_3#27",
+   "tur": "tanim"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_4#1",
+   "b": "fikri-mulkiyet-yonerge_madde_4#15",
+   "tur": "paralel"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_4#1",
+   "b": "fikri-mulkiyet-yonerge_madde_4#16",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_4#10",
+   "b": "fikri-mulkiyet-yonerge_madde_10#9",
+   "tur": "paralel",
+   "kanit": "paten başvu"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_4#10",
+   "b": "fikri-mulkiyet-yonerge_madde_4#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_4#10",
+   "b": "fikri-mulkiyet-yonerge_madde_4#12",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_4#11",
+   "b": "fikri-mulkiyet-yonerge_madde_11#6",
+   "tur": "paralel",
+   "kanit": "sebeb ünive"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_4#13",
+   "b": "fikri-mulkiyet-yonerge_madde_3#27",
+   "tur": "tanim",
+   "kanit": "mülki kanun"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_4#15",
+   "b": "fikri-mulkiyet-yonerge_madde_4#16",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_4#16",
+   "b": "fikri-mulkiyet-yonerge_madde_4#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_4#17",
+   "b": "fikri-mulkiyet-yonerge_madde_4#9",
+   "tur": "paralel",
+   "kanit": "iyile geliş"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_4#2",
+   "b": "fikri-mulkiyet-yonerge_madde_4#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_4#2",
+   "b": "fikri-mulkiyet-yonerge_madde_4#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_4#2",
+   "b": "fikri-mulkiyet-yonerge_madde_4#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_4#2",
+   "b": "fikri-mulkiyet-yonerge_madde_4#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_4#4",
+   "b": "fikri-mulkiyet-yonerge_madde_4#7",
+   "tur": "paralel"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_4#7",
+   "b": "fikri-mulkiyet-yonerge_madde_4#11",
+   "tur": "paralel"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_4#8",
+   "b": "fikri-mulkiyet-yonerge_madde_4#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_5#2",
+   "b": "fikri-mulkiyet-yonerge_madde_7#4",
+   "tur": "paralel",
+   "kanit": "hakla korun"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_5#3",
+   "b": "fikri-mulkiyet-yonerge_madde_7#3",
+   "tur": "sonraki",
+   "kanit": "bulun fikri"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_5#4",
+   "b": "fikri-mulkiyet-yonerge_madde_8#9",
+   "tur": "sonraki",
+   "kanit": "fikri mülki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_5#5",
+   "b": "fikri-mulkiyet-yonerge_madde_4#8",
+   "tur": "tanim",
+   "kanit": "diğer kurum"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_5#6",
+   "b": "fikri-mulkiyet-yonerge_madde_7#6",
+   "tur": "sonraki",
+   "kanit": "hakla üçünc"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_5#6",
+   "b": "fikri-mulkiyet-yonerge_madde_8#3",
+   "tur": "sonraki",
+   "kanit": "üçünc kişil"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_6#1",
+   "b": "fikri-mulkiyet-yonerge_madde_6#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_6#1",
+   "b": "fikri-mulkiyet-yonerge_madde_6#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_6#1",
+   "b": "fikri-mulkiyet-yonerge_madde_6#12",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_6#1",
+   "b": "fikri-mulkiyet-yonerge_madde_6#13",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_6#1",
+   "b": "fikri-mulkiyet-yonerge_madde_6#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_6#1",
+   "b": "fikri-mulkiyet-yonerge_madde_6#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_6#1",
+   "b": "fikri-mulkiyet-yonerge_madde_6#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_6#11",
+   "b": "fikri-mulkiyet-yonerge_madde_4#9",
+   "tur": "paralel",
+   "kanit": "görev araşt"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_6#2",
+   "b": "fikri-mulkiyet-yonerge_madde_6#13",
+   "tur": "tanim"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_6#6",
+   "b": "fikri-mulkiyet-yonerge_madde_6#14",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_6#7",
+   "b": "fikri-mulkiyet-yonerge_madde_6#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_6#9",
+   "b": "fikri-mulkiyet-yonerge_madde_6#15",
+   "tur": "paralel"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_7#2",
+   "b": "fikri-mulkiyet-yonerge_madde_6#14",
+   "tur": "istisna",
+   "kanit": "kendi ulaşt"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_7#2",
+   "b": "fikri-mulkiyet-yonerge_madde_6#6",
+   "tur": "sonraki",
+   "kanit": "kendi ulaşt"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_8#17",
+   "b": "fikri-mulkiyet-yonerge_madde_8#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_8#17",
+   "b": "fikri-mulkiyet-yonerge_madde_8#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_8#17",
+   "b": "fikri-mulkiyet-yonerge_madde_8#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_8#17",
+   "b": "fikri-mulkiyet-yonerge_madde_8#12",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_8#17",
+   "b": "fikri-mulkiyet-yonerge_madde_8#13",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_8#17",
+   "b": "fikri-mulkiyet-yonerge_madde_8#14",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_8#17",
+   "b": "fikri-mulkiyet-yonerge_madde_8#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_8#17",
+   "b": "fikri-mulkiyet-yonerge_madde_8#16",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_8#17",
+   "b": "fikri-mulkiyet-yonerge_madde_8#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_8#17",
+   "b": "fikri-mulkiyet-yonerge_madde_8#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_8#17",
+   "b": "fikri-mulkiyet-yonerge_madde_8#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_8#17",
+   "b": "fikri-mulkiyet-yonerge_madde_8#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_8#17",
+   "b": "fikri-mulkiyet-yonerge_madde_8#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_8#17",
+   "b": "fikri-mulkiyet-yonerge_madde_8#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_8#17",
+   "b": "fikri-mulkiyet-yonerge_madde_8#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_8#17",
+   "b": "fikri-mulkiyet-yonerge_madde_8#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_9#10",
+   "b": "fikri-mulkiyet-yonerge_madde_9#14",
+   "tur": "paralel"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_9#12",
+   "b": "2547_madde_54#95",
+   "tur": "paralel",
+   "kanit": "salt çoğun"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_9#13",
+   "b": "fikri-mulkiyet-yonerge_madde_9#6",
+   "tur": "derece"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_9#13",
+   "b": "fikri-mulkiyet-yonerge_madde_9#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "fikri-mulkiyet-yonerge_madde_9#13",
+   "b": "fikri-mulkiyet-yonerge_madde_9#8",
+   "tur": "sonraki"
+  }
+ ],
  "profil": {
   "genel": true,
   "grup": "tüm üniversite öğrencileri",

@@ -1231,7 +1231,574 @@
    "sorular": []
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "ozel-gereksinim-yonerge_madde_1#1",
+   "b": "ozel-gereksinim-yonerge_madde_9#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_11#2",
+   "b": "ozel-gereksinim-yonerge_madde_11#3",
+   "tur": "paralel",
+   "kanit": "ünive akade"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_11#3",
+   "b": "ozel-gereksinim-yonerge_madde_4#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_12#3",
+   "b": "ozel-gereksinim-yonerge_madde_5#1",
+   "tur": "sonraki",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_12#3",
+   "b": "ozel-gereksinim-yonerge_madde_8#7",
+   "tur": "sonraki",
+   "kanit": "birli gerçe"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_12#3",
+   "b": "ozel-gereksinim-yonerge_madde_9#6",
+   "tur": "sonraki",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_12#3",
+   "b": "ozel-gereksinim-yonerge_madde_9#9",
+   "tur": "sonraki",
+   "kanit": "birli gerçe"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_12#4",
+   "b": "ozel-gereksinim-yonerge_madde_5#1",
+   "tur": "sonraki",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_12#4",
+   "b": "ozel-gereksinim-yonerge_madde_8#7",
+   "tur": "sonraki",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_12#4",
+   "b": "ozel-gereksinim-yonerge_madde_9#6",
+   "tur": "sonraki",
+   "kanit": "çalış gerçe"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_12#4",
+   "b": "ozel-gereksinim-yonerge_madde_9#9",
+   "tur": "sonraki",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_12#5",
+   "b": "ozel-gereksinim-yonerge_madde_12#3",
+   "tur": "sonraki",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_12#5",
+   "b": "ozel-gereksinim-yonerge_madde_12#4",
+   "tur": "sonraki",
+   "kanit": "çalış gerçe"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_12#5",
+   "b": "ozel-gereksinim-yonerge_madde_5#1",
+   "tur": "sonraki",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_12#5",
+   "b": "ozel-gereksinim-yonerge_madde_8#7",
+   "tur": "sonraki",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_12#5",
+   "b": "ozel-gereksinim-yonerge_madde_9#6",
+   "tur": "sonraki",
+   "kanit": "çalış gerçe"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_12#5",
+   "b": "ozel-gereksinim-yonerge_madde_9#9",
+   "tur": "sonraki",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_15#1",
+   "b": "ozel-gereksinim-yonerge_madde_15#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_3#1",
+   "b": "ozel-gereksinim-yonerge_madde_3#5",
+   "tur": "tanim",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_3#1",
+   "b": "ozel-gereksinim-yonerge_madde_4#3",
+   "tur": "tanim",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_3#1",
+   "b": "ozel-gereksinim-yonerge_madde_8#5",
+   "tur": "tanim",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_3#4",
+   "b": "ozel-gereksinim-yonerge_madde_9#5",
+   "tur": "tanim",
+   "kanit": "doküm daire"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_3#5",
+   "b": "ozel-gereksinim-yonerge_madde_11#2",
+   "tur": "tanim",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_3#5",
+   "b": "ozel-gereksinim-yonerge_madde_11#3",
+   "tur": "tanim",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_3#5",
+   "b": "ozel-gereksinim-yonerge_madde_12#3",
+   "tur": "tanim",
+   "kanit": "deste hizme"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_3#5",
+   "b": "ozel-gereksinim-yonerge_madde_12#4",
+   "tur": "tanim",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_3#5",
+   "b": "ozel-gereksinim-yonerge_madde_12#5",
+   "tur": "tanim",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_3#5",
+   "b": "ozel-gereksinim-yonerge_madde_4#3",
+   "tur": "tanim",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_3#5",
+   "b": "ozel-gereksinim-yonerge_madde_4#4",
+   "tur": "tanim",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_3#5",
+   "b": "ozel-gereksinim-yonerge_madde_5#1",
+   "tur": "tanim",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_3#5",
+   "b": "ozel-gereksinim-yonerge_madde_5#16",
+   "tur": "tanim",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_3#5",
+   "b": "ozel-gereksinim-yonerge_madde_5#21",
+   "tur": "tanim",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_3#5",
+   "b": "ozel-gereksinim-yonerge_madde_9#5",
+   "tur": "tanim",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_3#5",
+   "b": "ozel-gereksinim-yonerge_madde_9#6",
+   "tur": "tanim",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_3#5",
+   "b": "ozel-gereksinim-yonerge_madde_9#9",
+   "tur": "tanim",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_3#6",
+   "b": "ozel-gereksinim-yonerge_madde_12#3",
+   "tur": "tanim",
+   "kanit": "ihtiy karşı"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_3#7",
+   "b": "ozel-gereksinim-yonerge_madde_7#4",
+   "tur": "tanim",
+   "kanit": "zaman öğren"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_4#11",
+   "b": "ozel-gereksinim-yonerge_madde_4#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_4#12",
+   "b": "ozel-gereksinim-yonerge_madde_4#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_4#13",
+   "b": "ozel-gereksinim-yonerge_madde_4#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_4#14",
+   "b": "ozel-gereksinim-yonerge_madde_4#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_4#15",
+   "b": "ozel-gereksinim-yonerge_madde_3#5",
+   "tur": "tanim",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_4#16",
+   "b": "ozel-gereksinim-yonerge_madde_4#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_4#17",
+   "b": "ozel-gereksinim-yonerge_madde_4#16",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_4#18",
+   "b": "ozel-gereksinim-yonerge_madde_4#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_4#19",
+   "b": "ozel-gereksinim-yonerge_madde_4#17",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_4#2",
+   "b": "ozel-gereksinim-yonerge_madde_4#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_4#3",
+   "b": "ozel-gereksinim-yonerge_madde_4#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_4#4",
+   "b": "ozel-gereksinim-yonerge_madde_4#11",
+   "tur": "sonraki",
+   "kanit": "ders mater"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_4#7",
+   "b": "ozel-gereksinim-yonerge_madde_4#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_4#8",
+   "b": "ozel-gereksinim-yonerge_madde_4#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_4#9",
+   "b": "ozel-gereksinim-yonerge_madde_4#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_5#1",
+   "b": "ozel-gereksinim-yonerge_madde_4#1",
+   "tur": "paralel",
+   "kanit": "riaye edili"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_5#12",
+   "b": "ozel-gereksinim-yonerge_madde_5#8",
+   "tur": "derece"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_5#13",
+   "b": "ozel-gereksinim-yonerge_madde_5#1",
+   "tur": "sonraki",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_5#13",
+   "b": "ozel-gereksinim-yonerge_madde_5#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_5#16",
+   "b": "ozel-gereksinim-yonerge_madde_5#1",
+   "tur": "sonraki",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_5#16",
+   "b": "ozel-gereksinim-yonerge_madde_5#22",
+   "tur": "derece"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_5#20",
+   "b": "ozel-gereksinim-yonerge_madde_5#23",
+   "tur": "derece"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_5#21",
+   "b": "ozel-gereksinim-yonerge_madde_5#1",
+   "tur": "sonraki",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_5#21",
+   "b": "ozel-gereksinim-yonerge_madde_5#20",
+   "tur": "sonraki",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_5#6",
+   "b": "ozel-gereksinim-yonerge_madde_4#12",
+   "tur": "paralel",
+   "kanit": "elekt büyüt"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_5#7",
+   "b": "ozel-gereksinim-yonerge_madde_4#12",
+   "tur": "paralel",
+   "kanit": "yardı tekno"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_5#7",
+   "b": "ozel-gereksinim-yonerge_madde_5#1",
+   "tur": "sonraki",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_6#1",
+   "b": "ozel-gereksinim-yonerge_madde_6#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_7#1",
+   "b": "ozel-gereksinim-yonerge_madde_7#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_7#1",
+   "b": "ozel-gereksinim-yonerge_madde_7#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_7#1",
+   "b": "ozel-gereksinim-yonerge_madde_7#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_7#1",
+   "b": "ozel-gereksinim-yonerge_madde_7#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_7#2",
+   "b": "ozel-gereksinim-yonerge_madde_7#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_7#2",
+   "b": "ozel-gereksinim-yonerge_madde_7#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_7#3",
+   "b": "ozel-gereksinim-yonerge_madde_7#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_7#4",
+   "b": "ozel-gereksinim-yonerge_madde_3#5",
+   "tur": "tanim",
+   "kanit": "hizme koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_8#1",
+   "b": "ozel-gereksinim-yonerge_madde_8#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_8#1",
+   "b": "ozel-gereksinim-yonerge_madde_8#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_8#1",
+   "b": "ozel-gereksinim-yonerge_madde_8#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_8#1",
+   "b": "ozel-gereksinim-yonerge_madde_8#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_8#1",
+   "b": "ozel-gereksinim-yonerge_madde_8#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_8#1",
+   "b": "ozel-gereksinim-yonerge_madde_8#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_8#2",
+   "b": "ozel-gereksinim-yonerge_madde_8#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_8#3",
+   "b": "ozel-gereksinim-yonerge_madde_8#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_8#4",
+   "b": "ozel-gereksinim-yonerge_madde_8#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_8#5",
+   "b": "ozel-gereksinim-yonerge_madde_3#5",
+   "tur": "tanim",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_8#5",
+   "b": "ozel-gereksinim-yonerge_madde_8#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_8#6",
+   "b": "ozel-gereksinim-yonerge_madde_3#5",
+   "tur": "tanim",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_8#6",
+   "b": "ozel-gereksinim-yonerge_madde_5#1",
+   "tur": "sonraki",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_8#6",
+   "b": "ozel-gereksinim-yonerge_madde_8#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_8#7",
+   "b": "ozel-gereksinim-yonerge_madde_3#5",
+   "tur": "tanim",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_8#7",
+   "b": "ozel-gereksinim-yonerge_madde_5#1",
+   "tur": "sonraki",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_8#7",
+   "b": "ozel-gereksinim-yonerge_madde_8#5",
+   "tur": "sonraki",
+   "kanit": "iş birli"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_9#1",
+   "b": "ozel-gereksinim-yonerge_madde_9#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_9#1",
+   "b": "ozel-gereksinim-yonerge_madde_9#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_9#2",
+   "b": "ozel-gereksinim-yonerge_madde_9#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_9#4",
+   "b": "ozel-gereksinim-yonerge_madde_9#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_9#5",
+   "b": "ozel-gereksinim-yonerge_madde_4#11",
+   "tur": "paralel"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_9#5",
+   "b": "ozel-gereksinim-yonerge_madde_7#2",
+   "tur": "sonraki",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_9#5",
+   "b": "ozel-gereksinim-yonerge_madde_7#4",
+   "tur": "sonraki",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_9#5",
+   "b": "ozel-gereksinim-yonerge_madde_8#5",
+   "tur": "sonraki",
+   "kanit": "birim koord"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_9#5",
+   "b": "ozel-gereksinim-yonerge_madde_9#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_9#6",
+   "b": "ozel-gereksinim-yonerge_madde_8#7",
+   "tur": "paralel",
+   "kanit": "birim engel"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_9#7",
+   "b": "ozel-gereksinim-yonerge_madde_9#8",
+   "tur": "paralel"
+  },
+  {
+   "a": "ozel-gereksinim-yonerge_madde_9#9",
+   "b": "ozel-gereksinim-yonerge_madde_4#4",
+   "tur": "paralel",
+   "kanit": "birli gerçe"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "özel gereksinimli öğrenciler",

@@ -1,7 +1,32 @@
 {
  "baslik": "İSTANBUL TEKNİK ÜNİVERSİTESİ İŞ SAĞLIĞI VE GÜVENLİĞİ İÇ YÖNERGESİ",
  "maddeler": {},
- "baglar": [],
+ "baglar": [
+  {
+   "a": "isg-ic-yonerge_madde_10",
+   "b": "isg-ic-yonerge_madde_8",
+   "tur": "atif",
+   "alinti": "(1) İşverenin, Madde 8'de de : belirtilen yükümlülüklerini, İSGB Koordinatörlüğünce görevlendirilen birim İSG profesyonellerinin rehberlik ve danışmanlığında sorumlu olduğu birimde yürütülmesini sağlar."
+  },
+  {
+   "a": "isg-ic-yonerge_madde_24",
+   "b": "isg-ic-yonerge_madde_22",
+   "tur": "atif",
+   "alinti": "(3) Üniversitede yapılan çalışmalara ilişkin tespit ve tavsiyeleri ile 22 inci maddede belirtilen hususlara ait faaliyetlerini, iş yeri hekimi ilc birlikte yapılan çalışmaları ve gerekli gördüğü diğer hususları onaylı deftere yazar."
+  },
+  {
+   "a": "isg-ic-yonerge_madde_27",
+   "b": "isg-ic-yonerge_madde_25",
+   "tur": "atif",
+   "alinti": "(3) Görevlendirildiği birimlerde yapılan çalışmalara ilişkin tespit ve tavsiyeleri ile iş yeri hekiminin görevleri başlıklı 25 inci maddede belirtilen hususlara ait çalışmalarını, iş güvenliği uzmanı ile birlikte yapılan çalışmaları ve gerekli gördüğü diğer hususları onaylı deftere yazar,"
+  },
+  {
+   "a": "isg-ic-yonerge_madde_9",
+   "b": "isg-ic-yonerge_madde_8",
+   "tur": "atif",
+   "alinti": "(1) İşverenin, Madde 8'de belirtilen yükümlülüklerini, İSGB Koordinatörlüğünün rehberlik ve danışmanlığında yürütülmesini sağlar."
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "tüm birimler ve çalışanlar",

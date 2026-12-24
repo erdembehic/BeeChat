@@ -3082,7 +3082,1239 @@
    ]
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "yurt-yonerge_madde_13",
+   "b": "yurt-yonerge_madde_12",
+   "tur": "atif",
+   "alinti": "c) Madde 12’de belirtilen şekilde eksiksiz başvurulardan boş kontenjan durumlarına göre asil ve yedek sıralama listeleri oluşturulur."
+  },
+  {
+   "a": "yurt-yonerge_madde_30",
+   "b": "yurt-yonerge_madde_11",
+   "tur": "atif",
+   "alinti": "(1) Bu yönergenin 11. ve 16. Maddelerin (c) fıkrası hükmü 2023-2024 eğitim öğretim yılından itibaren uygulanmaya başlayacaktır."
+  },
+  {
+   "a": "yurt-yonerge_madde_30",
+   "b": "yurt-yonerge_madde_16",
+   "tur": "atif",
+   "alinti": "(1) Bu yönergenin 11. ve 16. Maddelerin (c) fıkrası hükmü 2023-2024 eğitim öğretim yılından itibaren uygulanmaya başlayacaktır."
+  },
+  {
+   "a": "yurt-yonerge_madde_11#10",
+   "b": "yurt-yonerge_madde_11#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_11#3",
+   "b": "yurt-yonerge_madde_11#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_11#4",
+   "b": "yurt-yonerge_madde_11#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_11#8",
+   "b": "yurt-yonerge_madde_13#13",
+   "tur": "paralel",
+   "kanit": "yurtl boşlu"
+  },
+  {
+   "a": "yurt-yonerge_madde_12#1",
+   "b": "yurt-yonerge_madde_12#10",
+   "tur": "tanim"
+  },
+  {
+   "a": "yurt-yonerge_madde_12#1",
+   "b": "yurt-yonerge_madde_12#11",
+   "tur": "tanim"
+  },
+  {
+   "a": "yurt-yonerge_madde_12#1",
+   "b": "yurt-yonerge_madde_12#12",
+   "tur": "tanim"
+  },
+  {
+   "a": "yurt-yonerge_madde_12#1",
+   "b": "yurt-yonerge_madde_12#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_12#1",
+   "b": "yurt-yonerge_madde_12#3",
+   "tur": "tanim"
+  },
+  {
+   "a": "yurt-yonerge_madde_12#1",
+   "b": "yurt-yonerge_madde_12#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "yurt-yonerge_madde_12#1",
+   "b": "yurt-yonerge_madde_12#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "yurt-yonerge_madde_12#1",
+   "b": "yurt-yonerge_madde_12#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "yurt-yonerge_madde_12#1",
+   "b": "yurt-yonerge_madde_12#7",
+   "tur": "tanim"
+  },
+  {
+   "a": "yurt-yonerge_madde_12#1",
+   "b": "yurt-yonerge_madde_12#8",
+   "tur": "tanim"
+  },
+  {
+   "a": "yurt-yonerge_madde_12#1",
+   "b": "yurt-yonerge_madde_12#9",
+   "tur": "tanim"
+  },
+  {
+   "a": "yurt-yonerge_madde_12#1",
+   "b": "yurt-yonerge_madde_13#15",
+   "tur": "sonraki",
+   "kanit": "kaydı yurtl"
+  },
+  {
+   "a": "yurt-yonerge_madde_12#13",
+   "b": "yurt-yonerge_madde_12#14",
+   "tur": "derece"
+  },
+  {
+   "a": "yurt-yonerge_madde_12#13",
+   "b": "yurt-yonerge_madde_13#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "yurt-yonerge_madde_12#14",
+   "b": "yurt-yonerge_madde_13#3",
+   "tur": "istisna"
+  },
+  {
+   "a": "yurt-yonerge_madde_12#7",
+   "b": "yurt-yonerge_madde_13#20",
+   "tur": "istisna"
+  },
+  {
+   "a": "yurt-yonerge_madde_13#1",
+   "b": "yurt-yonerge_madde_13#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_13#10",
+   "b": "yurt-yonerge_madde_13#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_13#11",
+   "b": "yurt-yonerge_madde_13#12",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_13#12",
+   "b": "yurt-yonerge_madde_13#13",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_13#15",
+   "b": "yurt-yonerge_madde_13#16",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_13#15",
+   "b": "yurt-yonerge_madde_22#24",
+   "tur": "derece",
+   "kanit": "öğren yurt"
+  },
+  {
+   "a": "yurt-yonerge_madde_13#17",
+   "b": "yurt-yonerge_madde_13#18",
+   "tur": "paralel"
+  },
+  {
+   "a": "yurt-yonerge_madde_13#19",
+   "b": "yurt-yonerge_madde_13#20",
+   "tur": "derece"
+  },
+  {
+   "a": "yurt-yonerge_madde_13#5",
+   "b": "yurt-yonerge_madde_13#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_13#6",
+   "b": "yurt-yonerge_madde_13#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_13#7",
+   "b": "yurt-yonerge_madde_13#8",
+   "tur": "derece"
+  },
+  {
+   "a": "yurt-yonerge_madde_13#9",
+   "b": "yurt-yonerge_madde_13#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_14#1",
+   "b": "yurt-yonerge_madde_14#14",
+   "tur": "tanim"
+  },
+  {
+   "a": "yurt-yonerge_madde_14#1",
+   "b": "yurt-yonerge_madde_14#2",
+   "tur": "paralel"
+  },
+  {
+   "a": "yurt-yonerge_madde_14#1",
+   "b": "yurt-yonerge_madde_14#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_14#1",
+   "b": "yurt-yonerge_madde_14#4",
+   "tur": "derece"
+  },
+  {
+   "a": "yurt-yonerge_madde_14#10",
+   "b": "yurt-yonerge_madde_22#25",
+   "tur": "tanim",
+   "kanit": "ders progr"
+  },
+  {
+   "a": "yurt-yonerge_madde_14#12",
+   "b": "yurt-yonerge_madde_14#13",
+   "tur": "paralel"
+  },
+  {
+   "a": "yurt-yonerge_madde_14#14",
+   "b": "yurt-yonerge_madde_14#13",
+   "tur": "tanim"
+  },
+  {
+   "a": "yurt-yonerge_madde_14#15",
+   "b": "yurt-yonerge_madde_14#13",
+   "tur": "tanim"
+  },
+  {
+   "a": "yurt-yonerge_madde_14#16",
+   "b": "yurt-yonerge_madde_14#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_14#2",
+   "b": "yurt-yonerge_madde_14#15",
+   "tur": "tanim"
+  },
+  {
+   "a": "yurt-yonerge_madde_14#2",
+   "b": "yurt-yonerge_madde_14#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_14#2",
+   "b": "yurt-yonerge_madde_14#4",
+   "tur": "derece"
+  },
+  {
+   "a": "yurt-yonerge_madde_14#4",
+   "b": "yurt-yonerge_madde_14#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_14#6",
+   "b": "yurt-yonerge_madde_14#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_14#8",
+   "b": "yurt-yonerge_madde_14#16",
+   "tur": "tanim"
+  },
+  {
+   "a": "yurt-yonerge_madde_14#8",
+   "b": "yurt-yonerge_madde_14#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_14#8",
+   "b": "yurt-yonerge_madde_22#25",
+   "tur": "paralel",
+   "kanit": "resmi tatil"
+  },
+  {
+   "a": "yurt-yonerge_madde_15#1",
+   "b": "yurt-yonerge_madde_15#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_15#1",
+   "b": "yurt-yonerge_madde_15#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_15#10",
+   "b": "yurt-yonerge_madde_15#2",
+   "tur": "paralel"
+  },
+  {
+   "a": "yurt-yonerge_madde_15#2",
+   "b": "yurt-yonerge_madde_15#11",
+   "tur": "istisna"
+  },
+  {
+   "a": "yurt-yonerge_madde_15#2",
+   "b": "yurt-yonerge_madde_15#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_15#4",
+   "b": "yurt-yonerge_madde_15#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_15#4",
+   "b": "yurt-yonerge_madde_15#8",
+   "tur": "derece"
+  },
+  {
+   "a": "yurt-yonerge_madde_15#4",
+   "b": "yurt-yonerge_madde_15#9",
+   "tur": "derece"
+  },
+  {
+   "a": "yurt-yonerge_madde_15#5",
+   "b": "yurt-yonerge_madde_15#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_15#5",
+   "b": "yurt-yonerge_madde_15#8",
+   "tur": "derece"
+  },
+  {
+   "a": "yurt-yonerge_madde_15#5",
+   "b": "yurt-yonerge_madde_15#9",
+   "tur": "derece"
+  },
+  {
+   "a": "yurt-yonerge_madde_15#6",
+   "b": "yurt-yonerge_madde_15#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_15#6",
+   "b": "yurt-yonerge_madde_15#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "yurt-yonerge_madde_15#6",
+   "b": "yurt-yonerge_madde_15#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "yurt-yonerge_madde_15#7",
+   "b": "yurt-yonerge_madde_15#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "yurt-yonerge_madde_15#7",
+   "b": "yurt-yonerge_madde_15#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_15#8",
+   "b": "yurt-yonerge_madde_15#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_15#9",
+   "b": "yurt-yonerge_madde_13#6",
+   "tur": "sonraki",
+   "kanit": "geçiş dikey"
+  },
+  {
+   "a": "yurt-yonerge_madde_16#1",
+   "b": "yurt-yonerge_madde_16#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_16#3",
+   "b": "yurt-yonerge_madde_16#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_16#4",
+   "b": "2547_madde_54#45",
+   "tur": "istisna",
+   "kanit": "kurum çıkar"
+  },
+  {
+   "a": "yurt-yonerge_madde_16#4",
+   "b": "yurt-yonerge_madde_16#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_16#4",
+   "b": "yurt-yonerge_madde_16#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_16#7",
+   "b": "yurt-yonerge_madde_16#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_17#1",
+   "b": "yurt-yonerge_madde_17#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_17#1",
+   "b": "yurt-yonerge_madde_17#12",
+   "tur": "paralel"
+  },
+  {
+   "a": "yurt-yonerge_madde_17#1",
+   "b": "yurt-yonerge_madde_17#2",
+   "tur": "paralel"
+  },
+  {
+   "a": "yurt-yonerge_madde_17#1",
+   "b": "yurt-yonerge_madde_17#3",
+   "tur": "paralel"
+  },
+  {
+   "a": "yurt-yonerge_madde_17#1",
+   "b": "yurt-yonerge_madde_17#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "yurt-yonerge_madde_17#1",
+   "b": "yurt-yonerge_madde_17#5",
+   "tur": "paralel"
+  },
+  {
+   "a": "yurt-yonerge_madde_17#10",
+   "b": "yurt-yonerge_madde_17#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_17#12",
+   "b": "yurt-yonerge_madde_17#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_17#2",
+   "b": "yurt-yonerge_madde_17#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_17#2",
+   "b": "yurt-yonerge_madde_17#12",
+   "tur": "paralel"
+  },
+  {
+   "a": "yurt-yonerge_madde_17#2",
+   "b": "yurt-yonerge_madde_17#3",
+   "tur": "paralel"
+  },
+  {
+   "a": "yurt-yonerge_madde_17#2",
+   "b": "yurt-yonerge_madde_17#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "yurt-yonerge_madde_17#2",
+   "b": "yurt-yonerge_madde_17#5",
+   "tur": "paralel"
+  },
+  {
+   "a": "yurt-yonerge_madde_17#3",
+   "b": "yurt-yonerge_madde_17#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_17#3",
+   "b": "yurt-yonerge_madde_17#12",
+   "tur": "paralel"
+  },
+  {
+   "a": "yurt-yonerge_madde_17#3",
+   "b": "yurt-yonerge_madde_17#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "yurt-yonerge_madde_17#3",
+   "b": "yurt-yonerge_madde_17#5",
+   "tur": "paralel"
+  },
+  {
+   "a": "yurt-yonerge_madde_17#4",
+   "b": "yurt-yonerge_madde_17#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_17#4",
+   "b": "yurt-yonerge_madde_17#12",
+   "tur": "paralel"
+  },
+  {
+   "a": "yurt-yonerge_madde_17#4",
+   "b": "yurt-yonerge_madde_17#5",
+   "tur": "paralel"
+  },
+  {
+   "a": "yurt-yonerge_madde_17#5",
+   "b": "yurt-yonerge_madde_17#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_17#5",
+   "b": "yurt-yonerge_madde_17#12",
+   "tur": "paralel"
+  },
+  {
+   "a": "yurt-yonerge_madde_17#6",
+   "b": "yurt-yonerge_madde_17#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_17#7",
+   "b": "yurt-yonerge_madde_17#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_17#8",
+   "b": "yurt-yonerge_madde_17#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_18#1",
+   "b": "yurt-yonerge_madde_18#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_18#1",
+   "b": "yurt-yonerge_madde_18#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_19#1",
+   "b": "yurt-yonerge_madde_19#2",
+   "tur": "derece"
+  },
+  {
+   "a": "yurt-yonerge_madde_19#10",
+   "b": "yurt-yonerge_madde_19#11",
+   "tur": "istisna"
+  },
+  {
+   "a": "yurt-yonerge_madde_19#14",
+   "b": "yurt-yonerge_madde_21#15",
+   "tur": "sonraki",
+   "kanit": "halle tekra"
+  },
+  {
+   "a": "yurt-yonerge_madde_19#15",
+   "b": "yurt-yonerge_madde_19#1",
+   "tur": "tanim"
+  },
+  {
+   "a": "yurt-yonerge_madde_19#15",
+   "b": "yurt-yonerge_madde_19#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "yurt-yonerge_madde_19#3",
+   "b": "yurt-yonerge_madde_19#14",
+   "tur": "derece"
+  },
+  {
+   "a": "yurt-yonerge_madde_20#17",
+   "b": "yurt-yonerge_madde_22#20",
+   "tur": "derece",
+   "kanit": "halle benze"
+  },
+  {
+   "a": "yurt-yonerge_madde_21#1",
+   "b": "yurt-yonerge_madde_21#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_21#10",
+   "b": "yurt-yonerge_madde_21#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_21#11",
+   "b": "yurt-yonerge_madde_21#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_21#12",
+   "b": "yurt-yonerge_madde_21#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_21#13",
+   "b": "yurt-yonerge_madde_20#16",
+   "tur": "sonraki",
+   "kanit": "defa mazer"
+  },
+  {
+   "a": "yurt-yonerge_madde_21#13",
+   "b": "yurt-yonerge_madde_21#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_21#14",
+   "b": "yurt-yonerge_madde_20#17",
+   "tur": "sonraki",
+   "kanit": "halle benze"
+  },
+  {
+   "a": "yurt-yonerge_madde_21#14",
+   "b": "yurt-yonerge_madde_21#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_21#14",
+   "b": "yurt-yonerge_madde_22#20",
+   "tur": "sonraki",
+   "kanit": "halle benze"
+  },
+  {
+   "a": "yurt-yonerge_madde_21#15",
+   "b": "yurt-yonerge_madde_20#18",
+   "tur": "sonraki",
+   "kanit": "halle tekra"
+  },
+  {
+   "a": "yurt-yonerge_madde_21#15",
+   "b": "yurt-yonerge_madde_21#16",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_21#2",
+   "b": "yurt-yonerge_madde_21#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_21#3",
+   "b": "yurt-yonerge_madde_21#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_21#4",
+   "b": "yurt-yonerge_madde_21#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_21#5",
+   "b": "yurt-yonerge_madde_21#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_21#6",
+   "b": "yurt-yonerge_madde_21#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_21#7",
+   "b": "yurt-yonerge_madde_21#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_21#8",
+   "b": "yurt-yonerge_madde_21#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_21#9",
+   "b": "yurt-yonerge_madde_21#15",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#1",
+   "b": "yurt-yonerge_madde_22#22",
+   "tur": "tanim"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#1",
+   "b": "yurt-yonerge_madde_22#23",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#10",
+   "b": "yurt-yonerge_madde_22#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#10",
+   "b": "yurt-yonerge_madde_22#23",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#11",
+   "b": "yurt-yonerge_madde_22#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#11",
+   "b": "yurt-yonerge_madde_22#23",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#12",
+   "b": "yurt-yonerge_madde_22#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#12",
+   "b": "yurt-yonerge_madde_22#23",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#13",
+   "b": "yurt-yonerge_madde_22#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#13",
+   "b": "yurt-yonerge_madde_22#23",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#14",
+   "b": "yurt-yonerge_madde_22#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#14",
+   "b": "yurt-yonerge_madde_22#23",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#15",
+   "b": "yurt-yonerge_madde_22#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#15",
+   "b": "yurt-yonerge_madde_22#23",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#16",
+   "b": "yurt-yonerge_madde_22#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#16",
+   "b": "yurt-yonerge_madde_22#23",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#17",
+   "b": "yurt-yonerge_madde_22#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#17",
+   "b": "yurt-yonerge_madde_22#23",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#18",
+   "b": "yurt-yonerge_madde_22#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#18",
+   "b": "yurt-yonerge_madde_22#23",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#19",
+   "b": "yurt-yonerge_madde_22#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#2",
+   "b": "yurt-yonerge_madde_22#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#2",
+   "b": "yurt-yonerge_madde_22#23",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#20",
+   "b": "yurt-yonerge_madde_22#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#20",
+   "b": "yurt-yonerge_madde_22#23",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#21",
+   "b": "yurt-yonerge_madde_22#22",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#21",
+   "b": "yurt-yonerge_madde_22#23",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#22",
+   "b": "yurt-yonerge_madde_22#23",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#24",
+   "b": "yurt-yonerge_madde_22#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#25",
+   "b": "yurt-yonerge_madde_22#19",
+   "tur": "tanim"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#25",
+   "b": "yurt-yonerge_madde_22#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#25",
+   "b": "yurt-yonerge_madde_22#23",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#3",
+   "b": "yurt-yonerge_madde_22#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#3",
+   "b": "yurt-yonerge_madde_22#23",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#4",
+   "b": "yurt-yonerge_madde_22#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#4",
+   "b": "yurt-yonerge_madde_22#23",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#5",
+   "b": "yurt-yonerge_madde_22#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#5",
+   "b": "yurt-yonerge_madde_22#23",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#6",
+   "b": "yurt-yonerge_madde_22#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#6",
+   "b": "yurt-yonerge_madde_22#23",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#7",
+   "b": "yurt-yonerge_madde_22#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#7",
+   "b": "yurt-yonerge_madde_22#23",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#8",
+   "b": "yurt-yonerge_madde_22#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#8",
+   "b": "yurt-yonerge_madde_22#23",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#9",
+   "b": "yurt-yonerge_madde_22#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_22#9",
+   "b": "yurt-yonerge_madde_22#23",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_23#1",
+   "b": "yurt-yonerge_madde_23#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_23#10",
+   "b": "yurt-yonerge_madde_23#14",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_23#12",
+   "b": "2547_madde_53#175",
+   "tur": "paralel",
+   "kanit": "ağır ceza"
+  },
+  {
+   "a": "yurt-yonerge_madde_23#12",
+   "b": "yurt-yonerge_madde_23#13",
+   "tur": "derece"
+  },
+  {
+   "a": "yurt-yonerge_madde_23#13",
+   "b": "2547_madde_53#175",
+   "tur": "paralel",
+   "kanit": "aynı derec"
+  },
+  {
+   "a": "yurt-yonerge_madde_23#14",
+   "b": "yurt-yonerge_madde_23#16",
+   "tur": "tanim"
+  },
+  {
+   "a": "yurt-yonerge_madde_23#2",
+   "b": "yurt-yonerge_madde_23#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_23#2",
+   "b": "yurt-yonerge_madde_23#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_23#3",
+   "b": "yurt-yonerge_madde_23#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_23#4",
+   "b": "yurt-yonerge_madde_23#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_23#5",
+   "b": "yurt-yonerge_madde_23#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_23#6",
+   "b": "yurt-yonerge_madde_23#15",
+   "tur": "derece"
+  },
+  {
+   "a": "yurt-yonerge_madde_23#6",
+   "b": "yurt-yonerge_madde_23#7",
+   "tur": "derece"
+  },
+  {
+   "a": "yurt-yonerge_madde_23#7",
+   "b": "yurt-yonerge_madde_23#15",
+   "tur": "paralel"
+  },
+  {
+   "a": "yurt-yonerge_madde_23#8",
+   "b": "yurt-yonerge_madde_23#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_23#8",
+   "b": "yurt-yonerge_madde_23#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_24#1",
+   "b": "yurt-yonerge_madde_24#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_24#1",
+   "b": "yurt-yonerge_madde_24#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_24#1",
+   "b": "yurt-yonerge_madde_24#12",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_24#1",
+   "b": "yurt-yonerge_madde_24#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_24#1",
+   "b": "yurt-yonerge_madde_24#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_24#1",
+   "b": "yurt-yonerge_madde_24#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_24#1",
+   "b": "yurt-yonerge_madde_24#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_24#1",
+   "b": "yurt-yonerge_madde_24#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_24#1",
+   "b": "yurt-yonerge_madde_24#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_24#1",
+   "b": "yurt-yonerge_madde_24#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_24#1",
+   "b": "yurt-yonerge_madde_24#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_24#12",
+   "b": "2547_madde_54#110",
+   "tur": "paralel",
+   "kanit": "yolun başvu"
+  },
+  {
+   "a": "yurt-yonerge_madde_24#7",
+   "b": "yurt-yonerge_madde_24#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_24#8",
+   "b": "yurt-yonerge_madde_24#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_24#9",
+   "b": "yurt-yonerge_madde_24#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_24#9",
+   "b": "yurt-yonerge_madde_24#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_25#1",
+   "b": "yurt-yonerge_madde_25#10",
+   "tur": "istisna"
+  },
+  {
+   "a": "yurt-yonerge_madde_25#1",
+   "b": "yurt-yonerge_madde_25#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_25#10",
+   "b": "yurt-yonerge_madde_25#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_25#11",
+   "b": "yurt-yonerge_madde_25#12",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_25#12",
+   "b": "yurt-yonerge_madde_25#13",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_25#13",
+   "b": "yurt-yonerge_madde_22#1",
+   "tur": "paralel",
+   "kanit": "yurtl alınm"
+  },
+  {
+   "a": "yurt-yonerge_madde_25#14",
+   "b": "yurt-yonerge_madde_25#15",
+   "tur": "derece"
+  },
+  {
+   "a": "yurt-yonerge_madde_25#16",
+   "b": "yurt-yonerge_madde_25#17",
+   "tur": "derece"
+  },
+  {
+   "a": "yurt-yonerge_madde_25#18",
+   "b": "yurt-yonerge_madde_25#19",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_25#19",
+   "b": "yurt-yonerge_madde_25#20",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_25#20",
+   "b": "yurt-yonerge_madde_25#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_25#23",
+   "b": "yurt-yonerge_madde_25#18",
+   "tur": "tanim"
+  },
+  {
+   "a": "yurt-yonerge_madde_25#3",
+   "b": "yurt-yonerge_madde_25#18",
+   "tur": "tanim"
+  },
+  {
+   "a": "yurt-yonerge_madde_25#4",
+   "b": "yurt-yonerge_madde_25#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_25#5",
+   "b": "yurt-yonerge_madde_25#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_25#6",
+   "b": "yurt-yonerge_madde_25#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_25#7",
+   "b": "yurt-yonerge_madde_25#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_25#8",
+   "b": "yurt-yonerge_madde_25#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_26#1",
+   "b": "yurt-yonerge_madde_26#2",
+   "tur": "paralel"
+  },
+  {
+   "a": "yurt-yonerge_madde_30#1",
+   "b": "yurt-yonerge_madde_16#9",
+   "tur": "sonraki",
+   "kanit": "atıf"
+  },
+  {
+   "a": "yurt-yonerge_madde_5#1",
+   "b": "yurt-yonerge_madde_29#1",
+   "tur": "sonraki",
+   "kanit": "istan tekni"
+  },
+  {
+   "a": "yurt-yonerge_madde_6#1",
+   "b": "yurt-yonerge_madde_6#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_6#1",
+   "b": "yurt-yonerge_madde_6#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_6#1",
+   "b": "yurt-yonerge_madde_6#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_6#1",
+   "b": "yurt-yonerge_madde_6#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "yurt-yonerge_madde_6#1",
+   "b": "yurt-yonerge_madde_6#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_6#1",
+   "b": "yurt-yonerge_madde_6#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_6#1",
+   "b": "yurt-yonerge_madde_6#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_6#1",
+   "b": "yurt-yonerge_madde_6#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_6#1",
+   "b": "yurt-yonerge_madde_6#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "yurt-yonerge_madde_7#2",
+   "b": "yurt-yonerge_madde_8#1",
+   "tur": "derece",
+   "kanit": "kurul karşı"
+  },
+  {
+   "a": "yurt-yonerge_madde_7#3",
+   "b": "yurt-yonerge_madde_8#5",
+   "tur": "sonraki",
+   "kanit": "kurul alına"
+  },
+  {
+   "a": "yurt-yonerge_madde_7#4",
+   "b": "yurt-yonerge_madde_10#3",
+   "tur": "sonraki",
+   "kanit": "alına karar"
+  },
+  {
+   "a": "yurt-yonerge_madde_7#4",
+   "b": "yurt-yonerge_madde_8#5",
+   "tur": "sonraki",
+   "kanit": "kurul alına"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "itü öğrenci yurtları",

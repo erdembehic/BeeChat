@@ -2030,7 +2030,651 @@
    "sorular": []
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "proje-takimlari-yonerge_madde_2-6",
+   "b": "proje-takimlari-yonerge_madde_1",
+   "tur": "atif",
+   "alinti": "Takımlar 1. maddede belirtilen amaçlar çerçevesinde hazırlanan tüzüklerinde tanımlanan çalışma alanlarında faaliyette bulunurlar"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-11#1",
+   "b": "proje-takimlari-yonerge_madde_2-11#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-11#1",
+   "b": "proje-takimlari-yonerge_madde_2-11#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-11#1",
+   "b": "proje-takimlari-yonerge_madde_2-11#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-11#10",
+   "b": "proje-takimlari-yonerge_madde_2-11#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-11#11",
+   "b": "proje-takimlari-yonerge_madde_2-11#12",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-11#12",
+   "b": "proje-takimlari-yonerge_madde_2-11#13",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-11#13",
+   "b": "proje-takimlari-yonerge_madde_2-11#14",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-11#14",
+   "b": "proje-takimlari-yonerge_madde_2-11#11",
+   "tur": "istisna"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-11#2",
+   "b": "proje-takimlari-yonerge_madde_2-11#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-11#2",
+   "b": "proje-takimlari-yonerge_madde_2-11#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-11#3",
+   "b": "proje-takimlari-yonerge_madde_2-11#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-11#4",
+   "b": "proje-takimlari-yonerge_madde_2-11#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-11#5",
+   "b": "proje-takimlari-yonerge_madde_2-11#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-11#5",
+   "b": "proje-takimlari-yonerge_madde_2-11#9",
+   "tur": "derece"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-11#6",
+   "b": "proje-takimlari-yonerge_madde_2-11#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-11#6",
+   "b": "proje-takimlari-yonerge_madde_2-11#9",
+   "tur": "derece"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-11#7",
+   "b": "proje-takimlari-yonerge_madde_2-11#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-11#7",
+   "b": "proje-takimlari-yonerge_madde_2-11#9",
+   "tur": "derece"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-11#9",
+   "b": "proje-takimlari-yonerge_madde_2-11#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-13#1",
+   "b": "proje-takimlari-yonerge_madde_2-13#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-13#1",
+   "b": "proje-takimlari-yonerge_madde_2-13#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-13#1",
+   "b": "proje-takimlari-yonerge_madde_2-13#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-13#3",
+   "b": "proje-takimlari-yonerge_madde_2-13#5",
+   "tur": "tanim"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-14#2",
+   "b": "proje-takimlari-yonerge_madde_2-14#7",
+   "tur": "derece"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-14#3",
+   "b": "proje-takimlari-yonerge_madde_2-14#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-14#4",
+   "b": "proje-takimlari-yonerge_madde_2-14#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-14#5",
+   "b": "proje-takimlari-yonerge_madde_2-14#6",
+   "tur": "tanim"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-14#7",
+   "b": "proje-takimlari-yonerge_madde_2-14#3",
+   "tur": "derece"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-14#7",
+   "b": "proje-takimlari-yonerge_madde_2-14#4",
+   "tur": "derece"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-14#7",
+   "b": "proje-takimlari-yonerge_madde_2-14#5",
+   "tur": "derece"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-5#1",
+   "b": "proje-takimlari-yonerge_madde_2-5#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-5#1",
+   "b": "proje-takimlari-yonerge_madde_2-5#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-5#1",
+   "b": "proje-takimlari-yonerge_madde_2-5#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-5#1",
+   "b": "proje-takimlari-yonerge_madde_2-5#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-5#1",
+   "b": "proje-takimlari-yonerge_madde_2-5#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-5#1",
+   "b": "proje-takimlari-yonerge_madde_2-5#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-5#2",
+   "b": "proje-takimlari-yonerge_madde_2-5#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-5#3",
+   "b": "proje-takimlari-yonerge_madde_2-5#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-5#4",
+   "b": "proje-takimlari-yonerge_madde_2-5#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-5#5",
+   "b": "proje-takimlari-yonerge_madde_2-5#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-5#6",
+   "b": "proje-takimlari-yonerge_madde_2-5#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-6#12",
+   "b": "proje-takimlari-yonerge_madde_2-6#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-6#12",
+   "b": "proje-takimlari-yonerge_madde_2-6#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-6#12",
+   "b": "proje-takimlari-yonerge_madde_2-6#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-6#12",
+   "b": "proje-takimlari-yonerge_madde_2-6#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-6#12",
+   "b": "proje-takimlari-yonerge_madde_2-6#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-6#12",
+   "b": "proje-takimlari-yonerge_madde_2-6#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-6#12",
+   "b": "proje-takimlari-yonerge_madde_2-6#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-6#12",
+   "b": "proje-takimlari-yonerge_madde_2-6#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-6#12",
+   "b": "proje-takimlari-yonerge_madde_2-6#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-6#12",
+   "b": "proje-takimlari-yonerge_madde_2-6#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-6#12",
+   "b": "proje-takimlari-yonerge_madde_2-6#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-6#13",
+   "b": "proje-takimlari-yonerge_madde_2-6#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-6#13",
+   "b": "proje-takimlari-yonerge_madde_2-6#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-6#13",
+   "b": "proje-takimlari-yonerge_madde_2-6#11",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-6#13",
+   "b": "proje-takimlari-yonerge_madde_2-6#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-6#13",
+   "b": "proje-takimlari-yonerge_madde_2-6#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-6#13",
+   "b": "proje-takimlari-yonerge_madde_2-6#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-6#13",
+   "b": "proje-takimlari-yonerge_madde_2-6#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-6#13",
+   "b": "proje-takimlari-yonerge_madde_2-6#6",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-6#13",
+   "b": "proje-takimlari-yonerge_madde_2-6#7",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-6#13",
+   "b": "proje-takimlari-yonerge_madde_2-6#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-6#13",
+   "b": "proje-takimlari-yonerge_madde_2-6#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-6#14",
+   "b": "proje-takimlari-yonerge_madde_2-6#1",
+   "tur": "paralel"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-7#1",
+   "b": "proje-takimlari-yonerge_madde_2-7#5",
+   "tur": "paralel"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-7#3",
+   "b": "proje-takimlari-yonerge_madde_2-7#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-8#1",
+   "b": "proje-takimlari-yonerge_madde_2-10#1",
+   "tur": "tanim",
+   "kanit": "takım tüzüğ"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-8#1",
+   "b": "proje-takimlari-yonerge_madde_2-5#4",
+   "tur": "tanim",
+   "kanit": "takım tüzüğ"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-8#2",
+   "b": "proje-takimlari-yonerge_madde_2-5#4",
+   "tur": "sonraki",
+   "kanit": "takım tüzüğ"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-8#3",
+   "b": "proje-takimlari-yonerge_madde_2-5#4",
+   "tur": "sonraki",
+   "kanit": "takım tüzüğ"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-8#3",
+   "b": "proje-takimlari-yonerge_madde_2-8#2",
+   "tur": "paralel"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-9#1",
+   "b": "proje-takimlari-yonerge_madde_2-9#12",
+   "tur": "tanim"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-9#1",
+   "b": "proje-takimlari-yonerge_madde_2-9#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-9#1",
+   "b": "proje-takimlari-yonerge_madde_2-9#20",
+   "tur": "derece"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-9#1",
+   "b": "proje-takimlari-yonerge_madde_2-9#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-9#1",
+   "b": "proje-takimlari-yonerge_madde_2-9#4",
+   "tur": "tanim"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-9#1",
+   "b": "proje-takimlari-yonerge_madde_2-9#5",
+   "tur": "derece"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-9#11",
+   "b": "proje-takimlari-yonerge_madde_2-9#19",
+   "tur": "derece"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-9#12",
+   "b": "proje-takimlari-yonerge_madde_2-9#16",
+   "tur": "tanim"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-9#12",
+   "b": "proje-takimlari-yonerge_madde_2-9#17",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-9#13",
+   "b": "proje-takimlari-yonerge_madde_2-9#14",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-9#17",
+   "b": "proje-takimlari-yonerge_madde_2-9#18",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-9#17",
+   "b": "proje-takimlari-yonerge_madde_2-9#19",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-9#18",
+   "b": "proje-takimlari-yonerge_madde_2-9#19",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-9#20",
+   "b": "proje-takimlari-yonerge_madde_2-9#21",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-9#20",
+   "b": "proje-takimlari-yonerge_madde_2-9#22",
+   "tur": "tanim"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-9#21",
+   "b": "proje-takimlari-yonerge_madde_2-9#13",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-9#21",
+   "b": "proje-takimlari-yonerge_madde_2-9#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-9#3",
+   "b": "proje-takimlari-yonerge_madde_2-9#12",
+   "tur": "tanim"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-9#3",
+   "b": "proje-takimlari-yonerge_madde_2-9#13",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-9#3",
+   "b": "proje-takimlari-yonerge_madde_2-9#14",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-9#6",
+   "b": "proje-takimlari-yonerge_madde_2-9#7",
+   "tur": "tanim"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-9#6",
+   "b": "proje-takimlari-yonerge_madde_2-9#8",
+   "tur": "tanim"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-9#8",
+   "b": "proje-takimlari-yonerge_madde_2-9#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_2-9#9",
+   "b": "proje-takimlari-yonerge_madde_2-9#10",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#1",
+   "b": "proje-takimlari-yonerge_madde_5#2",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#10",
+   "b": "proje-takimlari-yonerge_madde_5#7",
+   "tur": "tanim"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#11",
+   "b": "proje-takimlari-yonerge_madde_5#1",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#12",
+   "b": "proje-takimlari-yonerge_madde_5#24",
+   "tur": "paralel"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#13",
+   "b": "proje-takimlari-yonerge_madde_5#12",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#13",
+   "b": "proje-takimlari-yonerge_madde_5#25",
+   "tur": "paralel"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#16",
+   "b": "proje-takimlari-yonerge_madde_2-5#1",
+   "tur": "paralel",
+   "kanit": "takım esasl"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#19",
+   "b": "proje-takimlari-yonerge_madde_5#20",
+   "tur": "tanim"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#2",
+   "b": "proje-takimlari-yonerge_madde_5#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#21",
+   "b": "proje-takimlari-yonerge_madde_5#22",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#26",
+   "b": "proje-takimlari-yonerge_madde_5#27",
+   "tur": "paralel"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#27",
+   "b": "proje-takimlari-yonerge_madde_5#28",
+   "tur": "paralel"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#28",
+   "b": "proje-takimlari-yonerge_madde_5#29",
+   "tur": "paralel"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#29",
+   "b": "proje-takimlari-yonerge_madde_5#30",
+   "tur": "paralel"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#3",
+   "b": "proje-takimlari-yonerge_madde_5#4",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#30",
+   "b": "proje-takimlari-yonerge_madde_5#31",
+   "tur": "paralel"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#31",
+   "b": "proje-takimlari-yonerge_madde_5#32",
+   "tur": "paralel"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#32",
+   "b": "proje-takimlari-yonerge_madde_5#33",
+   "tur": "paralel"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#33",
+   "b": "proje-takimlari-yonerge_madde_5#34",
+   "tur": "paralel"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#34",
+   "b": "proje-takimlari-yonerge_madde_5#35",
+   "tur": "paralel"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#36",
+   "b": "proje-takimlari-yonerge_madde_5#37",
+   "tur": "paralel"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#37",
+   "b": "proje-takimlari-yonerge_madde_5#38",
+   "tur": "paralel"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#38",
+   "b": "proje-takimlari-yonerge_madde_5#39",
+   "tur": "paralel"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#39",
+   "b": "proje-takimlari-yonerge_madde_5#40",
+   "tur": "paralel"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#4",
+   "b": "proje-takimlari-yonerge_madde_5#5",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#47",
+   "b": "proje-takimlari-yonerge_madde_1#1",
+   "tur": "paralel",
+   "kanit": "teşvi etmek"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#47",
+   "b": "proje-takimlari-yonerge_madde_2-1#1",
+   "tur": "paralel",
+   "kanit": "teşvi etmek"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#6",
+   "b": "proje-takimlari-yonerge_madde_5#7",
+   "tur": "tanim"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#7",
+   "b": "proje-takimlari-yonerge_madde_5#8",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#8",
+   "b": "proje-takimlari-yonerge_madde_5#9",
+   "tur": "sonraki"
+  },
+  {
+   "a": "proje-takimlari-yonerge_madde_5#9",
+   "b": "proje-takimlari-yonerge_madde_5#23",
+   "tur": "paralel"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "proje takımları",

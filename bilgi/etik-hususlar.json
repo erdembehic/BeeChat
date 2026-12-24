@@ -248,7 +248,30 @@
    ]
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "etik-hususlar_madde_2#2",
+   "b": "etik-hususlar_madde_1#4",
+   "tur": "tanim",
+   "kanit": "saygı olmal"
+  },
+  {
+   "a": "etik-hususlar_madde_2#2",
+   "b": "etik-hususlar_madde_1#5",
+   "tur": "tanim",
+   "kanit": "saygı olmal"
+  },
+  {
+   "a": "etik-hususlar_madde_2-1#3",
+   "b": "etik-hususlar_madde_2-1#1",
+   "tur": "istisna"
+  },
+  {
+   "a": "etik-hususlar_madde_2-1#7",
+   "b": "etik-hususlar_madde_2-1#8",
+   "tur": "sonraki"
+  }
+ ],
  "profil": {
   "genel": true,
   "grup": "tüm lisans ve lisansüstü öğrenciler",

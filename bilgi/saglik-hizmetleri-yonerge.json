@@ -882,7 +882,171 @@
    "sorular": []
   }
  },
- "baglar": [],
+ "baglar": [
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_10#1",
+   "b": "saglik-hizmetleri-yonerge_madde_12#6",
+   "tur": "tanim",
+   "kanit": "müdah gerek"
+  },
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_10#1",
+   "b": "saglik-hizmetleri-yonerge_madde_12#8",
+   "tur": "tanim",
+   "kanit": "müdah gerek"
+  },
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_12#1",
+   "b": "saglik-hizmetleri-yonerge_madde_12#2",
+   "tur": "paralel"
+  },
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_12#1",
+   "b": "saglik-hizmetleri-yonerge_madde_12#3",
+   "tur": "paralel"
+  },
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_12#1",
+   "b": "saglik-hizmetleri-yonerge_madde_12#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_12#1",
+   "b": "saglik-hizmetleri-yonerge_madde_12#7",
+   "tur": "tanim"
+  },
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_12#2",
+   "b": "saglik-hizmetleri-yonerge_madde_12#3",
+   "tur": "paralel"
+  },
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_12#2",
+   "b": "saglik-hizmetleri-yonerge_madde_12#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_12#2",
+   "b": "saglik-hizmetleri-yonerge_madde_12#7",
+   "tur": "tanim"
+  },
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_12#3",
+   "b": "saglik-hizmetleri-yonerge_madde_12#4",
+   "tur": "paralel"
+  },
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_12#3",
+   "b": "saglik-hizmetleri-yonerge_madde_12#7",
+   "tur": "tanim"
+  },
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_12#4",
+   "b": "saglik-hizmetleri-yonerge_madde_12#7",
+   "tur": "tanim"
+  },
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_12#5",
+   "b": "saglik-hizmetleri-yonerge_madde_11#3",
+   "tur": "sonraki",
+   "kanit": "kurum yönle"
+  },
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_12#6",
+   "b": "saglik-hizmetleri-yonerge_madde_12#8",
+   "tur": "paralel"
+  },
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_13#1",
+   "b": "saglik-hizmetleri-yonerge_madde_13#2",
+   "tur": "tanim"
+  },
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_13#1",
+   "b": "saglik-hizmetleri-yonerge_madde_13#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_13#2",
+   "b": "saglik-hizmetleri-yonerge_madde_13#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_4#6",
+   "b": "saglik-hizmetleri-yonerge_madde_4#9",
+   "tur": "tanim"
+  },
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_5#2",
+   "b": "saglik-hizmetleri-yonerge_madde_6#1",
+   "tur": "sonraki",
+   "kanit": "danış hizme"
+  },
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_5#2",
+   "b": "saglik-hizmetleri-yonerge_madde_7#1",
+   "tur": "sonraki",
+   "kanit": "birin basam"
+  },
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_6#4",
+   "b": "saglik-hizmetleri-yonerge_madde_5#3",
+   "tur": "sonraki",
+   "kanit": "kurul yönle"
+  },
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_6#5",
+   "b": "saglik-hizmetleri-yonerge_madde_5#1",
+   "tur": "paralel",
+   "kanit": "kesim sağlı"
+  },
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_6#7",
+   "b": "saglik-hizmetleri-yonerge_madde_5#2",
+   "tur": "paralel",
+   "kanit": "birin basam"
+  },
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_6#7",
+   "b": "saglik-hizmetleri-yonerge_madde_7#1",
+   "tur": "sonraki",
+   "kanit": "basam sağlı"
+  },
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_8#2",
+   "b": "saglik-hizmetleri-yonerge_madde_12#6",
+   "tur": "istisna",
+   "kanit": "müdah gerek"
+  },
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_8#2",
+   "b": "saglik-hizmetleri-yonerge_madde_12#8",
+   "tur": "istisna",
+   "kanit": "müdah gerek"
+  },
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_8#2",
+   "b": "saglik-hizmetleri-yonerge_madde_8#3",
+   "tur": "sonraki"
+  },
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_8#3",
+   "b": "saglik-hizmetleri-yonerge_madde_12#6",
+   "tur": "istisna",
+   "kanit": "müdah gerek"
+  },
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_8#3",
+   "b": "saglik-hizmetleri-yonerge_madde_12#8",
+   "tur": "istisna",
+   "kanit": "müdah gerek"
+  },
+  {
+   "a": "saglik-hizmetleri-yonerge_madde_9#1",
+   "b": "saglik-hizmetleri-yonerge_madde_9#2",
+   "tur": "sonraki"
+  }
+ ],
  "profil": {
   "genel": false,
   "grup": "tüm öğrenciler ve çalışanlar",
